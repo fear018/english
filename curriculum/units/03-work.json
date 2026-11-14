@@ -1,0 +1,85 @@
+{
+  "id": "work",
+  "order": 3,
+  "title": "Work and projects",
+  "level": "B1",
+  "vlog_theme": "What I do at work, what I have done this week, and what I haven't finished yet",
+  "conversation_topics": [
+    "Your job or studies and what you are responsible for",
+    "Tasks you have finished this week",
+    "A project you are working on at the moment",
+    "Things that make a working day good or bad",
+    "Skills you have learned at work"
+  ],
+  "warmup_prompts": [
+    "What have you already done at work or in your studies this week?",
+    "Have you finished any big task recently?",
+    "Is there anything you haven't done yet that you need to do this week?",
+    "What have you just done before starting this session?",
+    "Have you ever worked on a project you really enjoyed?",
+    "How long have you worked or studied in your current place?"
+  ],
+  "grammar_targets": [
+    {
+      "id": "present-perfect-just-already-yet",
+      "name": "Present Perfect with just, already and yet",
+      "reference": "English Grammar in Use (Murphy), Units 7–8",
+      "description": "Present Perfect (have/has + past participle) connects the past to now. Just means a very short time ago, already means sooner than expected, yet is used in questions and negatives for something expected.",
+      "examples": [
+        "I've just sent the report to my manager.",
+        "We've already finished the first part of the project.",
+        "Have you replied to the client yet?",
+        "I haven't had time to check the numbers yet."
+      ],
+      "detection_hint": "Count a use when the learner uses have/has + past participle, especially with just, already or yet, to talk about recent or unfinished-time results. Correct: has with he/she/it, correct past participle (done, written, sent...), just/already between have and the participle, yet at the end of questions and negatives. Mark incorrect: Past Simple form as participle (\"I have went\"), Present Perfect with a finished time expression (\"I have finished it yesterday\"), yet in positive statements (\"I have done it yet\"), wrong position of already/just."
+    }
+  ],
+  "vocab_targets": [
+    {
+      "lemma": "deadline",
+      "pos": "noun",
+      "example": "The deadline for the presentation is on Friday, so I have to hurry."
+    },
+    {
+      "lemma": "colleague",
+      "pos": "noun",
+      "example": "One of my colleagues has just come back from holiday."
+    },
+    {
+      "lemma": "be in charge of",
+      "pos": "phrase",
+      "example": "I'm in charge of the new mobile app design."
+    },
+    {
+      "lemma": "deal with",
+      "pos": "phrasal_verb",
+      "example": "Today I've dealt with about thirty emails."
+    },
+    {
+      "lemma": "task",
+      "pos": "noun",
+      "example": "I've already finished the most boring task of the week."
+    },
+    {
+      "lemma": "meeting",
+      "pos": "noun",
+      "example": "I've had three meetings today and I'm exhausted."
+    },
+    { "lemma": "achieve", "pos": "verb", "example": "Our team has achieved a lot this month." },
+    {
+      "lemma": "postpone",
+      "pos": "verb",
+      "example": "They've postponed the launch until next week."
+    },
+    {
+      "lemma": "workload",
+      "pos": "noun",
+      "example": "My workload has been really heavy since January."
+    },
+    {
+      "lemma": "figure out",
+      "pos": "phrasal_verb",
+      "example": "I still haven't figured out why the system keeps crashing."
+    }
+  ]
+}
