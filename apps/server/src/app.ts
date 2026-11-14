@@ -18,6 +18,7 @@ import { sessionRoutes, type ControllerFactory } from './modules/sessions/routes
 import { SessionService } from './modules/sessions/service.js';
 import { settingsRoutes } from './modules/settings/routes.js';
 import { unitsRoutes } from './modules/units/routes.js';
+import { vlogRoutes } from './modules/vlog/routes.js';
 import type { LlmClient } from './providers/llm/index.js';
 import type { SttProvider } from './providers/stt/index.js';
 
@@ -27,6 +28,8 @@ export interface AppDeps {
   checkDb: () => Promise<boolean>;
   llm: LlmClient;
   stt: SttProvider;
+  /** Absolute directory for vlog recordings. */
+  mediaDir: string;
   /** Override mode controllers (tests). */
   createController?: ControllerFactory;
 }
@@ -74,6 +77,7 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
   await app.register(settingsRoutes, { db: deps.db, config });
   await app.register(unitsRoutes, { db: deps.db, config });
   await app.register(reviewRoutes, { db: deps.db, stt: deps.stt });
+  await app.register(vlogRoutes, { db: deps.db, llm: deps.llm, config, mediaDir: deps.mediaDir });
   await app.register(sessionRoutes, {
     db: deps.db,
     config,

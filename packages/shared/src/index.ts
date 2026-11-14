@@ -6,3 +6,4 @@ export * from './curriculum.js';
 export * from './ws.js';
 export * from './review.js';
 export * from './report.js';
+export * from './vlog.js';

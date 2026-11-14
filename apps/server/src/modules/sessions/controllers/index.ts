@@ -10,8 +10,10 @@ import { getUnitDetail } from '../../units/repository.js';
 import { findWordsAboveLevel, hasWordlist } from '../../wordlist/wordlist.js';
 import type { ModeController } from '../live-session.js';
 import type { SessionRow } from '../repository.js';
-import { TranscriptOnlyController } from './basic.js';
 import { PracticeController } from './practice.js';
+import { VlogPrepController } from './vlog-prep.js';
+import { VlogRecordController } from './vlog-record.js';
+import { getOutline } from '../../vlog/repository.js';
 
 export interface ControllerDeps {
   db: Db;
@@ -61,9 +63,18 @@ export async function createModeController(
       await controller.load();
       return controller;
     }
-    case 'vlog_prep':
-      return new TranscriptOnlyController('prep');
+    case 'vlog_prep': {
+      const unit = await getUnitDetail(db, completionRules(config), session.unitId);
+      if (!unit) throw new Error(`Unit ${session.unitId} not found`);
+      return new VlogPrepController({ llm, session, settings: await getSettings(db), unit });
+    }
     case 'vlog_record':
-      return new TranscriptOnlyController('record');
+      return new VlogRecordController({
+        llm,
+        session,
+        outline: session.prepSessionId ? await getOutline(db, session.prepSessionId) : null,
+        pauseMs: config.thresholds.vlogPauseMs,
+        maxWords: config.thresholds.vlogOverlayMaxWords,
+      });
   }
 }
