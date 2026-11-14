@@ -1,0 +1,133 @@
+# English Speaking Trainer
+
+Personal web app for spoken English practice (B1 → B2). You speak, an AI partner answers in
+text on screen. Daily practice on curriculum units with a warm-up drill, tiered hints and live
+grammar and vocabulary tracking; a vlog mode with a live co-host overlay; session reports;
+spaced-repetition review; progress charts.
+
+Runs only on your machine (`localhost`), single user. The full spec is in
+[docs/PLAN.md](docs/PLAN.md).
+
+## Requirements
+
+- Node.js 22 or newer (24 works) and pnpm 10 (`corepack enable` gives you pnpm)
+- Docker (Docker Desktop on macOS) for PostgreSQL
+- A recent Chrome or Edge (microphone, camera, AudioWorklet, MediaRecorder)
+- API keys:
+  - **Anthropic** (Claude) — https://console.anthropic.com
+  - **Deepgram** (speech-to-text) — https://console.deepgram.com
+
+Without keys you can still try the app with `MOCK_PROVIDERS=true`: the AI and speech
+recognition are replaced by scripted mocks.
+
+## Setup from zero
+
+```bash
+pnpm install
+cp .env.example .env          # then fill in the keys (see below)
+docker compose up -d --wait   # PostgreSQL 16 on 127.0.0.1:5433
+pnpm db:migrate               # create tables
+pnpm curriculum:sync          # load the units from curriculum/units
+pnpm dev                      # server on :3001, web on http://localhost:5173
+```
+
+Open http://localhost:5173 and allow microphone (and camera for vlogs) access.
+
+### Environment
+
+All variables live in the repo-root `.env` (see `.env.example` for every option with defaults).
+
+| Variable                                                              | Meaning                                                                                 |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `MOCK_PROVIDERS`                                                      | `false` to use Claude and Deepgram, `true` for scripted mocks (keys optional)           |
+| `ANTHROPIC_API_KEY`                                                   | Claude key (`CLAUDE_API_KEY` is accepted too)                                           |
+| `DEEPGRAM_API_KEY`                                                    | Deepgram key                                                                            |
+| `LLM_MODEL_FAST`                                                      | Dialog replies, hints, detection, summaries (default `claude-haiku-5-5`)                |
+| `LLM_MODEL_MAIN`                                                      | Post-session and vlog analysis (default `claude-sonnet-5-5`)                            |
+| `STT_MODEL`                                                           | Deepgram model (default `nova-3`)                                                       |
+| `DATABASE_URL`                                                        | Must match the Docker settings (`POSTGRES_*`, port `5433`)                              |
+| `MEDIA_DIR`                                                           | Where vlog videos are saved, relative to the repo root (default `./media`)              |
+| `HINT_SILENCE_MS`, `TURN_END_SILENCE_MS`, `VAD_*`, `VLOG_PAUSE_MS`, … | Behaviour thresholds (section 8 of the plan). Defaults are tuned; change only if needed |
+
+Level, co-host style, hint timing, practice days and vlog day are set in the app under **Settings**.
+
+## Using the app
+
+- **Today** — your current unit, today's planned activity (practice Mon–Thu, vlog Fri by
+  default), cards due for review and your streak.
+- **Practice** — 2-minute warm-up (questions from the unit, one-line feedback), then free talk.
+  A hint appears after a pause, or press **Space**: idea → sentence starter → full sentence.
+  The right panel ticks off grammar and words as you use them. **End session** opens the report.
+- **Report** — speaking time, words per minute, errors per 100 words, hints, corrections,
+  more natural rewrites, new words (tick them to add to review). Corrections are added to
+  review automatically.
+- **Review** — due cards one by one. For correction cards you can say the correct sentence and
+  get a match score.
+- **Vlog** — 1) answer a few prep questions, 2) generate and edit the outline, 3) record with the
+  camera. The co-host overlay shows the next point or a connector when you pause; the overlay is
+  not part of the video. Afterwards: video, cleaned transcript, corrections, Markdown and SRT
+  downloads.
+- **Progress** — charts per metric over time (practice and vlog), and first vs latest vlog.
+
+A unit is completed when every grammar target was used correctly 5 times, 70% of its words were
+used at least once, and you did 3 practice sessions. The next unit then unlocks.
+
+## Commands
+
+| Command                                      | What it does                                                            |
+| -------------------------------------------- | ----------------------------------------------------------------------- |
+| `pnpm dev`                                   | Server (tsx watch) and web (Vite) together                              |
+| `pnpm build`                                 | Build all packages                                                      |
+| `pnpm lint` / `pnpm typecheck` / `pnpm test` | Checks (tests need Docker for the integration part)                     |
+| `pnpm test:unit`                             | Unit tests only, no Docker                                              |
+| `pnpm db:migrate`                            | Apply database migrations                                               |
+| `pnpm db:generate`                           | Create a migration after changing `apps/server/src/db/schema`           |
+| `pnpm curriculum:sync`                       | Validate `curriculum/units/*.json` and load them into the database      |
+| `pnpm wordlist:import <file.csv>`            | Optional CEFR word list (`word,pos,level`) for vocabulary level control |
+| `pnpm backup`                                | Database dump + media archive into `backups/<timestamp>/`               |
+| `pnpm restore <folder>`                      | Restore a backup (see below)                                            |
+
+## Curriculum
+
+Units are JSON files in `curriculum/units/`. Four B1 units are included (daily routine, what
+happened today, work, weekend plans). How to write or edit units:
+[curriculum/README.md](curriculum/README.md). Run `pnpm curriculum:sync` after every change;
+removed targets are soft-deleted so your history stays valid.
+
+## Optional CEFR word list
+
+If you import a word list, partner replies with words more than one level above yours are
+regenerated with simpler words:
+
+```bash
+pnpm wordlist:import ~/Downloads/cefr-words.csv   # columns: word,pos,level (A1..C2)
+```
+
+## Backups
+
+```bash
+pnpm backup
+```
+
+Creates `backups/<timestamp>/` with `db.dump` (PostgreSQL custom format, made with `pg_dump`
+inside the container) and `media.tar.gz` (your vlog videos).
+
+Restore (replaces the current database contents and unpacks the media folder):
+
+```bash
+docker compose up -d --wait
+pnpm restore backups/<timestamp>
+# options: --db <name> to restore into another database, --no-media to skip videos
+```
+
+To restore onto a brand-new machine: follow _Setup from zero_ up to `docker compose up -d --wait`,
+then `pnpm db:migrate` and `pnpm restore backups/<timestamp>`.
+
+## Troubleshooting
+
+- **"Server offline" in the sidebar** — run `pnpm dev` and check the server log.
+- **"Database offline"** — `docker compose up -d --wait`; check `DATABASE_URL` uses port 5433.
+- **Port 5433 already in use** — change `POSTGRES_PORT` and the port in `DATABASE_URL`.
+- **No microphone** — allow access in the browser site settings; the page must be on `localhost`.
+- **Speech is not recognised** — check `DEEPGRAM_API_KEY` and `MOCK_PROVIDERS=false`.
+- **Costs** — every model call is logged in the `llm_calls` table (tokens and latency).

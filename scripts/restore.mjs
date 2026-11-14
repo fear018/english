@@ -30,8 +30,18 @@ await new Promise((resolvePromise, reject) => {
   const child = spawn(
     'docker',
     [
-      'compose', 'exec', '-T', 'postgres', 'pg_restore', '-U', user, '-d', db,
-      '--clean', '--if-exists', '--no-owner',
+      'compose',
+      'exec',
+      '-T',
+      'postgres',
+      'pg_restore',
+      '-U',
+      user,
+      '-d',
+      db,
+      '--clean',
+      '--if-exists',
+      '--no-owner',
     ],
     { cwd: root, stdio: ['pipe', 'inherit', 'inherit'] },
   );

@@ -66,6 +66,10 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
 | `pnpm db:generate`     | Generate a SQL migration from `apps/server/src/db/schema` (drizzle-kit)                       |
 | `pnpm db:migrate`      | Apply migrations to `DATABASE_URL`                                                            |
 | `pnpm format`          | Prettier write                                                                                |
+| `pnpm curriculum:sync` | Validate and load `curriculum/units/*.json` into the DB                                       |
+| `pnpm wordlist:import` | Import an optional CEFR word list CSV (`word,pos,level`)                                      |
+| `pnpm backup`          | DB dump (pg_dump in the container) + media archive into `backups/<timestamp>/`                |
+| `pnpm restore <dir>`   | Restore a backup (`--db <name>`, `--no-media`)                                                |
 
 ### Database and tests
 
@@ -94,3 +98,28 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
 - The server loads the repo-root `.env` via `process.loadEnvFile`. Variables already set in the
   environment win.
 - zod is v4 (`z.url()`, `code: 'custom'` issues, etc.).
+
+## Architecture notes
+
+- **Live sessions** (`apps/server/src/modules/sessions`): `LiveSession` owns one WebSocket
+  connection: STT stream, turn-taking (`turn-machine.ts`, pure), utterance persistence and AI
+  reply streaming. Mode behaviour lives in controllers (`controllers/practice.ts`,
+  `vlog-prep.ts`, `vlog-record.ts`) implementing `ModeController`. `SessionService` keeps the
+  registry and runs post-session hooks.
+- **Post-session pipeline** (`modules/analysis/pipeline.ts`): analysis (main model) → metrics →
+  correction cards → learner profile → unit progress. Runs in the background when a session ends;
+  tests call `app.sessionService.drain()`.
+- **Pure rule modules** (section 8): `hints/policy.ts`, `hints/tracking.ts`, `hints/fading.ts`,
+  `units/completion.ts`, `review/srs.ts`, `conversation/context.ts`, `vlog/arc.ts`,
+  `metrics/compute.ts`, `targets/vocab.ts`, `lib/text.ts` (similarity), web `audio/gate.ts`.
+- **LLM**: `LlmService` (logging to `llm_calls`, JSON validation + one repair retry) over a
+  transport (`AnthropicTransport` or `MockLlmTransport`). Fast tier = Haiku with thinking off and
+  effort low (latency); main tier = Sonnet with effort high and refusal fallbacks.
+  `MockLlmTransport.on(purpose, response)` scripts responses in tests.
+- **STT**: `DeepgramSttProvider` (streaming WebSocket with keepalive and one reconnect;
+  `transcribe()` for short clips). `smart_format` is off on purpose (keeps spoken numbers as words).
+- **Audio** (web): AudioWorklet → 16 kHz PCM16 100 ms chunks → `AudioGate` (VAD pre-roll/tail).
+  Vlog recording disables the gate so STT timestamps match the video (SRT); VAD events still drive
+  pause detection. VAD assets are copied to `apps/web/public/vad` by `predev`/`prebuild`.
+- Integration tests that need precise timing should wait for state (`expect.poll`,
+  `TestSocket.waitFor`) rather than assume message timing.
