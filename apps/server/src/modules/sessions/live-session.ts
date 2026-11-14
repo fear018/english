@@ -32,6 +32,8 @@ export interface LiveSessionApi {
   currentTurnIndex(): number;
   /** True while browser VAD reports speech. */
   isUserSpeaking(): boolean;
+  /** Finalized STT text of the user's utterance in progress. */
+  pendingUserText(): string;
   turnState(): TurnContext;
   log: FastifyBaseLogger;
 }
@@ -114,6 +116,10 @@ export class LiveSession implements LiveSessionApi {
 
   turnState(): TurnContext {
     return this.turn;
+  }
+
+  pendingUserText(): string {
+    return this.segments.map((s) => s.text).join(' ');
   }
 
   /* ---------- lifecycle ---------- */

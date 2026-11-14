@@ -1,0 +1,432 @@
+import type { Settings, SessionPhase, UnitDetail } from '@engt/shared';
+import type { AppConfig } from '../../../config/index.js';
+import type { Db } from '../../../db/client.js';
+import type { RecurringError } from '../../../db/schema/index.js';
+import { chunked, concatStreams } from '../../../lib/stream.js';
+import { partnerReplyPrompt, type PartnerReplyInput } from '../../../prompts/partner-reply.js';
+import { rollingSummaryPrompt } from '../../../prompts/rolling-summary.js';
+import { runTextPrompt, streamTextPrompt } from '../../../prompts/types.js';
+import { warmupFeedbackPrompt } from '../../../prompts/warmup-feedback.js';
+import type { LlmClient } from '../../../providers/llm/index.js';
+import {
+  buildConversationContext,
+  turnsToSummarize,
+  type ConversationContext,
+} from '../../conversation/context.js';
+import { HintPolicy, type HintTrigger } from '../../hints/policy.js';
+import {
+  insertHint,
+  listSessionHints,
+  resolveHintRow,
+  type HintRow,
+} from '../../hints/repository.js';
+import { generateHint } from '../../hints/service.js';
+import { resolveHint } from '../../hints/tracking.js';
+import { listSessionUsages } from '../../targets/repository.js';
+import { TargetTracker } from '../../targets/tracker.js';
+import type { CefrLevel } from '../../wordlist/wordlist.js';
+import type { LiveSessionApi, ModeController } from '../live-session.js';
+import { updateRollingSummary, type SessionRow, type UtteranceRow } from '../repository.js';
+import type { TurnContext } from '../turn-machine.js';
+
+export const WARMUP_DURATION_MS = 2 * 60 * 1000;
+
+export interface PracticeDeps {
+  db: Db;
+  llm: LlmClient;
+  config: AppConfig;
+  session: SessionRow;
+  settings: Settings;
+  unit: UnitDetail;
+  recurringErrors: RecurringError[];
+  /** Topic for free dialog (rotates per session). */
+  topic: string;
+  /** Returns CEFR words above the allowed level in a text, or null when no word list is loaded. */
+  findHardWords: ((text: string, maxLevel: CefrLevel) => Promise<string[]>) | null;
+  now?: () => number;
+  setTimer?: (fn: () => void, ms: number) => NodeJS.Timeout;
+  clearTimer?: (timer: NodeJS.Timeout) => void;
+}
+
+/** Words more than one level above the learner are too hard (T-25). */
+const MAX_WORD_LEVEL: Record<'B1' | 'B2', CefrLevel> = { B1: 'B2', B2: 'C1' };
+
+/**
+ * Practice mode (T-25, T-27, T-30..T-35): 2-minute warm-up drill with one-line feedback, then
+ * free dialog steered toward unit targets. Tiered hints on silence or request, live target tracking.
+ */
+export class PracticeController implements ModeController {
+  readonly hasDialog = true;
+  private api: LiveSessionApi | undefined;
+  private currentPhase: SessionPhase = 'warmup';
+  private warmupIndex = -1;
+  private readonly policy: HintPolicy;
+  private readonly tracker: TargetTracker;
+  private hintRows: HintRow[] = [];
+  private hintInFlight = false;
+  private silenceTimer: NodeJS.Timeout | undefined;
+  private summary: string | null;
+  private summarizedThroughTurn: number;
+  private summarizing = false;
+  private background: Promise<void> = Promise.resolve();
+  private readonly now: () => number;
+  private readonly setTimer: (fn: () => void, ms: number) => NodeJS.Timeout;
+  private readonly clearTimer: (timer: NodeJS.Timeout) => void;
+  private ended = false;
+
+  constructor(private readonly deps: PracticeDeps) {
+    this.now = deps.now ?? (() => Date.now());
+    this.setTimer = deps.setTimer ?? ((fn, ms) => setTimeout(fn, ms));
+    this.clearTimer = deps.clearTimer ?? ((timer) => clearTimeout(timer));
+    this.summary = deps.session.rollingSummary;
+    this.summarizedThroughTurn = deps.session.summarizedThroughTurn;
+    this.policy = new HintPolicy({
+      maxL3: deps.session.effectiveMaxL3 ?? deps.settings.maxL3Hints,
+      l3ManualOnly: deps.session.l3ManualOnly,
+    });
+    this.tracker = new TargetTracker({
+      db: deps.db,
+      llm: deps.llm,
+      unit: deps.unit,
+      sessionId: deps.session.id,
+      send: (message) => this.api?.send(message),
+    });
+  }
+
+  /** Loads state of an earlier connection of the same session (resume). */
+  async load(): Promise<void> {
+    this.hintRows = await listSessionHints(this.deps.db, this.deps.session.id);
+    const l3Used = this.hintRows.filter((h) => h.level === 3).length;
+    for (let i = 0; i < l3Used; i++) this.policy.record(3);
+    this.policy.newTurn();
+    this.tracker.load(await listSessionUsages(this.deps.db, this.deps.session.id));
+  }
+
+  onAttach(api: LiveSessionApi): void {
+    this.api = api;
+    const aiTurns = api.transcript().filter((t) => t.speaker === 'ai').length;
+    if (aiTurns > 0) {
+      // Resumed session: estimate where the warm-up stopped.
+      const elapsed = this.now() - this.deps.session.startedAt.getTime();
+      const prompts = this.deps.unit.warmupPrompts.length;
+      this.warmupIndex = Math.min(aiTurns - 1, prompts - 1);
+      this.currentPhase = elapsed < WARMUP_DURATION_MS && aiTurns < prompts ? 'warmup' : 'free';
+    }
+  }
+
+  phase(): SessionPhase {
+    return this.currentPhase;
+  }
+
+  /* ---------- replies ---------- */
+
+  private context(): ConversationContext {
+    const api = this.requireApi();
+    return buildConversationContext({
+      unit: this.deps.unit,
+      level: this.deps.settings.level,
+      cohostStyle: this.deps.settings.cohostStyle,
+      hitCounts: this.tracker.hitCounts(),
+      recurringErrors: this.deps.recurringErrors,
+      rollingSummary: this.summary,
+      summarizedThroughTurn: this.summarizedThroughTurn,
+      turns: api.transcript(),
+      hintsShown: this.hintRows.map((h) => h.text),
+    });
+  }
+
+  private requireApi(): LiveSessionApi {
+    if (!this.api) throw new Error('Controller not attached');
+    return this.api;
+  }
+
+  private lastAiMessage(): string | null {
+    const turns = this.api?.transcript() ?? [];
+    for (let i = turns.length - 1; i >= 0; i--) {
+      const turn = turns[i];
+      if (turn?.speaker === 'ai') return turn.text;
+    }
+    return null;
+  }
+
+  /** Free-dialog reply. With a word list, the reply is buffered and regenerated once if too hard. */
+  private partnerReply(instruction?: string): AsyncIterable<string> {
+    const input: PartnerReplyInput = {
+      context: this.context(),
+      topic: this.deps.topic,
+      ...(instruction ? { instruction } : {}),
+    };
+    const options = { sessionId: this.deps.session.id };
+    const findHardWords = this.deps.findHardWords;
+    if (!findHardWords) return streamTextPrompt(this.deps.llm, partnerReplyPrompt, input, options);
+
+    const llm = this.deps.llm;
+    const maxLevel = MAX_WORD_LEVEL[this.deps.settings.level];
+    return (async function* () {
+      let text = await runTextPrompt(llm, partnerReplyPrompt, input, options);
+      const hard = await findHardWords(text, maxLevel);
+      if (hard.length > 0) {
+        text = await runTextPrompt(
+          llm,
+          partnerReplyPrompt,
+          {
+            ...input,
+            instruction: `${instruction ? `${instruction} ` : ''}Use simpler words instead of: ${hard.join(', ')}.`,
+          },
+          { ...options, purpose: 'partner_reply:simplify' },
+        );
+      }
+      yield* chunked(text);
+    })();
+  }
+
+  private timed(stream: AsyncIterable<string>, purpose: string): AsyncIterable<string> {
+    const startedAt = this.now();
+    const log = this.api?.log;
+    return (async function* () {
+      let first = true;
+      for await (const chunk of stream) {
+        if (first) {
+          first = false;
+          log?.info({ purpose, latencyMs: Date.now() - startedAt }, 'reply first token');
+        }
+        yield chunk;
+      }
+    })();
+  }
+
+  nextReply(lastUser: UtteranceRow | null): AsyncIterable<string> | null {
+    const prompts = this.deps.unit.warmupPrompts;
+    const aiTurns = this.api?.transcript().filter((t) => t.speaker === 'ai').length ?? 0;
+
+    // Opening line: no model call, so the session starts instantly.
+    if (aiTurns === 0) {
+      this.currentPhase = 'warmup';
+      this.warmupIndex = 0;
+      const first = prompts[0];
+      if (!first) {
+        this.currentPhase = 'free';
+        return this.timed(
+          this.partnerReply(
+            'Greet the learner warmly in one sentence, then ask an opening question about the topic.',
+          ),
+          'partner_reply',
+        );
+      }
+      return chunked(
+        `Hi! Let's warm up with a few quick questions about ${this.deps.unit.title.toLowerCase()}. ${first}`,
+      );
+    }
+
+    if (this.currentPhase === 'warmup' && lastUser) {
+      const question = prompts[this.warmupIndex] ?? '';
+      const feedback = streamTextPrompt(
+        this.deps.llm,
+        warmupFeedbackPrompt,
+        {
+          level: this.deps.settings.level,
+          cohostStyle: this.deps.settings.cohostStyle,
+          grammarNames: this.deps.unit.grammar.map((g) => g.name),
+          question,
+          answer: lastUser.text,
+        },
+        { sessionId: this.deps.session.id },
+      );
+      const elapsed = this.now() - this.deps.session.startedAt.getTime();
+      const next = prompts[this.warmupIndex + 1];
+      if (elapsed < WARMUP_DURATION_MS && next) {
+        this.warmupIndex += 1;
+        return this.timed(concatStreams(feedback, ' ', next), 'warmup_feedback');
+      }
+      // T-27: warm-up is over, switch to free dialog on a unit topic.
+      this.currentPhase = 'free';
+      return this.timed(
+        concatStreams(feedback, ' ', () =>
+          this.partnerReply(
+            'The warm-up is over. Start the free conversation: say a very short transition (like "Great, now let\'s just chat.") and ask one opening question about the current topic.',
+          ),
+        ),
+        'warmup_transition',
+      );
+    }
+
+    return this.timed(this.partnerReply(), 'partner_reply');
+  }
+
+  onReplyDone(): void {
+    this.policy.newTurn();
+    this.runInBackground(() => this.maybeSummarize());
+  }
+
+  /* ---------- rolling summary (T-24) ---------- */
+
+  private async maybeSummarize(): Promise<void> {
+    if (this.summarizing || !this.api) return;
+    const context = this.context();
+    const turns = turnsToSummarize(
+      this.api.transcript(),
+      this.summarizedThroughTurn,
+      context.overflowTurns,
+    );
+    const last = turns.at(-1);
+    if (!last) return;
+    this.summarizing = true;
+    try {
+      const summary = await runTextPrompt(
+        this.deps.llm,
+        rollingSummaryPrompt,
+        {
+          previousSummary: this.summary,
+          turns: turns.map((t) => ({ speaker: t.speaker, text: t.text })),
+        },
+        { sessionId: this.deps.session.id },
+      );
+      this.summary = summary.trim();
+      this.summarizedThroughTurn = last.turnIndex;
+      await updateRollingSummary(this.deps.db, this.deps.session.id, this.summary, last.turnIndex);
+    } finally {
+      this.summarizing = false;
+    }
+  }
+
+  /* ---------- user utterances: hints and targets ---------- */
+
+  async onUserUtterance(utterance: UtteranceRow): Promise<void> {
+    this.clearSilenceTimer();
+    await this.resolveActiveHints(utterance);
+    await this.tracker.trackVocab(utterance);
+    const previousAi = this.lastAiMessage();
+    this.runInBackground(() => this.tracker.trackGrammar(utterance, previousAi));
+  }
+
+  /** R-14: shown hints are resolved when the user's utterance ends (T-32). */
+  private async resolveActiveHints(utterance: UtteranceRow): Promise<void> {
+    const t = this.deps.config.thresholds;
+    for (const hint of this.hintRows) {
+      if (hint.status !== 'active') continue;
+      const level = hint.level === 1 || hint.level === 2 ? hint.level : 3;
+      const status = resolveHint({ level, text: hint.text }, utterance.text, {
+        l3Used: t.hintL3UsedSimilarity,
+        l3Partial: t.hintL3PartialSimilarity,
+      });
+      hint.status = status;
+      await resolveHintRow(this.deps.db, hint.id, status, utterance.id);
+      this.api?.send({ type: 'hint_status', hintId: hint.id, status });
+    }
+  }
+
+  /* ---------- hint triggers (T-30, R-09, R-10) ---------- */
+
+  private clearSilenceTimer(): void {
+    if (this.silenceTimer) this.clearTimer(this.silenceTimer);
+    this.silenceTimer = undefined;
+  }
+
+  /** R-09/R-10: silence in the user's turn, measured from VAD events, triggers a hint. */
+  private armSilenceTimer(): void {
+    this.clearSilenceTimer();
+    if (this.ended || !this.api) return;
+    const turn = this.api.turnState();
+    if (turn.state !== 'user_turn' || turn.replyStreaming || this.api.isUserSpeaking()) return;
+    this.silenceTimer = this.setTimer(() => {
+      this.silenceTimer = undefined;
+      void this.trigger('silence');
+    }, this.deps.settings.hintSilenceMs);
+  }
+
+  onTurnState(context: TurnContext): void {
+    if (context.state === 'user_turn' && !context.replyStreaming) this.armSilenceTimer();
+    else this.clearSilenceTimer();
+  }
+
+  onSpeechStart(): void {
+    this.clearSilenceTimer();
+  }
+
+  onSpeechEnd(): void {
+    this.armSilenceTimer();
+  }
+
+  onHintRequest(): void {
+    void this.trigger('manual');
+  }
+
+  /** Generates, stores and shows the next hint (T-31). */
+  async trigger(kind: HintTrigger): Promise<void> {
+    const api = this.api;
+    if (!api || this.ended || this.hintInFlight) return;
+    if (api.turnState().state !== 'user_turn') return;
+    // R-14: never replace a hint while the user is speaking.
+    if (api.isUserSpeaking()) return;
+    const lastAi = this.lastAiMessage();
+    if (!lastAi) return;
+
+    this.hintInFlight = true;
+    const startedAt = this.now();
+    const level = this.policy.nextLevel(kind);
+    try {
+      const userTurns = api.transcript().filter((t) => t.speaker === 'user');
+      const hint = await generateHint(this.deps.llm, {
+        level,
+        learnerLevel: this.deps.settings.level,
+        lastAiMessage: lastAi,
+        partialAnswer: api.pendingUserText(),
+        targets: [
+          ...this.deps.unit.grammar.map((g) => ({ id: g.id, label: g.name })),
+          ...this.deps.unit.vocab.map((v) => ({ id: v.id, label: `${v.lemma} (${v.pos})` })),
+        ],
+        earlierHints: this.hintRows.map((h) => h.text),
+        recentUtterances: userTurns.slice(-3).map((t) => t.text),
+        rejectSimilarity: this.deps.config.thresholds.hintRejectSimilarity,
+        sessionId: this.deps.session.id,
+      });
+      if (this.ended || api.turnState().state !== 'user_turn') return;
+      const row = await insertHint(this.deps.db, {
+        sessionId: this.deps.session.id,
+        turnIndex: api.currentTurnIndex(),
+        level: hint.level,
+        text: hint.text,
+        targetIds: hint.targetIds,
+        trigger: kind,
+      });
+      this.hintRows.push(row);
+      this.policy.record(hint.level);
+      api.send({
+        type: 'hint',
+        hint: {
+          id: row.id,
+          level: hint.level,
+          text: row.text,
+          targetIds: row.targetIds,
+          turnIndex: row.turnIndex,
+        },
+      });
+      api.log.info({ level, kind, latencyMs: this.now() - startedAt }, 'hint shown');
+    } catch (error) {
+      api.log.warn({ err: error }, 'Hint generation failed');
+    } finally {
+      this.hintInFlight = false;
+      // Next silence escalates (R-11).
+      this.armSilenceTimer();
+    }
+  }
+
+  /* ---------- lifecycle ---------- */
+
+  private runInBackground(task: () => Promise<void>): void {
+    this.background = this.background.then(task).catch((error: unknown) => {
+      this.api?.log.warn({ err: error }, 'Background task failed');
+    });
+  }
+
+  /** Resolves when background work (grammar detection, summaries) is done. */
+  settled(): Promise<void> {
+    return this.background;
+  }
+
+  async onEnd(): Promise<void> {
+    this.ended = true;
+    this.clearSilenceTimer();
+    await this.background;
+  }
+}

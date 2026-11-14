@@ -142,8 +142,9 @@ describe('session gateway (WebSocket)', () => {
       {
         mode: 'timed',
         events: [
-          { at: 150, type: 'final', text: 'I get up at seven.' },
-          { at: 200, type: 'utterance_end' },
+          // Well after the opening reply finished, so the user turn is reached first.
+          { at: 600, type: 'final', text: 'I get up at seven.' },
+          { at: 650, type: 'utterance_end' },
         ],
       },
       () => dialogController(['Hi! What time do you get up?', 'Nice. Why so early?']),
@@ -157,6 +158,16 @@ describe('session gateway (WebSocket)', () => {
     const second = await client.waitFor('ai_reply_done', (m) => m.turnIndex === 2);
     expect(second.text).toBe('Nice. Why so early?');
 
+    // The final turn_state follows ai_reply_done; wait for the second idle user turn.
+    const socket = client;
+    await expect
+      .poll(
+        () =>
+          socket.messages.filter(
+            (m) => m.type === 'turn_state' && m.state === 'user_turn' && !m.replyStreaming,
+          ).length,
+      )
+      .toBeGreaterThanOrEqual(2);
     const states = client.messages
       .flatMap((m) => (m.type === 'turn_state' ? [`${m.state}${m.replyStreaming ? '+' : ''}`] : []))
       .filter((s, i, all) => s !== all[i - 1]);
