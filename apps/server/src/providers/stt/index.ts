@@ -5,7 +5,12 @@ import type { SttProvider } from './types.js';
 
 export * from './types.js';
 export { DeepgramSttProvider } from './deepgram.js';
-export { MockSttProvider, DEFAULT_MOCK_UTTERANCES } from './mock.js';
+export {
+  MockSttProvider,
+  DEFAULT_MOCK_UTTERANCES,
+  type MockSttOptions,
+  type MockSttEvent,
+} from './mock.js';
 
 export function createSttProvider(config: AppConfig): SttProvider {
   if (config.providers.mock) return new MockSttProvider({ mode: 'audio' });

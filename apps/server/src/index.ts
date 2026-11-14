@@ -3,6 +3,7 @@ import { buildApp } from './app.js';
 import { ConfigError, loadConfig, loadEnvFile } from './config/index.js';
 import { createDbClient, pingDb } from './db/client.js';
 import { createLlmClient, DbLlmCallLogger } from './providers/llm/index.js';
+import { createSttProvider } from './providers/stt/index.js';
 
 const repoRootEnv = fileURLToPath(new URL('../../../.env', import.meta.url));
 loadEnvFile([repoRootEnv]);
@@ -28,6 +29,7 @@ async function main(): Promise<void> {
     db: dbClient.db,
     checkDb: () => pingDb(dbClient.sql),
     llm,
+    stt: createSttProvider(config),
   });
 
   let shuttingDown = false;

@@ -1,3 +1,4 @@
+import websocket from '@fastify/websocket';
 import Fastify from 'fastify';
 import {
   serializerCompiler,
@@ -8,15 +9,29 @@ import type { AppConfig } from './config/index.js';
 import type { Db } from './db/client.js';
 import { registerErrorHandling } from './http/error-handler.js';
 import { healthRoutes } from './modules/health/routes.js';
+import { createSessionForUnit } from './modules/sessions/create.js';
+import { createModeController } from './modules/sessions/controllers/index.js';
+import { sessionRoutes, type ControllerFactory } from './modules/sessions/routes.js';
+import { SessionService } from './modules/sessions/service.js';
 import { settingsRoutes } from './modules/settings/routes.js';
 import { unitsRoutes } from './modules/units/routes.js';
 import type { LlmClient } from './providers/llm/index.js';
+import type { SttProvider } from './providers/stt/index.js';
 
 export interface AppDeps {
   db: Db;
   /** Database connectivity probe for the health endpoint. Must not throw. */
   checkDb: () => Promise<boolean>;
   llm: LlmClient;
+  stt: SttProvider;
+  /** Override mode controllers (tests). */
+  createController?: ControllerFactory;
+}
+
+declare module 'fastify' {
+  interface FastifyInstance {
+    sessionService: SessionService;
+  }
 }
 
 /** Builds the Fastify app without starting it, so tests can use `app.inject`. */
@@ -29,10 +44,29 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
   app.setValidatorCompiler(validatorCompiler);
   app.setSerializerCompiler(serializerCompiler);
   registerErrorHandling(app);
+  await app.register(websocket, { options: { maxPayload: 1024 * 1024 } });
+
+  const sessionService = new SessionService(deps.db, app.log);
+  app.decorate('sessionService', sessionService);
+  app.addHook('onClose', async () => {
+    await sessionService.closeAll();
+  });
+
+  const createController: ControllerFactory =
+    deps.createController ??
+    ((session) => createModeController({ db: deps.db, llm: deps.llm, config }, session));
 
   await app.register(healthRoutes, { checkDb: deps.checkDb });
   await app.register(settingsRoutes, { db: deps.db, config });
   await app.register(unitsRoutes, { db: deps.db, config });
+  await app.register(sessionRoutes, {
+    db: deps.db,
+    config,
+    stt: deps.stt,
+    sessions: sessionService,
+    createController,
+    createSession: (body) => createSessionForUnit(deps.db, config, body),
+  });
 
   return app;
 }
