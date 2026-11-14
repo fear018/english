@@ -5,3 +5,4 @@ pnpm-lock.yaml
 media
 backups
 apps/server/src/db/migrations
+apps/web/public/vad

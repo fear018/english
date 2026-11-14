@@ -1,0 +1,175 @@
+import type {
+  HintPayload,
+  HintStatusValue,
+  ServerMessage,
+  SessionMode,
+  SessionPhase,
+  TurnState,
+} from '@engt/shared';
+
+export interface TranscriptEntry {
+  id: string;
+  speaker: 'user' | 'ai';
+  text: string;
+  turnIndex: number;
+}
+
+export interface TargetTally {
+  correct: number;
+  total: number;
+}
+
+export interface LiveState {
+  sessionId: string | null;
+  mode: SessionMode | null;
+  effectiveMaxL3: number;
+  l3ManualOnly: boolean;
+  turnState: TurnState;
+  phase: SessionPhase;
+  replyStreaming: boolean;
+  /** Finished turns, oldest first. */
+  entries: TranscriptEntry[];
+  /** In-progress user utterance: finalized segments + current interim text. */
+  pendingFinals: string[];
+  interim: string;
+  /** AI reply currently rendering. */
+  streamingReply: { id: string; text: string } | null;
+  hints: HintPayload[];
+  hintStatuses: Record<string, HintStatusValue>;
+  /** Session tallies per target id (live checklist). */
+  targets: Record<string, TargetTally>;
+  lastHit: { targetId: string; correct: boolean; excerpt: string } | null;
+  outline: { currentIndex: number; completed: number[]; overlay: string | null };
+  error: { code: string; message: string; fatal: boolean } | null;
+  ended: boolean;
+}
+
+export const initialLiveState: LiveState = {
+  sessionId: null,
+  mode: null,
+  effectiveMaxL3: 0,
+  l3ManualOnly: false,
+  turnState: 'idle',
+  phase: 'free',
+  replyStreaming: false,
+  entries: [],
+  pendingFinals: [],
+  interim: '',
+  streamingReply: null,
+  hints: [],
+  hintStatuses: {},
+  targets: {},
+  lastHit: null,
+  outline: { currentIndex: -1, completed: [], overlay: null },
+  error: null,
+  ended: false,
+};
+
+/** Pure reducer for server messages (T-21). */
+export function applyServerMessage(state: LiveState, message: ServerMessage): LiveState {
+  switch (message.type) {
+    case 'ready':
+      return {
+        ...state,
+        sessionId: message.sessionId,
+        mode: message.mode,
+        effectiveMaxL3: message.effectiveMaxL3,
+        l3ManualOnly: message.l3ManualOnly,
+        error: null,
+      };
+    case 'transcript_interim':
+      return { ...state, interim: message.text };
+    case 'transcript_final':
+      return { ...state, pendingFinals: [...state.pendingFinals, message.text], interim: '' };
+    case 'utterance_end':
+      return {
+        ...state,
+        pendingFinals: [],
+        interim: '',
+        entries: [
+          ...state.entries,
+          {
+            id: message.utteranceId,
+            speaker: 'user',
+            text: message.text,
+            turnIndex: message.turnIndex,
+          },
+        ],
+      };
+    case 'turn_state':
+      return {
+        ...state,
+        turnState: message.state,
+        phase: message.phase,
+        replyStreaming: message.replyStreaming,
+      };
+    case 'ai_reply_delta': {
+      const current = state.streamingReply?.id === message.replyId ? state.streamingReply.text : '';
+      return { ...state, streamingReply: { id: message.replyId, text: current + message.text } };
+    }
+    case 'ai_reply_done':
+      return {
+        ...state,
+        streamingReply: state.streamingReply?.id === message.replyId ? null : state.streamingReply,
+        entries: [
+          ...state.entries,
+          {
+            id: message.utteranceId,
+            speaker: 'ai',
+            text: message.text,
+            turnIndex: message.turnIndex,
+          },
+        ],
+      };
+    case 'hint':
+      return {
+        ...state,
+        hints: [...state.hints, message.hint],
+        hintStatuses: { ...state.hintStatuses, [message.hint.id]: 'active' },
+      };
+    case 'hint_status':
+      return {
+        ...state,
+        hintStatuses: { ...state.hintStatuses, [message.hintId]: message.status },
+      };
+    case 'target_hit':
+      return {
+        ...state,
+        targets: {
+          ...state.targets,
+          [message.targetId]: { correct: message.sessionCorrect, total: message.sessionTotal },
+        },
+        lastHit: { targetId: message.targetId, correct: message.correct, excerpt: message.excerpt },
+      };
+    case 'outline_progress':
+      return {
+        ...state,
+        outline: {
+          currentIndex: message.currentIndex,
+          completed: message.completed,
+          overlay: message.overlay ?? state.outline.overlay,
+        },
+      };
+    case 'error':
+      return {
+        ...state,
+        error: { code: message.code, message: message.message, fatal: message.fatal },
+      };
+    case 'session_ended':
+      return { ...state, ended: true, turnState: 'ended' };
+  }
+}
+
+/** The hint currently shown: the newest hint that is still active. */
+export function activeHint(state: LiveState): HintPayload | null {
+  for (let i = state.hints.length - 1; i >= 0; i--) {
+    const hint = state.hints[i];
+    if (hint && state.hintStatuses[hint.id] === 'active') return hint;
+  }
+  return null;
+}
+
+/** Text of the user's utterance in progress. */
+export function pendingUserText(state: LiveState): string {
+  return [...state.pendingFinals, state.interim].filter(Boolean).join(' ');
+}
