@@ -32,4 +32,6 @@ export interface SttStream {
 
 export interface SttProvider {
   open(options: SttStreamOptions, events: SttEvents): Promise<SttStream>;
+  /** Transcribes a short prerecorded clip (review answers). */
+  transcribe(audio: Buffer, mimeType: string): Promise<string>;
 }

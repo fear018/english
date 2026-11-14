@@ -13,6 +13,8 @@ export type MockSttEvent =
   | { at: number; type: 'error'; message: string };
 
 export interface MockSttOptions {
+  /** Text returned by transcribe() (review answers). */
+  transcription?: string;
   /**
    * `timed`: replay `events` at fixed times after open (tests).
    * `audio`: every new burst of audio consumes the next utterance from `utterances` (dev mode).
@@ -132,6 +134,10 @@ export class MockSttProvider implements SttProvider {
   readonly streams: MockSttStream[] = [];
 
   constructor(private readonly options: MockSttOptions = { mode: 'audio' }) {}
+
+  transcribe(): Promise<string> {
+    return Promise.resolve(this.options.transcription ?? DEFAULT_MOCK_UTTERANCES[0] ?? '');
+  }
 
   open(options: SttStreamOptions, events: SttEvents): Promise<SttStream> {
     const stream = new MockSttStream(this.options, options, events);

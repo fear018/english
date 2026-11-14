@@ -1,0 +1,53 @@
+import { lemmas, tokenize } from '../../lib/text.js';
+
+export interface MetricsInput {
+  userUtterances: {
+    text: string;
+    startMs: number | null;
+    endMs: number | null;
+    words: { start: number; end: number }[] | null;
+  }[];
+  errorCount: number;
+  hintLevels: number[];
+  grammarUsages: { correct: boolean }[];
+}
+
+export interface SessionMetricsValues {
+  speakingMs: number;
+  words: number;
+  wpm: number;
+  uniqueLemmas: number;
+  errorsPer100: number;
+  l3Share: number;
+  targetAccuracy: number | null;
+}
+
+/** Speaking time of one utterance: STT segment span, else word span, else 0. */
+function utteranceMs(u: MetricsInput['userUtterances'][number]): number {
+  if (u.startMs !== null && u.endMs !== null && u.endMs > u.startMs) return u.endMs - u.startMs;
+  const first = u.words?.[0];
+  const last = u.words?.at(-1);
+  if (first && last && last.end > first.start) return last.end - first.start;
+  return 0;
+}
+
+const round = (value: number, digits = 1) => {
+  const factor = 10 ** digits;
+  return Math.round(value * factor) / factor;
+};
+
+/** Session metrics (T-37). Pure. */
+export function computeSessionMetrics(input: MetricsInput): SessionMetricsValues {
+  const speakingMs = input.userUtterances.reduce((sum, u) => sum + utteranceMs(u), 0);
+  const allText = input.userUtterances.map((u) => u.text).join(' ');
+  const words = tokenize(allText).length;
+  const uniqueLemmas = new Set(lemmas(allText)).size;
+  const wpm = speakingMs > 0 ? round(words / (speakingMs / 60000)) : 0;
+  const errorsPer100 = words > 0 ? round((input.errorCount / words) * 100) : 0;
+  const l3 = input.hintLevels.filter((level) => level === 3).length;
+  const l3Share = input.hintLevels.length > 0 ? round(l3 / input.hintLevels.length, 3) : 0;
+  const correct = input.grammarUsages.filter((u) => u.correct).length;
+  const targetAccuracy =
+    input.grammarUsages.length > 0 ? round(correct / input.grammarUsages.length, 3) : null;
+  return { speakingMs, words, wpm, uniqueLemmas, errorsPer100, l3Share, targetAccuracy };
+}

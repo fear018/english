@@ -8,7 +8,10 @@ import {
 import type { AppConfig } from './config/index.js';
 import type { Db } from './db/client.js';
 import { registerErrorHandling } from './http/error-handler.js';
+import { createPostSessionPipeline } from './modules/analysis/pipeline.js';
 import { healthRoutes } from './modules/health/routes.js';
+import { addCorrectionCards } from './modules/review/service.js';
+import { reviewRoutes } from './modules/review/routes.js';
 import { createSessionForUnit } from './modules/sessions/create.js';
 import { createModeController } from './modules/sessions/controllers/index.js';
 import { sessionRoutes, type ControllerFactory } from './modules/sessions/routes.js';
@@ -48,6 +51,17 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
 
   const sessionService = new SessionService(deps.db, app.log);
   app.decorate('sessionService', sessionService);
+  sessionService.onSessionEnded(
+    createPostSessionPipeline({
+      db: deps.db,
+      llm: deps.llm,
+      config,
+      log: app.log,
+      afterAnalysis: async (session, analysis) => {
+        await addCorrectionCards(deps.db, session.id, analysis);
+      },
+    }),
+  );
   app.addHook('onClose', async () => {
     await sessionService.closeAll();
   });
@@ -59,6 +73,7 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
   await app.register(healthRoutes, { checkDb: deps.checkDb });
   await app.register(settingsRoutes, { db: deps.db, config });
   await app.register(unitsRoutes, { db: deps.db, config });
+  await app.register(reviewRoutes, { db: deps.db, stt: deps.stt });
   await app.register(sessionRoutes, {
     db: deps.db,
     config,

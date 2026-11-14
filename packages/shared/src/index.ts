@@ -4,3 +4,5 @@ export * from './http.js';
 export * from './settings.js';
 export * from './curriculum.js';
 export * from './ws.js';
+export * from './review.js';
+export * from './report.js';

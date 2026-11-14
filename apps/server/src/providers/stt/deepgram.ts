@@ -217,8 +217,31 @@ class DeepgramStream implements SttStream {
   }
 }
 
+const prerecordedSchema = z.object({
+  results: z.object({
+    channels: z.array(z.object({ alternatives: z.array(z.object({ transcript: z.string() })) })),
+  }),
+});
+
 export class DeepgramSttProvider implements SttProvider {
   constructor(private readonly options: DeepgramOptions) {}
+
+  async transcribe(audio: Buffer, mimeType: string): Promise<string> {
+    const params = new URLSearchParams({
+      model: this.options.model,
+      language: this.options.language ?? 'en',
+      punctuate: 'true',
+    });
+    const response = await fetch(`https://api.deepgram.com/v1/listen?${params.toString()}`, {
+      method: 'POST',
+      headers: { Authorization: `Token ${this.options.apiKey}`, 'Content-Type': mimeType },
+      body: new Uint8Array(audio),
+      signal: AbortSignal.timeout(20_000),
+    });
+    if (!response.ok) throw new Error(`Deepgram transcription failed (${response.status})`);
+    const parsed = prerecordedSchema.parse(await response.json());
+    return parsed.results.channels[0]?.alternatives[0]?.transcript.trim() ?? '';
+  }
 
   async open(options: SttStreamOptions, events: SttEvents): Promise<SttStream> {
     const stream = new DeepgramStream(this.options, options, events);

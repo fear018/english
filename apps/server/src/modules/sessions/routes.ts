@@ -3,6 +3,7 @@ import {
   clientMessageSchema,
   createSessionBodySchema,
   sessionDetailSchema,
+  sessionReportSchema,
   sessionSchema,
   type ServerMessage,
 } from '@engt/shared';
@@ -12,6 +13,8 @@ import type { AppConfig } from '../../config/index.js';
 import type { Db } from '../../db/client.js';
 import { AppError } from '../../lib/errors.js';
 import type { SttProvider } from '../../providers/stt/index.js';
+import { buildSessionReport } from '../report/service.js';
+import { completionRules } from '../units/routes.js';
 import { LiveSession, type ModeController } from './live-session.js';
 import { getSession, getSessionDetail, toSession, type SessionRow } from './repository.js';
 import type { SessionService } from './service.js';
@@ -49,6 +52,16 @@ export const sessionRoutes: FastifyPluginAsyncZod<SessionRoutesOptions> = (app, 
       const detail = await getSessionDetail(db, request.params.id);
       if (!detail) throw AppError.notFound('Session not found');
       return detail;
+    },
+  );
+
+  app.get(
+    '/api/sessions/:id/report',
+    { schema: { params: idParams, response: { 200: sessionReportSchema } } },
+    async (request) => {
+      const report = await buildSessionReport(db, completionRules(config), request.params.id);
+      if (!report) throw AppError.notFound('Session not found');
+      return report;
     },
   );
 
