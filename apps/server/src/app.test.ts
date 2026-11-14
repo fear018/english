@@ -1,14 +1,14 @@
 import { errorResponseSchema, healthResponseSchema } from '@engt/shared';
 import { afterEach, describe, expect, it } from 'vitest';
 import { z } from 'zod';
-import { buildApp, type App } from './app.js';
+import type { App } from './app.js';
 import { AppError } from './lib/errors.js';
-import { testConfig } from './test/config.js';
+import { buildTestApp } from './test/app.js';
 
 let app: App | undefined;
 
 async function makeApp(checkDb: () => Promise<boolean> = () => Promise.resolve(true)) {
-  app = await buildApp(testConfig(), { checkDb });
+  app = await buildTestApp({ checkDb });
   return app;
 }
 

@@ -1,11 +1,11 @@
 import { createBrowserRouter } from 'react-router';
 import { Layout } from './components/Layout';
+import { SettingsPage } from './features/settings/SettingsPage';
 import {
   NotFoundPage,
   PracticePage,
   ProgressPage,
   ReviewPage,
-  SettingsPage,
   TodayPage,
   VlogPage,
 } from './pages/placeholders';

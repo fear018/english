@@ -29,10 +29,6 @@ export function ProgressPage() {
   return <Placeholder title="Progress" subtitle="Your improvement over time" />;
 }
 
-export function SettingsPage() {
-  return <Placeholder title="Settings" subtitle="Level, co-host style and timings" />;
-}
-
 export function NotFoundPage() {
   return <Placeholder title="Not found" subtitle="This page does not exist" />;
 }

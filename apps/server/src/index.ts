@@ -2,6 +2,7 @@ import { fileURLToPath } from 'node:url';
 import { buildApp } from './app.js';
 import { ConfigError, loadConfig, loadEnvFile } from './config/index.js';
 import { createDbClient, pingDb } from './db/client.js';
+import { createLlmClient, DbLlmCallLogger } from './providers/llm/index.js';
 
 const repoRootEnv = fileURLToPath(new URL('../../../.env', import.meta.url));
 loadEnvFile([repoRootEnv]);
@@ -19,7 +20,15 @@ async function main(): Promise<void> {
   }
 
   const dbClient = createDbClient(config.databaseUrl);
-  const app = await buildApp(config, { checkDb: () => pingDb(dbClient.sql) });
+  const llm = createLlmClient(config, {
+    logger: new DbLlmCallLogger(dbClient.db),
+    onLogError: (error) => console.error('[llm] failed to log call', error),
+  });
+  const app = await buildApp(config, {
+    db: dbClient.db,
+    checkDb: () => pingDb(dbClient.sql),
+    llm,
+  });
 
   let shuttingDown = false;
   const shutdown = async (signal: string) => {
