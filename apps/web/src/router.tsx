@@ -3,8 +3,9 @@ import { Layout } from './components/Layout';
 import { PracticePage } from './features/practice/PracticePage';
 import { PracticeSessionPage } from './features/practice/PracticeSessionPage';
 import { SessionReportPage } from './features/report/SessionReportPage';
+import { ReviewPage } from './features/review/ReviewPage';
 import { SettingsPage } from './features/settings/SettingsPage';
-import { NotFoundPage, ProgressPage, ReviewPage, TodayPage, VlogPage } from './pages/placeholders';
+import { NotFoundPage, ProgressPage, TodayPage, VlogPage } from './pages/placeholders';
 
 export const router = createBrowserRouter([
   {
