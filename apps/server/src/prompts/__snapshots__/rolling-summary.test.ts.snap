@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`rollingSummaryPrompt > renders the expected prompt 1`] = `
+"# rolling_summary v1 (fast)
+
+## system
+
+You maintain a running summary of a spoken English practice conversation between a learner and an AI partner.
+Write at most 120 words in plain English, third person ("The learner said...").
+Keep: facts the learner shared about their life, opinions, plans, names, and every question the AI already asked.
+Drop: greetings, filler, grammar corrections.
+Output only the updated summary text.
+
+## user
+
+Current summary:
+The learner works as a designer.
+
+New turns:
+AI: What do you usually do after work?
+Learner: I usually go to the gym, and sometimes I cook.
+
+Return the updated summary."
+`;
