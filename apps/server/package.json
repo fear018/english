@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx --conditions=source src/db/migrate-cli.ts",
-    "curriculum:sync": "tsx --conditions=source src/modules/curriculum/sync-cli.ts"
+    "curriculum:sync": "tsx --conditions=source src/modules/curriculum/sync-cli.ts",
+    "wordlist:import": "tsx --conditions=source src/modules/wordlist/import-cli.ts"
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^12.2.1",

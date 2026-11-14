@@ -18,7 +18,8 @@
     "test:int": "vitest run --project server-int",
     "db:generate": "pnpm --filter @engt/server db:generate",
     "db:migrate": "pnpm --filter @engt/server db:migrate",
-    "curriculum:sync": "pnpm --filter @engt/server curriculum:sync"
+    "curriculum:sync": "pnpm --filter @engt/server curriculum:sync",
+    "wordlist:import": "pnpm --filter @engt/server wordlist:import"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
