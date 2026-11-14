@@ -1,7 +1,11 @@
 import { afterAll, beforeAll, beforeEach, inject } from 'vitest';
 import { createDbClient, type DbClient } from '../db/client.js';
 
-/** Truncates every table in the public schema. Migration bookkeeping lives in the `drizzle` schema. */
+/**
+ * Truncates every table in the public schema, then restores the singleton rows that the seed
+ * migration creates, so each test starts from a freshly migrated state.
+ * Migration bookkeeping lives in the `drizzle` schema and is not touched.
+ */
 export async function truncateAll(sql: DbClient['sql']): Promise<void> {
   const rows = await sql<{ tablename: string }[]>`
     select tablename from pg_tables where schemaname = 'public'
@@ -9,6 +13,8 @@ export async function truncateAll(sql: DbClient['sql']): Promise<void> {
   if (rows.length === 0) return;
   const tables = rows.map((row) => `"public"."${row.tablename}"`).join(', ');
   await sql.unsafe(`truncate table ${tables} restart identity cascade`);
+  await sql`insert into settings (id) values (1) on conflict (id) do nothing`;
+  await sql`insert into learner_profile (id) values (1) on conflict (id) do nothing`;
 }
 
 /**

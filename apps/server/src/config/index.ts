@@ -52,7 +52,12 @@ function formatIssues(error: z.ZodError): string[] {
 
 /** Validates raw environment variables and maps them to a typed config. Throws ConfigError. */
 export function loadConfig(source: Record<string, string | undefined> = process.env): AppConfig {
-  const parsed = envSchema.safeParse(source);
+  // CLAUDE_API_KEY is accepted as an alias for ANTHROPIC_API_KEY.
+  const withAliases = {
+    ...source,
+    ANTHROPIC_API_KEY: source.ANTHROPIC_API_KEY?.trim() || source.CLAUDE_API_KEY,
+  };
+  const parsed = envSchema.safeParse(withAliases);
   if (!parsed.success) {
     throw new ConfigError(formatIssues(parsed.error));
   }

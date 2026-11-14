@@ -8,6 +8,20 @@
       "when": 1794694605255,
       "tag": "0000_milky_ego",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794695131579,
+      "tag": "0001_schema_v1",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794695131958,
+      "tag": "0002_seed_singletons",
+      "breakpoints": true
     }
   ]
 }

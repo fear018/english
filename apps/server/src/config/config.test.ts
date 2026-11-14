@@ -63,6 +63,11 @@ describe('loadConfig', () => {
     expect(config.providers.deepgramApiKey).toBeUndefined();
   });
 
+  it('accepts CLAUDE_API_KEY as an alias for ANTHROPIC_API_KEY', () => {
+    const config = loadConfig({ ...base, ANTHROPIC_API_KEY: '', CLAUDE_API_KEY: 'sk-alias' });
+    expect(config.providers.anthropicApiKey).toBe('sk-alias');
+  });
+
   it('rejects VAD tail not greater than turn end silence (R-07)', () => {
     expectConfigError({ ...base, VAD_TAIL_MS: '1200' }, 'VAD_TAIL_MS');
   });
