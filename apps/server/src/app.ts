@@ -9,6 +9,7 @@ import type { Db } from './db/client.js';
 import { registerErrorHandling } from './http/error-handler.js';
 import { healthRoutes } from './modules/health/routes.js';
 import { settingsRoutes } from './modules/settings/routes.js';
+import { unitsRoutes } from './modules/units/routes.js';
 import type { LlmClient } from './providers/llm/index.js';
 
 export interface AppDeps {
@@ -31,6 +32,7 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
 
   await app.register(healthRoutes, { checkDb: deps.checkDb });
   await app.register(settingsRoutes, { db: deps.db, config });
+  await app.register(unitsRoutes, { db: deps.db, config });
 
   return app;
 }
