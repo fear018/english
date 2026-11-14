@@ -13,10 +13,6 @@ export function TodayPage() {
   return <Placeholder title="Today" subtitle="Your plan for today" />;
 }
 
-export function VlogPage() {
-  return <Placeholder title="Vlog" subtitle="Record a vlog with a live co-host" />;
-}
-
 export function ProgressPage() {
   return <Placeholder title="Progress" subtitle="Your improvement over time" />;
 }

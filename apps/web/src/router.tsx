@@ -5,7 +5,12 @@ import { PracticeSessionPage } from './features/practice/PracticeSessionPage';
 import { SessionReportPage } from './features/report/SessionReportPage';
 import { ReviewPage } from './features/review/ReviewPage';
 import { SettingsPage } from './features/settings/SettingsPage';
-import { NotFoundPage, ProgressPage, TodayPage, VlogPage } from './pages/placeholders';
+import { VlogDetailPage } from './features/vlog/VlogDetailPage';
+import { VlogOutlinePage } from './features/vlog/VlogOutlinePage';
+import { VlogPage } from './features/vlog/VlogPage';
+import { VlogPrepPage } from './features/vlog/VlogPrepPage';
+import { VlogRecordPage } from './features/vlog/VlogRecordPage';
+import { NotFoundPage, ProgressPage, TodayPage } from './pages/placeholders';
 
 export const router = createBrowserRouter([
   {
@@ -17,6 +22,10 @@ export const router = createBrowserRouter([
       { path: 'practice/:sessionId', element: <PracticeSessionPage /> },
       { path: 'sessions/:sessionId', element: <SessionReportPage /> },
       { path: 'vlog', element: <VlogPage /> },
+      { path: 'vlog/prep/:sessionId', element: <VlogPrepPage /> },
+      { path: 'vlog/outline/:prepSessionId', element: <VlogOutlinePage /> },
+      { path: 'vlog/record/:sessionId', element: <VlogRecordPage /> },
+      { path: 'vlog/:sessionId', element: <VlogDetailPage /> },
       { path: 'review', element: <ReviewPage /> },
       { path: 'progress', element: <ProgressPage /> },
       { path: 'settings', element: <SettingsPage /> },

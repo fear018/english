@@ -65,3 +65,31 @@ export const vlogDetailSchema = vlogSummarySchema.extend({
   outline: vlogOutlineSchema.nullable(),
 });
 export type VlogDetail = z.infer<typeof vlogDetailSchema>;
+
+/** R-40: overlay lines are one line of at most `maxWords` words. */
+export function toCue(text: string, maxWords = 8): string {
+  const words = text.trim().replace(/\s+/g, ' ').split(' ').filter(Boolean);
+  if (words.length <= maxWords) return words.join(' ');
+  return `${words
+    .slice(0, maxWords)
+    .join(' ')
+    .replace(/[,;:.]$/, '')}…`;
+}
+
+/** R-42 story arc: opening → outline points → personal reaction or twist → closing. */
+export function buildArc(outline: VlogOutline, maxWords = 8): ArcItem[] {
+  return [
+    { kind: 'opening', text: outline.opening, cue: toCue(`Start: ${outline.opening}`, maxWords) },
+    ...outline.points.map((p) => ({
+      kind: 'point' as const,
+      text: [p.text, ...p.phrases].join(' '),
+      cue: toCue(p.text, maxWords),
+    })),
+    {
+      kind: 'reaction' as const,
+      text: 'How did you feel about it? What surprised you? A personal reaction or a twist.',
+      cue: toCue('Your reaction: how did it feel?', maxWords),
+    },
+    { kind: 'closing', text: outline.closing, cue: toCue(`Finish: ${outline.closing}`, maxWords) },
+  ];
+}

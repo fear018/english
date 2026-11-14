@@ -16,6 +16,11 @@ export interface MicOptions {
   tailMs: number;
   /** Use an existing stream (vlog recording shares the camera stream's audio track). */
   stream?: MediaStream;
+  /**
+   * VAD gating (R-05..R-07). Disabled for vlog recording, so the STT timeline matches the video
+   * for subtitles; VAD events are still emitted for pause detection (R-41).
+   */
+  gate?: boolean;
 }
 
 /**
@@ -69,6 +74,10 @@ export class MicPipeline {
       event: MessageEvent<{ type: string; pcm?: ArrayBuffer; value?: number }>,
     ) => {
       if (event.data.type === 'chunk' && event.data.pcm) {
+        if (this.options.gate === false) {
+          this.callbacks.onAudio(event.data.pcm);
+          return;
+        }
         for (const chunk of this.gate.push(event.data.pcm)) this.callbacks.onAudio(chunk);
       } else if (event.data.type === 'level' && event.data.value !== undefined) {
         this.callbacks.onLevel(Math.min(1, event.data.value * 4));
@@ -92,7 +101,8 @@ export class MicPipeline {
       minSpeechMs: 250,
       startOnLoad: true,
       onSpeechStart: () => {
-        for (const chunk of this.gate.speechStart()) this.callbacks.onAudio(chunk);
+        const preroll = this.gate.speechStart();
+        if (this.options.gate !== false) for (const chunk of preroll) this.callbacks.onAudio(chunk);
         this.callbacks.onSpeechStart();
       },
       onSpeechEnd: () => {
