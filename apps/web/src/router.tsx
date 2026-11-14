@@ -10,7 +10,9 @@ import { VlogOutlinePage } from './features/vlog/VlogOutlinePage';
 import { VlogPage } from './features/vlog/VlogPage';
 import { VlogPrepPage } from './features/vlog/VlogPrepPage';
 import { VlogRecordPage } from './features/vlog/VlogRecordPage';
-import { NotFoundPage, ProgressPage, TodayPage } from './pages/placeholders';
+import { ProgressPage } from './features/progress/ProgressPage';
+import { TodayPage } from './features/today/TodayPage';
+import { NotFoundPage } from './pages/placeholders';
 
 export const router = createBrowserRouter([
   {

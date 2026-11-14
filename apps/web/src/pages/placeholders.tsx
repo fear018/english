@@ -1,22 +1,10 @@
 import { EmptyState, PageHeader } from '../components/ui';
 
-function Placeholder({ title, subtitle }: { title: string; subtitle: string }) {
+export function NotFoundPage() {
   return (
     <>
-      <PageHeader title={title} subtitle={subtitle} />
-      <EmptyState title="Coming soon" />
+      <PageHeader title="Not found" subtitle="This page does not exist" />
+      <EmptyState title="Nothing here" />
     </>
   );
-}
-
-export function TodayPage() {
-  return <Placeholder title="Today" subtitle="Your plan for today" />;
-}
-
-export function ProgressPage() {
-  return <Placeholder title="Progress" subtitle="Your improvement over time" />;
-}
-
-export function NotFoundPage() {
-  return <Placeholder title="Not found" subtitle="This page does not exist" />;
 }
