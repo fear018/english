@@ -21,7 +21,7 @@ export default tseslint.config(
     languageOptions: {
       parserOptions: {
         projectService: {
-          allowDefaultProject: ['*.js', '*.ts', 'apps/web/scripts/*.mjs'],
+          allowDefaultProject: ['*.js', '*.ts', 'apps/web/scripts/*.mjs', 'scripts/*.mjs'],
         },
         tsconfigRootDir: import.meta.dirname,
       },
@@ -39,6 +39,7 @@ export default tseslint.config(
       'packages/shared/**/*.ts',
       'scripts/**/*.ts',
       'apps/web/scripts/**/*.mjs',
+      'scripts/**/*.mjs',
       '*.js',
       '*.ts',
     ],
