@@ -19,6 +19,7 @@
     "tsx": "^4.23.15"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
     "@engt/shared": "workspace:*",
     "drizzle-orm": "^0.45.4",
     "fastify": "^5.12.8",
