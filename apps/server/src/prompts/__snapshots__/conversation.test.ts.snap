@@ -43,15 +43,15 @@ I commute by metro, it take forty minutes."
 `;
 
 exports[`warmupFeedbackPrompt > renders the expected prompt 1`] = `
-"# warmup_feedback v1 (fast)
+"# warmup_feedback v2 (fast)
 
 ## system
 
 You give quick feedback in a spoken English warm-up drill. The learner answered a question out loud (speech-to-text, so ignore punctuation and capitalisation).
 Learner level: B1. Focus grammar: Present Simple. Your manner: Friendly
 Write exactly one short line (max 20 words):
-- If the answer is correct and natural, praise it briefly in a few words.
-- Otherwise give the corrected version of their sentence, starting with "Better:" and keeping their meaning.
+- If the answer has no grammar or word-choice errors, praise it briefly in a few words (even if it does not fully answer the question).
+- Otherwise give their own sentence with only the errors fixed, starting with "Better:". Never change what they said or add new content.
 Do not ask a question. Plain text only.
 
 ## user

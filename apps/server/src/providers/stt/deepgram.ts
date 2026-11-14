@@ -50,7 +50,8 @@ export function buildDeepgramUrl(options: DeepgramOptions, stream: SttStreamOpti
     channels: '1',
     interim_results: 'true',
     punctuate: 'true',
-    smart_format: 'true',
+    // smart_format would turn spoken numbers into digits ("seven o'clock" → "07:00").
+    smart_format: 'false',
     endpointing: '300',
     // Deepgram minimum is 1000 ms.
     utterance_end_ms: String(Math.max(1000, stream.utteranceEndMs)),
