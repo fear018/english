@@ -12,6 +12,68 @@ import { getSettings } from '../settings/repository.js';
 import { completionRules } from '../units/routes.js';
 import { getUnitDetail } from '../units/repository.js';
 
+const NAMES = [
+  'Jake',
+  'Emily',
+  'Carlos',
+  'Priya',
+  'Mike',
+  'Sarah',
+  'Jordan',
+  'Aisha',
+  'Tyler',
+  'Megan',
+  'Kevin',
+  'Lauren',
+  'Marcus',
+  'Olivia',
+  'Danny',
+  'Rachel',
+];
+const JOBS = [
+  'nurse',
+  'high school teacher',
+  'barista',
+  'college student',
+  'sales manager',
+  'car mechanic',
+  'stay-at-home dad',
+  'software engineer',
+  'real estate agent',
+  'chef',
+  'personal trainer',
+  'graphic designer',
+  'firefighter',
+  'bank teller',
+  'dental hygienist',
+  'small business owner',
+];
+const CITIES = [
+  'Austin, Texas',
+  'Denver, Colorado',
+  'Chicago',
+  'Seattle',
+  'Atlanta',
+  'San Diego',
+  'Portland, Oregon',
+  'Nashville',
+  'Boston',
+  'Phoenix',
+  'Minneapolis',
+  'Raleigh, North Carolina',
+  'Miami',
+  'Salt Lake City',
+];
+
+/** A varied, deterministic storyteller per session (name, age, job, city). */
+export function pickSpeaker(seed: string): string {
+  let hash = 0;
+  for (const char of seed) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  const pick = <T>(list: T[], salt: number): T => list[(hash >>> salt) % list.length] as T;
+  const age = 22 + (hash % 25);
+  return `${pick(NAMES, 0)}, ${age}, ${pick(JOBS, 4)} in ${pick(CITIES, 9)}`;
+}
+
 /** Generates and stores the model story of a practice session (one retry). */
 export class MaterialsService {
   private readonly inFlight = new Map<string, Promise<void>>();
@@ -73,6 +135,7 @@ export class MaterialsService {
       topic: session.topic ?? unit?.conversationTopics[0] ?? 'everyday life',
       grammar: (unit?.grammar ?? []).map((g) => ({ name: g.name, description: g.description })),
       vocab: (unit?.vocab ?? []).map((v) => v.lemma),
+      speaker: pickSpeaker(session.id),
     };
     let lastError = 'unknown error';
     for (let attempt = 1; attempt <= 2; attempt++) {

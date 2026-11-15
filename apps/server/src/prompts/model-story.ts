@@ -2,7 +2,7 @@ import { modelStoryLlmSchema, type Level, type ModelStory } from '@engt/shared';
 import { styleBlock } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const MODEL_STORY_VERSION = 1;
+export const MODEL_STORY_VERSION = 3;
 
 export interface ModelStoryInput {
   level: Level;
@@ -10,6 +10,8 @@ export interface ModelStoryInput {
   topic: string;
   grammar: { name: string; description: string }[];
   vocab: string[];
+  /** Who tells the story (picked by the app for variety). */
+  speaker: string;
 }
 
 /**
@@ -30,7 +32,7 @@ export const modelStoryPrompt: PromptDefinition<ModelStoryInput, ModelStory> = {
       'Return JSON with:',
       '- title: a short catchy title.',
       '- question: the topic as one casual question a friend would ask.',
-      '- speaker: a relatable person telling the story (first name, age, job, city in the US).',
+      `- speaker: exactly "${input.speaker}". Tell the story from this person's everyday life.`,
       '- monologue: their spoken answer, 10 to 14 sentences (about 150 to 220 words, 1.5 to 2 minutes of speech), split into sentences. Label each sentence with its role: opening (answers the question directly), detail (what, when, where, who), reason (why), example (a small concrete moment or story), feeling (how it felt, opinion), wrap_up (a short ending). Use every role at least once, roughly in that order, and come back to details and examples more than once. Keep sentences short and spoken (contractions, chunks, a few natural fillers).',
       '- dialogue: 8 to 10 lines of two friends (A asks, B answers and A follows up) on the same topic. Show short reactions, follow-up questions and how B builds longer answers with details and reasons.',
       '- tips: 3 or 4 short tips on how the answer is built that the learner can copy (e.g. "Answer first, then add when and with who.").',

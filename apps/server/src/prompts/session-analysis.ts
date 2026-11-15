@@ -1,9 +1,9 @@
 import type { Level } from '@engt/shared';
 import { z } from 'zod';
-import { SPOKEN_STYLE } from './style.js';
+import { AMERICAN_USAGE_OK, SPOKEN_STYLE } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const SESSION_ANALYSIS_VERSION = 2;
+export const SESSION_ANALYSIS_VERSION = 3;
 
 export const ERROR_CATEGORIES = [
   'verb tense',
@@ -67,6 +67,7 @@ export const sessionAnalysisPrompt: PromptDefinition<SessionAnalysisInput, Sessi
         "The learner's speech was transcribed by speech-to-text: ignore punctuation, capitalisation, filler words (um, uh) and false starts. Never report transcription artefacts as errors.",
         'The goal is natural spoken English, not textbook English. Style reference for corrections and rewrites:',
         SPOKEN_STYLE,
+        AMERICAN_USAGE_OK,
         '',
         'Return:',
         "- errors: real grammar and word-choice errors in the LEARNER lines only. original = the learner's words (short excerpt), corrected = the same excerpt fixed, explanation = one short sentence in simple English, category = one of: " +

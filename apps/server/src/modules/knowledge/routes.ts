@@ -218,6 +218,8 @@ export const knowledgeRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig 
           category: item.category,
           level: item.level,
           levelSource: item.levelSource,
+          register: item.register === 'formal' ? ('formal' as const) : ('spoken' as const),
+          spokenAlternative: item.spokenAlternative,
           correct,
           total: uses.length,
           status: grammarStatus(correct, uses.length, PROFILE_MASTERED_AT),

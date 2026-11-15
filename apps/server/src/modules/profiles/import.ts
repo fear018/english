@@ -80,6 +80,8 @@ export async function importProfiles(
           category: sql`excluded.category`,
           level: sql`excluded.level`,
           levelSource: sql`excluded.level_source`,
+          register: sql`excluded.register`,
+          spokenAlternative: sql`excluded.spoken_alternative`,
           sort: sql`excluded.sort`,
         },
       });

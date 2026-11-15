@@ -1,5 +1,5 @@
 import type { Level } from '@engt/shared';
-import { asc, eq, inArray } from 'drizzle-orm';
+import { and, asc, eq, inArray } from 'drizzle-orm';
 import type { Db } from '../../db/client.js';
 import { grammarItemUsages, grammarProfileItems } from '../../db/schema/index.js';
 import { grammarProfilePrompt } from '../../prompts/grammar-profile.js';
@@ -31,7 +31,12 @@ export async function detectGrammarProfile(
       level: grammarProfileItems.level,
     })
     .from(grammarProfileItems)
-    .where(inArray(grammarProfileItems.level, DETECTION_LEVELS[level]))
+    .where(
+      and(
+        inArray(grammarProfileItems.level, DETECTION_LEVELS[level]),
+        eq(grammarProfileItems.register, 'spoken'),
+      ),
+    )
     .orderBy(asc(grammarProfileItems.sort));
   if (items.length === 0) return 0;
   const learnerLines = (await listUtterances(db, sessionId))

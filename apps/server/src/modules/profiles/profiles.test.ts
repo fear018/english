@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { parseCsv, parseCsvObjects } from '../../lib/csv.js';
+import * as grammarModule from './grammar.js';
 import { firstLevel, parseGrammarProfile } from './grammar.js';
 import { DEFAULT_PROFILES_DIR, parseVocabularyProfiles, PROFILE_FILES } from './import.js';
 
@@ -56,6 +57,20 @@ describe('grammar profile (A1–C2)', () => {
     );
     expect(items.every((i) => i.category !== 'Other')).toBe(true);
     expect(new Set(items.map((i) => i.code)).size).toBe(items.length);
+  });
+
+  it('marks formal, written and British items with a spoken alternative', () => {
+    const formal = items.filter((i) => i.register === 'formal');
+    expect(formal.length).toBe(41);
+    const whom = items.find((i) => i.code === 'PRELO.whom');
+    expect(whom?.register).toBe('formal');
+    expect(whom?.spokenAlternative).toContain('who');
+    expect(items.find((i) => i.code === 'TA.PRPF.AFF')?.register).toBe('spoken');
+    expect(items.find((i) => i.code === 'MD.might_as_well.AFF')?.register).toBe('spoken');
+    // Every formal code exists in the profile.
+    const codes = new Set(items.map((i) => i.code));
+    const { FORMAL_ITEMS } = grammarModule;
+    expect(Object.keys(FORMAL_ITEMS).filter((c) => !codes.has(c))).toEqual([]);
   });
 
   it('prefers the Cambridge EGP level and marks editorial levels', () => {

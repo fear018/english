@@ -23,7 +23,7 @@
     {
       "id": "past-simple",
       "name": "Past Simple for finished actions",
-      "reference": "English Grammar in Use (Murphy), Units 5–6",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: simple past",
       "description": "Past Simple describes finished actions and events at a specific time in the past. Regular verbs add -ed; irregular verbs have their own forms; questions and negatives use did + base form.",
       "examples": [
         "I missed the bus this morning.",
@@ -36,7 +36,7 @@
     {
       "id": "past-continuous",
       "name": "Past Continuous for background actions",
-      "reference": "English Grammar in Use (Murphy), Units 6 and 14",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: past continuous",
       "description": "Past Continuous (was/were + -ing) describes an action in progress at a past moment, often interrupted by a shorter Past Simple action with when or while.",
       "examples": [
         "I was walking to the station when it started raining.",

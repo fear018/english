@@ -49,9 +49,10 @@ describe('CEFR profiles', () => {
     await syncCurriculum(db, [unitFixture()]);
     await importProfiles(db);
     const items = await db.select().from(grammarProfileItems);
-    const b1 = items.find((i) => i.level === 'B1');
+    const b1 = items.find((i) => i.level === 'B1' && i.register === 'spoken');
+    const formalB1 = items.find((i) => i.level === 'B1' && i.register === 'formal');
     const c2 = items.find((i) => i.level === 'C2');
-    if (!b1 || !c2) throw new Error('fixture items');
+    if (!b1 || !c2 || !formalB1) throw new Error('fixture items');
 
     const session = await endedSession(
       'I usually commute to work, but yesterday I was walking because the weather was beautiful.',
@@ -73,6 +74,8 @@ describe('CEFR profiles', () => {
     const sent = transport.calls[0]?.system ?? '';
     expect(sent).toContain(b1.code);
     expect(sent).not.toContain(`${c2.code} |`);
+    // Formal items are not checked.
+    expect(sent).not.toContain(`${formalB1.code} |`);
 
     app = await buildTestApp({ db });
     const body = knowledgeResponseSchema.parse(
@@ -80,6 +83,7 @@ describe('CEFR profiles', () => {
     );
     expect(body.profile.available).toBe(true);
     expect(body.profile.grammar).toHaveLength(262);
+    expect(body.profile.grammar.filter((g) => g.register === 'formal')).toHaveLength(41);
     expect(body.profile.grammar.find((g) => g.code === b1.code)).toMatchObject({
       correct: 1,
       status: 'practising',

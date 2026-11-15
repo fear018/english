@@ -60,11 +60,13 @@ function LevelBar({
 /** Grammar A1–C2: overview per level, then the items of the selected level by category. */
 export function GrammarProfile({ profile }: { profile: Profile }) {
   const [level, setLevel] = useState<CefrLevelValue>('B1');
+  const spoken = profile.grammar.filter((g) => g.register === 'spoken');
+  const formal = profile.grammar.filter((g) => g.register === 'formal');
   const byLevel = CEFR_LEVEL_LIST.map((l) => ({
     level: l,
-    ...counts(profile.grammar.filter((g) => g.level === l)),
+    ...counts(spoken.filter((g) => g.level === l)),
   }));
-  const items = profile.grammar.filter((g) => g.level === level);
+  const items = spoken.filter((g) => g.level === level);
   const categories = [...new Set(items.map((i) => i.category))];
 
   return (
@@ -151,6 +153,32 @@ export function GrammarProfile({ profile }: { profile: Profile }) {
           </ul>
         </div>
       ))}
+      {formal.length > 0 ? (
+        <details className="mt-6 rounded-lg border border-slate-200 px-4 py-3">
+          <summary className="cursor-pointer text-sm font-medium text-slate-600">
+            Formal or British grammar, not needed for speaking ({formal.length})
+          </summary>
+          <p className="mt-2 text-xs text-slate-500">
+            You may see these in books or formal writing. In everyday American speech people say
+            something simpler instead.
+          </p>
+          <ul className="mt-2 divide-y divide-slate-100 text-sm">
+            {formal.map((item) => (
+              <li key={item.code} className="flex items-start justify-between gap-4 py-2">
+                <span className="text-slate-500">
+                  {prettyItemName(item.name)} <span className="text-xs">({item.level})</span>
+                </span>
+                {item.spokenAlternative ? (
+                  <span className="text-right text-slate-800">
+                    <span className="text-xs text-slate-400">Say instead: </span>
+                    {item.spokenAlternative}
+                  </span>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : null}
     </Card>
   );
 }

@@ -6,6 +6,10 @@ export interface GrammarProfileItem {
   category: string;
   level: CefrLevel;
   levelSource: 'egp' | 'core_inventory' | 'cefrj' | 'editorial';
+  /** spoken = used in everyday speech; formal = written, formal or British, not needed to speak. */
+  register: 'spoken' | 'formal';
+  /** For formal items: what people say instead in everyday American speech. */
+  spokenAlternative: string | null;
   sort: number;
 }
 
@@ -93,6 +97,55 @@ export const EDITORIAL_LEVELS: Record<string, CefrLevel> = {
   'FUNCTIONAL QUESTION: Why not ...?': 'A2',
 };
 
+/**
+ * Items that are formal, written or British and not needed for natural spoken (American) English,
+ * with what people say instead. Editorial list.
+ */
+export const FORMAL_ITEMS: Record<string, string | null> = {
+  'PRELO.whom': 'who: "the guy who I talked to"',
+  'INT.whom': 'who: "Who did you talk to?"',
+  'INT.PREP_WH': 'preposition at the end: "Who did you go with?"',
+  'MD.shall.AFF': 'will / should',
+  'INTF.shall_I': '"Should I…?" or "Do you want me to…?"',
+  'INTF.shall_we': '"Should we…?" or "Let\'s…"',
+  'MD.ought_to.AFF': 'should',
+  'MD.dare.AFF': 'only in fixed phrases: "Don\'t you dare", "How dare you"',
+  'PREF.one_another': 'each other',
+  'RB.NEG.QU': '"hardly ever", "barely", "almost never"',
+  'TO.be_to_do': '"have to" or "be supposed to"',
+  'TO.in_order_not_to_do': '"so I don\'t…": "I left early so I wouldn\'t miss the bus"',
+  'TO.so_as_not_to_do': '"so I don\'t…"',
+  'TO.so_as_to_do': 'just "to": "I called to ask…"',
+  'TO.to_have_been_done': 'a simple clause: "It seems they fixed it"',
+  'VG.having_been_VN': 'a simple clause: "After they fixed it…"',
+  'VG.having_VN': '"After I…": "After I finished, I left"',
+  'VG.being_VN': 'a simple clause: "I don\'t like when people interrupt me"',
+  'PASS.FUTPF.AFF': '"will be done by…" or active voice',
+  'PASS.MDPRG.AFF': 'active voice',
+  'PASS.FUTPRG.AFF': 'active voice',
+  'TA.FUTPFPRG.AFF':
+    '"by then I\'ll have been…" is rare; use "I\'ll have worked here for five years"',
+  'VN.P.AFF': '"When / Because…" clause',
+  'VG.P.AFF': '"When / Because / While…" clause',
+  'PREL.as': '"like": "people like you"',
+  'INV.never.etc': 'normal order: "I\'ve never seen anything like it"',
+  'SUBJ.if_should': '"if": "If it rains tomorrow…"',
+  'SUBJ.INV.should': '"if": "If it rains tomorrow…"',
+  'SUBJ.INV.PAST': '"If I were you…"',
+  'SUBJ.INV.PASTPF': '"If I\'d known…"',
+  'SUBJ.were_it_not_for': '"If it wasn\'t for…"',
+  'SUBJ.had_it_not_been_for': '"If it hadn\'t been for…"',
+  'SUBJ.if_it_were_not_for': '"If it wasn\'t for…"',
+  'SUBJ.PRS.AFF': '"I think he should…": "I suggested he should call"',
+  'SUBJ.as_if.though_PASTPF': '"like": "She looked like she\'d seen a ghost"',
+  'MD.may_well.AFF': 'probably',
+  'MD.might_well.AFF': 'probably',
+  'MD.may_as_well.AFF': 'might as well',
+  'PP.V_it_that': 'a simple clause: "It\'s weird that…"',
+  'EMP.PP.RB.AFF': 'a simple sentence: "I met her in 2019"',
+  'INTF.may_I': '"Can I…?"',
+};
+
 /** Main items (sentence-type variants like 37-1 are folded into item 37). */
 export function parseGrammarProfile(rows: Record<string, string>[]): GrammarProfileItem[] {
   const items: GrammarProfileItem[] = [];
@@ -116,12 +169,15 @@ export function parseGrammarProfile(rows: Record<string, string>[]): GrammarProf
       levelSource = 'editorial';
     }
     const prefix = code.split('.')[0] ?? '';
+    const formal = code in FORMAL_ITEMS;
     items.push({
       code,
       name,
       category: CATEGORY_BY_PREFIX[prefix] ?? 'Other',
       level,
       levelSource,
+      register: formal ? 'formal' : 'spoken',
+      spokenAlternative: formal ? (FORMAL_ITEMS[code] ?? null) : null,
       sort: index,
     });
   });

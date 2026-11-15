@@ -1,9 +1,9 @@
 import type { Level } from '@engt/shared';
 import { z } from 'zod';
-import { SPOKEN_STYLE } from './style.js';
+import { AMERICAN_USAGE_OK, SPOKEN_STYLE } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const CORRECTION_VERSION = 1;
+export const CORRECTION_VERSION = 2;
 
 export const correctionSchema = z.object({
   /** True only for real grammar or word-choice errors, or clearly bookish phrasing. */
@@ -42,6 +42,7 @@ export const correctionPrompt: PromptDefinition<CorrectionInput, CorrectionResul
       '- notes: 1 or 2 very short reasons a learner understands, e.g. "goes, not go: he/she/it + -s".',
       'If not needsFix: corrected = "", natural = "", notes = [].',
       SPOKEN_STYLE,
+      AMERICAN_USAGE_OK,
     ].join('\n'),
     messages: [
       {

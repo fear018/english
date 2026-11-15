@@ -90,7 +90,7 @@ export const settings = pgTable(
     cohostStyle: text('cohost_style')
       .notNull()
       .default(
-        'Warm and upbeat, like a friend from San Francisco who works in tech: curious, positive, a bit playful, talks in everyday American English.',
+        'Warm and upbeat, like a friendly American friend: curious, positive, a bit playful, talks in everyday American English.',
       ),
     hintSilenceMs: integer('hint_silence_ms').notNull().default(3000),
     maxL3Hints: integer('max_l3_hints').notNull().default(5),
@@ -436,6 +436,9 @@ export const grammarProfileItems = pgTable(
     level: cefrLevelEnum('level').notNull(),
     /** egp | core_inventory | cefrj | editorial */
     levelSource: text('level_source').notNull(),
+    /** spoken | formal (formal, written or British: not needed for speaking) */
+    register: text('register').notNull().default('spoken'),
+    spokenAlternative: text('spoken_alternative'),
     sort: integer('sort').notNull(),
   },
   (table) => [index('grammar_profile_items_level_idx').on(table.level)],

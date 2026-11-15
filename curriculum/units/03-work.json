@@ -23,15 +23,15 @@
     {
       "id": "present-perfect-just-already-yet",
       "name": "Present Perfect with just, already and yet",
-      "reference": "English Grammar in Use (Murphy), Units 7–8",
-      "description": "Present Perfect (have/has + past participle) connects the past to now. Just means a very short time ago, already means sooner than expected, yet is used in questions and negatives for something expected.",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: present perfect with just, already, yet",
+      "description": "Present Perfect (have/has + past participle) connects the past to now: I've just sent it, We've already finished, Have you replied yet? In everyday American English people also often use the simple past with just, already and yet (I just sent it, Did you reply yet?), and that's correct too.",
       "examples": [
         "I've just sent the report to my manager.",
         "We've already finished the first part of the project.",
         "Have you replied to the client yet?",
         "I haven't had time to check the numbers yet."
       ],
-      "detection_hint": "Count a use when the learner uses have/has + past participle, especially with just, already or yet, to talk about recent or unfinished-time results. Correct: has with he/she/it, correct past participle (done, written, sent...), just/already between have and the participle, yet at the end of questions and negatives. Mark incorrect: Past Simple form as participle (\"I have went\"), Present Perfect with a finished time expression (\"I have finished it yesterday\"), yet in positive statements (\"I have done it yet\"), wrong position of already/just."
+      "detection_hint": "Count a use when the learner uses have/has + past participle, especially with just, already or yet, for recent results or experiences. Correct: has with he/she/it, the right past participle (done, written, sent, gotten...). Mark incorrect: past form as participle (\"I have went\"), Present Perfect with a finished time (\"I have finished it yesterday\"), yet in positive statements (\"I have done it yet\"). The simple past with just/already/yet (\"I just finished\", \"Did you eat yet?\") is natural American English: do not count it as a Present Perfect use and never mark it incorrect."
     }
   ],
   "vocab_targets": [

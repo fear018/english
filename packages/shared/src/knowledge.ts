@@ -84,6 +84,10 @@ export const profileGrammarItemSchema = z.object({
   level: cefrLevelSchema,
   /** egp = Cambridge English Grammar Profile; editorial = assigned by the app. */
   levelSource: z.string(),
+  /** spoken = everyday speech; formal = written, formal or British (not needed to speak). */
+  register: z.enum(['spoken', 'formal']),
+  /** What people say instead in everyday American speech (formal items). */
+  spokenAlternative: z.string().nullable(),
   correct: z.number().int(),
   total: z.number().int(),
   status: grammarStatusSchema,

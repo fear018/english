@@ -1,7 +1,8 @@
 import { z } from 'zod';
+import { AMERICAN_USAGE_OK } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const GRAMMAR_DETECTION_VERSION = 2;
+export const GRAMMAR_DETECTION_VERSION = 3;
 
 export const grammarDetectionSchema = z.object({
   usages: z.array(
@@ -36,6 +37,7 @@ export const grammarDetectionPrompt: PromptDefinition<GrammarDetectionInput, Gra
       'For each grammar target below, find every place where the learner used that structure. For each use, decide if the form is correct.',
       'Only report uses that really appear in the utterance. If a target is not used, do not report it. Use the exact target key.',
       'Informal but correct spoken forms (contractions, "gonna", short answers) count as correct.',
+      AMERICAN_USAGE_OK,
       'Grammar targets:',
       ...targets.map((t) => `- key "${t.key}": ${t.name}. ${t.detectionHint}`),
     ].join('\n'),
