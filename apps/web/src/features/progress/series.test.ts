@@ -12,6 +12,9 @@ const metrics = {
   targetAccuracy: null,
   avgAnswerWords: 8,
   longestAnswerWords: 20,
+  monologueWords: 0,
+  monologueMs: 0,
+  estimatedBand: 5.5,
 };
 
 const points: ProgressPoint[] = [
@@ -26,6 +29,21 @@ const points: ProgressPoint[] = [
 ];
 
 describe('buildRows', () => {
+  it('shows a missing Part 2 talk as a gap', () => {
+    const rows = buildRows(
+      [
+        points[0] as ProgressPoint,
+        {
+          ...(points[0] as ProgressPoint),
+          sessionId: 'c',
+          metrics: { ...metrics, monologueWords: 140 },
+        },
+      ],
+      'monologueWords',
+    );
+    expect(rows.map((r) => r.practice)).toEqual([null, 140]);
+  });
+
   it('puts each value in the column of its mode', () => {
     const rows = buildRows(points, 'wpm');
     expect(rows.map((r) => [r.label, r.practice, r.vlog])).toEqual([

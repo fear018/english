@@ -67,6 +67,7 @@ export async function buildSessionReport(
           rewrites: analysis.rewrites,
           newVocab: analysis.newVocab,
           cleanedTranscript: analysis.cleanedTranscript,
+          criteria: analysis.criteria ?? null,
         }
       : null,
     metrics: metrics
@@ -80,6 +81,9 @@ export async function buildSessionReport(
           targetAccuracy: metrics.targetAccuracy,
           avgAnswerWords: metrics.avgAnswerWords,
           longestAnswerWords: metrics.longestAnswerWords,
+          monologueWords: metrics.monologueWords,
+          monologueMs: metrics.monologueMs,
+          estimatedBand: metrics.estimatedBand,
         }
       : null,
     hints: { total: hints.length, byLevel },

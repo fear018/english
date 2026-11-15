@@ -27,6 +27,14 @@ export const unitDetailFixture: UnitDetail = {
   requirements: { grammarCorrectMin: 5, vocabCoverageMin: 0.7, practiceSessionsMin: 3 },
   conversationTopics: ['mornings', 'evenings'],
   warmupPrompts: ['What time do you usually get up?', 'How often do you cook?'],
+  cueCards: [
+    {
+      title: 'Describe a normal weekday in your life.',
+      points: ['what time you get up', 'how you get to work', 'what you do in the evening'],
+      closing: 'and explain what you like about your routine.',
+    },
+  ],
+  discussionQuestions: ['Why are some people morning people?', 'Is it better to work from home?'],
   grammar: [
     {
       id: 'daily-routine:present-simple',

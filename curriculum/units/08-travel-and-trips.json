@@ -1,0 +1,129 @@
+{
+  "id": "travel-and-trips",
+  "order": 8,
+  "title": "Travel and trips",
+  "level": "B1",
+  "vlog_theme": "My best trip ever (and what went wrong)",
+  "conversation_topics": [
+    "The best trip you've ever been on",
+    "Places you've never been but want to go",
+    "How you like to travel",
+    "Something that went wrong on a trip",
+    "Traveling alone vs with friends"
+  ],
+  "warmup_prompts": [
+    "Have you traveled anywhere this year?",
+    "What's the farthest place you've ever been to?",
+    "Do you like planning trips, or do you just go?",
+    "Have you ever had really bad jet lag?",
+    "Do you prefer beach trips or city trips?",
+    "What's the first thing you do when you get to a new place?"
+  ],
+  "cue_cards": [
+    {
+      "title": "Describe the best trip you've ever been on.",
+      "points": ["where you went", "who you went with", "what you did there"],
+      "closing": "and explain why it was so good."
+    },
+    {
+      "title": "Describe a place you've never been to but really want to visit.",
+      "points": ["where it is", "how you heard about it", "what you'd like to do there"],
+      "closing": "and explain why you want to go."
+    },
+    {
+      "title": "Describe a time when something went wrong on a trip.",
+      "points": ["where you were", "what went wrong", "what you did about it"],
+      "closing": "and explain how you feel about it now."
+    }
+  ],
+  "discussion_questions": [
+    "Why do people love traveling so much?",
+    "Is it better to travel alone or with other people? Why?",
+    "Have cheap flights changed the way people travel? How?",
+    "Do you think tourism is good or bad for popular cities?",
+    "Is it better to plan every detail of a trip or leave things open?",
+    "What can people learn from traveling?",
+    "Do you think people will travel more or less in the future? Why?",
+    "What's more important on a trip: comfort or adventure?"
+  ],
+  "grammar_targets": [
+    {
+      "id": "present-perfect-experiences",
+      "name": "Present Perfect for experiences (ever, never, been to)",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: present perfect for experiences",
+      "description": "Talk about experiences in your life without saying when: I've been to Mexico twice. Have you ever tried sushi? I've never been on a cruise.",
+      "examples": [
+        "I've been to Spain twice.",
+        "Have you ever been to New York?",
+        "I've never tried skydiving.",
+        "We've traveled a lot this year."
+      ],
+      "detection_hint": "Count a use when the learner uses have/has + past participle (often with ever, never, been to, before, twice) for life experiences. Correct: right participle (been, seen, tried, gone, gotten). \"Been to\" for visits is correct. Mark incorrect: past form as participle (\"I've went\"), Present Perfect with a finished time (\"I've been there last year\"), or \"I've been in Spain\" is fine, not an error."
+    },
+    {
+      "id": "past-simple-details",
+      "name": "Past Simple for the details of a trip",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: simple past vs present perfect",
+      "description": "When you give details (when, what happened), switch to the simple past: I've been to Mexico. I went there last summer and it was amazing.",
+      "examples": [
+        "I went there last summer.",
+        "We stayed in a tiny hotel.",
+        "It was totally worth it.",
+        "We got lost on the first day."
+      ],
+      "detection_hint": "Count a use when the learner uses the simple past for specific finished events on a trip, especially after mentioning an experience. Mark incorrect: wrong irregular forms (\"we goed\"), base form for past events (\"yesterday we go\"), Present Perfect with a specific time."
+    }
+  ],
+  "vocab_targets": [
+    {
+      "lemma": "go on a trip",
+      "pos": "phrase",
+      "example": "We went on a trip to Mexico last year."
+    },
+    {
+      "lemma": "jet lag",
+      "pos": "noun",
+      "example": "The jet lag was terrible."
+    },
+    {
+      "lemma": "sightseeing",
+      "pos": "noun",
+      "example": "We did a lot of sightseeing."
+    },
+    {
+      "lemma": "layover",
+      "pos": "noun",
+      "example": "We had a long layover in Chicago."
+    },
+    {
+      "lemma": "pack",
+      "pos": "verb",
+      "example": "I always pack at the last minute."
+    },
+    {
+      "lemma": "budget",
+      "pos": "noun",
+      "example": "We traveled on a tight budget."
+    },
+    {
+      "lemma": "totally worth it",
+      "pos": "phrase",
+      "example": "It was expensive, but totally worth it."
+    },
+    {
+      "lemma": "explore",
+      "pos": "verb",
+      "example": "I love exploring new cities."
+    },
+    {
+      "lemma": "get lost",
+      "pos": "phrase",
+      "example": "We got lost on the first day."
+    },
+    {
+      "lemma": "road trip",
+      "pos": "noun",
+      "example": "We did a road trip along the coast."
+    }
+  ]
+}

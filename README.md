@@ -1,7 +1,8 @@
 # English Speaking Trainer
 
 Personal web app for spoken English practice (B1 → B2). You speak, an AI partner answers in
-text on screen. Daily practice on curriculum units with a warm-up drill, tiered hints and live
+text on screen. Daily practice on curriculum units shaped like a relaxed IELTS Speaking test
+(warm-up questions → a 1–2 minute talk on a cue card → a discussion), tiered hints and live
 grammar and vocabulary tracking; a vlog mode with a live co-host overlay; session reports;
 spaced-repetition review; progress charts.
 
@@ -56,14 +57,21 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
 
 - **Today** — your current unit, today's planned activity (practice Mon–Thu, vlog Fri by
   default), cards due for review and your streak.
-- **Practice** — 2-minute warm-up (questions from the unit, one-line feedback), then free talk.
+- **Practice** — three parts, like IELTS Speaking but in everyday American English:
+  **Part 1** warm-up (short questions from the unit, one-line feedback); **Part 2** a cue card
+  ("Describe a place…" with points to cover): 1 minute to think (or **Start talking now**), then
+  talk for up to 2 minutes while the AI only listens — the card ticks off covered points, a short
+  nudge appears when you pause, **I'm done** ends the talk; **Part 3** a discussion around the
+  card topic (why, compare, your opinion; the AI shares its own view too).
   A hint appears after a pause, or press **Space**: idea → sentence starter → full sentence.
   The right panel ticks off grammar and words as you use them. **End session** opens the report.
-  Before the chat you read a **model story** on the session topic (model answer, model dialogue,
-  useful chunks). When you make a mistake you see the corrected and a more natural version and
+  Before the session you read a **model story**: a model answer to today's cue card, a model
+  discussion and useful chunks. When you make a mistake you see the corrected and a more natural version and
   **say it again out loud** (Settings → Corrections: fix and repeat / show only / off). Under each
   question a **word bank** offers chunks you can use; a meter shows your words per answer.
-- **Report** — speaking time, words per minute, errors per 100 words, hints, corrections,
+- **Report** — an IELTS-style **speaking estimate** (fluency & coherence, vocabulary, grammar;
+  bands 3–9, from the transcript, no pronunciation, not an official score) with tips, the Part 2
+  talk length, speaking time, words per minute, errors per 100 words, hints, corrections,
   more natural rewrites, new words (tick them to add to review). Corrections are added to
   review automatically.
 - **Review** — due cards one by one. For correction cards you can say the correct sentence and
@@ -72,7 +80,8 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
   camera. The co-host overlay shows the next point or a connector when you pause; the overlay is
   not part of the video. Afterwards: video, cleaned transcript, corrections, Markdown and SRT
   downloads.
-- **Progress** — charts per metric over time (practice and vlog), and first vs latest vlog.
+- **Progress** — charts per metric over time (estimated band, Part 2 talk length, words per
+  answer and more; practice and vlog), and first vs latest vlog.
 - **Grammar & Words** — grammar A1–C2 (262 points, levels from the Cambridge English Grammar
   Profile where available; after each session the app marks which ones you used and how
   correctly), your vocabulary by CEFR level A1–C2, the grammar map of your units, unit words,

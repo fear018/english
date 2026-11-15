@@ -56,6 +56,23 @@ export interface LiveState {
     mode: 'repeat' | 'show';
     status: 'waiting' | 'try_again' | 'done' | 'skipped' | 'shown';
   } | null;
+  /** Part 2 task (practice). */
+  cueCard: {
+    title: string;
+    points: string[];
+    closing: string;
+    prepSeconds: number;
+    speakSeconds: number;
+  } | null;
+  /** Part 2 talk progress. */
+  monologue: {
+    status: 'idle' | 'speaking' | 'done';
+    covered: number[];
+    words: number;
+    speakingMs: number;
+    /** Latest nudge on a pause. */
+    nudge: string | null;
+  };
 }
 
 export const initialLiveState: LiveState = {
@@ -64,7 +81,7 @@ export const initialLiveState: LiveState = {
   effectiveMaxL3: 0,
   l3ManualOnly: false,
   turnState: 'idle',
-  phase: 'free',
+  phase: 'warmup',
   replyStreaming: false,
   entries: [],
   pendingFinals: [],
@@ -80,7 +97,14 @@ export const initialLiveState: LiveState = {
   wordBank: null,
   answerWords: [],
   correction: null,
+  cueCard: null,
+  monologue: { status: 'idle', covered: [], words: 0, speakingMs: 0, nudge: null },
 };
+
+/** True during the Part 2 preparation or talk (no AI replies, no answer counting). */
+export function inPart2(state: LiveState): boolean {
+  return state.phase === 'cue_card' || state.phase === 'monologue';
+}
 
 /** Pure reducer for server messages (T-21). */
 export function applyServerMessage(state: LiveState, message: ServerMessage): LiveState {
@@ -103,7 +127,9 @@ export function applyServerMessage(state: LiveState, message: ServerMessage): Li
         ...state,
         pendingFinals: [],
         interim: '',
-        answerWords: [...state.answerWords, countWords(message.text)],
+        answerWords: inPart2(state)
+          ? state.answerWords
+          : [...state.answerWords, countWords(message.text)],
         entries: [
           ...state.entries,
           {
@@ -203,6 +229,48 @@ export function applyServerMessage(state: LiveState, message: ServerMessage): Li
     case 'correction_status':
       if (!state.correction || state.correction.id !== message.id) return state;
       return { ...state, correction: { ...state.correction, status: message.status } };
+    case 'cue_card':
+      return {
+        ...state,
+        phase: 'cue_card',
+        wordBank: null,
+        cueCard: {
+          title: message.title,
+          points: message.points,
+          closing: message.closing,
+          prepSeconds: message.prepSeconds,
+          speakSeconds: message.speakSeconds,
+        },
+      };
+    case 'monologue': {
+      const monologue = {
+        covered: message.covered,
+        words: message.words,
+        speakingMs: message.speakingMs,
+      };
+      switch (message.status) {
+        case 'started':
+          return {
+            ...state,
+            phase: 'monologue',
+            monologue: { ...monologue, status: 'speaking', nudge: null },
+          };
+        case 'progress':
+          return {
+            ...state,
+            monologue: { ...state.monologue, ...monologue, nudge: null },
+          };
+        case 'nudge':
+          return { ...state, monologue: { ...state.monologue, ...monologue, nudge: message.text } };
+        case 'done':
+          return {
+            ...state,
+            phase: 'discussion',
+            monologue: { ...monologue, status: 'done', nudge: null },
+          };
+      }
+      return state;
+    }
     case 'session_ended':
       return { ...state, ended: true, turnState: 'ended' };
   }

@@ -87,6 +87,47 @@ describe('post-session pipeline', () => {
     expect(profile.map((p) => p.category).sort()).toEqual(['prepositions', 'third person -s']);
   });
 
+  it('stores the IELTS-style criteria (snapped to half bands) and the overall band', async () => {
+    await setupUnits();
+    const { session } = await endedPracticeSession();
+    await testDb.client.db.insert(utterances).values({
+      sessionId: session.id,
+      speaker: 'user',
+      turnIndex: 3,
+      text: 'So my weekday starts early and I take the bus to work.',
+      startMs: 4000,
+      endMs: 8000,
+      phase: 'monologue',
+    });
+    const transport = new MockLlmTransport().on(
+      'session_analysis',
+      JSON.stringify({
+        ...JSON.parse(analysisJson),
+        criteria: {
+          fluency: { band: 5.2, comment: 'Speaks at length with some pauses.' },
+          lexical: { band: 5.5, comment: 'Good everyday chunks.' },
+          grammar: { band: 5, comment: 'Simple sentences, some errors.' },
+          tips: ['Add one small story in Part 2.'],
+        },
+      }),
+    );
+    await createPostSessionPipeline({ db: testDb.client.db, llm: mockLlm(transport), config, log })(
+      session,
+    );
+    expect(transport.calls[0]?.system).toContain('IELTS Speaking band descriptors');
+    const analysis = await getAnalysis(testDb.client.db, session.id);
+    expect(analysis?.criteria).toMatchObject({
+      fluency: { band: 5 },
+      lexical: { band: 5.5 },
+      grammar: { band: 5 },
+    });
+    const [metrics] = await testDb.client.db
+      .select()
+      .from(sessionMetrics)
+      .where(eq(sessionMetrics.sessionId, session.id));
+    expect(metrics).toMatchObject({ estimatedBand: 5, monologueWords: 12, monologueMs: 4000 });
+  });
+
   it('retries once, then marks the analysis failed but still stores metrics', async () => {
     await setupUnits();
     const { session } = await endedPracticeSession();

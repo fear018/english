@@ -1,7 +1,8 @@
 import type { Level } from '@engt/shared';
 import { eq } from 'drizzle-orm';
 import type { Db } from '../../db/client.js';
-import { sessionAnalyses } from '../../db/schema/index.js';
+import { sessionAnalyses, type SpeakingCriteria } from '../../db/schema/index.js';
+import { overallBand, snapBand } from '../ielts/band.js';
 import {
   sessionAnalysisPrompt,
   type SessionAnalysisOutput,
@@ -19,6 +20,23 @@ export async function getAnalysis(db: Db, sessionId: string): Promise<AnalysisRo
     .from(sessionAnalyses)
     .where(eq(sessionAnalyses.sessionId, sessionId));
   return row ?? null;
+}
+
+/** Snaps the model's bands to half bands within the allowed range. */
+export function normalizeCriteria(criteria: SpeakingCriteria): SpeakingCriteria {
+  const fix = (c: SpeakingCriteria['fluency']) => ({ band: snapBand(c.band), comment: c.comment });
+  return {
+    fluency: fix(criteria.fluency),
+    lexical: fix(criteria.lexical),
+    grammar: fix(criteria.grammar),
+    tips: criteria.tips.slice(0, 3),
+  };
+}
+
+/** Overall estimate of stored criteria. */
+export function criteriaBand(criteria: SpeakingCriteria | null | undefined): number | null {
+  if (!criteria) return null;
+  return overallBand([criteria.fluency.band, criteria.lexical.band, criteria.grammar.band]);
 }
 
 export interface AnalysisContext {
@@ -68,14 +86,17 @@ export async function runSessionAnalysis(
           mode: session.mode,
           unitTitle: context.unitTitle,
           grammarNames: context.grammarNames,
-          turns: utterances.map((u) => ({ speaker: u.speaker, text: u.text })),
+          turns: utterances.map((u) => ({ speaker: u.speaker, text: u.text, phase: u.phase })),
           includeCleanedTranscript,
+          includeCriteria: session.mode === 'practice',
         },
         { sessionId: session.id },
       );
       // Drop "corrections" that do not change anything.
       const errors = output.errors.filter((e) => normalize(e.original) !== normalize(e.corrected));
       output.errors = errors;
+      const criteria = output.criteria ? normalizeCriteria(output.criteria) : null;
+      output.criteria = criteria ?? undefined;
       await db
         .update(sessionAnalyses)
         .set({
@@ -84,6 +105,7 @@ export async function runSessionAnalysis(
           rewrites: output.rewrites,
           newVocab: output.newVocab,
           cleanedTranscript: includeCleanedTranscript ? (output.cleanedTranscript ?? null) : null,
+          criteria: session.mode === 'practice' ? criteria : null,
           attempts: attempt,
           errorMessage: null,
           updatedAt: new Date(),

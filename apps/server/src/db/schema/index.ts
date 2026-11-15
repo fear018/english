@@ -71,6 +71,24 @@ export interface RecurringError {
   examples: { original: string; corrected: string }[];
 }
 
+export interface CueCardJson {
+  title: string;
+  points: string[];
+  closing: string;
+}
+
+export interface CriterionScore {
+  band: number;
+  comment: string;
+}
+
+export interface SpeakingCriteria {
+  fluency: CriterionScore;
+  lexical: CriterionScore;
+  grammar: CriterionScore;
+  tips: string[];
+}
+
 export interface OutlinePoint {
   text: string;
   phrases: string[];
@@ -120,6 +138,8 @@ export const units = pgTable(
     vlogTheme: text('vlog_theme').notNull(),
     conversationTopics: jsonb('conversation_topics').$type<string[]>().notNull(),
     warmupPrompts: jsonb('warmup_prompts').$type<string[]>().notNull(),
+    cueCards: jsonb('cue_cards').$type<CueCardJson[]>().notNull().default([]),
+    discussionQuestions: jsonb('discussion_questions').$type<string[]>().notNull().default([]),
     deletedAt: timestamp('deleted_at', { withTimezone: true }),
     createdAt: createdAt(),
     updatedAt: updatedAt(),
@@ -224,6 +244,8 @@ export const utterances = pgTable(
     startMs: integer('start_ms'),
     endMs: integer('end_ms'),
     words: jsonb('words').$type<WordTiming[]>(),
+    /** Session phase when it was said (e.g. monologue). */
+    phase: text('phase'),
     createdAt: createdAt(),
   },
   (table) => [index('utterances_session_id_idx').on(table.sessionId, table.turnIndex)],
@@ -286,6 +308,8 @@ export const sessionAnalyses = pgTable('session_analyses', {
   rewrites: jsonb('rewrites').$type<AnalysisRewrite[]>().notNull().default([]),
   newVocab: jsonb('new_vocab').$type<NewVocabCandidate[]>().notNull().default([]),
   cleanedTranscript: text('cleaned_transcript'),
+  /** IELTS-style speaking criteria estimate. */
+  criteria: jsonb('criteria').$type<SpeakingCriteria | null>(),
   model: text('model'),
   attempts: integer('attempts').notNull().default(0),
   errorMessage: text('error_message'),
@@ -306,6 +330,11 @@ export const sessionMetrics = pgTable('session_metrics', {
   targetAccuracy: real('target_accuracy'),
   avgAnswerWords: real('avg_answer_words').notNull().default(0),
   longestAnswerWords: integer('longest_answer_words').notNull().default(0),
+  /** Part 2 talk: words and speaking time. */
+  monologueWords: integer('monologue_words').notNull().default(0),
+  monologueMs: integer('monologue_ms').notNull().default(0),
+  /** Average of the IELTS-style criteria bands (estimate). */
+  estimatedBand: real('estimated_band'),
   createdAt: createdAt(),
 });
 

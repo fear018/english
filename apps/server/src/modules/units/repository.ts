@@ -169,6 +169,8 @@ export async function listUnitsWithTargets(
         ...summary,
         conversationTopics: unit.conversationTopics,
         warmupPrompts: unit.warmupPrompts,
+        cueCards: unit.cueCards,
+        discussionQuestions: unit.discussionQuestions,
         grammar: unitGrammar,
         vocab: unitVocab,
       },

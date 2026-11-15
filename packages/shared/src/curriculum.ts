@@ -44,6 +44,17 @@ export const vocabTargetFileSchema = z.object({
 });
 export type VocabTargetFile = z.infer<typeof vocabTargetFileSchema>;
 
+/** IELTS-style Part 2 task: "Describe…" with points to cover. */
+export const cueCardSchema = z.object({
+  /** e.g. "Describe a place where you like to relax." */
+  title: nonEmpty,
+  /** "You should say:" points, e.g. "where it is". */
+  points: z.array(nonEmpty).min(2).max(5),
+  /** e.g. "and explain why you like it there." */
+  closing: nonEmpty,
+});
+export type CueCard = z.infer<typeof cueCardSchema>;
+
 /** One curriculum unit file in `curriculum/units/*.json`. */
 export const unitFileSchema = z
   .object({
@@ -54,6 +65,10 @@ export const unitFileSchema = z
     vlog_theme: nonEmpty,
     conversation_topics: z.array(nonEmpty).min(1),
     warmup_prompts: z.array(nonEmpty).min(1),
+    /** Part 2 cards (rotate per session). */
+    cue_cards: z.array(cueCardSchema).min(1).max(6),
+    /** Part 3 discussion questions (broader, "why", compare, opinion). */
+    discussion_questions: z.array(nonEmpty).min(3).max(12),
     grammar_targets: z.array(grammarTargetFileSchema).min(1).max(3),
     vocab_targets: z.array(vocabTargetFileSchema).min(1).max(20),
   })
@@ -155,6 +170,8 @@ export type UnitListResponse = z.infer<typeof unitListResponseSchema>;
 export const unitDetailSchema = unitSummarySchema.extend({
   conversationTopics: z.array(z.string()),
   warmupPrompts: z.array(z.string()),
+  cueCards: z.array(cueCardSchema),
+  discussionQuestions: z.array(z.string()),
   grammar: z.array(grammarTargetSchema),
   vocab: z.array(vocabTargetSchema),
 });

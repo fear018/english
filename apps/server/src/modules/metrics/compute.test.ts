@@ -56,6 +56,47 @@ describe('computeSessionMetrics (T-37)', () => {
       targetAccuracy: null,
       avgAnswerWords: 0,
       longestAnswerWords: 0,
+      monologueWords: 0,
+      monologueMs: 0,
+      estimatedBand: null,
     });
+  });
+
+  it('counts the Part 2 talk separately from answers', () => {
+    const values = computeSessionMetrics({
+      userUtterances: [
+        { text: 'I get up at seven.', startMs: 0, endMs: 2000, words: null, phase: 'warmup' },
+        {
+          text: 'So my weekday starts really early, I get up at six.',
+          startMs: 3000,
+          endMs: 7000,
+          words: null,
+          phase: 'monologue',
+        },
+        {
+          text: 'Then I take the bus.',
+          startMs: 8000,
+          endMs: 9500,
+          words: null,
+          phase: 'monologue',
+        },
+        {
+          text: 'Yeah I think so.',
+          startMs: 10000,
+          endMs: 11000,
+          words: null,
+          phase: 'discussion',
+        },
+      ],
+      errorCount: 0,
+      hintLevels: [],
+      grammarUsages: [],
+      estimatedBand: 5.5,
+    });
+    expect(values.monologueWords).toBe(16);
+    expect(values.monologueMs).toBe(5500);
+    expect(values.avgAnswerWords).toBe(4.5);
+    expect(values.longestAnswerWords).toBe(5);
+    expect(values.estimatedBand).toBe(5.5);
   });
 });

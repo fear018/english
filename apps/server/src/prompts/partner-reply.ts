@@ -3,7 +3,7 @@ import type { LlmMessage } from '../providers/llm/index.js';
 import { styleBlock } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const PARTNER_REPLY_VERSION = 4;
+export const PARTNER_REPLY_VERSION = 5;
 
 export interface PartnerReplyInput {
   context: ConversationContext;
@@ -13,6 +13,21 @@ export interface PartnerReplyInput {
   instruction?: string;
   /** Word count of the learner's last answer when it was short (they need help to say more). */
   shortAnswerWords?: number;
+  /** Part 3 (discussion): broader questions around the Part 2 card topic. */
+  discussion?: { cardTitle: string; questions: string[] };
+}
+
+function renderDiscussion(discussion: { cardTitle: string; questions: string[] }): string {
+  return [
+    `\nThis is the discussion part, like IELTS Speaking Part 3, after the learner talked about "${discussion.cardTitle}". Keep it a relaxed chat between friends, not an exam:`,
+    '- Move from their personal story to broader ideas: why people do things, how it was in the past compared to now, what is better and why, what might change in the future.',
+    '- Keep questions concrete and easy to start answering (B1): add a simple angle or two options, e.g. "Do you think it\'s easier for young people or older people? Why?"',
+    '- Now and then share your own short opinion in one sentence before asking, so it feels like a real exchange, and once in a while invite them to ask you something back ("What about you, what would you guess about me?").',
+    '- If they ask you a question, answer it briefly and honestly like a friend, then continue.',
+    '- When they give an opinion without a reason, ask why or for an example before moving on.',
+    'Questions to use as a guide (one at a time, in your own casual words, skip ones already covered):',
+    ...discussion.questions.map((q) => `- ${q}`),
+  ].join('\n');
 }
 
 export function renderContextBlock(context: ConversationContext): string {
@@ -61,7 +76,7 @@ export const partnerReplyPrompt: PromptDefinition<PartnerReplyInput> = {
   version: PARTNER_REPLY_VERSION,
   tier: 'fast',
   maxTokens: 220,
-  render: ({ context, topic, instruction, shortAnswerWords }) => ({
+  render: ({ context, topic, instruction, shortAnswerWords, discussion }) => ({
     system: [
       'You are chatting with an adult who is practising spoken English. Talk like a real friend having a relaxed conversation, not like a teacher or an exam. They speak; your replies are shown as text on screen.',
       `Your manner: ${context.cohostStyle}`,
@@ -82,6 +97,7 @@ export const partnerReplyPrompt: PromptDefinition<PartnerReplyInput> = {
       context.askedQuestions.length > 0
         ? `Questions you already asked (do not repeat):\n${context.askedQuestions.map((q) => `- ${q}`).join('\n')}`
         : '',
+      discussion ? renderDiscussion(discussion) : '',
       shortAnswerWords !== undefined
         ? `\nTheir last answer was very short (${shortAnswerWords} words). Do NOT change the topic. React in a few words, then ask ONE simple follow-up about the same thing that makes them say more, with 2 or 3 options containing useful words, e.g. "Good how? Like super productive, pretty chill, or just kind of normal?"`
         : '',

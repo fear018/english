@@ -9,7 +9,7 @@ import { getSettings } from '../settings/repository.js';
 import { completionRules } from '../units/routes.js';
 import { getUnitDetail } from '../units/repository.js';
 import { detectGrammarProfile } from '../profiles/detection.js';
-import { runSessionAnalysis } from './service.js';
+import { criteriaBand, runSessionAnalysis } from './service.js';
 import type { SessionAnalysisOutput } from '../../prompts/session-analysis.js';
 
 export interface PostSessionDeps {
@@ -40,7 +40,12 @@ export function createPostSessionPipeline(deps: PostSessionDeps) {
         model: config.providers.llmModelMain,
       });
       if (!analysis) log.warn({ sessionId: session.id }, 'Session analysis failed');
-      await computeAndStoreMetrics(db, session.id, analysis?.errors.length ?? 0);
+      await computeAndStoreMetrics(
+        db,
+        session.id,
+        analysis?.errors.length ?? 0,
+        criteriaBand(analysis?.criteria),
+      );
       if (analysis && deps.afterAnalysis) await deps.afterAnalysis(session, analysis);
       if (analysis) await updateLearnerProfile(db);
       try {

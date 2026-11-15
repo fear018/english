@@ -9,6 +9,14 @@ const valid: UnitFile = {
   vlog_theme: 'A typical weekday',
   conversation_topics: ['mornings'],
   warmup_prompts: ['What time do you usually get up?'],
+  cue_cards: [
+    {
+      title: 'Describe a normal weekday.',
+      points: ['when you get up', 'how you get to work'],
+      closing: 'and explain what you like about it.',
+    },
+  ],
+  discussion_questions: ['Why?', 'Is it better at home?', 'What will change?'],
   grammar_targets: [
     {
       id: 'present-simple',

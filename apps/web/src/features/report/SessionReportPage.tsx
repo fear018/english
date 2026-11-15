@@ -30,6 +30,13 @@ function MetricsRow({ report }: { report: SessionReport }) {
         value={m.avgAnswerWords.toFixed(1)}
         hint={`longest answer: ${m.longestAnswerWords} words`}
       />
+      {m.monologueWords > 0 ? (
+        <Stat
+          label="Part 2 talk"
+          value={`${m.monologueWords} words`}
+          hint={`${formatDuration(m.monologueMs)} of speaking`}
+        />
+      ) : null}
       <Stat label="Words per minute" value={String(Math.round(m.wpm))} />
       <Stat label="Different words" value={String(m.uniqueLemmas)} />
       <Stat label="Errors per 100 words" value={m.errorsPer100.toFixed(1)} />
@@ -45,6 +52,74 @@ function MetricsRow({ report }: { report: SessionReport }) {
     </div>
   );
 }
+
+const CRITERIA = [
+  ['fluency', 'Fluency & coherence'],
+  ['lexical', 'Vocabulary (lexical resource)'],
+  ['grammar', 'Grammar range & accuracy'],
+] as const;
+
+/** IELTS-style estimate from the transcript (no pronunciation). */
+function SpeakingEstimate({ report }: { report: SessionReport }) {
+  const criteria = report.analysis?.criteria;
+  if (!criteria) return null;
+  const overall = report.metrics?.estimatedBand ?? null;
+  return (
+    <Card>
+      <div className="mb-4 flex items-start justify-between gap-4">
+        <div>
+          <h2 className="font-semibold">Speaking estimate (IELTS-style)</h2>
+          <p className="text-xs text-slate-500">
+            A rough estimate from the transcript, not an official score. Pronunciation is not rated.
+          </p>
+        </div>
+        {overall !== null ? (
+          <div className="text-right">
+            <div className="text-3xl font-semibold tabular-nums">{overall.toFixed(1)}</div>
+            <div className="text-xs text-slate-500">overall</div>
+          </div>
+        ) : null}
+      </div>
+      <ul className="space-y-3">
+        {CRITERIA.map(([key, label]) => {
+          const c = criteria[key];
+          return (
+            <li key={key} className="text-sm">
+              <div className="flex items-center justify-between gap-3">
+                <span className="font-medium">{label}</span>
+                <span className="font-semibold tabular-nums">{c.band.toFixed(1)}</span>
+              </div>
+              <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100">
+                <div
+                  className="h-full rounded-full bg-indigo-500"
+                  style={{ width: `${Math.round((c.band / 9) * 100)}%` }}
+                />
+              </div>
+              <div className="mt-1 text-slate-500">{c.comment}</div>
+            </li>
+          );
+        })}
+      </ul>
+      {criteria.tips.length > 0 ? (
+        <div className="mt-4 border-t border-slate-100 pt-3">
+          <div className="mb-1 text-sm font-medium">Next time</div>
+          <ul className="list-disc space-y-1 pl-5 text-sm text-slate-600">
+            {criteria.tips.map((tip) => (
+              <li key={tip}>{tip}</li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+    </Card>
+  );
+}
+
+const PART_TITLE: Record<string, string> = {
+  warmup: 'Part 1 · Warm-up',
+  cue_card: 'Part 2 · Your talk',
+  monologue: 'Part 2 · Your talk',
+  discussion: 'Part 3 · Discussion',
+};
 
 function HintsTable({ report }: { report: SessionReport }) {
   const levels = [
@@ -189,6 +264,7 @@ function AnalysisBody({ report }: { report: SessionReport }) {
   }
   return (
     <>
+      <SpeakingEstimate report={report} />
       {report.recurringErrors.length > 0 ? (
         <Card>
           <h2 className="mb-3 font-semibold">Your top recurring errors</h2>
@@ -288,14 +364,25 @@ export function SessionReportPage() {
             <details>
               <summary className="cursor-pointer font-semibold">Transcript</summary>
               <div className="mt-3 space-y-1.5 text-sm">
-                {data.utterances.map((u) => (
-                  <p key={u.id}>
-                    <b className={u.speaker === 'ai' ? 'text-indigo-600' : 'text-emerald-700'}>
-                      {u.speaker === 'ai' ? 'AI' : 'You'}:
-                    </b>{' '}
-                    {u.text}
-                  </p>
-                ))}
+                {data.utterances.map((u, i) => {
+                  const part = PART_TITLE[u.phase ?? ''];
+                  const previous = PART_TITLE[data.utterances[i - 1]?.phase ?? ''];
+                  return (
+                    <div key={u.id}>
+                      {part && part !== previous ? (
+                        <div className="pt-3 pb-1 text-xs font-semibold tracking-wide text-slate-400 uppercase">
+                          {part}
+                        </div>
+                      ) : null}
+                      <p>
+                        <b className={u.speaker === 'ai' ? 'text-indigo-600' : 'text-emerald-700'}>
+                          {u.speaker === 'ai' ? 'AI' : 'You'}:
+                        </b>{' '}
+                        {u.text}
+                      </p>
+                    </div>
+                  );
+                })}
               </div>
             </details>
           </Card>

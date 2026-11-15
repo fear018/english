@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import type { Settings, SessionPhase, UnitDetail } from '@engt/shared';
+import type { CueCard, Settings, SessionPhase, UnitDetail } from '@engt/shared';
 import type { AppConfig } from '../../../config/index.js';
 import type { Db } from '../../../db/client.js';
 import type { RecurringError } from '../../../db/schema/index.js';
@@ -36,6 +36,13 @@ import { generateHint } from '../../hints/service.js';
 import { resolveHint } from '../../hints/tracking.js';
 import { listSessionUsages } from '../../targets/repository.js';
 import { TargetTracker } from '../../targets/tracker.js';
+import {
+  coveredPoints,
+  monologueStats,
+  nextNudge,
+  shouldEndOnSilence,
+  type MonologueUtterance,
+} from '../../ielts/monologue.js';
 import type { CefrLevel } from '../../wordlist/wordlist.js';
 import type { LiveSessionApi, ModeController } from '../live-session.js';
 import { updateRollingSummary, type SessionRow, type UtteranceRow } from '../repository.js';
@@ -102,8 +109,10 @@ export interface PracticeDeps {
   settings: Settings;
   unit: UnitDetail;
   recurringErrors: RecurringError[];
-  /** Topic for free dialog (rotates per session). */
+  /** Session topic (rotates per session): the Part 2 cue card title. */
   topic: string;
+  /** The session's Part 2 cue card; null for units without cards (warm-up, then discussion). */
+  card: CueCard | null;
   /** Returns CEFR words above the allowed level in a text, or null when no word list is loaded. */
   findHardWords: ((text: string, maxLevel: CefrLevel) => Promise<string[]>) | null;
   now?: () => number;
@@ -114,9 +123,26 @@ export interface PracticeDeps {
 /** Words more than one level above the learner are too hard (T-25). */
 const MAX_WORD_LEVEL: Record<'B1' | 'B2', CefrLevel> = { B1: 'B2', B2: 'C1' };
 
+/** Phases where the AI talks with the learner (hints, word bank and corrections apply). */
+const DIALOG_PHASES: SessionPhase[] = ['warmup', 'discussion'];
+
+interface MonologueState {
+  startedAt: number;
+  utterances: MonologueUtterance[];
+  covered: number[];
+  closingNudged: boolean;
+  genericIndex: number;
+  /** Nudges in a row that got no speech. */
+  silentNudges: number;
+  /** End was requested while the learner was still mid-sentence. */
+  endRequested: boolean;
+}
+
 /**
- * Practice mode (T-25, T-27, T-30..T-35): 2-minute warm-up drill with one-line feedback, then
- * free dialog steered toward unit targets. Tiered hints on silence or request, live target tracking.
+ * Practice mode, shaped like IELTS Speaking in a relaxed, conversational way:
+ * Part 1 warm-up questions with one-line feedback → Part 2 cue card (prep, then a 1–2 minute talk
+ * with no AI replies, only nudges on pauses) → Part 3 discussion (broader questions, opinions).
+ * Tiered hints on silence or request, live target tracking and fix-and-repeat in Parts 1 and 3.
  */
 export class PracticeController implements ModeController {
   readonly hasDialog = true;
@@ -147,6 +173,14 @@ export class PracticeController implements ModeController {
   private readonly offeredPhrases: string[] = [];
   private wordBankUsed = 0;
   private readonly pending = new Set<Promise<void>>();
+  private monologue: MonologueState | null = null;
+  private cardSent = false;
+  /** The next reply reacts to the Part 2 talk and opens the discussion. */
+  private reactionPending = false;
+  private prepTimer: NodeJS.Timeout | undefined;
+  private speakTimer: NodeJS.Timeout | undefined;
+  private nudgeTimer: NodeJS.Timeout | undefined;
+  private endFallbackTimer: NodeJS.Timeout | undefined;
 
   constructor(private readonly deps: PracticeDeps) {
     this.now = deps.now ?? (() => Date.now());
@@ -180,11 +214,14 @@ export class PracticeController implements ModeController {
     this.api = api;
     const aiTurns = api.transcript().filter((t) => t.speaker === 'ai').length;
     if (aiTurns > 0) {
-      // Resumed session: estimate where the warm-up stopped.
-      const elapsed = this.now() - this.deps.session.startedAt.getTime();
+      // Resumed session: past the warm-up → discussion (an unfinished talk is not restarted).
+      const later = api
+        .transcript()
+        .some((t) => t.phase === 'cue_card' || t.phase === 'monologue' || t.phase === 'discussion');
       const prompts = this.deps.unit.warmupPrompts.length;
       this.warmupIndex = Math.min(aiTurns - 1, prompts - 1);
-      this.currentPhase = elapsed < WARMUP_DURATION_MS && aiTurns < prompts ? 'warmup' : 'free';
+      this.currentPhase = later ? 'discussion' : 'warmup';
+      this.cardSent = later;
     }
   }
 
@@ -226,11 +263,15 @@ export class PracticeController implements ModeController {
   /** Free-dialog reply. With a word list, the reply is buffered and regenerated once if too hard. */
   private partnerReply(instruction?: string): AsyncIterable<string> {
     const short = instruction ? undefined : this.lastAnswerIfShort();
+    const questions = this.deps.unit.discussionQuestions;
     const input: PartnerReplyInput = {
       context: this.context(),
       topic: this.deps.topic,
       ...(instruction ? { instruction } : {}),
       ...(short !== undefined ? { shortAnswerWords: short } : {}),
+      ...(this.currentPhase === 'discussion' && questions.length > 0
+        ? { discussion: { cardTitle: this.deps.card?.title ?? this.deps.topic, questions } }
+        : {}),
     };
     const options = { sessionId: this.deps.session.id };
     const findHardWords = this.deps.findHardWords;
@@ -280,15 +321,7 @@ export class PracticeController implements ModeController {
       this.currentPhase = 'warmup';
       this.warmupIndex = 0;
       const first = prompts[0];
-      if (!first) {
-        this.currentPhase = 'free';
-        return this.timed(
-          this.partnerReply(
-            'Greet the learner warmly in one sentence, then ask an opening question about the topic.',
-          ),
-          'partner_reply',
-        );
-      }
+      if (!first) return this.toPart2('Hey!');
       return chunked(
         `Hey! Quick warm-up first, a few easy questions about ${unitTopic(this.deps.unit.title)}. So, ${lowerFirst(first)}`,
       );
@@ -296,6 +329,8 @@ export class PracticeController implements ModeController {
 
     // Fix and repeat: wait until the learner repeated (or skipped) the corrected sentence.
     if (this.correction) return null;
+    // Part 2: the AI stays quiet while the learner prepares and talks.
+    if (this.currentPhase === 'cue_card' || this.currentPhase === 'monologue') return null;
     const answer = this.answer ?? lastUser;
     const resume = this.takeResume();
 
@@ -316,15 +351,17 @@ export class PracticeController implements ModeController {
         this.warmupIndex += 1;
         return chunked(`${feedback} ${next}`.trim());
       }
-      // T-27: warm-up is over, switch to free dialog on a unit topic.
-      this.currentPhase = 'free';
+      return this.toPart2(feedback);
+    }
+
+    if (this.reactionPending) {
+      this.reactionPending = false;
+      const talk = this.monologueText();
       return this.timed(
-        concatStreams(feedback ? `${feedback} ` : '', () =>
-          this.partnerReply(
-            'The warm-up is over. Move to a relaxed chat: say a very short, natural transition (like "Okay, enough quiz questions, let\'s just chat!"). The learner has just read a model story on the current topic, so invite them to tell their own version: ask the topic as one easy question about their life.',
-          ),
+        this.partnerReply(
+          `The learner just finished their Part 2 talk on "${this.deps.card?.title ?? this.deps.topic}". What they said: "${talk || '(almost nothing)'}". React warmly in one or two short sentences to one specific thing they said (no score, no corrections, no "great job" clichés). Then start the discussion with the first broad, easy question.`,
         ),
-        'warmup_transition',
+        'discussion_start',
       );
     }
 
@@ -340,10 +377,182 @@ export class PracticeController implements ModeController {
     return this.timed(this.partnerReply(), 'partner_reply');
   }
 
+  /** Warm-up is over: hand over the cue card (or go straight to the discussion without one). */
+  private toPart2(feedback: string): AsyncIterable<string> {
+    if (!this.deps.card) {
+      this.currentPhase = 'discussion';
+      return this.timed(
+        concatStreams(feedback ? `${feedback} ` : '', () =>
+          this.partnerReply(
+            'The warm-up is over. Say a very short, natural transition (like "Okay, enough quick questions, let\'s just chat!"), then ask the topic as one easy question about their life.',
+          ),
+        ),
+        'warmup_transition',
+      );
+    }
+    this.currentPhase = 'cue_card';
+    const t = this.deps.config.thresholds;
+    const minutes = Math.round(t.monologueSpeakSeconds / 60);
+    return chunked(
+      `${feedback} Okay, that's the warm-up! Now the main part: here's your card. Take a minute to think, then talk about it for up to ${minutes === 1 ? 'a minute' : `${minutes} minutes`}. I'll just listen and won't interrupt.`.trim(),
+    );
+  }
+
   onReplyDone(utterance: UtteranceRow): void {
     this.policy.newTurn();
+    if (this.currentPhase === 'cue_card' && !this.cardSent) {
+      this.sendCueCard();
+      return;
+    }
     this.runInBackground(() => this.maybeSummarize());
-    this.track(this.sendWordBank(utterance));
+    if (DIALOG_PHASES.includes(this.currentPhase)) this.track(this.sendWordBank(utterance));
+  }
+
+  /* ---------- Part 2: cue card and monologue ---------- */
+
+  private sendCueCard(): void {
+    const card = this.deps.card;
+    if (!card || !this.api) return;
+    const t = this.deps.config.thresholds;
+    this.cardSent = true;
+    this.api.send({
+      type: 'cue_card',
+      title: card.title,
+      points: card.points,
+      closing: card.closing,
+      prepSeconds: t.monologuePrepSeconds,
+      speakSeconds: t.monologueSpeakSeconds,
+    });
+    this.prepTimer = this.setTimer(() => {
+      this.prepTimer = undefined;
+      this.startMonologue();
+    }, t.monologuePrepSeconds * 1000);
+  }
+
+  onStartMonologue(): void {
+    this.startMonologue();
+  }
+
+  onEndMonologue(): void {
+    this.requestMonologueEnd();
+  }
+
+  private startMonologue(): void {
+    if (this.ended || this.currentPhase !== 'cue_card' || !this.deps.card) return;
+    this.clear('prepTimer');
+    this.currentPhase = 'monologue';
+    this.monologue = {
+      startedAt: this.now(),
+      utterances: [],
+      covered: [],
+      closingNudged: false,
+      genericIndex: 0,
+      silentNudges: 0,
+      endRequested: false,
+    };
+    this.sendMonologue('started', null);
+    this.speakTimer = this.setTimer(() => {
+      this.speakTimer = undefined;
+      this.requestMonologueEnd();
+    }, this.deps.config.thresholds.monologueSpeakSeconds * 1000);
+    if (!this.api?.isUserSpeaking()) this.armNudgeTimer();
+  }
+
+  private sendMonologue(status: 'started' | 'progress' | 'nudge' | 'done', text: string | null) {
+    const m = this.monologue;
+    const stats = monologueStats(m?.utterances ?? []);
+    this.api?.send({
+      type: 'monologue',
+      status,
+      text,
+      covered: m?.covered ?? [],
+      words: stats.words,
+      speakingMs: stats.speakingMs,
+    });
+  }
+
+  private monologueText(): string {
+    return (this.monologue?.utterances ?? []).map((u) => u.text).join(' ');
+  }
+
+  private addMonologueUtterance(utterance: UtteranceRow): void {
+    const m = this.monologue;
+    const card = this.deps.card;
+    if (!m || !card) return;
+    m.utterances.push({ text: utterance.text, startMs: utterance.startMs, endMs: utterance.endMs });
+    m.silentNudges = 0;
+    m.covered = coveredPoints(card, this.monologueText());
+    if (m.endRequested) {
+      this.finishMonologue();
+      return;
+    }
+    this.sendMonologue('progress', null);
+  }
+
+  private armNudgeTimer(): void {
+    this.clear('nudgeTimer');
+    if (this.ended || this.currentPhase !== 'monologue') return;
+    this.nudgeTimer = this.setTimer(() => {
+      this.nudgeTimer = undefined;
+      this.onMonologueSilence();
+    }, this.deps.config.thresholds.monologueNudgeMs);
+  }
+
+  private onMonologueSilence(): void {
+    const m = this.monologue;
+    const card = this.deps.card;
+    if (!m || !card || this.currentPhase !== 'monologue' || this.api?.isUserSpeaking()) return;
+    const elapsed = this.now() - m.startedAt;
+    if (
+      shouldEndOnSilence(elapsed, this.deps.config.thresholds.monologueMinSeconds, m.silentNudges)
+    ) {
+      this.requestMonologueEnd();
+      return;
+    }
+    const nudge = nextNudge(card, m.covered, m);
+    m.closingNudged = nudge.closingNudged;
+    m.genericIndex = nudge.genericIndex;
+    m.silentNudges += 1;
+    this.sendMonologue('nudge', nudge.text);
+    this.armNudgeTimer();
+  }
+
+  /** Ends the talk now, or after the sentence in progress reaches STT. */
+  private requestMonologueEnd(): void {
+    const m = this.monologue;
+    if (!m || this.currentPhase !== 'monologue' || m.endRequested) return;
+    if (this.api && (this.api.pendingUserText() || this.api.isUserSpeaking())) {
+      m.endRequested = true;
+      this.clear('nudgeTimer');
+      this.clear('speakTimer');
+      // Safety net if STT never closes the utterance.
+      this.endFallbackTimer = this.setTimer(() => {
+        this.endFallbackTimer = undefined;
+        if (this.currentPhase === 'monologue') {
+          this.finishMonologue();
+          this.api?.continueConversation();
+        }
+      }, 5000);
+      return;
+    }
+    this.finishMonologue();
+    this.api?.continueConversation();
+  }
+
+  /** Part 2 → Part 3. The next reply reacts to the talk and asks the first discussion question. */
+  private finishMonologue(): void {
+    for (const timer of ['prepTimer', 'speakTimer', 'nudgeTimer', 'endFallbackTimer'] as const) {
+      this.clear(timer);
+    }
+    this.currentPhase = 'discussion';
+    this.reactionPending = true;
+    this.sendMonologue('done', null);
+  }
+
+  private clear(name: 'prepTimer' | 'speakTimer' | 'nudgeTimer' | 'endFallbackTimer'): void {
+    const timer = this[name];
+    if (timer) this.clearTimer(timer);
+    this[name] = undefined;
   }
 
   /* ---------- speaking more: short answers and the word bank ---------- */
@@ -438,6 +647,16 @@ export class PracticeController implements ModeController {
 
   async onUserUtterance(utterance: UtteranceRow): Promise<void> {
     this.clearSilenceTimer();
+    if (this.currentPhase === 'cue_card' && this.cardSent) this.startMonologue();
+    if (this.currentPhase === 'monologue') {
+      // Part 2 talk: no corrections or hints, only vocabulary/grammar tracking.
+      this.addMonologueUtterance(utterance);
+      await this.tracker.trackVocab(utterance);
+      this.runInBackground(() =>
+        this.tracker.trackGrammar(utterance, this.deps.card?.title ?? null),
+      );
+      return;
+    }
     if (this.correction) {
       this.checkRepeat(utterance);
       return;
@@ -554,6 +773,7 @@ export class PracticeController implements ModeController {
   private armSilenceTimer(): void {
     this.clearSilenceTimer();
     if (this.ended || !this.api || this.correction) return;
+    if (!DIALOG_PHASES.includes(this.currentPhase)) return;
     const turn = this.api.turnState();
     if (turn.state !== 'user_turn' || turn.replyStreaming || this.api.isUserSpeaking()) return;
     this.silenceTimer = this.setTimer(() => {
@@ -569,9 +789,19 @@ export class PracticeController implements ModeController {
 
   onSpeechStart(): void {
     this.clearSilenceTimer();
+    // Talking during the preparation minute starts the Part 2 talk.
+    if (this.currentPhase === 'cue_card' && this.cardSent) this.startMonologue();
+    if (this.currentPhase === 'monologue') {
+      this.clear('nudgeTimer');
+      if (this.monologue) this.monologue.silentNudges = 0;
+    }
   }
 
   onSpeechEnd(): void {
+    if (this.currentPhase === 'monologue') {
+      if (!this.monologue?.endRequested) this.armNudgeTimer();
+      return;
+    }
     this.armSilenceTimer();
   }
 
@@ -583,6 +813,7 @@ export class PracticeController implements ModeController {
   async trigger(kind: HintTrigger): Promise<void> {
     const api = this.api;
     if (!api || this.ended || this.hintInFlight || this.correction) return;
+    if (!DIALOG_PHASES.includes(this.currentPhase)) return;
     if (api.turnState().state !== 'user_turn') return;
     // R-14: never replace a hint while the user is speaking.
     if (api.isUserSpeaking()) return;
@@ -655,6 +886,9 @@ export class PracticeController implements ModeController {
   async onEnd(): Promise<void> {
     this.ended = true;
     this.clearSilenceTimer();
+    for (const timer of ['prepTimer', 'speakTimer', 'nudgeTimer', 'endFallbackTimer'] as const) {
+      this.clear(timer);
+    }
     await Promise.all([...this.pending]);
     await this.background;
   }

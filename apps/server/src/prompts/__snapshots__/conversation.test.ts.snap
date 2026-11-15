@@ -34,7 +34,7 @@ Learner said: Yesterday I go to the shop and buyed some bread."
 `;
 
 exports[`partnerReplyPrompt > renders the expected prompt 1`] = `
-"# partner_reply v4 (fast)
+"# partner_reply v5 (fast)
 
 ## system
 

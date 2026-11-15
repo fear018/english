@@ -19,6 +19,10 @@ export const clientMessageSchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('hint_request') }),
   /** Skip repeating the current correction. */
   z.object({ type: z.literal('skip_correction') }),
+  /** Part 2: stop preparing and start talking now. */
+  z.object({ type: z.literal('start_monologue') }),
+  /** Part 2: the learner finished the talk. */
+  z.object({ type: z.literal('end_monologue') }),
   /** Browser VAD detected speech. `at` is client ms since session start. */
   z.object({ type: z.literal('speech_start'), at: z.number().nonnegative() }),
   /** Browser VAD detected the end of speech. */
@@ -31,7 +35,18 @@ export type ClientMessage = z.infer<typeof clientMessageSchema>;
 export const turnStateSchema = z.enum(['idle', 'ai_replying', 'user_turn', 'processing', 'ended']);
 export type TurnState = z.infer<typeof turnStateSchema>;
 
-export const sessionPhaseSchema = z.enum(['warmup', 'free', 'prep', 'record']);
+/**
+ * Practice: warmup (Part 1) → cue_card (Part 2 prep) → monologue (Part 2 talk) → discussion (Part 3).
+ * Vlog: prep, record.
+ */
+export const sessionPhaseSchema = z.enum([
+  'warmup',
+  'cue_card',
+  'monologue',
+  'discussion',
+  'prep',
+  'record',
+]);
 export type SessionPhase = z.infer<typeof sessionPhaseSchema>;
 
 export const wordTimingSchema = z.object({
@@ -152,6 +167,26 @@ export const serverMessageSchema = z.discriminatedUnion('type', [
     id: z.string(),
     status: z.enum(['waiting', 'try_again', 'done', 'skipped']),
   }),
+  /** Part 2 task: prepare, then talk without interruption. */
+  z.object({
+    type: z.literal('cue_card'),
+    title: z.string(),
+    points: z.array(z.string()),
+    closing: z.string(),
+    prepSeconds: z.number().int(),
+    speakSeconds: z.number().int(),
+  }),
+  /** Part 2 progress: talk started / a nudge on a pause / talk finished. */
+  z.object({
+    type: z.literal('monologue'),
+    status: z.enum(['started', 'progress', 'nudge', 'done']),
+    /** Nudge text (next point to talk about). */
+    text: z.string().nullable(),
+    /** Points of the card already covered (indexes). */
+    covered: z.array(z.number().int()),
+    words: z.number().int(),
+    speakingMs: z.number().int(),
+  }),
   z.object({ type: z.literal('session_ended'), sessionId: z.string() }),
 ]);
 export type ServerMessage = z.infer<typeof serverMessageSchema>;
@@ -177,6 +212,8 @@ export const utteranceSchema = z.object({
   text: z.string(),
   startMs: z.number().nullable(),
   endMs: z.number().nullable(),
+  /** Session phase when it was said (practice: warmup, monologue, discussion…). */
+  phase: z.string().nullable(),
 });
 export type Utterance = z.infer<typeof utteranceSchema>;
 

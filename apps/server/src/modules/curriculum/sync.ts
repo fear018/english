@@ -31,6 +31,8 @@ export async function syncCurriculum(db: Db, files: UnitFile[]): Promise<SyncRes
         vlogTheme: file.vlog_theme,
         conversationTopics: file.conversation_topics,
         warmupPrompts: file.warmup_prompts,
+        cueCards: file.cue_cards,
+        discussionQuestions: file.discussion_questions,
         deletedAt: null,
         updatedAt: now,
       };

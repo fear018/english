@@ -30,13 +30,17 @@ async function l3History(db: Db, limit: number, unitId?: string): Promise<number
   return rows.map((r) => r.l3);
 }
 
-/** Free-dialog topic of the next practice session: unit topics in rotation. */
+/**
+ * Topic of the next practice session: the unit's Part 2 cue cards in rotation (the topic is the
+ * card title), or the conversation topics for units without cards.
+ */
 export async function pickPracticeTopic(db: Db, unitId: string): Promise<string> {
   const [unit] = await db
-    .select({ topics: units.conversationTopics })
+    .select({ topics: units.conversationTopics, cards: units.cueCards })
     .from(units)
     .where(eq(units.id, unitId));
-  const topics = unit?.topics ?? [];
+  const cards = unit?.cards ?? [];
+  const topics = cards.length > 0 ? cards.map((c) => c.title) : (unit?.topics ?? []);
   const [row] = await db
     .select({ n: sql<number>`count(*)::int` })
     .from(sessions)

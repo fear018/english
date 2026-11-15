@@ -5,15 +5,17 @@ import { describe, expect, it } from 'vitest';
 import { CurriculumError, loadCurriculum } from './loader.js';
 
 describe('repository curriculum (T-13)', () => {
-  it('has 4 valid B1 units in order', async () => {
+  it('has 10 valid B1 units in order, each with IELTS parts', async () => {
     const units = await loadCurriculum();
-    expect(units.map((u) => u.order)).toEqual([1, 2, 3, 4]);
+    expect(units.map((u) => u.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
     for (const unit of units) {
       expect(unit.level).toBe('B1');
       expect(unit.grammar_targets.length).toBeGreaterThanOrEqual(1);
       expect(unit.vocab_targets).toHaveLength(10);
       expect(unit.conversation_topics).toHaveLength(5);
       expect(unit.warmup_prompts).toHaveLength(6);
+      expect(unit.cue_cards).toHaveLength(3);
+      expect(unit.discussion_questions).toHaveLength(8);
     }
   });
 });

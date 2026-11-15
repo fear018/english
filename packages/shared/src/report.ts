@@ -13,8 +13,23 @@ export const sessionMetricsSchema = z.object({
   /** Average words per learner answer. */
   avgAnswerWords: z.number(),
   longestAnswerWords: z.number().int(),
+  /** Part 2 talk (practice). */
+  monologueWords: z.number().int(),
+  monologueMs: z.number().int(),
+  /** Overall IELTS-style estimate (practice), null when not rated. */
+  estimatedBand: z.number().nullable(),
 });
 export type SessionMetrics = z.infer<typeof sessionMetricsSchema>;
+
+const criterionScoreSchema = z.object({ band: z.number(), comment: z.string() });
+
+export const speakingCriteriaSchema = z.object({
+  fluency: criterionScoreSchema,
+  lexical: criterionScoreSchema,
+  grammar: criterionScoreSchema,
+  tips: z.array(z.string()),
+});
+export type SpeakingCriteria = z.infer<typeof speakingCriteriaSchema>;
 
 export const analysisSchema = z.object({
   status: z.enum(['pending', 'done', 'failed']),
@@ -29,6 +44,8 @@ export const analysisSchema = z.object({
   rewrites: z.array(z.object({ original: z.string(), natural: z.string() })),
   newVocab: z.array(z.object({ word: z.string(), meaning: z.string(), example: z.string() })),
   cleanedTranscript: z.string().nullable(),
+  /** IELTS-style speaking estimate (practice sessions). */
+  criteria: speakingCriteriaSchema.nullable(),
 });
 export type Analysis = z.infer<typeof analysisSchema>;
 

@@ -1,3 +1,4 @@
+import { cardForTopic } from '../ielts/monologue.js';
 import { modelStorySchema, type ModelStoryResponse } from '@engt/shared';
 import { eq } from 'drizzle-orm';
 import type { FastifyBaseLogger } from 'fastify';
@@ -129,10 +130,12 @@ export class MaterialsService {
 
     const unit = await getUnitDetail(db, completionRules(config), session.unitId);
     const settings = await getSettings(db);
+    const topic = session.topic ?? unit?.conversationTopics[0] ?? 'everyday life';
     const input = {
       level: settings.level,
       unitTitle: unit?.title ?? session.unitId,
-      topic: session.topic ?? unit?.conversationTopics[0] ?? 'everyday life',
+      topic,
+      card: cardForTopic(unit?.cueCards ?? [], topic),
       grammar: (unit?.grammar ?? []).map((g) => ({ name: g.name, description: g.description })),
       vocab: (unit?.vocab ?? []).map((v) => v.lemma),
       speaker: pickSpeaker(session.id),

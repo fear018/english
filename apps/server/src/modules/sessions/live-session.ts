@@ -20,6 +20,8 @@ export interface TranscriptTurn {
   speaker: 'user' | 'ai';
   turnIndex: number;
   text: string;
+  /** Session phase when it was said (null for older sessions). */
+  phase?: string | null;
 }
 
 /** What a mode controller can do with the live session. */
@@ -57,6 +59,10 @@ export interface ModeController {
   onSpeechEnd?(): void;
   onHintRequest?(): void;
   onSkipCorrection?(): void;
+  /** Part 2: the learner wants to start talking before the preparation time is over. */
+  onStartMonologue?(): void;
+  /** Part 2: the learner says they are done talking. */
+  onEndMonologue?(): void;
   onTurnState?(context: TurnContext): void;
   onEnd?(): Promise<void> | void;
 }
@@ -134,7 +140,12 @@ export class LiveSession implements LiveSessionApi {
   /** Loads history (reconnects resume the transcript) and attaches the controller. */
   async init(): Promise<void> {
     const rows = await listUtterances(this.deps.db, this.session.id);
-    this.turns = rows.map((r) => ({ speaker: r.speaker, turnIndex: r.turnIndex, text: r.text }));
+    this.turns = rows.map((r) => ({
+      speaker: r.speaker,
+      turnIndex: r.turnIndex,
+      text: r.text,
+      phase: r.phase,
+    }));
     this.nextTurnIndex = rows.length > 0 ? Math.max(...rows.map((r) => r.turnIndex)) + 1 : 0;
     this.lastUserUtterance = [...rows].reverse().find((r) => r.speaker === 'user') ?? null;
     this.deps.controller.onAttach?.(this);
@@ -210,6 +221,12 @@ export class LiveSession implements LiveSessionApi {
         break;
       case 'skip_correction':
         this.deps.controller.onSkipCorrection?.();
+        break;
+      case 'start_monologue':
+        this.deps.controller.onStartMonologue?.();
+        break;
+      case 'end_monologue':
+        this.deps.controller.onEndMonologue?.();
         break;
       case 'speech_start':
         this.speaking = true;
@@ -290,6 +307,7 @@ export class LiveSession implements LiveSessionApi {
       .trim();
     if (!text) return;
     const turnIndex = this.nextTurnIndex++;
+    const phase = this.deps.controller.phase();
     const utterance = await insertUtterance(this.deps.db, {
       sessionId: this.session.id,
       speaker: 'user',
@@ -298,8 +316,9 @@ export class LiveSession implements LiveSessionApi {
       startMs: segments[0]?.startMs ?? null,
       endMs: segments.at(-1)?.endMs ?? null,
       words: segments.flatMap((s) => s.words),
+      phase,
     });
-    this.turns.push({ speaker: 'user', turnIndex, text });
+    this.turns.push({ speaker: 'user', turnIndex, text, phase });
     this.lastUserUtterance = utterance;
     this.send({ type: 'utterance_end', utteranceId: utterance.id, text, turnIndex });
     try {
@@ -335,13 +354,15 @@ export class LiveSession implements LiveSessionApi {
         return;
       }
       const turnIndex = this.nextTurnIndex++;
+      const phase = this.deps.controller.phase();
       const utterance = await insertUtterance(this.deps.db, {
         sessionId: this.session.id,
         speaker: 'ai',
         turnIndex,
         text,
+        phase,
       });
-      this.turns.push({ speaker: 'ai', turnIndex, text });
+      this.turns.push({ speaker: 'ai', turnIndex, text, phase });
       this.send({ type: 'ai_reply_done', replyId, utteranceId: utterance.id, text, turnIndex });
       await this.deps.controller.onReplyDone?.(utterance);
       this.dispatch({ type: 'reply_done' });

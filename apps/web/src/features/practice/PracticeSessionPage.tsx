@@ -1,3 +1,4 @@
+import type { SessionPhase } from '@engt/shared';
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import { useEndSession, useModelStory, useSession } from '../../api/sessions';
@@ -19,12 +20,15 @@ import {
 } from '../session/components';
 import { TranscriptPanel } from '../session/TranscriptPanel';
 import { useLiveStore } from '../session/useLiveSession';
+import { CueCardPanel, MonologueSummary } from './CueCardPanel';
 import { ModelStoryView } from './ModelStory';
 import { useSessionRunner } from '../session/useSessionRunner';
 
-const PHASE_LABEL = {
-  warmup: 'Warm-up',
-  free: 'Free talk',
+const PHASE_LABEL: Record<SessionPhase, string> = {
+  warmup: 'Part 1 · Warm-up',
+  cue_card: 'Part 2 · Get ready',
+  monologue: 'Part 2 · Your talk',
+  discussion: 'Part 3 · Discussion',
   prep: 'Vlog prep',
   record: 'Recording',
 };
@@ -51,6 +55,7 @@ export function PracticeSessionPage() {
   }
   const end = useEndSession();
   const phase = useLiveStore((s) => s.phase);
+  const part2 = phase === 'cue_card' || phase === 'monologue';
   const turnState = useLiveStore((s) => s.turnState);
   const elapsed = useElapsed(mic.status === 'listening' && !ended);
   const settings = useSettings();
@@ -62,6 +67,8 @@ export function PracticeSessionPage() {
       if (event.code !== 'Space' || event.repeat) return;
       const target = event.target as HTMLElement | null;
       if (target && ['INPUT', 'TEXTAREA', 'SELECT', 'BUTTON'].includes(target.tagName)) return;
+      // No hints during the Part 2 talk.
+      if (useLiveStore.getState().phase === 'monologue') return;
       event.preventDefault();
       live.requestHint();
     };
@@ -94,7 +101,8 @@ export function PracticeSessionPage() {
               Before you talk: a model story
             </h1>
             <p className="mt-1 text-sm text-slate-500">
-              Read how someone talks about today’s topic, then tell your own version.
+              Today: a few warm-up questions, then a card to talk about for 1–2 minutes, then a chat
+              about it. Read how someone answers today’s card, then tell your own version.
             </p>
           </div>
           <Button onClick={() => void startTalking()} disabled={!ready}>
@@ -149,10 +157,19 @@ export function PracticeSessionPage() {
         <SessionError />
         {mic.error ? <ErrorMessage error={new Error(mic.error)} /> : null}
 
+        <CueCardPanel onStart={live.startMonologue} onEnd={live.endMonologue} />
+        <MonologueSummary />
+
         <Card className="space-y-6">
           <AiMessages />
           <div className="flex items-center justify-between gap-4 border-t border-slate-100 pt-4">
-            <TurnIndicator speaking={mic.speaking} />
+            {part2 ? (
+              <span className="text-sm text-slate-500">
+                {phase === 'cue_card' ? 'Take a minute to think' : 'Talking — I’m just listening'}
+              </span>
+            ) : (
+              <TurnIndicator speaking={mic.speaking} />
+            )}
             <span className="text-xs text-slate-400">
               {mic.status === 'requesting'
                 ? 'Allow microphone access…'
@@ -163,17 +180,24 @@ export function PracticeSessionPage() {
                     : live.connection}
             </span>
           </div>
-          <LiveUserText />
-          <WordBank />
-          <AnswerMeter goal={runtimeGoal} />
+          {part2 ? null : (
+            <>
+              <LiveUserText />
+              <WordBank />
+              <AnswerMeter goal={runtimeGoal} />
+            </>
+          )}
         </Card>
 
-        <CorrectionCard onSkip={live.skipCorrection} />
-
-        <HintCard
-          onRequest={live.requestHint}
-          disabled={turnState !== 'user_turn' || mic.speaking}
-        />
+        {part2 ? null : (
+          <>
+            <CorrectionCard onSkip={live.skipCorrection} />
+            <HintCard
+              onRequest={live.requestHint}
+              disabled={turnState !== 'user_turn' || mic.speaking}
+            />
+          </>
+        )}
 
         {story.data?.story ? (
           <details className="rounded-xl border border-slate-200 bg-white px-4 py-3">

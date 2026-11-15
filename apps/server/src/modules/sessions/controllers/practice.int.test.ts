@@ -69,17 +69,21 @@ async function setup(
   sttEvents: MockSttEvent[],
   transport = llmScript(),
   settings?: { hintSilenceMs: number },
+  configOverrides: Record<string, string> = {},
 ) {
   const { db } = testDb.client;
   await syncCurriculum(db, [unitFixture()]);
   if (settings) {
     await db.update(settingsTable).set({ hintSilenceMs: settings.hintSilenceMs });
   }
-  app = await buildTestApp({
-    db,
-    llm: mockLlm(transport),
-    stt: new MockSttProvider({ mode: 'timed', events: sttEvents }),
-  });
+  app = await buildTestApp(
+    {
+      db,
+      llm: mockLlm(transport),
+      stt: new MockSttProvider({ mode: 'timed', events: sttEvents }),
+    },
+    configOverrides,
+  );
   await app.listen({ port: 0, host: '127.0.0.1' });
   const res = await app.inject({
     method: 'POST',
@@ -110,27 +114,85 @@ describe('practice session', () => {
     expect(rows.map((r) => r.speaker)).toEqual(['ai', 'user', 'ai']);
   });
 
-  it('switches to free dialog after the last warm-up prompt (T-27, T-25)', async () => {
-    const { socket, transport } = await setup(
+  it('runs Part 1 → Part 2 (cue card, talk without replies) → Part 3 discussion', async () => {
+    const { session, socket, transport } = await setup([
+      ...utterances(
+        [
+          'I get up at seven and have a quick breakfast at home.',
+          'I cook about twice a week, usually on the weekend.',
+        ],
+        150,
+        400,
+      ),
+      { at: 2000, type: 'final', text: 'So I get up at seven and I take the bus to work.' },
+      { at: 2030, type: 'utterance_end' },
+      { at: 2400, type: 'final', text: 'In the evening I usually cook and watch a show.' },
+      { at: 2430, type: 'utterance_end' },
+    ]);
+    const transition = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 4);
+    expect(transition.text).toContain("Okay, that's the warm-up!");
+    const card = await socket.waitFor('cue_card');
+    expect(card).toMatchObject({
+      title: 'Describe a normal weekday in your life.',
+      prepSeconds: 60,
+      speakSeconds: 120,
+    });
+    socket.send({ type: 'start_monologue' });
+    await socket.waitFor('monologue', (m) => m.status === 'started');
+    const progress = await socket.waitFor(
+      'monologue',
+      (m) => m.status === 'progress' && m.covered.length === 3,
+    );
+    expect(progress.words).toBeGreaterThan(15);
+    socket.send({ type: 'end_monologue' });
+    const done = await socket.waitFor('monologue', (m) => m.status === 'done');
+    expect(done.covered).toEqual([0, 1, 2]);
+
+    const reaction = await socket.waitFor('ai_reply_done', (m) => m.turnIndex > 4);
+    expect(reaction.text).toBe('Nice. What do you usually do in the evening?');
+    const partner = transport.calls.filter((c) => c.purpose === 'partner_reply').at(-1);
+    expect(partner?.system).toContain('like IELTS Speaking Part 3');
+    expect(partner?.system).toContain('just finished their Part 2 talk');
+    expect(partner?.system).toContain('Why are some people morning people?');
+    expect(socket.messages.filter((m) => m.type === 'turn_state').at(-1)).toMatchObject({
+      phase: 'discussion',
+    });
+    // The talk gets no AI replies and no corrections.
+    expect(transport.calls.filter((c) => c.purpose === 'correction')).toHaveLength(2);
+    const rows = await listUtterances(testDb.client.db, session.id);
+    expect(rows.map((r) => `${r.speaker}:${r.phase}`)).toEqual([
+      'ai:warmup',
+      'user:warmup',
+      'ai:warmup',
+      'user:warmup',
+      'ai:cue_card',
+      'user:monologue',
+      'user:monologue',
+      'ai:discussion',
+    ]);
+  });
+
+  it('starts the talk after the prep time, nudges on pauses and ends on long silence', async () => {
+    const { socket } = await setup(
       utterances(
         [
           'I get up at seven and have a quick breakfast at home.',
           'I cook about twice a week, usually on the weekend.',
-          'I really like quiet evenings with a good book.',
         ],
         150,
-        500,
+        400,
       ),
+      llmScript(),
+      undefined,
+      { MONOLOGUE_PREP_SECONDS: '0', MONOLOGUE_NUDGE_MS: '200', MONOLOGUE_MIN_SECONDS: '0' },
     );
-    const transition = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 4);
-    expect(transition.text).toBe('Perfect! Nice. What do you usually do in the evening?');
-    const free = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 6);
-    expect(free.text).toBe('Nice. What do you usually do in the evening?');
-    const last = socket.messages.filter((m) => m.type === 'turn_state').at(-1);
-    expect(last).toMatchObject({ phase: 'free' });
-    const partner = transport.calls.find((c) => c.purpose === 'partner_reply');
-    expect(partner?.system).toContain('Grammar targets');
-    expect(partner?.messages.at(-1)?.role).toBe('user');
+    await socket.waitFor('cue_card');
+    await socket.waitFor('monologue', (m) => m.status === 'started');
+    const nudge = await socket.waitFor('monologue', (m) => m.status === 'nudge');
+    expect(nudge.text).toBe('Maybe talk about what time you get up.');
+    await socket.waitFor('monologue', (m) => m.status === 'done');
+    const reaction = await socket.waitFor('ai_reply_done', (m) => m.turnIndex > 4);
+    expect(reaction.text).toBe('Nice. What do you usually do in the evening?');
   });
 
   it('tracks vocab and grammar targets live (T-34, T-35)', async () => {

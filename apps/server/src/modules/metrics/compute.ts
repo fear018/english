@@ -1,4 +1,5 @@
 import { lemmas, tokenize } from '../../lib/text.js';
+import { MONOLOGUE_PHASES } from '../ielts/band.js';
 
 export interface MetricsInput {
   userUtterances: {
@@ -6,10 +7,14 @@ export interface MetricsInput {
     startMs: number | null;
     endMs: number | null;
     words: { start: number; end: number }[] | null;
+    /** Session phase (practice): Part 2 talk utterances are counted separately. */
+    phase?: string | null;
   }[];
   errorCount: number;
   hintLevels: number[];
   grammarUsages: { correct: boolean }[];
+  /** Overall IELTS-style estimate from the analysis, when there is one. */
+  estimatedBand?: number | null;
 }
 
 export interface SessionMetricsValues {
@@ -22,6 +27,9 @@ export interface SessionMetricsValues {
   targetAccuracy: number | null;
   avgAnswerWords: number;
   longestAnswerWords: number;
+  monologueWords: number;
+  monologueMs: number;
+  estimatedBand: number | null;
 }
 
 /** Speaking time of one utterance: STT segment span, else word span, else 0. */
@@ -51,7 +59,12 @@ export function computeSessionMetrics(input: MetricsInput): SessionMetricsValues
   const correct = input.grammarUsages.filter((u) => u.correct).length;
   const targetAccuracy =
     input.grammarUsages.length > 0 ? round(correct / input.grammarUsages.length, 3) : null;
-  const answerWords = input.userUtterances.map((u) => tokenize(u.text).length).filter((n) => n > 0);
+  // Answers = dialog turns; the Part 2 talk is one long monologue split by pauses.
+  const monologue = input.userUtterances.filter((u) => MONOLOGUE_PHASES.has(u.phase ?? ''));
+  const answerWords = input.userUtterances
+    .filter((u) => !MONOLOGUE_PHASES.has(u.phase ?? ''))
+    .map((u) => tokenize(u.text).length)
+    .filter((n) => n > 0);
   const avgAnswerWords =
     answerWords.length > 0 ? round(answerWords.reduce((a, b) => a + b, 0) / answerWords.length) : 0;
   const longestAnswerWords = answerWords.length > 0 ? Math.max(...answerWords) : 0;
@@ -65,5 +78,8 @@ export function computeSessionMetrics(input: MetricsInput): SessionMetricsValues
     targetAccuracy,
     avgAnswerWords,
     longestAnswerWords,
+    monologueWords: monologue.reduce((sum, u) => sum + tokenize(u.text).length, 0),
+    monologueMs: monologue.reduce((sum, u) => sum + utteranceMs(u), 0),
+    estimatedBand: input.estimatedBand ?? null,
   };
 }

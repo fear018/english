@@ -19,6 +19,33 @@
     "Have you ever worked on a project you really loved?",
     "How long have you worked at your current job?"
   ],
+  "cue_cards": [
+    {
+      "title": "Describe a project you're working on or finished recently.",
+      "points": ["what the project is", "who you're working with", "what you've already done"],
+      "closing": "and explain what's been the hardest part."
+    },
+    {
+      "title": "Describe a busy week you had at work or school.",
+      "points": ["when it was", "what you had to do", "how you managed your time"],
+      "closing": "and explain how you felt at the end of it."
+    },
+    {
+      "title": "Describe something new you've learned at work.",
+      "points": ["what it is", "how you learned it", "how you use it now"],
+      "closing": "and explain why it's useful."
+    }
+  ],
+  "discussion_questions": [
+    "What makes a job enjoyable for most people?",
+    "Is it better to work in a team or on your own? Why?",
+    "Why do some people work late all the time? Is that a good thing?",
+    "How has working from home changed people's lives?",
+    "What's more important in a job: the salary or the people you work with?",
+    "Do you think people will work fewer hours in the future? Why?",
+    "How can someone avoid burning out at work?",
+    "What skills do young people need most for jobs today?"
+  ],
   "grammar_targets": [
     {
       "id": "present-perfect-just-already-yet",

@@ -1,0 +1,129 @@
+{
+  "id": "tech-daily-life",
+  "order": 7,
+  "title": "Tech in daily life",
+  "level": "B1",
+  "vlog_theme": "How I use my phone and tech in a normal day",
+  "conversation_topics": [
+    "How you use your phone during the day",
+    "Apps you can't live without",
+    "Screen time and taking breaks",
+    "Online shopping and delivery",
+    "How tech changed the way you work or study"
+  ],
+  "warmup_prompts": [
+    "What's the first thing you do with your phone in the morning?",
+    "Which app do you use the most?",
+    "Do you think you use your phone too much?",
+    "How do you usually keep in touch with friends?",
+    "Do you prefer shopping online or in stores?",
+    "What happens if you forget your phone at home?"
+  ],
+  "cue_cards": [
+    {
+      "title": "Describe an app or website you use a lot.",
+      "points": ["what it is", "how often you use it", "what you use it for"],
+      "closing": "and explain why it's useful for you."
+    },
+    {
+      "title": "Describe a time when technology made your life easier.",
+      "points": ["when it was", "what you were trying to do", "how technology helped"],
+      "closing": "and explain how you felt about it."
+    },
+    {
+      "title": "Describe a time you took a break from your phone or the internet.",
+      "points": ["when it was", "why you did it", "what you did instead"],
+      "closing": "and explain how it felt."
+    }
+  ],
+  "discussion_questions": [
+    "Do you think people spend too much time on their phones? Why?",
+    "What are the good and bad sides of social media?",
+    "If kids get phones very young, what can happen?",
+    "Is online shopping better than going to stores? Why or why not?",
+    "How has technology changed the way people work?",
+    "Should there be rules about screen time for kids?",
+    "Do you think technology makes people more or less social?",
+    "What new technology do you think will change our lives the most?"
+  ],
+  "grammar_targets": [
+    {
+      "id": "first-conditional",
+      "name": "Real conditions: if + present, will",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: first conditional",
+      "description": "Talk about real possible situations: If I don't turn off notifications, I'll never get anything done. If it's cheaper online, I'll buy it there.",
+      "examples": [
+        "If I leave my phone at home, I'll feel kind of lost.",
+        "If you turn off notifications, you'll focus better.",
+        "If it rains, I'll just order food.",
+        "What will you do if your phone dies?"
+      ],
+      "detection_hint": "Count a use when the learner uses if + present tense with will / 'll / won't (or an imperative or can) for a real possible situation. Correct: present in the if-part. Mark incorrect: will in the if-part (\"if I will go\"), or past forms for a real future situation where it changes the meaning."
+    },
+    {
+      "id": "zero-conditional",
+      "name": "General truths: if / when + present, present",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: zero conditional",
+      "description": "Talk about what always happens: If I check my phone at night, I can't sleep. When I'm bored, I scroll on Instagram.",
+      "examples": [
+        "If I check my phone at night, I can't sleep.",
+        "When I'm bored, I just scroll.",
+        "If you don't charge it, it dies by lunch.",
+        "When I travel, I use maps all the time."
+      ],
+      "detection_hint": "Count a use when the learner uses if / when + present with a present result for something that is generally true or always happens. Mark incorrect: wrong verb forms (\"if I checks\"), or will mixed in where it breaks the general meaning is fine in casual speech, so do not mark it."
+    }
+  ],
+  "vocab_targets": [
+    {
+      "lemma": "screen time",
+      "pos": "noun",
+      "example": "My screen time is kind of crazy."
+    },
+    {
+      "lemma": "scroll",
+      "pos": "verb",
+      "example": "I scroll way too much before bed."
+    },
+    {
+      "lemma": "be glued to",
+      "pos": "phrase",
+      "example": "I'm always glued to my phone."
+    },
+    {
+      "lemma": "notification",
+      "pos": "noun",
+      "example": "I turned off most notifications."
+    },
+    {
+      "lemma": "on the go",
+      "pos": "phrase",
+      "example": "I usually check emails on the go."
+    },
+    {
+      "lemma": "waste of time",
+      "pos": "phrase",
+      "example": "Honestly, some apps are a waste of time."
+    },
+    {
+      "lemma": "take a break",
+      "pos": "phrase",
+      "example": "I try to take a break from my phone on weekends."
+    },
+    {
+      "lemma": "turn off",
+      "pos": "phrasal_verb",
+      "example": "I turn off my phone at night."
+    },
+    {
+      "lemma": "convenient",
+      "pos": "adjective",
+      "example": "Online shopping is super convenient."
+    },
+    {
+      "lemma": "addicted to",
+      "pos": "phrase",
+      "example": "I think I'm a little addicted to my phone."
+    }
+  ]
+}

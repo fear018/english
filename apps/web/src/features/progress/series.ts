@@ -1,7 +1,14 @@
 import type { ProgressPoint, SessionMetrics } from '@engt/shared';
 
 export type MetricKey =
-  'avgAnswerWords' | 'wpm' | 'uniqueLemmas' | 'errorsPer100' | 'l3Share' | 'targetAccuracy';
+  | 'estimatedBand'
+  | 'monologueWords'
+  | 'avgAnswerWords'
+  | 'wpm'
+  | 'uniqueLemmas'
+  | 'errorsPer100'
+  | 'l3Share'
+  | 'targetAccuracy';
 
 export interface MetricDef {
   key: MetricKey;
@@ -10,11 +17,26 @@ export interface MetricDef {
   format: (value: number) => string;
   /** Whether lower is better (for the comparison arrow). */
   lowerIsBetter: boolean;
+  /** 0 means "not measured" (e.g. no Part 2 talk in vlog sessions): shown as a gap. */
+  zeroIsMissing?: boolean;
 }
 
 const pct = (v: number) => `${Math.round(v * 100)}%`;
 
 export const METRICS: MetricDef[] = [
+  {
+    key: 'estimatedBand',
+    title: 'Speaking band (IELTS-style estimate)',
+    format: (v) => v.toFixed(1),
+    lowerIsBetter: false,
+  },
+  {
+    key: 'monologueWords',
+    title: 'Words in the Part 2 talk',
+    format: (v) => String(Math.round(v)),
+    lowerIsBetter: false,
+    zeroIsMissing: true,
+  },
   {
     key: 'avgAnswerWords',
     title: 'Words per answer',
@@ -60,7 +82,8 @@ export interface ChartRow {
 
 function metricValue(metrics: SessionMetrics, key: MetricKey): number | null {
   const value = metrics[key];
-  return value === null ? null : value;
+  if (value === 0 && METRICS.find((m) => m.key === key)?.zeroIsMissing) return null;
+  return value;
 }
 
 /** One row per session in time order; the value sits in the column of its mode. */

@@ -37,6 +37,11 @@ export interface AppConfig {
     shortAnswerWords: number;
     /** Target words per answer shown live. */
     answerGoalWords: number;
+    /** Part 2 (cue card): preparation and speaking time, earliest auto-end, silence before a nudge. */
+    monologuePrepSeconds: number;
+    monologueSpeakSeconds: number;
+    monologueMinSeconds: number;
+    monologueNudgeMs: number;
   };
 }
 
@@ -99,6 +104,10 @@ export function loadConfig(source: Record<string, string | undefined> = process.
       vlogOverlayMaxWords: e.VLOG_OVERLAY_MAX_WORDS,
       shortAnswerWords: e.SHORT_ANSWER_WORDS,
       answerGoalWords: e.ANSWER_GOAL_WORDS,
+      monologuePrepSeconds: e.MONOLOGUE_PREP_SECONDS,
+      monologueSpeakSeconds: e.MONOLOGUE_SPEAK_SECONDS,
+      monologueMinSeconds: e.MONOLOGUE_MIN_SECONDS,
+      monologueNudgeMs: e.MONOLOGUE_NUDGE_MS,
     },
   };
 }

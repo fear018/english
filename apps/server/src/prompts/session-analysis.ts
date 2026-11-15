@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { AMERICAN_USAGE_OK, SPOKEN_STYLE } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const SESSION_ANALYSIS_VERSION = 3;
+export const SESSION_ANALYSIS_VERSION = 4;
 
 export const ERROR_CATEGORIES = [
   'verb tense',
@@ -19,6 +19,18 @@ export const ERROR_CATEGORIES = [
   'question form',
   'other',
 ] as const;
+
+const criterionSchema = z.object({
+  band: z.number().min(0).max(9),
+  comment: z.string().min(1),
+});
+
+export const criteriaSchema = z.object({
+  fluency: criterionSchema,
+  lexical: criterionSchema,
+  grammar: criterionSchema,
+  tips: z.array(z.string().min(1)).max(4),
+});
 
 export const sessionAnalysisSchema = z.object({
   errors: z
@@ -39,6 +51,8 @@ export const sessionAnalysisSchema = z.object({
     .max(10),
   /** Only for vlog recordings (T-48). */
   cleanedTranscript: z.string().optional(),
+  /** IELTS-style estimate (practice sessions only). */
+  criteria: criteriaSchema.optional(),
 });
 export type SessionAnalysisOutput = z.infer<typeof sessionAnalysisSchema>;
 
@@ -48,8 +62,18 @@ export interface SessionAnalysisInput {
   unitTitle: string;
   grammarNames: string[];
   /** Learner utterances in order; AI turns are context only. */
-  turns: { speaker: 'user' | 'ai'; text: string }[];
+  turns: { speaker: 'user' | 'ai'; text: string; phase?: string | null }[];
   includeCleanedTranscript: boolean;
+  /** Practice sessions: add the IELTS-style criteria estimate. */
+  includeCriteria: boolean;
+}
+
+function turnLabel(turn: SessionAnalysisInput['turns'][number]): string {
+  if (turn.speaker === 'ai') return 'AI';
+  if (turn.phase === 'warmup') return 'LEARNER (Part 1)';
+  if (turn.phase === 'monologue' || turn.phase === 'cue_card') return 'LEARNER (Part 2 talk)';
+  if (turn.phase === 'discussion') return 'LEARNER (Part 3)';
+  return 'LEARNER';
 }
 
 /** Post-session analysis with LLM_MODEL_MAIN (T-36, T-48). */
@@ -79,15 +103,19 @@ export const sessionAnalysisPrompt: PromptDefinition<SessionAnalysisInput, Sessi
         input.includeCleanedTranscript
           ? "- cleanedTranscript: the learner's full monologue with errors corrected and fillers removed, keeping their own words, casual voice and order (it must still sound spoken, not written). Split into paragraphs."
           : '',
+        input.includeCriteria
+          ? [
+              '- criteria: an ESTIMATE in the style of the IELTS Speaking band descriptors, from the LEARNER lines only (the session has Part 1 short answers, a Part 2 talk and a Part 3 discussion). Pronunciation is not rated (only a transcript is available). For each of fluency (fluency and coherence: speaking at length, few long pauses or self-corrections, linking ideas with simple connectors like "so", "because", "and then"), lexical (lexical resource: range, natural chunks and phrasal verbs, paraphrasing when a word is missing) and grammar (grammatical range and accuracy: mix of simple and complex sentences, how many errors and whether they block meaning) give band (a number from 3 to 9 in steps of 0.5) and comment (one short, honest sentence in simple English). Natural casual American forms are good, not a weakness. Rate fairly: most B1 learners are around 4.5 to 5.5, B2 around 5.5 to 6.5.',
+              '- tips: 2 or 3 concrete things to do next session to move up a band (e.g. "In Part 2, add one small story with when and who.").',
+            ].join('\n')
+          : '',
       ]
         .filter((line) => line !== '')
         .join('\n'),
       messages: [
         {
           role: 'user',
-          content: input.turns
-            .map((t) => `${t.speaker === 'user' ? 'LEARNER' : 'AI'}: ${t.text}`)
-            .join('\n'),
+          content: input.turns.map((t) => `${turnLabel(t)}: ${t.text}`).join('\n'),
         },
       ],
     }),

@@ -9,6 +9,7 @@ import { findWordsAboveLevel, hasWordlist } from '../../wordlist/wordlist.js';
 import type { ModeController } from '../live-session.js';
 import { pickPracticeTopic } from '../create.js';
 import type { SessionRow } from '../repository.js';
+import { cardForTopic } from '../../ielts/monologue.js';
 import { PracticeController } from './practice.js';
 import { VlogPrepController } from './vlog-prep.js';
 import { VlogRecordController } from './vlog-record.js';
@@ -31,6 +32,7 @@ export async function createModeController(
       const unit = await getUnitDetail(db, completionRules(config), session.unitId);
       if (!unit) throw new Error(`Unit ${session.unitId} not found`);
       const wordlist = await hasWordlist(db);
+      const topic = session.topic ?? (await pickPracticeTopic(db, session.unitId));
       const controller = new PracticeController({
         db,
         llm,
@@ -39,7 +41,8 @@ export async function createModeController(
         settings: await getSettings(db),
         unit,
         recurringErrors: await getRecurringErrors(db),
-        topic: session.topic ?? (await pickPracticeTopic(db, session.unitId)),
+        topic,
+        card: cardForTopic(unit.cueCards, topic),
         findHardWords: wordlist
           ? async (text, maxLevel) =>
               (await findWordsAboveLevel(db, text, maxLevel)).map((w) => w.word)

@@ -57,6 +57,11 @@ export const envSchema = z
     SHORT_ANSWER_WORDS: count(8),
     ANSWER_GOAL_WORDS: count(15),
 
+    MONOLOGUE_PREP_SECONDS: count(60),
+    MONOLOGUE_SPEAK_SECONDS: count(120),
+    MONOLOGUE_MIN_SECONDS: count(45),
+    MONOLOGUE_NUDGE_MS: ms(6000),
+
     VLOG_PAUSE_MS: ms(2500),
     VLOG_OVERLAY_MAX_WORDS: count(8),
   })

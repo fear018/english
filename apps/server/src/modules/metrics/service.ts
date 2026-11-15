@@ -11,6 +11,7 @@ export async function computeAndStoreMetrics(
   db: Db,
   sessionId: string,
   errorCount: number,
+  estimatedBand: number | null = null,
 ): Promise<SessionMetricsValues> {
   const utterances = (await listUtterances(db, sessionId)).filter((u) => u.speaker === 'user');
   const hints = await listSessionHints(db, sessionId);
@@ -24,10 +25,12 @@ export async function computeAndStoreMetrics(
       startMs: u.startMs,
       endMs: u.endMs,
       words: u.words,
+      phase: u.phase,
     })),
     errorCount,
     hintLevels: hints.map((h) => h.level),
     grammarUsages: grammar,
+    estimatedBand,
   });
   await db
     .insert(sessionMetrics)

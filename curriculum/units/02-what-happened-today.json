@@ -19,6 +19,33 @@
     "Did anything funny or weird happen this week?",
     "What was the first thing you did when you woke up?"
   ],
+  "cue_cards": [
+    {
+      "title": "Describe a day when something unexpected happened.",
+      "points": ["when it was", "what you were doing when it happened", "what happened next"],
+      "closing": "and explain how you felt about it."
+    },
+    {
+      "title": "Describe a funny or awkward moment you had recently.",
+      "points": ["where you were", "who was there", "what happened"],
+      "closing": "and explain why it was funny or awkward."
+    },
+    {
+      "title": "Describe a small problem you had and how you dealt with it.",
+      "points": ["what the problem was", "when it happened", "what you did"],
+      "closing": "and explain what you learned from it."
+    }
+  ],
+  "discussion_questions": [
+    "Why do people like telling stories about funny or awkward moments?",
+    "Do you think small problems can actually be good for us? Why?",
+    "How do people usually share what happened in their day: in person, by text, or on social media?",
+    "Is it better to plan your day or to just go with the flow?",
+    "Why do some people stay calm when something goes wrong, and others freak out?",
+    "Do you think people remember bad days more than good days? Why?",
+    "How has the way people tell stories changed with phones and social media?",
+    "What makes a story interesting to listen to?"
+  ],
   "grammar_targets": [
     {
       "id": "past-simple",

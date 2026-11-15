@@ -36,7 +36,7 @@ function dialogController(replies: string[]): ModeController {
   let i = 0;
   return {
     hasDialog: true,
-    phase: () => 'free',
+    phase: () => 'discussion',
     nextReply: () => words(replies[i++] ?? 'OK.'),
   };
 }

@@ -19,6 +19,37 @@
     "Is there anything you always do before bed?",
     "How often do you work out?"
   ],
+  "cue_cards": [
+    {
+      "title": "Describe a normal weekday in your life.",
+      "points": [
+        "what time you get up and what you do first",
+        "how you get to work or school",
+        "what you usually do in the evening"
+      ],
+      "closing": "and explain what you like or don't like about your routine."
+    },
+    {
+      "title": "Describe a habit you have that you're happy about.",
+      "points": ["what the habit is", "when you started it", "how often you do it"],
+      "closing": "and explain how it makes your life better."
+    },
+    {
+      "title": "Describe your favorite time of the day.",
+      "points": ["what time it is", "where you usually are", "what you usually do then"],
+      "closing": "and explain why you like it so much."
+    }
+  ],
+  "discussion_questions": [
+    "Why do you think some people are morning people and others aren't?",
+    "Is it better to have the same routine every day, or to do different things? Why?",
+    "How are weekdays different from weekends for most people where you live?",
+    "Do you think people today are busier than ten years ago? Why or why not?",
+    "What's one small habit that can really change someone's day?",
+    "Should companies let people choose their own working hours? Why?",
+    "How do people usually relax after work in your country?",
+    "Is it easy or hard to change a habit? What makes it hard?"
+  ],
   "grammar_targets": [
     {
       "id": "present-simple-routines",

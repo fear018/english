@@ -28,8 +28,8 @@ function strip<T extends { updatedAt?: Date }>(rows: T[]) {
 describe('syncCurriculum', () => {
   it('syncs the repository curriculum', async () => {
     const result = await syncCurriculum(testDb.client.db, await loadCurriculum());
-    expect(result.units).toBe(4);
-    expect(result.vocabTargets).toBe(40);
+    expect(result.units).toBe(10);
+    expect(result.vocabTargets).toBe(100);
   });
 
   it('is idempotent', async () => {

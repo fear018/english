@@ -73,8 +73,11 @@ describe('model story', () => {
     expect(body.story?.monologue).toHaveLength(7);
     const call = transport.calls.find((c) => c.purpose === 'model_story');
     expect(call?.tier).toBe('main');
-    // The session topic is stored and used for the story.
-    expect(call?.messages[0]?.content).toContain('Topic: mornings');
+    // The session topic is the unit's cue card; the story is a model answer to it.
+    expect(call?.messages[0]?.content).toContain(
+      'Cue card:\nDescribe a normal weekday in your life.',
+    );
+    expect(call?.system).toContain('cover every point of the card');
   });
 
   it('marks the story failed after a retry and lets the session go on', async () => {

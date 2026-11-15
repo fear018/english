@@ -28,6 +28,7 @@ export function toUtterance(row: UtteranceRow): Utterance {
     text: row.text,
     startMs: row.startMs,
     endMs: row.endMs,
+    phase: row.phase,
   };
 }
 
@@ -97,6 +98,8 @@ export async function insertUtterance(
     startMs?: number | null;
     endMs?: number | null;
     words?: WordTiming[] | null;
+    /** Session phase when the utterance was made (practice: warmup, monologue, discussion…). */
+    phase?: string | null;
   },
 ): Promise<UtteranceRow> {
   const [row] = await db
@@ -109,6 +112,7 @@ export async function insertUtterance(
       startMs: values.startMs ?? null,
       endMs: values.endMs ?? null,
       words: values.words ?? null,
+      phase: values.phase ?? null,
     })
     .returning();
   if (!row) throw new Error('Utterance insert returned no row');

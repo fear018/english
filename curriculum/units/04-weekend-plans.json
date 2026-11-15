@@ -19,6 +19,33 @@
     "What will you do if it rains?",
     "What are you going to cook or eat this weekend?"
   ],
+  "cue_cards": [
+    {
+      "title": "Describe your plans for next weekend.",
+      "points": ["what you're going to do", "who you're doing it with", "where you're going"],
+      "closing": "and explain why you're looking forward to it."
+    },
+    {
+      "title": "Describe a trip or event you've already booked or planned.",
+      "points": ["what it is", "when it's happening", "what you need to do before it"],
+      "closing": "and explain why you chose it."
+    },
+    {
+      "title": "Describe a perfect weekend for you.",
+      "points": ["where you'd be", "what you'd do", "who you'd spend it with"],
+      "closing": "and explain why it would be perfect."
+    }
+  ],
+  "discussion_questions": [
+    "Do you think it's better to plan your weekends or keep them free? Why?",
+    "How do people in your city usually spend their weekends?",
+    "Why do some people feel tired even after a weekend?",
+    "Has the way people spend free time changed in the last few years? How?",
+    "Is it better to spend weekends with family or with friends?",
+    "Do you think a three-day weekend would be a good idea? Why?",
+    "Why do people like making plans with others instead of alone?",
+    "What kind of weekend activities are good for your health?"
+  ],
   "grammar_targets": [
     {
       "id": "going-to-plans",

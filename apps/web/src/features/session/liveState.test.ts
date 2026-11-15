@@ -154,3 +154,56 @@ describe('applyServerMessage', () => {
     expect(state.ended).toBe(true);
   });
 });
+
+describe('Part 2 (cue card and talk)', () => {
+  const card: ServerMessage = {
+    type: 'cue_card',
+    title: 'Describe a place you love.',
+    points: ['where it is', 'what you do there'],
+    closing: 'and explain why you love it.',
+    prepSeconds: 60,
+    speakSeconds: 120,
+  };
+  const monologue = (
+    status: 'started' | 'progress' | 'nudge' | 'done',
+    extra: Partial<{ text: string | null; covered: number[]; words: number }> = {},
+  ): ServerMessage => ({
+    type: 'monologue',
+    status,
+    text: extra.text ?? null,
+    covered: extra.covered ?? [],
+    words: extra.words ?? 0,
+    speakingMs: 0,
+  });
+
+  it('moves through prep, talk and discussion', () => {
+    let state = applyServerMessage(initialLiveState, card);
+    expect(state.phase).toBe('cue_card');
+    expect(state.cueCard?.title).toBe('Describe a place you love.');
+    state = applyServerMessage(state, monologue('started'));
+    expect(state.phase).toBe('monologue');
+    state = applyServerMessage(
+      state,
+      monologue('nudge', { text: 'Maybe talk about where it is.' }),
+    );
+    expect(state.monologue.nudge).toBe('Maybe talk about where it is.');
+    state = applyServerMessage(state, monologue('progress', { covered: [0], words: 30 }));
+    expect(state.monologue).toMatchObject({ covered: [0], words: 30, nudge: null });
+    state = applyServerMessage(state, monologue('done', { covered: [0, 1], words: 120 }));
+    expect(state.phase).toBe('discussion');
+    expect(state.monologue.status).toBe('done');
+  });
+
+  it('does not count talk utterances as answers', () => {
+    let state = applyServerMessage(initialLiveState, card);
+    state = applyServerMessage(state, monologue('started'));
+    state = applyServerMessage(state, {
+      type: 'utterance_end',
+      utteranceId: 'u1',
+      text: 'It is a small park near my place.',
+      turnIndex: 5,
+    });
+    expect(state.answerWords).toEqual([]);
+    expect(state.entries).toHaveLength(1);
+  });
+});

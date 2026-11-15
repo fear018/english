@@ -140,6 +140,17 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   in `repeat` mode (settings.correctionMode) the controller returns no reply until the learner's
   next utterance matches (`isRepeatOf`, similarity ≥ 0.7), 2 attempts or `skip_correction`.
   Repetitions are not tracked as answers. Warm-up feedback uses the same check.
+- **IELTS-style practice** (practice controller + pure `modules/ielts/monologue.ts`, `band.ts`):
+  phases `warmup` (Part 1) → `cue_card` (prep, `MONOLOGUE_PREP_SECONDS`) → `monologue` (Part 2
+  talk, up to `MONOLOGUE_SPEAK_SECONDS`, no AI replies/corrections/hints, nudges after
+  `MONOLOGUE_NUDGE_MS` of silence, auto-end after an unanswered nudge once
+  `MONOLOGUE_MIN_SECONDS` passed) → `discussion` (Part 3, partner prompt gets the unit's
+  `discussion_questions`). The session `topic` is the rotated cue card title (`pickPracticeTopic`,
+  `cardForTopic`). Utterances store their `phase`. Client messages `start_monologue` /
+  `end_monologue`; server messages `cue_card` / `monologue`. The analysis adds `criteria`
+  (fluency, lexical, grammar bands snapped to 0.5 within 3–9, no pronunciation, labelled an
+  estimate); metrics store `monologueWords`, `monologueMs`, `estimatedBand`. Units without cue
+  cards go from the warm-up straight to the discussion.
 - **Model story** (`modules/materials`): generated on practice session creation from the session
-  `topic`; the strict `modelStorySchema` is for the API, `modelStoryLlmSchema` (with preprocess)
+  `topic` (a model answer to the session's cue card); the strict `modelStorySchema` is for the API, `modelStoryLlmSchema` (with preprocess)
   only for parsing model output — the response serializer cannot encode transforms.
