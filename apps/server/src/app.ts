@@ -87,7 +87,7 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
   await app.register(reviewRoutes, { db: deps.db, stt: deps.stt });
   await app.register(todayRoutes, { db: deps.db, config });
   await app.register(knowledgeRoutes, { db: deps.db, config });
-  await app.register(storyRoutes, { db: deps.db, llm: deps.llm, config });
+  await app.register(storyRoutes, { db: deps.db, config });
   await app.register(vlogRoutes, { db: deps.db, llm: deps.llm, config, mediaDir: deps.mediaDir });
   await app.register(sessionRoutes, {
     db: deps.db,

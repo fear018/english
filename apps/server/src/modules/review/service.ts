@@ -87,21 +87,6 @@ export async function addWordCards(
   );
 }
 
-/** A word tapped in a story reader becomes a word card (no duplicates). */
-export async function addStoryWordCard(
-  db: Db,
-  word: { lemma: string; meaning: string; ru: string; example: string },
-): Promise<{ added: number; skipped: number }> {
-  return insertCards(db, [
-    {
-      type: 'word',
-      front: word.lemma,
-      back: `${word.meaning} (${word.ru})\nExample: ${word.example}`,
-      sourceSessionId: null,
-    },
-  ]);
-}
-
 export async function listDue(db: Db, now: Date, limit = 50): Promise<ReviewItemRow[]> {
   return db
     .select()

@@ -177,21 +177,6 @@ export const stories = pgTable(
   (table) => [index('stories_order_idx').on(table.order)],
 );
 
-/** Cached in-context translations for the story reader. */
-export const translations = pgTable(
-  'translations',
-  {
-    id: serial('id').primaryKey(),
-    text: text('text').notNull(),
-    context: text('context').notNull(),
-    lemma: text('lemma').notNull(),
-    meaning: text('meaning').notNull(),
-    ru: text('ru').notNull(),
-    createdAt: createdAt(),
-  },
-  (table) => [uniqueIndex('translations_text_context_uq').on(table.text, table.context)],
-);
-
 /** id is `${unitId}:${key}` so it stays stable and unique across units. */
 export const grammarTargets = pgTable(
   'grammar_targets',
@@ -580,5 +565,4 @@ export const TABLE_NAMES = [
   'grammar_item_usages',
   'session_materials',
   'stories',
-  'translations',
 ] as const;

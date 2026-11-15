@@ -77,8 +77,7 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
   **say it again out loud** (Settings → Corrections: fix and repeat / show only / off). Under each
   question a **word bank** offers chunks you can use; a meter shows your words per answer.
 - **Stories** — short everyday stories (A2–C1, same casual American English) built to cover the
-  Oxford 5000 words, each word in about three stories. Tap a word, or select a phrase, to see its
-  translation in this sentence without leaving the page, and add it to review. Then **retell it**
+  Oxford 5000 words, each word in about three stories, with a list of key words under each. Then **retell it**
   out loud (a card with the main points, 30 seconds to look, then a short chat about it). The
   report shows which of the story's key words you used. Retellings don't count toward unit
   completion.

@@ -69,30 +69,3 @@ export const storyDetailSchema = storySummarySchema.extend({
   questions: z.array(z.string()),
 });
 export type StoryDetail = z.infer<typeof storyDetailSchema>;
-
-/** Translate a word or short phrase in context (reader popover). */
-export const translateBodySchema = z.object({
-  text: z.string().trim().min(1).max(80),
-  /** The sentence it appears in. */
-  context: z.string().trim().min(1).max(600),
-});
-export type TranslateBody = z.infer<typeof translateBodySchema>;
-
-export const translateResponseSchema = z.object({
-  text: z.string(),
-  lemma: z.string(),
-  meaning: z.string(),
-  ru: z.string(),
-  level: cefrLevelSchema.nullable(),
-});
-export type TranslateResponse = z.infer<typeof translateResponseSchema>;
-
-/** Add a word from a story to review. */
-export const addStoryWordBodySchema = z.object({
-  storyId: z.string().min(1),
-  lemma: z.string().trim().min(1).max(80),
-  meaning: z.string().trim().min(1).max(300),
-  ru: z.string().trim().min(1).max(200),
-  example: z.string().trim().min(1).max(600),
-});
-export type AddStoryWordBody = z.infer<typeof addStoryWordBodySchema>;

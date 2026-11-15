@@ -1,11 +1,7 @@
 import {
-  addStoryWordBodySchema,
-  addWordsResponseSchema,
   sessionSchema,
   storyDetailSchema,
   storyListResponseSchema,
-  translateBodySchema,
-  translateResponseSchema,
   type StoryLevel,
 } from '@engt/shared';
 import { and, asc, eq, inArray, isNotNull, isNull, sql } from 'drizzle-orm';
@@ -13,12 +9,8 @@ import type { FastifyPluginAsyncZod } from 'fastify-type-provider-zod';
 import { z } from 'zod';
 import type { AppConfig } from '../../config/index.js';
 import type { Db } from '../../db/client.js';
-import { sessions, stories, translations, units, vocabLevels } from '../../db/schema/index.js';
+import { sessions, stories, units, vocabLevels } from '../../db/schema/index.js';
 import { AppError } from '../../lib/errors.js';
-import { runJsonPrompt } from '../../prompts/types.js';
-import { translatePrompt } from '../../prompts/translate.js';
-import type { LlmClient } from '../../providers/llm/index.js';
-import { addStoryWordCard } from '../review/service.js';
 import { createSessionForUnit } from '../sessions/create.js';
 import { toSession } from '../sessions/repository.js';
 import { cefrIndex, type CefrLevel } from '../wordlist/wordlist.js';
@@ -42,10 +34,10 @@ async function levelsOf(db: Db, words: string[]): Promise<Map<string, CefrLevel>
   return result;
 }
 
-/** Reading stories with in-context translation and retelling (speaking) sessions. */
-export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; llm: LlmClient; config: AppConfig }> = (
+/** Reading stories and retelling (speaking) sessions. */
+export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> = (
   app,
-  { db, llm, config },
+  { db, config },
 ) => {
   async function summaries(where?: ReturnType<typeof eq>) {
     const rows = await db
@@ -126,45 +118,6 @@ export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; llm: LlmClient; config
         { topic: story.title, storyId: story.id, allowLocked: true },
       );
       return reply.status(201).send(toSession(row));
-    },
-  );
-
-  /** In-context translation of a tapped word or selected phrase (cached). */
-  app.post(
-    '/api/translate',
-    { schema: { body: translateBodySchema, response: { 200: translateResponseSchema } } },
-    async (request) => {
-      const text = request.body.text.replace(/\s+/g, ' ').trim();
-      const context = request.body.context.replace(/\s+/g, ' ').trim();
-      const key = text.toLowerCase();
-      const [cached] = await db
-        .select()
-        .from(translations)
-        .where(and(eq(translations.text, key), eq(translations.context, context)));
-      let result = cached ? { lemma: cached.lemma, meaning: cached.meaning, ru: cached.ru } : null;
-      if (!result) {
-        const fresh = await runJsonPrompt(llm, translatePrompt, { text, context });
-        result = {
-          lemma: fresh.lemma.trim().toLowerCase(),
-          meaning: fresh.meaning.trim(),
-          ru: fresh.ru.trim(),
-        };
-        await db
-          .insert(translations)
-          .values({ text: key, context, ...result })
-          .onConflictDoNothing();
-      }
-      const levels = await levelsOf(db, [result.lemma]);
-      return { text, ...result, level: levels.get(result.lemma) ?? null };
-    },
-  );
-
-  app.post(
-    '/api/review/story-word',
-    { schema: { body: addStoryWordBodySchema, response: { 200: addWordsResponseSchema } } },
-    async (request) => {
-      await requireStory(request.body.storyId);
-      return addStoryWordCard(db, request.body);
     },
   );
 

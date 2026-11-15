@@ -19,7 +19,7 @@ export function LevelBadge({ level }: { level: StoryLevel }) {
   );
 }
 
-/** Graded reading stories: read with tap-to-translate, then retell out loud. */
+/** Graded reading stories: read, then retell out loud. */
 export function StoriesPage() {
   const stories = useStories();
   const [level, setLevel] = useState<StoryLevel | 'all'>('all');
@@ -30,7 +30,7 @@ export function StoriesPage() {
     <>
       <PageHeader
         title="Stories"
-        subtitle="Short everyday stories with the Oxford 5000 words. Tap any word to translate it, then retell the story out loud."
+        subtitle="Short everyday stories with the Oxford 5000 words. Read one, then retell it out loud."
       />
       {stories.isLoading ? <Spinner /> : null}
       {stories.error ? <ErrorMessage error={stories.error} /> : null}

@@ -39,29 +39,12 @@ They ordered pizza.
 The end."
 `;
 
-exports[`story prompts > renders the translation prompt (fast tier) 1`] = `
-"# translate v2 (fast)
-
-## system
-
-You help a Russian-speaking learner of American English read a story. Explain the word or phrase they tapped, as it is used in this sentence.
-Return JSON:
-- lemma: the dictionary form in lowercase. If the tapped word is part of a phrasal verb or a common phrase in this sentence ("figured it out", "ended up"), give the whole phrase ("figure out").
-- meaning: its meaning in THIS sentence in simple English, max 12 words.
-- ru: how a Russian speaker would naturally say it in THIS situation, not a literal dictionary word (a phone that "buzzed" → "завибрировал", not "зажужжал"). 1 to 4 words; for a phrase, a short natural phrase.
-
-## user
-
-Tapped: "ended up"
-Sentence: They ended up ordering pizza."
-`;
-
 exports[`story prompts > renders the writer prompt 1`] = `
-"# story v2 (main)
+"# story v3 (main)
 
 ## system
 
-You write short graded stories for an adult learning to SPEAK natural American English. The learner reads the story, taps unknown words for a translation, then retells it out loud.
+You write short graded stories for an adult learning to SPEAK natural American English. The learner reads the story (key words are listed under it), then retells it out loud.
 Register: natural spoken American English, the way regular, friendly, educated Americans really talk day to day. Warm, casual, clear and direct.
 - Reference for the tone (examples only, topics are everyday life, not tech): people in the TV show "Silicon Valley", a friendly American YouTuber, coworkers chatting at lunch. Plain and clear, never fancy. No swearing, no quoting shows.
 - Always use contractions (I'm, you're, it's, didn't, I'd, gonna only when it sounds natural in speech).

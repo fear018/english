@@ -2,13 +2,12 @@ import {
   sessionSchema,
   storyDetailSchema,
   storyListResponseSchema,
-  translateResponseSchema,
   type StoryFile,
 } from '@engt/shared';
 import { eq } from 'drizzle-orm';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { App } from '../../app.js';
-import { reviewItems, unitProgress } from '../../db/schema/index.js';
+import { unitProgress } from '../../db/schema/index.js';
 import { MockLlmTransport } from '../../providers/llm/index.js';
 import { MockSttProvider } from '../../providers/stt/index.js';
 import { buildTestApp, mockLlm } from '../../test/app.js';
@@ -96,38 +95,6 @@ describe('stories', () => {
     expect(detail.glossary.map((g) => g.lemma)).toEqual(['end up', 'smoke alarm']);
     expect(detail.retellPoints).toHaveLength(3);
     expect((await server.inject('/api/stories/nope')).statusCode).toBe(404);
-  });
-
-  it('translates in context once and caches it, and adds words to review', async () => {
-    const transport = new MockLlmTransport().on(
-      'translate',
-      JSON.stringify({ lemma: 'Fall Asleep', meaning: 'start sleeping', ru: 'заснуть' }),
-    );
-    const server = await setup(transport);
-    const body = { text: 'asleep', context: 'He set a timer, but he fell asleep on the couch.' };
-    for (let i = 0; i < 2; i++) {
-      const res = await server.inject({ method: 'POST', url: '/api/translate', payload: body });
-      expect(translateResponseSchema.parse(res.json())).toMatchObject({
-        lemma: 'fall asleep',
-        ru: 'заснуть',
-      });
-    }
-    expect(transport.calls.filter((c) => c.purpose === 'translate')).toHaveLength(1);
-
-    const add = await server.inject({
-      method: 'POST',
-      url: '/api/review/story-word',
-      payload: {
-        storyId: story.id,
-        lemma: 'fall asleep',
-        meaning: 'start sleeping',
-        ru: 'заснуть',
-        example: body.context,
-      },
-    });
-    expect(add.json()).toEqual({ added: 1, skipped: 0 });
-    const cards = await testDb.client.db.select().from(reviewItems);
-    expect(cards[0]).toMatchObject({ type: 'word', front: 'fall asleep', sourceSessionId: null });
   });
 
   it('retells a story: card with its points, no warm-up, report shows story words', async () => {

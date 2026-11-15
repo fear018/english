@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { SPOKEN_STYLE, styleBlock } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const STORY_VERSION = 2;
+export const STORY_VERSION = 3;
 export const STORY_EDIT_VERSION = 2;
 
 /** Recurring characters, so the stories read like a light series. */
@@ -63,7 +63,7 @@ export const storyPrompt: PromptDefinition<StoryInput, StoryDraft> = {
   outputSchema: storyDraftSchema,
   render: (input) => ({
     system: [
-      'You write short graded stories for an adult learning to SPEAK natural American English. The learner reads the story, taps unknown words for a translation, then retells it out loud.',
+      'You write short graded stories for an adult learning to SPEAK natural American English. The learner reads the story (key words are listed under it), then retells it out loud.',
       levelLines(input.level),
       '',
       'What makes a good story here:',
