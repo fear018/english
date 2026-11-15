@@ -4,7 +4,12 @@ import { describe, expect, it } from 'vitest';
 import { parseCsv, parseCsvObjects } from '../../lib/csv.js';
 import * as grammarModule from './grammar.js';
 import { firstLevel, parseGrammarProfile } from './grammar.js';
-import { DEFAULT_PROFILES_DIR, parseVocabularyProfiles, PROFILE_FILES } from './import.js';
+import {
+  DEFAULT_PROFILES_DIR,
+  parseOxfordList,
+  parseVocabularyProfiles,
+  PROFILE_FILES,
+} from './import.js';
 
 const read = (file: string) => readFileSync(join(DEFAULT_PROFILES_DIR, file), 'utf8');
 
@@ -44,6 +49,27 @@ describe('vocabulary profiles (A1–C2)', () => {
     expect(rows.some((r) => r.word === 'am')).toBe(true);
     expect(rows.every((r) => !/\s|\//.test(r.word))).toBe(true);
     expect(rows.find((r) => r.word === 'abandon')?.level).toBe('B1');
+  });
+});
+
+describe('Oxford 3000 / 5000', () => {
+  const rows = parseOxfordList(read(PROFILE_FILES.oxford));
+  const words = new Set(rows.map((r) => r.word));
+
+  it('has about 5000 single words from A1 to C1', () => {
+    expect(words.size).toBeGreaterThan(4800);
+    expect(new Set(rows.map((r) => r.level))).toEqual(new Set(['A1', 'A2', 'B1', 'B2', 'C1']));
+    expect(rows.every((r) => /^[a-z][a-z'-]*$/.test(r.word))).toBe(true);
+  });
+
+  it('keeps Oxford levels, normalizes apostrophes and skips multi-word headwords', () => {
+    const level = (word: string, pos: string) =>
+      rows.find((r) => r.word === word && r.pos === pos)?.level;
+    expect(level('afford', 'v.')).toBe('B1');
+    expect(level('wildlife', 'n.')).toBe('B2');
+    expect(level('well-being', 'n.')).toBe('C1');
+    expect(words.has("o'clock")).toBe(true);
+    expect(words.has('ice cream')).toBe(false);
   });
 });
 

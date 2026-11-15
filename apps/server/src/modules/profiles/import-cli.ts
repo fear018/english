@@ -14,7 +14,7 @@ async function main(): Promise<void> {
       .map(([level, n]) => `${level} ${n}`)
       .join(', ');
     console.log(
-      `[profiles] ${result.words} words (${levels}), ${result.grammarItems} grammar items`,
+      `[profiles] ${result.words} words (${levels}; ${result.oxfordWords} from the Oxford 5000), ${result.grammarItems} grammar items`,
     );
   } finally {
     await client.close();

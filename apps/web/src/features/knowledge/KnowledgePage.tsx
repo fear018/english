@@ -11,7 +11,7 @@ import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxi
 import { useKnowledge } from '../../api/knowledge';
 import { Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
 import { b1Plus, BAND_COLORS, toShareRows, type ShareRow } from './cefr';
-import { GrammarProfile, VocabularyByLevel } from './ProfileSections';
+import { GrammarProfile, OxfordProgressCard, VocabularyByLevel } from './ProfileSections';
 
 /* ---------- shared bits ---------- */
 
@@ -380,8 +380,17 @@ export function KnowledgePage() {
               sub={`${data.grammar.filter((g) => g.status === 'practising').length} in progress`}
             />
             <Stat
-              label="Unit words used"
-              value={`${data.words.filter((w) => w.uses > 0).length} / ${data.words.length}`}
+              label="Oxford 5000 words used"
+              value={
+                data.profile.oxford
+                  ? `${data.profile.oxford.used} / ${data.profile.oxford.total.toLocaleString()}`
+                  : '—'
+              }
+              sub={
+                data.profile.oxford
+                  ? `unit target words: ${data.words.filter((w) => w.uses > 0).length} / ${data.words.length}`
+                  : 'run pnpm profiles:import'
+              }
             />
             <Stat
               label="Review words known"
@@ -399,6 +408,7 @@ export function KnowledgePage() {
           {data.profile.available ? (
             <>
               <GrammarProfile profile={data.profile} />
+              {data.profile.oxford ? <OxfordProgressCard oxford={data.profile.oxford} /> : null}
               <VocabularyByLevel profile={data.profile} />
             </>
           ) : (

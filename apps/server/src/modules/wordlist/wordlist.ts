@@ -71,15 +71,21 @@ export function parseWordlistCsv(text: string): { rows: WordlistRow[]; errors: s
   return { rows, errors };
 }
 
-export async function importWordlist(db: Db, rows: WordlistRow[]): Promise<number> {
+export type WordlistSource = 'oxford' | 'profile' | 'custom';
+
+export async function importWordlist(
+  db: Db,
+  rows: WordlistRow[],
+  source: WordlistSource = 'custom',
+): Promise<number> {
   const chunk = 1000;
   for (let i = 0; i < rows.length; i += chunk) {
     await db
       .insert(vocabLevels)
-      .values(rows.slice(i, i + chunk))
+      .values(rows.slice(i, i + chunk).map((row) => ({ ...row, source })))
       .onConflictDoUpdate({
         target: [vocabLevels.word, vocabLevels.pos],
-        set: { level: sql`excluded.level` },
+        set: { level: sql`excluded.level`, source: sql`excluded.source` },
       });
   }
   return rows.length;

@@ -431,6 +431,8 @@ export const vocabLevels = pgTable(
     word: text('word').notNull(),
     pos: text('pos').notNull().default(''),
     level: cefrLevelEnum('level').notNull(),
+    /** oxford = Oxford 3000/5000; profile = CEFR-J / Octanove; custom = pnpm wordlist:import. */
+    source: text('source').notNull().default('profile'),
   },
   (table) => [uniqueIndex('vocab_levels_word_pos_uq').on(table.word, table.pos)],
 );

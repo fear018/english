@@ -1,14 +1,15 @@
 import { knowledgeResponseSchema } from '@engt/shared';
-import { sql } from 'drizzle-orm';
+import { eq, sql } from 'drizzle-orm';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { App } from '../../app.js';
-import { grammarProfileItems, sessions, utterances } from '../../db/schema/index.js';
+import { grammarProfileItems, sessions, utterances, vocabLevels } from '../../db/schema/index.js';
 import { MockLlmTransport } from '../../providers/llm/index.js';
 import { buildTestApp, mockLlm } from '../../test/app.js';
 import { useTestDb } from '../../test/db.js';
 import { unitFixture } from '../../test/fixtures.js';
 import { syncCurriculum } from '../curriculum/sync.js';
 import { detectGrammarProfile } from './detection.js';
+import { importWordlist } from '../wordlist/wordlist.js';
 import { importProfiles } from './import.js';
 
 const testDb = useTestDb();
@@ -42,6 +43,17 @@ describe('CEFR profiles', () => {
     expect(Object.values(first.wordsByLevel).every((n) => n > 500)).toBe(true);
     const [row] = await db.select({ n: sql<number>`count(*)::int` }).from(grammarProfileItems);
     expect(row?.n).toBe(262);
+  });
+
+  it('prefers Oxford levels and keeps custom word lists on re-import', async () => {
+    const { db } = testDb.client;
+    await importWordlist(db, [{ word: 'zzcustom', pos: 'noun', level: 'B1' }]);
+    const result = await importProfiles(db);
+    expect(result.oxfordWords).toBeGreaterThan(4800);
+    const abandon = await db.select().from(vocabLevels).where(eq(vocabLevels.word, 'abandon'));
+    expect(abandon.map((r) => [r.source, r.level])).toEqual([['oxford', 'B2']]);
+    const custom = await db.select().from(vocabLevels).where(eq(vocabLevels.word, 'zzcustom'));
+    expect(custom).toHaveLength(1);
   });
 
   it('detects profile grammar after a session and reports levels on the knowledge page', async () => {
@@ -94,5 +106,9 @@ describe('CEFR profiles', () => {
     expect(body.profile.vocab.reduce((sum, v) => sum + v.used, 0)).toBeGreaterThan(3);
     expect(body.profile.vocab.every((v) => v.listSize > 500)).toBe(true);
     expect(body.cefr.available).toBe(true);
+    // Oxford 5000: levels A1–C1, at least the words said above are counted.
+    expect(body.profile.oxford?.total).toBeGreaterThan(4800);
+    expect(body.profile.oxford?.levels.map((l) => l.level)).toEqual(['A1', 'A2', 'B1', 'B2', 'C1']);
+    expect(body.profile.oxford?.used).toBeGreaterThan(0);
   });
 });

@@ -101,10 +101,17 @@ export const knowledgeRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig 
 
       /* ---------- word list levels ---------- */
       const levelRows = await db
-        .select({ word: vocabLevels.word, level: vocabLevels.level })
+        .select({ word: vocabLevels.word, level: vocabLevels.level, source: vocabLevels.source })
         .from(vocabLevels);
       const lowest = new Map<string, CefrLevel>();
+      const oxfordLevel = new Map<string, CefrLevel>();
       for (const row of levelRows) {
+        if (row.source === 'oxford') {
+          const current = oxfordLevel.get(row.word);
+          if (!current || cefrIndex(row.level) < cefrIndex(current)) {
+            oxfordLevel.set(row.word, row.level);
+          }
+        }
         const current = lowest.get(row.word);
         if (!current || cefrIndex(row.level) < cefrIndex(current)) lowest.set(row.word, row.level);
       }
@@ -261,12 +268,33 @@ export const knowledgeRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig 
         };
       });
 
+      const oxfordUsed = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
+      const oxfordSize = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
+      for (const level of oxfordLevel.values()) oxfordSize[level] += 1;
+      for (const word of wordCounts.keys()) {
+        const level = oxfordLevel.get(word);
+        if (level) oxfordUsed[level] += 1;
+      }
+      const oxford =
+        oxfordLevel.size > 0
+          ? {
+              used: Object.values(oxfordUsed).reduce((a, b) => a + b, 0),
+              total: oxfordLevel.size,
+              levels: CEFR_LEVELS.filter((l) => oxfordSize[l] > 0).map((level) => ({
+                level,
+                used: oxfordUsed[level],
+                listSize: oxfordSize[level],
+              })),
+            }
+          : null;
+
       return {
         profile: {
           available: profileItems.length > 0 || lowest.size > 0,
           masteredAt: PROFILE_MASTERED_AT,
           grammar: profileGrammar,
           vocab: profileVocab,
+          oxford,
         },
         grammar,
         words,

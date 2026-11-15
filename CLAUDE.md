@@ -124,7 +124,9 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   pause detection. VAD assets are copied to `apps/web/public/vad` by `predev`/`prebuild`.
 - Integration tests that need precise timing should wait for state (`expect.poll`,
   `TestSocket.waitFor`) rather than assume message timing.
-- **CEFR profiles** (`modules/profiles`): `data/profiles` holds the CEFR-J vocabulary (A1–B2),
+- **CEFR profiles** (`modules/profiles`): `data/profiles` holds the Oxford 5000 (`oxford-5000.csv`,
+  A1–C1; its levels win, `vocab_levels.source = 'oxford'`; the Grammar & Words page shows Oxford
+  progress), the CEFR-J vocabulary (A1–B2),
   Octanove (C1–C2) and CEFR-J grammar profile CSVs (licences in its README). Grammar item level =
   EGP column first, then Core Inventory, then CEFR-J; 21 items have editorial levels. After each
   practice/vlog session `detectGrammarProfile` (main model) stores `grammar_item_usages` for items

@@ -1,0 +1,1 @@
+ALTER TABLE "vocab_levels" ADD COLUMN "source" text DEFAULT 'profile' NOT NULL;

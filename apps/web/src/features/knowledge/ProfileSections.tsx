@@ -190,8 +190,9 @@ export function VocabularyByLevel({ profile }: { profile: Profile }) {
     <Card>
       <h2 className="mb-1 font-semibold">Vocabulary A1–C2</h2>
       <p className="mb-4 text-sm text-slate-500">
-        Different words you have used in all sessions, by CEFR level (CEFR-J and Octanove word
-        lists, {profile.vocab.reduce((s, v) => s + v.listSize, 0).toLocaleString()} words).
+        Different words you have used in all sessions, by CEFR level (Oxford 5000 levels first, then
+        the CEFR-J and Octanove lists;{' '}
+        {profile.vocab.reduce((s, v) => s + v.listSize, 0).toLocaleString()} words).
       </p>
       <table className="w-full text-sm">
         <thead className="text-left text-xs text-slate-500">
@@ -236,6 +237,48 @@ export function VocabularyByLevel({ profile }: { profile: Profile }) {
           ))}
         </tbody>
       </table>
+    </Card>
+  );
+}
+
+/** Progress against the Oxford 3000 / 5000: words you have used, by level. */
+export function OxfordProgressCard({ oxford }: { oxford: NonNullable<Profile['oxford']> }) {
+  return (
+    <Card>
+      <div className="mb-4 flex items-start justify-between gap-4">
+        <div>
+          <h2 className="font-semibold">Oxford 5000</h2>
+          <p className="text-sm text-slate-500">
+            The most important English words, A1–C1 (Oxford 3000 up to B2, plus 2000 more at B2–C1).
+            Words you have said at least once in any session.
+          </p>
+        </div>
+        <div className="text-right">
+          <div className="text-2xl font-semibold tabular-nums">{oxford.used.toLocaleString()}</div>
+          <div className="text-xs text-slate-500">of {oxford.total.toLocaleString()} used</div>
+        </div>
+      </div>
+      <ul className="space-y-2.5">
+        {oxford.levels.map((row) => {
+          const share = row.listSize > 0 ? row.used / row.listSize : 0;
+          return (
+            <li key={row.level} className="text-sm">
+              <div className="flex justify-between">
+                <span className="font-semibold">{row.level}</span>
+                <span className="text-slate-500 tabular-nums">
+                  {row.used} / {row.listSize} ({Math.round(share * 100)}%)
+                </span>
+              </div>
+              <div className="mt-1 h-2 overflow-hidden rounded-full bg-slate-100">
+                <div
+                  className="h-full rounded-full bg-indigo-500"
+                  style={{ width: `${Math.min(100, share * 100)}%` }}
+                />
+              </div>
+            </li>
+          );
+        })}
+      </ul>
     </Card>
   );
 }

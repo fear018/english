@@ -106,6 +106,18 @@ export const profileVocabLevelSchema = z.object({
 });
 export type ProfileVocabLevel = z.infer<typeof profileVocabLevelSchema>;
 
+/** Progress against the Oxford 3000 / 5000 (A1–C1). */
+export const oxfordProgressSchema = z.object({
+  /** Distinct Oxford words you have used in any session. */
+  used: z.number().int(),
+  /** Single-word headwords in the list. */
+  total: z.number().int(),
+  levels: z.array(
+    z.object({ level: cefrLevelSchema, used: z.number().int(), listSize: z.number().int() }),
+  ),
+});
+export type OxfordProgress = z.infer<typeof oxfordProgressSchema>;
+
 export const knowledgeResponseSchema = z.object({
   profile: z.object({
     /** Profiles were imported (pnpm profiles:import). */
@@ -114,6 +126,8 @@ export const knowledgeResponseSchema = z.object({
     masteredAt: z.number().int(),
     grammar: z.array(profileGrammarItemSchema),
     vocab: z.array(profileVocabLevelSchema),
+    /** null when the Oxford list was not imported. */
+    oxford: oxfordProgressSchema.nullable(),
   }),
   grammar: z.array(knowledgeGrammarSchema),
   words: z.array(knowledgeWordSchema),
