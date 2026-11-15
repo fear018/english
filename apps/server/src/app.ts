@@ -10,6 +10,7 @@ import type { Db } from './db/client.js';
 import { registerErrorHandling } from './http/error-handler.js';
 import { createPostSessionPipeline } from './modules/analysis/pipeline.js';
 import { healthRoutes } from './modules/health/routes.js';
+import { knowledgeRoutes } from './modules/knowledge/routes.js';
 import { addCorrectionCards } from './modules/review/service.js';
 import { reviewRoutes } from './modules/review/routes.js';
 import { createSessionForUnit } from './modules/sessions/create.js';
@@ -79,6 +80,7 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
   await app.register(unitsRoutes, { db: deps.db, config });
   await app.register(reviewRoutes, { db: deps.db, stt: deps.stt });
   await app.register(todayRoutes, { db: deps.db, config });
+  await app.register(knowledgeRoutes, { db: deps.db, config });
   await app.register(vlogRoutes, { db: deps.db, llm: deps.llm, config, mediaDir: deps.mediaDir });
   await app.register(sessionRoutes, {
     db: deps.db,

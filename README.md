@@ -68,6 +68,9 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
   not part of the video. Afterwards: video, cleaned transcript, corrections, Markdown and SRT
   downloads.
 - **Progress** — charts per metric over time (practice and vlog), and first vs latest vlog.
+- **Grammar & Words** — grammar map of all units (not started / practising / mastered, accuracy,
+  your own sentences), unit vocabulary used or not yet, review words by strength, and — after
+  `pnpm wordlist:import` — the CEFR level of your spoken vocabulary per session (share of B1+).
 
 A unit is completed when every grammar target was used correctly 5 times, 70% of its words were
 used at least once, and you did 3 practice sessions. The next unit then unlocks.

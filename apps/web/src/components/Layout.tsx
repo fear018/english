@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { to: '/vlog', label: 'Vlog', end: false },
   { to: '/review', label: 'Review', end: false },
   { to: '/progress', label: 'Progress', end: false },
+  { to: '/knowledge', label: 'Grammar & Words', end: false },
   { to: '/settings', label: 'Settings', end: false },
 ] as const;
 

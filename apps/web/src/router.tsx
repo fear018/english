@@ -1,5 +1,6 @@
 import { createBrowserRouter } from 'react-router';
 import { Layout } from './components/Layout';
+import { KnowledgePage } from './features/knowledge/KnowledgePage';
 import { PracticePage } from './features/practice/PracticePage';
 import { PracticeSessionPage } from './features/practice/PracticeSessionPage';
 import { SessionReportPage } from './features/report/SessionReportPage';
@@ -30,6 +31,7 @@ export const router = createBrowserRouter([
       { path: 'vlog/:sessionId', element: <VlogDetailPage /> },
       { path: 'review', element: <ReviewPage /> },
       { path: 'progress', element: <ProgressPage /> },
+      { path: 'knowledge', element: <KnowledgePage /> },
       { path: 'settings', element: <SettingsPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
