@@ -3,7 +3,7 @@ import type { LlmMessage } from '../providers/llm/index.js';
 import { styleBlock } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const PARTNER_REPLY_VERSION = 3;
+export const PARTNER_REPLY_VERSION = 4;
 
 export interface PartnerReplyInput {
   context: ConversationContext;
@@ -11,6 +11,8 @@ export interface PartnerReplyInput {
   topic: string;
   /** Extra one-off instruction (e.g. start the free conversation, or vocabulary simplification). */
   instruction?: string;
+  /** Word count of the learner's last answer when it was short (they need help to say more). */
+  shortAnswerWords?: number;
 }
 
 export function renderContextBlock(context: ConversationContext): string {
@@ -59,7 +61,7 @@ export const partnerReplyPrompt: PromptDefinition<PartnerReplyInput> = {
   version: PARTNER_REPLY_VERSION,
   tier: 'fast',
   maxTokens: 220,
-  render: ({ context, topic, instruction }) => ({
+  render: ({ context, topic, instruction, shortAnswerWords }) => ({
     system: [
       'You are chatting with an adult who is practising spoken English. Talk like a real friend having a relaxed conversation, not like a teacher or an exam. They speak; your replies are shown as text on screen.',
       `Your manner: ${context.cohostStyle}`,
@@ -70,6 +72,8 @@ export const partnerReplyPrompt: PromptDefinition<PartnerReplyInput> = {
       '- Reply in 1 to 3 short sentences. React to what they said like a person would (a short reaction, sometimes a tiny bit about yourself), then end with exactly ONE easy, open question. Never two questions in one reply.',
       '- Ask questions the way people really ask them ("So what\'s your morning like?", "Wait, how did that happen?"), never like a questionnaire ("How often do you...?" in a row).',
       '- Steer naturally toward the grammar targets and unused words below (a question about habits invites Present Simple), without making it obvious.',
+      '- Your main job is to get them talking more. Before moving to a new topic, dig into what they just said: why, what happened next, who was there, how it felt, what was the best or worst part.',
+      '- Make answering easy: when a question might be hard, offer 2 or 3 quick options with useful everyday words they can pick up and reuse ("Was it more like super busy, pretty chill, or just kind of normal?").',
       '- Never repeat a question you already asked (see the list below). Ask about something new or go deeper.',
       '- Do not correct mistakes and do not explain grammar. If the learner made an error, you may naturally reuse the correct form in your reply.',
       '- Plain text only: no lists, no emoji, no markdown, no quotes around your reply.',
@@ -77,6 +81,9 @@ export const partnerReplyPrompt: PromptDefinition<PartnerReplyInput> = {
       renderContextBlock(context),
       context.askedQuestions.length > 0
         ? `Questions you already asked (do not repeat):\n${context.askedQuestions.map((q) => `- ${q}`).join('\n')}`
+        : '',
+      shortAnswerWords !== undefined
+        ? `\nTheir last answer was very short (${shortAnswerWords} words). Do NOT change the topic. React in a few words, then ask ONE simple follow-up about the same thing that makes them say more, with 2 or 3 options containing useful words, e.g. "Good how? Like super productive, pretty chill, or just kind of normal?"`
         : '',
       instruction ? `\nFor this reply: ${instruction}` : '',
     ]

@@ -10,6 +10,8 @@ const metrics = {
   errorsPer100: 5,
   l3Share: 0.2,
   targetAccuracy: null,
+  avgAnswerWords: 8,
+  longestAnswerWords: 20,
 };
 
 const points: ProgressPoint[] = [

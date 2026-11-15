@@ -10,6 +10,9 @@ export const sessionMetricsSchema = z.object({
   errorsPer100: z.number(),
   l3Share: z.number(),
   targetAccuracy: z.number().nullable(),
+  /** Average words per learner answer. */
+  avgAnswerWords: z.number(),
+  longestAnswerWords: z.number().int(),
 });
 export type SessionMetrics = z.infer<typeof sessionMetricsSchema>;
 

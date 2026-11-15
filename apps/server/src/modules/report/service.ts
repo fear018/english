@@ -78,6 +78,8 @@ export async function buildSessionReport(
           errorsPer100: metrics.errorsPer100,
           l3Share: metrics.l3Share,
           targetAccuracy: metrics.targetAccuracy,
+          avgAnswerWords: metrics.avgAnswerWords,
+          longestAnswerWords: metrics.longestAnswerWords,
         }
       : null,
     hints: { total: hints.length, byLevel },

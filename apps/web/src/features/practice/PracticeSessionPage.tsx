@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import { useEndSession, useSession } from '../../api/sessions';
+import { useSettings } from '../../api/settings';
 import { useUnit } from '../../api/units';
 import { Button, Card, ErrorMessage, Spinner } from '../../components/ui';
 import {
@@ -11,7 +12,9 @@ import {
   SessionError,
   TargetsChecklist,
   TurnIndicator,
+  AnswerMeter,
   useElapsed,
+  WordBank,
 } from '../session/components';
 import { TranscriptPanel } from '../session/TranscriptPanel';
 import { useLiveStore } from '../session/useLiveSession';
@@ -36,6 +39,8 @@ export function PracticeSessionPage() {
   const phase = useLiveStore((s) => s.phase);
   const turnState = useLiveStore((s) => s.turnState);
   const elapsed = useElapsed(mic.status === 'listening' && !ended);
+  const settings = useSettings();
+  const runtimeGoal = settings.data?.runtime.answerGoalWords ?? 15;
 
   // Space requests a hint (R-10), unless typing in a field.
   useEffect(() => {
@@ -103,6 +108,8 @@ export function PracticeSessionPage() {
             </span>
           </div>
           <LiveUserText />
+          <WordBank />
+          <AnswerMeter goal={runtimeGoal} />
         </Card>
 
         <HintCard

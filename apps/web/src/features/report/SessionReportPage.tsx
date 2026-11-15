@@ -25,6 +25,11 @@ function MetricsRow({ report }: { report: SessionReport }) {
   return (
     <div className="grid grid-cols-4 gap-3">
       <Stat label="Speaking time" value={formatDuration(m.speakingMs)} hint={`${m.words} words`} />
+      <Stat
+        label="Words per answer"
+        value={m.avgAnswerWords.toFixed(1)}
+        hint={`longest answer: ${m.longestAnswerWords} words`}
+      />
       <Stat label="Words per minute" value={String(Math.round(m.wpm))} />
       <Stat label="Different words" value={String(m.uniqueLemmas)} />
       <Stat label="Errors per 100 words" value={m.errorsPer100.toFixed(1)} />

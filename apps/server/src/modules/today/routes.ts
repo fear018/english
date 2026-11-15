@@ -38,6 +38,8 @@ export const todayRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> =
         errorsPer100: metrics.errorsPer100,
         l3Share: metrics.l3Share,
         targetAccuracy: metrics.targetAccuracy,
+        avgAnswerWords: metrics.avgAnswerWords,
+        longestAnswerWords: metrics.longestAnswerWords,
       },
     }));
     const vlogs = points.filter((p) => p.mode === 'vlog_record');

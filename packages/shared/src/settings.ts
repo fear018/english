@@ -28,6 +28,8 @@ export const runtimeConfigSchema = z.object({
   vadTailMs: z.number(),
   vlogPauseMs: z.number(),
   vlogOverlayMaxWords: z.number(),
+  shortAnswerWords: z.number(),
+  answerGoalWords: z.number(),
   mockProviders: z.boolean(),
 });
 export type RuntimeConfig = z.infer<typeof runtimeConfigSchema>;

@@ -17,6 +17,8 @@ export function runtimeConfig(config: AppConfig): RuntimeConfig {
     vadTailMs: t.vadTailMs,
     vlogPauseMs: t.vlogPauseMs,
     vlogOverlayMaxWords: t.vlogOverlayMaxWords,
+    shortAnswerWords: t.shortAnswerWords,
+    answerGoalWords: t.answerGoalWords,
     mockProviders: config.providers.mock,
   };
 }

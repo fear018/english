@@ -42,6 +42,10 @@ export interface LiveState {
   outline: { currentIndex: number; completed: number[]; overlay: string | null };
   error: { code: string; message: string; fatal: boolean } | null;
   ended: boolean;
+  /** Useful chunks for the AI's latest question and the ones already used. */
+  wordBank: { turnIndex: number; phrases: string[]; used: string[] } | null;
+  /** Word counts of the learner's finished answers, oldest first. */
+  answerWords: number[];
 }
 
 export const initialLiveState: LiveState = {
@@ -63,6 +67,8 @@ export const initialLiveState: LiveState = {
   outline: { currentIndex: -1, completed: [], overlay: null },
   error: null,
   ended: false,
+  wordBank: null,
+  answerWords: [],
 };
 
 /** Pure reducer for server messages (T-21). */
@@ -86,6 +92,7 @@ export function applyServerMessage(state: LiveState, message: ServerMessage): Li
         ...state,
         pendingFinals: [],
         interim: '',
+        answerWords: [...state.answerWords, countWords(message.text)],
         entries: [
           ...state.entries,
           {
@@ -155,6 +162,20 @@ export function applyServerMessage(state: LiveState, message: ServerMessage): Li
         ...state,
         error: { code: message.code, message: message.message, fatal: message.fatal },
       };
+    case 'word_bank':
+      return {
+        ...state,
+        wordBank: { turnIndex: message.turnIndex, phrases: message.phrases, used: [] },
+      };
+    case 'word_bank_status':
+      if (!state.wordBank || state.wordBank.turnIndex !== message.turnIndex) return state;
+      return {
+        ...state,
+        wordBank: {
+          ...state.wordBank,
+          used: [...new Set([...state.wordBank.used, ...message.used])],
+        },
+      };
     case 'session_ended':
       return { ...state, ended: true, turnState: 'ended' };
   }
@@ -167,6 +188,15 @@ export function activeHint(state: LiveState): HintPayload | null {
     if (hint && state.hintStatuses[hint.id] === 'active') return hint;
   }
   return null;
+}
+
+/** Spoken words in a text (fillers like um/uh are ignored). */
+export function countWords(text: string): number {
+  return text
+    .toLowerCase()
+    .split(/\s+/)
+    .map((w) => w.replace(/[^a-z']/g, ''))
+    .filter((w) => w && !['um', 'uh', 'er', 'erm', 'hmm', 'mm', 'ah'].includes(w)).length;
 }
 
 /** Text of the user's utterance in progress. */

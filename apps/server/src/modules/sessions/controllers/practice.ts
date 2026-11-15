@@ -7,7 +7,15 @@ import { partnerReplyPrompt, type PartnerReplyInput } from '../../../prompts/par
 import { rollingSummaryPrompt } from '../../../prompts/rolling-summary.js';
 import { runJsonPrompt, runTextPrompt, streamTextPrompt } from '../../../prompts/types.js';
 import { feedbackLine, warmupFeedbackPrompt } from '../../../prompts/warmup-feedback.js';
-import { normalize } from '../../../lib/text.js';
+import {
+  findPhrase,
+  lemmaCandidates,
+  normalize,
+  sameLemma,
+  tokenize,
+  wordCount,
+} from '../../../lib/text.js';
+import { wordBankPrompt } from '../../../prompts/word-bank.js';
 import type { LlmClient } from '../../../providers/llm/index.js';
 import {
   buildConversationContext,
@@ -31,6 +39,21 @@ import { updateRollingSummary, type SessionRow, type UtteranceRow } from '../rep
 import type { TurnContext } from '../turn-machine.js';
 
 export const WARMUP_DURATION_MS = 2 * 60 * 1000;
+
+/** Follow-ups after a short warm-up answer (asked once per question). */
+export const SAY_MORE = [
+  "Okay, and why's that?",
+  'Tell me a bit more. Like when, or with who?',
+  'Nice, can you add a detail or two?',
+  'Wait, how come?',
+];
+
+/** True when every word of a word bank phrase shows up in order in the answer. */
+export function usesPhrase(answer: string, phrase: string): boolean {
+  const sequence = tokenize(answer).map(lemmaCandidates);
+  const wanted = tokenize(phrase).map(lemmaCandidates);
+  return wanted.length > 0 && findPhrase(sequence, wanted, 2, sameLemma) !== null;
+}
 
 /** "My daily routine" → "your daily routine"; other titles in lower case. */
 export function unitTopic(title: string): string {
@@ -84,6 +107,11 @@ export class PracticeController implements ModeController {
   private readonly setTimer: (fn: () => void, ms: number) => NodeJS.Timeout;
   private readonly clearTimer: (timer: NodeJS.Timeout) => void;
   private ended = false;
+  private expandedWarmupIndex = -1;
+  private wordBank: { turnIndex: number; phrases: string[] } | null = null;
+  private readonly offeredPhrases: string[] = [];
+  private wordBankUsed = 0;
+  private readonly pending = new Set<Promise<void>>();
 
   constructor(private readonly deps: PracticeDeps) {
     this.now = deps.now ?? (() => Date.now());
@@ -162,10 +190,12 @@ export class PracticeController implements ModeController {
 
   /** Free-dialog reply. With a word list, the reply is buffered and regenerated once if too hard. */
   private partnerReply(instruction?: string): AsyncIterable<string> {
+    const short = instruction ? undefined : this.lastAnswerIfShort();
     const input: PartnerReplyInput = {
       context: this.context(),
       topic: this.deps.topic,
       ...(instruction ? { instruction } : {}),
+      ...(short !== undefined ? { shortAnswerWords: short } : {}),
     };
     const options = { sessionId: this.deps.session.id };
     const findHardWords = this.deps.findHardWords;
@@ -248,6 +278,15 @@ export class PracticeController implements ModeController {
           yield 'Nice!';
         }
       })();
+      // A short answer gets one "say more" follow-up before the next question.
+      if (
+        wordCount(lastUser.text) < this.deps.config.thresholds.shortAnswerWords &&
+        this.expandedWarmupIndex !== this.warmupIndex
+      ) {
+        this.expandedWarmupIndex = this.warmupIndex;
+        const ask = SAY_MORE[this.warmupIndex % SAY_MORE.length] ?? 'Tell me a bit more?';
+        return this.timed(concatStreams(feedback, ' ', ask), 'warmup_feedback');
+      }
       const elapsed = this.now() - this.deps.session.startedAt.getTime();
       const next = prompts[this.warmupIndex + 1];
       if (elapsed < WARMUP_DURATION_MS && next) {
@@ -269,9 +308,67 @@ export class PracticeController implements ModeController {
     return this.timed(this.partnerReply(), 'partner_reply');
   }
 
-  onReplyDone(): void {
+  onReplyDone(utterance: UtteranceRow): void {
     this.policy.newTurn();
     this.runInBackground(() => this.maybeSummarize());
+    this.track(this.sendWordBank(utterance));
+  }
+
+  /* ---------- speaking more: short answers and the word bank ---------- */
+
+  /** Word count of the last learner answer when it is below the short-answer threshold. */
+  private lastAnswerIfShort(): number | undefined {
+    const turns = this.api?.transcript() ?? [];
+    const last = turns.at(-1);
+    if (!last || last.speaker !== 'user') return undefined;
+    const words = wordCount(last.text);
+    return words < this.deps.config.thresholds.shortAnswerWords ? words : undefined;
+  }
+
+  /** 4 everyday chunks for answering the AI's latest question (vocabulary support). */
+  private async sendWordBank(aiUtterance: UtteranceRow): Promise<void> {
+    if (!aiUtterance.text.includes('?')) return;
+    try {
+      const unitWords = this.deps.unit.vocab
+        .filter((v) => (this.tracker.hitCounts()[v.id] ?? 0) === 0)
+        .map((v) => v.lemma);
+      const result = await runJsonPrompt(
+        this.deps.llm,
+        wordBankPrompt,
+        {
+          level: this.deps.settings.level,
+          question: aiUtterance.text,
+          unitWords,
+          offered: this.offeredPhrases,
+        },
+        { sessionId: this.deps.session.id },
+      );
+      if (this.ended) return;
+      const phrases = result.phrases
+        .map((p) => p.trim().replace(/^["“]|["”]$/g, ''))
+        .filter(Boolean)
+        .slice(0, 4);
+      this.wordBank = { turnIndex: aiUtterance.turnIndex, phrases };
+      this.offeredPhrases.push(...phrases);
+      this.api?.send({ type: 'word_bank', turnIndex: aiUtterance.turnIndex, phrases });
+    } catch (error) {
+      this.api?.log.warn({ err: error }, 'Word bank failed');
+    }
+  }
+
+  /** Marks the word bank phrases the learner used in their answer. */
+  private markWordBank(utterance: UtteranceRow): void {
+    if (!this.wordBank) return;
+    const used = this.wordBank.phrases.filter((phrase) => usesPhrase(utterance.text, phrase));
+    if (used.length > 0) {
+      this.wordBankUsed += used.length;
+      this.api?.send({ type: 'word_bank_status', turnIndex: this.wordBank.turnIndex, used });
+    }
+  }
+
+  private track(task: Promise<void>): void {
+    this.pending.add(task);
+    void task.finally(() => this.pending.delete(task));
   }
 
   /* ---------- rolling summary (T-24) ---------- */
@@ -309,6 +406,7 @@ export class PracticeController implements ModeController {
 
   async onUserUtterance(utterance: UtteranceRow): Promise<void> {
     this.clearSilenceTimer();
+    this.markWordBank(utterance);
     await this.resolveActiveHints(utterance);
     await this.tracker.trackVocab(utterance);
     const previousAi = this.lastAiMessage();
@@ -443,6 +541,7 @@ export class PracticeController implements ModeController {
   async onEnd(): Promise<void> {
     this.ended = true;
     this.clearSilenceTimer();
+    await Promise.all([...this.pending]);
     await this.background;
   }
 }

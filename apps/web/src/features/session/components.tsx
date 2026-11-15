@@ -1,6 +1,6 @@
 import type { UnitDetail } from '@engt/shared';
 import { useEffect, useRef, useState } from 'react';
-import { activeHint } from './liveState';
+import { activeHint, countWords } from './liveState';
 import { useLiveStore } from './useLiveSession';
 
 const HINT_LABELS = { 1: 'Idea', 2: 'Sentence starter', 3: 'Full sentence' } as const;
@@ -229,6 +229,66 @@ export function SessionError() {
       }`}
     >
       {error.message}
+    </div>
+  );
+}
+
+/** Chunks for answering the latest question; used ones turn green (vocabulary support). */
+export function WordBank() {
+  const bank = useLiveStore((s) => s.wordBank);
+  const entries = useLiveStore((s) => s.entries);
+  const lastAi = [...entries].reverse().find((e) => e.speaker === 'ai');
+  if (!bank || bank.phrases.length === 0 || (lastAi && lastAi.turnIndex > bank.turnIndex)) {
+    return null;
+  }
+  return (
+    <div className="flex flex-wrap items-center gap-2">
+      <span className="text-xs font-medium text-slate-500">Words you can use:</span>
+      {bank.phrases.map((phrase) => {
+        const used = bank.used.includes(phrase);
+        return (
+          <span
+            key={phrase}
+            className={`rounded-full border px-3 py-1 text-sm ${
+              used
+                ? 'border-emerald-600 bg-emerald-600 text-white'
+                : 'border-indigo-200 bg-indigo-50 text-indigo-800'
+            }`}
+          >
+            {used ? '✓ ' : ''}
+            {phrase}
+          </span>
+        );
+      })}
+    </div>
+  );
+}
+
+/** Live words-per-answer meter with the goal, plus the last answer's length. */
+export function AnswerMeter({ goal }: { goal: number }) {
+  const current = useLiveStore((s) => countWords([...s.pendingFinals, s.interim].join(' ')));
+  const answers = useLiveStore((s) => s.answerWords);
+  const last = answers.at(-1);
+  const speaking = current > 0;
+  const value = speaking ? current : (last ?? 0);
+  const reached = value >= goal;
+  return (
+    <div className="flex items-center gap-3 text-xs text-slate-500">
+      <div className="h-1.5 w-28 overflow-hidden rounded-full bg-slate-100" aria-hidden>
+        <div
+          className={`h-full rounded-full ${reached ? 'bg-emerald-500' : 'bg-indigo-400'}`}
+          style={{ width: `${Math.min(100, (value / goal) * 100)}%` }}
+        />
+      </div>
+      <span className="tabular-nums">
+        {speaking
+          ? `${current} words`
+          : last !== undefined
+            ? `Last answer: ${last} words`
+            : 'Answer goal'}
+        {` · goal ${goal}+`}
+        {reached && (speaking || last !== undefined) ? ' ✓' : ''}
+      </span>
     </div>
   );
 }

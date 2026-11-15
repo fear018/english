@@ -33,6 +33,10 @@ export interface AppConfig {
     unitPracticeSessionsMin: number;
     vlogPauseMs: number;
     vlogOverlayMaxWords: number;
+    /** Answers shorter than this get a follow-up instead of a new topic. */
+    shortAnswerWords: number;
+    /** Target words per answer shown live. */
+    answerGoalWords: number;
   };
 }
 
@@ -93,6 +97,8 @@ export function loadConfig(source: Record<string, string | undefined> = process.
       unitPracticeSessionsMin: e.UNIT_PRACTICE_SESSIONS_MIN,
       vlogPauseMs: e.VLOG_PAUSE_MS,
       vlogOverlayMaxWords: e.VLOG_OVERLAY_MAX_WORDS,
+      shortAnswerWords: e.SHORT_ANSWER_WORDS,
+      answerGoalWords: e.ANSWER_GOAL_WORDS,
     },
   };
 }

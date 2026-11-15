@@ -94,6 +94,34 @@ describe('applyServerMessage', () => {
     expect(state.outline).toEqual({ currentIndex: 1, completed: [0], overlay: 'Opening' });
   });
 
+  it('keeps the word bank and marks used phrases for the same turn only', () => {
+    let state = reduce([
+      { type: 'word_bank', turnIndex: 4, phrases: ['pretty hectic', 'got a lot done'] },
+      { type: 'word_bank_status', turnIndex: 4, used: ['pretty hectic'] },
+      { type: 'word_bank_status', turnIndex: 2, used: ['got a lot done'] },
+    ]);
+    expect(state.wordBank).toEqual({
+      turnIndex: 4,
+      phrases: ['pretty hectic', 'got a lot done'],
+      used: ['pretty hectic'],
+    });
+    state = reduce([{ type: 'word_bank', turnIndex: 6, phrases: ['kind of tired'] }], state);
+    expect(state.wordBank?.used).toEqual([]);
+  });
+
+  it('records the word count of each finished answer', () => {
+    const state = reduce([
+      { type: 'utterance_end', utteranceId: 'a', text: 'Um, good.', turnIndex: 1 },
+      {
+        type: 'utterance_end',
+        utteranceId: 'b',
+        text: 'It was pretty hectic, I got a lot done.',
+        turnIndex: 3,
+      },
+    ]);
+    expect(state.answerWords).toEqual([1, 9]);
+  });
+
   it('marks the session ended and stores errors', () => {
     const state = reduce([
       { type: 'error', code: 'STT_ERROR', message: 'x', fatal: false },

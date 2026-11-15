@@ -54,6 +54,9 @@ export const envSchema = z
     UNIT_VOCAB_COVERAGE_MIN: ratio(0.7),
     UNIT_PRACTICE_SESSIONS_MIN: count(3),
 
+    SHORT_ANSWER_WORDS: count(8),
+    ANSWER_GOAL_WORDS: count(15),
+
     VLOG_PAUSE_MS: ms(2500),
     VLOG_OVERLAY_MAX_WORDS: count(8),
   })

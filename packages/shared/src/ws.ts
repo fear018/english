@@ -121,6 +121,18 @@ export const serverMessageSchema = z.discriminatedUnion('type', [
     /** The session cannot continue. */
     fatal: z.boolean(),
   }),
+  /** Useful spoken chunks for answering the AI's latest question. */
+  z.object({
+    type: z.literal('word_bank'),
+    turnIndex: z.number().int(),
+    phrases: z.array(z.string()),
+  }),
+  /** Word bank phrases the learner used in their last answer. */
+  z.object({
+    type: z.literal('word_bank_status'),
+    turnIndex: z.number().int(),
+    used: z.array(z.string()),
+  }),
   z.object({ type: z.literal('session_ended'), sessionId: z.string() }),
 ]);
 export type ServerMessage = z.infer<typeof serverMessageSchema>;

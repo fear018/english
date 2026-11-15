@@ -48,7 +48,13 @@ function llmScript() {
         targetIds: [],
       }),
     )
-    .on('rolling_summary', 'Summary.');
+    .on('rolling_summary', 'Summary.')
+    .on(
+      'word_bank',
+      JSON.stringify({
+        phrases: ['pretty hectic', 'got a lot done', 'kind of tired', 'ran some errands'],
+      }),
+    );
 }
 
 /** One user utterance per entry, spaced so each turn completes. */
@@ -91,7 +97,9 @@ async function setup(
 
 describe('practice session', () => {
   it('runs the warm-up: opening prompt, then feedback + next prompt (T-27)', async () => {
-    const { session, socket } = await setup(utterances(['I usually get up at seven.']));
+    const { session, socket } = await setup(
+      utterances(['I usually get up at seven and have a quick breakfast.']),
+    );
     const opening = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 0);
     expect(opening.text).toContain('Quick warm-up');
     expect(opening.text).toContain('So, what time do you usually get up?');
@@ -107,7 +115,15 @@ describe('practice session', () => {
 
   it('switches to free dialog after the last warm-up prompt (T-27, T-25)', async () => {
     const { socket, transport } = await setup(
-      utterances(['I get up at seven.', 'I cook twice a week.', 'I like evenings.'], 150, 500),
+      utterances(
+        [
+          'I get up at seven and have a quick breakfast at home.',
+          'I cook about twice a week, usually on the weekend.',
+          'I really like quiet evenings with a good book.',
+        ],
+        150,
+        500,
+      ),
     );
     const transition = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 4);
     expect(transition.text).toBe(
@@ -172,7 +188,9 @@ describe('practice session', () => {
   });
 
   it('calls the model with purposes and ends cleanly', async () => {
-    const { server, session, socket, transport } = await setup(utterances(['I get up at seven.']));
+    const { server, session, socket, transport } = await setup(
+      utterances(['I get up at seven and have a quick breakfast at home.']),
+    );
     await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 2);
     await server.inject({ method: 'POST', url: `/api/sessions/${session.id}/end` });
     await socket.waitFor('session_ended');
@@ -182,5 +200,30 @@ describe('practice session', () => {
     expect(transport.calls.every((c) => c.sessionId === session.id)).toBe(true);
     const [row] = await testDb.client.db.select().from(sessions).where(eq(sessions.id, session.id));
     expect(row?.status).toBe('ended');
+  });
+
+  it('asks to say more after a short warm-up answer, once (speaking more)', async () => {
+    const { socket } = await setup(
+      utterances(['Seven.', 'Seven because my bus leaves at eight.'], 150, 500),
+    );
+    const followUp = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 2);
+    expect(followUp.text).toContain("why's that");
+    const next = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 4);
+    expect(next.text).toContain('How often do you cook?');
+  });
+
+  it('sends a word bank for each question and marks the phrases used', async () => {
+    const { socket } = await setup(
+      utterances(['Honestly it was pretty hectic, but I got a lot done today.'], 1200),
+    );
+    const bank = await socket.waitFor('word_bank');
+    expect(bank.phrases).toEqual([
+      'pretty hectic',
+      'got a lot done',
+      'kind of tired',
+      'ran some errands',
+    ]);
+    const status = await socket.waitFor('word_bank_status', () => true, 5000);
+    expect(status.used).toEqual(['pretty hectic', 'got a lot done']);
   });
 });

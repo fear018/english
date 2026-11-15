@@ -34,6 +34,8 @@ describe('computeSessionMetrics (T-37)', () => {
     expect(metrics.errorsPer100).toBeCloseTo(13.3);
     expect(metrics.l3Share).toBe(0.5);
     expect(metrics.targetAccuracy).toBeCloseTo(0.667);
+    expect(metrics.avgAnswerWords).toBe(7.5); // 10 and 5 words
+    expect(metrics.longestAnswerWords).toBe(10);
   });
 
   it('handles an empty session', () => {
@@ -52,6 +54,8 @@ describe('computeSessionMetrics (T-37)', () => {
       errorsPer100: 0,
       l3Share: 0,
       targetAccuracy: null,
+      avgAnswerWords: 0,
+      longestAnswerWords: 0,
     });
   });
 });

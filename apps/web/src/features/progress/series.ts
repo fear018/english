@@ -1,6 +1,7 @@
 import type { ProgressPoint, SessionMetrics } from '@engt/shared';
 
-export type MetricKey = 'wpm' | 'uniqueLemmas' | 'errorsPer100' | 'l3Share' | 'targetAccuracy';
+export type MetricKey =
+  'avgAnswerWords' | 'wpm' | 'uniqueLemmas' | 'errorsPer100' | 'l3Share' | 'targetAccuracy';
 
 export interface MetricDef {
   key: MetricKey;
@@ -14,6 +15,12 @@ export interface MetricDef {
 const pct = (v: number) => `${Math.round(v * 100)}%`;
 
 export const METRICS: MetricDef[] = [
+  {
+    key: 'avgAnswerWords',
+    title: 'Words per answer',
+    format: (v) => v.toFixed(1),
+    lowerIsBetter: false,
+  },
   {
     key: 'wpm',
     title: 'Words per minute',

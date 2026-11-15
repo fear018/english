@@ -95,3 +95,15 @@ describe('rollingSummaryPrompt', () => {
     expect(rollingSummaryPrompt.tier).toBe('fast');
   });
 });
+
+describe('partnerReplyPrompt and short answers', () => {
+  it('asks for a follow-up with options when the last answer was short', () => {
+    const { system } = partnerReplyPrompt.render({ context, topic: 't', shortAnswerWords: 1 });
+    expect(system).toContain('very short (1 words)');
+    expect(system).toContain('Do NOT change the topic');
+  });
+
+  it('does not add the follow-up instruction for normal answers', () => {
+    expect(partnerReplyPrompt.render({ context, topic: 't' }).system).not.toContain('very short');
+  });
+});

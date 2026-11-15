@@ -12,3 +12,13 @@ describe('opening line helpers', () => {
     expect(lowerFirst("I'm curious")).toBe("I'm curious");
   });
 });
+
+describe('usesPhrase (word bank)', () => {
+  it('matches phrases in another form and ignores missing ones', async () => {
+    const { usesPhrase } = await import('./practice.js');
+    expect(usesPhrase('Honestly it was pretty hectic today', 'pretty hectic')).toBe(true);
+    expect(usesPhrase('I ran a few errands after work', 'run some errands')).toBe(false);
+    expect(usesPhrase('I ran some errands after work', 'run some errands')).toBe(true);
+    expect(usesPhrase('We got so much done', 'get done')).toBe(true);
+  });
+});

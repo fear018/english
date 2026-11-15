@@ -300,6 +300,8 @@ export const sessionMetrics = pgTable('session_metrics', {
   errorsPer100: real('errors_per_100').notNull(),
   l3Share: real('l3_share').notNull(),
   targetAccuracy: real('target_accuracy'),
+  avgAnswerWords: real('avg_answer_words').notNull().default(0),
+  longestAnswerWords: integer('longest_answer_words').notNull().default(0),
   createdAt: createdAt(),
 });
 

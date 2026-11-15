@@ -20,6 +20,8 @@ export interface SessionMetricsValues {
   errorsPer100: number;
   l3Share: number;
   targetAccuracy: number | null;
+  avgAnswerWords: number;
+  longestAnswerWords: number;
 }
 
 /** Speaking time of one utterance: STT segment span, else word span, else 0. */
@@ -49,5 +51,19 @@ export function computeSessionMetrics(input: MetricsInput): SessionMetricsValues
   const correct = input.grammarUsages.filter((u) => u.correct).length;
   const targetAccuracy =
     input.grammarUsages.length > 0 ? round(correct / input.grammarUsages.length, 3) : null;
-  return { speakingMs, words, wpm, uniqueLemmas, errorsPer100, l3Share, targetAccuracy };
+  const answerWords = input.userUtterances.map((u) => tokenize(u.text).length).filter((n) => n > 0);
+  const avgAnswerWords =
+    answerWords.length > 0 ? round(answerWords.reduce((a, b) => a + b, 0) / answerWords.length) : 0;
+  const longestAnswerWords = answerWords.length > 0 ? Math.max(...answerWords) : 0;
+  return {
+    speakingMs,
+    words,
+    wpm,
+    uniqueLemmas,
+    errorsPer100,
+    l3Share,
+    targetAccuracy,
+    avgAnswerWords,
+    longestAnswerWords,
+  };
 }
