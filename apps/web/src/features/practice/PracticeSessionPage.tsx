@@ -100,6 +100,11 @@ export function PracticeSessionPage() {
             <h1 className="text-2xl font-semibold tracking-tight">
               Before you talk: a model story
             </h1>
+            {session.data?.topic ? (
+              <p className="mt-2 text-sm font-medium text-indigo-700">
+                Today’s card: {session.data.topic}
+              </p>
+            ) : null}
             <p className="mt-1 text-sm text-slate-500">
               Today: a few warm-up questions, then a card to talk about for 1–2 minutes, then a chat
               about it. Read how someone answers today’s card, then tell your own version.

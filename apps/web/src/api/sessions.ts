@@ -23,6 +23,14 @@ export function useCreateSession() {
   });
 }
 
+/** Random card mode: a practice session on a random cue card from the unlocked units. */
+export function useCreateRandomCardSession() {
+  return useMutation({
+    mutationFn: () =>
+      apiRequest('/api/sessions/random-card', { schema: sessionSchema, method: 'POST' }),
+  });
+}
+
 export function useEndSession() {
   const queryClient = useQueryClient();
   return useMutation({

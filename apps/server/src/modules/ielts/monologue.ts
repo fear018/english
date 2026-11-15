@@ -149,3 +149,24 @@ export function cardForTopic(cards: CueCard[], topic: string | null): CueCard | 
   if (!topic) return null;
   return cards.find((card) => card.title === topic) ?? null;
 }
+
+export interface CardCandidate {
+  unitId: string;
+  title: string;
+}
+
+/**
+ * Random card mode: a random card from the unlocked units, skipping cards used in recent sessions
+ * (all cards are allowed again once every one was used recently).
+ */
+export function pickRandomCard(
+  candidates: CardCandidate[],
+  recentTitles: string[],
+  random: () => number = Math.random,
+): CardCandidate | null {
+  const recent = new Set(recentTitles);
+  const fresh = candidates.filter((c) => !recent.has(c.title));
+  const pool = fresh.length > 0 ? fresh : candidates;
+  if (pool.length === 0) return null;
+  return pool[Math.min(pool.length - 1, Math.floor(random() * pool.length))] ?? null;
+}

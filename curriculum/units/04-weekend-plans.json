@@ -34,6 +34,21 @@
       "title": "Describe a perfect weekend for you.",
       "points": ["where you'd be", "what you'd do", "who you'd spend it with"],
       "closing": "and explain why it would be perfect."
+    },
+    {
+      "title": "Describe an event you're looking forward to.",
+      "points": ["what the event is", "when and where it's happening", "who you're going with"],
+      "closing": "and explain why you're excited about it."
+    },
+    {
+      "title": "Describe something new you'd like to try soon.",
+      "points": ["what it is", "where you heard about it", "when you're going to try it"],
+      "closing": "and explain why you want to try it."
+    },
+    {
+      "title": "Describe a time your plans changed at the last minute.",
+      "points": ["what you planned to do", "what happened", "what you did instead"],
+      "closing": "and explain whether it turned out well."
     }
   ],
   "discussion_questions": [

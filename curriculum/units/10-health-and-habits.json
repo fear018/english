@@ -34,6 +34,21 @@
       "title": "Describe your favorite way to relax or stay active.",
       "points": ["what it is", "how often you do it", "who you do it with"],
       "closing": "and explain why you enjoy it."
+    },
+    {
+      "title": "Describe a healthy meal you like to make or eat.",
+      "points": ["what it is", "how it's made", "when you usually have it"],
+      "closing": "and explain why you like it."
+    },
+    {
+      "title": "Describe a sport or exercise you'd like to try.",
+      "points": ["what it is", "where you heard about it", "what you'd need to start"],
+      "closing": "and explain why you want to try it."
+    },
+    {
+      "title": "Describe a person who lives a really healthy life.",
+      "points": ["who they are", "what they do every day", "how you know them"],
+      "closing": "and explain what you could learn from them."
     }
   ],
   "discussion_questions": [

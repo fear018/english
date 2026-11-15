@@ -34,6 +34,21 @@
       "title": "Describe something you learned that was hard at first.",
       "points": ["what it was", "why you learned it", "what was hard about it"],
       "closing": "and explain how you feel about it now."
+    },
+    {
+      "title": "Describe a skill you'd like to learn.",
+      "points": ["what the skill is", "why you want to learn it", "how you'd learn it"],
+      "closing": "and explain how it would help you."
+    },
+    {
+      "title": "Describe a person whose career you admire.",
+      "points": ["who they are", "what they do", "how they got there"],
+      "closing": "and explain why you admire them."
+    },
+    {
+      "title": "Describe an important decision you made about work or study.",
+      "points": ["what the decision was", "when you made it", "what you thought about"],
+      "closing": "and explain how it changed your life."
     }
   ],
   "discussion_questions": [

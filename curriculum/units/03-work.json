@@ -34,6 +34,21 @@
       "title": "Describe something new you've learned at work.",
       "points": ["what it is", "how you learned it", "how you use it now"],
       "closing": "and explain why it's useful."
+    },
+    {
+      "title": "Describe a coworker or classmate you like working with.",
+      "points": ["who this person is", "how long you've known them", "what you've done together"],
+      "closing": "and explain why you like working with them."
+    },
+    {
+      "title": "Describe a tool or piece of software you use for work or study.",
+      "points": ["what it is", "how long you've used it", "what you use it for"],
+      "closing": "and explain how it makes your work easier."
+    },
+    {
+      "title": "Describe a time you helped someone at work or school.",
+      "points": ["who you helped", "what the problem was", "what you did"],
+      "closing": "and explain how you felt afterwards."
     }
   ],
   "discussion_questions": [

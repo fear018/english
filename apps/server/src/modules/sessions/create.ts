@@ -1,10 +1,11 @@
 import type { CreateSessionBody } from '@engt/shared';
-import { and, desc, eq, sql } from 'drizzle-orm';
+import { and, desc, eq, inArray, isNull, sql } from 'drizzle-orm';
 import type { AppConfig } from '../../config/index.js';
 import type { Db } from '../../db/client.js';
 import { hints, sessions, unitProgress, units } from '../../db/schema/index.js';
 import { AppError } from '../../lib/errors.js';
 import { computeFading } from '../hints/fading.js';
+import { pickRandomCard } from '../ielts/monologue.js';
 import { getSettings } from '../settings/repository.js';
 import { createSession, getSession, type SessionRow } from './repository.js';
 
@@ -55,6 +56,8 @@ export async function createSessionForUnit(
   db: Db,
   config: AppConfig,
   body: CreateSessionBody,
+  /** Practice topic chosen by the caller (random card mode); otherwise the next card in rotation. */
+  topic?: string,
 ): Promise<SessionRow> {
   const [unit] = await db
     .select({ id: units.id, deletedAt: units.deletedAt, status: unitProgress.status })
@@ -99,6 +102,42 @@ export async function createSessionForUnit(
     prepSessionId: body.prepSessionId,
     effectiveMaxL3: fading.effectiveMaxL3,
     l3ManualOnly: fading.l3ManualOnly,
-    ...(body.mode === 'practice' ? { topic: await pickPracticeTopic(db, body.unitId) } : {}),
+    ...(body.mode === 'practice'
+      ? { topic: topic ?? (await pickPracticeTopic(db, body.unitId)) }
+      : {}),
   });
+}
+
+/** How many recent practice sessions' cards the random card mode avoids. */
+const RANDOM_CARD_RECENT_SESSIONS = 15;
+
+/**
+ * Random card mode (exam-like): a practice session on a random cue card from any unlocked unit
+ * (active or completed), avoiding cards from recent sessions. The session belongs to the card's
+ * unit, so that unit's warm-up, targets and discussion questions are used.
+ */
+export async function createRandomCardSession(
+  db: Db,
+  config: AppConfig,
+  random: () => number = Math.random,
+): Promise<SessionRow> {
+  const rows = await db
+    .select({ id: units.id, cards: units.cueCards })
+    .from(units)
+    .innerJoin(unitProgress, eq(unitProgress.unitId, units.id))
+    .where(and(isNull(units.deletedAt), inArray(unitProgress.status, ['active', 'completed'])));
+  const candidates = rows.flatMap((r) => r.cards.map((c) => ({ unitId: r.id, title: c.title })));
+  const recent = await db
+    .select({ topic: sessions.topic })
+    .from(sessions)
+    .where(eq(sessions.mode, 'practice'))
+    .orderBy(desc(sessions.startedAt))
+    .limit(RANDOM_CARD_RECENT_SESSIONS);
+  const card = pickRandomCard(
+    candidates,
+    recent.flatMap((r) => (r.topic ? [r.topic] : [])),
+    random,
+  );
+  if (!card) throw AppError.badRequest('No cue cards are available yet. Sync the curriculum.');
+  return createSessionForUnit(db, config, { mode: 'practice', unitId: card.unitId }, card.title);
 }

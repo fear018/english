@@ -1,0 +1,144 @@
+{
+  "id": "food-and-cooking",
+  "order": 11,
+  "title": "Food and cooking",
+  "level": "B1",
+  "vlog_theme": "What I eat in a day (honestly)",
+  "conversation_topics": [
+    "What you usually eat in a day",
+    "Cooking at home vs eating out",
+    "Food from your country",
+    "A dish you love or hate",
+    "Food trends and diets"
+  ],
+  "warmup_prompts": [
+    "What did you have for breakfast today?",
+    "Do you like cooking, or is it more of a chore for you?",
+    "What's your go-to comfort food?",
+    "Do you eat out a lot, or mostly at home?",
+    "Is there any food you just can't stand?",
+    "What's a dish from your country everyone should try?"
+  ],
+  "cue_cards": [
+    {
+      "title": "Describe a dish you love to eat.",
+      "points": ["what it is", "what's in it", "when you usually have it"],
+      "closing": "and explain why you love it."
+    },
+    {
+      "title": "Describe a meal you cooked for other people.",
+      "points": ["what you made", "who you cooked for", "how it turned out"],
+      "closing": "and explain how you felt about it."
+    },
+    {
+      "title": "Describe a restaurant you'd recommend to a friend.",
+      "points": ["where it is", "what kind of food they have", "what you usually order"],
+      "closing": "and explain why you'd recommend it."
+    },
+    {
+      "title": "Describe a traditional dish from your country.",
+      "points": ["what it is", "how it's made", "when people usually eat it"],
+      "closing": "and explain why it's important in your culture."
+    },
+    {
+      "title": "Describe a time you tried a new food for the first time.",
+      "points": ["what the food was", "where you tried it", "what it tasted like"],
+      "closing": "and explain whether you'd eat it again."
+    },
+    {
+      "title": "Describe a person who's a great cook.",
+      "points": ["who they are", "what they usually cook", "how they learned to cook"],
+      "closing": "and explain what makes their food so good."
+    }
+  ],
+  "discussion_questions": [
+    "Why do you think fewer young people cook at home these days?",
+    "Is fast food always bad, or is it okay sometimes? Why?",
+    "How has the way people eat changed since your parents were young?",
+    "Should schools teach kids how to cook?",
+    "Why do people love posting photos of their food online?",
+    "Is it better to eat food from your own country or try food from everywhere?",
+    "Do you think food delivery apps are a good thing? Why?",
+    "What do you think people will eat in twenty years?"
+  ],
+  "grammar_targets": [
+    {
+      "id": "quantifiers",
+      "name": "How much: a lot of, some, any, much, many, a few, a little",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: countable and uncountable nouns, quantifiers",
+      "description": "Talk about amounts the way people do in speech: a lot of, some, any, not much, not many, a few, a little. Use many/a few with things you can count (eggs, apples) and much/a little with things you can't (rice, coffee).",
+      "examples": [
+        "I eat a lot of rice.",
+        "There isn't much food in my fridge.",
+        "I only have a few eggs left.",
+        "Do you want some coffee?"
+      ],
+      "detection_hint": "Count a use when the learner uses a lot of / lots of / some / any / much / many / a few / a little / not much / not many with a noun. Correct: many/a few with countable plurals, much/a little with uncountable nouns; \"a lot of\" with both. \"Not much\" and \"not many\" are natural; positive \"much\" (\"I eat much rice\") is unnatural and counts as incorrect. Mark incorrect: \"many rice\", \"much eggs\", \"a few coffee\", missing of (\"a lot rice\")."
+    },
+    {
+      "id": "too-enough",
+      "name": "Too and enough",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: too and enough",
+      "description": "Use too + adjective for more than you want (too spicy, too much sugar) and adjective + enough / enough + noun for the right amount (big enough, enough time).",
+      "examples": [
+        "It's way too spicy for me.",
+        "I don't have enough time to cook.",
+        "It wasn't hot enough.",
+        "I ate too much."
+      ],
+      "detection_hint": "Count a use when the learner uses too + adjective/adverb, too much/too many, adjective + enough, or enough + noun. Mark incorrect: \"enough big\" (wrong order), \"too much spicy\", \"very\" where too is clearly meant is fine (not an error), \"too\" meaning \"very\" in a positive sense (\"it's too delicious\") is incorrect."
+    }
+  ],
+  "vocab_targets": [
+    {
+      "lemma": "home-cooked",
+      "pos": "adjective",
+      "example": "Nothing beats a home-cooked meal."
+    },
+    {
+      "lemma": "takeout",
+      "pos": "noun",
+      "example": "We usually get takeout on Fridays."
+    },
+    {
+      "lemma": "leftovers",
+      "pos": "noun",
+      "example": "I had leftovers for lunch."
+    },
+    {
+      "lemma": "craving",
+      "pos": "noun",
+      "example": "I have a craving for pizza."
+    },
+    {
+      "lemma": "spicy",
+      "pos": "adjective",
+      "example": "I love spicy food."
+    },
+    {
+      "lemma": "recipe",
+      "pos": "noun",
+      "example": "I found a great recipe online."
+    },
+    {
+      "lemma": "order in",
+      "pos": "phrasal_verb",
+      "example": "Let's just order in tonight."
+    },
+    {
+      "lemma": "grab a bite",
+      "pos": "phrase",
+      "example": "Let's grab a bite after work."
+    },
+    {
+      "lemma": "eat out",
+      "pos": "phrasal_verb",
+      "example": "We eat out about once a week."
+    },
+    {
+      "lemma": "picky eater",
+      "pos": "phrase",
+      "example": "My brother is such a picky eater."
+    }
+  ]
+}

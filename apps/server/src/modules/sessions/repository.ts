@@ -17,6 +17,7 @@ export function toSession(row: SessionRow): Session {
     prepSessionId: row.prepSessionId,
     effectiveMaxL3: row.effectiveMaxL3,
     l3ManualOnly: row.l3ManualOnly,
+    topic: row.topic,
   };
 }
 

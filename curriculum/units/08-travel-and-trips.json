@@ -34,6 +34,21 @@
       "title": "Describe a time when something went wrong on a trip.",
       "points": ["where you were", "what went wrong", "what you did about it"],
       "closing": "and explain how you feel about it now."
+    },
+    {
+      "title": "Describe a souvenir or photo from a trip.",
+      "points": ["what it is", "where you got it", "what it reminds you of"],
+      "closing": "and explain why you keep it."
+    },
+    {
+      "title": "Describe a person you met while traveling.",
+      "points": ["where you met", "who they were", "what you did or talked about"],
+      "closing": "and explain why you remember them."
+    },
+    {
+      "title": "Describe a long journey you took.",
+      "points": ["where you went", "how you traveled", "what you did on the way"],
+      "closing": "and explain how you felt when you arrived."
     }
   ],
   "discussion_questions": [

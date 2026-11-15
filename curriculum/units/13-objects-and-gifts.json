@@ -1,0 +1,144 @@
+{
+  "id": "objects-and-gifts",
+  "order": 13,
+  "title": "Things that matter to me",
+  "level": "B1",
+  "vlog_theme": "Five things I own and the stories behind them",
+  "conversation_topics": [
+    "Things you use every day",
+    "A gift you gave or got",
+    "Things with a story",
+    "Keeping vs throwing away",
+    "Buying new or second-hand"
+  ],
+  "warmup_prompts": [
+    "What's one thing you always carry with you?",
+    "Are you good at picking gifts?",
+    "What's the best gift you've ever gotten?",
+    "Do you keep a lot of old stuff, or do you throw things away?",
+    "Do you ever buy second-hand things?",
+    "Is there something at home you'd never sell?"
+  ],
+  "cue_cards": [
+    {
+      "title": "Describe a gift you received that you really liked.",
+      "points": ["what it was", "who gave it to you", "when you got it"],
+      "closing": "and explain why you liked it so much."
+    },
+    {
+      "title": "Describe a gift you gave someone.",
+      "points": ["what it was", "who you gave it to", "how you chose it"],
+      "closing": "and explain how they reacted."
+    },
+    {
+      "title": "Describe an object that has sentimental value for you.",
+      "points": ["what it is", "where it came from", "how long you've had it"],
+      "closing": "and explain why it means so much to you."
+    },
+    {
+      "title": "Describe something you own that you use every day.",
+      "points": ["what it is", "when you got it", "how you use it"],
+      "closing": "and explain why it's important to you."
+    },
+    {
+      "title": "Describe something you made with your own hands.",
+      "points": ["what it was", "how you made it", "what you did with it"],
+      "closing": "and explain how you felt about it."
+    },
+    {
+      "title": "Describe an old thing your family has kept for a long time.",
+      "points": ["what it is", "where it came from", "where it's kept now"],
+      "closing": "and explain why your family keeps it."
+    }
+  ],
+  "discussion_questions": [
+    "Why do people give gifts? Is it always a good thing?",
+    "Is it better to give money or a real gift? Why?",
+    "Why do some people keep old things for years?",
+    "Do people own too much stuff these days?",
+    "Is buying second-hand a good idea? Why or why not?",
+    "Are handmade gifts better than bought ones?",
+    "How have the things people own changed since your grandparents' time?",
+    "What things do you think people will stop owning in the future?"
+  ],
+  "grammar_targets": [
+    {
+      "id": "everyday-passive",
+      "name": "Everyday passive: it was made, it was given to me",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: passive (simple past and present)",
+      "description": "Use the passive when who did it doesn't matter or the thing is more important: It was made in Italy. It was given to me by my grandma. It's made of wood.",
+      "examples": [
+        "It was made in Japan.",
+        "It was given to me by my aunt.",
+        "It's made of leather.",
+        "It was handed down from my grandpa."
+      ],
+      "detection_hint": "Count a use when the learner uses be + past participle (is/are/was/were made / given / bought / handed down / kept), including \"be made of / in\". Correct: right form of be and a past participle. Mark incorrect: missing be (\"it made in China\"), wrong participle (\"it was gave\"), active form where passive is clearly meant (\"it made of wood\")."
+    },
+    {
+      "id": "look-feel-sense-verbs",
+      "name": "Describing things: it looks / feels / smells + adjective",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: linking verbs + adjectives",
+      "description": "Describe things with look, feel, smell, sound, taste + adjective (not adverb), or + like + noun: It looks really old. It feels soft. It smells like my grandma's house.",
+      "examples": [
+        "It looks kind of old.",
+        "It feels really soft.",
+        "It smells like coffee.",
+        "It sounds weird, but I love it."
+      ],
+      "detection_hint": "Count a use when the learner uses look / feel / smell / sound / taste + adjective or + like + noun. Mark incorrect: an adverb after these verbs (\"it looks nicely\", \"it feels softly\"), or \"look like + adjective\" (\"it looks like old\")."
+    }
+  ],
+  "vocab_targets": [
+    {
+      "lemma": "thoughtful",
+      "pos": "adjective",
+      "example": "That was a really thoughtful gift."
+    },
+    {
+      "lemma": "come in handy",
+      "pos": "phrase",
+      "example": "It really comes in handy."
+    },
+    {
+      "lemma": "sentimental",
+      "pos": "adjective",
+      "example": "It has a lot of sentimental value."
+    },
+    {
+      "lemma": "brand-new",
+      "pos": "adjective",
+      "example": "It was brand-new when I got it."
+    },
+    {
+      "lemma": "second-hand",
+      "pos": "adjective",
+      "example": "I bought a second-hand bike."
+    },
+    {
+      "lemma": "wrap",
+      "pos": "verb",
+      "example": "I wrapped it myself."
+    },
+    {
+      "lemma": "pick out",
+      "pos": "phrasal_verb",
+      "example": "She picked it out for me."
+    },
+    {
+      "lemma": "handmade",
+      "pos": "adjective",
+      "example": "My mom gave me a handmade scarf."
+    },
+    {
+      "lemma": "hand down",
+      "pos": "phrasal_verb",
+      "example": "My grandpa handed it down to my dad."
+    },
+    {
+      "lemma": "get rid of",
+      "pos": "phrase",
+      "example": "I'd never get rid of it."
+    }
+  ]
+}

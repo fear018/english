@@ -34,6 +34,21 @@
       "title": "Describe a small problem you had and how you dealt with it.",
       "points": ["what the problem was", "when it happened", "what you did"],
       "closing": "and explain what you learned from it."
+    },
+    {
+      "title": "Describe a time you got some good news.",
+      "points": ["what the news was", "how you found out", "who you told first"],
+      "closing": "and explain how you felt about it."
+    },
+    {
+      "title": "Describe a time you lost something important.",
+      "points": ["what you lost", "where and how you lost it", "what you did next"],
+      "closing": "and explain how the story ended."
+    },
+    {
+      "title": "Describe an interesting conversation you had with a stranger.",
+      "points": ["where you were", "who the person was", "what you talked about"],
+      "closing": "and explain why you still remember it."
     }
   ],
   "discussion_questions": [

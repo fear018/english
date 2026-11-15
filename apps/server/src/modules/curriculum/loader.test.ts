@@ -5,17 +5,19 @@ import { describe, expect, it } from 'vitest';
 import { CurriculumError, loadCurriculum } from './loader.js';
 
 describe('repository curriculum (T-13)', () => {
-  it('has 10 valid B1 units in order, each with IELTS parts', async () => {
+  it('has 20 valid units in order (B1, then B2), each with IELTS parts', async () => {
     const units = await loadCurriculum();
-    expect(units.map((u) => u.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+    expect(units.map((u) => u.order)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1));
+    expect(units.filter((u) => u.level === 'B2').map((u) => u.order)).toEqual([17, 18, 19, 20]);
+    const cardTitles = units.flatMap((u) => u.cue_cards.map((c) => c.title));
+    expect(new Set(cardTitles).size).toBe(cardTitles.length);
     for (const unit of units) {
-      expect(unit.level).toBe('B1');
       expect(unit.grammar_targets.length).toBeGreaterThanOrEqual(1);
       expect(unit.vocab_targets).toHaveLength(10);
       expect(unit.conversation_topics).toHaveLength(5);
       expect(unit.warmup_prompts).toHaveLength(6);
-      expect(unit.cue_cards).toHaveLength(3);
-      expect(unit.discussion_questions).toHaveLength(8);
+      expect(unit.cue_cards).toHaveLength(6);
+      expect(unit.discussion_questions.length).toBeGreaterThanOrEqual(8);
     }
   });
 });

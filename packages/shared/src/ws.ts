@@ -227,6 +227,8 @@ export const sessionSchema = z.object({
   prepSessionId: z.string().nullable(),
   effectiveMaxL3: z.number().int().nullable(),
   l3ManualOnly: z.boolean(),
+  /** Practice: the session's Part 2 cue card title. */
+  topic: z.string().nullable(),
 });
 export type Session = z.infer<typeof sessionSchema>;
 

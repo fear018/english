@@ -1,6 +1,6 @@
 import type { UnitSummary } from '@engt/shared';
 import { useNavigate } from 'react-router';
-import { useCreateSession } from '../../api/sessions';
+import { useCreateRandomCardSession, useCreateSession } from '../../api/sessions';
 import { useUnits } from '../../api/units';
 import { Button, Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
 
@@ -58,7 +58,15 @@ const STATUS_STYLE = {
 export function PracticePage() {
   const units = useUnits();
   const create = useCreateSession();
+  const random = useCreateRandomCardSession();
   const navigate = useNavigate();
+  const busy = create.isPending || random.isPending;
+  const unlocked = units.data?.units.filter((u) => u.status !== 'locked').length ?? 0;
+
+  async function startRandom() {
+    const session = await random.mutateAsync();
+    void navigate(`/practice/${session.id}`);
+  }
 
   async function start(unitId: string) {
     const session = await create.mutateAsync({ mode: 'practice', unitId });
@@ -69,11 +77,29 @@ export function PracticePage() {
     <>
       <PageHeader
         title="Practice"
-        subtitle="Warm-up drill, then a free conversation on the unit topic"
+        subtitle="Like IELTS Speaking: warm-up questions, a 1–2 minute talk on a card, then a discussion"
       />
       {units.isLoading ? <Spinner /> : null}
       {units.error ? <ErrorMessage error={units.error} /> : null}
       {create.error ? <ErrorMessage error={create.error} /> : null}
+      {random.error ? <ErrorMessage error={random.error} /> : null}
+      {unlocked > 0 ? (
+        <Card className="mb-6 border-indigo-200">
+          <div className="flex items-center justify-between gap-6">
+            <div>
+              <h2 className="text-lg font-semibold">Random card</h2>
+              <p className="mt-1 text-sm text-slate-500">
+                Exam-style: you don't choose the topic. A random card from{' '}
+                {unlocked === 1 ? 'your current unit' : `the ${unlocked} units you've unlocked`},
+                skipping cards you had recently.
+              </p>
+            </div>
+            <Button variant="secondary" onClick={() => void startRandom()} disabled={busy}>
+              Surprise me
+            </Button>
+          </div>
+        </Card>
+      ) : null}
       {units.data && units.data.units.length === 0 ? (
         <EmptyState title="No units yet">
           Run pnpm curriculum:sync to load the curriculum.
@@ -104,7 +130,7 @@ export function PracticePage() {
               </div>
               <Button
                 onClick={() => void start(unit.id)}
-                disabled={unit.status === 'locked' || create.isPending}
+                disabled={unit.status === 'locked' || busy}
               >
                 Start practice
               </Button>

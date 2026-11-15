@@ -34,6 +34,21 @@
       "title": "Describe a time you took a break from your phone or the internet.",
       "points": ["when it was", "why you did it", "what you did instead"],
       "closing": "and explain how it felt."
+    },
+    {
+      "title": "Describe a gadget you'd like to buy.",
+      "points": ["what it is", "where you saw it", "what you'd use it for"],
+      "closing": "and explain why you want it."
+    },
+    {
+      "title": "Describe a video or channel you enjoy watching online.",
+      "points": ["what it is", "how you found it", "what it's about"],
+      "closing": "and explain why you like it."
+    },
+    {
+      "title": "Describe a time you had a problem with technology.",
+      "points": ["what device or app it was", "what went wrong", "how you fixed it"],
+      "closing": "and explain how you felt about it."
     }
   ],
   "discussion_questions": [

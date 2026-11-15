@@ -38,6 +38,25 @@
       "title": "Describe your favorite time of the day.",
       "points": ["what time it is", "where you usually are", "what you usually do then"],
       "closing": "and explain why you like it so much."
+    },
+    {
+      "title": "Describe something you use every day that you couldn't live without.",
+      "points": ["what it is", "when you got it", "how you use it in your day"],
+      "closing": "and explain why it's so important to you."
+    },
+    {
+      "title": "Describe a person whose daily routine is very different from yours.",
+      "points": [
+        "who this person is",
+        "what their day looks like",
+        "how it's different from yours"
+      ],
+      "closing": "and explain whether you'd like to live like them."
+    },
+    {
+      "title": "Describe a change you made to your routine.",
+      "points": ["what you changed", "when and why you did it", "how it went at first"],
+      "closing": "and explain how you feel about it now."
     }
   ],
   "discussion_questions": [

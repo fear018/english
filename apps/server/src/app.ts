@@ -14,7 +14,7 @@ import { MaterialsService } from './modules/materials/service.js';
 import { knowledgeRoutes } from './modules/knowledge/routes.js';
 import { addCorrectionCards } from './modules/review/service.js';
 import { reviewRoutes } from './modules/review/routes.js';
-import { createSessionForUnit } from './modules/sessions/create.js';
+import { createRandomCardSession, createSessionForUnit } from './modules/sessions/create.js';
 import { createModeController } from './modules/sessions/controllers/index.js';
 import { sessionRoutes, type ControllerFactory } from './modules/sessions/routes.js';
 import { SessionService } from './modules/sessions/service.js';
@@ -94,6 +94,7 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
     sessions: sessionService,
     createController,
     createSession: (body) => createSessionForUnit(deps.db, config, body),
+    createRandomCardSession: () => createRandomCardSession(deps.db, config),
     materials,
   });
 

@@ -146,7 +146,10 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   `MONOLOGUE_NUDGE_MS` of silence, auto-end after an unanswered nudge once
   `MONOLOGUE_MIN_SECONDS` passed) → `discussion` (Part 3, partner prompt gets the unit's
   `discussion_questions`). The session `topic` is the rotated cue card title (`pickPracticeTopic`,
-  `cardForTopic`). Utterances store their `phase`. Client messages `start_monologue` /
+  `cardForTopic`). Random card mode: `POST /api/sessions/random-card` → `createRandomCardSession`
+  (`pickRandomCard` over cards of active/completed units, skipping the last 15 practice topics; the
+  session belongs to the card's unit). Curriculum: 20 units (17–20 are B2), 6 cards each, cards
+  unique across units (loader test). Utterances store their `phase`. Client messages `start_monologue` /
   `end_monologue`; server messages `cue_card` / `monologue`. The analysis adds `criteria`
   (fluency, lexical, grammar bands snapped to 0.5 within 3–9, no pronunciation, labelled an
   estimate); metrics store `monologueWords`, `monologueMs`, `estimatedBand`. Units without cue

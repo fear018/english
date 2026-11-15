@@ -34,6 +34,21 @@
       "title": "Describe someone who's really fun to be around.",
       "points": ["who they are", "what they're like", "what you usually do together"],
       "closing": "and explain why you enjoy spending time with them."
+    },
+    {
+      "title": "Describe a family member you're close to.",
+      "points": ["who they are", "what they're like", "what you do together"],
+      "closing": "and explain why you're so close."
+    },
+    {
+      "title": "Describe a teacher who had an impact on you.",
+      "points": ["who the teacher was", "what they taught", "what they were like"],
+      "closing": "and explain how they changed you."
+    },
+    {
+      "title": "Describe someone you met recently and got along with.",
+      "points": ["where you met", "what they're like", "what you talked about"],
+      "closing": "and explain why you got along so well."
     }
   ],
   "discussion_questions": [

@@ -1,0 +1,150 @@
+{
+  "id": "future-changing-world",
+  "order": 20,
+  "title": "The future and a changing world",
+  "level": "B2",
+  "vlog_theme": "Where I'll be in ten years (and how the world might look)",
+  "conversation_topics": [
+    "Your life in ten years",
+    "Technology and AI",
+    "Jobs of the future",
+    "How cities might change",
+    "Changes you hope to see"
+  ],
+  "warmup_prompts": [
+    "Where do you see yourself in five years?",
+    "Do you think AI will change your job?",
+    "What's something you hope will be invented soon?",
+    "Would you ride in a self-driving car?",
+    "Do you think life will be easier or harder in the future?",
+    "What's one thing you'd like to change about the world?"
+  ],
+  "cue_cards": [
+    {
+      "title": "Describe how you think your life will be in ten years.",
+      "points": [
+        "where you'll be living",
+        "what you'll be doing for work",
+        "who you'll be spending time with"
+      ],
+      "closing": "and explain how you feel about that future."
+    },
+    {
+      "title": "Describe a new technology you think will change the world.",
+      "points": ["what it is", "what it can do", "who will use it"],
+      "closing": "and explain how it might change people's lives."
+    },
+    {
+      "title": "Describe a change in your city that you'd like to see.",
+      "points": ["what the change is", "why it's needed", "who should make it happen"],
+      "closing": "and explain how it would make life better."
+    },
+    {
+      "title": "Describe a job that might not exist in the future.",
+      "points": ["what the job is", "what people in this job do", "why it might disappear"],
+      "closing": "and explain how you feel about that."
+    },
+    {
+      "title": "Describe a big change that happened in your life.",
+      "points": ["what changed", "when it happened", "how you dealt with it"],
+      "closing": "and explain how it affected you."
+    },
+    {
+      "title": "Describe a prediction about the future that you believe.",
+      "points": ["what the prediction is", "where you heard it", "why you believe it"],
+      "closing": "and explain whether it worries or excites you."
+    }
+  ],
+  "discussion_questions": [
+    "Will AI create more jobs than it takes away? Why?",
+    "How will the way people work change in the next twenty years?",
+    "Is it a good idea to plan your life far ahead, or better to go with the flow?",
+    "Will people still live in big cities in the future?",
+    "Should governments control how fast new technology is used?",
+    "What problems do you think young people will face in the future?",
+    "Do you think the world is getting better or worse overall?",
+    "Will people spend even more time online in the future? Is that a problem?",
+    "What skills will kids need most in the future?",
+    "If you could know one thing about the future, what would it be?"
+  ],
+  "grammar_targets": [
+    {
+      "id": "predictions-will-might",
+      "name": "Predictions: will, might, probably, I doubt",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: future predictions",
+      "description": "Make predictions with different levels of certainty: It'll definitely happen. It'll probably change. It might not happen. I doubt it'll happen. It's likely to get cheaper.",
+      "examples": [
+        "AI will probably change most jobs.",
+        "I might move abroad one day.",
+        "I doubt it'll happen anytime soon.",
+        "Prices are likely to go up."
+      ],
+      "detection_hint": "Count a use when the learner makes a prediction with will / won't / might / may / could, often with probably / definitely / I doubt / be likely to. Correct: base form after modals; \"probably\" after will and before won't. Mark incorrect: \"will to\", \"might will\", \"I think it will happens\", \"it's likely go up\"."
+    },
+    {
+      "id": "future-continuous",
+      "name": "Future continuous: this time next year I'll be living…",
+      "reference": "Grammar in Use Intermediate (American English), R. Murphy: future continuous",
+      "description": "Use will be + -ing for something in progress at a time in the future: In ten years, I'll be living somewhere warm. People will be working from home most of the time.",
+      "examples": [
+        "In ten years, I'll be living by the ocean.",
+        "This time next year, I'll be working in Berlin.",
+        "People will be using AI for everything.",
+        "I won't be doing this job forever."
+      ],
+      "detection_hint": "Count a use when the learner uses will be / 'll be / won't be + -ing for an action in progress at a future time. Mark incorrect: missing be (\"I will living\"), base form instead of -ing (\"I'll be live\")."
+    }
+  ],
+  "vocab_targets": [
+    {
+      "lemma": "in the long run",
+      "pos": "phrase",
+      "example": "In the long run, it'll save money."
+    },
+    {
+      "lemma": "take over",
+      "pos": "phrasal_verb",
+      "example": "Robots might take over a lot of jobs."
+    },
+    {
+      "lemma": "replace",
+      "pos": "verb",
+      "example": "I don't think AI will replace teachers."
+    },
+    {
+      "lemma": "automate",
+      "pos": "verb",
+      "example": "A lot of tasks will be automated."
+    },
+    {
+      "lemma": "get used to",
+      "pos": "phrase",
+      "example": "People will get used to it."
+    },
+    {
+      "lemma": "down the road",
+      "pos": "phrase",
+      "example": "Maybe down the road I'll start my own business."
+    },
+    {
+      "lemma": "self-driving",
+      "pos": "adjective",
+      "example": "I'd try a self-driving car."
+    },
+    {
+      "lemma": "keep up with",
+      "pos": "phrasal_verb",
+      "example": "It's hard to keep up with all the changes."
+    },
+    {
+      "lemma": "remote",
+      "pos": "adjective",
+      "example": "I think remote work is here to stay."
+    },
+    {
+      "lemma": "prediction",
+      "pos": "noun",
+      "example": "My prediction is that cash will disappear."
+    }
+  ]
+}

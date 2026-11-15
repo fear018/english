@@ -34,6 +34,21 @@
       "title": "Describe a place you visited that you'd like to go back to.",
       "points": ["where it was", "when you went there", "what you did there"],
       "closing": "and explain why you want to go back."
+    },
+    {
+      "title": "Describe a park or outdoor place you like.",
+      "points": ["where it is", "what's there", "what people usually do there"],
+      "closing": "and explain why you like spending time there."
+    },
+    {
+      "title": "Describe your home or a room you really like.",
+      "points": ["where it is", "what it looks like", "what you do there"],
+      "closing": "and explain why it feels special to you."
+    },
+    {
+      "title": "Describe a building in your city that you find interesting.",
+      "points": ["where it is", "what it looks like", "what people use it for"],
+      "closing": "and explain why you find it interesting."
     }
   ],
   "discussion_questions": [

@@ -63,6 +63,13 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
   talk for up to 2 minutes while the AI only listens — the card ticks off covered points, a short
   nudge appears when you pause, **I'm done** ends the talk; **Part 3** a discussion around the
   card topic (why, compare, your opinion; the AI shares its own view too).
+  20 units cover the common IELTS Speaking topic families (daily life, work and study, places,
+  people, technology, travel, health, food, shopping and money, things and gifts, hobbies and
+  music, sport, movies/books/news, childhood, celebrations, nature and environment, the future);
+  units 17–20 move toward B2. Each unit has 6 cards across the usual card types (a person, a
+  place, an object, an event or experience, an activity, media). Each session takes the unit's
+  next card; **Random card** (top of the Practice page) gives an exam-style surprise card from
+  any unlocked unit, skipping cards you had recently.
   A hint appears after a pause, or press **Space**: idea → sentence starter → full sentence.
   The right panel ticks off grammar and words as you use them. **End session** opens the report.
   Before the session you read a **model story**: a model answer to today's cue card, a model

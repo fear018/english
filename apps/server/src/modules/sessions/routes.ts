@@ -31,6 +31,8 @@ export interface SessionRoutesOptions {
   sessions: SessionService;
   createController: ControllerFactory;
   createSession: SessionCreator;
+  /** Random card mode: a practice session on a random cue card from the unlocked units. */
+  createRandomCardSession: () => Promise<SessionRow>;
   materials: MaterialsService;
 }
 
@@ -46,6 +48,16 @@ export const sessionRoutes: FastifyPluginAsyncZod<SessionRoutesOptions> = (app, 
       const row = await options.createSession(request.body);
       // The model story is ready by the time the practice page opens.
       if (row.mode === 'practice') void options.materials.ensureModelStory(row);
+      return reply.status(201).send(toSession(row));
+    },
+  );
+
+  app.post(
+    '/api/sessions/random-card',
+    { schema: { response: { 201: sessionSchema } } },
+    async (_request, reply) => {
+      const row = await options.createRandomCardSession();
+      void options.materials.ensureModelStory(row);
       return reply.status(201).send(toSession(row));
     },
   );

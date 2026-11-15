@@ -4,6 +4,7 @@ import {
   coveredPoints,
   monologueStats,
   nextNudge,
+  pickRandomCard,
   pointKeys,
   shouldEndOnSilence,
 } from './monologue.js';
@@ -75,5 +76,23 @@ describe('shouldEndOnSilence', () => {
     expect(shouldEndOnSilence(30_000, 45, 1)).toBe(false);
     expect(shouldEndOnSilence(50_000, 45, 0)).toBe(false);
     expect(shouldEndOnSilence(50_000, 45, 1)).toBe(true);
+  });
+});
+
+describe('pickRandomCard', () => {
+  const cards = [
+    { unitId: 'a', title: 'Card 1' },
+    { unitId: 'a', title: 'Card 2' },
+    { unitId: 'b', title: 'Card 3' },
+  ];
+
+  it('skips recently used cards', () => {
+    expect(pickRandomCard(cards, ['Card 1', 'Card 2'], () => 0.99)).toEqual(cards[2]);
+    expect(pickRandomCard(cards, ['Card 1'], () => 0)).toEqual(cards[1]);
+  });
+
+  it('allows all cards again when every card was used, and handles no cards', () => {
+    expect(pickRandomCard(cards, ['Card 1', 'Card 2', 'Card 3'], () => 0)).toEqual(cards[0]);
+    expect(pickRandomCard([], [], () => 0)).toBeNull();
   });
 });
