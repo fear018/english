@@ -8,6 +8,7 @@ import type { SessionRow } from '../sessions/repository.js';
 import { getSettings } from '../settings/repository.js';
 import { completionRules } from '../units/routes.js';
 import { getUnitDetail } from '../units/repository.js';
+import { detectGrammarProfile } from '../profiles/detection.js';
 import { runSessionAnalysis } from './service.js';
 import type { SessionAnalysisOutput } from '../../prompts/session-analysis.js';
 
@@ -42,6 +43,11 @@ export function createPostSessionPipeline(deps: PostSessionDeps) {
       await computeAndStoreMetrics(db, session.id, analysis?.errors.length ?? 0);
       if (analysis && deps.afterAnalysis) await deps.afterAnalysis(session, analysis);
       if (analysis) await updateLearnerProfile(db);
+      try {
+        await detectGrammarProfile(db, llm, session.id, settings.level);
+      } catch (error) {
+        log.warn({ err: error, sessionId: session.id }, 'Grammar profile detection failed');
+      }
     }
 
     if (session.mode === 'practice') {

@@ -73,7 +73,44 @@ export const cefrSessionSchema = z.object({
 });
 export type CefrSession = z.infer<typeof cefrSessionSchema>;
 
+export const CEFR_LEVEL_LIST = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
+export const cefrLevelSchema = z.enum(CEFR_LEVEL_LIST);
+export type CefrLevelValue = z.infer<typeof cefrLevelSchema>;
+
+export const profileGrammarItemSchema = z.object({
+  code: z.string(),
+  name: z.string(),
+  category: z.string(),
+  level: cefrLevelSchema,
+  /** egp = Cambridge English Grammar Profile; editorial = assigned by the app. */
+  levelSource: z.string(),
+  correct: z.number().int(),
+  total: z.number().int(),
+  status: grammarStatusSchema,
+  lastExcerpt: z.string().nullable(),
+});
+export type ProfileGrammarItem = z.infer<typeof profileGrammarItemSchema>;
+
+export const profileVocabLevelSchema = z.object({
+  level: cefrLevelSchema,
+  /** Distinct words of this level you have used in any session. */
+  used: z.number().int(),
+  /** Words of this level in the profile list. */
+  listSize: z.number().int(),
+  /** A few of your words at this level (most frequent first). */
+  sample: z.array(z.string()),
+});
+export type ProfileVocabLevel = z.infer<typeof profileVocabLevelSchema>;
+
 export const knowledgeResponseSchema = z.object({
+  profile: z.object({
+    /** Profiles were imported (pnpm profiles:import). */
+    available: z.boolean(),
+    /** Correct uses needed to count a profile item as mastered. */
+    masteredAt: z.number().int(),
+    grammar: z.array(profileGrammarItemSchema),
+    vocab: z.array(profileVocabLevelSchema),
+  }),
   grammar: z.array(knowledgeGrammarSchema),
   words: z.array(knowledgeWordSchema),
   cards: z.array(knowledgeCardSchema),

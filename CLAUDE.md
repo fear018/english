@@ -67,6 +67,7 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
 | `pnpm db:migrate`      | Apply migrations to `DATABASE_URL`                                                            |
 | `pnpm format`          | Prettier write                                                                                |
 | `pnpm curriculum:sync` | Validate and load `curriculum/units/*.json` into the DB                                       |
+| `pnpm profiles:import` | Load CEFR vocabulary A1–C2 and the grammar profile from `data/profiles`                       |
 | `pnpm wordlist:import` | Import an optional CEFR word list CSV (`word,pos,level`)                                      |
 | `pnpm backup`          | DB dump (pg_dump in the container) + media archive into `backups/<timestamp>/`                |
 | `pnpm restore <dir>`   | Restore a backup (`--db <name>`, `--no-media`)                                                |
@@ -123,3 +124,8 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   pause detection. VAD assets are copied to `apps/web/public/vad` by `predev`/`prebuild`.
 - Integration tests that need precise timing should wait for state (`expect.poll`,
   `TestSocket.waitFor`) rather than assume message timing.
+- **CEFR profiles** (`modules/profiles`): `data/profiles` holds the CEFR-J vocabulary (A1–B2),
+  Octanove (C1–C2) and CEFR-J grammar profile CSVs (licences in its README). Grammar item level =
+  EGP column first, then Core Inventory, then CEFR-J; 21 items have editorial levels. After each
+  practice/vlog session `detectGrammarProfile` (main model) stores `grammar_item_usages` for items
+  around the learner's level. The Grammar & Words page reads `/api/knowledge`.

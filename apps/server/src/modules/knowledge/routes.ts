@@ -4,12 +4,16 @@ import {
   type KnowledgeCard,
   type KnowledgeGrammar,
   type KnowledgeWord,
+  type ProfileGrammarItem,
+  type ProfileVocabLevel,
 } from '@engt/shared';
 import { and, asc, desc, eq, inArray, isNull } from 'drizzle-orm';
 import type { FastifyPluginAsyncZod } from 'fastify-type-provider-zod';
 import type { AppConfig } from '../../config/index.js';
 import type { Db } from '../../db/client.js';
 import {
+  grammarItemUsages,
+  grammarProfileItems,
   grammarTargets,
   reviewItems,
   sessions,
@@ -20,10 +24,12 @@ import {
   vocabTargets,
 } from '../../db/schema/index.js';
 import { lemmatize, STOPWORDS, tokenize } from '../../lib/text.js';
-import { cefrIndex, type CefrLevel } from '../wordlist/wordlist.js';
+import { CEFR_LEVELS, cefrIndex, type CefrLevel } from '../wordlist/wordlist.js';
 import { cardStrength, cefrDistribution, grammarStatus } from './compute.js';
 
 const MAX_CEFR_SESSIONS = 60;
+/** Correct uses (across sessions) for a profile grammar item to count as mastered. */
+const PROFILE_MASTERED_AT = 3;
 const EXAMPLES_PER_TARGET = 3;
 
 /** Content words (tokens with their lemmas) of a text. */
@@ -184,7 +190,82 @@ export const knowledgeRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig 
           .reverse();
       }
 
+      /* ---------- CEFR profiles: grammar A1–C2 and vocabulary by level ---------- */
+      const profileItems = await db
+        .select()
+        .from(grammarProfileItems)
+        .orderBy(asc(grammarProfileItems.sort));
+      const itemUsages = await db
+        .select({
+          itemCode: grammarItemUsages.itemCode,
+          correct: grammarItemUsages.correct,
+          excerpt: grammarItemUsages.excerpt,
+        })
+        .from(grammarItemUsages)
+        .orderBy(desc(grammarItemUsages.createdAt));
+      const usageByItem = new Map<string, typeof itemUsages>();
+      for (const u of itemUsages) {
+        const list = usageByItem.get(u.itemCode) ?? [];
+        list.push(u);
+        usageByItem.set(u.itemCode, list);
+      }
+      const profileGrammar: ProfileGrammarItem[] = profileItems.map((item) => {
+        const uses = usageByItem.get(item.code) ?? [];
+        const correct = uses.filter((u) => u.correct).length;
+        return {
+          code: item.code,
+          name: item.name,
+          category: item.category,
+          level: item.level,
+          levelSource: item.levelSource,
+          correct,
+          total: uses.length,
+          status: grammarStatus(correct, uses.length, PROFILE_MASTERED_AT),
+          lastExcerpt: uses[0]?.excerpt ?? null,
+        };
+      });
+
+      const listSize = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
+      for (const level of lowest.values()) listSize[level] += 1;
+      const wordCounts = new Map<string, number>();
+      if (lowest.size > 0) {
+        const allUserText = await db
+          .select({ text: utterances.text })
+          .from(utterances)
+          .innerJoin(sessions, eq(sessions.id, utterances.sessionId))
+          .where(and(eq(utterances.speaker, 'user'), eq(sessions.status, 'ended')));
+        for (const row of allUserText) {
+          for (const w of contentWords(row.text)) {
+            const key = lowest.has(w.lemma) ? w.lemma : w.token;
+            wordCounts.set(key, (wordCounts.get(key) ?? 0) + 1);
+          }
+        }
+      }
+      const byLevel = new Map<CefrLevel, { word: string; count: number }[]>();
+      for (const [word, count] of wordCounts) {
+        const level = lowest.get(word);
+        if (!level) continue;
+        const list = byLevel.get(level) ?? [];
+        list.push({ word, count });
+        byLevel.set(level, list);
+      }
+      const profileVocab: ProfileVocabLevel[] = CEFR_LEVELS.map((level) => {
+        const list = (byLevel.get(level) ?? []).sort((a, b) => b.count - a.count);
+        return {
+          level,
+          used: list.length,
+          listSize: listSize[level],
+          sample: list.slice(0, 12).map((w) => w.word),
+        };
+      });
+
       return {
+        profile: {
+          available: profileItems.length > 0 || lowest.size > 0,
+          masteredAt: PROFILE_MASTERED_AT,
+          grammar: profileGrammar,
+          vocab: profileVocab,
+        },
         grammar,
         words,
         cards,

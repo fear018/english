@@ -11,6 +11,7 @@ import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxi
 import { useKnowledge } from '../../api/knowledge';
 import { Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
 import { b1Plus, BAND_COLORS, toShareRows, type ShareRow } from './cefr';
+import { GrammarProfile, VocabularyByLevel } from './ProfileSections';
 
 /* ---------- shared bits ---------- */
 
@@ -257,11 +258,11 @@ function CefrRange({ cefr }: { cefr: KnowledgeResponse['cefr'] }) {
       <Card>
         <h2 className="mb-1 font-semibold">Vocabulary level (CEFR)</h2>
         <p className="text-sm text-slate-600">
-          Import a CEFR word list to see which share of your spoken vocabulary is B1, B2 and above,
-          and how it grows. Any CSV with the columns <code>word,pos,level</code> works:
+          Load the CEFR word lists (A1–C2) to see which share of your spoken vocabulary is B1, B2
+          and above, and how it grows:
         </p>
         <pre className="mt-2 rounded-lg bg-slate-900 px-3 py-2 text-xs text-slate-100">
-          pnpm wordlist:import path/to/words.csv
+          pnpm profiles:import
         </pre>
       </Card>
     );
@@ -392,9 +393,23 @@ export function KnowledgePage() {
                 const last = toShareRows(data.cefr.sessions).at(-1);
                 return last ? `${b1Plus(last)}%` : '—';
               })()}
-              sub={data.cefr.available ? 'latest session' : 'needs a word list'}
+              sub={data.cefr.available ? 'latest session' : 'run pnpm profiles:import'}
             />
           </div>
+          {data.profile.available ? (
+            <>
+              <GrammarProfile profile={data.profile} />
+              <VocabularyByLevel profile={data.profile} />
+            </>
+          ) : (
+            <Card>
+              <h2 className="mb-1 font-semibold">Grammar and vocabulary A1–C2</h2>
+              <p className="text-sm text-slate-600">Load the CEFR profiles once:</p>
+              <pre className="mt-2 rounded-lg bg-slate-900 px-3 py-2 text-xs text-slate-100">
+                pnpm profiles:import
+              </pre>
+            </Card>
+          )}
           <GrammarMap grammar={data.grammar} />
           <CefrRange cefr={data.cefr} />
           <Vocabulary words={data.words} />

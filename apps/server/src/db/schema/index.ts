@@ -416,6 +416,42 @@ export const llmCalls = pgTable(
   ],
 );
 
+/** Grammar items A1–C2 from the CEFR-J Grammar Profile (levels from Cambridge EGP first). */
+export const grammarProfileItems = pgTable(
+  'grammar_profile_items',
+  {
+    code: text('code').primaryKey(),
+    name: text('name').notNull(),
+    category: text('category').notNull(),
+    level: cefrLevelEnum('level').notNull(),
+    /** egp | core_inventory | cefrj | editorial */
+    levelSource: text('level_source').notNull(),
+    sort: integer('sort').notNull(),
+  },
+  (table) => [index('grammar_profile_items_level_idx').on(table.level)],
+);
+
+/** Uses of profile grammar items detected after a session. */
+export const grammarItemUsages = pgTable(
+  'grammar_item_usages',
+  {
+    id: uuid('id').primaryKey().defaultRandom(),
+    sessionId: uuid('session_id')
+      .notNull()
+      .references(() => sessions.id, { onDelete: 'cascade' }),
+    itemCode: text('item_code')
+      .notNull()
+      .references(() => grammarProfileItems.code, { onDelete: 'cascade' }),
+    correct: boolean('correct').notNull(),
+    excerpt: text('excerpt').notNull(),
+    createdAt: createdAt(),
+  },
+  (table) => [
+    index('grammar_item_usages_session_id_idx').on(table.sessionId),
+    index('grammar_item_usages_item_idx').on(table.itemCode),
+  ],
+);
+
 /** Every table name, used by schema tests. */
 export const TABLE_NAMES = [
   'settings',
@@ -436,4 +472,6 @@ export const TABLE_NAMES = [
   'recordings',
   'vocab_levels',
   'llm_calls',
+  'grammar_profile_items',
+  'grammar_item_usages',
 ] as const;

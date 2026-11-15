@@ -28,6 +28,7 @@ cp .env.example .env          # then fill in the keys (see below)
 docker compose up -d --wait   # PostgreSQL 16 on 127.0.0.1:5433
 pnpm db:migrate               # create tables
 pnpm curriculum:sync          # load the units from curriculum/units
+pnpm profiles:import          # CEFR vocabulary A1–C2 and grammar profile (data/profiles)
 pnpm dev                      # server on :3001, web on http://localhost:5173
 ```
 
@@ -68,9 +69,10 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
   not part of the video. Afterwards: video, cleaned transcript, corrections, Markdown and SRT
   downloads.
 - **Progress** — charts per metric over time (practice and vlog), and first vs latest vlog.
-- **Grammar & Words** — grammar map of all units (not started / practising / mastered, accuracy,
-  your own sentences), unit vocabulary used or not yet, review words by strength, and — after
-  `pnpm wordlist:import` — the CEFR level of your spoken vocabulary per session (share of B1+).
+- **Grammar & Words** — grammar A1–C2 (262 points, levels from the Cambridge English Grammar
+  Profile where available; after each session the app marks which ones you used and how
+  correctly), your vocabulary by CEFR level A1–C2, the grammar map of your units, unit words,
+  review words by strength, and the CEFR level mix of each session (share of B1+).
 
 A unit is completed when every grammar target was used correctly 5 times, 70% of its words were
 used at least once, and you did 3 practice sessions. The next unit then unlocks.
@@ -97,9 +99,10 @@ happened today, work, weekend plans). How to write or edit units:
 [curriculum/README.md](curriculum/README.md). Run `pnpm curriculum:sync` after every change;
 removed targets are soft-deleted so your history stays valid.
 
-## Optional CEFR word list
+## CEFR word lists
 
-If you import a word list, partner replies with words more than one level above yours are
+`pnpm profiles:import` loads ~9,800 words with levels A1–C2 (CEFR-J and Octanove lists). You can
+add or override words with your own CSV. With a word list loaded, partner replies with words more than one level above yours are
 regenerated with simpler words:
 
 ```bash
