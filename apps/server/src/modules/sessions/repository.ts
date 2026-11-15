@@ -39,6 +39,7 @@ export async function createSession(
     prepSessionId?: string | undefined;
     effectiveMaxL3?: number;
     l3ManualOnly?: boolean;
+    topic?: string;
   },
 ): Promise<SessionRow> {
   const [row] = await db
@@ -49,6 +50,7 @@ export async function createSession(
       prepSessionId: values.prepSessionId ?? null,
       effectiveMaxL3: values.effectiveMaxL3 ?? null,
       l3ManualOnly: values.l3ManualOnly ?? false,
+      topic: values.topic ?? null,
     })
     .returning();
   if (!row) throw new Error('Session insert returned no row');

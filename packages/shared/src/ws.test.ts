@@ -87,3 +87,12 @@ describe('server messages', () => {
     ).toBe(false);
   });
 });
+
+describe('model story schema', () => {
+  it('normalizes sentence roles written in other forms', async () => {
+    const { storyPartSchema } = await import('./model-story.js');
+    expect(storyPartSchema.parse('Wrap-up')).toBe('wrap_up');
+    expect(storyPartSchema.parse('wrap up')).toBe('wrap_up');
+    expect(storyPartSchema.safeParse('intro').success).toBe(false);
+  });
+});

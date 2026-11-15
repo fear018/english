@@ -2,6 +2,7 @@ import {
   AUDIO_SAMPLE_RATE,
   clientMessageSchema,
   createSessionBodySchema,
+  modelStoryResponseSchema,
   sessionDetailSchema,
   sessionReportSchema,
   sessionSchema,
@@ -13,6 +14,7 @@ import type { AppConfig } from '../../config/index.js';
 import type { Db } from '../../db/client.js';
 import { AppError } from '../../lib/errors.js';
 import type { SttProvider } from '../../providers/stt/index.js';
+import type { MaterialsService } from '../materials/service.js';
 import { buildSessionReport } from '../report/service.js';
 import { completionRules } from '../units/routes.js';
 import { LiveSession, type ModeController } from './live-session.js';
@@ -29,6 +31,7 @@ export interface SessionRoutesOptions {
   sessions: SessionService;
   createController: ControllerFactory;
   createSession: SessionCreator;
+  materials: MaterialsService;
 }
 
 const idParams = z.object({ id: z.string().uuid() });
@@ -41,6 +44,8 @@ export const sessionRoutes: FastifyPluginAsyncZod<SessionRoutesOptions> = (app, 
     { schema: { body: createSessionBodySchema, response: { 201: sessionSchema } } },
     async (request, reply) => {
       const row = await options.createSession(request.body);
+      // The model story is ready by the time the practice page opens.
+      if (row.mode === 'practice') void options.materials.ensureModelStory(row);
       return reply.status(201).send(toSession(row));
     },
   );
@@ -52,6 +57,16 @@ export const sessionRoutes: FastifyPluginAsyncZod<SessionRoutesOptions> = (app, 
       const detail = await getSessionDetail(db, request.params.id);
       if (!detail) throw AppError.notFound('Session not found');
       return detail;
+    },
+  );
+
+  app.get(
+    '/api/sessions/:id/model-story',
+    { schema: { params: idParams, response: { 200: modelStoryResponseSchema } } },
+    async (request) => {
+      const row = await getSession(db, request.params.id);
+      if (!row) throw AppError.notFound('Session not found');
+      return options.materials.getModelStory(row);
     },
   );
 

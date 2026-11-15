@@ -30,6 +30,22 @@ async function l3History(db: Db, limit: number, unitId?: string): Promise<number
   return rows.map((r) => r.l3);
 }
 
+/** Free-dialog topic of the next practice session: unit topics in rotation. */
+export async function pickPracticeTopic(db: Db, unitId: string): Promise<string> {
+  const [unit] = await db
+    .select({ topics: units.conversationTopics })
+    .from(units)
+    .where(eq(units.id, unitId));
+  const topics = unit?.topics ?? [];
+  const [row] = await db
+    .select({ n: sql<number>`count(*)::int` })
+    .from(sessions)
+    .where(
+      and(eq(sessions.unitId, unitId), eq(sessions.mode, 'practice'), eq(sessions.status, 'ended')),
+    );
+  return topics[(row?.n ?? 0) % Math.max(1, topics.length)] ?? 'everyday life';
+}
+
 /** Validates the unit and mode, computes fading (T-33) and creates the session. */
 export async function createSessionForUnit(
   db: Db,
@@ -79,5 +95,6 @@ export async function createSessionForUnit(
     prepSessionId: body.prepSessionId,
     effectiveMaxL3: fading.effectiveMaxL3,
     l3ManualOnly: fading.l3ManualOnly,
+    ...(body.mode === 'practice' ? { topic: await pickPracticeTopic(db, body.unitId) } : {}),
   });
 }

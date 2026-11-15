@@ -298,7 +298,7 @@ export class PracticeController implements ModeController {
       return this.timed(
         concatStreams(feedback, ' ', () =>
           this.partnerReply(
-            'The warm-up is over. Move to a relaxed chat: say a very short, natural transition (like "Okay, enough quiz questions, let\'s just chat!") and ask one easy opening question about the current topic.',
+            'The warm-up is over. Move to a relaxed chat: say a very short, natural transition (like "Okay, enough quiz questions, let\'s just chat!"). The learner has just read a model story on the current topic, so invite them to tell their own version: ask the topic as one easy question about their life.',
           ),
         ),
         'warmup_transition',

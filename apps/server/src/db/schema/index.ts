@@ -190,6 +190,8 @@ export const sessions = pgTable(
     startedAt: timestamp('started_at', { withTimezone: true }).notNull().defaultNow(),
     endedAt: timestamp('ended_at', { withTimezone: true }),
     rollingSummary: text('rolling_summary'),
+    /** Free-dialog topic of a practice session (also used for its model story). */
+    topic: text('topic'),
     /** Highest turn index already folded into rolling_summary. */
     summarizedThroughTurn: integer('summarized_through_turn').notNull().default(-1),
     /** Effective level 3 cap for this session after fading (R-13, R-20). */
@@ -458,6 +460,19 @@ export const grammarItemUsages = pgTable(
   ],
 );
 
+/** Pre-session reading material (model story) generated per session. */
+export const sessionMaterials = pgTable('session_materials', {
+  sessionId: uuid('session_id')
+    .primaryKey()
+    .references(() => sessions.id, { onDelete: 'cascade' }),
+  status: analysisStatusEnum('status').notNull().default('pending'),
+  content: jsonb('content').$type<unknown>(),
+  model: text('model'),
+  errorMessage: text('error_message'),
+  createdAt: createdAt(),
+  updatedAt: updatedAt(),
+});
+
 /** Every table name, used by schema tests. */
 export const TABLE_NAMES = [
   'settings',
@@ -480,4 +495,5 @@ export const TABLE_NAMES = [
   'llm_calls',
   'grammar_profile_items',
   'grammar_item_usages',
+  'session_materials',
 ] as const;

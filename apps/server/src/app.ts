@@ -10,6 +10,7 @@ import type { Db } from './db/client.js';
 import { registerErrorHandling } from './http/error-handler.js';
 import { createPostSessionPipeline } from './modules/analysis/pipeline.js';
 import { healthRoutes } from './modules/health/routes.js';
+import { MaterialsService } from './modules/materials/service.js';
 import { knowledgeRoutes } from './modules/knowledge/routes.js';
 import { addCorrectionCards } from './modules/review/service.js';
 import { reviewRoutes } from './modules/review/routes.js';
@@ -39,6 +40,7 @@ export interface AppDeps {
 declare module 'fastify' {
   interface FastifyInstance {
     sessionService: SessionService;
+    materials: MaterialsService;
   }
 }
 
@@ -67,8 +69,11 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
       },
     }),
   );
+  const materials = new MaterialsService({ db: deps.db, llm: deps.llm, config, log: app.log });
+  app.decorate('materials', materials);
   app.addHook('onClose', async () => {
     await sessionService.closeAll();
+    await materials.drain();
   });
 
   const createController: ControllerFactory =
@@ -89,6 +94,7 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
     sessions: sessionService,
     createController,
     createSession: (body) => createSessionForUnit(deps.db, config, body),
+    materials,
   });
 
   return app;

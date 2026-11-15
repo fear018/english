@@ -6,7 +6,8 @@ import type { Level } from '@engt/shared';
  * for a learner. Not textbook English, not posh British, not heavy slang.
  */
 export const SPOKEN_STYLE = [
-  'Register: natural spoken American English, the way friendly, educated people really talk day to day. Warm, casual, clear.',
+  'Register: natural spoken American English, the way friendly, educated people really talk day to day. Warm, casual, clear and direct.',
+  '- Reference: how people talk in the Bay Area tech world, like the characters in the TV show "Silicon Valley" or a friendly tech YouTuber: plain, clear, a bit witty, never fancy. Match that register only (no swearing, no quoting the show).',
   "- Always use contractions (I'm, you're, it's, didn't, I'd, gonna only when it sounds natural in speech).",
   '- Prefer everyday phrasal verbs and chunks over formal words: "figure out" not "determine", "get to" not "arrive at", "a lot of" not "numerous", "pretty much", "kind of", "end up", "hang out", "work out", "be into".',
   '- Natural reactions and fillers are welcome in small doses: "Oh nice!", "No way!", "That makes sense.", "Honestly,", "I mean,", "So,".',

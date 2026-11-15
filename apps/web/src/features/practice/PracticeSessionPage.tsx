@@ -1,6 +1,6 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
-import { useEndSession, useSession } from '../../api/sessions';
+import { useEndSession, useModelStory, useSession } from '../../api/sessions';
 import { useSettings } from '../../api/settings';
 import { useUnit } from '../../api/units';
 import { Button, Card, ErrorMessage, Spinner } from '../../components/ui';
@@ -18,6 +18,7 @@ import {
 } from '../session/components';
 import { TranscriptPanel } from '../session/TranscriptPanel';
 import { useLiveStore } from '../session/useLiveSession';
+import { ModelStoryView } from './ModelStory';
 import { useSessionRunner } from '../session/useSessionRunner';
 
 const PHASE_LABEL = {
@@ -34,7 +35,19 @@ export function PracticeSessionPage() {
   const session = useSession(sessionId);
   const unit = useUnit(session.data?.unitId);
   const isActive = session.data?.status === 'active';
-  const { live, mic, ended } = useSessionRunner(isActive && sessionId ? sessionId : null);
+  const { live, mic, ended, ready, begin } = useSessionRunner(
+    isActive && sessionId ? sessionId : null,
+    { autoStart: false },
+  );
+  const story = useModelStory(sessionId, isActive);
+  // Resumed sessions (already have turns) skip the model story screen.
+  const [introDone, setIntroDone] = useState(false);
+  const showIntro = !introDone && (session.data?.utterances.length ?? 0) === 0;
+
+  async function startTalking() {
+    setIntroDone(true);
+    await begin();
+  }
   const end = useEndSession();
   const phase = useLiveStore((s) => s.phase);
   const turnState = useLiveStore((s) => s.turnState);
@@ -67,6 +80,48 @@ export function PracticeSessionPage() {
   if (session.data && !isActive) {
     void navigate(`/sessions/${session.data.id}`, { replace: true });
     return null;
+  }
+
+  if (showIntro) {
+    const storyData = story.data?.story;
+    return (
+      <div className="max-w-3xl space-y-6">
+        <header className="flex items-center justify-between">
+          <div>
+            <div className="text-sm text-slate-500">{unit.data?.title ?? '…'}</div>
+            <h1 className="text-2xl font-semibold tracking-tight">
+              Before you talk: a model story
+            </h1>
+            <p className="mt-1 text-sm text-slate-500">
+              Read how someone talks about today’s topic, then tell your own version.
+            </p>
+          </div>
+          <Button onClick={() => void startTalking()} disabled={!ready}>
+            {storyData ? "I'm ready, let's talk" : 'Skip and start'}
+          </Button>
+        </header>
+        <Card>
+          {storyData ? (
+            <ModelStoryView story={storyData} />
+          ) : story.data?.status === 'failed' || story.error ? (
+            <p className="text-sm text-slate-600">
+              Could not prepare the model story this time. You can start the session anyway.
+            </p>
+          ) : (
+            <div className="flex items-center gap-3 text-sm text-slate-500">
+              <Spinner /> Writing a model story for today’s topic…
+            </div>
+          )}
+        </Card>
+        {storyData ? (
+          <div className="flex justify-end">
+            <Button onClick={() => void startTalking()} disabled={!ready}>
+              I'm ready, let's talk
+            </Button>
+          </div>
+        ) : null}
+      </div>
+    );
   }
 
   return (
@@ -116,6 +171,17 @@ export function PracticeSessionPage() {
           onRequest={live.requestHint}
           disabled={turnState !== 'user_turn' || mic.speaking}
         />
+
+        {story.data?.story ? (
+          <details className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+            <summary className="cursor-pointer text-sm font-medium text-slate-700">
+              Model story
+            </summary>
+            <div className="mt-4">
+              <ModelStoryView story={story.data.story} />
+            </div>
+          </details>
+        ) : null}
 
         <TranscriptPanel />
       </div>

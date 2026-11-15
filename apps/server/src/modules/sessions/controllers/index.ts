@@ -1,7 +1,5 @@
-import { and, eq, sql } from 'drizzle-orm';
 import type { AppConfig } from '../../../config/index.js';
 import type { Db } from '../../../db/client.js';
-import { sessions } from '../../../db/schema/index.js';
 import type { LlmClient } from '../../../providers/llm/index.js';
 import { getSettings } from '../../settings/repository.js';
 import { getRecurringErrors } from '../../targets/repository.js';
@@ -9,6 +7,7 @@ import { completionRules } from '../../units/routes.js';
 import { getUnitDetail } from '../../units/repository.js';
 import { findWordsAboveLevel, hasWordlist } from '../../wordlist/wordlist.js';
 import type { ModeController } from '../live-session.js';
+import { pickPracticeTopic } from '../create.js';
 import type { SessionRow } from '../repository.js';
 import { PracticeController } from './practice.js';
 import { VlogPrepController } from './vlog-prep.js';
@@ -19,20 +18,6 @@ export interface ControllerDeps {
   db: Db;
   llm: LlmClient;
   config: AppConfig;
-}
-
-async function practiceTopic(db: Db, session: SessionRow, topics: string[]): Promise<string> {
-  const [row] = await db
-    .select({ n: sql<number>`count(*)::int` })
-    .from(sessions)
-    .where(
-      and(
-        eq(sessions.unitId, session.unitId),
-        eq(sessions.mode, 'practice'),
-        eq(sessions.status, 'ended'),
-      ),
-    );
-  return topics[(row?.n ?? 0) % Math.max(1, topics.length)] ?? 'everyday life';
 }
 
 /** Picks and prepares the controller for a session mode. */
@@ -54,7 +39,7 @@ export async function createModeController(
         settings: await getSettings(db),
         unit,
         recurringErrors: await getRecurringErrors(db),
-        topic: await practiceTopic(db, session, unit.conversationTopics),
+        topic: session.topic ?? (await pickPracticeTopic(db, session.unitId)),
         findHardWords: wordlist
           ? async (text, maxLevel) =>
               (await findWordsAboveLevel(db, text, maxLevel)).map((w) => w.word)

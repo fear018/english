@@ -1,4 +1,9 @@
-import { sessionDetailSchema, sessionSchema, type CreateSessionBody } from '@engt/shared';
+import {
+  modelStoryResponseSchema,
+  sessionDetailSchema,
+  sessionSchema,
+  type CreateSessionBody,
+} from '@engt/shared';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { apiRequest } from './client';
 
@@ -27,5 +32,18 @@ export function useEndSession() {
       await queryClient.invalidateQueries({ queryKey: ['units'] });
       await queryClient.invalidateQueries({ queryKey: ['sessions'] });
     },
+  });
+}
+
+export function useModelStory(sessionId: string | undefined, enabled: boolean) {
+  return useQuery({
+    queryKey: ['model-story', sessionId],
+    enabled: Boolean(sessionId) && enabled,
+    queryFn: ({ signal }) =>
+      apiRequest(`/api/sessions/${sessionId ?? ''}/model-story`, {
+        schema: modelStoryResponseSchema,
+        signal,
+      }),
+    refetchInterval: (query) => (query.state.data?.status === 'pending' ? 2500 : false),
   });
 }
