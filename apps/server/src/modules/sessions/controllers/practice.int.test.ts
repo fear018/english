@@ -30,10 +30,7 @@ afterEach(async () => {
 
 function llmScript() {
   return new MockLlmTransport(() => 'OK.')
-    .on(
-      'warmup_feedback',
-      JSON.stringify({ needsFix: true, better: 'I usually get up at seven, yeah.' }),
-    )
+    .on('correction', JSON.stringify({ needsFix: false, corrected: '', natural: '', notes: [] }))
     .on('partner_reply', 'Nice. What do you usually do in the evening?')
     .on(
       'grammar_detection',
@@ -105,7 +102,7 @@ describe('practice session', () => {
     expect(opening.text).toContain('So, what time do you usually get up?');
 
     const second = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 2);
-    expect(second.text).toBe('Better: I usually get up at seven, yeah. How often do you cook?');
+    expect(second.text).toBe('Nice! How often do you cook?');
     const phases = socket.messages.flatMap((m) => (m.type === 'turn_state' ? [m.phase] : []));
     expect(new Set(phases)).toEqual(new Set(['warmup']));
 
@@ -126,9 +123,7 @@ describe('practice session', () => {
       ),
     );
     const transition = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 4);
-    expect(transition.text).toBe(
-      'Better: I usually get up at seven, yeah. Nice. What do you usually do in the evening?',
-    );
+    expect(transition.text).toBe('Perfect! Nice. What do you usually do in the evening?');
     const free = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 6);
     expect(free.text).toBe('Nice. What do you usually do in the evening?');
     const last = socket.messages.filter((m) => m.type === 'turn_state').at(-1);
@@ -195,7 +190,7 @@ describe('practice session', () => {
     await server.inject({ method: 'POST', url: `/api/sessions/${session.id}/end` });
     await socket.waitFor('session_ended');
     expect(transport.calls.map((c) => c.purpose)).toEqual(
-      expect.arrayContaining(['warmup_feedback', 'grammar_detection']),
+      expect.arrayContaining(['correction', 'grammar_detection']),
     );
     expect(transport.calls.every((c) => c.sessionId === session.id)).toBe(true);
     const [row] = await testDb.client.db.select().from(sessions).where(eq(sessions.id, session.id));
@@ -225,5 +220,75 @@ describe('practice session', () => {
     ]);
     const status = await socket.waitFor('word_bank_status', () => true, 5000);
     expect(status.used).toEqual(['pretty hectic', 'got a lot done']);
+  });
+
+  describe('fix and repeat', () => {
+    const fix = JSON.stringify({
+      needsFix: true,
+      corrected: 'Yesterday I went to the shop and bought some bread.',
+      natural: 'I went to the store yesterday and grabbed some bread.',
+      notes: ['went, not go'],
+    });
+
+    it('shows the correction, waits for the repetition, then continues', async () => {
+      const transport = llmScript().on('correction', fix);
+      const { socket } = await setup(
+        utterances(
+          [
+            'Yesterday I go to the shop and buyed some bread.',
+            'Yesterday I went to the shop and bought some bread.',
+          ],
+          150,
+          600,
+        ),
+        transport,
+      );
+      const correction = await socket.waitFor('correction');
+      expect(correction).toMatchObject({
+        original: 'Yesterday I go to the shop and buyed some bread.',
+        corrected: 'Yesterday I went to the shop and bought some bread.',
+        mode: 'repeat',
+      });
+      const done = await socket.waitFor('correction_status', (m) => m.status === 'done', 5000);
+      expect(done.id).toBe(correction.id);
+      const reply = await socket.waitFor('ai_reply_done', (m) => m.turnIndex > 0, 5000);
+      expect(reply.text).toBe("That's it! How often do you cook?");
+      // No AI reply between the wrong answer and the repetition.
+      const replies = socket.messages.filter((m) => m.type === 'ai_reply_done');
+      expect(replies).toHaveLength(2);
+    });
+
+    it('moves on after two failed repetitions', async () => {
+      const transport = llmScript().on('correction', fix);
+      const { socket } = await setup(
+        utterances(
+          [
+            'Yesterday I go to the shop and buyed some bread.',
+            'I like coffee a lot.',
+            'Pizza is great.',
+          ],
+          150,
+          600,
+        ),
+        transport,
+      );
+      await socket.waitFor('correction_status', (m) => m.status === 'try_again', 5000);
+      await socket.waitFor('correction_status', (m) => m.status === 'skipped', 5000);
+      const reply = await socket.waitFor('ai_reply_done', (m) => m.turnIndex > 0, 5000);
+      expect(reply.text).toContain('keep going');
+    });
+
+    it('continues when the learner skips', async () => {
+      const transport = llmScript().on('correction', fix);
+      const { socket } = await setup(
+        utterances(['Yesterday I go to the shop and buyed some bread.']),
+        transport,
+      );
+      await socket.waitFor('correction_status', (m) => m.status === 'waiting', 5000);
+      socket.send({ type: 'skip_correction' });
+      await socket.waitFor('correction_status', (m) => m.status === 'skipped', 5000);
+      const reply = await socket.waitFor('ai_reply_done', (m) => m.turnIndex > 0, 5000);
+      expect(reply.text).toContain('How often do you cook?');
+    });
   });
 });

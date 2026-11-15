@@ -1,3 +1,4 @@
+import { randomUUID } from 'node:crypto';
 import type { Settings, SessionPhase, UnitDetail } from '@engt/shared';
 import type { AppConfig } from '../../../config/index.js';
 import type { Db } from '../../../db/client.js';
@@ -6,12 +7,14 @@ import { chunked, concatStreams } from '../../../lib/stream.js';
 import { partnerReplyPrompt, type PartnerReplyInput } from '../../../prompts/partner-reply.js';
 import { rollingSummaryPrompt } from '../../../prompts/rolling-summary.js';
 import { runJsonPrompt, runTextPrompt, streamTextPrompt } from '../../../prompts/types.js';
-import { feedbackLine, warmupFeedbackPrompt } from '../../../prompts/warmup-feedback.js';
+import { correctionPrompt, type CorrectionResult } from '../../../prompts/correction.js';
 import {
   findPhrase,
   lemmaCandidates,
   normalize,
   sameLemma,
+  tokenSetContainment,
+  tokenSetSimilarity,
   tokenize,
   wordCount,
 } from '../../../lib/text.js';
@@ -47,6 +50,32 @@ export const SAY_MORE = [
   'Nice, can you add a detail or two?',
   'Wait, how come?',
 ];
+
+export const MAX_REPEAT_ATTEMPTS = 2;
+
+const PRAISE = ['Nice!', 'Perfect!', 'Love that.', 'Sounds great.', 'Totally natural.'];
+
+/** True when the learner's repetition is close to the corrected or the natural version. */
+export function isRepeatOf(text: string, target: { corrected: string; natural: string }): boolean {
+  const score = Math.max(
+    tokenSetSimilarity(text, target.corrected),
+    tokenSetSimilarity(text, target.natural),
+    tokenSetContainment(target.corrected, text),
+  );
+  return score >= 0.7;
+}
+
+/** Feedback before the next warm-up question. */
+export function warmupFeedback(
+  resume: 'done' | 'skipped' | null,
+  check: CorrectionResult | null,
+  index: number,
+): string {
+  if (resume === 'done') return "That's it!";
+  if (resume === 'skipped') return "No worries, let's keep going.";
+  if (check?.needsFix) return '';
+  return PRAISE[index % PRAISE.length] ?? 'Nice!';
+}
 
 /** True when every word of a word bank phrase shows up in order in the answer. */
 export function usesPhrase(answer: string, phrase: string): boolean {
@@ -108,6 +137,12 @@ export class PracticeController implements ModeController {
   private readonly clearTimer: (timer: NodeJS.Timeout) => void;
   private ended = false;
   private expandedWarmupIndex = -1;
+  /** The learner's last real answer (not a repetition). */
+  private answer: UtteranceRow | null = null;
+  private lastCheck: CorrectionResult | null = null;
+  private correction: { id: string; corrected: string; natural: string; attempts: number } | null =
+    null;
+  private resume: 'done' | 'skipped' | null = null;
   private wordBank: { turnIndex: number; phrases: string[] } | null = null;
   private readonly offeredPhrases: string[] = [];
   private wordBankUsed = 0;
@@ -259,49 +294,46 @@ export class PracticeController implements ModeController {
       );
     }
 
-    if (this.currentPhase === 'warmup' && lastUser) {
-      const question = prompts[this.warmupIndex] ?? '';
-      const llm = this.deps.llm;
-      const input = {
-        level: this.deps.settings.level,
-        grammarNames: this.deps.unit.grammar.map((g) => g.name),
-        question,
-        answer: lastUser.text,
-      };
-      const options = { sessionId: this.deps.session.id };
-      const index = this.warmupIndex;
-      const feedback = (async function* () {
-        try {
-          const result = await runJsonPrompt(llm, warmupFeedbackPrompt, input, options);
-          yield feedbackLine(result, input.answer, index, normalize);
-        } catch {
-          yield 'Nice!';
-        }
-      })();
+    // Fix and repeat: wait until the learner repeated (or skipped) the corrected sentence.
+    if (this.correction) return null;
+    const answer = this.answer ?? lastUser;
+    const resume = this.takeResume();
+
+    if (this.currentPhase === 'warmup' && answer) {
+      const feedback = warmupFeedback(resume, this.lastCheck, this.warmupIndex);
       // A short answer gets one "say more" follow-up before the next question.
       if (
-        wordCount(lastUser.text) < this.deps.config.thresholds.shortAnswerWords &&
+        wordCount(answer.text) < this.deps.config.thresholds.shortAnswerWords &&
         this.expandedWarmupIndex !== this.warmupIndex
       ) {
         this.expandedWarmupIndex = this.warmupIndex;
         const ask = SAY_MORE[this.warmupIndex % SAY_MORE.length] ?? 'Tell me a bit more?';
-        return this.timed(concatStreams(feedback, ' ', ask), 'warmup_feedback');
+        return chunked(`${feedback} ${ask}`.trim());
       }
       const elapsed = this.now() - this.deps.session.startedAt.getTime();
       const next = prompts[this.warmupIndex + 1];
       if (elapsed < WARMUP_DURATION_MS && next) {
         this.warmupIndex += 1;
-        return this.timed(concatStreams(feedback, ' ', next), 'warmup_feedback');
+        return chunked(`${feedback} ${next}`.trim());
       }
       // T-27: warm-up is over, switch to free dialog on a unit topic.
       this.currentPhase = 'free';
       return this.timed(
-        concatStreams(feedback, ' ', () =>
+        concatStreams(feedback ? `${feedback} ` : '', () =>
           this.partnerReply(
             'The warm-up is over. Move to a relaxed chat: say a very short, natural transition (like "Okay, enough quiz questions, let\'s just chat!"). The learner has just read a model story on the current topic, so invite them to tell their own version: ask the topic as one easy question about their life.',
           ),
         ),
         'warmup_transition',
+      );
+    }
+
+    if (resume && answer) {
+      return this.timed(
+        this.partnerReply(
+          `${resume === 'done' ? 'The learner just repeated a corrected version of their answer well; start with a tiny "That\'s it!" style reaction.' : 'The learner skipped repeating a correction.'} Reply to what they meant in their answer: "${answer.text}".`,
+        ),
+        'partner_reply',
       );
     }
 
@@ -321,7 +353,7 @@ export class PracticeController implements ModeController {
     const turns = this.api?.transcript() ?? [];
     const last = turns.at(-1);
     if (!last || last.speaker !== 'user') return undefined;
-    const words = wordCount(last.text);
+    const words = wordCount(this.answer?.text ?? last.text);
     return words < this.deps.config.thresholds.shortAnswerWords ? words : undefined;
   }
 
@@ -406,11 +438,93 @@ export class PracticeController implements ModeController {
 
   async onUserUtterance(utterance: UtteranceRow): Promise<void> {
     this.clearSilenceTimer();
+    if (this.correction) {
+      this.checkRepeat(utterance);
+      return;
+    }
+    this.answer = utterance;
+    this.lastCheck = null;
     this.markWordBank(utterance);
     await this.resolveActiveHints(utterance);
     await this.tracker.trackVocab(utterance);
     const previousAi = this.lastAiMessage();
     this.runInBackground(() => this.tracker.trackGrammar(utterance, previousAi));
+    await this.checkAnswer(utterance, previousAi);
+  }
+
+  /* ---------- fix and repeat ---------- */
+
+  /** Checks a real answer; on errors shows the correction (and waits for a repeat). */
+  private async checkAnswer(utterance: UtteranceRow, question: string | null): Promise<void> {
+    const mode = this.deps.settings.correctionMode;
+    if (mode === 'off' || wordCount(utterance.text) < 2) return;
+    let result: CorrectionResult;
+    try {
+      result = await runJsonPrompt(
+        this.deps.llm,
+        correctionPrompt,
+        { level: this.deps.settings.level, question, utterance: utterance.text },
+        { sessionId: this.deps.session.id },
+      );
+    } catch (error) {
+      this.api?.log.warn({ err: error }, 'Correction check failed');
+      return;
+    }
+    this.lastCheck = result;
+    const corrected = result.corrected.trim();
+    if (!result.needsFix || !corrected || normalize(corrected) === normalize(utterance.text))
+      return;
+    const natural = result.natural.trim() || corrected;
+    const id = randomUUID();
+    this.api?.send({
+      type: 'correction',
+      id,
+      turnIndex: utterance.turnIndex,
+      original: utterance.text,
+      corrected,
+      natural,
+      notes: result.notes.slice(0, 2),
+      mode,
+    });
+    if (mode === 'repeat') {
+      this.correction = { id, corrected, natural, attempts: 0 };
+      this.api?.send({ type: 'correction_status', id, status: 'waiting' });
+    }
+  }
+
+  /** The learner tried to repeat the corrected sentence. */
+  private checkRepeat(utterance: UtteranceRow): void {
+    const correction = this.correction;
+    if (!correction) return;
+    if (isRepeatOf(utterance.text, correction)) {
+      this.finishCorrection('done');
+      return;
+    }
+    correction.attempts += 1;
+    if (correction.attempts >= MAX_REPEAT_ATTEMPTS) {
+      this.finishCorrection('skipped');
+      return;
+    }
+    this.api?.send({ type: 'correction_status', id: correction.id, status: 'try_again' });
+  }
+
+  private finishCorrection(outcome: 'done' | 'skipped'): void {
+    if (!this.correction) return;
+    this.api?.send({ type: 'correction_status', id: this.correction.id, status: outcome });
+    this.correction = null;
+    this.resume = outcome;
+  }
+
+  onSkipCorrection(): void {
+    if (!this.correction) return;
+    this.finishCorrection('skipped');
+    this.api?.continueConversation();
+  }
+
+  private takeResume(): 'done' | 'skipped' | null {
+    const resume = this.resume;
+    this.resume = null;
+    return resume;
   }
 
   /** R-14: shown hints are resolved when the user's utterance ends (T-32). */
@@ -439,7 +553,7 @@ export class PracticeController implements ModeController {
   /** R-09/R-10: silence in the user's turn, measured from VAD events, triggers a hint. */
   private armSilenceTimer(): void {
     this.clearSilenceTimer();
-    if (this.ended || !this.api) return;
+    if (this.ended || !this.api || this.correction) return;
     const turn = this.api.turnState();
     if (turn.state !== 'user_turn' || turn.replyStreaming || this.api.isUserSpeaking()) return;
     this.silenceTimer = this.setTimer(() => {
@@ -468,7 +582,7 @@ export class PracticeController implements ModeController {
   /** Generates, stores and shows the next hint (T-31). */
   async trigger(kind: HintTrigger): Promise<void> {
     const api = this.api;
-    if (!api || this.ended || this.hintInFlight) return;
+    if (!api || this.ended || this.hintInFlight || this.correction) return;
     if (api.turnState().state !== 'user_turn') return;
     // R-14: never replace a hint while the user is speaking.
     if (api.isUserSpeaking()) return;

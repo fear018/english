@@ -135,3 +135,11 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   warm-up prompts, vocab examples) follows the same style; informal-but-correct forms ("gonna",
   contractions) are never errors. Warm-up feedback is a JSON decision (`needsFix`) so natural
   answers are praised, not "corrected".
+- **Fix and repeat** (practice controller): after each real answer the fast model checks it
+  (`prompts/correction.ts`). On errors the client gets `correction` (corrected + natural + notes);
+  in `repeat` mode (settings.correctionMode) the controller returns no reply until the learner's
+  next utterance matches (`isRepeatOf`, similarity ≥ 0.7), 2 attempts or `skip_correction`.
+  Repetitions are not tracked as answers. Warm-up feedback uses the same check.
+- **Model story** (`modules/materials`): generated on practice session creation from the session
+  `topic`; the strict `modelStorySchema` is for the API, `modelStoryLlmSchema` (with preprocess)
+  only for parsing model output — the response serializer cannot encode transforms.

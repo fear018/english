@@ -25,6 +25,7 @@ export interface LiveSessionControls {
   start: () => void;
   stop: () => void;
   requestHint: () => void;
+  skipCorrection: () => void;
   sendAudio: (chunk: ArrayBuffer) => void;
   speechStart: () => void;
   speechEnd: () => void;
@@ -92,6 +93,7 @@ export function useLiveSession(sessionId: string | null): LiveSessionControls {
     start: useCallback(() => sendJson({ type: 'start' }), [sendJson]),
     stop: useCallback(() => sendJson({ type: 'stop' }), [sendJson]),
     requestHint: useCallback(() => sendJson({ type: 'hint_request' }), [sendJson]),
+    skipCorrection: useCallback(() => sendJson({ type: 'skip_correction' }), [sendJson]),
     sendAudio: useCallback((chunk: ArrayBuffer) => {
       const socket = socketRef.current;
       if (socket?.readyState === WebSocket.OPEN) socket.send(chunk);

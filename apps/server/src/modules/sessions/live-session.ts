@@ -35,6 +35,8 @@ export interface LiveSessionApi {
   /** Finalized STT text of the user's utterance in progress. */
   pendingUserText(): string;
   turnState(): TurnContext;
+  /** Generates the next AI reply now (e.g. after the learner skipped a correction). */
+  continueConversation(): void;
   log: FastifyBaseLogger;
 }
 
@@ -54,6 +56,7 @@ export interface ModeController {
   onSpeechStart?(): void;
   onSpeechEnd?(): void;
   onHintRequest?(): void;
+  onSkipCorrection?(): void;
   onTurnState?(context: TurnContext): void;
   onEnd?(): Promise<void> | void;
 }
@@ -116,6 +119,10 @@ export class LiveSession implements LiveSessionApi {
 
   turnState(): TurnContext {
     return this.turn;
+  }
+
+  continueConversation(): void {
+    if (this.deps.controller.hasDialog && !this.closed) this.dispatch({ type: 'utterance_end' });
   }
 
   pendingUserText(): string {
@@ -200,6 +207,9 @@ export class LiveSession implements LiveSessionApi {
         break;
       case 'hint_request':
         this.deps.controller.onHintRequest?.();
+        break;
+      case 'skip_correction':
+        this.deps.controller.onSkipCorrection?.();
         break;
       case 'speech_start':
         this.speaking = true;

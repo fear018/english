@@ -1,6 +1,6 @@
 import type { UnitDetail } from '@engt/shared';
 import { useEffect, useRef, useState } from 'react';
-import { activeHint, countWords } from './liveState';
+import { activeHint, awaitingRepeat, countWords } from './liveState';
 import { useLiveStore } from './useLiveSession';
 
 const HINT_LABELS = { 1: 'Idea', 2: 'Sentence starter', 3: 'Full sentence' } as const;
@@ -42,9 +42,13 @@ export function AiMessages() {
 /** "Your turn" indicator driven by turn_state (R-03) and the VAD state. */
 export function TurnIndicator({ speaking }: { speaking: boolean }) {
   const state = useLiveStore((s) => s.turnState);
+  const repeating = useLiveStore((s) => awaitingRepeat(s));
   let label = 'Connecting…';
   let style = 'bg-slate-100 text-slate-500';
-  if (state === 'user_turn' && speaking) {
+  if (repeating && state === 'user_turn') {
+    label = speaking ? 'Listening…' : 'Repeat the sentence';
+    style = 'bg-rose-600 text-white';
+  } else if (state === 'user_turn' && speaking) {
     label = 'Listening…';
     style = 'bg-emerald-100 text-emerald-700';
   } else if (state === 'user_turn') {
@@ -289,6 +293,63 @@ export function AnswerMeter({ goal }: { goal: number }) {
         {` · goal ${goal}+`}
         {reached && (speaking || last !== undefined) ? ' ✓' : ''}
       </span>
+    </div>
+  );
+}
+
+/** Fix and repeat: the corrected and the natural version of the learner's last answer. */
+export function CorrectionCard({ onSkip }: { onSkip: () => void }) {
+  const correction = useLiveStore((s) => s.correction);
+  if (!correction || correction.status === 'skipped') return null;
+  const waiting = correction.status === 'waiting' || correction.status === 'try_again';
+  const done = correction.status === 'done';
+  return (
+    <div
+      className={`rounded-xl border px-6 py-4 ${
+        done ? 'border-emerald-200 bg-emerald-50' : 'border-rose-200 bg-rose-50'
+      }`}
+    >
+      <div className="flex items-start justify-between gap-4">
+        <div className="text-xs font-semibold tracking-wide uppercase">
+          {done ? (
+            <span className="text-emerald-700">✓ That’s it!</span>
+          ) : correction.status === 'try_again' ? (
+            <span className="text-rose-700">Almost — say it once more</span>
+          ) : waiting ? (
+            <span className="text-rose-700">Say it again, out loud</span>
+          ) : (
+            <span className="text-rose-700">A better way to say it</span>
+          )}
+        </div>
+        {waiting ? (
+          <button
+            type="button"
+            onClick={onSkip}
+            className="text-xs text-slate-500 hover:text-slate-700"
+          >
+            Skip
+          </button>
+        ) : null}
+      </div>
+      <div className="mt-1 text-sm text-slate-500 line-through decoration-rose-300">
+        {correction.original}
+      </div>
+      <div className="mt-2 text-xl font-medium text-slate-900">{correction.corrected}</div>
+      {correction.natural && correction.natural !== correction.corrected ? (
+        <div className="mt-2 text-slate-700">
+          <span className="text-xs font-semibold tracking-wide text-slate-400 uppercase">
+            Or more natural:{' '}
+          </span>
+          {correction.natural}
+        </div>
+      ) : null}
+      {correction.notes.length > 0 ? (
+        <ul className="mt-2 text-xs text-slate-500">
+          {correction.notes.map((note) => (
+            <li key={note}>• {note}</li>
+          ))}
+        </ul>
+      ) : null}
     </div>
   );
 }

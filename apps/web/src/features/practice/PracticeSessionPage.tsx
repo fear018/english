@@ -13,6 +13,7 @@ import {
   TargetsChecklist,
   TurnIndicator,
   AnswerMeter,
+  CorrectionCard,
   useElapsed,
   WordBank,
 } from '../session/components';
@@ -166,6 +167,8 @@ export function PracticeSessionPage() {
           <WordBank />
           <AnswerMeter goal={runtimeGoal} />
         </Card>
+
+        <CorrectionCard onSkip={live.skipCorrection} />
 
         <HintCard
           onRequest={live.requestHint}

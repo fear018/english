@@ -33,6 +33,7 @@ export const analysisStatusEnum = pgEnum('analysis_status', ['pending', 'done', 
 export const reviewItemTypeEnum = pgEnum('review_item_type', ['word', 'correction']);
 export const reviewGradeEnum = pgEnum('review_grade', ['again', 'hard', 'good', 'easy']);
 export const recordingStatusEnum = pgEnum('recording_status', ['recording', 'complete']);
+export const correctionModeEnum = pgEnum('correction_mode', ['repeat', 'show', 'off']);
 
 const createdAt = () => timestamp('created_at', { withTimezone: true }).notNull().defaultNow();
 const updatedAt = () => timestamp('updated_at', { withTimezone: true }).notNull().defaultNow();
@@ -98,6 +99,7 @@ export const settings = pgTable(
       .notNull()
       .default(sql`'{1,2,3,4}'::integer[]`),
     vlogDay: integer('vlog_day').notNull().default(5),
+    correctionMode: correctionModeEnum('correction_mode').notNull().default('repeat'),
     updatedAt: updatedAt(),
   },
   (table) => [

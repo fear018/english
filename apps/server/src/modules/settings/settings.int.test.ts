@@ -25,6 +25,7 @@ const valid = {
   maxL3Hints: 3,
   practiceDays: [5, 1, 3],
   vlogDay: 6,
+  correctionMode: 'show',
 };
 
 describe('settings API', () => {
@@ -40,6 +41,7 @@ describe('settings API', () => {
       maxL3Hints: 5,
       practiceDays: [1, 2, 3, 4],
       vlogDay: 5,
+      correctionMode: 'repeat',
     });
     expect(body.runtime).toMatchObject({ vadPrerollMs: 300, vadTailMs: 1500, mockProviders: true });
   });

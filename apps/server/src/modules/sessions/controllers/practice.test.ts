@@ -22,3 +22,28 @@ describe('usesPhrase (word bank)', () => {
     expect(usesPhrase('We got so much done', 'get done')).toBe(true);
   });
 });
+
+describe('fix and repeat helpers', () => {
+  it('accepts a repetition of the corrected or the natural version', async () => {
+    const { isRepeatOf } = await import('./practice.js');
+    const target = {
+      corrected: 'Yesterday I went to the shop and bought some bread.',
+      natural: 'I went to the store yesterday and grabbed some bread.',
+    };
+    expect(isRepeatOf('yesterday I went to the shop and bought some bread', target)).toBe(true);
+    expect(isRepeatOf('um I went to the store yesterday and grabbed some bread', target)).toBe(
+      true,
+    );
+    expect(isRepeatOf('I like coffee', target)).toBe(false);
+  });
+
+  it('builds warm-up feedback from the repeat outcome and the check', async () => {
+    const { warmupFeedback } = await import('./practice.js');
+    expect(warmupFeedback('done', null, 0)).toBe("That's it!");
+    expect(warmupFeedback('skipped', null, 0)).toContain('keep going');
+    expect(
+      warmupFeedback(null, { needsFix: true, corrected: 'x', natural: 'x', notes: [] }, 0),
+    ).toBe('');
+    expect(warmupFeedback(null, null, 0)).toBe('Nice!');
+  });
+});

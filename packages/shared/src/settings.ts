@@ -7,6 +7,11 @@ export type Level = z.infer<typeof levelSchema>;
 /** ISO weekday: 1 = Monday ... 7 = Sunday. */
 export const isoWeekdaySchema = z.number().int().min(1).max(7);
 
+/** repeat = pause and repeat the corrected sentence; show = card only; off = no live corrections. */
+export const CORRECTION_MODES = ['repeat', 'show', 'off'] as const;
+export const correctionModeSchema = z.enum(CORRECTION_MODES);
+export type CorrectionMode = z.infer<typeof correctionModeSchema>;
+
 export const settingsSchema = z.object({
   level: levelSchema,
   /** Free-text description of the co-host's manner. */
@@ -18,6 +23,7 @@ export const settingsSchema = z.object({
     .max(7)
     .refine((days) => new Set(days).size === days.length, 'Days must be unique'),
   vlogDay: isoWeekdaySchema,
+  correctionMode: correctionModeSchema,
 });
 export type Settings = z.infer<typeof settingsSchema>;
 

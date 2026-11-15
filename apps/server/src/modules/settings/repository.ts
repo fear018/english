@@ -13,6 +13,7 @@ function toSettings(row: typeof settings.$inferSelect): Settings {
     maxL3Hints: row.maxL3Hints,
     practiceDays: row.practiceDays,
     vlogDay: row.vlogDay,
+    correctionMode: row.correctionMode,
   };
 }
 
@@ -34,6 +35,7 @@ export async function updateSettings(db: Db, next: Settings): Promise<Settings> 
     maxL3Hints: next.maxL3Hints,
     practiceDays: [...next.practiceDays].sort((a, b) => a - b),
     vlogDay: next.vlogDay,
+    correctionMode: next.correctionMode,
     updatedAt: new Date(),
   };
   const [row] = await db

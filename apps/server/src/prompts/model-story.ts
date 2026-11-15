@@ -1,4 +1,4 @@
-import { modelStorySchema, type Level, type ModelStory } from '@engt/shared';
+import { modelStoryLlmSchema, type Level, type ModelStory } from '@engt/shared';
 import { styleBlock } from './style.js';
 import type { PromptDefinition } from './types.js';
 
@@ -21,7 +21,7 @@ export const modelStoryPrompt: PromptDefinition<ModelStoryInput, ModelStory> = {
   version: MODEL_STORY_VERSION,
   tier: 'main',
   maxTokens: 6000,
-  outputSchema: modelStorySchema,
+  outputSchema: modelStoryLlmSchema,
   render: (input) => ({
     system: [
       'You write short reading material for an English learner before a speaking session. The learner has a small vocabulary and finds it hard to say more than a few words. The material must show, by example, how a real person talks about the topic at length using simple words.',

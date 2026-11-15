@@ -9,17 +9,7 @@ export const STORY_PARTS = [
   'feeling',
   'wrap_up',
 ] as const;
-/** Accepts "Wrap-up", "wrap up" etc. from the model. */
-export const storyPartSchema = z.preprocess(
-  (value) =>
-    typeof value === 'string'
-      ? value
-          .trim()
-          .toLowerCase()
-          .replace(/[-\s]+/g, '_')
-      : value,
-  z.enum(STORY_PARTS),
-);
+export const storyPartSchema = z.enum(STORY_PARTS);
 export type StoryPart = z.infer<typeof storyPartSchema>;
 
 export const modelStorySchema = z.object({
@@ -55,3 +45,25 @@ export const modelStoryResponseSchema = z.object({
   story: modelStorySchema.nullable(),
 });
 export type ModelStoryResponse = z.infer<typeof modelStoryResponseSchema>;
+
+/**
+ * Lenient version for parsing model output: accepts "Wrap-up", "wrap up" etc. Only for LLM input;
+ * API responses use the strict schema (transforms cannot be encoded by the response serializer).
+ */
+export const storyPartInputSchema = z.preprocess(
+  (value) =>
+    typeof value === 'string'
+      ? value
+          .trim()
+          .toLowerCase()
+          .replace(/[-\s]+/g, '_')
+      : value,
+  storyPartSchema,
+);
+
+export const modelStoryLlmSchema = modelStorySchema.extend({
+  monologue: z
+    .array(z.object({ text: z.string().min(1), part: storyPartInputSchema }))
+    .min(5)
+    .max(26),
+});

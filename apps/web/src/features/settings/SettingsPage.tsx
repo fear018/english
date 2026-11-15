@@ -1,4 +1,4 @@
-import { LEVELS, settingsSchema, type Settings } from '@engt/shared';
+import { LEVELS, settingsSchema, type CorrectionMode, type Settings } from '@engt/shared';
 import { useState } from 'react';
 import { useSettings, useUpdateSettings } from '../../api/settings';
 import { Button, Card, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
@@ -21,6 +21,24 @@ function Field({
     </label>
   );
 }
+
+const CORRECTION_OPTIONS: { value: CorrectionMode; label: string; description: string }[] = [
+  {
+    value: 'repeat',
+    label: 'Fix and repeat',
+    description: 'The chat pauses, you see the corrected sentence and say it again out loud.',
+  },
+  {
+    value: 'show',
+    label: 'Show only',
+    description: 'You see the corrected sentence, the chat keeps going.',
+  },
+  {
+    value: 'off',
+    label: 'Off',
+    description: 'No corrections during the chat, only in the report.',
+  },
+];
 
 const inputClass =
   'w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100';
@@ -70,6 +88,29 @@ function SettingsForm({ initial }: { initial: Settings }) {
             maxLength={500}
             onChange={(e) => set('cohostStyle', e.target.value)}
           />
+        </Field>
+      </Card>
+
+      <Card className="space-y-5">
+        <h2 className="font-semibold">Corrections</h2>
+        <Field label="When you make a mistake">
+          <div className="space-y-2">
+            {CORRECTION_OPTIONS.map((option) => (
+              <label key={option.value} className="flex cursor-pointer items-start gap-3">
+                <input
+                  type="radio"
+                  name="correctionMode"
+                  className="mt-1"
+                  checked={form.correctionMode === option.value}
+                  onChange={() => set('correctionMode', option.value)}
+                />
+                <span>
+                  <span className="text-sm font-medium">{option.label}</span>
+                  <span className="block text-xs text-slate-500">{option.description}</span>
+                </span>
+              </label>
+            ))}
+          </div>
         </Field>
       </Card>
 

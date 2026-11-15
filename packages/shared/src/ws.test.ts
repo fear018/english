@@ -90,9 +90,11 @@ describe('server messages', () => {
 
 describe('model story schema', () => {
   it('normalizes sentence roles written in other forms', async () => {
-    const { storyPartSchema } = await import('./model-story.js');
-    expect(storyPartSchema.parse('Wrap-up')).toBe('wrap_up');
-    expect(storyPartSchema.parse('wrap up')).toBe('wrap_up');
-    expect(storyPartSchema.safeParse('intro').success).toBe(false);
+    const { storyPartInputSchema, storyPartSchema } = await import('./model-story.js');
+    expect(storyPartInputSchema.parse('Wrap-up')).toBe('wrap_up');
+    expect(storyPartInputSchema.parse('wrap up')).toBe('wrap_up');
+    expect(storyPartInputSchema.safeParse('intro').success).toBe(false);
+    // The API schema stays strict (no transforms).
+    expect(storyPartSchema.safeParse('Wrap-up').success).toBe(false);
   });
 });

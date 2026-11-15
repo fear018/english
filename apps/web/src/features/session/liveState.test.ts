@@ -2,6 +2,7 @@ import type { ServerMessage } from '@engt/shared';
 import { describe, expect, it } from 'vitest';
 import {
   activeHint,
+  awaitingRepeat,
   applyServerMessage,
   initialLiveState,
   pendingUserText,
@@ -120,6 +121,28 @@ describe('applyServerMessage', () => {
       },
     ]);
     expect(state.answerWords).toEqual([1, 9]);
+  });
+
+  it('tracks a correction until it is repeated', () => {
+    let state = reduce([
+      {
+        type: 'correction',
+        id: 'c1',
+        turnIndex: 3,
+        original: 'she go to work',
+        corrected: 'She goes to work.',
+        natural: 'She heads to work.',
+        notes: ['goes, not go'],
+        mode: 'repeat',
+      },
+    ]);
+    expect(state.correction?.status).toBe('waiting');
+    expect(awaitingRepeat(state)).toBe(true);
+    state = reduce([{ type: 'correction_status', id: 'c1', status: 'try_again' }], state);
+    expect(awaitingRepeat(state)).toBe(true);
+    state = reduce([{ type: 'correction_status', id: 'c1', status: 'done' }], state);
+    expect(awaitingRepeat(state)).toBe(false);
+    expect(state.correction?.status).toBe('done');
   });
 
   it('marks the session ended and stores errors', () => {

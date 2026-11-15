@@ -17,6 +17,8 @@ export const clientMessageSchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('stop') }),
   /** Manual hint request (Space key or button). */
   z.object({ type: z.literal('hint_request') }),
+  /** Skip repeating the current correction. */
+  z.object({ type: z.literal('skip_correction') }),
   /** Browser VAD detected speech. `at` is client ms since session start. */
   z.object({ type: z.literal('speech_start'), at: z.number().nonnegative() }),
   /** Browser VAD detected the end of speech. */
@@ -132,6 +134,23 @@ export const serverMessageSchema = z.discriminatedUnion('type', [
     type: z.literal('word_bank_status'),
     turnIndex: z.number().int(),
     used: z.array(z.string()),
+  }),
+  /** The learner's last utterance had errors: corrected and natural versions to repeat aloud. */
+  z.object({
+    type: z.literal('correction'),
+    id: z.string(),
+    turnIndex: z.number().int(),
+    original: z.string(),
+    corrected: z.string(),
+    natural: z.string(),
+    notes: z.array(z.string()),
+    /** repeat = the conversation waits until the learner repeats (or skips). */
+    mode: z.enum(['repeat', 'show']),
+  }),
+  z.object({
+    type: z.literal('correction_status'),
+    id: z.string(),
+    status: z.enum(['waiting', 'try_again', 'done', 'skipped']),
   }),
   z.object({ type: z.literal('session_ended'), sessionId: z.string() }),
 ]);

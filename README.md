@@ -59,6 +59,10 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
 - **Practice** — 2-minute warm-up (questions from the unit, one-line feedback), then free talk.
   A hint appears after a pause, or press **Space**: idea → sentence starter → full sentence.
   The right panel ticks off grammar and words as you use them. **End session** opens the report.
+  Before the chat you read a **model story** on the session topic (model answer, model dialogue,
+  useful chunks). When you make a mistake you see the corrected and a more natural version and
+  **say it again out loud** (Settings → Corrections: fix and repeat / show only / off). Under each
+  question a **word bank** offers chunks you can use; a meter shows your words per answer.
 - **Report** — speaking time, words per minute, errors per 100 words, hints, corrections,
   more natural rewrites, new words (tick them to add to review). Corrections are added to
   review automatically.

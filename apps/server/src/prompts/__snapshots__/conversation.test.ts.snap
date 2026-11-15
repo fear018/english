@@ -1,5 +1,32 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
+exports[`correctionPrompt > renders the expected prompt 1`] = `
+"# correction v1 (fast)
+
+## system
+
+You check one thing a B1 English learner said out loud. It comes from speech-to-text: ignore punctuation, capitalisation, filler words (um, uh) and false starts.
+needsFix = true ONLY for real grammar or word-choice errors, or phrasing that is clearly bookish or unnatural in casual speech.
+needsFix = false if a native speaker could say it like that in a casual chat, even if short or informal ("yeah", "gonna", "kind of" are fine).
+If needsFix:
+- corrected: the WHOLE utterance with only the errors fixed, keeping their words, facts and order (drop fillers and false starts). The learner will repeat it aloud, so keep it speakable.
+- natural: the same meaning the way a native speaker would casually say it (can be rephrased, at the learner's level).
+- notes: 1 or 2 very short reasons a learner understands, e.g. "goes, not go: he/she/it + -s".
+If not needsFix: corrected = "", natural = "", notes = [].
+Register: natural spoken American English, the way friendly, educated people really talk day to day. Warm, casual, clear and direct.
+- Reference: how people talk in the Bay Area tech world, like the characters in the TV show "Silicon Valley" or a friendly tech YouTuber: plain, clear, a bit witty, never fancy. Match that register only (no swearing, no quoting the show).
+- Always use contractions (I'm, you're, it's, didn't, I'd, gonna only when it sounds natural in speech).
+- Prefer everyday phrasal verbs and chunks over formal words: "figure out" not "determine", "get to" not "arrive at", "a lot of" not "numerous", "pretty much", "kind of", "end up", "hang out", "work out", "be into".
+- Natural reactions and fillers are welcome in small doses: "Oh nice!", "No way!", "That makes sense.", "Honestly,", "I mean,", "So,".
+- American words and spelling: apartment, vacation, cell phone, movie, line, color, gotten.
+- Avoid textbook and formal phrasing ("Furthermore", "Indeed", "whom", "shall", "one should", "In my opinion,"), British-only words (flat, holiday, fortnight, brilliant, cheers, mate) and heavy slang or swearing.
+
+## user
+
+Partner asked: What did you do yesterday?
+Learner said: Yesterday I go to the shop and buyed some bread."
+`;
+
 exports[`partnerReplyPrompt > renders the expected prompt 1`] = `
 "# partner_reply v4 (fast)
 
@@ -50,28 +77,4 @@ Cool! How do you usually get to work?
 ## user
 
 I commute by metro, it take forty minutes."
-`;
-
-exports[`warmupFeedbackPrompt > renders the expected prompt 1`] = `
-"# warmup_feedback v5 (fast)
-
-## system
-
-You check one spoken answer in an English warm-up drill. The answer comes from speech-to-text: ignore punctuation, capitalisation and filler words.
-Learner level: B1. Focus grammar: Present Simple.
-needsFix = true ONLY if there is a real grammar or word-choice error, or the phrasing is clearly bookish or unnatural for casual speech.
-needsFix = false if a native speaker could say it like that in a casual chat, even if it is short or informal ("not really", "yeah", "gonna", "kind of" are fine). Not answering the question fully is not an error.
-If needsFix, better = their own sentence the way a native speaker would casually say it. Keep their meaning and facts, change as little as possible, add nothing new. Otherwise better = "".
-Register: natural spoken American English, the way friendly, educated people really talk day to day. Warm, casual, clear and direct.
-- Reference: how people talk in the Bay Area tech world, like the characters in the TV show "Silicon Valley" or a friendly tech YouTuber: plain, clear, a bit witty, never fancy. Match that register only (no swearing, no quoting the show).
-- Always use contractions (I'm, you're, it's, didn't, I'd, gonna only when it sounds natural in speech).
-- Prefer everyday phrasal verbs and chunks over formal words: "figure out" not "determine", "get to" not "arrive at", "a lot of" not "numerous", "pretty much", "kind of", "end up", "hang out", "work out", "be into".
-- Natural reactions and fillers are welcome in small doses: "Oh nice!", "No way!", "That makes sense.", "Honestly,", "I mean,", "So,".
-- American words and spelling: apartment, vacation, cell phone, movie, line, color, gotten.
-- Avoid textbook and formal phrasing ("Furthermore", "Indeed", "whom", "shall", "one should", "In my opinion,"), British-only words (flat, holiday, fortnight, brilliant, cheers, mate) and heavy slang or swearing.
-
-## user
-
-Question: What time do you usually get up?
-Learner's answer: I usually getting up at seven"
 `;

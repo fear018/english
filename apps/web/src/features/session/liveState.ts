@@ -46,6 +46,16 @@ export interface LiveState {
   wordBank: { turnIndex: number; phrases: string[]; used: string[] } | null;
   /** Word counts of the learner's finished answers, oldest first. */
   answerWords: number[];
+  /** Latest correction of the learner's answer (fix and repeat). */
+  correction: {
+    id: string;
+    original: string;
+    corrected: string;
+    natural: string;
+    notes: string[];
+    mode: 'repeat' | 'show';
+    status: 'waiting' | 'try_again' | 'done' | 'skipped' | 'shown';
+  } | null;
 }
 
 export const initialLiveState: LiveState = {
@@ -69,6 +79,7 @@ export const initialLiveState: LiveState = {
   ended: false,
   wordBank: null,
   answerWords: [],
+  correction: null,
 };
 
 /** Pure reducer for server messages (T-21). */
@@ -176,6 +187,22 @@ export function applyServerMessage(state: LiveState, message: ServerMessage): Li
           used: [...new Set([...state.wordBank.used, ...message.used])],
         },
       };
+    case 'correction':
+      return {
+        ...state,
+        correction: {
+          id: message.id,
+          original: message.original,
+          corrected: message.corrected,
+          natural: message.natural,
+          notes: message.notes,
+          mode: message.mode,
+          status: message.mode === 'repeat' ? 'waiting' : 'shown',
+        },
+      };
+    case 'correction_status':
+      if (!state.correction || state.correction.id !== message.id) return state;
+      return { ...state, correction: { ...state.correction, status: message.status } };
     case 'session_ended':
       return { ...state, ended: true, turnState: 'ended' };
   }
@@ -197,6 +224,12 @@ export function countWords(text: string): number {
     .split(/\s+/)
     .map((w) => w.replace(/[^a-z']/g, ''))
     .filter((w) => w && !['um', 'uh', 'er', 'erm', 'hmm', 'mm', 'ah'].includes(w)).length;
+}
+
+/** True while the conversation waits for the learner to repeat a corrected sentence. */
+export function awaitingRepeat(state: LiveState): boolean {
+  const status = state.correction?.status;
+  return status === 'waiting' || status === 'try_again';
 }
 
 /** Text of the user's utterance in progress. */
