@@ -3,21 +3,21 @@
   "order": 2,
   "title": "What happened today",
   "level": "B1",
-  "vlog_theme": "The story of my day: what happened, what I was doing, and one surprising moment",
+  "vlog_theme": "Story time: what happened to me today",
   "conversation_topics": [
-    "Something unexpected that happened to you recently",
-    "Your journey to work or university today",
-    "A conversation you had today or yesterday",
-    "A small problem you had this week and how you solved it",
-    "The best part of your last weekend"
+    "Something random that happened to you this week",
+    "How your day's been going so far",
+    "A funny or awkward moment you had recently",
+    "Something that went wrong and how you dealt with it",
+    "The best part of last weekend"
   ],
   "warmup_prompts": [
-    "What did you have for breakfast this morning?",
-    "What were you doing at eight o'clock this morning?",
-    "Where did you go yesterday after work or classes?",
+    "So what did you have for breakfast today?",
+    "What were you doing around eight this morning?",
+    "Where did you go after work yesterday?",
     "What were you doing when someone last called you?",
-    "Did anything funny or strange happen to you this week?",
-    "What were you thinking about when you woke up today?"
+    "Did anything funny or weird happen this week?",
+    "What was the first thing you did when you woke up?"
   ],
   "grammar_targets": [
     {
@@ -27,9 +27,9 @@
       "description": "Past Simple describes finished actions and events at a specific time in the past. Regular verbs add -ed; irregular verbs have their own forms; questions and negatives use did + base form.",
       "examples": [
         "I missed the bus this morning.",
-        "We went to a new café after work.",
-        "Did you see the message I sent?",
-        "She didn't answer her phone."
+        "We went to a new coffee place after work.",
+        "Did you see my message?",
+        "She didn't pick up her phone."
       ],
       "detection_hint": "Count a use when the learner narrates a finished past event with a Past Simple verb. Correct: -ed for regular verbs, correct irregular form (went, saw, bought, told...), did/didn't + base form. Mark incorrect: base form instead of past (\"yesterday I go\"), wrong irregular form (\"I buyed\"), past form after did (\"did you went\"), Present Perfect with a finished time (\"I have seen him yesterday\")."
     },
@@ -39,10 +39,10 @@
       "reference": "English Grammar in Use (Murphy), Units 6 and 14",
       "description": "Past Continuous (was/were + -ing) describes an action in progress at a past moment, often interrupted by a shorter Past Simple action with when or while.",
       "examples": [
-        "I was walking to the station when it started to rain.",
+        "I was walking to the station when it started raining.",
         "While we were having lunch, my boss called.",
-        "At nine o'clock I was still sleeping.",
-        "What were you doing when the lights went out?"
+        "At nine I was still sleeping.",
+        "What were you doing when the power went out?"
       ],
       "detection_hint": "Count a use when the learner uses was/were + -ing for an action in progress at a past time or as the background to another event. Correct: was with I/he/she/it, were with you/we/they, -ing form, Past Simple for the short interrupting action. Mark incorrect: wrong auxiliary (\"they was\"), missing -ing (\"I was walk\"), Past Continuous for the short interrupting action (\"I was cooking when the phone was ringing\"), or stative verbs in continuous form (\"I was knowing\")."
     }
@@ -51,44 +51,52 @@
     {
       "lemma": "suddenly",
       "pos": "adverb",
-      "example": "I was reading on the train when suddenly the doors opened at the wrong station."
+      "example": "And then suddenly the lights went out."
     },
-    { "lemma": "miss", "pos": "verb", "example": "I missed the bus by about ten seconds." },
     {
       "lemma": "run into",
       "pos": "phrasal_verb",
-      "example": "I ran into an old classmate at the supermarket."
-    },
-    {
-      "lemma": "on the way",
-      "pos": "phrase",
-      "example": "On the way home I stopped to buy some bread."
+      "example": "I ran into an old friend at the grocery store."
     },
     {
       "lemma": "turn out",
       "pos": "phrasal_verb",
-      "example": "It turned out that the meeting was cancelled."
+      "example": "It turned out the meeting was canceled."
     },
     {
-      "lemma": "embarrassing",
+      "lemma": "end up",
+      "pos": "phrasal_verb",
+      "example": "We ended up getting pizza."
+    },
+    {
+      "lemma": "awkward",
       "pos": "adjective",
-      "example": "It was a bit embarrassing because I called her by the wrong name."
+      "example": "It was so awkward, I called her by the wrong name."
     },
     {
-      "lemma": "realise",
+      "lemma": "realize",
       "pos": "verb",
-      "example": "I realised I had left my keys at home when I was already at the door."
+      "example": "I realized I'd left my keys at home."
     },
     {
-      "lemma": "meanwhile",
-      "pos": "adverb",
-      "example": "I was waiting at the café; meanwhile my friend was stuck in traffic."
+      "lemma": "on my way",
+      "pos": "phrase",
+      "example": "I grabbed a coffee on my way to work."
     },
-    { "lemma": "in the end", "pos": "phrase", "example": "In the end we decided to take a taxi." },
     {
-      "lemma": "unexpected",
-      "pos": "adjective",
-      "example": "I got an unexpected call from my bank this afternoon."
+      "lemma": "freak out",
+      "pos": "phrasal_verb",
+      "example": "I totally freaked out when I couldn't find my phone."
+    },
+    {
+      "lemma": "at first",
+      "pos": "phrase",
+      "example": "At first I didn't get it, but then it made sense."
+    },
+    {
+      "lemma": "long story short",
+      "pos": "phrase",
+      "example": "Long story short, we missed the train."
     }
   ]
 }

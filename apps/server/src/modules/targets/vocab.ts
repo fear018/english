@@ -1,4 +1,4 @@
-import { findPhrase, lemmatize, tokenize } from '../../lib/text.js';
+import { findPhrase, lemmaCandidates, lemmatize, sameLemma, tokenize } from '../../lib/text.js';
 
 export interface VocabTargetRef {
   id: string;
@@ -22,11 +22,11 @@ export function targetLemmas(lemma: string): string[] {
 export function detectVocab(utterance: string, targets: VocabTargetRef[]): VocabHit[] {
   // Same tokens as the lemma sequence (fillers removed), so indexes line up.
   const words = tokenize(utterance);
-  const sequence = words.map(lemmatize);
+  const sequence = words.map(lemmaCandidates);
   const hits: VocabHit[] = [];
   for (const target of targets) {
-    const phrase = targetLemmas(target.lemma);
-    const match = findPhrase(sequence, phrase, phrase.length > 1 ? 2 : 0);
+    const phrase = tokenize(target.lemma).map(lemmaCandidates);
+    const match = findPhrase(sequence, phrase, phrase.length > 1 ? 2 : 0, sameLemma);
     if (!match) continue;
     const from = Math.max(0, match.start - 3);
     const to = Math.min(words.length, match.end + 5);

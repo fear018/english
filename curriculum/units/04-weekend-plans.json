@@ -3,19 +3,19 @@
   "order": 4,
   "title": "Weekend plans",
   "level": "B1",
-  "vlog_theme": "My plans for the weekend: what is arranged, what I'm going to do, and what might happen",
+  "vlog_theme": "My plans for the weekend (and what might happen)",
   "conversation_topics": [
-    "Your plans for this weekend",
-    "A trip or event you have booked",
-    "Things you want to do but haven't planned yet",
-    "Predictions about the weather and how it could change your plans",
-    "Your plans for the next holiday"
+    "What you've got going on this weekend",
+    "Something you've already booked or planned",
+    "Stuff you want to do but haven't planned yet",
+    "What the weather's supposed to be like and how that changes your plans",
+    "Your next vacation"
   ],
   "warmup_prompts": [
-    "What are you doing this Saturday?",
+    "So what are you doing this Saturday?",
     "What are you going to do on Sunday morning?",
-    "Do you think the weather will be good this weekend?",
-    "Are you meeting anyone this weekend? Who?",
+    "Do you think it'll be nice out this weekend?",
+    "Are you meeting up with anyone this weekend?",
     "What will you do if it rains?",
     "What are you going to cook or eat this weekend?"
   ],
@@ -26,11 +26,11 @@
       "reference": "English Grammar in Use (Murphy), Unit 20",
       "description": "Be going to + base form describes intentions decided before speaking, and predictions based on present evidence.",
       "examples": [
-        "I'm going to clean my flat on Saturday morning.",
-        "We're going to try that new Thai restaurant.",
+        "I'm going to clean my apartment on Saturday morning.",
+        "We're going to try that new Thai place.",
         "Look at those clouds, it's going to rain."
       ],
-      "detection_hint": "Count a use when the learner uses am/is/are going to + base form for a plan, intention or evidence-based prediction. Correct: correct form of be, base form after to. Mark incorrect: missing be (\"I going to\"), wrong verb form after to (\"going to went\", \"going to visiting\")."
+      "detection_hint": "Count a use when the learner uses am/is/are going to + base form for a plan, intention or evidence-based prediction. Correct: correct form of be, base form after to. Mark incorrect: missing be (\"I going to\"), wrong verb form after to (\"going to went\", \"going to visiting\"). Spoken \"gonna\" + base form counts as a correct use."
     },
     {
       "id": "will-decisions-predictions",
@@ -38,9 +38,9 @@
       "reference": "English Grammar in Use (Murphy), Units 21–23",
       "description": "Will + base form is used for decisions made at the moment of speaking, offers and promises, and predictions based on opinion (I think..., probably...).",
       "examples": [
-        "I think it will be sunny on Sunday.",
-        "Oh, I forgot to buy milk. I'll get some later.",
-        "It probably won't be very busy in the morning."
+        "I think it'll be sunny on Sunday.",
+        "Oh, I forgot milk. I'll grab some later.",
+        "It probably won't be too busy in the morning."
       ],
       "detection_hint": "Count a use when the learner uses will/'ll/won't + base form for a spontaneous decision, offer, promise or opinion-based prediction. Correct: base form after will, won't for negative. Mark incorrect: to after will (\"I will to go\"), -s or past form after will (\"it will rains\"). Using will for a fixed arrangement is not an error by itself; count it as a use but do not mark it incorrect."
     },
@@ -52,7 +52,7 @@
       "examples": [
         "I'm meeting my brother for lunch on Saturday.",
         "We're flying to Lisbon next Friday.",
-        "What are you doing tomorrow evening?"
+        "What are you doing tomorrow night?"
       ],
       "detection_hint": "Count a use when the learner uses am/is/are + -ing with a future meaning (future time expression or clear future context) for an arrangement. Correct: correct form of be and -ing. Mark incorrect: missing be (\"I meeting\"), base form instead of -ing, Present Simple for a personal arrangement (\"I meet my friend tomorrow\")."
     }
@@ -61,48 +61,52 @@
     {
       "lemma": "look forward to",
       "pos": "phrasal_verb",
-      "example": "I'm really looking forward to sleeping late on Saturday."
+      "example": "I'm really looking forward to sleeping in on Saturday."
     },
-    { "lemma": "book", "pos": "verb", "example": "We've booked a table for eight o'clock." },
     {
       "lemma": "hang out",
       "pos": "phrasal_verb",
-      "example": "I'm going to hang out with some friends in the park."
+      "example": "I'm going to hang out with some friends at the park."
     },
     {
       "lemma": "probably",
       "pos": "adverb",
-      "example": "I'll probably stay at home on Sunday and relax."
+      "example": "I'll probably just stay home on Sunday and relax."
     },
     {
-      "lemma": "get together",
+      "lemma": "meet up",
       "pos": "phrasal_verb",
-      "example": "My family is getting together for my grandmother's birthday."
+      "example": "We're meeting up for brunch on Sunday."
     },
     {
       "lemma": "day trip",
       "pos": "noun",
-      "example": "We're going on a day trip to the mountains."
-    },
-    {
-      "lemma": "spontaneous",
-      "pos": "adjective",
-      "example": "I don't have plans yet, I want to be a bit spontaneous."
-    },
-    {
-      "lemma": "forecast",
-      "pos": "noun",
-      "example": "The forecast says it will be cold and windy."
+      "example": "We're taking a day trip to the mountains."
     },
     {
       "lemma": "catch up on",
       "pos": "phrasal_verb",
-      "example": "I'm going to catch up on some sleep and my favourite series."
+      "example": "I'm going to catch up on some sleep and my favorite show."
     },
     {
       "lemma": "in case",
       "pos": "conjunction",
-      "example": "I'll take an umbrella in case it rains."
+      "example": "I'll take a jacket in case it gets cold."
+    },
+    {
+      "lemma": "be up for",
+      "pos": "phrase",
+      "example": "I'm totally up for a hike on Sunday."
+    },
+    {
+      "lemma": "make plans",
+      "pos": "phrase",
+      "example": "I haven't made any plans yet."
+    },
+    {
+      "lemma": "book",
+      "pos": "verb",
+      "example": "We've booked a table for eight."
     }
   ]
 }

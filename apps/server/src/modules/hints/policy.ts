@@ -67,6 +67,12 @@ export function enforceHintLength(text: string, level: HintLevel): string {
   const words = cleaned.split(/\s+/).filter(Boolean);
   const max = HINT_MAX_WORDS[level];
   if (words.length <= max) return cleaned;
+  if (level === 1) {
+    // Keep the first complete idea ("hit snooze or get up early" → "hit snooze").
+    const firstIdea = cleaned.split(/,|;|\s+or\s+|\s+and\s+/i)[0]?.trim() ?? '';
+    const ideaWords = firstIdea.split(/\s+/).filter(Boolean);
+    if (ideaWords.length > 0 && ideaWords.length <= max) return firstIdea;
+  }
   const cut = words
     .slice(0, max)
     .join(' ')

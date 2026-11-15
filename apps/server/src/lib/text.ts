@@ -258,20 +258,25 @@ export function tokenSetContainment(needle: string, haystack: string): number {
  * other words between consecutive phrase words ("figured it out" matches "figure out").
  * Returns the index range in `sequence` or null.
  */
-export function findPhrase(
-  sequence: string[],
-  phrase: string[],
+export function findPhrase<T = string>(
+  sequence: T[],
+  phrase: T[],
   maxGap = 2,
+  equals: (a: T, b: T) => boolean = (a, b) => a === b,
 ): { start: number; end: number } | null {
   if (phrase.length === 0) return null;
   for (let start = 0; start < sequence.length; start++) {
-    if (sequence[start] !== phrase[0]) continue;
+    const head = sequence[start];
+    const first = phrase[0];
+    if (head === undefined || first === undefined || !equals(head, first)) continue;
     let position = start;
     let matched = 1;
     while (matched < phrase.length) {
       let found = -1;
       for (let i = position + 1; i <= Math.min(sequence.length - 1, position + 1 + maxGap); i++) {
-        if (sequence[i] === phrase[matched]) {
+        const candidate = sequence[i];
+        const wanted = phrase[matched];
+        if (candidate !== undefined && wanted !== undefined && equals(candidate, wanted)) {
           found = i;
           break;
         }
@@ -283,6 +288,33 @@ export function findPhrase(
     if (matched === phrase.length) return { start, end: position };
   }
   return null;
+}
+
+/**
+ * Every plausible dictionary form of a word: the word itself, its verb, noun and adjective lemmas,
+ * and a naive plural / third-person form for words the lemmatizer does not know ("coworkers").
+ */
+export function lemmaCandidates(word: string): Set<string> {
+  const forms = new Set<string>([word]);
+  if (/^[a-z]+$/.test(word)) {
+    forms.add(lemmatizer.verb(word));
+    forms.add(lemmatizer.noun(word));
+    forms.add(lemmatizer.adjective(word));
+    if (word.endsWith('ies') && word.length > 4) forms.add(`${word.slice(0, -3)}y`);
+    else if (word.endsWith('es') && word.length > 3) {
+      forms.add(word.slice(0, -2));
+      forms.add(word.slice(0, -1));
+    } else if (word.endsWith('s') && !word.endsWith('ss') && word.length > 3) {
+      forms.add(word.slice(0, -1));
+    }
+  }
+  return forms;
+}
+
+/** True when two words can share a dictionary form. */
+export function sameLemma(a: Set<string>, b: Set<string>): boolean {
+  for (const form of a) if (b.has(form)) return true;
+  return false;
 }
 
 export function wordCount(text: string): number {

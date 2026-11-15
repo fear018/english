@@ -9,7 +9,7 @@ import type { SessionRow, UtteranceRow } from '../repository.js';
 export const PREP_QUESTIONS = 5;
 
 export const PREP_DONE_MESSAGE =
-  "Great, that's plenty of material! End the prep when you're ready, and I'll turn your answers into an outline.";
+  "Okay, that's plenty of material! Hit \"Done\" whenever you're ready and I'll turn this into an outline for your vlog.";
 
 /**
  * Vlog prep (T-43): the AI asks 4–5 short questions about the day or the unit's vlog theme.
@@ -42,8 +42,8 @@ export class VlogPrepController implements ModeController {
     const answered = turns.filter((t) => t.speaker === 'user').length;
     if (asked === 0) {
       return chunked(
-        `Let's collect ideas for your vlog: ${this.deps.unit.vlogTheme.charAt(0).toLowerCase()}${this.deps.unit.vlogTheme.slice(1)}. ` +
-          'First question: what was the most interesting part of your day?',
+        `Okay, let's get some ideas for your vlog: ${this.deps.unit.vlogTheme.charAt(0).toLowerCase()}${this.deps.unit.vlogTheme.slice(1)}. ` +
+          'So first, what was the best part of your day so far?',
       );
     }
     if (answered >= PREP_QUESTIONS) {

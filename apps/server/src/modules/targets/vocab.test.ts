@@ -47,3 +47,18 @@ describe('detectVocab (T-34)', () => {
     expect(hit?.excerpt).toBe('well usually i commute by metro to the');
   });
 });
+
+describe('repository curriculum vocabulary', () => {
+  it('detects every unit word in its own example sentence', async () => {
+    const { loadCurriculum } = await import('../curriculum/loader.js');
+    const units = await loadCurriculum();
+    const misses: string[] = [];
+    for (const unit of units) {
+      for (const target of unit.vocab_targets) {
+        const hits = detectVocab(target.example, [{ id: target.lemma, lemma: target.lemma }]);
+        if (hits.length === 0) misses.push(`${unit.id}: "${target.lemma}" in "${target.example}"`);
+      }
+    }
+    expect(misses).toEqual([]);
+  });
+});

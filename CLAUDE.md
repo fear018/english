@@ -129,3 +129,9 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   EGP column first, then Core Inventory, then CEFR-J; 21 items have editorial levels. After each
   practice/vlog session `detectGrammarProfile` (main model) stores `grammar_item_usages` for items
   around the learner's level. The Grammar & Words page reads `/api/knowledge`.
+- **Spoken style** (`apps/server/src/prompts/style.ts`): one register for every prompt — natural,
+  casual American English (warm Silicon Valley vlogger vibe), not textbook, not posh British, no
+  heavy slang. Change the register there, not in individual prompts. Curriculum text (topics,
+  warm-up prompts, vocab examples) follows the same style; informal-but-correct forms ("gonna",
+  contractions) are never errors. Warm-up feedback is a JSON decision (`needsFix`) so natural
+  answers are praised, not "corrected".

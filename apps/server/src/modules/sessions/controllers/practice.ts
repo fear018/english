@@ -5,8 +5,9 @@ import type { RecurringError } from '../../../db/schema/index.js';
 import { chunked, concatStreams } from '../../../lib/stream.js';
 import { partnerReplyPrompt, type PartnerReplyInput } from '../../../prompts/partner-reply.js';
 import { rollingSummaryPrompt } from '../../../prompts/rolling-summary.js';
-import { runTextPrompt, streamTextPrompt } from '../../../prompts/types.js';
-import { warmupFeedbackPrompt } from '../../../prompts/warmup-feedback.js';
+import { runJsonPrompt, runTextPrompt, streamTextPrompt } from '../../../prompts/types.js';
+import { feedbackLine, warmupFeedbackPrompt } from '../../../prompts/warmup-feedback.js';
+import { normalize } from '../../../lib/text.js';
 import type { LlmClient } from '../../../providers/llm/index.js';
 import {
   buildConversationContext,
@@ -30,6 +31,16 @@ import { updateRollingSummary, type SessionRow, type UtteranceRow } from '../rep
 import type { TurnContext } from '../turn-machine.js';
 
 export const WARMUP_DURATION_MS = 2 * 60 * 1000;
+
+/** "My daily routine" → "your daily routine"; other titles in lower case. */
+export function unitTopic(title: string): string {
+  return title.replace(/^my\b/i, 'your').replace(/^./, (c) => c.toLowerCase());
+}
+
+/** Lowercases the first letter unless the word is "I" or "I'm"-like. */
+export function lowerFirst(text: string): string {
+  return /^I\b/.test(text) ? text : text.charAt(0).toLowerCase() + text.slice(1);
+}
 
 export interface PracticeDeps {
   db: Db;
@@ -214,24 +225,29 @@ export class PracticeController implements ModeController {
         );
       }
       return chunked(
-        `Hi! Let's warm up with a few quick questions about ${this.deps.unit.title.toLowerCase()}. ${first}`,
+        `Hey! Quick warm-up first, a few easy questions about ${unitTopic(this.deps.unit.title)}. So, ${lowerFirst(first)}`,
       );
     }
 
     if (this.currentPhase === 'warmup' && lastUser) {
       const question = prompts[this.warmupIndex] ?? '';
-      const feedback = streamTextPrompt(
-        this.deps.llm,
-        warmupFeedbackPrompt,
-        {
-          level: this.deps.settings.level,
-          cohostStyle: this.deps.settings.cohostStyle,
-          grammarNames: this.deps.unit.grammar.map((g) => g.name),
-          question,
-          answer: lastUser.text,
-        },
-        { sessionId: this.deps.session.id },
-      );
+      const llm = this.deps.llm;
+      const input = {
+        level: this.deps.settings.level,
+        grammarNames: this.deps.unit.grammar.map((g) => g.name),
+        question,
+        answer: lastUser.text,
+      };
+      const options = { sessionId: this.deps.session.id };
+      const index = this.warmupIndex;
+      const feedback = (async function* () {
+        try {
+          const result = await runJsonPrompt(llm, warmupFeedbackPrompt, input, options);
+          yield feedbackLine(result, input.answer, index, normalize);
+        } catch {
+          yield 'Nice!';
+        }
+      })();
       const elapsed = this.now() - this.deps.session.startedAt.getTime();
       const next = prompts[this.warmupIndex + 1];
       if (elapsed < WARMUP_DURATION_MS && next) {
@@ -243,7 +259,7 @@ export class PracticeController implements ModeController {
       return this.timed(
         concatStreams(feedback, ' ', () =>
           this.partnerReply(
-            'The warm-up is over. Start the free conversation: say a very short transition (like "Great, now let\'s just chat.") and ask one opening question about the current topic.',
+            'The warm-up is over. Move to a relaxed chat: say a very short, natural transition (like "Okay, enough quiz questions, let\'s just chat!") and ask one easy opening question about the current topic.',
           ),
         ),
         'warmup_transition',

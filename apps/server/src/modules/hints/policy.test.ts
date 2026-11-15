@@ -66,6 +66,11 @@ describe('enforceHintLength (R-12)', () => {
     expect(starter).toBe('On weekdays I usually get up early, and...');
   });
 
+  it('level 1 keeps the first complete idea instead of cutting mid-phrase', () => {
+    expect(enforceHintLength('hit snooze or get up right away', 1)).toBe('hit snooze');
+    expect(enforceHintLength('morning gym, then coffee with friends', 1)).toBe('morning gym');
+  });
+
   it('strips quotes', () => {
     expect(enforceHintLength('"I usually take the bus."', 3)).toBe('I usually take the bus.');
   });

@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import type { PromptDefinition } from './types.js';
 
-export const GRAMMAR_PROFILE_VERSION = 1;
+export const GRAMMAR_PROFILE_VERSION = 2;
 
 export const grammarProfileDetectionSchema = z.object({
   usages: z
@@ -36,6 +36,7 @@ export const grammarProfilePrompt: PromptDefinition<GrammarProfileInput, Grammar
         'The text comes from speech-to-text: ignore punctuation, capitalisation, filler words and false starts.',
         'For each inventory item the learner clearly used, return one entry: code (exactly as listed), correct (true if the form was used correctly), excerpt (their words, max 12).',
         'Report each item at most twice: once for a correct use and once for an incorrect use, if both happened. Skip items that were not used. Do not report items only the partner used.',
+        'Informal but correct spoken forms (contractions, "gonna", short answers) count as correct.',
         'Inventory (code | item | level):',
         ...items.map((i) => `${i.code} | ${i.name} | ${i.level}`),
       ].join('\n'),

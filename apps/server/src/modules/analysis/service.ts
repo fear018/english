@@ -6,6 +6,7 @@ import {
   sessionAnalysisPrompt,
   type SessionAnalysisOutput,
 } from '../../prompts/session-analysis.js';
+import { normalize } from '../../lib/text.js';
 import { runJsonPrompt } from '../../prompts/types.js';
 import type { LlmClient } from '../../providers/llm/index.js';
 import { listUtterances, type SessionRow } from '../sessions/repository.js';
@@ -72,11 +73,14 @@ export async function runSessionAnalysis(
         },
         { sessionId: session.id },
       );
+      // Drop "corrections" that do not change anything.
+      const errors = output.errors.filter((e) => normalize(e.original) !== normalize(e.corrected));
+      output.errors = errors;
       await db
         .update(sessionAnalyses)
         .set({
           status: 'done',
-          errors: output.errors,
+          errors,
           rewrites: output.rewrites,
           newVocab: output.newVocab,
           cleanedTranscript: includeCleanedTranscript ? (output.cleanedTranscript ?? null) : null,

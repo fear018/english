@@ -30,7 +30,10 @@ afterEach(async () => {
 
 function llmScript() {
   return new MockLlmTransport(() => 'OK.')
-    .on('warmup_feedback', 'Great answer!')
+    .on(
+      'warmup_feedback',
+      JSON.stringify({ needsFix: true, better: 'I usually get up at seven, yeah.' }),
+    )
     .on('partner_reply', 'Nice. What do you usually do in the evening?')
     .on(
       'grammar_detection',
@@ -90,11 +93,11 @@ describe('practice session', () => {
   it('runs the warm-up: opening prompt, then feedback + next prompt (T-27)', async () => {
     const { session, socket } = await setup(utterances(['I usually get up at seven.']));
     const opening = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 0);
-    expect(opening.text).toContain("Let's warm up");
-    expect(opening.text).toContain('What time do you usually get up?');
+    expect(opening.text).toContain('Quick warm-up');
+    expect(opening.text).toContain('So, what time do you usually get up?');
 
     const second = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 2);
-    expect(second.text).toBe('Great answer! How often do you cook?');
+    expect(second.text).toBe('Better: I usually get up at seven, yeah. How often do you cook?');
     const phases = socket.messages.flatMap((m) => (m.type === 'turn_state' ? [m.phase] : []));
     expect(new Set(phases)).toEqual(new Set(['warmup']));
 
@@ -107,7 +110,9 @@ describe('practice session', () => {
       utterances(['I get up at seven.', 'I cook twice a week.', 'I like evenings.'], 150, 500),
     );
     const transition = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 4);
-    expect(transition.text).toBe('Great answer! Nice. What do you usually do in the evening?');
+    expect(transition.text).toBe(
+      'Better: I usually get up at seven, yeah. Nice. What do you usually do in the evening?',
+    );
     const free = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 6);
     expect(free.text).toBe('Nice. What do you usually do in the evening?');
     const last = socket.messages.filter((m) => m.type === 'turn_state').at(-1);

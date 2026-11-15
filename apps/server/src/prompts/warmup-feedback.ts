@@ -1,31 +1,64 @@
 import type { Level } from '@engt/shared';
+import { z } from 'zod';
+import { SPOKEN_STYLE } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const WARMUP_FEEDBACK_VERSION = 2;
+export const WARMUP_FEEDBACK_VERSION = 5;
+
+export const warmupFeedbackSchema = z.object({
+  /** True only for real grammar or word-choice errors, or clearly bookish phrasing. */
+  needsFix: z.boolean(),
+  /** The learner's sentence as a native speaker would casually say it (when needsFix). */
+  better: z.string().default(''),
+});
+export type WarmupFeedback = z.infer<typeof warmupFeedbackSchema>;
 
 export interface WarmupFeedbackInput {
   level: Level;
-  cohostStyle: string;
   grammarNames: string[];
   question: string;
   answer: string;
 }
 
-/** One-line feedback on a warm-up answer: correct, or the corrected version (T-27). */
-export const warmupFeedbackPrompt: PromptDefinition<WarmupFeedbackInput> = {
+/** Decides if a warm-up answer needs a fix and gives the natural version (T-27). */
+export const warmupFeedbackPrompt: PromptDefinition<WarmupFeedbackInput, WarmupFeedback> = {
   id: 'warmup_feedback',
   version: WARMUP_FEEDBACK_VERSION,
   tier: 'fast',
-  maxTokens: 120,
-  render: ({ level, cohostStyle, grammarNames, question, answer }) => ({
+  maxTokens: 150,
+  outputSchema: warmupFeedbackSchema,
+  render: ({ level, grammarNames, question, answer }) => ({
     system: [
-      'You give quick feedback in a spoken English warm-up drill. The learner answered a question out loud (speech-to-text, so ignore punctuation and capitalisation).',
-      `Learner level: ${level}. Focus grammar: ${grammarNames.join(', ')}. Your manner: ${cohostStyle}`,
-      'Write exactly one short line (max 20 words):',
-      '- If the answer has no grammar or word-choice errors, praise it briefly in a few words (even if it does not fully answer the question).',
-      '- Otherwise give their own sentence with only the errors fixed, starting with "Better:". Never change what they said or add new content.',
-      'Do not ask a question. Plain text only.',
+      'You check one spoken answer in an English warm-up drill. The answer comes from speech-to-text: ignore punctuation, capitalisation and filler words.',
+      `Learner level: ${level}. Focus grammar: ${grammarNames.join(', ')}.`,
+      'needsFix = true ONLY if there is a real grammar or word-choice error, or the phrasing is clearly bookish or unnatural for casual speech.',
+      'needsFix = false if a native speaker could say it like that in a casual chat, even if it is short or informal ("not really", "yeah", "gonna", "kind of" are fine). Not answering the question fully is not an error.',
+      'If needsFix, better = their own sentence the way a native speaker would casually say it. Keep their meaning and facts, change as little as possible, add nothing new. Otherwise better = "".',
+      SPOKEN_STYLE,
     ].join('\n'),
     messages: [{ role: 'user', content: `Question: ${question}\nLearner's answer: ${answer}` }],
   }),
 };
+
+const PRAISE = [
+  'Nice!',
+  'Perfect!',
+  'Love that.',
+  'Sounds great.',
+  'That sounds super natural.',
+  'Nice, totally natural.',
+];
+
+/** Turns the model's decision into the one-line feedback shown to the learner. */
+export function feedbackLine(
+  result: WarmupFeedback,
+  answer: string,
+  index: number,
+  normalize: (text: string) => string,
+): string {
+  const better = result.better.trim().replace(/^["“]|["”]$/g, '');
+  if (!result.needsFix || !better || normalize(better) === normalize(answer)) {
+    return PRAISE[index % PRAISE.length] ?? 'Nice!';
+  }
+  return `Better: ${better}`;
+}

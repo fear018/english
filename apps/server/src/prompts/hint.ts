@@ -1,8 +1,9 @@
 import type { HintLevel, Level } from '@engt/shared';
 import { z } from 'zod';
+import { styleBlock } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const HINT_VERSION = 2;
+export const HINT_VERSION = 4;
 
 export const hintOutputSchema = z.object({
   level: z.union([z.literal(1), z.literal(2), z.literal(3)]),
@@ -24,8 +25,8 @@ export interface HintInput {
 }
 
 const LEVEL_INSTRUCTIONS: Record<HintLevel, string> = {
-  1: 'Level 1: one keyword or short idea the learner could talk about, like "by bus" or "morning gym". Maximum 4 words. Not a sentence: no subject, never start with "I".',
-  2: 'Level 2: the beginning of a sentence the learner can continue, ending with "...". Maximum 8 words.',
+  1: 'Level 1: ONE short idea (1 to 3 words) the learner could talk about, like "by bus" or "morning gym". One idea only, no "or". Not a sentence: no subject, never start with "I".',
+  2: 'Level 2: the beginning of a sentence the learner can continue, ending with "...". 4 to 8 words, and it must already contain the idea (a verb or noun), not just "I usually...".',
   3: 'Level 3: one complete, natural sentence the learner could say as an answer. Maximum 20 words.',
 };
 
@@ -39,7 +40,8 @@ export const hintPrompt: PromptDefinition<HintInput, HintOutput> = {
   render: (input) => ({
     system: [
       "You help a learner who is stuck in a spoken English conversation. Give one hint for answering the partner's last message.",
-      `Learner level: ${input.learnerLevel}. Use words the learner knows.`,
+      styleBlock(input.learnerLevel),
+      'The hint should sound like something a native speaker would actually say in a casual chat, not a textbook sentence.',
       LEVEL_INSTRUCTIONS[input.level],
       input.level === 1
         ? 'The idea must help answer the last message.'

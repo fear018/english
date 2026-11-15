@@ -3,21 +3,21 @@
   "order": 1,
   "title": "My daily routine",
   "level": "B1",
-  "vlog_theme": "A typical weekday in my life, from waking up to going to bed",
+  "vlog_theme": "A day in my life: what a normal weekday looks like for me",
   "conversation_topics": [
-    "Your morning routine and how you start the day",
-    "A normal working or study day",
-    "What you usually do in the evenings",
-    "Weekend habits compared with weekdays",
-    "Healthy and unhealthy habits you have"
+    "What your mornings usually look like",
+    "Your typical workday or school day",
+    "How you chill in the evenings",
+    "Weekends vs. weekdays",
+    "Habits you're trying to build or break"
   ],
   "warmup_prompts": [
-    "What time do you usually get up on weekdays?",
-    "How often do you have breakfast at home?",
-    "How do you usually get to work or university?",
-    "What does a friend or family member of yours do every morning?",
-    "What do you never do before going to bed?",
-    "How often do you exercise, and when?"
+    "So what time do you usually get up on weekdays?",
+    "Are you a breakfast person, or do you just grab a coffee?",
+    "How do you usually get to work, or do you work from home?",
+    "What does your morning look like before you start working?",
+    "Is there anything you always do before bed?",
+    "How often do you work out?"
   ],
   "grammar_targets": [
     {
@@ -26,10 +26,10 @@
       "reference": "English Grammar in Use (Murphy), Units 2–3",
       "description": "Present Simple describes habits, routines and things that are generally true. Third person singular adds -s/-es; questions and negatives use do/does.",
       "examples": [
-        "I get up at half past six.",
+        "I usually get up around seven.",
         "My sister works from home on Fridays.",
-        "Do you cook dinner every day?",
-        "He doesn't drink coffee in the evening."
+        "Do you cook every day?",
+        "He doesn't drink coffee after lunch."
       ],
       "detection_hint": "Count a use when the learner describes a repeated action, habit or general fact with a Present Simple verb. Correct: base form for I/you/we/they, -s/-es for he/she/it, do/does + base form in questions and negatives. Mark incorrect: missing third person -s (\"she work\"), -s after does/doesn't (\"does she works\"), or Present Continuous used for a habit (\"I am getting up at seven every day\")."
     },
@@ -39,8 +39,8 @@
       "reference": "English Grammar in Use (Murphy), Unit 110",
       "description": "Always, usually, often, sometimes, rarely, hardly ever and never show how often something happens. They go before the main verb but after the verb be; sometimes and usually can also start a sentence.",
       "examples": [
-        "I usually take the bus to work.",
-        "She is always tired on Mondays.",
+        "I usually take the bus.",
+        "I'm always tired on Mondays.",
         "We hardly ever eat out during the week.",
         "Sometimes I read before bed."
       ],
@@ -51,48 +51,52 @@
     {
       "lemma": "get up",
       "pos": "phrasal_verb",
-      "example": "I get up at seven, but I don't really wake up until my second coffee."
+      "example": "I get up at seven, but I'm not really awake until my second coffee."
     },
     {
       "lemma": "commute",
       "pos": "verb",
-      "example": "I commute to the city centre by metro, it takes about forty minutes."
+      "example": "I commute by train, it's like forty minutes each way."
     },
     {
-      "lemma": "routine",
-      "pos": "noun",
-      "example": "My morning routine is pretty simple: shower, breakfast and a quick walk."
-    },
-    {
-      "lemma": "rush",
+      "lemma": "grab",
       "pos": "verb",
-      "example": "I always rush in the morning because I press snooze too many times."
+      "example": "I usually just grab a coffee on my way."
     },
     {
-      "lemma": "schedule",
-      "pos": "noun",
-      "example": "My schedule is very busy on Tuesdays and Thursdays."
-    },
-    { "lemma": "grab", "pos": "verb", "example": "I usually grab a sandwich on my way to work." },
-    {
-      "lemma": "household chores",
+      "lemma": "be running late",
       "pos": "phrase",
-      "example": "On Saturdays I do most of the household chores."
+      "example": "I'm always running late in the morning."
     },
     {
-      "lemma": "unwind",
+      "lemma": "hit snooze",
+      "pos": "phrase",
+      "example": "I hit snooze like three times every morning."
+    },
+    {
+      "lemma": "work out",
+      "pos": "phrasal_verb",
+      "example": "I try to work out three times a week."
+    },
+    {
+      "lemma": "chill",
       "pos": "verb",
-      "example": "In the evening I unwind with a series or a book."
+      "example": "In the evening I just chill and watch something."
     },
     {
-      "lemma": "on weekdays",
+      "lemma": "do the dishes",
       "pos": "phrase",
-      "example": "On weekdays I go to bed before midnight."
+      "example": "My roommate and I take turns doing the dishes."
     },
     {
       "lemma": "stay up",
       "pos": "phrasal_verb",
-      "example": "I sometimes stay up too late watching videos."
+      "example": "I stay up way too late scrolling on my phone."
+    },
+    {
+      "lemma": "routine",
+      "pos": "noun",
+      "example": "Honestly, my morning routine is pretty simple."
     }
   ]
 }

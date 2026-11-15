@@ -1,6 +1,7 @@
 import { errorResponseSchema, settingsResponseSchema } from '@engt/shared';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { App } from '../../app.js';
+import { DEFAULT_COHOST_STYLE } from '../../prompts/style.js';
 import { buildTestApp } from '../../test/app.js';
 import { useTestDb } from '../../test/db.js';
 
@@ -34,7 +35,7 @@ describe('settings API', () => {
     const body = settingsResponseSchema.parse(res.json());
     expect(body.settings).toEqual({
       level: 'B1',
-      cohostStyle: 'Friendly, curious and encouraging.',
+      cohostStyle: DEFAULT_COHOST_STYLE,
       hintSilenceMs: 3000,
       maxL3Hints: 5,
       practiceDays: [1, 2, 3, 4],

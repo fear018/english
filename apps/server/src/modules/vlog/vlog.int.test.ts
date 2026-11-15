@@ -85,7 +85,7 @@ describe('vlog prep (T-43) and outline (T-44)', () => {
     sockets.push(socket);
     socket.send({ type: 'start' });
     const first = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 0);
-    expect(first.text).toContain('collect ideas for your vlog');
+    expect(first.text).toContain('ideas for your vlog');
     const done = await socket.waitFor('ai_reply_done', (m) => m.text === PREP_DONE_MESSAGE, 8000);
     expect(done.turnIndex).toBe(10);
     await new Promise((r) => setTimeout(r, 600));

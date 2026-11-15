@@ -1,10 +1,11 @@
 import { vlogOutlineSchema, type Level, type VlogOutline } from '@engt/shared';
 import { z } from 'zod';
 import type { LlmMessage } from '../providers/llm/index.js';
+import { styleBlock } from './style.js';
 import type { PromptDefinition } from './types.js';
 
-export const VLOG_PREP_VERSION = 1;
-export const VLOG_OUTLINE_VERSION = 1;
+export const VLOG_PREP_VERSION = 2;
+export const VLOG_OUTLINE_VERSION = 2;
 export const ARC_CLASSIFY_VERSION = 1;
 
 export interface VlogPrepInput {
@@ -37,7 +38,8 @@ export const vlogPrepPrompt: PromptDefinition<VlogPrepInput> = {
         'Ask questions that collect concrete material for the vlog: real events, details, feelings. Prefer questions that invite the unit grammar: ' +
           input.grammarNames.join(', ') +
           '.',
-        'Reply with at most one very short reaction (max 8 words) and then exactly one new question. Simple words. Plain text only.',
+        'Reply with at most one very short, natural reaction (max 8 words) and then exactly one new question, asked the way a curious friend would ask. Plain text only.',
+        styleBlock(input.level),
         `Questions left after this one: ${input.questionsLeft}.`,
       ].join('\n'),
       messages,
@@ -70,7 +72,8 @@ export const vlogOutlinePrompt: PromptDefinition<VlogOutlineInput, VlogOutline> 
       '- closing: one sentence to finish (a reflection and a goodbye).',
       `Unit grammar: ${input.grammar.map((g) => `${g.name} (${g.description})`).join('; ')}.`,
       `Unit words to use where natural: ${input.vocab.join(', ')}.`,
-      "Keep the learner's own facts. Simple, natural spoken English at their level.",
+      'Keep the learner\'s own facts. Write it the way people really talk in a casual YouTube vlog ("Hey guys, so today...", "Okay, so here\'s the thing..."), not like an essay.',
+      styleBlock(input.level),
     ].join('\n'),
     messages: [
       {

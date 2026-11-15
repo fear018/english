@@ -4,7 +4,7 @@ import { unitDetailFixture } from '../modules/conversation/context.test.js';
 import { partnerReplyPrompt, turnsToMessages } from './partner-reply.js';
 import { rollingSummaryPrompt } from './rolling-summary.js';
 import { formatPromptSnapshot } from './types.js';
-import { warmupFeedbackPrompt } from './warmup-feedback.js';
+import { feedbackLine, warmupFeedbackPrompt } from './warmup-feedback.js';
 
 const context = buildConversationContext({
   unit: unitDetailFixture,
@@ -57,12 +57,36 @@ describe('warmupFeedbackPrompt', () => {
     expect(
       formatPromptSnapshot(warmupFeedbackPrompt, {
         level: 'B1',
-        cohostStyle: 'Friendly',
         grammarNames: ['Present Simple'],
         question: 'What time do you usually get up?',
         answer: 'I usually getting up at seven',
       }),
     ).toMatchSnapshot();
+  });
+});
+
+describe('feedbackLine', () => {
+  const norm = (t: string) =>
+    t
+      .toLowerCase()
+      .replace(/[^a-z ]/g, '')
+      .trim();
+  it('praises answers that need no fix, or whose fix is the same sentence', () => {
+    expect(feedbackLine({ needsFix: false, better: '' }, 'not really', 0, norm)).toBe('Nice!');
+    expect(feedbackLine({ needsFix: true, better: 'Not really.' }, 'not really', 1, norm)).toBe(
+      'Perfect!',
+    );
+  });
+
+  it('shows the natural version when there is a real fix', () => {
+    expect(
+      feedbackLine(
+        { needsFix: true, better: "I don't eat breakfast." },
+        'I am not eating breakfast',
+        0,
+        norm,
+      ),
+    ).toBe("Better: I don't eat breakfast.");
   });
 });
 

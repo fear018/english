@@ -3,21 +3,21 @@
   "order": 3,
   "title": "Work and projects",
   "level": "B1",
-  "vlog_theme": "What I do at work, what I have done this week, and what I haven't finished yet",
+  "vlog_theme": "What I've been working on this week",
   "conversation_topics": [
-    "Your job or studies and what you are responsible for",
-    "Tasks you have finished this week",
-    "A project you are working on at the moment",
-    "Things that make a working day good or bad",
-    "Skills you have learned at work"
+    "What you do for work and what a normal day looks like",
+    "Stuff you've already gotten done this week",
+    "A project you're working on right now",
+    "What makes a workday good or bad for you",
+    "Something new you've learned at work lately"
   ],
   "warmup_prompts": [
-    "What have you already done at work or in your studies this week?",
-    "Have you finished any big task recently?",
-    "Is there anything you haven't done yet that you need to do this week?",
-    "What have you just done before starting this session?",
-    "Have you ever worked on a project you really enjoyed?",
-    "How long have you worked or studied in your current place?"
+    "So what have you gotten done at work this week?",
+    "Have you finished anything big lately?",
+    "Is there anything you haven't gotten to yet this week?",
+    "What have you just been doing before this?",
+    "Have you ever worked on a project you really loved?",
+    "How long have you worked at your current job?"
   ],
   "grammar_targets": [
     {
@@ -38,48 +38,52 @@
     {
       "lemma": "deadline",
       "pos": "noun",
-      "example": "The deadline for the presentation is on Friday, so I have to hurry."
+      "example": "We have a big deadline on Friday, so it's been crazy."
     },
     {
-      "lemma": "colleague",
+      "lemma": "coworker",
       "pos": "noun",
-      "example": "One of my colleagues has just come back from holiday."
+      "example": "One of my coworkers just got back from vacation."
     },
     {
       "lemma": "be in charge of",
       "pos": "phrase",
-      "example": "I'm in charge of the new mobile app design."
+      "example": "I'm in charge of the new app design."
     },
     {
       "lemma": "deal with",
       "pos": "phrasal_verb",
-      "example": "Today I've dealt with about thirty emails."
+      "example": "I've dealt with like thirty emails today."
     },
     {
-      "lemma": "task",
-      "pos": "noun",
-      "example": "I've already finished the most boring task of the week."
+      "lemma": "get done",
+      "pos": "phrase",
+      "example": "I've already gotten so much done today."
     },
     {
       "lemma": "meeting",
       "pos": "noun",
       "example": "I've had three meetings today and I'm exhausted."
     },
-    { "lemma": "achieve", "pos": "verb", "example": "Our team has achieved a lot this month." },
     {
-      "lemma": "postpone",
-      "pos": "verb",
-      "example": "They've postponed the launch until next week."
+      "lemma": "push back",
+      "pos": "phrasal_verb",
+      "example": "They pushed the launch back to next week."
     },
     {
-      "lemma": "workload",
-      "pos": "noun",
-      "example": "My workload has been really heavy since January."
+      "lemma": "swamped",
+      "pos": "adjective",
+      "example": "I'm totally swamped this week."
     },
     {
       "lemma": "figure out",
       "pos": "phrasal_verb",
-      "example": "I still haven't figured out why the system keeps crashing."
+      "example": "I still haven't figured out why the app keeps crashing."
+    },
+    {
+      "lemma": "follow up",
+      "pos": "phrasal_verb",
+      "example": "I just followed up with the client."
     }
   ]
 }

@@ -86,7 +86,11 @@ export const settings = pgTable(
   {
     id: integer('id').primaryKey().default(1),
     level: levelEnum('level').notNull().default('B1'),
-    cohostStyle: text('cohost_style').notNull().default('Friendly, curious and encouraging.'),
+    cohostStyle: text('cohost_style')
+      .notNull()
+      .default(
+        'Warm and upbeat, like a friend from San Francisco who works in tech: curious, positive, a bit playful, talks in everyday American English.',
+      ),
     hintSilenceMs: integer('hint_silence_ms').notNull().default(3000),
     maxL3Hints: integer('max_l3_hints').notNull().default(5),
     practiceDays: integer('practice_days')
