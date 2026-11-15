@@ -1,0 +1,176 @@
+{
+  "id": "hold-the-ladder",
+  "order": 6,
+  "title": "Hold the Ladder",
+  "level": "B2",
+  "unit_id": "people-in-my-life",
+  "summary": "Maya is stuck on a work proposal when she catches Mr. Daniels on a ladder with his bad knee. While she helps him, he gives her advice that changes her whole project.",
+  "paragraphs": [
+    "On Saturday morning, Maya was already late when she walked out to her car. Then she stopped. Mr. Daniels was standing on a ladder next to his house, cleaning his gutters. His dog, Biscuit, sat at the bottom, looking worried.",
+    "\"Mr. Daniels! Get down from there!\"",
+    "\"Morning, Maya. I'm only on the third step.\"",
+    "\"You had knee surgery two months ago!\"",
+    "\"And the doctor approved it. Sort of.\" He grinned. \"Okay, he said no ladders. But I'm fine.\"",
+    "\"Well, I'm not fine. I'm really concerned.\" She grabbed the ladder with both hands. \"I'll hold this, and you're taking breaks.\"",
+    "For a while they worked together. He handed down wet leaves, and she dropped them in a bag. \"So what's wrong?\" he asked. \"You're always late, but today you look like you're about to explode.\"",
+    "\"I have a proposal due Monday. It's an app for farmers in rural Kansas, and I've got nothing. Just a giant folder of diagrams, and they're so dull I fall asleep looking at them.\"",
+    "\"Farmers, huh? I grew up on a wheat farm out there.\"",
+    "\"Wait, really?\"",
+    "\"Yep, before I spent thirty-five years teaching ninth-grade English.\" He laughed. \"Want to hear my teaching philosophy? Start with the person, not the answer. My approach was simple: if a fifteen-year-old can't get your idea in one sentence, it's not ready.\"",
+    "\"One sentence? That's ridiculous. My app has like forty features.\"",
+    "\"That's typically the problem.\" Maya laughed, but it stung, because he was probably right. \"Okay, Biscuit, here's my pitch.\" She explained the whole app to the dog. Biscuit yawned.",
+    "\"See? Even he's bored,\" said Mr. Daniels. \"You're talking about features. Talk about a farmer's day. My cousin Ray still farms outside Salina. Call him. He'll tell you what's relevant.\"",
+    "So she called Ray right there, holding the ladder with one hand. He had a thick accent and a very loud truck.",
+    "\"Honey, I'm driving all day,\" he said. \"I can't click through ten screens. Farmers rely on the weather, so I just want one button that tells me if it's gonna rain.\"",
+    "\"One button,\" Maya said. She got it in an instant. She wrote it on her hand.",
+    "That night she deleted almost everything. It was a big risk, and she felt kind of sick about it. By midnight on Sunday, she had one clean screen and one big button. She hit submit and fell asleep on the couch with her shoes on.",
+    "On Monday, her coworker Priya read it before the meeting. \"This is the best thing you've ever done,\" she said. \"What happened?\" Maya just smiled. By lunch, her boss had approved it.",
+    "On Tuesday, she brought Mr. Daniels a coffee and a card. Inside, it said, \"Rule number one: someone always holds the ladder. Thank you.\" He read it twice. \"Now that's a good sentence.\" \"One sentence,\" Maya said. \"Like you taught me.\" Biscuit barked, and Mr. Daniels put the card on his fridge."
+  ],
+  "glossary": [
+    {
+      "text": "ladder",
+      "lemma": "ladder",
+      "meaning": "a tall tool with steps for reaching high places",
+      "ru": "лестница"
+    },
+    {
+      "text": "cleaning",
+      "lemma": "clean",
+      "meaning": "removing dirt or leaves from something",
+      "ru": "чистить"
+    },
+    {
+      "text": "surgery",
+      "lemma": "surgery",
+      "meaning": "a medical operation on the body",
+      "ru": "операция"
+    },
+    {
+      "text": "approved",
+      "lemma": "approve",
+      "meaning": "said that something is okay or good enough",
+      "ru": "одобрил"
+    },
+    {
+      "text": "concerned",
+      "lemma": "concerned",
+      "meaning": "worried about something",
+      "ru": "обеспокоенный"
+    },
+    {
+      "text": "proposal",
+      "lemma": "proposal",
+      "meaning": "a written plan you give to someone to approve",
+      "ru": "предложение, проект"
+    },
+    {
+      "text": "rural",
+      "lemma": "rural",
+      "meaning": "in the countryside, not in a city",
+      "ru": "сельский"
+    },
+    {
+      "text": "giant",
+      "lemma": "giant",
+      "meaning": "very big",
+      "ru": "огромный"
+    },
+    {
+      "text": "diagrams",
+      "lemma": "diagram",
+      "meaning": "simple drawings that explain how something works",
+      "ru": "схемы"
+    },
+    {
+      "text": "dull",
+      "lemma": "dull",
+      "meaning": "boring, not interesting",
+      "ru": "скучный"
+    },
+    {
+      "text": "wheat",
+      "lemma": "wheat",
+      "meaning": "a grain plant used to make flour and bread",
+      "ru": "пшеница"
+    },
+    {
+      "text": "philosophy",
+      "lemma": "philosophy",
+      "meaning": "your main belief about how to do something",
+      "ru": "философия"
+    },
+    {
+      "text": "approach",
+      "lemma": "approach",
+      "meaning": "a way of doing or dealing with something",
+      "ru": "подход"
+    },
+    {
+      "text": "ridiculous",
+      "lemma": "ridiculous",
+      "meaning": "very silly or unreasonable",
+      "ru": "нелепый"
+    },
+    {
+      "text": "Typically",
+      "lemma": "typically",
+      "meaning": "usually, in most cases",
+      "ru": "как правило"
+    },
+    {
+      "text": "relevant",
+      "lemma": "relevant",
+      "meaning": "connected to what matters in this situation",
+      "ru": "важный, уместный"
+    },
+    {
+      "text": "accent",
+      "lemma": "accent",
+      "meaning": "a way of pronouncing words from a region",
+      "ru": "акцент"
+    },
+    {
+      "text": "click",
+      "lemma": "click",
+      "meaning": "press a button on a screen or mouse",
+      "ru": "кликать"
+    },
+    {
+      "text": "rely",
+      "lemma": "rely",
+      "meaning": "depend on someone or something",
+      "ru": "полагаться"
+    },
+    {
+      "text": "instant",
+      "lemma": "instant",
+      "meaning": "happening immediately",
+      "ru": "мгновенный"
+    },
+    {
+      "text": "risk",
+      "lemma": "risk",
+      "meaning": "something that might cause a bad result",
+      "ru": "риск"
+    },
+    {
+      "text": "submit",
+      "lemma": "submit",
+      "meaning": "send work to someone for review",
+      "ru": "отправить, сдать"
+    }
+  ],
+  "retell_points": [
+    "Maya finds Mr. Daniels on a ladder and holds it for him",
+    "She tells him about her boring proposal for farmers",
+    "He shares his teaching advice: start with the person and use one sentence",
+    "Maya calls his cousin Ray and learns farmers want one simple button",
+    "She rebuilds the app, her boss approves it, and she thanks Mr. Daniels"
+  ],
+  "questions": [
+    "Who is someone you look up to, and what have they taught you?",
+    "Have you ever made something too complicated? What did you do about it?",
+    "What would you do if an older neighbor or relative did something risky like climbing a ladder after surgery?"
+  ]
+}

@@ -121,6 +121,37 @@ const PART_TITLE: Record<string, string> = {
   discussion: 'Part 3 · Discussion',
 };
 
+/** Story retelling: which of the story's key words you used. */
+function StoryWords({ report }: { report: SessionReport }) {
+  const story = report.story;
+  if (!story) return null;
+  const used = story.words.filter((w) => w.used).length;
+  return (
+    <Card>
+      <div className="mb-3 flex items-center justify-between">
+        <h2 className="font-semibold">
+          Words from “{story.title}” you used ({used} / {story.words.length})
+        </h2>
+        <Link to={`/stories/${story.id}`} className="text-sm text-indigo-600 hover:underline">
+          Read again
+        </Link>
+      </div>
+      <div className="flex flex-wrap gap-1.5">
+        {story.words.map((w) => (
+          <span
+            key={w.lemma}
+            className={`rounded-full px-2.5 py-1 text-xs ${
+              w.used ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-500'
+            }`}
+          >
+            {w.lemma}
+          </span>
+        ))}
+      </div>
+    </Card>
+  );
+}
+
 function HintsTable({ report }: { report: SessionReport }) {
   const levels = [
     ['1', 'Idea'],
@@ -355,6 +386,7 @@ export function SessionReportPage() {
             </div>
           ) : null}
           <MetricsRow report={data} />
+          <StoryWords report={data} />
           <div className="grid grid-cols-2 gap-6">
             <HintsTable report={data} />
             <TargetsCard report={data} />

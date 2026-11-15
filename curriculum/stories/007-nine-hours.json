@@ -1,0 +1,159 @@
+{
+  "id": "nine-hours",
+  "order": 7,
+  "title": "Nine Hours",
+  "level": "B1",
+  "unit_id": "tech-daily-life",
+  "summary": "Maya finds out she spends nine hours a day on her phone, so Leo bets her ten bucks she can't go one Saturday without it. She gets lost, gets help from Mr. Daniels, and learns something about herself.",
+  "paragraphs": [
+    "On Sunday morning, Maya's phone buzzed. \"Your screen time went up 40% this week,\" it said. \"Daily average: nine hours.\" \"Nine hours?\" she said. \"That's totally wrong.\" She checked again. It wasn't wrong. She felt kind of embarrassed.",
+    "Leo was making pancakes. He looked over her shoulder. \"Whoa. That's like a full-time job.\" \"I know, I know. But my phone is essential. I use it for work stuff, maps, music, food...\" \"Sure. But my theory is you pick it up when you're bored, not when you need it.\" \"Okay, that's kind of true.\"",
+    "\"So try this. Next Saturday, your phone stays in the kitchen drawer. Silent. Unless it's an emergency.\" He flipped a pancake. \"Ten bucks says you can't do it.\" \"You're on.\"",
+    "On Saturday, Maya put her phone in the drawer and closed it. It felt weird. In the first ten minutes, she reached for her pocket nearly five times. Then she remembered she had a haircut appointment across town at eleven. Normally, her phone would remind her and show her the route. Today, she wrote the address on a sticky note. Leo was asleep after his night shift, so she left quietly. Things went wrong fast. She got on the wrong bus, and then there was a huge traffic jam. When she finally pressed the bell and got off, she had no idea where she was. She felt a little lonely, standing there with no screen to look at.",
+    "\"Maya? What are you doing way out here?\" It was Mr. Daniels. He was walking Biscuit back from the vet. \"Mr. Daniels! I'm lost. I'm trying to get to Oak Street.\" \"No phone?\" \"Long story. It's in a drawer at home.\" He laughed. \"Good for you. Okay, go straight, turn left at the red mailbox, and you'll see the old railway bridge. Oak Street is right after it.\" \"That's it?\" \"That's it. People got around forever before phones, you know.\" Biscuit barked, as if he agreed.",
+    "Maya got to the salon fifteen minutes late. \"Sorry, rough start,\" she said, but the stylist just smiled. \"No worries, I'm running behind too.\" Maya sat in front of the mirror and noticed she was smiling. When was the last time she'd looked at her own face for more than two seconds?",
+    "After the haircut, she walked through the park. It was a bright, warm afternoon. Some kids were playing soccer, and a guy was teaching his dog to catch a frisbee. Maya sat on a bench and just watched. She didn't take a single photo. She was really grateful for that quiet hour.",
+    "On Sunday morning, Leo found her in the kitchen. \"So? Did you open the drawer?\" \"Not once.\" \"Seriously? Okay, okay.\" He took out his wallet and handed her ten dollars. Then he looked at her phone. \"Zero hours yesterday. Not bad!\"",
+    "\"I know. I'm thinking of getting an app that locks my phone after two hours.\" \"So, the solution to too much phone is...another app?\" \"Hey, I have to download it first,\" she said. \"Then I'll be good.\""
+  ],
+  "glossary": [
+    {
+      "text": "totally",
+      "lemma": "totally",
+      "meaning": "completely; one hundred percent",
+      "ru": "совершенно"
+    },
+    {
+      "text": "embarrassed",
+      "lemma": "embarrassed",
+      "meaning": "feeling shy or ashamed because of something",
+      "ru": "смущённый"
+    },
+    {
+      "text": "theory",
+      "lemma": "theory",
+      "meaning": "an idea that explains why something happens",
+      "ru": "теория"
+    },
+    {
+      "text": "essential",
+      "lemma": "essential",
+      "meaning": "very important; something you must have",
+      "ru": "необходимый"
+    },
+    {
+      "text": "stuff",
+      "lemma": "stuff",
+      "meaning": "things in general (informal word)",
+      "ru": "всякое, дела"
+    },
+    {
+      "text": "Silent",
+      "lemma": "silent",
+      "meaning": "making no sound",
+      "ru": "беззвучный"
+    },
+    {
+      "text": "Unless",
+      "lemma": "unless",
+      "meaning": "if not; except if",
+      "ru": "если только не"
+    },
+    {
+      "text": "nearly",
+      "lemma": "nearly",
+      "meaning": "almost",
+      "ru": "почти"
+    },
+    {
+      "text": "appointment",
+      "lemma": "appointment",
+      "meaning": "a planned time to see someone",
+      "ru": "запись, встреча"
+    },
+    {
+      "text": "remind",
+      "lemma": "remind",
+      "meaning": "help you remember something",
+      "ru": "напоминать"
+    },
+    {
+      "text": "jam",
+      "lemma": "jam",
+      "meaning": "a lot of cars that can't move",
+      "ru": "пробка"
+    },
+    {
+      "text": "bell",
+      "lemma": "bell",
+      "meaning": "a button that makes a ringing sound",
+      "ru": "звонок"
+    },
+    {
+      "text": "lonely",
+      "lemma": "lonely",
+      "meaning": "sad because you are alone",
+      "ru": "одинокий"
+    },
+    {
+      "text": "forever",
+      "lemma": "forever",
+      "meaning": "for a very long time",
+      "ru": "целую вечность"
+    },
+    {
+      "text": "rough",
+      "lemma": "rough",
+      "meaning": "difficult; not smooth",
+      "ru": "тяжёлый, неудачный"
+    },
+    {
+      "text": "mirror",
+      "lemma": "mirror",
+      "meaning": "glass where you can see yourself",
+      "ru": "зеркало"
+    },
+    {
+      "text": "bright",
+      "lemma": "bright",
+      "meaning": "full of light; sunny",
+      "ru": "яркий, солнечный"
+    },
+    {
+      "text": "soccer",
+      "lemma": "soccer",
+      "meaning": "a team sport played with a round ball and feet",
+      "ru": "футбол"
+    },
+    {
+      "text": "grateful",
+      "lemma": "grateful",
+      "meaning": "thankful for something good",
+      "ru": "благодарный"
+    },
+    {
+      "text": "solution",
+      "lemma": "solution",
+      "meaning": "an answer to a problem",
+      "ru": "решение"
+    },
+    {
+      "text": "download",
+      "lemma": "download",
+      "meaning": "get an app or file onto your phone",
+      "ru": "скачать"
+    }
+  ],
+  "retell_points": [
+    "Maya sees her screen time is nine hours a day and feels embarrassed.",
+    "Leo bets her ten dollars she can't go one Saturday without her phone.",
+    "She takes the wrong bus and gets lost on the way to her haircut.",
+    "Mr. Daniels gives her directions without a phone.",
+    "She enjoys a quiet afternoon in the park and wins the bet."
+  ],
+  "questions": [
+    "How many hours a day do you think you use your phone? Does that number surprise you?",
+    "Have you ever gotten lost without your phone? What did you do?",
+    "What would you do if you had to spend a whole day without your phone?"
+  ]
+}

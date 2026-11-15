@@ -1,0 +1,189 @@
+{
+  "id": "cruise-night",
+  "order": 4,
+  "title": "Cruise Night",
+  "level": "B2",
+  "unit_id": "weekend-plans",
+  "summary": "Maya books a sunset cruise for Priya's birthday, but a big storm is coming. Leo saves the night with a very creative plan at home.",
+  "paragraphs": [
+    "Maya had finally planned something ahead of time. She'd booked a sunset cruise on Lake Travis for Saturday night, because it was Priya's birthday and Priya was really fond of boats. For once, Maya wasn't going to be late.",
+    "On Friday at work, Priya looked up from her phone. \"Uh, Maya? Have you seen the forecast?\"\n\"No. Why?\"\n\"Storms. All Saturday evening.\"\nMaya grabbed her phone. The app indicated a ninety percent chance of thunderstorms. \"Oh no. That's so depressing.\"",
+    "\"Maybe we should cancel,\" Priya said. \"Being on a lake in a storm is potentially dangerous.\"\n\"Okay, let me log in and check.\" Maya typed her password. Wrong. She tried again. Wrong again. \"Great. I'm locked out.\"\n\"Just reset it.\"\n\"It automatically sends the code to my old phone number!\"\nPriya laughed so hard she had to put her coffee down.",
+    "So Maya called the company. The woman on the phone was full of sympathy, but that was about it. \"If the captain cancels because of the weather, you get a full refund. But he decides at noon tomorrow. If you cancel now, you lose half.\"\n\"So waiting is kind of risky, but it's the only way to get my money back.\"\n\"Precisely.\"\n\"Okay. We'll wait.\"",
+    "On Saturday at noon, the email came in: Cruise canceled. Maya stared at her phone. \"Ugh. What a disappointment.\"\n\"It's fine,\" Priya said. \"Honestly, I'd rather stay dry.\"\nBut Maya was desperate to save the night. It was Priya's birthday, and she had nothing else planned.",
+    "Leo came out of his room with messy hair, still half asleep after a night shift. \"Why do you two look so sad?\"\nMaya told him everything. Leo listened, then held up a hand. \"Say no more. Give me a few hours. I'll fix it.\"\n\"Fix what?\"\n\"Cruise night. Right here.\"\n\"Leo, you can't just—\"\n\"I insist.\" Leo was a really talented cook, so nobody argued.",
+    "By seven, the living room looked completely different. There were candles on the coffee table, a fan blowing a fake ocean breeze, and the TV was streaming a video of waves. Sam showed up, broke as usual, wearing a captain's hat from a thrift store. \"I heard there's free food,\" he said. Then he declared himself the captain.\n\"Welcome aboard,\" Leo said. \"Tonight we're having shrimp pasta.\"",
+    "The smell of garlic and butter was so familiar and cozy. Leo had made generous portions, and Sam took a huge bite. \"This is outstanding,\" he said. Then he spilled red sauce all over his white shirt.\n\"Every ship has an accident,\" Leo said.",
+    "Around eight, thunder shook the windows. Priya kissed Leo on the cheek. \"This is better than the real cruise. It's way more enjoyable, and I'm not freezing.\"\n\"Next year we'll do the real one,\" Maya said.\n\"Or we could make this our annual tradition,\" Leo said. \"Cruise night, rain or shine.\"\nMaya laughed and set a reminder on her phone for next June. And for once, she typed her password right on the first try."
+  ],
+  "glossary": [
+    {
+      "text": "fond of",
+      "lemma": "fond",
+      "meaning": "liking something or someone a lot",
+      "ru": "любить, нравиться"
+    },
+    {
+      "text": "cruise",
+      "lemma": "cruise",
+      "meaning": "a trip on a boat for fun",
+      "ru": "круиз"
+    },
+    {
+      "text": "indicated",
+      "lemma": "indicate",
+      "meaning": "showed or suggested something",
+      "ru": "показывал, указывал"
+    },
+    {
+      "text": "depressing",
+      "lemma": "depressing",
+      "meaning": "making you feel sad",
+      "ru": "удручающий"
+    },
+    {
+      "text": "potentially",
+      "lemma": "potentially",
+      "meaning": "possibly, with a chance of becoming something",
+      "ru": "потенциально"
+    },
+    {
+      "text": "password",
+      "lemma": "password",
+      "meaning": "secret word to log in to an account",
+      "ru": "пароль"
+    },
+    {
+      "text": "automatically",
+      "lemma": "automatically",
+      "meaning": "done by itself, without you doing anything",
+      "ru": "автоматически"
+    },
+    {
+      "text": "sympathy",
+      "lemma": "sympathy",
+      "meaning": "feeling sorry for someone's problem",
+      "ru": "сочувствие"
+    },
+    {
+      "text": "risky",
+      "lemma": "risky",
+      "meaning": "with a chance of something bad happening",
+      "ru": "рискованный"
+    },
+    {
+      "text": "Precisely",
+      "lemma": "precisely",
+      "meaning": "exactly right",
+      "ru": "именно так"
+    },
+    {
+      "text": "disappointment",
+      "lemma": "disappointment",
+      "meaning": "a sad feeling when things don't go as hoped",
+      "ru": "разочарование"
+    },
+    {
+      "text": "desperate",
+      "lemma": "desperate",
+      "meaning": "wanting something very much and willing to try anything",
+      "ru": "отчаянно желающий"
+    },
+    {
+      "text": "talented",
+      "lemma": "talented",
+      "meaning": "having a natural skill at something",
+      "ru": "талантливый"
+    },
+    {
+      "text": "insist",
+      "lemma": "insist",
+      "meaning": "say strongly that something must happen",
+      "ru": "настаивать"
+    },
+    {
+      "text": "candles",
+      "lemma": "candle",
+      "meaning": "wax sticks you burn for light",
+      "ru": "свечи"
+    },
+    {
+      "text": "streaming",
+      "lemma": "stream",
+      "meaning": "playing video over the internet",
+      "ru": "транслировать"
+    },
+    {
+      "text": "declared",
+      "lemma": "declare",
+      "meaning": "said something in a serious, official way",
+      "ru": "объявил"
+    },
+    {
+      "text": "familiar",
+      "lemma": "familiar",
+      "meaning": "well known to you, easy to recognize",
+      "ru": "знакомый"
+    },
+    {
+      "text": "generous",
+      "lemma": "generous",
+      "meaning": "big, more than usual",
+      "ru": "щедрый"
+    },
+    {
+      "text": "outstanding",
+      "lemma": "outstanding",
+      "meaning": "extremely good",
+      "ru": "выдающийся, отличный"
+    },
+    {
+      "text": "spilled",
+      "lemma": "spill",
+      "meaning": "let liquid fall out by accident",
+      "ru": "пролить"
+    },
+    {
+      "text": "cheek",
+      "lemma": "cheek",
+      "meaning": "the soft side of your face",
+      "ru": "щека"
+    },
+    {
+      "text": "enjoyable",
+      "lemma": "enjoyable",
+      "meaning": "fun and pleasant",
+      "ru": "приятный"
+    },
+    {
+      "text": "freezing",
+      "lemma": "freeze",
+      "meaning": "feeling extremely cold",
+      "ru": "мёрзнуть"
+    },
+    {
+      "text": "annual",
+      "lemma": "annual",
+      "meaning": "happening once every year",
+      "ru": "ежегодный"
+    },
+    {
+      "text": "set",
+      "lemma": "set",
+      "meaning": "create a reminder or alarm on a device",
+      "ru": "поставить"
+    }
+  ],
+  "retell_points": [
+    "Maya books a sunset cruise for Priya's birthday",
+    "The forecast shows storms, and Maya gets locked out of her account",
+    "The captain cancels the cruise at noon on Saturday",
+    "Leo creates a cruise night at home with candles, food, and Sam",
+    "They decide to make it an annual tradition"
+  ],
+  "questions": [
+    "Have you ever had to change your plans because of the weather? What did you do?",
+    "What would you do if your birthday plan fell apart at the last minute?",
+    "Do you prefer big planned events or cozy nights at home with friends?"
+  ]
+}

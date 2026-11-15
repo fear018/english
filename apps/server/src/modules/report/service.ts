@@ -1,4 +1,7 @@
 import type { SessionReport } from '@engt/shared';
+import { eq } from 'drizzle-orm';
+import { stories } from '../../db/schema/index.js';
+import { containsPhrase, textSequence } from '../stories/coverage.js';
 import type { Db } from '../../db/client.js';
 import { getAnalysis } from '../analysis/service.js';
 import { listSessionHints } from '../hints/repository.js';
@@ -46,6 +49,27 @@ export async function buildSessionReport(
       total: rows.length,
     };
   });
+  let story: SessionReport['story'] = null;
+  if (session.storyId) {
+    const [row] = await db.select().from(stories).where(eq(stories.id, session.storyId));
+    if (row) {
+      const said = textSequence(
+        utterances
+          .filter((u) => u.speaker === 'user')
+          .map((u) => u.text)
+          .join(' '),
+      );
+      story = {
+        id: row.id,
+        title: row.title,
+        words: row.glossary.map((g) => ({
+          lemma: g.lemma,
+          used: containsPhrase(said, g.lemma) || containsPhrase(said, g.text),
+        })),
+      };
+    }
+  }
+
   const usedVocab = new Set(usages.filter((u) => u.targetType === 'vocab').map((u) => u.targetId));
   const vocab = (unit?.vocab ?? []).map((v) => ({
     id: v.id,
@@ -55,6 +79,7 @@ export async function buildSessionReport(
 
   return {
     session,
+    story,
     unit: {
       id: session.unitId,
       title: unit?.title ?? session.unitId,

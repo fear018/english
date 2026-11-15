@@ -9,6 +9,8 @@ import { findWordsAboveLevel, hasWordlist } from '../../wordlist/wordlist.js';
 import type { ModeController } from '../live-session.js';
 import { pickPracticeTopic } from '../create.js';
 import type { SessionRow } from '../repository.js';
+import { eq } from 'drizzle-orm';
+import { stories } from '../../../db/schema/index.js';
 import { cardForTopic } from '../../ielts/monologue.js';
 import { PracticeController } from './practice.js';
 import { VlogPrepController } from './vlog-prep.js';
@@ -33,6 +35,9 @@ export async function createModeController(
       if (!unit) throw new Error(`Unit ${session.unitId} not found`);
       const wordlist = await hasWordlist(db);
       const topic = session.topic ?? (await pickPracticeTopic(db, session.unitId));
+      const [story] = session.storyId
+        ? await db.select().from(stories).where(eq(stories.id, session.storyId))
+        : [];
       const controller = new PracticeController({
         db,
         llm,
@@ -42,7 +47,14 @@ export async function createModeController(
         unit,
         recurringErrors: await getRecurringErrors(db),
         topic,
-        card: cardForTopic(unit.cueCards, topic),
+        card: story
+          ? {
+              title: `Retell "${story.title}" in your own words.`,
+              points: story.retellPoints,
+              closing: 'and say what you think about it.',
+            }
+          : cardForTopic(unit.cueCards, topic),
+        ...(story ? { story: { title: story.title, questions: story.questions } } : {}),
         findHardWords: wordlist
           ? async (text, maxLevel) =>
               (await findWordsAboveLevel(db, text, maxLevel)).map((w) => w.word)

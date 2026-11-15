@@ -1,0 +1,199 @@
+{
+  "id": "one-cup-of-sand",
+  "order": 3,
+  "title": "One Cup of Sand",
+  "level": "B1",
+  "unit_id": "work",
+  "summary": "Maya is way behind on her recipe app, and her roommate Leo finds a very funny bug while testing it. With some help from Priya, she gets everything done on time.",
+  "paragraphs": [
+    "On Thursday morning, Maya sat at the kitchen table with her laptop and her third coffee. The recipe application she was working on was due Friday at noon, and she was way behind.",
+    "Leo came home from his night shift, still dressed in his hospital scrubs. \"You look terrible,\" he said.",
+    "\"Thanks. I need a favor. Can you test my app? You cook every day, so you're perfect.\" \"Can I eat first?\" \"It's a food app, Leo. Eat while you test it.\"",
+    "Leo sat down and yawned. Maya explained, \"You search for a recipe, the app shows the ingredient list, and then it walks you through each step. The standard method is to watch a real person use it without any help. So you can't ask me questions.\"",
+    "\"Got it. Where do I write stuff down?\" \"In my work journal.\"",
+    "Leo tapped the screen. \"Okay, black bean chili. Nice.\" Then he stopped. \"Maya, step one says, 'Fry the onions for zero minutes.'\" \"What?\"",
+    "\"And the ingredient list says one cup of sand.\" Maya put her head down on the table. \"That's placeholder text. I forgot to change it!\"",
+    "Leo laughed so hard he started coughing. \"Sorry, my throat hurts now. But honestly, that's a pretty rare bug.\"",
+    "Maya called Priya on video. \"I'm in trouble. The app is due tomorrow and it wants people to cook with sand.\"",
+    "Priya didn't even look surprised. \"Did you make a checklist for all the screens?\" \"...No.\"",
+    "\"Okay, send me the file. I'll help. Specifically, we'll check three things on every screen: text, timers, and photos. I know paper lists are old-fashioned, but they work.\"",
+    "\"I just thought I could keep it all in my head.\" \"And that's a waste of time when you end up fixing the same bug twice. Come on, you know I'll persuade you anyway. Just try it for an hour.\"",
+    "\"Fine, fine. You win.\" They worked all afternoon. Priya's strength was planning, and Maya's was design, so it went pretty well. Leo took a nap, then woke up and made the chili for real, following the app step by step. \"Hey, what if someone can't eat beans?\" he asked. \"There's no alternative here.\"",
+    "\"Good point. I'll add a swap button.\" \"I'm glad I helped with this,\" Leo said, and went back to his bowl.",
+    "On Friday morning, Maya showed the app to her boss. Everything worked. She used to think a good workday meant \"nothing breaks,\" but today she actually felt in control.",
+    "\"This is great,\" her boss said. \"Who tested it?\" \"My roommate. He found the sand bug. I want to give him credit.\"",
+    "\"Sand? Wow. We should hire him.\" \"He already has a job. He's a nurse.\"",
+    "That night, Maya made Leo a thank-you dinner. Priya came over too and held out her hand. \"My price is one bowl of chili per bug.\"",
+    "\"Deal,\" Maya said. \"And I learned something. The checklist isn't magic, but it kind of feels like it.\""
+  ],
+  "glossary": [
+    {
+      "text": "application",
+      "lemma": "application",
+      "meaning": "a program or app on a phone or computer",
+      "ru": "приложение"
+    },
+    {
+      "text": "due",
+      "lemma": "due",
+      "meaning": "expected to be finished by a certain time",
+      "ru": "к сроку"
+    },
+    {
+      "text": "dressed",
+      "lemma": "dressed",
+      "meaning": "wearing a certain kind of clothes",
+      "ru": "одетый"
+    },
+    {
+      "text": "search",
+      "lemma": "search",
+      "meaning": "look for something, for example on a phone or computer",
+      "ru": "искать"
+    },
+    {
+      "text": "ingredient",
+      "lemma": "ingredient",
+      "meaning": "one of the foods you use to make a dish",
+      "ru": "ингредиент"
+    },
+    {
+      "text": "standard",
+      "lemma": "standard",
+      "meaning": "normal and usually used",
+      "ru": "стандартный"
+    },
+    {
+      "text": "method",
+      "lemma": "method",
+      "meaning": "a way of doing something",
+      "ru": "метод"
+    },
+    {
+      "text": "journal",
+      "lemma": "journal",
+      "meaning": "a notebook where you write down your notes",
+      "ru": "дневник, блокнот"
+    },
+    {
+      "text": "bean",
+      "lemma": "bean",
+      "meaning": "a small seed we cook and eat, for example in chili",
+      "ru": "фасоль"
+    },
+    {
+      "text": "Fry",
+      "lemma": "fry",
+      "meaning": "cook food in hot oil",
+      "ru": "жарить"
+    },
+    {
+      "text": "zero",
+      "lemma": "zero",
+      "meaning": "the number 0; nothing",
+      "ru": "ноль"
+    },
+    {
+      "text": "sand",
+      "lemma": "sand",
+      "meaning": "tiny pieces of rock you find on a beach",
+      "ru": "песок"
+    },
+    {
+      "text": "throat",
+      "lemma": "throat",
+      "meaning": "the part inside your neck where food and air go",
+      "ru": "горло"
+    },
+    {
+      "text": "rare",
+      "lemma": "rare",
+      "meaning": "not common; you almost never see it",
+      "ru": "редкий"
+    },
+    {
+      "text": "Specifically",
+      "lemma": "specifically",
+      "meaning": "to be exact; in particular",
+      "ru": "а именно"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from the past; not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "waste",
+      "lemma": "waste",
+      "meaning": "use time or money in a way that gives no benefit",
+      "ru": "пустая трата"
+    },
+    {
+      "text": "persuade",
+      "lemma": "persuade",
+      "meaning": "get someone to agree by giving good reasons",
+      "ru": "убедить"
+    },
+    {
+      "text": "strength",
+      "lemma": "strength",
+      "meaning": "something a person is very good at",
+      "ru": "сильная сторона"
+    },
+    {
+      "text": "alternative",
+      "lemma": "alternative",
+      "meaning": "another choice you can use instead",
+      "ru": "альтернатива"
+    },
+    {
+      "text": "glad",
+      "lemma": "glad",
+      "meaning": "happy about something",
+      "ru": "рад"
+    },
+    {
+      "text": "control",
+      "lemma": "control",
+      "meaning": "the power to manage a situation; things are going well",
+      "ru": "контроль"
+    },
+    {
+      "text": "credit",
+      "lemma": "credit",
+      "meaning": "public thanks for something someone did",
+      "ru": "заслуга"
+    },
+    {
+      "text": "hire",
+      "lemma": "hire",
+      "meaning": "give someone a job",
+      "ru": "нанять"
+    },
+    {
+      "text": "per",
+      "lemma": "per",
+      "meaning": "for each one",
+      "ru": "за каждый"
+    },
+    {
+      "text": "magic",
+      "lemma": "magic",
+      "meaning": "a strange power that makes impossible things happen",
+      "ru": "магия"
+    }
+  ],
+  "retell_points": [
+    "Maya is behind on her recipe app and asks Leo to test it",
+    "Leo finds funny bugs: zero minutes of frying and a cup of sand",
+    "Priya helps Maya make a checklist",
+    "Leo tests the chili for real and finds one more problem",
+    "Maya's boss loves the app and Maya thanks her friends"
+  ],
+  "questions": [
+    "Have you ever found a funny mistake in an app, a menu, or a sign?",
+    "What do you do when you have a deadline and you're behind?",
+    "Do you like using checklists, or do you keep everything in your head?"
+  ]
+}

@@ -84,6 +84,14 @@ export const sessionReportSchema = z.object({
       examples: z.array(z.object({ original: z.string(), corrected: z.string() })),
     }),
   ),
+  /** Story retelling: the story's words and whether you used them. */
+  story: z
+    .object({
+      id: z.string(),
+      title: z.string(),
+      words: z.array(z.object({ lemma: z.string(), used: z.boolean() })),
+    })
+    .nullable(),
   /** Words from newVocab already added as review cards. */
   wordsInReview: z.array(z.string()),
   utterances: z.array(utteranceSchema),

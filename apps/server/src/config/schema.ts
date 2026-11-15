@@ -61,6 +61,7 @@ export const envSchema = z
     MONOLOGUE_SPEAK_SECONDS: count(120),
     MONOLOGUE_MIN_SECONDS: count(45),
     MONOLOGUE_NUDGE_MS: ms(6000),
+    STORY_PREP_SECONDS: count(30),
 
     VLOG_PAUSE_MS: ms(2500),
     VLOG_OVERLAY_MAX_WORDS: count(8),

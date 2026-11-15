@@ -51,26 +51,27 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
 
 ## Commands
 
-| Command                | What it does                                                                                  |
-| ---------------------- | --------------------------------------------------------------------------------------------- |
-| `pnpm install`         | Install all workspace dependencies                                                            |
-| `cp .env.example .env` | Create local env (repo root). Add new variables to `.env.example` when a task introduces them |
-| `docker compose up -d` | Start Postgres 16 on `127.0.0.1:5433` (named volume `engt-pgdata`)                            |
-| `pnpm dev`             | Run server (tsx watch) and web (Vite, http://localhost:5173) together                         |
-| `pnpm build`           | Build all packages                                                                            |
-| `pnpm lint`            | ESLint (flat config, type-aware)                                                              |
-| `pnpm typecheck`       | `tsc --noEmit` in every package                                                               |
-| `pnpm test`            | All Vitest projects: server, server-int (needs Docker), web, shared                           |
-| `pnpm test:unit`       | Unit tests only (no Docker)                                                                   |
-| `pnpm test:int`        | Integration tests only (`*.int.test.ts`, Postgres via Testcontainers)                         |
-| `pnpm db:generate`     | Generate a SQL migration from `apps/server/src/db/schema` (drizzle-kit)                       |
-| `pnpm db:migrate`      | Apply migrations to `DATABASE_URL`                                                            |
-| `pnpm format`          | Prettier write                                                                                |
-| `pnpm curriculum:sync` | Validate and load `curriculum/units/*.json` into the DB                                       |
-| `pnpm profiles:import` | Load CEFR vocabulary A1–C2 and the grammar profile from `data/profiles`                       |
-| `pnpm wordlist:import` | Import an optional CEFR word list CSV (`word,pos,level`)                                      |
-| `pnpm backup`          | DB dump (pg_dump in the container) + media archive into `backups/<timestamp>/`                |
-| `pnpm restore <dir>`   | Restore a backup (`--db <name>`, `--no-media`)                                                |
+| Command                 | What it does                                                                                  |
+| ----------------------- | --------------------------------------------------------------------------------------------- |
+| `pnpm install`          | Install all workspace dependencies                                                            |
+| `cp .env.example .env`  | Create local env (repo root). Add new variables to `.env.example` when a task introduces them |
+| `docker compose up -d`  | Start Postgres 16 on `127.0.0.1:5433` (named volume `engt-pgdata`)                            |
+| `pnpm dev`              | Run server (tsx watch) and web (Vite, http://localhost:5173) together                         |
+| `pnpm build`            | Build all packages                                                                            |
+| `pnpm lint`             | ESLint (flat config, type-aware)                                                              |
+| `pnpm typecheck`        | `tsc --noEmit` in every package                                                               |
+| `pnpm test`             | All Vitest projects: server, server-int (needs Docker), web, shared                           |
+| `pnpm test:unit`        | Unit tests only (no Docker)                                                                   |
+| `pnpm test:int`         | Integration tests only (`*.int.test.ts`, Postgres via Testcontainers)                         |
+| `pnpm db:generate`      | Generate a SQL migration from `apps/server/src/db/schema` (drizzle-kit)                       |
+| `pnpm db:migrate`       | Apply migrations to `DATABASE_URL`                                                            |
+| `pnpm format`           | Prettier write                                                                                |
+| `pnpm curriculum:sync`  | Validate and load `curriculum/units/*.json` into the DB                                       |
+| `pnpm profiles:import`  | Load CEFR vocabulary A1–C2 and the grammar profile from `data/profiles`                       |
+| `pnpm wordlist:import`  | Import an optional CEFR word list CSV (`word,pos,level`)                                      |
+| `pnpm stories:generate` | Generate reading stories (`--count`, `--levels`, `--reedit`), then `pnpm curriculum:sync`     |
+| `pnpm backup`           | DB dump (pg_dump in the container) + media archive into `backups/<timestamp>/`                |
+| `pnpm restore <dir>`    | Restore a backup (`--db <name>`, `--no-media`)                                                |
 
 ### Database and tests
 
@@ -156,6 +157,14 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   (fluency, lexical, grammar bands snapped to 0.5 within 3–9, no pronunciation, labelled an
   estimate); metrics store `monologueWords`, `monologueMs`, `estimatedBand`. Units without cue
   cards go from the warm-up straight to the discussion.
+- **Stories** (`modules/stories`, `curriculum/stories/*.json`, synced by `curriculum:sync`): graded
+  reading stories for Oxford 5000 coverage. `pnpm stories:generate` = writer prompt
+  (`prompts/story.ts`, candidates from `pickCandidates`: least-covered Oxford words of the story's
+  band) + editor prompt (naturalness, no "word showcase" sentences); `coverage.ts` checks which
+  words really occur. Reader: `/api/translate` (fast tier, cached in `translations`),
+  `/api/review/story-word`. Retelling = practice session with `sessions.story_id` (no warm-up,
+  card = story's retell points, `STORY_PREP_SECONDS`, discussion = story questions); excluded from
+  unit session counts.
 - **Model story** (`modules/materials`): generated on practice session creation from the session
   `topic` (a model answer to the session's cue card); the strict `modelStorySchema` is for the API, `modelStoryLlmSchema` (with preprocess)
   only for parsing model output — the response serializer cannot encode transforms.

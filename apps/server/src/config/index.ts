@@ -42,6 +42,8 @@ export interface AppConfig {
     monologueSpeakSeconds: number;
     monologueMinSeconds: number;
     monologueNudgeMs: number;
+    /** Story retelling: time to look at the main points before talking. */
+    storyPrepSeconds: number;
   };
 }
 
@@ -108,6 +110,7 @@ export function loadConfig(source: Record<string, string | undefined> = process.
       monologueSpeakSeconds: e.MONOLOGUE_SPEAK_SECONDS,
       monologueMinSeconds: e.MONOLOGUE_MIN_SECONDS,
       monologueNudgeMs: e.MONOLOGUE_NUDGE_MS,
+      storyPrepSeconds: e.STORY_PREP_SECONDS,
     },
   };
 }

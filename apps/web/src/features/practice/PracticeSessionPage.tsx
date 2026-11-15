@@ -2,6 +2,7 @@ import type { SessionPhase } from '@engt/shared';
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router';
 import { useEndSession, useModelStory, useSession } from '../../api/sessions';
+import { useStory } from '../../api/stories';
 import { useSettings } from '../../api/settings';
 import { useUnit } from '../../api/units';
 import { Button, Card, ErrorMessage, Spinner } from '../../components/ui';
@@ -44,7 +45,9 @@ export function PracticeSessionPage() {
     isActive && sessionId ? sessionId : null,
     { autoStart: false },
   );
-  const story = useModelStory(sessionId, isActive);
+  const storyId = session.data?.storyId ?? null;
+  const story = useModelStory(sessionId, isActive && !storyId);
+  const readStory = useStory(storyId);
   // Resumed sessions (already have turns) skip the model story screen.
   const [introDone, setIntroDone] = useState(false);
   const showIntro = !introDone && (session.data?.utterances.length ?? 0) === 0;
@@ -88,6 +91,26 @@ export function PracticeSessionPage() {
   if (session.data && !isActive) {
     void navigate(`/sessions/${session.data.id}`, { replace: true });
     return null;
+  }
+
+  if (showIntro && storyId) {
+    return (
+      <div className="max-w-3xl space-y-6">
+        <header>
+          <div className="text-sm text-slate-500">Story retelling</div>
+          <h1 className="text-2xl font-semibold tracking-tight">
+            {readStory.data?.title ?? session.data?.topic ?? '…'}
+          </h1>
+          <p className="mt-1 text-sm text-slate-500">
+            Tell the story in your own words for a minute or two (the main points will be on the
+            card), then we chat about it a bit. Try to use some of the new words.
+          </p>
+        </header>
+        <Button onClick={() => void startTalking()} disabled={!ready}>
+          Start
+        </Button>
+      </div>
+    );
   }
 
   if (showIntro) {
@@ -203,6 +226,19 @@ export function PracticeSessionPage() {
             />
           </>
         )}
+
+        {readStory.data ? (
+          <details className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+            <summary className="cursor-pointer text-sm font-medium text-slate-700">
+              Peek at the story
+            </summary>
+            <div className="mt-4 space-y-3 text-sm leading-7 text-slate-700">
+              {readStory.data.paragraphs.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+            </div>
+          </details>
+        ) : null}
 
         {story.data?.story ? (
           <details className="rounded-xl border border-slate-200 bg-white px-4 py-3">

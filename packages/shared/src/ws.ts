@@ -229,6 +229,8 @@ export const sessionSchema = z.object({
   l3ManualOnly: z.boolean(),
   /** Practice: the session's Part 2 cue card title. */
   topic: z.string().nullable(),
+  /** Story retelling sessions: the story. */
+  storyId: z.string().nullable(),
 });
 export type Session = z.infer<typeof sessionSchema>;
 

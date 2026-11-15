@@ -18,6 +18,7 @@ export function toSession(row: SessionRow): Session {
     effectiveMaxL3: row.effectiveMaxL3,
     l3ManualOnly: row.l3ManualOnly,
     topic: row.topic,
+    storyId: row.storyId,
   };
 }
 
@@ -42,6 +43,7 @@ export async function createSession(
     effectiveMaxL3?: number;
     l3ManualOnly?: boolean;
     topic?: string;
+    storyId?: string;
   },
 ): Promise<SessionRow> {
   const [row] = await db
@@ -53,6 +55,7 @@ export async function createSession(
       effectiveMaxL3: values.effectiveMaxL3 ?? null,
       l3ManualOnly: values.l3ManualOnly ?? false,
       topic: values.topic ?? null,
+      storyId: values.storyId ?? null,
     })
     .returning();
   if (!row) throw new Error('Session insert returned no row');

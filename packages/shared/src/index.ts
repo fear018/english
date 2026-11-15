@@ -10,3 +10,4 @@ export * from './vlog.js';
 export * from './progress.js';
 export * from './knowledge.js';
 export * from './model-story.js';
+export * from './stories.js';

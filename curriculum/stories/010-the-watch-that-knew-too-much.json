@@ -1,0 +1,147 @@
+{
+  "id": "the-watch-that-knew-too-much",
+  "order": 10,
+  "title": "The Watch That Knew Too Much",
+  "level": "B2",
+  "unit_id": "health-and-habits",
+  "summary": "Maya buys a fancy fitness watch that keeps telling her she's stressed. Then her neighbor Mr. Daniels shows her a much simpler way to build a healthy habit.",
+  "paragraphs": [
+    "Last month, Maya made a purchase she couldn't really afford: a fitness watch. She bought it purely because it looked cool. It came from overseas, so the delivery got delayed twice, and she was pretty annoyed by the time it finally showed up. \"It tracks my sleep, my steps, and my stress,\" she told Leo. \"It's gonna change my life.\"",
+    "Leo was chopping vegetables before his night shift. \"Nice. Does the logo have to be that big?\" \"It's called style, Leo.\" \"If you say so.\"",
+    "The first week was kind of humorous. The watch buzzed all day. \"Your stress level is high! Take a deep breath, Maya.\" \"I wasn't stressed until you said that!\" she told her wrist. But by Friday, it wasn't funny anymore. She checked her sleep score every morning, and it was always low. Then she started checking it at 2 a.m., which kept her awake. Her stress was largely coming from the watch itself.",
+    "\"Honestly, I'm more tired than before,\" she told Leo. \"I'm doing everything right, and I'm totally confused.\" Leo put down his knife. \"Are you sure? You were on your phone until one last night.\" \"Okay, that's fair.\" \"Look, I see tired people in the ER all the time. The experienced nurses all say the same thing: sleep is simple, but nobody wants to hear it. And more data doesn't necessarily mean better sleep. That watch is kind of unnecessary.\"",
+    "On Saturday, she ran into Mr. Daniels and Biscuit outside. He's seventy, a retired teacher, and he looks great. He glanced at her wrist. \"Fancy watch. What does it do?\" \"It tells me I'm stressed.\" He laughed. \"I can do that for free. I taught high school for thirty years.\" \"So how do you stay in shape?\" \"I walk thirty minutes every morning, rain or shine. I rarely skip it. It's plain and boring, but it works.\" \"No app?\" \"Biscuit's my app. If I'm late, he sits by the door and stares at me.\"",
+    "\"Can I come with you?\" Maya asked. \"Seven a.m. Wear shoes suitable for walking, not those cute white ones. And don't try to impress me with speed.\" \"Got it.\"",
+    "She was only five minutes late the first day, which was a record. The hardest part was getting out of bed, and for a few days her legs hurt. Biscuit stopped every ten feet to sniff a mailbox and watched her closely, like he was checking her pace. Mr. Daniels occasionally told stories about his worst students, and Maya laughed so hard she forgot she was exercising.",
+    "After two weeks, she was sleeping better, and nobody had to tell her. One morning, Leo got home and found her making tea. \"So, what does the watch say?\" \"I turned off the stress alerts. I finally figured out that a habit you can keep up beats a fancy gadget. Being consistent matters more than the data.\" \"Wow. That's almost wise.\" \"Don't push it.\"",
+    "Her wrist buzzed. \"Great job! 8,000 steps!\" \"See?\" Leo said. \"Now it's being nice.\" \"Yeah,\" Maya said, smiling. \"Now we're friends.\""
+  ],
+  "glossary": [
+    {
+      "text": "purchase",
+      "lemma": "purchase",
+      "meaning": "something you buy",
+      "ru": "покупка"
+    },
+    {
+      "text": "purely",
+      "lemma": "purely",
+      "meaning": "only, for one reason and nothing else",
+      "ru": "исключительно"
+    },
+    {
+      "text": "overseas",
+      "lemma": "overseas",
+      "meaning": "in or from another country across the ocean",
+      "ru": "из-за границы"
+    },
+    {
+      "text": "delayed",
+      "lemma": "delay",
+      "meaning": "made something happen later than planned",
+      "ru": "задержанный"
+    },
+    {
+      "text": "chopping",
+      "lemma": "chop",
+      "meaning": "cutting food into small pieces with a knife",
+      "ru": "нарезать"
+    },
+    {
+      "text": "logo",
+      "lemma": "logo",
+      "meaning": "a brand's symbol or name design",
+      "ru": "логотип"
+    },
+    {
+      "text": "humorous",
+      "lemma": "humorous",
+      "meaning": "funny",
+      "ru": "смешной"
+    },
+    {
+      "text": "largely",
+      "lemma": "largely",
+      "meaning": "mostly, for the most part",
+      "ru": "в основном"
+    },
+    {
+      "text": "confused",
+      "lemma": "confusion",
+      "meaning": "not understanding what is going on",
+      "ru": "озадаченный"
+    },
+    {
+      "text": "Experienced",
+      "lemma": "experienced",
+      "meaning": "having a lot of skill from doing something for years",
+      "ru": "опытный"
+    },
+    {
+      "text": "necessarily",
+      "lemma": "necessarily",
+      "meaning": "always or for sure (used in negative sentences)",
+      "ru": "обязательно"
+    },
+    {
+      "text": "unnecessary",
+      "lemma": "unnecessary",
+      "meaning": "not needed",
+      "ru": "ненужный"
+    },
+    {
+      "text": "rarely",
+      "lemma": "rarely",
+      "meaning": "almost never",
+      "ru": "редко"
+    },
+    {
+      "text": "plain",
+      "lemma": "plain",
+      "meaning": "simple, with nothing special or fancy",
+      "ru": "простой"
+    },
+    {
+      "text": "suitable",
+      "lemma": "suitable",
+      "meaning": "right or good for a certain purpose",
+      "ru": "подходящий"
+    },
+    {
+      "text": "impress",
+      "lemma": "impress",
+      "meaning": "make someone admire you",
+      "ru": "впечатлить"
+    },
+    {
+      "text": "closely",
+      "lemma": "closely",
+      "meaning": "with careful attention",
+      "ru": "внимательно"
+    },
+    {
+      "text": "occasionally",
+      "lemma": "occasionally",
+      "meaning": "sometimes, but not often",
+      "ru": "время от времени"
+    },
+    {
+      "text": "consistent",
+      "lemma": "consistent",
+      "meaning": "doing something the same way regularly",
+      "ru": "постоянный"
+    }
+  ],
+  "retell_points": [
+    "Maya buys an expensive fitness watch from overseas",
+    "The watch keeps telling her she's stressed, and she sleeps worse",
+    "Mr. Daniels explains his simple habit of walking every morning",
+    "Maya starts walking with him and Biscuit and sleeps better",
+    "She turns off the stress alerts and keeps the habit"
+  ],
+  "questions": [
+    "Have you ever bought something to help you build a habit? Did it work?",
+    "What simple habit helps you stay active or relax?",
+    "What would you do if a gadget kept telling you that you were stressed?"
+  ]
+}

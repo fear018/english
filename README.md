@@ -76,6 +76,12 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
   discussion and useful chunks. When you make a mistake you see the corrected and a more natural version and
   **say it again out loud** (Settings → Corrections: fix and repeat / show only / off). Under each
   question a **word bank** offers chunks you can use; a meter shows your words per answer.
+- **Stories** — short everyday stories (A2–C1, same casual American English) built to cover the
+  Oxford 5000 words, each word in about three stories. Tap a word, or select a phrase, to see its
+  translation in this sentence without leaving the page, and add it to review. Then **retell it**
+  out loud (a card with the main points, 30 seconds to look, then a short chat about it). The
+  report shows which of the story's key words you used. Retellings don't count toward unit
+  completion.
 - **Report** — an IELTS-style **speaking estimate** (fluency & coherence, vocabulary, grammar;
   bands 3–9, from the transcript, no pronunciation, not an official score) with tips, the Part 2
   talk length, speaking time, words per minute, errors per 100 words, hints, corrections,
@@ -99,18 +105,19 @@ used at least once, and you did 3 practice sessions. The next unit then unlocks.
 
 ## Commands
 
-| Command                                      | What it does                                                            |
-| -------------------------------------------- | ----------------------------------------------------------------------- |
-| `pnpm dev`                                   | Server (tsx watch) and web (Vite) together                              |
-| `pnpm build`                                 | Build all packages                                                      |
-| `pnpm lint` / `pnpm typecheck` / `pnpm test` | Checks (tests need Docker for the integration part)                     |
-| `pnpm test:unit`                             | Unit tests only, no Docker                                              |
-| `pnpm db:migrate`                            | Apply database migrations                                               |
-| `pnpm db:generate`                           | Create a migration after changing `apps/server/src/db/schema`           |
-| `pnpm curriculum:sync`                       | Validate `curriculum/units/*.json` and load them into the database      |
-| `pnpm wordlist:import <file.csv>`            | Optional CEFR word list (`word,pos,level`) for vocabulary level control |
-| `pnpm backup`                                | Database dump + media archive into `backups/<timestamp>/`               |
-| `pnpm restore <folder>`                      | Restore a backup (see below)                                            |
+| Command                                      | What it does                                                                                                |
+| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`                                   | Server (tsx watch) and web (Vite) together                                                                  |
+| `pnpm build`                                 | Build all packages                                                                                          |
+| `pnpm lint` / `pnpm typecheck` / `pnpm test` | Checks (tests need Docker for the integration part)                                                         |
+| `pnpm test:unit`                             | Unit tests only, no Docker                                                                                  |
+| `pnpm db:migrate`                            | Apply database migrations                                                                                   |
+| `pnpm db:generate`                           | Create a migration after changing `apps/server/src/db/schema`                                               |
+| `pnpm curriculum:sync`                       | Validate `curriculum/units/*.json` and load them into the database                                          |
+| `pnpm wordlist:import <file.csv>`            | Optional CEFR word list (`word,pos,level`) for vocabulary level control                                     |
+| `pnpm stories:generate -- --count 10`        | Write new reading stories (writer + editor pass), then `pnpm curriculum:sync`; `--levels B1,B2`, `--reedit` |
+| `pnpm backup`                                | Database dump + media archive into `backups/<timestamp>/`                                                   |
+| `pnpm restore <folder>`                      | Restore a backup (see below)                                                                                |
 
 ## Curriculum
 
@@ -121,7 +128,7 @@ removed targets are soft-deleted so your history stays valid.
 
 ## CEFR word lists
 
-`pnpm profiles:import` loads ~9,800 words with levels A1–C2 (CEFR-J and Octanove lists). You can
+`pnpm profiles:import` loads ~10,400 words with levels A1–C2 (Oxford 5000 levels first, then the CEFR-J and Octanove lists). You can
 add or override words with your own CSV. With a word list loaded, partner replies with words more than one level above yours are
 regenerated with simpler words:
 

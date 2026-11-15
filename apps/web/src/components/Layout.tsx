@@ -4,6 +4,7 @@ import { useHealth } from '../api/health';
 const NAV_ITEMS = [
   { to: '/', label: 'Today', end: true },
   { to: '/practice', label: 'Practice', end: false },
+  { to: '/stories', label: 'Stories', end: false },
   { to: '/vlog', label: 'Vlog', end: false },
   { to: '/review', label: 'Review', end: false },
   { to: '/progress', label: 'Progress', end: false },

@@ -1,0 +1,189 @@
+{
+  "id": "rocky-the-armadillo",
+  "order": 9,
+  "title": "Rocky the Armadillo",
+  "level": "B1",
+  "unit_id": "work-study-goals",
+  "summary": "Sam is broke and can't afford his textbooks, so he takes a weekend job as a baseball team's mascot. He's scared at first, but he ends up being a hit.",
+  "paragraphs": [
+    "Sam called Maya on a Sunday night. \"Okay, don't hang up,\" he said. \"I need money for my textbooks.\"\n\"Sam. Again?\"\n\"I know, I know. I have eleven dollars in my account, and the books cost two hundred. I just can't afford them.\"",
+    "Maya sighed. She loved her brother, but she was tired of being his bank. \"Have you looked for a job?\"\n\"Yeah, but everybody wants me to work nights, and I hardly ever wake up before ten.\" He paused. \"There's one thing, though. The baseball team needs someone to wear the mascot costume. Weekends only.\"\n\"No way. The giant armadillo?\"\n\"Yeah. Is that a terrible idea?\"",
+    "\"Honestly, I think it's a great opportunity,\" Maya said. \"Whether you love it or hate it, it's money. And you'd get paid to goof around.\"\n\"I'm kind of scared, though. The stadium holds like ten thousand people.\"\n\"Nobody sees your face. Be brave. I'll come to the first game and support you.\"",
+    "Leo was cooking dinner when Maya told him. He's an ER nurse, so he had advice right away. \"Those costumes get super hot,\" he said. \"Drink water whenever you can. Mainly, just don't pass out in front of ten thousand people.\"",
+    "On Saturday, Sam got to the stadium two hours early. His boss, Dana, gave him the costume: a big furry head, a pair of giant gloves, and a red baseball cap. It was way too big. Sam had only ever worn a costume on Halloween.\n\"You'll grow into it,\" Dana joked. \"Just put in a lot of effort. Kids love big moves.\"",
+    "The stadium was really crowded. Maya and Leo found their seats. Leo was still in his scrubs and holding a huge coffee. Then Rocky ran out, waved at everybody, and hugged the statue of an old champion by the first-base line.\n\"Why is he hugging a statue?\" Leo asked.\n\"He can't see anything in that head,\" Maya said, laughing. \"He's totally confused.\" It was a pretty funny sight.",
+    "A few minutes later, Rocky noticed a little boy crying. The kid was upset because he'd dropped his ice cream. Rocky sat down next to him and pretended to cry too, with huge fake sobs. The boy stared, and then he started laughing. Rocky gave him a giant high five with his glove. A crowd gathered, and an older lady took a video. Eventually, the whole section was cheering.",
+    "After the game, Dana found Sam. \"That was the best thing I've seen all season,\" she said. \"Can you work every home game?\"\n\"Most of them are on weekends, right? Then my schedule works.\"",
+    "Two weeks later, Sam texted Maya a photo of a receipt. \"Textbooks. Paid for with my own money.\" Then another text came in: \"Also, here's forty dollars. Rocky pays his debts.\""
+  ],
+  "glossary": [
+    {
+      "text": "account",
+      "lemma": "account",
+      "meaning": "a bank account, where your money is kept",
+      "ru": "счёт"
+    },
+    {
+      "text": "afford",
+      "lemma": "afford",
+      "meaning": "have enough money to buy something",
+      "ru": "позволить себе"
+    },
+    {
+      "text": "hardly ever",
+      "lemma": "hardly",
+      "meaning": "almost never",
+      "ru": "почти никогда"
+    },
+    {
+      "text": "costume",
+      "lemma": "costume",
+      "meaning": "special clothes you wear to look like someone or something else",
+      "ru": "костюм"
+    },
+    {
+      "text": "opportunity",
+      "lemma": "opportunity",
+      "meaning": "a good chance to do something",
+      "ru": "возможность"
+    },
+    {
+      "text": "Whether",
+      "lemma": "whether",
+      "meaning": "used to talk about two choices or possibilities",
+      "ru": "независимо от того, ..."
+    },
+    {
+      "text": "scared",
+      "lemma": "scared",
+      "meaning": "afraid or nervous",
+      "ru": "напуганный"
+    },
+    {
+      "text": "stadium",
+      "lemma": "stadium",
+      "meaning": "a big place where people watch sports",
+      "ru": "стадион"
+    },
+    {
+      "text": "brave",
+      "lemma": "brave",
+      "meaning": "ready to do something even when you feel afraid",
+      "ru": "смелый"
+    },
+    {
+      "text": "support",
+      "lemma": "support",
+      "meaning": "help and encourage someone",
+      "ru": "поддержать"
+    },
+    {
+      "text": "whenever",
+      "lemma": "whenever",
+      "meaning": "every time that; at any time when",
+      "ru": "всякий раз, когда"
+    },
+    {
+      "text": "Mainly",
+      "lemma": "mainly",
+      "meaning": "most importantly; for the most part",
+      "ru": "главное"
+    },
+    {
+      "text": "gloves",
+      "lemma": "glove",
+      "meaning": "something you wear on your hands",
+      "ru": "перчатки"
+    },
+    {
+      "text": "cap",
+      "lemma": "cap",
+      "meaning": "a soft hat with a flat front part",
+      "ru": "кепка"
+    },
+    {
+      "text": "effort",
+      "lemma": "effort",
+      "meaning": "hard work and energy you put into something",
+      "ru": "усилия"
+    },
+    {
+      "text": "crowded",
+      "lemma": "crowded",
+      "meaning": "full of people",
+      "ru": "многолюдный"
+    },
+    {
+      "text": "statue",
+      "lemma": "statue",
+      "meaning": "a figure of a person made of stone or metal",
+      "ru": "статуя"
+    },
+    {
+      "text": "champion",
+      "lemma": "champion",
+      "meaning": "a person who wins a big competition",
+      "ru": "чемпион"
+    },
+    {
+      "text": "confused",
+      "lemma": "confuse",
+      "meaning": "not understanding what is going on",
+      "ru": "растерянный"
+    },
+    {
+      "text": "sight",
+      "lemma": "sight",
+      "meaning": "something you see",
+      "ru": "зрелище"
+    },
+    {
+      "text": "upset",
+      "lemma": "upset",
+      "meaning": "sad or unhappy about something",
+      "ru": "расстроенный"
+    },
+    {
+      "text": "gathered",
+      "lemma": "gather",
+      "meaning": "came together in one place",
+      "ru": "собралась"
+    },
+    {
+      "text": "lady",
+      "lemma": "lady",
+      "meaning": "a woman, often an older one",
+      "ru": "женщина, дама"
+    },
+    {
+      "text": "Eventually",
+      "lemma": "eventually",
+      "meaning": "after some time; in the end",
+      "ru": "в конце концов"
+    },
+    {
+      "text": "schedule",
+      "lemma": "schedule",
+      "meaning": "a plan of when things happen",
+      "ru": "расписание"
+    },
+    {
+      "text": "receipt",
+      "lemma": "receipt",
+      "meaning": "a paper that shows you paid for something",
+      "ru": "чек"
+    }
+  ],
+  "retell_points": [
+    "Sam can't afford his textbooks and asks Maya for money",
+    "He takes a weekend job as the baseball team's armadillo mascot",
+    "Leo and Maya give advice and come to the first game",
+    "Rocky hugs a statue by mistake, then cheers up a crying boy",
+    "Dana offers Sam every home game, and he pays for his books and pays Maya back"
+  ],
+  "questions": [
+    "Have you ever done a job that felt silly or scary at first? What happened?",
+    "What would you do if you needed money fast, but you didn't like the job?",
+    "Do you ask your family or friends for help when you're stuck? Why or why not?"
+  ]
+}

@@ -46,7 +46,12 @@ export async function pickPracticeTopic(db: Db, unitId: string): Promise<string>
     .select({ n: sql<number>`count(*)::int` })
     .from(sessions)
     .where(
-      and(eq(sessions.unitId, unitId), eq(sessions.mode, 'practice'), eq(sessions.status, 'ended')),
+      and(
+        eq(sessions.unitId, unitId),
+        eq(sessions.mode, 'practice'),
+        eq(sessions.status, 'ended'),
+        isNull(sessions.storyId),
+      ),
     );
   return topics[(row?.n ?? 0) % Math.max(1, topics.length)] ?? 'everyday life';
 }
@@ -56,8 +61,14 @@ export async function createSessionForUnit(
   db: Db,
   config: AppConfig,
   body: CreateSessionBody,
-  /** Practice topic chosen by the caller (random card mode); otherwise the next card in rotation. */
-  topic?: string,
+  options: {
+    /** Practice topic chosen by the caller (random card, story); else the next card in rotation. */
+    topic?: string;
+    /** Story retelling session. */
+    storyId?: string;
+    /** Stories can be retold whatever the unit status. */
+    allowLocked?: boolean;
+  } = {},
 ): Promise<SessionRow> {
   const [unit] = await db
     .select({ id: units.id, deletedAt: units.deletedAt, status: unitProgress.status })
@@ -66,7 +77,7 @@ export async function createSessionForUnit(
     .where(eq(units.id, body.unitId));
   if (!unit || unit.deletedAt) throw AppError.notFound(`Unit ${body.unitId} not found`);
   // R-31: practice and vlog are available from the start of a unit (active) and after completion.
-  if (unit.status !== 'active' && unit.status !== 'completed') {
+  if (!options.allowLocked && unit.status !== 'active' && unit.status !== 'completed') {
     throw AppError.badRequest('This unit is locked. Complete the previous unit first.');
   }
 
@@ -103,8 +114,9 @@ export async function createSessionForUnit(
     effectiveMaxL3: fading.effectiveMaxL3,
     l3ManualOnly: fading.l3ManualOnly,
     ...(body.mode === 'practice'
-      ? { topic: topic ?? (await pickPracticeTopic(db, body.unitId)) }
+      ? { topic: options.topic ?? (await pickPracticeTopic(db, body.unitId)) }
       : {}),
+    ...(options.storyId ? { storyId: options.storyId } : {}),
   });
 }
 
@@ -139,5 +151,10 @@ export async function createRandomCardSession(
     random,
   );
   if (!card) throw AppError.badRequest('No cue cards are available yet. Sync the curriculum.');
-  return createSessionForUnit(db, config, { mode: 'practice', unitId: card.unitId }, card.title);
+  return createSessionForUnit(
+    db,
+    config,
+    { mode: 'practice', unitId: card.unitId },
+    { topic: card.title },
+  );
 }

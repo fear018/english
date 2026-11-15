@@ -5,6 +5,8 @@ import { PracticePage } from './features/practice/PracticePage';
 import { PracticeSessionPage } from './features/practice/PracticeSessionPage';
 import { SessionReportPage } from './features/report/SessionReportPage';
 import { ReviewPage } from './features/review/ReviewPage';
+import { StoriesPage } from './features/stories/StoriesPage';
+import { StoryReaderPage } from './features/stories/StoryReaderPage';
 import { SettingsPage } from './features/settings/SettingsPage';
 import { VlogDetailPage } from './features/vlog/VlogDetailPage';
 import { VlogOutlinePage } from './features/vlog/VlogOutlinePage';
@@ -23,6 +25,8 @@ export const router = createBrowserRouter([
       { index: true, element: <TodayPage /> },
       { path: 'practice', element: <PracticePage /> },
       { path: 'practice/:sessionId', element: <PracticeSessionPage /> },
+      { path: 'stories', element: <StoriesPage /> },
+      { path: 'stories/:storyId', element: <StoryReaderPage /> },
       { path: 'sessions/:sessionId', element: <SessionReportPage /> },
       { path: 'vlog', element: <VlogPage /> },
       { path: 'vlog/prep/:sessionId', element: <VlogPrepPage /> },

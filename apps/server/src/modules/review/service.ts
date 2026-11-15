@@ -29,7 +29,12 @@ export function toReviewItem(row: ReviewItemRow): ReviewItem {
 
 async function insertCards(
   db: Db,
-  cards: { type: 'word' | 'correction'; front: string; back: string; sourceSessionId: string }[],
+  cards: {
+    type: 'word' | 'correction';
+    front: string;
+    back: string;
+    sourceSessionId: string | null;
+  }[],
 ): Promise<{ added: number; skipped: number }> {
   if (cards.length === 0) return { added: 0, skipped: 0 };
   const values = cards.map((c) => ({ ...c, dedupeKey: dedupeKey(c.front) }));
@@ -80,6 +85,21 @@ export async function addWordCards(
       sourceSessionId: sessionId,
     })),
   );
+}
+
+/** A word tapped in a story reader becomes a word card (no duplicates). */
+export async function addStoryWordCard(
+  db: Db,
+  word: { lemma: string; meaning: string; ru: string; example: string },
+): Promise<{ added: number; skipped: number }> {
+  return insertCards(db, [
+    {
+      type: 'word',
+      front: word.lemma,
+      back: `${word.meaning} (${word.ru})\nExample: ${word.example}`,
+      sourceSessionId: null,
+    },
+  ]);
 }
 
 export async function listDue(db: Db, now: Date, limit = 50): Promise<ReviewItemRow[]> {

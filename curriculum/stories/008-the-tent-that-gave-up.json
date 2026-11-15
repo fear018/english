@@ -1,0 +1,194 @@
+{
+  "id": "the-tent-that-gave-up",
+  "order": 8,
+  "title": "The Tent That Gave Up",
+  "level": "B2",
+  "unit_id": "travel-and-trips",
+  "summary": "Maya and Priya go camping at Big Bend, but Maya brings a borrowed tent with no poles. Priya's checklist can't fix this, but some teamwork and a sky full of stars can.",
+  "paragraphs": [
+    "Maya and Priya had been planning a weekend at Big Bend National Park for a month. The aim was simple: relax, hike, and look at the stars. Priya made a checklist, of course. Maya showed up forty minutes late with a coffee in each hand. \"You're literally forty minutes late,\" Priya said. \"I know, I'm a fool. But look, I brought you a coffee!\" \"Okay, that helps. Let's go.\"",
+    "Five hours into the drive, the navigation app lost its signal. Near the border, they took a so-called shortcut that turned into a dirt road. The dark, empty road kind of terrified Maya. Priya calmly pulled a paper map out of her bag. \"You brought a paper map?\" \"Always. It's a crucial part of my system.\" \"I appreciate you so much right now.\"",
+    "They got to the campsite after dark, with only limited light from Priya's headlamp. Maya dragged out the tent she'd borrowed from her brother Sam and dumped everything on the ground. Fabric, stakes, a rainfly. No poles. \"Maya. Where are the poles?\" \"They should be in there! Sam said it was a complete tent.\" \"Call him.\" \"There's no signal. Zero bars.\" Priya took a deep breath. \"I have a hypothesis. Sam took them out.\" \"Please don't make this a whole thing.\"",
+    "Then Priya looked at her two matching trekking poles. \"Okay. Give me the rope.\" She tied the knots efficiently, and twenty minutes later one corner hung from a tree while the poles held up the middle. It wasn't pretty, but it was solid enough. It leaned to the left like a sad sculpture. \"It looks like modern art,\" Maya said. \"It looks like a tent that gave up.\"",
+    "Right on cue, a charming older couple from the next site walked over with a flashlight. \"Rough night?\" the man asked. \"You could say that,\" Priya said. \"We've seen worse,\" his wife said. \"Ours fell down in a storm about a decade ago. We slept in the car.\" They gave them a roll of duct tape, and Maya and Priya used it to attach the rope to the poles.",
+    "Afterwards, Maya and Priya lay on their sleeping bags under the saggy tent. The wind blew freely through the open side. \"It's essentially a blanket now,\" Maya said. Then she looked up. The sky was stunning, with more stars than she'd ever seen. \"Okay, this is worth it,\" she whispered. \"Don't push it,\" Priya said, but she was smiling.",
+    "In the morning, they drove to the visitor center and finally got a signal. Maya called Sam on speaker. \"Hey, did you take the poles out of the tent?\" \"Hmm. I don't recall... oh wait. Yeah. I used them to hold up a banner at a party. I totally forgot!\" \"Sam!\" \"I'm sorry! I'll pay you back in pizza.\" \"Pizza doesn't fix a tent,\" Maya said. \"But okay.\"",
+    "Priya wrote TENT POLES at the top of her checklist, in big letters. \"Priority number one,\" she said. \"And let's never talk about the pole incident again.\" \"Deal. And next time, I'll be on time.\" \"No, you won't.\" \"Yeah, you're right.\""
+  ],
+  "glossary": [
+    {
+      "text": "aim",
+      "lemma": "aim",
+      "meaning": "the goal or purpose of something",
+      "ru": "цель"
+    },
+    {
+      "text": "literally",
+      "lemma": "literally",
+      "meaning": "exactly, in a real way (used to stress a point)",
+      "ru": "буквально"
+    },
+    {
+      "text": "fool",
+      "lemma": "fool",
+      "meaning": "a person who did something silly",
+      "ru": "дурак"
+    },
+    {
+      "text": "navigation",
+      "lemma": "navigation",
+      "meaning": "using a map or app to find the way",
+      "ru": "навигация"
+    },
+    {
+      "text": "border",
+      "lemma": "border",
+      "meaning": "the line between two countries",
+      "ru": "граница"
+    },
+    {
+      "text": "so-called",
+      "lemma": "so-called",
+      "meaning": "called that, but maybe not really true",
+      "ru": "так называемый"
+    },
+    {
+      "text": "terrified",
+      "lemma": "terrify",
+      "meaning": "made someone feel very scared",
+      "ru": "пугать"
+    },
+    {
+      "text": "crucial",
+      "lemma": "crucial",
+      "meaning": "extremely important",
+      "ru": "крайне важный"
+    },
+    {
+      "text": "appreciate",
+      "lemma": "appreciate",
+      "meaning": "feel thankful for someone or something",
+      "ru": "ценить"
+    },
+    {
+      "text": "limited",
+      "lemma": "limited",
+      "meaning": "small in amount, not much",
+      "ru": "ограниченный"
+    },
+    {
+      "text": "tent",
+      "lemma": "tent",
+      "meaning": "a portable shelter you sleep in outdoors",
+      "ru": "палатка"
+    },
+    {
+      "text": "hypothesis",
+      "lemma": "hypothesis",
+      "meaning": "a guess about what happened",
+      "ru": "гипотеза"
+    },
+    {
+      "text": "matching",
+      "lemma": "matching",
+      "meaning": "the same as another one",
+      "ru": "одинаковый"
+    },
+    {
+      "text": "efficiently",
+      "lemma": "efficiently",
+      "meaning": "quickly and without wasting effort",
+      "ru": "эффективно"
+    },
+    {
+      "text": "solid",
+      "lemma": "solid",
+      "meaning": "strong and stable",
+      "ru": "прочный"
+    },
+    {
+      "text": "sculpture",
+      "lemma": "sculpture",
+      "meaning": "a piece of art made in 3D",
+      "ru": "скульптура"
+    },
+    {
+      "text": "cue",
+      "lemma": "cue",
+      "meaning": "a signal for something to happen",
+      "ru": "сигнал"
+    },
+    {
+      "text": "charming",
+      "lemma": "charming",
+      "meaning": "very nice and likable",
+      "ru": "очаровательный"
+    },
+    {
+      "text": "decade",
+      "lemma": "decade",
+      "meaning": "ten years",
+      "ru": "десятилетие"
+    },
+    {
+      "text": "attach",
+      "lemma": "attach",
+      "meaning": "fasten one thing to another",
+      "ru": "прикрепить"
+    },
+    {
+      "text": "Afterwards",
+      "lemma": "afterwards",
+      "meaning": "later, after something happened",
+      "ru": "потом"
+    },
+    {
+      "text": "freely",
+      "lemma": "freely",
+      "meaning": "without anything stopping it",
+      "ru": "свободно"
+    },
+    {
+      "text": "essentially",
+      "lemma": "essentially",
+      "meaning": "basically, in the main way",
+      "ru": "по сути"
+    },
+    {
+      "text": "stunning",
+      "lemma": "stunning",
+      "meaning": "very beautiful, amazing",
+      "ru": "потрясающий"
+    },
+    {
+      "text": "recall",
+      "lemma": "recall",
+      "meaning": "remember",
+      "ru": "припоминать"
+    },
+    {
+      "text": "Priority",
+      "lemma": "priority",
+      "meaning": "the most important thing to do first",
+      "ru": "приоритет"
+    },
+    {
+      "text": "incident",
+      "lemma": "incident",
+      "meaning": "a small event, often a bad one",
+      "ru": "случай"
+    }
+  ],
+  "retell_points": [
+    "Maya is late and the two friends start the road trip",
+    "They get lost near the border and Priya's paper map saves them",
+    "At the campsite, they find the tent has no poles",
+    "Priya uses trekking poles and rope, and a friendly couple gives them tape",
+    "They enjoy the stars, then find out Sam took the poles"
+  ],
+  "questions": [
+    "Have you ever forgotten something important on a trip? What happened?",
+    "Do you like to plan everything like Priya, or go with the flow like Maya?",
+    "What would you do if your tent fell apart at night in the middle of nowhere?"
+  ]
+}

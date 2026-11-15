@@ -1,0 +1,183 @@
+{
+  "id": "the-6-a-m-plan",
+  "order": 1,
+  "title": "The 6 A.M. Plan",
+  "level": "B1",
+  "unit_id": "daily-routine",
+  "summary": "Maya decides to become a morning person, but her first try is a mess. With some help from Leo and Priya, she finds a small habit that works.",
+  "paragraphs": [
+    "On Sunday night, Maya made an announcement. \"Starting tomorrow, I'm gonna be a morning person,\" she told Leo. He looked up from his pan. \"You? The girl who's late to everything?\" \"I'm serious. Priya gets up at six every day and she's always so calm. I just have zero discipline. I want what she has.\"",
+    "\"Okay. What's the plan?\" \"Wake up at six, stretch, do some relaxing breathing, and no phone. Easy.\" Leo laughed. \"Good luck. I get home from the hospital around seven thirty and go straight to bed, so please keep it down.\" \"I'll be perfectly quiet,\" she said.",
+    "On Monday, her alarm went off at six. She hit snooze three times. At 6:40, she finally jumped up in a panic. She opened the curtains, turned on a meditation app, and started making oatmeal. The voice in the app said clearly, \"Sit up straight and breathe in slowly.\" But Maya was hungry, so she tried to follow the instructions and cook at the same time.",
+    "When Leo walked in at 7:30, she was standing on one leg in the kitchen with a spoon in her mouth, trying to bend down and touch her toes. \"Um... are you okay?\" he asked. \"I'm multitasking,\" she said around the spoon.",
+    "\"That's not really how it works.\" He put his bag down and rubbed his eyes. \"Honestly, you're trying too hard. Don't change everything at once. Pick one thing. Like your phone. Charge it across the room, so you have to get up to switch off the alarm.\" \"Oh, that's smart! Why didn't I think of that?\" \"Because you're creative, not organized. That's Priya's job.\"",
+    "On Tuesday, Maya tried it. Her alarm rang at six, and she had to cross the room to turn it off. By then she was awake. She sat on the floor and did five minutes of breathing, properly this time. She realized it actually felt good. It was just a regular Tuesday, but it felt different.",
+    "At work, her colleague Priya spotted her at the coffee machine. Maya was getting a medium coffee instead of her usual large. \"You look confident today. What happened?\" \"Day two of my morning routine.\" \"Day two is the real challenge,\" Priya said. Maya's face fell. \"I'm kidding! That's great. Hey, do you want to hike up the hill with me on Saturday? We'll watch the sunrise.\" \"On a weekend? That's kind of cruel.\" \"Trust me. It's the best part.\"",
+    "On Saturday, Maya woke up at 5:30. It didn't come naturally, but she did it. Leo got home just as she was leaving. \"Look at you! Out the door before I even get to bed.\" \"Don't get used to it,\" she said.",
+    "At the top of the hill, the sky was orange and pink. Priya handed her a breakfast taco, and they ate in the quiet. It felt like a little celebration, and Maya felt kind of powerful. Her phone buzzed. It was Leo: \"Proud of you. Going to bed now. Wake me up for dinner.\" Maya smiled. \"Maybe I could do this regularly,\" she said. \"Let's just start with next Saturday,\" Priya said."
+  ],
+  "glossary": [
+    {
+      "text": "announcement",
+      "lemma": "announcement",
+      "meaning": "a serious or important statement to other people",
+      "ru": "объявление"
+    },
+    {
+      "text": "relaxing",
+      "lemma": "relaxing",
+      "meaning": "making you feel calm and rested",
+      "ru": "расслабляющий"
+    },
+    {
+      "text": "breathing",
+      "lemma": "breathing",
+      "meaning": "taking air in and out of your body",
+      "ru": "дыхание"
+    },
+    {
+      "text": "perfectly",
+      "lemma": "perfectly",
+      "meaning": "completely, with no mistakes",
+      "ru": "идеально"
+    },
+    {
+      "text": "curtains",
+      "lemma": "curtain",
+      "meaning": "cloth that covers a window",
+      "ru": "шторы"
+    },
+    {
+      "text": "clearly",
+      "lemma": "clearly",
+      "meaning": "in a way that is easy to hear or understand",
+      "ru": "четко"
+    },
+    {
+      "text": "instruction",
+      "lemma": "instruction",
+      "meaning": "words that tell you how to do something",
+      "ru": "инструкция"
+    },
+    {
+      "text": "spoon",
+      "lemma": "spoon",
+      "meaning": "a tool you use to eat soup or oatmeal",
+      "ru": "ложка"
+    },
+    {
+      "text": "bend",
+      "lemma": "bend",
+      "meaning": "lean your body forward or down",
+      "ru": "наклоняться"
+    },
+    {
+      "text": "creative",
+      "lemma": "creative",
+      "meaning": "good at coming up with new ideas",
+      "ru": "творческий"
+    },
+    {
+      "text": "switch off",
+      "lemma": "switch",
+      "meaning": "turn a device off",
+      "ru": "выключить"
+    },
+    {
+      "text": "properly",
+      "lemma": "properly",
+      "meaning": "in the right way",
+      "ru": "как следует"
+    },
+    {
+      "text": "realized",
+      "lemma": "realize",
+      "meaning": "understood something suddenly",
+      "ru": "поняла"
+    },
+    {
+      "text": "regular",
+      "lemma": "regular",
+      "meaning": "normal, not special",
+      "ru": "обычный"
+    },
+    {
+      "text": "colleague",
+      "lemma": "colleague",
+      "meaning": "a person you work with",
+      "ru": "коллега"
+    },
+    {
+      "text": "spotted",
+      "lemma": "spot",
+      "meaning": "noticed or saw someone",
+      "ru": "заметила"
+    },
+    {
+      "text": "medium",
+      "lemma": "medium",
+      "meaning": "middle size, not small or large",
+      "ru": "средний"
+    },
+    {
+      "text": "confident",
+      "lemma": "confident",
+      "meaning": "sure of yourself",
+      "ru": "уверенный"
+    },
+    {
+      "text": "challenge",
+      "lemma": "challenge",
+      "meaning": "something difficult that tests you",
+      "ru": "испытание"
+    },
+    {
+      "text": "hill",
+      "lemma": "hill",
+      "meaning": "a small area of high land",
+      "ru": "холм"
+    },
+    {
+      "text": "cruel",
+      "lemma": "cruel",
+      "meaning": "very unkind (here, said as a joke)",
+      "ru": "жестоко"
+    },
+    {
+      "text": "naturally",
+      "lemma": "naturally",
+      "meaning": "easily, without trying hard",
+      "ru": "естественно"
+    },
+    {
+      "text": "celebration",
+      "lemma": "celebration",
+      "meaning": "a special event for something good",
+      "ru": "праздник"
+    },
+    {
+      "text": "powerful",
+      "lemma": "powerful",
+      "meaning": "having a strong effect on you",
+      "ru": "мощный"
+    },
+    {
+      "text": "regularly",
+      "lemma": "regularly",
+      "meaning": "often, on a repeating schedule",
+      "ru": "регулярно"
+    }
+  ],
+  "retell_points": [
+    "Maya announces she's going to be a morning person",
+    "Her first morning is chaotic and Leo finds her multitasking",
+    "Leo tells her to pick one thing and move her phone across the room",
+    "The trick works and Priya invites her on a hike",
+    "Maya enjoys the sunrise on the hill and decides to keep going"
+  ],
+  "questions": [
+    "What does your morning usually look like?",
+    "Have you ever tried to build a new habit? What happened?",
+    "Do you prefer weekdays or weekends, and why?"
+  ]
+}

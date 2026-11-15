@@ -32,6 +32,8 @@ export async function loadUnitStats(db: Db, unitIds: string[]): Promise<Map<stri
         inArray(sessions.unitId, unitIds),
         eq(sessions.mode, 'practice'),
         eq(sessions.status, 'ended'),
+        // Story retellings practise the language but do not count as unit sessions.
+        isNull(sessions.storyId),
       ),
     )
     .groupBy(sessions.unitId);

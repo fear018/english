@@ -113,6 +113,8 @@ export interface PracticeDeps {
   topic: string;
   /** The session's Part 2 cue card; null for units without cards (warm-up, then discussion). */
   card: CueCard | null;
+  /** Story retelling session: no warm-up; the card lists the story's main points. */
+  story?: { title: string; questions: string[] };
   /** Returns CEFR words above the allowed level in a text, or null when no word list is loaded. */
   findHardWords: ((text: string, maxLevel: CefrLevel) => Promise<string[]>) | null;
   now?: () => number;
@@ -263,7 +265,7 @@ export class PracticeController implements ModeController {
   /** Free-dialog reply. With a word list, the reply is buffered and regenerated once if too hard. */
   private partnerReply(instruction?: string): AsyncIterable<string> {
     const short = instruction ? undefined : this.lastAnswerIfShort();
-    const questions = this.deps.unit.discussionQuestions;
+    const questions = this.deps.story?.questions ?? this.deps.unit.discussionQuestions;
     const input: PartnerReplyInput = {
       context: this.context(),
       topic: this.deps.topic,
@@ -321,7 +323,7 @@ export class PracticeController implements ModeController {
       this.currentPhase = 'warmup';
       this.warmupIndex = 0;
       const first = prompts[0];
-      if (!first) return this.toPart2('Hey!');
+      if (this.deps.story || !first) return this.toPart2('Hey!');
       return chunked(
         `Hey! Quick warm-up first, a few easy questions about ${unitTopic(this.deps.unit.title)}. So, ${lowerFirst(first)}`,
       );
@@ -359,7 +361,7 @@ export class PracticeController implements ModeController {
       const talk = this.monologueText();
       return this.timed(
         this.partnerReply(
-          `The learner just finished their Part 2 talk on "${this.deps.card?.title ?? this.deps.topic}". What they said: "${talk || '(almost nothing)'}". React warmly in one or two short sentences to one specific thing they said (no score, no corrections, no "great job" clichés). Then start the discussion with the first broad, easy question.`,
+          `${this.deps.story ? `The learner just retold the story "${this.deps.story.title}" in their own words.` : `The learner just finished their Part 2 talk on "${this.deps.card?.title ?? this.deps.topic}".`} What they said: "${talk || '(almost nothing)'}". React warmly in one or two short sentences to one specific thing they said (no score, no corrections, no "great job" clichés). Then start the discussion with the first broad, easy question.`,
         ),
         'discussion_start',
       );
@@ -392,6 +394,11 @@ export class PracticeController implements ModeController {
     }
     this.currentPhase = 'cue_card';
     const t = this.deps.config.thresholds;
+    if (this.deps.story) {
+      return chunked(
+        `Hey! Let's see how much you remember of "${this.deps.story.title}". Here are the main points: take a few seconds, then tell the story in your own words. I'll just listen.`,
+      );
+    }
     const minutes = Math.round(t.monologueSpeakSeconds / 60);
     return chunked(
       `${feedback} Okay, that's the warm-up! Now the main part: here's your card. Take a minute to think, then talk about it for up to ${minutes === 1 ? 'a minute' : `${minutes} minutes`}. I'll just listen and won't interrupt.`.trim(),
@@ -420,13 +427,16 @@ export class PracticeController implements ModeController {
       title: card.title,
       points: card.points,
       closing: card.closing,
-      prepSeconds: t.monologuePrepSeconds,
+      prepSeconds: this.deps.story ? t.storyPrepSeconds : t.monologuePrepSeconds,
       speakSeconds: t.monologueSpeakSeconds,
     });
-    this.prepTimer = this.setTimer(() => {
-      this.prepTimer = undefined;
-      this.startMonologue();
-    }, t.monologuePrepSeconds * 1000);
+    this.prepTimer = this.setTimer(
+      () => {
+        this.prepTimer = undefined;
+        this.startMonologue();
+      },
+      (this.deps.story ? t.storyPrepSeconds : t.monologuePrepSeconds) * 1000,
+    );
   }
 
   onStartMonologue(): void {

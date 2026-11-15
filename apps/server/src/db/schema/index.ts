@@ -147,6 +147,51 @@ export const units = pgTable(
   (table) => [index('units_order_idx').on(table.order)],
 );
 
+export interface StoryGlossJson {
+  text: string;
+  lemma: string;
+  meaning: string;
+  ru: string;
+}
+
+/** Reading stories (curriculum/stories/*.json, loaded by curriculum:sync). */
+export const stories = pgTable(
+  'stories',
+  {
+    id: text('id').primaryKey(),
+    order: integer('order').notNull(),
+    title: text('title').notNull(),
+    level: text('level').notNull(),
+    unitId: text('unit_id')
+      .notNull()
+      .references(() => units.id),
+    summary: text('summary').notNull(),
+    paragraphs: jsonb('paragraphs').$type<string[]>().notNull(),
+    glossary: jsonb('glossary').$type<StoryGlossJson[]>().notNull(),
+    retellPoints: jsonb('retell_points').$type<string[]>().notNull(),
+    questions: jsonb('questions').$type<string[]>().notNull(),
+    deletedAt: timestamp('deleted_at', { withTimezone: true }),
+    createdAt: createdAt(),
+    updatedAt: updatedAt(),
+  },
+  (table) => [index('stories_order_idx').on(table.order)],
+);
+
+/** Cached in-context translations for the story reader. */
+export const translations = pgTable(
+  'translations',
+  {
+    id: serial('id').primaryKey(),
+    text: text('text').notNull(),
+    context: text('context').notNull(),
+    lemma: text('lemma').notNull(),
+    meaning: text('meaning').notNull(),
+    ru: text('ru').notNull(),
+    createdAt: createdAt(),
+  },
+  (table) => [uniqueIndex('translations_text_context_uq').on(table.text, table.context)],
+);
+
 /** id is `${unitId}:${key}` so it stays stable and unique across units. */
 export const grammarTargets = pgTable(
   'grammar_targets',
@@ -224,6 +269,8 @@ export const sessions = pgTable(
     prepSessionId: uuid('prep_session_id').references((): AnyPgColumn => sessions.id, {
       onDelete: 'set null',
     }),
+    /** Story retelling sessions (practice mode) point at the story. */
+    storyId: text('story_id').references(() => stories.id),
   },
   (table) => [
     index('sessions_unit_id_idx').on(table.unitId),
@@ -532,4 +579,6 @@ export const TABLE_NAMES = [
   'grammar_profile_items',
   'grammar_item_usages',
   'session_materials',
+  'stories',
+  'translations',
 ] as const;

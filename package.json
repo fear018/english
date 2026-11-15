@@ -22,7 +22,8 @@
     "wordlist:import": "pnpm --filter @engt/server wordlist:import",
     "backup": "node scripts/backup.mjs",
     "restore": "node scripts/restore.mjs",
-    "profiles:import": "pnpm --filter @engt/server profiles:import"
+    "profiles:import": "pnpm --filter @engt/server profiles:import",
+    "stories:generate": "pnpm --filter @engt/server stories:generate"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

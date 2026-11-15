@@ -1,0 +1,200 @@
+{
+  "id": "biscuit-goes-shopping",
+  "order": 2,
+  "title": "Biscuit Goes Shopping",
+  "level": "B2",
+  "unit_id": "what-happened-today",
+  "summary": "Maya agrees to walk Mr. Daniels' huge dog for an hour. A squirrel, a mall, and a shop full of silk scarves turn it into a very expensive afternoon.",
+  "paragraphs": [
+    "Mr. Daniels knocked on Maya's door around three. He had on his nice jacket, and he looked a little nervous.",
+    "\"Maya, I hate to ask, but could you take Biscuit for an hour?\" he said. \"I'm speaking at the city council meeting. They're having a big debate about the new bike lane.\"\n\"Absolutely,\" Maya said. \"Go! You'll be great.\"\n\"I'm currently a total mess,\" he said. \"Biscuit's super calm, though. Just don't let him pull.\"",
+    "Biscuit was not calm. He was a seventy-pound golden retriever with a ton of fur, and he was basically a big, happy monster. It was supposed to be a casual walk around the block. The first ten minutes were fine. Then they got to the mall, and Biscuit saw a squirrel. Maya had wrapped the leash around her hand twice, which was a bad idea. He took off, and her thumb bent back and her wrist went *ow*.\n\"Biscuit, stop! Sit!\" she yelled. He didn't obey. He barely even heard her.",
+    "They flew through the mall entrance, past a guy with flyers, and straight into a little shop that was having an exhibition of handmade silk scarves. The squirrel was gone, but Biscuit was so excited that he crashed into a table. Scarves went everywhere. Then he lay down and started to roll in them.\nA little kid at the counter started to cheer. The woman who owned the shop looked frightened.",
+    "\"Oh my goodness!\" she said. \"Those are really valuable!\"\n\"I'm so sorry!\" Maya said, holding her sore wrist and the leash at the same time. \"I'll pay for whatever he messed up.\"\nThe woman picked up a blue scarf. It was covered in golden fur. \"Well, I can't sell this one now,\" she said. The part-time worker behind the counter was trying really hard not to laugh.",
+    "Maya paid sixty dollars. It was a lot, but it was only fair. She was getting impatient to get home and put some ice on her wrist.",
+    "Her roommate Leo was getting ready for his night shift when she walked in. He checked her hand like a real nurse.\n\"Can you make a fist?\"\n\"Kind of.\" She did make one, but it hurt.\n\"Okay, it's not broken,\" he said. \"You're lucky. It's just a sprain. Ice it tonight, and it should be fully better in a few days. And maybe stop walking monsters.\"",
+    "An hour later, Mr. Daniels came back, all smiles. \"They voted yes on the bike lane!\" Then Maya told him everything, and he laughed so hard he had to sit down.\n\"Sixty dollars altogether?\" he said. \"No way. Let me split it with you.\"\n\"Deal,\" Maya said. \"But what do I do with a scarf full of dog hair?\"\nHe tied it around Biscuit's neck. Biscuit looked proud. \"Honestly, he's got decent taste,\" Mr. Daniels said.\n\"Next time,\" Maya said, \"I'm using the short leash.\""
+  ],
+  "glossary": [
+    {
+      "text": "council",
+      "lemma": "council",
+      "meaning": "a group of people who make decisions for a city",
+      "ru": "совет"
+    },
+    {
+      "text": "debate",
+      "lemma": "debate",
+      "meaning": "a serious discussion where people share different opinions",
+      "ru": "дебаты"
+    },
+    {
+      "text": "Absolutely",
+      "lemma": "absolutely",
+      "meaning": "yes, of course, completely",
+      "ru": "конечно"
+    },
+    {
+      "text": "currently",
+      "lemma": "currently",
+      "meaning": "right now, at this time",
+      "ru": "сейчас"
+    },
+    {
+      "text": "super",
+      "lemma": "super",
+      "meaning": "very, really",
+      "ru": "очень"
+    },
+    {
+      "text": "ton",
+      "lemma": "ton",
+      "meaning": "a very large amount",
+      "ru": "куча"
+    },
+    {
+      "text": "fur",
+      "lemma": "fur",
+      "meaning": "the soft hair that covers an animal",
+      "ru": "шерсть"
+    },
+    {
+      "text": "monster",
+      "lemma": "monster",
+      "meaning": "a big scary creature, or a big wild one in a joking way",
+      "ru": "монстр"
+    },
+    {
+      "text": "casual",
+      "lemma": "casual",
+      "meaning": "relaxed, not serious or planned",
+      "ru": "неспешный"
+    },
+    {
+      "text": "mall",
+      "lemma": "mall",
+      "meaning": "a big building with many stores",
+      "ru": "торговый центр"
+    },
+    {
+      "text": "thumb",
+      "lemma": "thumb",
+      "meaning": "the short, thick finger on your hand",
+      "ru": "большой палец"
+    },
+    {
+      "text": "wrist",
+      "lemma": "wrist",
+      "meaning": "the part of your arm where it joins your hand",
+      "ru": "запястье"
+    },
+    {
+      "text": "obey",
+      "lemma": "obey",
+      "meaning": "do what you are told to do",
+      "ru": "слушаться"
+    },
+    {
+      "text": "barely",
+      "lemma": "barely",
+      "meaning": "almost not, only a little",
+      "ru": "едва"
+    },
+    {
+      "text": "entrance",
+      "lemma": "entrance",
+      "meaning": "the way into a building",
+      "ru": "вход"
+    },
+    {
+      "text": "exhibition",
+      "lemma": "exhibition",
+      "meaning": "a public show of art or things to look at",
+      "ru": "выставка"
+    },
+    {
+      "text": "silk",
+      "lemma": "silk",
+      "meaning": "soft, smooth, expensive cloth",
+      "ru": "шёлк"
+    },
+    {
+      "text": "roll",
+      "lemma": "roll",
+      "meaning": "turn over and over on the ground",
+      "ru": "валяться"
+    },
+    {
+      "text": "cheer",
+      "lemma": "cheer",
+      "meaning": "shout happily",
+      "ru": "радостно кричать"
+    },
+    {
+      "text": "frightened",
+      "lemma": "frightened",
+      "meaning": "scared",
+      "ru": "испуганный"
+    },
+    {
+      "text": "goodness",
+      "lemma": "goodness",
+      "meaning": "used in 'Oh my goodness' to show surprise",
+      "ru": "боже мой"
+    },
+    {
+      "text": "valuable",
+      "lemma": "valuable",
+      "meaning": "worth a lot of money",
+      "ru": "ценный"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working only some hours, not the whole week",
+      "ru": "на неполный день"
+    },
+    {
+      "text": "impatient",
+      "lemma": "impatient",
+      "meaning": "wanting something to happen right now",
+      "ru": "нетерпеливый"
+    },
+    {
+      "text": "fully",
+      "lemma": "fully",
+      "meaning": "completely",
+      "ru": "полностью"
+    },
+    {
+      "text": "altogether",
+      "lemma": "altogether",
+      "meaning": "in total, counting everything",
+      "ru": "в сумме"
+    },
+    {
+      "text": "split",
+      "lemma": "split",
+      "meaning": "share a cost between two people",
+      "ru": "разделить"
+    },
+    {
+      "text": "decent",
+      "lemma": "decent",
+      "meaning": "good, of fairly good quality",
+      "ru": "приличный"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels asks Maya to watch Biscuit while he goes to a council meeting",
+    "Biscuit sees a squirrel and pulls Maya, hurting her wrist",
+    "Biscuit runs into a shop and ruins a table of silk scarves",
+    "Maya pays for a scarf and Leo checks her wrist",
+    "Mr. Daniels offers to split the cost and puts the scarf on Biscuit"
+  ],
+  "questions": [
+    "Have you ever looked after someone else's pet? How did it go?",
+    "What would you do if someone's dog ruined something in a store?",
+    "Have you ever hurt yourself doing something simple? What happened?"
+  ]
+}
