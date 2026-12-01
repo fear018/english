@@ -1,0 +1,165 @@
+{
+  "id": "the-smoky-chili-confession",
+  "order": 151,
+  "title": "The Smoky Chili Confession",
+  "level": "C1",
+  "unit_id": "food-and-cooking",
+  "summary": "Maya burns the chili she promised to bring to the building potluck. With help from Sam and Mr. Daniels, she saves it just in time.",
+  "paragraphs": [
+    "Maya had promised to bring chili to the building potluck at six. Leo had left his recipe on the fridge, held up by a magnetic clip. At the bottom he'd written, \"Beans to meat ratio is two to one. Don't rush it!\" Leo was at the hospital, so with him gone, Maya was on her own.",
+    "At four, she dumped in the crushed tomatoes, the beans, the meat, everything. Then she turned the heat up to full blast. \"Faster is better, right?\" she said to the empty kitchen. Right then, her phone played its goofy little melody. It was her boss, and it turned into a lengthy call about a design review.",
+    "When she finally hung up, the whole apartment smelled like smoke. The smell was overwhelming. She ran to the stove and looked in the pot. The bottom was covered in black residue. \"Oh no, no, no.\"",
+    "Sam walked in with his backpack, eager as always when there was free food. \"Is that dinner? I haven't eaten since breakfast.\"",
+    "\"Don't get excited. I burned it.\"",
+    "He leaned over the pot and made a face. \"Wow. That smells kind of toxic.\"",
+    "\"Thanks, Sam. Super helpful.\" Maya looked at the clock. \"Maybe I'll just say I'm sick and conceal the evidence.\"",
+    "\"Or you could ask Mr. Daniels. The guy's been cooking for fifty years.\"",
+    "Five minutes later, Mr. Daniels showed up with his dog, Biscuit. He appointed himself head taster and lifted the lid for a quick inspection. \"Okay, confession time,\" Maya said. \"I burned it.\"",
+    "\"Everybody does it once,\" he said. \"Whatever you do, don't scrape the bottom. Move the top part into a clean pot. Then add a spoonful of brown sugar and a squeeze of lime. That'll revive it.\"",
+    "They did exactly that. Mr. Daniels took a spoonful and thought about it for a second. Sam tried it too. \"Smoky, but good,\" they said simultaneously, and Biscuit barked like he agreed.",
+    "\"Undoubtedly the best burnt chili in Austin,\" Sam added. Maya slapped the lid back on the pot. \"It's not burnt anymore. It's smoky.\"",
+    "At the potluck, Maya set out a trio of toppings next to the pot: cheese, onions, and cilantro. Mrs. Lopez was a serious contender for the best dish, with her famous cornbread. Still, people kept coming back for seconds of the chili. \"What's your secret?\" one guy asked. Maya laughed. \"I got distracted and burned it. Mr. Daniels fixed it.\"",
+    "\"It's a humble chili,\" Mr. Daniels said, \"but it has a lot of character.\"",
+    "Later that night, Maya sent Leo a photo of the empty pot. He texted back, \"Guess the ratio worked! Who saved you?\" She typed, \"A team of three. I owe them all dinner.\" Then she added, \"And I'm setting a timer next time.\""
+  ],
+  "glossary": [
+    {
+      "text": "magnetic",
+      "lemma": "magnetic",
+      "meaning": "holding onto metal, like a fridge magnet",
+      "ru": "магнитный"
+    },
+    {
+      "text": "ratio",
+      "lemma": "ratio",
+      "meaning": "how much of one thing compared to another",
+      "ru": "соотношение"
+    },
+    {
+      "text": "crushed",
+      "lemma": "crush",
+      "meaning": "pressed into small pieces",
+      "ru": "измельчённый"
+    },
+    {
+      "text": "blast",
+      "lemma": "blast",
+      "meaning": "the highest, strongest setting",
+      "ru": "на полную мощность"
+    },
+    {
+      "text": "melody",
+      "lemma": "melody",
+      "meaning": "a short tune",
+      "ru": "мелодия"
+    },
+    {
+      "text": "lengthy",
+      "lemma": "lengthy",
+      "meaning": "very long, often too long",
+      "ru": "долгий"
+    },
+    {
+      "text": "overwhelming",
+      "lemma": "overwhelm",
+      "meaning": "so strong that it's hard to handle",
+      "ru": "невыносимо сильный"
+    },
+    {
+      "text": "residue",
+      "lemma": "residue",
+      "meaning": "a thin layer left behind",
+      "ru": "остаток"
+    },
+    {
+      "text": "eager",
+      "lemma": "eager",
+      "meaning": "very excited and ready to do something",
+      "ru": "нетерпеливый"
+    },
+    {
+      "text": "toxic",
+      "lemma": "toxic",
+      "meaning": "poisonous or very unhealthy",
+      "ru": "ядовитый"
+    },
+    {
+      "text": "conceal",
+      "lemma": "conceal",
+      "meaning": "hide so nobody finds out",
+      "ru": "скрыть"
+    },
+    {
+      "text": "appointed",
+      "lemma": "appoint",
+      "meaning": "chose someone for a job (here, as a joke)",
+      "ru": "назначил"
+    },
+    {
+      "text": "inspection",
+      "lemma": "inspection",
+      "meaning": "a careful look at something",
+      "ru": "осмотр"
+    },
+    {
+      "text": "confession",
+      "lemma": "confession",
+      "meaning": "saying you did something wrong",
+      "ru": "признание"
+    },
+    {
+      "text": "revive",
+      "lemma": "revive",
+      "meaning": "bring back to a good state",
+      "ru": "оживить"
+    },
+    {
+      "text": "simultaneously",
+      "lemma": "simultaneously",
+      "meaning": "at exactly the same time",
+      "ru": "одновременно"
+    },
+    {
+      "text": "undoubtedly",
+      "lemma": "undoubtedly",
+      "meaning": "for sure, without any doubt",
+      "ru": "несомненно"
+    },
+    {
+      "text": "slapped",
+      "lemma": "slap",
+      "meaning": "put down quickly and firmly",
+      "ru": "шлёпнула"
+    },
+    {
+      "text": "trio",
+      "lemma": "trio",
+      "meaning": "a group of three",
+      "ru": "трио"
+    },
+    {
+      "text": "contender",
+      "lemma": "contender",
+      "meaning": "someone who could win",
+      "ru": "претендент"
+    },
+    {
+      "text": "humble",
+      "lemma": "humble",
+      "meaning": "simple, not fancy",
+      "ru": "скромный"
+    }
+  ],
+  "retell_points": [
+    "Maya promises chili for the potluck and turns the heat up too high",
+    "A long work call makes her forget the pot, and the chili burns",
+    "Sam and Mr. Daniels help her save it with a clean pot, brown sugar, and lime",
+    "Everyone loves the smoky chili at the potluck",
+    "Maya tells Leo about the team of three and promises to set a timer next time"
+  ],
+  "questions": [
+    "Have you ever burned something while you were cooking? What happened?",
+    "What would you do if you had to bring a dish to a party and you ruined it?",
+    "Who taught you to cook, and what's the best cooking tip you've learned?"
+  ]
+}

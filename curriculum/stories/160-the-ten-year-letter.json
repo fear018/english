@@ -1,0 +1,112 @@
+{
+  "id": "the-ten-year-letter",
+  "order": 160,
+  "title": "The Ten-Year Letter",
+  "level": "C1",
+  "unit_id": "future-changing-world",
+  "summary": "Sam is stressed about picking a major because he's afraid AI will take every job. Over dinner, Leo, Maya, and Mr. Daniels help him see things differently, and they all write letters to their future selves.",
+  "paragraphs": [
+    "Maya got home late, again. Leo had already made dinner, and Sam was sitting at the table, staring at his laptop like it owed him money. \"Sorry, sorry! My meeting ran long,\" Maya said. \"Shocker,\" Leo said, and he put a plate in front of her.",
+    "Sam didn't even look up. \"I have to pick a major by Friday, and I can't do it. Everybody says AI is gonna take all the jobs. I read that it's an unprecedented change. What's the point of studying anything?\"",
+    "\"Okay, that's kind of dramatic,\" Leo said. \"At the hospital, the new charting software cut our paperwork in half. Our productivity is way up. But it can't hold a patient's hand at three in the morning.\" \"Same in design,\" Maya said. \"AI can make a first draft in seconds, but someone still has to decide if it's any good. Honestly, I don't think a totally safe job exists anymore. You just have to keep learning.\"",
+    "Someone knocked on the door. It was Mr. Daniels, with Biscuit pulling on the leash. He was returning one of Leo's dishes, and of course Leo made him sit down and eat. \"What's going on with this guy?\" Mr. Daniels asked, pointing his fork at Sam. \"He thinks robots are gonna take his future,\" Maya said.",
+    "Mr. Daniels laughed. \"I've seen countless gadgets come and go. When I started teaching, parents were furious about calculators. It was a pretty radical idea, and there was a lot of resistance. Now they're mainstream, and every kid has one in their pocket. Every big transformation scares people at first.\"",
+    "\"Did kids stop learning math?\" Sam asked. \"Some did,\" Mr. Daniels said. \"But most of them learned to ask better questions. The calculator can compute for you. You still have to do the thinking.\" Sam sighed. \"Okay, but my outlook is pretty bad right now. I'm broke. I can't even afford a pizza.\" \"Short-term, you're broke,\" Mr. Daniels said. \"Long-term, who knows? So here's what we're doing. Write a letter to yourself, ten years from now. I'll keep them.\"",
+    "\"Why you?\" Maya asked. \"Because I'm retired and dedicated, and I don't lose things. Unlike some people.\" \"Hey!\" Leo found some paper and pens, and for a few minutes nobody talked. The only sound was Biscuit snoring under the table.",
+    "Maya read hers out loud first. \"'Dear Maya, I hope you're on time to everything now. Also, I hope you finally learned to use a calendar.'\" \"That's a big wish,\" Leo said. \"Mine says I own a tiny taco place, with a line out the door. And I only work days.\" \"Sam?\" Mr. Daniels asked.",
+    "Sam read slowly. \"'Dear Sam, I hope you picked something you like, and not just something that pays. I hope you're not broke. And I hope you have a robot that does the dishes.'\" Everybody laughed. \"Thanks for being so supportive, you guys,\" Sam said. Mr. Daniels folded the letters, put them in an old cookie tin, and tucked it under his arm. \"Ten years. I'll be eighty. Don't be late, Maya.\" \"I'll be early,\" she said. \"Sure you will,\" said Sam.",
+    "On Friday morning, Sam picked his major. He didn't tell anyone what it was until dinner."
+  ],
+  "glossary": [
+    {
+      "text": "unprecedented",
+      "lemma": "unprecedented",
+      "meaning": "never seen or done before",
+      "ru": "беспрецедентный"
+    },
+    {
+      "text": "productivity",
+      "lemma": "productivity",
+      "meaning": "how much work you can get done in a certain time",
+      "ru": "производительность"
+    },
+    {
+      "text": "countless",
+      "lemma": "countless",
+      "meaning": "so many that you can't count them",
+      "ru": "бесчисленный"
+    },
+    {
+      "text": "radical",
+      "lemma": "radical",
+      "meaning": "very new and different from what most people expect",
+      "ru": "радикальный"
+    },
+    {
+      "text": "resistance",
+      "lemma": "resistance",
+      "meaning": "people refusing to accept a change",
+      "ru": "сопротивление"
+    },
+    {
+      "text": "mainstream",
+      "lemma": "mainstream",
+      "meaning": "normal and accepted by most people",
+      "ru": "массовый"
+    },
+    {
+      "text": "transformation",
+      "lemma": "transformation",
+      "meaning": "a big change in how something is",
+      "ru": "преобразование"
+    },
+    {
+      "text": "computing",
+      "lemma": "compute",
+      "meaning": "doing calculations",
+      "ru": "вычислять"
+    },
+    {
+      "text": "outlook",
+      "lemma": "outlook",
+      "meaning": "how you see or feel about your future",
+      "ru": "взгляд на будущее"
+    },
+    {
+      "text": "Short-term",
+      "lemma": "short-term",
+      "meaning": "for the next little while, not for long",
+      "ru": "в краткосрочной перспективе"
+    },
+    {
+      "text": "Long-term",
+      "lemma": "long-term",
+      "meaning": "for a long time into the future",
+      "ru": "в долгосрочной перспективе"
+    },
+    {
+      "text": "dedicated",
+      "lemma": "dedicated",
+      "meaning": "serious and committed to something or someone",
+      "ru": "преданный делу"
+    },
+    {
+      "text": "supportive",
+      "lemma": "supportive",
+      "meaning": "helpful and encouraging to someone",
+      "ru": "поддерживающий"
+    }
+  ],
+  "retell_points": [
+    "Sam can't choose a major because he's afraid AI will take all the jobs",
+    "Leo and Maya explain how AI helps their work but doesn't replace them",
+    "Mr. Daniels tells the calculator story",
+    "Everyone writes a letter to their future self for Mr. Daniels to keep",
+    "Sam finally picks his major on Friday"
+  ],
+  "questions": [
+    "Are you worried about AI and the future of your job, or are you excited about it?",
+    "What would you write in a letter to yourself ten years from now?",
+    "Have you ever put off a big decision because you were afraid of the future?"
+  ]
+}

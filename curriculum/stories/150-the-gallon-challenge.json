@@ -1,0 +1,170 @@
+{
+  "id": "the-gallon-challenge",
+  "order": 150,
+  "title": "The Gallon Challenge",
+  "level": "C1",
+  "unit_id": "health-and-habits",
+  "summary": "Maya buys a giant water bottle to fix her headaches and drinks way too much, too fast. A hike with Priya and some advice from Leo help her find a more reasonable habit.",
+  "paragraphs": [
+    "Maya's new water bottle showed up on Monday. It held a full gallon, and it had little times printed down the side: \"8 AM: Let's go!\" \"12 PM: Keep going!\" \"5 PM: You did it!\" She'd been getting headaches lately, and the internet said she wasn't drinking enough. She held the bottle up and looked at it with a lot of affection. \"Today's its big debut,\" she told Leo.",
+    "Leo was making eggs after his night shift. He looked at the bottle and raised an eyebrow. \"That's a gallon.\"\n\"Yep. I have to finish it by five.\"\n\"Why?\"\n\"It's simple logic. More water, more energy.\"\n\"That's pretty theoretical, Maya. Your body isn't a spreadsheet. Want some guidance?\"\n\"I'm good!\" she said. She wasn't.",
+    "By 10:30, she'd walked out of a meeting with a high-profile client twice. The first casualty of the plan was her dignity. \"Are you okay?\" her boss whispered. \"Totally,\" Maya whispered back, and ran out again. The frustration was real, but she kept drinking.",
+    "On Saturday, she and Priya went hiking. Priya had allocated four hours for the trail, and she'd printed a map, of course. The terrain was rocky and steep, and Priya was a robust hiker who barely breathed hard.\n\"Maya, you're carrying that whole gallon?\" she said. \"It weighs like eight pounds. You should conserve your energy.\"\n\"It's fine. I'm staying hydrated!\"",
+    "Twenty minutes later, Maya had to stop. Then she had to stop again fifteen minutes after that. By the third stop, Priya's jokes had started to escalate.\n\"There's no bathroom out here, you know.\"\n\"I know! I know!\"\n\"We've stopped five times. At this rate, we'll finish in the dark.\"\nMaya laughed so hard she almost fell off a rock.",
+    "When they finally got to the top, her legs were shaking, but she'd endured the whole thing. The valley was beneath them, green and huge. Maya turned her bottle upside down, and nothing came out. \"Priya. Look. It's empty.\"\n\"Okay, that's kind of symbolic,\" Priya said. \"A real triumph.\"\n\"Does that entitle me to a nap?\"\n\"No. It entitles you to carry it back down.\"",
+    "Sunday morning, Maya told Leo the whole story. He laughed until he had to put his coffee down. \"Okay, here's my guidance, for free. Drink when you're thirsty, and check the color of your pee. Pale yellow means you're good. And don't deprive yourself of coffee either. You can minimize the bathroom trips by sipping all day instead of chugging.\"\n\"So the gallon was a bad idea.\"\n\"It's a short-term trick, but a long-term habit has to be something you can actually stick with. Half a gallon is sufficient for most people.\"",
+    "So Maya bought a normal bottle and put it on her desk. The gallon went on her bookshelf, right next to her plants. \"It's my trophy,\" she told Leo. And the headaches? They mostly went away, which was kind of annoying, because she had to admit he was right."
+  ],
+  "glossary": [
+    {
+      "text": "affection",
+      "lemma": "affection",
+      "meaning": "a warm, friendly feeling toward someone or something",
+      "ru": "нежность"
+    },
+    {
+      "text": "debut",
+      "lemma": "debut",
+      "meaning": "the first time something is used or shown",
+      "ru": "дебют"
+    },
+    {
+      "text": "logic",
+      "lemma": "logic",
+      "meaning": "a reasonable way of thinking about something",
+      "ru": "логика"
+    },
+    {
+      "text": "theoretical",
+      "lemma": "theoretical",
+      "meaning": "based on ideas, not on how things work in real life",
+      "ru": "теоретический"
+    },
+    {
+      "text": "guidance",
+      "lemma": "guidance",
+      "meaning": "helpful advice about what to do",
+      "ru": "совет"
+    },
+    {
+      "text": "high-profile",
+      "lemma": "high-profile",
+      "meaning": "important and well known, getting a lot of attention",
+      "ru": "статусный"
+    },
+    {
+      "text": "casualty",
+      "lemma": "casualty",
+      "meaning": "something lost or ruined because of a situation",
+      "ru": "жертва"
+    },
+    {
+      "text": "frustration",
+      "lemma": "frustration",
+      "meaning": "the annoyed feeling when things don't go well",
+      "ru": "досада"
+    },
+    {
+      "text": "allocated",
+      "lemma": "allocate",
+      "meaning": "planned and set aside an amount of time",
+      "ru": "выделила"
+    },
+    {
+      "text": "terrain",
+      "lemma": "terrain",
+      "meaning": "the type of land you walk on",
+      "ru": "местность"
+    },
+    {
+      "text": "robust",
+      "lemma": "robust",
+      "meaning": "strong and healthy",
+      "ru": "выносливый"
+    },
+    {
+      "text": "conserve",
+      "lemma": "conserve",
+      "meaning": "save and not waste, like energy",
+      "ru": "беречь"
+    },
+    {
+      "text": "escalate",
+      "lemma": "escalate",
+      "meaning": "get bigger or more intense",
+      "ru": "нарастать"
+    },
+    {
+      "text": "endured",
+      "lemma": "endure",
+      "meaning": "got through something hard",
+      "ru": "выдержала"
+    },
+    {
+      "text": "beneath",
+      "lemma": "beneath",
+      "meaning": "below, lower than something",
+      "ru": "внизу"
+    },
+    {
+      "text": "symbolic",
+      "lemma": "symbolic",
+      "meaning": "representing an idea or a bigger meaning",
+      "ru": "символичный"
+    },
+    {
+      "text": "triumph",
+      "lemma": "triumph",
+      "meaning": "a big win or success",
+      "ru": "триумф"
+    },
+    {
+      "text": "entitle",
+      "lemma": "entitle",
+      "meaning": "give someone the right to something",
+      "ru": "давать право"
+    },
+    {
+      "text": "deprive",
+      "lemma": "deprive",
+      "meaning": "take away something someone needs or likes",
+      "ru": "лишать"
+    },
+    {
+      "text": "minimize",
+      "lemma": "minimize",
+      "meaning": "make something as small as possible",
+      "ru": "свести к минимуму"
+    },
+    {
+      "text": "short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only a short time",
+      "ru": "краткосрочный"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "lasting a long time",
+      "ru": "долгосрочный"
+    },
+    {
+      "text": "sufficient",
+      "lemma": "sufficient",
+      "meaning": "enough for what you need",
+      "ru": "достаточный"
+    }
+  ],
+  "retell_points": [
+    "Maya gets a gallon water bottle to fix her headaches",
+    "Leo warns her, but she ignores him",
+    "She keeps leaving a meeting to use the bathroom",
+    "She hikes with Priya and has to stop again and again",
+    "Leo gives her better advice and she switches to a normal bottle"
+  ],
+  "questions": [
+    "Have you ever tried a health trend that turned out to be a bad idea?",
+    "How much water do you drink in a day, and how do you remember to drink it?",
+    "What would you do if a friend started a health challenge that seemed too extreme?"
+  ]
+}

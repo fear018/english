@@ -1,0 +1,156 @@
+{
+  "id": "greens-and-browns",
+  "order": 159,
+  "title": "Greens and Browns",
+  "level": "C1",
+  "unit_id": "nature-environment",
+  "summary": "Maya misses out on the city's free compost bins because she's late, but Mr. Daniels has a spare. She has to follow his rules, and the project works out better than she expected.",
+  "paragraphs": [
+    "Maya heard about the city's free compost bin program on a Tuesday night. By Wednesday morning, she'd told Leo three times that she was totally going to sign up. \"Sign-ups open at nine,\" she said, reading her phone. \"But there's a quota. Only 200 bins for our whole zip code.\"",
+    "\"Two hundred? Those'll go fast,\" Leo said. He was still in his scrubs after a night shift. \"Do it now.\"",
+    "\"It's 8:55. I'll do it right after I find my shoes.\"",
+    "Maya was chronically late, so of course she found her shoes at 9:12. The website said, \"Sorry, all bins have been claimed.\" \"Seventeen minutes!\" she said. \"That's absurd.\"",
+    "\"Your plan was flawed,\" Leo said. \"It started with shoes.\"",
+    "She stomped outside and found Mr. Daniels on his porch with Biscuit, who's pretty much a fixture out there. \"You look like somebody canceled your birthday,\" he said. She told him everything, and he laughed. \"I'm up at six every day, so I signed up at nine sharp. And I clicked the button twice by accident, so I got two bins. That's city bureaucracy for you.\"",
+    "\"Wait, so I can have one?\" Maya asked.",
+    "\"Sure. I've been composting for forty years. It's kind of a lifelong habit. But you have to comply with my protocol.\"",
+    "\"You have a protocol?\"",
+    "\"Greens and browns. Coffee grounds and veggie scraps are greens. Dry leaves and cardboard are browns. No meat, no cheese.\"",
+    "Leo loved it. \"Do you know how many onion ends I throw out? It's merely food waste until you give it a job.\" They put the bin in a strategic spot by the back fence, far from the kitchen window. A week later, the smell was lingering all over the yard. \"Maya, it's kind of awful,\" Leo said.",
+    "She called Mr. Daniels, and he came over and sniffed the bin like a detective. \"Too many greens,\" he said. \"The smell's your best indicator. Add some browns.\" They spent an hour tearing up old shipping boxes. It was a weirdly fun Saturday.",
+    "Two months later, Mr. Daniels lifted the lid and smiled. The bin was full of dark, crumbly soil. \"Look at that. Everything's pretty much dissolved,\" he said. \"That's the breakdown. Nature does the work.\"",
+    "\"Those are my banana peels?\" Maya asked.",
+    "\"And Leo's onions.\"",
+    "She mixed the soil into some pots and planted tomatoes. By August, it was peak tomato season, and the yield was ridiculous. Forty tomatoes in one week! Tomatoes falling off the plants was a daily occurrence, and Biscuit figured that out fast. Leo made salsa to complement the chips, and Maya carried a jar over to Mr. Daniels.",
+    "\"Next year,\" she said, \"I'm signing up at 8:30.\"",
+    "\"Sure you are,\" Leo said, and Mr. Daniels laughed so hard Biscuit barked."
+  ],
+  "glossary": [
+    {
+      "text": "quota",
+      "lemma": "quota",
+      "meaning": "a fixed limit on how many people or things are allowed",
+      "ru": "квота"
+    },
+    {
+      "text": "chronically",
+      "lemma": "chronic",
+      "meaning": "all the time, as a constant habit",
+      "ru": "хронически"
+    },
+    {
+      "text": "absurd",
+      "lemma": "absurd",
+      "meaning": "completely silly or unreasonable",
+      "ru": "абсурд"
+    },
+    {
+      "text": "flawed",
+      "lemma": "flawed",
+      "meaning": "having a mistake or weak point",
+      "ru": "с изъяном"
+    },
+    {
+      "text": "fixture",
+      "lemma": "fixture",
+      "meaning": "someone or something that's always in the same place",
+      "ru": "неизменная деталь"
+    },
+    {
+      "text": "bureaucracy",
+      "lemma": "bureaucracy",
+      "meaning": "official rules and systems that are slow or confusing",
+      "ru": "бюрократия"
+    },
+    {
+      "text": "lifelong",
+      "lemma": "lifelong",
+      "meaning": "lasting your whole life",
+      "ru": "на всю жизнь"
+    },
+    {
+      "text": "comply",
+      "lemma": "comply",
+      "meaning": "follow a rule or request",
+      "ru": "соблюдать"
+    },
+    {
+      "text": "protocol",
+      "lemma": "protocol",
+      "meaning": "a set of rules for how to do something",
+      "ru": "порядок, правила"
+    },
+    {
+      "text": "merely",
+      "lemma": "merely",
+      "meaning": "only, nothing more",
+      "ru": "всего лишь"
+    },
+    {
+      "text": "strategic",
+      "lemma": "strategic",
+      "meaning": "chosen carefully to get the best result",
+      "ru": "продуманный"
+    },
+    {
+      "text": "lingering",
+      "lemma": "linger",
+      "meaning": "staying for a long time, not going away",
+      "ru": "держаться, не исчезать"
+    },
+    {
+      "text": "indicator",
+      "lemma": "indicator",
+      "meaning": "a sign that shows what's happening",
+      "ru": "показатель"
+    },
+    {
+      "text": "dissolved",
+      "lemma": "dissolve",
+      "meaning": "broke down and disappeared into something else",
+      "ru": "растворился"
+    },
+    {
+      "text": "breakdown",
+      "lemma": "breakdown",
+      "meaning": "the process of something breaking into smaller parts",
+      "ru": "разложение"
+    },
+    {
+      "text": "peak",
+      "lemma": "peak",
+      "meaning": "the best or highest point of a period",
+      "ru": "пик"
+    },
+    {
+      "text": "yield",
+      "lemma": "yield",
+      "meaning": "the amount of food a plant produces",
+      "ru": "урожай"
+    },
+    {
+      "text": "occurrence",
+      "lemma": "occurrence",
+      "meaning": "something that happens",
+      "ru": "случай, событие"
+    },
+    {
+      "text": "complement",
+      "lemma": "complement",
+      "meaning": "go well with and make something better",
+      "ru": "дополнять"
+    }
+  ],
+  "retell_points": [
+    "Maya is late signing up for the free compost bins and misses out",
+    "Mr. Daniels has an extra bin and shares it with her, with rules",
+    "The bin smells bad, so Mr. Daniels helps fix it with browns",
+    "The compost turns into rich soil",
+    "Maya grows lots of tomatoes and brings salsa to Mr. Daniels"
+  ],
+  "questions": [
+    "Have you ever missed out on something because you were late? What happened?",
+    "Do you do anything to live greener, like composting or recycling? Why or why not?",
+    "What would you do if a neighbor offered you something for free, but with a lot of rules?"
+  ]
+}

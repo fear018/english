@@ -1,0 +1,154 @@
+{
+  "id": "check-before-you-share",
+  "order": 156,
+  "title": "Check Before You Share",
+  "level": "C1",
+  "unit_id": "movies-books-news",
+  "summary": "Maya sees a post saying the city will tear down her favorite library, and she shares it right away. Mr. Daniels and Leo help her find out it's fake.",
+  "paragraphs": [
+    "On Sunday morning, Maya was on the couch with her phone when she yelled, \"No way!\" Leo was flipping pancakes in the kitchen. \"What happened?\"\n\"The city's tearing down the Hillside Library to build a parking garage! Look, there's even a letter from the mayor.\"\n\"Seriously? That would suck.\"",
+    "\"Right? Taxpayers paid for that place. And I can't stand injustice, you know? I'm starting a petition right now.\" She shared the post with everybody she knew. Within ten minutes, it had two hundred shares, and the comments were getting pretty hostile. Somebody wanted to march to City Hall with signs. Maya was kind of proud of the sheer number of angry people.",
+    "Then someone knocked. It was Mr. Daniels, with his dog and best companion, Biscuit. \"I'm returning your dish, Leo. That lasagna was incredible.\"\n\"Mr. Daniels, come in! They're destroying our library!\" Maya held up her phone.\nHe put on his glasses and read for a minute. \"Who posted this?\"\n\"A page called Austin Daily Truth.\"\n\"Never heard of it. And look at the letter. The mayor's name doesn't correspond to the real one. They spelled it wrong.\"\nMaya squinted. \"Oh no.\"",
+    "\"I taught history for thirty years,\" he said. \"First rule: find the original source.\" Leo grabbed his laptop, and they started to probe around the city's website. There was nothing about a garage. Instead, there was a real article. The city had pledged money for a new roof and a bigger kids' section, and the budget allocation was right there. The library board would oversee the whole project.",
+    "\"Somebody forged that letter,\" Leo said. \"It's just bait for clicks.\"\nMaya's stomach dropped. \"Forty people signed my petition. I feel like I betrayed everybody who trusted me. My conscience is killing me.\"",
+    "\"It happens to everyone,\" Mr. Daniels said. \"Fake stories work because they make you angry fast. And the subtle ones are even worse, like a real photo with a fake caption.\"\n\"Like that movie we watched, where the whole town believes a rumor,\" Leo said.\n\"The book is better,\" Mr. Daniels said. \"The movie is mostly spectacle. The book shows how it all starts with one small lie.\"",
+    "Maya took a deep breath, deleted her post, and wrote a new one: \"I was wrong. The library isn't closing. Here's the real article. Sorry, everybody!\"\n\"Short-term, that's kind of embarrassing,\" Leo said.\n\"Yeah, but it's better than letting the lie keep going.\"",
+    "An hour later, her new post had three hundred shares. Priya texted: \"Thank you!! I almost made a sign.\" Maya even turned her petition into one that supported the new kids' section, and people kept signing it all afternoon.",
+    "\"New house rule,\" Leo said. \"Ten minutes and one real source before anybody shares anything. And I'll enforce it.\"\n\"Deal,\" Maya said.",
+    "Mr. Daniels smiled. \"That's the best legacy a teacher could ask for.\" Biscuit barked, like he agreed."
+  ],
+  "glossary": [
+    {
+      "text": "suck",
+      "lemma": "suck",
+      "meaning": "to be really bad or unpleasant",
+      "ru": "быть отстоем"
+    },
+    {
+      "text": "Taxpayers",
+      "lemma": "taxpayer",
+      "meaning": "people who pay taxes to the government",
+      "ru": "налогоплательщики"
+    },
+    {
+      "text": "injustice",
+      "lemma": "injustice",
+      "meaning": "unfair treatment, something that isn't right",
+      "ru": "несправедливость"
+    },
+    {
+      "text": "petition",
+      "lemma": "petition",
+      "meaning": "a paper or online list people sign to ask for change",
+      "ru": "петиция"
+    },
+    {
+      "text": "hostile",
+      "lemma": "hostile",
+      "meaning": "angry and unfriendly",
+      "ru": "враждебный"
+    },
+    {
+      "text": "sheer",
+      "lemma": "sheer",
+      "meaning": "nothing but, complete (used for emphasis)",
+      "ru": "сплошной"
+    },
+    {
+      "text": "companion",
+      "lemma": "companion",
+      "meaning": "someone or something that spends time with you",
+      "ru": "спутник"
+    },
+    {
+      "text": "correspond",
+      "lemma": "correspond",
+      "meaning": "to match or agree with something",
+      "ru": "соответствовать"
+    },
+    {
+      "text": "probe",
+      "lemma": "probe",
+      "meaning": "to look into something carefully to find the truth",
+      "ru": "изучать"
+    },
+    {
+      "text": "pledged",
+      "lemma": "pledge",
+      "meaning": "promised to give something, like money",
+      "ru": "пообещал"
+    },
+    {
+      "text": "allocation",
+      "lemma": "allocation",
+      "meaning": "an amount of money set aside for a purpose",
+      "ru": "выделенная сумма"
+    },
+    {
+      "text": "oversee",
+      "lemma": "oversee",
+      "meaning": "to watch over and manage something",
+      "ru": "курировать"
+    },
+    {
+      "text": "forged",
+      "lemma": "forge",
+      "meaning": "made a fake copy of something to trick people",
+      "ru": "подделал"
+    },
+    {
+      "text": "betrayed",
+      "lemma": "betray",
+      "meaning": "let down someone who trusted you",
+      "ru": "подвела"
+    },
+    {
+      "text": "conscience",
+      "lemma": "conscience",
+      "meaning": "the inner voice that tells you right from wrong",
+      "ru": "совесть"
+    },
+    {
+      "text": "subtle",
+      "lemma": "subtle",
+      "meaning": "not obvious, hard to notice",
+      "ru": "неочевидный"
+    },
+    {
+      "text": "spectacle",
+      "lemma": "spectacle",
+      "meaning": "a big, impressive show to look at",
+      "ru": "зрелище"
+    },
+    {
+      "text": "Short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only a short time, or looking only at the near future",
+      "ru": "краткосрочно"
+    },
+    {
+      "text": "enforce",
+      "lemma": "enforce",
+      "meaning": "to make sure people follow a rule",
+      "ru": "следить за соблюдением"
+    },
+    {
+      "text": "legacy",
+      "lemma": "legacy",
+      "meaning": "something good that you leave for others to remember",
+      "ru": "наследие"
+    }
+  ],
+  "retell_points": [
+    "Maya sees a post about the library and shares it right away",
+    "Mr. Daniels notices the mayor's name is spelled wrong",
+    "They check the city website and find the letter is fake",
+    "Maya deletes her post and shares the truth",
+    "They make a new rule: wait and check the source first"
+  ],
+  "questions": [
+    "Have you ever shared or believed something online that turned out to be fake?",
+    "How do you check if a news story is true before you share it?",
+    "Do you think the book is usually better than the movie? Why or why not?"
+  ]
+}

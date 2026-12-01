@@ -1,0 +1,137 @@
+{
+  "id": "the-family-show-tape",
+  "order": 157,
+  "title": "The Family Show Tape",
+  "level": "C1",
+  "unit_id": "childhood-memories",
+  "summary": "Maya's mom mails a box of old stuff, and inside is a videotape of a childhood family tradition. Maya, Leo, Sam, and Mr. Daniels hunt for something to play it on, then decide to bring the show back.",
+  "paragraphs": [
+    "A big box showed up at the apartment on Saturday. Mom's note was taped on top: \"Found this in the garage. It's yours and Sam's now. Don't throw anything out!\" Maya plunged both arms in and pulled out a substantial pile of old drawings, a plastic sheriff badge, and a videotape. The label said, in Dad's handwriting, \"Family Show, 2004.\"",
+    "\"Leo, come look at this!\" she yelled.",
+    "Leo came over. \"Is that a real videotape?\" he asked. \"Okay, so how are we gonna watch it?\"",
+    "\"No idea.\" Maya shook her head. \"My mom is not selective at all. She keeps everything.\"",
+    "An hour later, Sam showed up, because Leo was cooking and Sam is always broke. He works part-time at a coffee shop and still can't afford groceries. \"Wait, the Family Show?\" he said, grabbing the tape. \"I was, like, six!\"",
+    "So they knocked on Mr. Daniels's door. He's a retired educator, and he's been kind of a mentor to everybody on the street since they moved in. \"A VCR? Of course I have one,\" he said. \"Come on in.\" Biscuit sniffed the tape like it was a snack. Mr. Daniels gave them premium seats on his couch, which basically means the ones without dog hair.",
+    "The picture was blurry, but it worked. On the screen, a bedsheet hung across the living room. \"The show always coincided with Thanksgiving weekend, when everybody was in town,\" Maya explained. \"Dad kept a strict rotation so nobody went first twice.\" Then little Sam marched out in a pirate hat, making a fierce face. \"I am Captain Sam! Give me your cookies!\" Sam covered his eyes. \"Turn it off. Please.\" \"No way,\" Leo said. \"This is gold.\"",
+    "Next came ten-year-old Maya. She had a giant scarf around her head, and she was holding the family dog's mouth open. \"I'm hungry,\" she said in a squeaky voice, dubbing him live. \"Feed me cheese.\" \"Wait, why the scarf?\" Leo asked. \"I had an ear infection,\" Maya said. \"I refused to take it off.\" Sam laughed so hard it took him a minute to catch his breath. The sound was so bad they had to strain to hear anything, but nobody cared.",
+    "\"We didn't have tablets,\" Sam said. \"We had a bedsheet.\" \"And our internet was so slow,\" Maya said. \"Broadband didn't get to our street until I was in middle school.\" Mr. Daniels laughed. \"When I was a kid, we had three channels, and we thought that was luxury.\" Leo, who works full-time on night shifts and was half asleep, said, \"Honestly, it looks like way more fun than my phone.\"",
+    "Maya sat up. \"Okay, what if we do a new Family Show? Tomorrow night? Any objections?\" \"Only if I get to be the pirate again,\" Sam said. \"I'll be the judge,\" said Mr. Daniels.",
+    "On Sunday, they hung a bedsheet between two bookshelves. Maya and Sam, a duo again after all these years, tried to dub Biscuit, but he fell asleep in the middle of the act. Leo came straight from work in his scrubs and did a cooking show with a spatula for a microphone. Mr. Daniels gave everybody a ten out of ten. Later, Sam looked at the box. \"I wonder what else is waiting in there,\" he said."
+  ],
+  "glossary": [
+    {
+      "text": "plunged",
+      "lemma": "plunge",
+      "meaning": "pushed something quickly and deeply into something",
+      "ru": "запустила, погрузила"
+    },
+    {
+      "text": "substantial",
+      "lemma": "substantial",
+      "meaning": "fairly large in amount",
+      "ru": "внушительная"
+    },
+    {
+      "text": "selective",
+      "lemma": "selective",
+      "meaning": "careful about choosing only certain things",
+      "ru": "разборчивая"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working fewer hours than a normal full job",
+      "ru": "на неполный день"
+    },
+    {
+      "text": "educator",
+      "lemma": "educator",
+      "meaning": "a teacher or someone who works in education",
+      "ru": "педагог"
+    },
+    {
+      "text": "mentor",
+      "lemma": "mentor",
+      "meaning": "an experienced person who gives advice and help",
+      "ru": "наставник"
+    },
+    {
+      "text": "premium",
+      "lemma": "premium",
+      "meaning": "better than regular, the best kind",
+      "ru": "лучшие"
+    },
+    {
+      "text": "coincided",
+      "lemma": "coincide",
+      "meaning": "happened at the same time as something",
+      "ru": "совпадало"
+    },
+    {
+      "text": "rotation",
+      "lemma": "rotation",
+      "meaning": "a system of taking turns in a fixed order",
+      "ru": "очередность"
+    },
+    {
+      "text": "fierce",
+      "lemma": "fierce",
+      "meaning": "looking angry and strong",
+      "ru": "свирепый"
+    },
+    {
+      "text": "infection",
+      "lemma": "infection",
+      "meaning": "an illness caused by germs",
+      "ru": "инфекция"
+    },
+    {
+      "text": "dubbing",
+      "lemma": "dub",
+      "meaning": "speaking in place of someone else's voice",
+      "ru": "озвучивая"
+    },
+    {
+      "text": "strain",
+      "lemma": "strain",
+      "meaning": "try very hard to do something, like hear",
+      "ru": "напрягаться"
+    },
+    {
+      "text": "Broadband",
+      "lemma": "broadband",
+      "meaning": "fast internet connection",
+      "ru": "широкополосный интернет"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working a normal, complete work schedule",
+      "ru": "на полный день"
+    },
+    {
+      "text": "objections",
+      "lemma": "objection",
+      "meaning": "reasons why someone disagrees or says no",
+      "ru": "возражения"
+    },
+    {
+      "text": "duo",
+      "lemma": "duo",
+      "meaning": "two people who do something together",
+      "ru": "дуэт"
+    }
+  ],
+  "retell_points": [
+    "Maya's mom sends a box with an old Family Show videotape",
+    "The roommates need a VCR and ask Mr. Daniels for help",
+    "They watch little Sam as a pirate and little Maya dubbing the dog",
+    "They talk about how childhood was different back then",
+    "They decide to put on a new Family Show"
+  ],
+  "questions": [
+    "Did your family have a tradition when you were a kid? What was it?",
+    "Have you ever found an old photo, video, or toy that brought back a lot of memories?",
+    "How is childhood today different from when you were a kid? Is it better or worse?"
+  ]
+}

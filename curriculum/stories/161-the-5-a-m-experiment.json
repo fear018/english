@@ -1,0 +1,157 @@
+{
+  "id": "the-5-a-m-experiment",
+  "order": 161,
+  "title": "The 5 A.M. Experiment",
+  "level": "C1",
+  "unit_id": "daily-routine",
+  "summary": "Maya reads a newsletter about 5 a.m. mornings and tries to copy it. After a few rough days, her friends help her build a routine that actually fits her life.",
+  "paragraphs": [
+    "Last month, Maya got a newsletter called \"Win Your Morning, Win Your Life.\" The guy writing it was a so-called productivity expert, but honestly, it was pretty compelling. Wake up at 5, write in a journal, go for a run, and you'll maximize your whole day.",
+    "\"I'm doing it,\" she told Leo that night. He was packing his lunch for his shift at the ER. \"Starting tomorrow. 5 a.m.\"",
+    "\"You? You hit snooze four times yesterday.\"\n\n\"That was the old Maya.\"",
+    "Day one went great. She wrote three pages, ran around the block in the dark, and took a cold shower. She screamed a little. At work, she got to her desk before anyone else. Priya, a project coordinator who is very vocal about her love of color-coded calendars, raised an eyebrow. \"Who are you, and where's Maya?\"",
+    "By day three, though, Maya was a mess. In the Wednesday meeting, her eyes kept closing. She was basically absent, even though she was sitting right there. When someone asked about the new layout, she said, \"Yeah, totally,\" and Priya kicked her under the table. Her output that afternoon was pretty much zero. She stared at the same button for an hour.",
+    "After work, Priya took her to get coffee. \"How much are you sleeping?\"",
+    "\"Like, five hours. But the guy says...\"",
+    "\"Is he a full-time sleep doctor?\"",
+    "\"He has a podcast.\"",
+    "\"Maya.\" Priya laughed. \"He doesn't know you. Pick one small chunk of his plan and try that.\"",
+    "That night, Maya told Leo the whole story while he stirred his superb garlic pasta. It hurt her ego a little to say it out loud. \"So I'm tired and I feel like a failure.\"",
+    "\"Okay, here's the thing,\" Leo said. \"Night shifts taught me one thing. Your body doesn't care about 5 a.m. It cares about frequency. Same time, every day. That's what stabilizes you.\"",
+    "\"Wow. Dr. Leo.\"",
+    "\"I'm not going to prescribe anything. But my remedy is simple: go to bed before midnight.\"",
+    "\"Before midnight? I have no energy whatsoever after ten. I'm just not in bed.\"",
+    "\"Exactly. So what's keeping you up?\" Maya thought about it. \"My phone. I scroll for, like, two hours.\" \"There's your underlying problem. Not the alarm.\"",
+    "So she made a new plan. She'd slash her scrolling time in half and be in bed by midnight. She'd wake up at 6:45, and she'd keep only one habit from the newsletter: ten minutes with coffee on the balcony, no phone. She even put the phone on the dresser, across the room, so she had to get up.",
+    "It wasn't perfect. On Monday she was ten minutes late anyway, because, well, she's Maya. But by Friday she'd made it to the balcony four days in a row. Mr. Daniels walked by with his dog, Biscuit, and waved up at her. \"You're up early!\" he called. \"It's almost seven,\" she said. \"That's early for me.\" \"Then keep it up!\"",
+    "She raised her coffee mug at him and smiled. Ten quiet minutes, no screen, and a sleepy dog down below. It was a pretty good way to start the day."
+  ],
+  "glossary": [
+    {
+      "text": "newsletter",
+      "lemma": "newsletter",
+      "meaning": "an email sent regularly to people who signed up",
+      "ru": "рассылка"
+    },
+    {
+      "text": "so-called",
+      "lemma": "so-called",
+      "meaning": "called that, but maybe not really deserving the name",
+      "ru": "так называемый"
+    },
+    {
+      "text": "compelling",
+      "lemma": "compelling",
+      "meaning": "interesting and convincing, hard to ignore",
+      "ru": "убедительный"
+    },
+    {
+      "text": "maximize",
+      "lemma": "maximize",
+      "meaning": "get the most possible out of something",
+      "ru": "максимально использовать"
+    },
+    {
+      "text": "coordinator",
+      "lemma": "coordinator",
+      "meaning": "person who organizes people and tasks for a project",
+      "ru": "координатор"
+    },
+    {
+      "text": "vocal",
+      "lemma": "vocal",
+      "meaning": "open and loud about your opinions or feelings",
+      "ru": "открыто заявляющий"
+    },
+    {
+      "text": "absent",
+      "lemma": "absent",
+      "meaning": "not paying attention, even if physically present",
+      "ru": "отсутствующий"
+    },
+    {
+      "text": "output",
+      "lemma": "output",
+      "meaning": "the amount of work you produce",
+      "ru": "результат работы"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "doing something as your main, whole-day job",
+      "ru": "штатный"
+    },
+    {
+      "text": "chunk",
+      "lemma": "chunk",
+      "meaning": "a smaller part of something bigger",
+      "ru": "часть"
+    },
+    {
+      "text": "superb",
+      "lemma": "superb",
+      "meaning": "excellent, really great",
+      "ru": "превосходный"
+    },
+    {
+      "text": "ego",
+      "lemma": "ego",
+      "meaning": "your sense of pride in yourself",
+      "ru": "самолюбие"
+    },
+    {
+      "text": "frequency",
+      "lemma": "frequency",
+      "meaning": "how often something happens",
+      "ru": "регулярность"
+    },
+    {
+      "text": "stabilizes",
+      "lemma": "stabilize",
+      "meaning": "makes something steady and less up and down",
+      "ru": "стабилизирует"
+    },
+    {
+      "text": "prescribe",
+      "lemma": "prescribe",
+      "meaning": "officially tell a patient to take a medicine or treatment",
+      "ru": "выписывать"
+    },
+    {
+      "text": "remedy",
+      "lemma": "remedy",
+      "meaning": "a way to fix a problem",
+      "ru": "средство"
+    },
+    {
+      "text": "whatsoever",
+      "lemma": "whatsoever",
+      "meaning": "at all, of any kind (used for emphasis)",
+      "ru": "вообще никакой"
+    },
+    {
+      "text": "underlying",
+      "lemma": "underlying",
+      "meaning": "real and basic, but not obvious at first",
+      "ru": "глубинный"
+    },
+    {
+      "text": "slash",
+      "lemma": "slash",
+      "meaning": "cut something down by a lot",
+      "ru": "резко сократить"
+    }
+  ],
+  "retell_points": [
+    "Maya reads a newsletter and decides to wake up at 5 a.m.",
+    "The first day goes great, but by day three she's exhausted at work",
+    "Priya tells her to try just one small chunk of the plan",
+    "Leo explains that a regular schedule matters more than the hour",
+    "Maya builds a realistic routine and enjoys her morning coffee on the balcony"
+  ],
+  "questions": [
+    "Have you ever tried to copy someone else's routine? How did it go?",
+    "What time do you usually wake up, and is that the best time for you?",
+    "What's one small habit you'd like to build or break right now?"
+  ]
+}
