@@ -1,0 +1,111 @@
+{
+  "id": "coach-maya",
+  "order": 15,
+  "title": "Coach Maya",
+  "level": "B1",
+  "unit_id": "sport-and-fitness",
+  "summary": "Maya volunteers to help Mr. Daniels coach a kids' soccer team that never wins. She doesn't know the sport, but she figures out a way to help.",
+  "paragraphs": [
+    "Mr. Daniels was sitting on his porch with Biscuit when Maya walked by on Saturday morning. \"Maya! Just the person I need,\" he said. \"I need a volunteer.\" \"For what?\" she asked. \"I coach the kids' soccer team in the neighborhood. The Tigers. We've lost six games in a row, and my assistant coach just moved to Denver.\"",
+    "\"Mr. Daniels, I've never played soccer. I'm a designer.\" \"That's fine. You're good with kids, and my knees aren't what they used to be.\" Biscuit barked like he agreed. Honestly, Maya didn't know how to say no.",
+    "The next game was at the park, and Maya showed up ten minutes late, of course. Her brother Sam came along because Mr. Daniels paid his helpers in pizza, and Sam was broke again. The Tigers wore old yellow uniforms that were way too big for them, and they lost 5-0. Afterward, a boy named Marcus bit his lip. \"We're just bad,\" he said. \"It's pretty unlikely we'll ever win.\" \"Nobody's bad at nine,\" Maya said. It wasn't her best line.",
+    "That night she watched the video she'd filmed on her phone. She watched it three times and tried to analyze it like a design problem. Then she saw it. \"Sam, come look. Every kid runs to the ball at the same time. It's like a bunch of bees.\" \"Yeah, that's pretty much all kids' soccer,\" Sam said. \"Maybe. But what if each kid had a job?\"",
+    "On Tuesday it rained, so they moved practice into the school gym. It was their first indoor practice ever. Maya taped colored paper on the floor. \"Okay, Ava, you're the blue spot. Your job is to stay there and wait for the ball.\" \"That's boring,\" Ava said. \"Trust me. Boring wins games.\" Sam ran the passing drills, and the noise in that gym was unreal, with sneakers squeaking and kids yelling. Mr. Daniels watched from the bench. \"Where did you learn this?\" he asked. \"YouTube, mostly,\" Maya said.",
+    "On game day, the Tigers were down 1-0 at halftime, and dust was flying everywhere. Then Marcus got the ball, looked up, and passed it right to the blue spot. Ava was standing there, just like Maya had told her. She kicked it, and it went in! The parents went crazy. Maya jumped up and down so hard she dropped her coffee.",
+    "A few minutes later, Biscuit slipped off his leash and ran onto the field. He grabbed the ball and took off while everybody laughed. It took five minutes to get it back. \"Okay, that's the highlight of the whole season,\" Sam said. \"I can't believe how competitive I'm getting over nine-year-olds,\" Maya said.",
+    "The Tigers lost 2-1, but nobody cared. Marcus ran up to Maya with a huge smile. \"That was our best game ever!\" \"You were great,\" she told him. Mr. Daniels patted her on the shoulder. \"You're a natural, Maya. Can you commit to the whole season?\"",
+    "Maya thought about it for about two seconds. \"Only if I get a whistle.\" \"And pizza,\" Sam said."
+  ],
+  "glossary": [
+    {
+      "text": "volunteer",
+      "lemma": "volunteer",
+      "meaning": "a person who offers to do a job without pay",
+      "ru": "доброволец"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area near your home where people live",
+      "ru": "район"
+    },
+    {
+      "text": "uniforms",
+      "lemma": "uniform",
+      "meaning": "matching clothes worn by a team",
+      "ru": "форма"
+    },
+    {
+      "text": "bit his lip",
+      "lemma": "lip",
+      "meaning": "pressed his lip with his teeth because he felt upset",
+      "ru": "закусил губу"
+    },
+    {
+      "text": "unlikely",
+      "lemma": "unlikely",
+      "meaning": "not probable; probably not going to happen",
+      "ru": "маловероятно"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look at something carefully to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "bees",
+      "lemma": "bee",
+      "meaning": "small flying insects that make honey",
+      "ru": "пчелы"
+    },
+    {
+      "text": "indoor",
+      "lemma": "indoor",
+      "meaning": "inside a building",
+      "ru": "в помещении"
+    },
+    {
+      "text": "noise",
+      "lemma": "noise",
+      "meaning": "loud, unpleasant sound",
+      "ru": "шум"
+    },
+    {
+      "text": "dust",
+      "lemma": "dust",
+      "meaning": "dry dirt in tiny pieces in the air",
+      "ru": "пыль"
+    },
+    {
+      "text": "highlight",
+      "lemma": "highlight",
+      "meaning": "the best or most exciting part of something",
+      "ru": "главный момент"
+    },
+    {
+      "text": "competitive",
+      "lemma": "competitive",
+      "meaning": "really wanting to win",
+      "ru": "азартный"
+    },
+    {
+      "text": "commit",
+      "lemma": "commit",
+      "meaning": "promise to give your time to something",
+      "ru": "обязаться"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels asks Maya to help coach the Tigers",
+    "The team loses 5-0 and Marcus feels bad",
+    "Maya watches the video and sees all the kids chase the ball",
+    "She gives each kid a spot and they practice in the gym",
+    "The Tigers score, Biscuit runs onto the field, and Mr. Daniels asks Maya to stay"
+  ],
+  "questions": [
+    "Have you ever helped coach or teach kids? How did it go?",
+    "Do you prefer team sports or individual sports? Why?",
+    "What would you do if your team kept losing?"
+  ]
+}

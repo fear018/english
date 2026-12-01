@@ -1,0 +1,200 @@
+{
+  "id": "the-tin-under-the-stump",
+  "order": 17,
+  "title": "The Tin Under the Stump",
+  "level": "B1",
+  "unit_id": "childhood-memories",
+  "summary": "Maya and Sam rush to their old backyard to dig up a time capsule before the new owners build a pool. What they find is funny, and a little sweet.",
+  "paragraphs": [
+    "Last Saturday, Maya's mom called with some news. \"The buyers want to put in a pool, honey. They're going to dig up the whole backyard. Didn't you and Sam bury something back there once?\"",
+    "Maya almost dropped her coffee. \"The time capsule! Oh my gosh, I totally forgot about that.\"",
+    "She called her brother right away. Sam is 21 and always broke, so his first question was, \"Is there any money in it?\" \"Kind of. I made our own currency, remember?\" \"Sam Dollars! Obviously. I was the richest kid in the neighborhood.\" \"You were the only one who used them,\" Maya said. \"Come on, I'll drive.\"",
+    "Two hours later, they were standing in their old backyard. Everything looked so much smaller. Mom waved from the porch with a pitcher of old-fashioned lemonade.",
+    "\"Okay, it was under the big oak tree,\" Maya said. \"There's no tree.\" \"That's the stump, Sam.\" \"Oh. Right.\" He looked around. \"We measured from the swing. Ten big steps.\"",
+    "\"The swing's gone too.\" Maya laughed. \"We called it the Great Treasure Expedition. You drew a map, remember?\" \"I was six! My map was a big X and a dog.\"",
+    "They tried to locate the spot for almost an hour. Sam dug three holes, and Maya dug two. They found a rock, a bottle cap, and one very confused worm.",
+    "\"I doubt we're ever going to find it,\" Sam said, wiping his face. \"And this heat is killing me.\" Then Maya's shovel hit something hard.",
+    "It was a cookie tin about the size of a shoebox, fastened with a hundred rubber bands and a ton of tape. They sat on the grass and opened it.",
+    "\"Ah, look at this!\" Sam held up a drawing of a kid in a crown. \"Prince Samuel the Brave?\" \"You made me draw that. You said a prince needed a horse.\"",
+    "Under the drawing was a poem. \"I wanted to be a poet back then,\" Maya said. \"I thought I had so much talent.\"",
+    "Sam read it out loud. \"'Oh Fluffy, your fur is soft, your breath is bad.'\" \"Okay, give me that. Do me a favor and don't tell anyone.\"",
+    "At the bottom of the tin was a little jar of gray powder. The label said, \"WARNING! POISONOUS! DO NOT TOUCH!\" \"What is that?\" Sam asked.",
+    "\"Oh no.\" Maya started laughing. \"That's from the kitchen explosion the previous summer. I mixed baking soda, vinegar, and everything else I could find. Mom wanted an explanation for weeks.\" \"So it's not poison?\" \"It's just old baking soda, Sam.\"",
+    "Sam found something else, a folded envelope. On the front it said, \"Open when Sam is rich.\" Inside was a five-dollar bill and a note. \"Dear Sam, here's some money for when you're rich. Don't spend it all in one place. Love, Maya, age 13.\"",
+    "Sam stared at her. \"You gave me five dollars?\" \"I guess I was nice back then.\"",
+    "\"This is the best profit I've made all year.\" He took a photo of the note. \"Evidence. You owe me interest.\" \"Here's my offer: dinner instead,\" Maya said. \"Deal.\"",
+    "Her phone buzzed. It was Mom: \"Are you two coming? There's plenty of lemonade, and the pool guys come at four!\"",
+    "Maya found one more note stuck to the inside of the lid, in her own messy handwriting. \"Dear future Maya, I hope you're not late for everything.\"",
+    "\"Ha!\" Sam said. \"That's a long distance to drive for a jar of dust and a bad poem.\" \"It was worth it,\" Maya said, and she meant it. She put the lid back on the tin. \"Come on, we're late.\""
+  ],
+  "glossary": [
+    {
+      "text": "bury",
+      "lemma": "bury",
+      "meaning": "to put something in the ground and cover it",
+      "ru": "закопать"
+    },
+    {
+      "text": "currency",
+      "lemma": "currency",
+      "meaning": "the money used in a place or a game",
+      "ru": "валюта"
+    },
+    {
+      "text": "Obviously",
+      "lemma": "obviously",
+      "meaning": "in a way that is easy to see or understand",
+      "ru": "очевидно"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "made the way people did it a long time ago",
+      "ru": "старомодный"
+    },
+    {
+      "text": "Expedition",
+      "lemma": "expedition",
+      "meaning": "an exciting trip to find or explore something",
+      "ru": "экспедиция"
+    },
+    {
+      "text": "locate",
+      "lemma": "locate",
+      "meaning": "to find where something is",
+      "ru": "найти место"
+    },
+    {
+      "text": "doubt",
+      "lemma": "doubt",
+      "meaning": "to think something is probably not true",
+      "ru": "сомневаться"
+    },
+    {
+      "text": "heat",
+      "lemma": "heat",
+      "meaning": "very hot weather",
+      "ru": "жара"
+    },
+    {
+      "text": "size",
+      "lemma": "size",
+      "meaning": "how big something is",
+      "ru": "размер"
+    },
+    {
+      "text": "fastened",
+      "lemma": "fasten",
+      "meaning": "closed tightly so it stays shut",
+      "ru": "закрепленный"
+    },
+    {
+      "text": "prince",
+      "lemma": "prince",
+      "meaning": "the son of a king or queen",
+      "ru": "принц"
+    },
+    {
+      "text": "poet",
+      "lemma": "poet",
+      "meaning": "a person who writes poems",
+      "ru": "поэт"
+    },
+    {
+      "text": "talent",
+      "lemma": "talent",
+      "meaning": "a natural ability to do something well",
+      "ru": "талант"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "powder",
+      "lemma": "powder",
+      "meaning": "dry stuff made of very small pieces",
+      "ru": "порошок"
+    },
+    {
+      "text": "WARNING",
+      "lemma": "warning",
+      "meaning": "a sign that tells you about danger",
+      "ru": "предупреждение"
+    },
+    {
+      "text": "POISONOUS",
+      "lemma": "poisonous",
+      "meaning": "able to make you sick or kill you",
+      "ru": "ядовитый"
+    },
+    {
+      "text": "explosion",
+      "lemma": "explosion",
+      "meaning": "a sudden loud burst or big mess",
+      "ru": "взрыв"
+    },
+    {
+      "text": "previous",
+      "lemma": "previous",
+      "meaning": "the one before this one",
+      "ru": "предыдущий"
+    },
+    {
+      "text": "explanation",
+      "lemma": "explanation",
+      "meaning": "reasons that tell why something happened",
+      "ru": "объяснение"
+    },
+    {
+      "text": "profit",
+      "lemma": "profit",
+      "meaning": "money you gain, more than you had",
+      "ru": "выгода"
+    },
+    {
+      "text": "Evidence",
+      "lemma": "evidence",
+      "meaning": "proof that something is true",
+      "ru": "доказательство"
+    },
+    {
+      "text": "offer",
+      "lemma": "offer",
+      "meaning": "to say you will give or do something",
+      "ru": "предложить"
+    },
+    {
+      "text": "plenty",
+      "lemma": "plenty",
+      "meaning": "a lot, more than enough",
+      "ru": "много"
+    },
+    {
+      "text": "distance",
+      "lemma": "distance",
+      "meaning": "how far it is from one place to another",
+      "ru": "расстояние"
+    }
+  ],
+  "retell_points": [
+    "Mom calls: the new owners will dig up the backyard, and Maya remembers the time capsule",
+    "Maya and Sam drive to the old house but can't find the spot because the tree and swing are gone",
+    "After an hour of digging, Maya's shovel hits a cookie tin",
+    "They find old drawings, a bad poem, and a jar labeled poisonous that's just baking soda",
+    "Sam gets the five dollars Maya left him, and they head back to Mom's lemonade"
+  ],
+  "questions": [
+    "Have you ever kept something from your childhood, like a toy or a drawing? Why did you keep it?",
+    "What would you put in a time capsule today, and who would you want to open it?",
+    "What's a game or a hobby you loved as a kid that kids don't do much anymore?"
+  ]
+}

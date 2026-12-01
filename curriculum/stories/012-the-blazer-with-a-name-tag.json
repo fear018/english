@@ -1,0 +1,155 @@
+{
+  "id": "the-blazer-with-a-name-tag",
+  "order": 12,
+  "title": "The Blazer with a Name Tag",
+  "level": "B2",
+  "unit_id": "shopping-and-money",
+  "summary": "Sam needs something to wear to a job interview, so Maya helps him bargain for a used blazer at a flea market. Then they run into Mr. Daniels, who recognizes it right away.",
+  "paragraphs": [
+    "Sam called Maya on Saturday morning, and he sounded stressed. \"I got an interview for a summer gig at a design studio,\" he said. \"It's on Monday. And I have nothing to wear.\"\n\"Sam, that's great! Congrats!\" Maya said. \"But don't you already owe me seventy bucks?\"\n\"I know, I know. I'm not gonna beg. I just need a jacket. A cheap one.\"",
+    "So they met at the flea market that afternoon. Maya was actually prompt for once, and Sam said it was a miracle. There was a huge selection of stuff: a dozen racks of used clothes, boxes of old records, and a guy selling cameras. Sam found a gray wool blazer with big brown buttons and held it up.\n\"It's kind of old-fashioned,\" he said.\n\"It's unique,\" Maya said. \"Trust my judgement. And don't take this as criticism, but your closet is all hoodies.\"",
+    "The seller looked at them. \"Eighty bucks.\"\n\"Eighty? That's shocking,\" Maya said. She was a smooth talker, and she loved a good negotiation. \"He's a student. He's an applicant for his first real job. How about forty?\"\n\"Fifty-five.\"\n\"Forty-five, and we'll tell all our friends about your booth.\"\nThe guy laughed. \"Fine. Forty-five.\"\nSam was so relieved. But he only had twelve dollars, so Maya paid the rest. \"Okay, now I owe you, like, a hundred and three,\" he said.\n\"I'm keeping a list,\" Maya said.",
+    "On the way home, they ran into Mr. Daniels and Biscuit. Biscuit sniffed Sam's shoes. Mr. Daniels didn't say hi. He just stared at the blazer.\n\"Where did you get that?\"\n\"At the flea market,\" Sam said. \"Why? Is something wrong?\"\nMr. Daniels turned the collar over. There was a tiny name tag inside: R. DANIELS.\n\"That's mine,\" he said. \"My wife gave away a bag of my old clothes last spring. I wore that jacket every day when I taught, for thirty years.\"\n\"Oh no, I'm so sorry,\" Sam said. \"I can give it back. Really.\"",
+    "\"I don't need an apology, son. It looks better on you.\" Mr. Daniels checked the pocket and pulled out a little piece of chalk. \"Ha! Still in there. I was horrible about cleaning that thing. Keep it, but get it dry cleaned. It smells like chalk and old coffee.\"\nThe dry cleaning cost an additional twelve dollars, so Maya's list got longer.",
+    "On Monday it was ninety-eight degrees in Austin, which is particularly bad for a wool blazer. Sam sweated like crazy, but he kept it on the whole time. That night he called Maya.\n\"I got the gig!\" he said. \"They said I was the only applicant who wore a blazer in July. They said it took courage.\"\n\"It took stupidity,\" Maya said. \"But I'll take it.\"\n\"When I get my first paycheck, I'll pay you back. And I'll buy Mr. Daniels a coffee.\"\n\"Get him two,\" Maya said. \"One for Biscuit.\""
+  ],
+  "glossary": [
+    {
+      "text": "gig",
+      "lemma": "gig",
+      "meaning": "a short job, often for a set time",
+      "ru": "подработка"
+    },
+    {
+      "text": "owe",
+      "lemma": "owe",
+      "meaning": "have to pay money back to someone",
+      "ru": "быть должным"
+    },
+    {
+      "text": "beg",
+      "lemma": "beg",
+      "meaning": "ask for something in a desperate way",
+      "ru": "умолять"
+    },
+    {
+      "text": "prompt",
+      "lemma": "prompt",
+      "meaning": "on time, not late",
+      "ru": "пунктуальный"
+    },
+    {
+      "text": "selection",
+      "lemma": "selection",
+      "meaning": "a group of things you can choose from",
+      "ru": "выбор"
+    },
+    {
+      "text": "dozen",
+      "lemma": "dozen",
+      "meaning": "twelve, or about twelve",
+      "ru": "дюжина"
+    },
+    {
+      "text": "wool",
+      "lemma": "wool",
+      "meaning": "warm material made from sheep hair",
+      "ru": "шерсть"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern, from an earlier time",
+      "ru": "старомодный"
+    },
+    {
+      "text": "unique",
+      "lemma": "unique",
+      "meaning": "special, not like anything else",
+      "ru": "уникальный"
+    },
+    {
+      "text": "judgement",
+      "lemma": "judgement",
+      "meaning": "your ability to decide what is good or right",
+      "ru": "вкус, суждение"
+    },
+    {
+      "text": "criticism",
+      "lemma": "criticism",
+      "meaning": "saying what you think is wrong with something",
+      "ru": "критика"
+    },
+    {
+      "text": "shocking",
+      "lemma": "shocking",
+      "meaning": "so surprising or bad that it upsets you",
+      "ru": "возмутительный"
+    },
+    {
+      "text": "smooth",
+      "lemma": "smooth",
+      "meaning": "good at talking to people in an easy way",
+      "ru": "ловкий"
+    },
+    {
+      "text": "negotiation",
+      "lemma": "negotiation",
+      "meaning": "talking to agree on a price or deal",
+      "ru": "торг"
+    },
+    {
+      "text": "applicant",
+      "lemma": "applicant",
+      "meaning": "a person who asks for a job",
+      "ru": "кандидат"
+    },
+    {
+      "text": "relieved",
+      "lemma": "relieved",
+      "meaning": "happy because a worry is gone",
+      "ru": "с облегчением"
+    },
+    {
+      "text": "apology",
+      "lemma": "apology",
+      "meaning": "words you say when you're sorry",
+      "ru": "извинение"
+    },
+    {
+      "text": "horrible",
+      "lemma": "horrible",
+      "meaning": "very bad",
+      "ru": "ужасный"
+    },
+    {
+      "text": "additional",
+      "lemma": "additional",
+      "meaning": "extra, more than before",
+      "ru": "дополнительный"
+    },
+    {
+      "text": "particularly",
+      "lemma": "particularly",
+      "meaning": "especially",
+      "ru": "особенно"
+    },
+    {
+      "text": "courage",
+      "lemma": "courage",
+      "meaning": "being brave when something is scary",
+      "ru": "смелость"
+    }
+  ],
+  "retell_points": [
+    "Sam needs something to wear to his interview and owes Maya money",
+    "They find a wool blazer at the flea market and Maya bargains the price down",
+    "Mr. Daniels sees the blazer and finds his name tag inside",
+    "Sam wears it to the hot interview and gets the gig"
+  ],
+  "questions": [
+    "Have you ever bought something secondhand? What was it, and would you do it again?",
+    "Are you good at bargaining, or do you feel awkward about it? Why?",
+    "What would you do if you found out something you bought used once belonged to someone you know?"
+  ]
+}

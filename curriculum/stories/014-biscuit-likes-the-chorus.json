@@ -1,0 +1,178 @@
+{
+  "id": "biscuit-likes-the-chorus",
+  "order": 14,
+  "title": "Biscuit Likes the Chorus",
+  "level": "B2",
+  "unit_id": "hobbies-music-art",
+  "summary": "Maya buys a cheap ukulele and drives Leo crazy while she learns it. Then Mr. Daniels and his howling dog Biscuit help her find the nerve to play at the block party.",
+  "paragraphs": [
+    "Maya found the ukulele at a thrift store on Saturday. It was only twenty dollars, a real bargain, and it still had a little sun sticker on the back. She accidentally knocked over a shelf of mugs while she was grabbing it, but the cashier just laughed. \"Don't worry about it. Everybody breaks something in here.\"",
+    "\"Is that a ukulele?\" Leo asked when she got home. \"Yep. I'm gonna learn it.\" \"Didn't you quit the guitar after two weeks?\" \"That was different! The guitar was a total failure. This one's small and cute.\" \"Okay, just remember I sleep during the day.\"",
+    "For three days, she watched videos and practiced the same four chords. The F chord was a real battle, and the rhythm was almost as bad. Every time she strummed and sang at the same time, she'd speed up like she was late for something. Which, to be fair, was pretty normal for her.",
+    "On Wednesday morning, Leo came home from a twelve-hour shift and found her playing in the kitchen. \"Maya. I love you, but this is kind of rough for me. I need to sleep.\" \"Sorry! I'll go outside.\"",
+    "She sat on the front steps and started playing again. Mr. Daniels came down the sidewalk with Biscuit, and the second she hit the chorus, Biscuit sat down and started to howl. \"Oh no, is he okay?\" \"He's fine,\" Mr. Daniels said. \"His mom used to win the howling contest at the county fair. It's genetic.\" He listened for a minute. \"Honestly? Your rhythm's somewhat all over the place. But Biscuit's a tough critic, and he likes it.\" \"Thanks, I think.\"",
+    "\"Don't rush,\" he said. \"Tap your foot and count out loud. Strumming's like walking. You don't sprint.\" She tried it, and it actually worked. \"Okay, that's way better!\" \"Good. Now, the block party's on Saturday. You should play.\" \"No way. I don't have the nerve.\" \"I taught teenagers for thirty-five years. Nerve is just practice. Besides, I dare you.\" Maya laughed. \"Fine. But if I freeze, it's your fault.\"",
+    "On Saturday, someone had hung little flags across the street, and a cornhole tournament was already going on by the grill. Maya picked an easy song with a catchy hook. It wasn't exactly elegant, and it definitely wasn't complex. It was just four chords. Her hands were shaking as she sat down on a folding chair. She tapped her foot and counted in her head.",
+    "Halfway through, she nailed the F chord. Then, right at the chorus, Biscuit threw his head back and howled. Everybody cracked up, and a few phones flashed. Maya kept going. She didn't rush once.",
+    "When she finished, strangers came over to say hi. A little kid asked, \"Do you have an album?\" \"Not yet,\" Maya said. Leo, half asleep in a hoodie, clapped louder than anybody. \"Okay, that was actually good.\" Mr. Daniels grinned. \"You deserve it.\" Maya couldn't stop smiling. She felt a lot of pride, because for once she'd actually accomplished something she started.",
+    "\"Just not at eight a.m., okay?\" Leo said. \"Deal,\" Maya said. Biscuit howled one more time, like he agreed."
+  ],
+  "glossary": [
+    {
+      "text": "bargain",
+      "lemma": "bargain",
+      "meaning": "something you buy for much less than its usual price",
+      "ru": "выгодная покупка"
+    },
+    {
+      "text": "accidentally",
+      "lemma": "accidentally",
+      "meaning": "by mistake, without meaning to",
+      "ru": "случайно"
+    },
+    {
+      "text": "failure",
+      "lemma": "failure",
+      "meaning": "something that doesn't work or doesn't succeed",
+      "ru": "провал"
+    },
+    {
+      "text": "battle",
+      "lemma": "battle",
+      "meaning": "a long, hard struggle with something difficult",
+      "ru": "борьба"
+    },
+    {
+      "text": "rhythm",
+      "lemma": "rhythm",
+      "meaning": "the steady pattern of beats in music",
+      "ru": "ритм"
+    },
+    {
+      "text": "county",
+      "lemma": "county",
+      "meaning": "a local region in the US, smaller than a state",
+      "ru": "округ"
+    },
+    {
+      "text": "genetic",
+      "lemma": "genetic",
+      "meaning": "passed from parents to children in the family",
+      "ru": "наследственный"
+    },
+    {
+      "text": "somewhat",
+      "lemma": "somewhat",
+      "meaning": "a little, to some degree",
+      "ru": "отчасти"
+    },
+    {
+      "text": "tough",
+      "lemma": "tough",
+      "meaning": "hard to please or impress",
+      "ru": "строгий"
+    },
+    {
+      "text": "critic",
+      "lemma": "critic",
+      "meaning": "a person who judges music, art or movies",
+      "ru": "критик"
+    },
+    {
+      "text": "rush",
+      "lemma": "rush",
+      "meaning": "do something too fast",
+      "ru": "спешить"
+    },
+    {
+      "text": "nerve",
+      "lemma": "nerve",
+      "meaning": "the courage to do something scary",
+      "ru": "смелость"
+    },
+    {
+      "text": "dare",
+      "lemma": "dare",
+      "meaning": "challenge someone to do something scary",
+      "ru": "бросать вызов"
+    },
+    {
+      "text": "flags",
+      "lemma": "flag",
+      "meaning": "pieces of colored cloth used as decoration",
+      "ru": "флажки"
+    },
+    {
+      "text": "tournament",
+      "lemma": "tournament",
+      "meaning": "a game competition with many players or teams",
+      "ru": "турнир"
+    },
+    {
+      "text": "hook",
+      "lemma": "hook",
+      "meaning": "a catchy part of a song you remember",
+      "ru": "запоминающийся мотив"
+    },
+    {
+      "text": "elegant",
+      "lemma": "elegant",
+      "meaning": "graceful and stylish",
+      "ru": "изящный"
+    },
+    {
+      "text": "complex",
+      "lemma": "complex",
+      "meaning": "complicated, with many parts",
+      "ru": "сложный"
+    },
+    {
+      "text": "flashed",
+      "lemma": "flash",
+      "meaning": "gave off a quick bright light",
+      "ru": "вспыхивали"
+    },
+    {
+      "text": "strangers",
+      "lemma": "stranger",
+      "meaning": "people you don't know",
+      "ru": "незнакомцы"
+    },
+    {
+      "text": "album",
+      "lemma": "album",
+      "meaning": "a collection of songs released together",
+      "ru": "альбом"
+    },
+    {
+      "text": "deserve",
+      "lemma": "deserve",
+      "meaning": "earn something because of what you did",
+      "ru": "заслуживать"
+    },
+    {
+      "text": "pride",
+      "lemma": "pride",
+      "meaning": "a good feeling about something you did",
+      "ru": "гордость"
+    },
+    {
+      "text": "accomplished",
+      "lemma": "accomplish",
+      "meaning": "finished or achieved something",
+      "ru": "достигла"
+    }
+  ],
+  "retell_points": [
+    "Maya buys a cheap ukulele and Leo isn't thrilled",
+    "She practices and can't keep the rhythm",
+    "Leo needs sleep, so she plays outside and Biscuit howls",
+    "Mr. Daniels teaches her to slow down and dares her to play at the block party",
+    "She plays, Biscuit howls at the chorus, and everyone loves it"
+  ],
+  "questions": [
+    "Have you ever picked up a hobby and quit after a few weeks? What happened?",
+    "What would you do if a neighbor dared you to perform in front of people?",
+    "Do you play an instrument, or would you like to learn one? Which one?"
+  ]
+}

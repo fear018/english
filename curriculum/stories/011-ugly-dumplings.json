@@ -1,0 +1,176 @@
+{
+  "id": "ugly-dumplings",
+  "order": 11,
+  "title": "Ugly Dumplings",
+  "level": "B1",
+  "unit_id": "food-and-cooking",
+  "summary": "Maya tries to make dumplings for her broke little brother Sam, but the dough is a disaster. Leo and Mr. Daniels help turn the ugly dumplings into a great Sunday dinner.",
+  "paragraphs": [
+    "Sam showed up on Sunday looking tired. He was broke again, and he'd been eating instant noodles all week. \"Honestly, I'm so sick of noodles,\" he said. \"My bank account looks crazy right now.\"",
+    "\"Don't worry,\" Maya said. \"I'm making dumplings tonight. I watched a video.\" \"You? Cooking?\" \"Hey, I can follow a recipe.\"",
+    "She combined flour and water in a bowl. The dough was way too sticky, so she added more flour. Then it was too dry. She was in a hurry because Sam kept saying he was starving, and the pressure was getting to her. Soon there was flour on every surface in the kitchen.",
+    "Then Leo's door opened. He'd just gotten home from a night shift at the ER, and he was barely able to keep his eyes open. He looked around. \"I've never seen such a mess. What happened?\" \"I'm making dumplings,\" Maya said. \"It's not going great.\" \"I can see that.\" Leo washed his hands. \"Okay, let me assist before it gets worse. First trick: the dough has to rest for thirty minutes.\" \"Thirty minutes? Sam's going to fall over.\" \"I'll live,\" Sam said.",
+    "While the dough rested, Leo made the filling with pork, cabbage, and ginger. \"Don't bother weighing anything,\" he told her. \"Just taste it.\" Then he showed her the technique. \"Roll each shell thin. Put a little filling in the middle, fold it in half, and press the edges.\" Maya's first dumpling looked like a tiny pillow with a stomachache. \"That's ugly,\" Sam said. \"It's my first one!\" Soon she had a whole row of them, and every single one looked different. \"The hardest task is not putting in too much filling,\" Leo said, and he went back to his coffee.",
+    "Someone knocked on the door. It was Mr. Daniels, with Biscuit. \"I could smell ginger from the hallway,\" he said. \"Is that dumplings?\" \"Want to stay and eat?\" Maya asked. \"I'd love to. My mom used to make a version of these, an old folk recipe. She never mentioned the exact amounts. She just said you have to feel it.\" Biscuit sat down next to the stove and stared at the pot. \"Don't try to ignore him,\" Mr. Daniels said. \"He'll stare all night.\"",
+    "Maya had made about forty dumplings. She hadn't intended to make so many, but she couldn't stop. One burst open in the water, but the rest held together. Despite their ugly shapes, they smelled amazing. Sam took a bite, and his eyes got big. \"Wait. These are so good. I'm amazed.\" \"Really?\" \"Really. Why do you look so surprised?\" \"Because I'm surprised!\" Maya laughed. \"Okay, I'll admit it. Leo did half the work.\" \"More like eighty percent,\" Leo said.",
+    "Mr. Daniels held up a dumpling. \"Ugly but delicious. Just like my first car.\" Sam asked if he could come back next Sunday. \"Only if you wash the dishes,\" Leo said. \"Deal,\" said Sam. Under the table, Biscuit got a small piece of plain pork, and he was the happiest one in the room."
+  ],
+  "glossary": [
+    {
+      "text": "crazy",
+      "lemma": "crazy",
+      "meaning": "very strange or bad, not normal",
+      "ru": "безумный"
+    },
+    {
+      "text": "combined",
+      "lemma": "combine",
+      "meaning": "mixed two or more things together",
+      "ru": "смешала"
+    },
+    {
+      "text": "in a hurry",
+      "lemma": "hurry",
+      "meaning": "needing to do something fast",
+      "ru": "спешить"
+    },
+    {
+      "text": "pressure",
+      "lemma": "pressure",
+      "meaning": "the stressed feeling when you have to do something fast",
+      "ru": "давление"
+    },
+    {
+      "text": "surface",
+      "lemma": "surface",
+      "meaning": "the top part of a table, counter, or other object",
+      "ru": "поверхность"
+    },
+    {
+      "text": "able",
+      "lemma": "able",
+      "meaning": "having enough energy or strength to do something",
+      "ru": "способный"
+    },
+    {
+      "text": "such a mess",
+      "lemma": "such",
+      "meaning": "used to make a noun stronger, like 'a very big mess'",
+      "ru": "такой"
+    },
+    {
+      "text": "assist",
+      "lemma": "assist",
+      "meaning": "help someone do something",
+      "ru": "помогать"
+    },
+    {
+      "text": "trick",
+      "lemma": "trick",
+      "meaning": "a smart little way to do something easier",
+      "ru": "хитрость"
+    },
+    {
+      "text": "weigh",
+      "lemma": "weigh",
+      "meaning": "measure how heavy something is",
+      "ru": "взвешивать"
+    },
+    {
+      "text": "technique",
+      "lemma": "technique",
+      "meaning": "a special way of doing something",
+      "ru": "техника"
+    },
+    {
+      "text": "shell",
+      "lemma": "shell",
+      "meaning": "the thin outer dough of a dumpling",
+      "ru": "оболочка"
+    },
+    {
+      "text": "fold",
+      "lemma": "fold",
+      "meaning": "bend one part over another part",
+      "ru": "сложить"
+    },
+    {
+      "text": "ugly",
+      "lemma": "ugly",
+      "meaning": "not nice to look at",
+      "ru": "некрасивый"
+    },
+    {
+      "text": "row",
+      "lemma": "row",
+      "meaning": "a line of things next to each other",
+      "ru": "ряд"
+    },
+    {
+      "text": "task",
+      "lemma": "task",
+      "meaning": "a job you have to do",
+      "ru": "задача"
+    },
+    {
+      "text": "folk",
+      "lemma": "folk",
+      "meaning": "traditional, from the everyday culture of a place",
+      "ru": "народный"
+    },
+    {
+      "text": "mentioned",
+      "lemma": "mention",
+      "meaning": "said something quickly, without many details",
+      "ru": "упоминала"
+    },
+    {
+      "text": "exact",
+      "lemma": "exact",
+      "meaning": "completely correct and measured",
+      "ru": "точный"
+    },
+    {
+      "text": "ignore",
+      "lemma": "ignore",
+      "meaning": "not pay attention to someone or something",
+      "ru": "игнорировать"
+    },
+    {
+      "text": "intended",
+      "lemma": "intend",
+      "meaning": "planned to do something",
+      "ru": "намереваться"
+    },
+    {
+      "text": "Despite",
+      "lemma": "despite",
+      "meaning": "even though something is true",
+      "ru": "несмотря на"
+    },
+    {
+      "text": "amazed",
+      "lemma": "amazed",
+      "meaning": "very surprised in a good way",
+      "ru": "поражённый"
+    },
+    {
+      "text": "admit",
+      "lemma": "admit",
+      "meaning": "say something is true, even if it's a bit embarrassing",
+      "ru": "признать"
+    }
+  ],
+  "retell_points": [
+    "Sam is broke and tired of noodles, so Maya says she'll make dumplings",
+    "The dough turns into a sticky mess and Leo wakes up to help",
+    "Leo teaches Maya how to fold the dumplings, and hers look ugly",
+    "Mr. Daniels and Biscuit show up after smelling the ginger",
+    "The dumplings taste great and Sam asks to come back every Sunday"
+  ],
+  "questions": [
+    "Have you ever tried to cook something new and it went wrong? What happened?",
+    "What's a dish from your country that's hard to make? Would you want to learn it?",
+    "Do you like cooking with other people, or do you prefer to cook alone? Why?"
+  ]
+}

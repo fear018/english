@@ -1,0 +1,165 @@
+{
+  "id": "turkey-for-breakfast",
+  "order": 18,
+  "title": "Turkey for Breakfast",
+  "level": "B2",
+  "unit_id": "celebrations-traditions",
+  "summary": "Leo works a night shift on Thanksgiving, so Maya plans a turkey breakfast. She oversleeps, and Mr. Daniels helps her save the meal with a little kitchen magic.",
+  "paragraphs": [
+    "Maya loved Thanksgiving, but this year it was a problem. Leo had a night shift at the ER and wouldn't get home until seven in the morning. \"So we'll eat then,\" Maya said. \"Turkey for breakfast. New tradition.\" Leo laughed. \"That's not very conventional, but I'm in.\"",
+    "The plan was fairly simple. Leo had prepped everything before work and left an extensive list on the fridge. Maya's only job was to put the turkey in the oven at three a.m. \"Set two alarms,\" he said. \"I'm serious.\" \"I'm aware of my reputation,\" Maya said. \"I'll be fine.\"",
+    "She set one alarm. At 6:10, her phone buzzed with a text from Leo: \"Leaving soon. Smells amazing yet?\" Maya jumped out of bed. The turkey was still on the counter, cold and sad. \"This is tragic,\" she whispered to it. She could already see Leo walking in after twelve hours at work, absolutely furious.",
+    "She ran next door in her pajamas. Mr. Daniels was on his porch with his coffee and his dog, Biscuit. \"Mr. Daniels, I need a huge favor.\" \"How big is the emergency?\" \"Fourteen pounds. And I have about an hour.\" He put his cup down. \"Whole, that takes four hours. But if we cut it into pieces, it'll cook way faster. Come on, let's tackle this.\" Biscuit followed them like a shadow.",
+    "Mr. Daniels turned Maya's kitchen into his headquarters. He worked alongside her, calling out steps like he was back in his classroom. \"Oven to 425. Nobody panic.\" \"Is it safe to cook it that fast?\" Maya asked. \"The safety rule is 165 degrees inside. I'll check.\" Then he launched into a story about the year his oven died and his family ate Thanksgiving dinner at a gas station. Maya didn't anticipate that ending, and she laughed so hard she almost dropped the stuffing.",
+    "Her brother Sam wandered in from the living room, where he'd been sleeping on the couch. His hair was everywhere. \"So much for privacy around here. Sorry to interrupt, but why is there a turkey in pieces?\" Maya explained everything. Sam nodded slowly, then held up a can of cranberry sauce. \"I'm broke, but I brought this.\" \"That's your whole contribution?\" \"It's the thought that counts.\"",
+    "At 7:20, Leo walked in. He was so tired he could barely function. \"Why does it smell like turkey, and why is Mr. Daniels in my kitchen?\" Maya told him everything, wincing the whole time. There was a long pause. \"I had a really intense night,\" Leo finally said. \"Honestly, I don't care. Is it ready?\" \"Almost!\"",
+    "By 8:30, they were all sitting around the table. It was a lively breakfast, with Biscuit begging under every chair. Leo took one bite and stopped. \"This is the best turkey I've ever had, and I didn't even make it.\" \"Victory,\" Maya said. Sam couldn't resist the cranberry sauce and ate it straight off the plate, still in the shape of the can.",
+    "\"Same time next year?\" Mr. Daniels asked. Leo smiled. He looked delighted for the first time in twelve hours. \"Only if Maya sets three alarms.\" \"Four,\" she said. \"I promise.\""
+  ],
+  "glossary": [
+    {
+      "text": "conventional",
+      "lemma": "conventional",
+      "meaning": "normal and traditional, the way most people do it",
+      "ru": "традиционный"
+    },
+    {
+      "text": "fairly",
+      "lemma": "fairly",
+      "meaning": "pretty, to a reasonable degree",
+      "ru": "довольно"
+    },
+    {
+      "text": "extensive",
+      "lemma": "extensive",
+      "meaning": "very long and detailed",
+      "ru": "подробный"
+    },
+    {
+      "text": "aware",
+      "lemma": "aware",
+      "meaning": "knowing about something",
+      "ru": "в курсе"
+    },
+    {
+      "text": "tragic",
+      "lemma": "tragic",
+      "meaning": "very sad or terrible (here said as a joke)",
+      "ru": "трагично"
+    },
+    {
+      "text": "furious",
+      "lemma": "furious",
+      "meaning": "extremely angry",
+      "ru": "в ярости"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a kind thing you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "tackle",
+      "lemma": "tackle",
+      "meaning": "start dealing with a hard problem",
+      "ru": "взяться за"
+    },
+    {
+      "text": "shadow",
+      "lemma": "shadow",
+      "meaning": "the dark shape someone or something makes; here, a follower",
+      "ru": "тень"
+    },
+    {
+      "text": "headquarters",
+      "lemma": "headquarters",
+      "meaning": "the main place where a plan is run",
+      "ru": "штаб"
+    },
+    {
+      "text": "alongside",
+      "lemma": "alongside",
+      "meaning": "next to someone, doing the same thing",
+      "ru": "рядом с"
+    },
+    {
+      "text": "safety",
+      "lemma": "safety",
+      "meaning": "rules or things that keep you from getting hurt or sick",
+      "ru": "безопасность"
+    },
+    {
+      "text": "launched into",
+      "lemma": "launch",
+      "meaning": "started something with energy, like a story",
+      "ru": "пустился в"
+    },
+    {
+      "text": "anticipate",
+      "lemma": "anticipate",
+      "meaning": "expect something before it happens",
+      "ru": "ожидать"
+    },
+    {
+      "text": "privacy",
+      "lemma": "privacy",
+      "meaning": "time alone, without other people around",
+      "ru": "уединение"
+    },
+    {
+      "text": "interrupt",
+      "lemma": "interrupt",
+      "meaning": "stop someone who is talking or doing something",
+      "ru": "перебивать"
+    },
+    {
+      "text": "function",
+      "lemma": "function",
+      "meaning": "work normally",
+      "ru": "нормально соображать"
+    },
+    {
+      "text": "intense",
+      "lemma": "intense",
+      "meaning": "very strong, stressful or difficult",
+      "ru": "напряжённый"
+    },
+    {
+      "text": "lively",
+      "lemma": "lively",
+      "meaning": "full of energy and fun",
+      "ru": "оживлённый"
+    },
+    {
+      "text": "victory",
+      "lemma": "victory",
+      "meaning": "a win, when you succeed",
+      "ru": "победа"
+    },
+    {
+      "text": "resist",
+      "lemma": "resist",
+      "meaning": "stop yourself from doing something you want to do",
+      "ru": "устоять"
+    },
+    {
+      "text": "delighted",
+      "lemma": "delighted",
+      "meaning": "very happy and pleased",
+      "ru": "в восторге"
+    }
+  ],
+  "retell_points": [
+    "Leo works nights, so Maya plans a turkey breakfast",
+    "Maya sleeps through her alarm and the turkey isn't cooking",
+    "Mr. Daniels helps her cut the turkey into pieces to cook it fast",
+    "Sam shows up with only a can of cranberry sauce and Leo gets home",
+    "Everyone loves the breakfast and a new tradition starts"
+  ],
+  "questions": [
+    "Have you ever changed a holiday tradition because of work or travel? What did you do?",
+    "What would you do if you forgot an important part of a big family dinner?",
+    "What's a funny or unusual food tradition from your country or your family?"
+  ]
+}

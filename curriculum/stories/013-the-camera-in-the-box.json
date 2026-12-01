@@ -1,0 +1,190 @@
+{
+  "id": "the-camera-in-the-box",
+  "order": 13,
+  "title": "The Camera in the Box",
+  "level": "B1",
+  "unit_id": "objects-and-gifts",
+  "summary": "Maya buys an old camera at Mr. Daniels' garage sale and finds film still inside. The photos make her see why he's really getting rid of his things.",
+  "paragraphs": [
+    "Last Saturday, Mr. Daniels had a garage sale. He's moving to a little cottage in the countryside, so he's getting rid of a lot of stuff. Maya walked over with Sam, who badly needed a cheap lamp for his dorm room. Biscuit ran up to greet them, his tail going a mile a minute.",
+    "“Take a look around,” Mr. Daniels said. “Everything's cheap. Is there anything specific you're looking for?”",
+    "There was a whole range of stuff on the tables: old records, plates, sweaters, and various boxes of cables. Sam found a lamp for five bucks. “Perfect,” he said. “I can actually afford that.”",
+    "Maya was digging through a plastic container marked “$10 each” when she found an old camera in a leather case. She picked it up and examined it. “Is this a film camera?”",
+    "“Yeah, that's my old one,” Mr. Daniels said. “I ran the photography club at school for twenty years.”",
+    "“And you're selling it?”",
+    "“I haven't even looked at it recently. Why keep stuff you don't use?” He smiled, but his voice sounded kind of quiet.",
+    "Maya bought it anyway. That night she showed it to Leo, who was making pasta before his shift. “Oh nice, look at that leather,” he said. “Does it still work?” She opened the back and suddenly stopped. “There's film in it!”",
+    "“No way! Close it, close it! The light will ruin it.”",
+    "She shut it fast. The next day she took the film to a little shop downtown. The guy said it would take a few days, and Maya could hardly concentrate at work all week. When she finally got the prints, she sat in her car and went through them one by one. Kids at a science fair. A boy giving a presentation, red in the face and so proud. Then a woman laughing on a porch with a coffee cup in her hand. The photos were actually pretty impressive, but Maya's stomach dropped a little. She had a feeling she knew who the woman was.",
+    "She grabbed the camera and the envelope and walked straight over to Mr. Daniels' house. There were boxes everywhere. “I think these belong to you,” she said, and handed him the envelope.",
+    "He sat down on a box and went through the photos slowly. “That's Ellen,” he said. “She'd just finished decorating the porch. I forgot I took this one.” He laughed, but his eyes were wet. “I keep telling myself it's easier to throw things away than to look at them. But that's not the whole truth, is it?”",
+    "“You don't have to get rid of everything,” Maya said.",
+    "“I know. Even a cottage with a super low ceiling has room for a few pictures. And it's supposed to be really peaceful out there.” Then he pushed the camera back into her hands. “But you keep this. It was a gift from Ellen for a special occasion, and she'd want somebody to use it. Go explore with it. Just promise you'll take pictures of my new place.”",
+    "“Deal,” Maya said. “And possibly a few of Biscuit.”",
+    "Biscuit's tail started going again."
+  ],
+  "glossary": [
+    {
+      "text": "cottage",
+      "lemma": "cottage",
+      "meaning": "a small, cozy house, often in the country",
+      "ru": "домик"
+    },
+    {
+      "text": "countryside",
+      "lemma": "countryside",
+      "meaning": "land outside cities, with fields and small towns",
+      "ru": "сельская местность"
+    },
+    {
+      "text": "badly",
+      "lemma": "badly",
+      "meaning": "very much; a lot",
+      "ru": "очень сильно"
+    },
+    {
+      "text": "greet",
+      "lemma": "greet",
+      "meaning": "say hello to someone, or welcome them",
+      "ru": "встречать"
+    },
+    {
+      "text": "tail",
+      "lemma": "tail",
+      "meaning": "the part at the back of a dog's body",
+      "ru": "хвост"
+    },
+    {
+      "text": "specific",
+      "lemma": "specific",
+      "meaning": "particular; one exact thing",
+      "ru": "конкретный"
+    },
+    {
+      "text": "range",
+      "lemma": "range",
+      "meaning": "a group of different things of the same kind",
+      "ru": "ассортимент"
+    },
+    {
+      "text": "various",
+      "lemma": "various",
+      "meaning": "several different kinds of",
+      "ru": "разные"
+    },
+    {
+      "text": "container",
+      "lemma": "container",
+      "meaning": "a box or bin used to hold things",
+      "ru": "контейнер"
+    },
+    {
+      "text": "leather",
+      "lemma": "leather",
+      "meaning": "material made from animal skin",
+      "ru": "кожа"
+    },
+    {
+      "text": "examined",
+      "lemma": "examine",
+      "meaning": "looked at something carefully",
+      "ru": "осмотрела"
+    },
+    {
+      "text": "photography",
+      "lemma": "photography",
+      "meaning": "the art or hobby of taking photos",
+      "ru": "фотография"
+    },
+    {
+      "text": "recently",
+      "lemma": "recently",
+      "meaning": "not long ago",
+      "ru": "недавно"
+    },
+    {
+      "text": "suddenly",
+      "lemma": "suddenly",
+      "meaning": "quickly and without warning",
+      "ru": "вдруг"
+    },
+    {
+      "text": "concentrate",
+      "lemma": "concentrate",
+      "meaning": "give all your attention to something",
+      "ru": "сосредоточиться"
+    },
+    {
+      "text": "presentation",
+      "lemma": "presentation",
+      "meaning": "a talk where you show ideas to a group",
+      "ru": "презентация"
+    },
+    {
+      "text": "impressive",
+      "lemma": "impressive",
+      "meaning": "very good, so that people admire it",
+      "ru": "впечатляющий"
+    },
+    {
+      "text": "stomach",
+      "lemma": "stomach",
+      "meaning": "the part of the body where food goes",
+      "ru": "живот"
+    },
+    {
+      "text": "decorating",
+      "lemma": "decorate",
+      "meaning": "making a place look nice with things",
+      "ru": "украшать"
+    },
+    {
+      "text": "truth",
+      "lemma": "truth",
+      "meaning": "what is real and honest",
+      "ru": "правда"
+    },
+    {
+      "text": "occasion",
+      "lemma": "occasion",
+      "meaning": "a special event or time",
+      "ru": "случай, событие"
+    },
+    {
+      "text": "ceiling",
+      "lemma": "ceiling",
+      "meaning": "the top surface inside a room",
+      "ru": "потолок"
+    },
+    {
+      "text": "peaceful",
+      "lemma": "peaceful",
+      "meaning": "quiet and calm",
+      "ru": "спокойный"
+    },
+    {
+      "text": "explore",
+      "lemma": "explore",
+      "meaning": "go around a place to see what's there",
+      "ru": "исследовать"
+    },
+    {
+      "text": "Possibly",
+      "lemma": "possibly",
+      "meaning": "maybe; perhaps",
+      "ru": "возможно"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels has a garage sale before moving to a cottage, and Maya buys his old camera",
+    "She and Leo find film still inside it",
+    "Maya develops the film and finds photos, including one of a woman on a porch",
+    "She brings the photos back and Mr. Daniels remembers his wife Ellen",
+    "He keeps the photos and gives Maya the camera"
+  ],
+  "questions": [
+    "Do you have something old that has a story, like a camera, a jacket or a watch? What is it?",
+    "Is it easy or hard for you to throw things away? Why?",
+    "Would you rather buy new things or second-hand things? What was the last second-hand thing you bought?"
+  ]
+}
