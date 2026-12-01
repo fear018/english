@@ -77,7 +77,9 @@ Level, co-host style, hint timing, practice days and vlog day are set in the app
   **say it again out loud** (Settings → Corrections: fix and repeat / show only / off). Under each
   question a **word bank** offers chunks you can use; a meter shows your words per answer.
 - **Stories** — short everyday stories (A2–C1, same casual American English) built to cover the
-  Oxford 5000 words, each word in about three stories, with a list of key words under each. They are laid out as a **path**: B1, then B2, then C1, and
+  Oxford 5000 words, each word in about three stories, with a list of key words under each. **Tap any word** to see it in Russian as it's meant in that
+  sentence (with the phrase it belongs to, like "figure out"), or **select a sentence** to
+  translate it — all translated once in advance, so reading never calls the AI. They are laid out as a **path**: B1, then B2, then C1, and
   inside each level four topic blocks in the same order as the speaking units; "Next up" shows the
   first story you haven't retold yet. Then **retell it**
   out loud (a card with the main points, 30 seconds to look, then a short chat about it). The
@@ -106,19 +108,20 @@ used at least once, and you did 3 practice sessions. The next unit then unlocks.
 
 ## Commands
 
-| Command                                      | What it does                                                                                                |
-| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `pnpm dev`                                   | Server (tsx watch) and web (Vite) together                                                                  |
-| `pnpm build`                                 | Build all packages                                                                                          |
-| `pnpm lint` / `pnpm typecheck` / `pnpm test` | Checks (tests need Docker for the integration part)                                                         |
-| `pnpm test:unit`                             | Unit tests only, no Docker                                                                                  |
-| `pnpm db:migrate`                            | Apply database migrations                                                                                   |
-| `pnpm db:generate`                           | Create a migration after changing `apps/server/src/db/schema`                                               |
-| `pnpm curriculum:sync`                       | Validate `curriculum/units/*.json` and load them into the database                                          |
-| `pnpm wordlist:import <file.csv>`            | Optional CEFR word list (`word,pos,level`) for vocabulary level control                                     |
-| `pnpm stories:generate -- --count 10`        | Write new reading stories (writer + editor pass), then `pnpm curriculum:sync`; `--levels B1,B2`, `--reedit` |
-| `pnpm backup`                                | Database dump + media archive into `backups/<timestamp>/`                                                   |
-| `pnpm restore <folder>`                      | Restore a backup (see below)                                                                                |
+| Command                                      | What it does                                                                                                            |
+| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`                                   | Server (tsx watch) and web (Vite) together                                                                              |
+| `pnpm build`                                 | Build all packages                                                                                                      |
+| `pnpm lint` / `pnpm typecheck` / `pnpm test` | Checks (tests need Docker for the integration part)                                                                     |
+| `pnpm test:unit`                             | Unit tests only, no Docker                                                                                              |
+| `pnpm db:migrate`                            | Apply database migrations                                                                                               |
+| `pnpm db:generate`                           | Create a migration after changing `apps/server/src/db/schema`                                                           |
+| `pnpm curriculum:sync`                       | Validate `curriculum/units/*.json` and load them into the database                                                      |
+| `pnpm wordlist:import <file.csv>`            | Optional CEFR word list (`word,pos,level`) for vocabulary level control                                                 |
+| `pnpm stories:generate -- --count 10`        | Write new reading stories (writer + editor pass), then `pnpm curriculum:sync`; `--levels B1,B2`, `--reedit`             |
+| `pnpm stories:translate`                     | Translate stories for the reader once (words in context + sentences), then `pnpm curriculum:sync`; `--force` redoes all |
+| `pnpm backup`                                | Database dump + media archive into `backups/<timestamp>/`                                                               |
+| `pnpm restore <folder>`                      | Restore a backup (see below)                                                                                            |
 
 ## Curriculum
 

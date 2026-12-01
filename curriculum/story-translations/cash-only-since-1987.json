@@ -1,0 +1,1023 @@
+{
+ "id": "cash-only-since-1987",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya had been trying to persuade Priya to try Gus's Diner for a month.",
+    "ru": "Мая уже месяц пыталась уговорить Прию сходить в закусочную Гаса.",
+    "words": {
+     "maya": "Мая",
+     "had": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "trying": "пыталась",
+     "to": "(частица)",
+     "persuade": "уговорить",
+     "priya": "Прию",
+     "try": "сходить",
+     "gus's": "Гаса",
+     "diner": "закусочная",
+     "for": "в течение",
+     "month": "месяц"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's in my neighborhood, so it's super convenient,\" she said.",
+    "ru": "«Это же в моём районе, так что это очень удобно», — сказала она.",
+    "words": {
+     "it's": "это",
+     "in": "в",
+     "my": "моём",
+     "neighborhood": "районе",
+     "so": "так что",
+     "super": "очень",
+     "convenient": "удобно",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And it's old-fashioned in the best way.",
+    "ru": "«И там старомодно, и это в самом лучшем смысле.",
+    "words": {
+     "and": "и",
+     "it's": "там",
+     "old-fashioned": "старомодно",
+     "in": "в",
+     "best": "лучшем",
+     "way": "смысле"
+    },
+    "phrases": [
+     {
+      "text": "in the best way",
+      "ru": "в самом лучшем смысле"
+     }
+    ]
+   },
+   {
+    "text": "Red booths, a jukebox, the whole thing.\"",
+    "ru": "Красные кабинки, музыкальный автомат, всё как надо».",
+    "words": {
+     "red": "красные",
+     "booths": "кабинки",
+     "jukebox": "музыкальный автомат",
+     "whole": "всё",
+     "thing": "как надо"
+    },
+    "phrases": [
+     {
+      "text": "the whole thing",
+      "ru": "всё в целом"
+     }
+    ]
+   },
+   {
+    "text": "\"Fine,\" Priya said.",
+    "ru": "«Ладно», — сказала Прия.",
+    "words": {
+     "fine": "ладно",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Saturday, nine o'clock.",
+    "ru": "«В субботу, в девять утра.",
+    "words": {
+     "saturday": "суббота",
+     "nine": "девять",
+     "o'clock": "часов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Please don't be late.\"",
+    "ru": "Пожалуйста, не опаздывай».",
+    "words": {
+     "please": "пожалуйста",
+     "don't": "не",
+     "be": "(вспом. глагол)",
+     "late": "опаздывай"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya was twenty minutes late.",
+    "ru": "Мая опоздала на двадцать минут.",
+    "words": {
+     "maya": "Мая",
+     "was": "опоздала",
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "late": "на"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya was already in a booth with a coffee.",
+    "ru": "Прия уже сидела в кабинке с кофе.",
+    "words": {
+     "priya": "Прия",
+     "was": "сидела",
+     "already": "уже",
+     "in": "в",
+     "booth": "кабинке",
+     "with": "с",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sorry, sorry!\" Maya said.",
+    "ru": "«Прости, прости!» — сказала Мая.",
+    "words": {
+     "sorry": "прости",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I see you're enjoying a nice, peaceful morning without me.\"",
+    "ru": "«Вижу, ты прекрасно проводишь спокойное утро и без меня.",
+    "words": {
+     "i": "я",
+     "see": "вижу",
+     "you're": "ты",
+     "enjoying": "проводишь",
+     "nice": "прекрасно",
+     "peaceful": "спокойное",
+     "morning": "утро",
+     "without": "без",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, it's really nice here,\" Priya said.",
+    "ru": "Честно говоря, здесь правда здорово», — сказала Прия.",
+    "words": {
+     "honestly": "честно говоря",
+     "it's": "здесь",
+     "really": "правда",
+     "nice": "здорово",
+     "here": "здесь",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "it's really nice here",
+      "ru": "здесь правда здорово"
+     }
+    ]
+   },
+   {
+    "text": "\"Quiet, gentle music.",
+    "ru": "«Тихая, спокойная музыка.",
+    "words": {
+     "quiet": "тихая",
+     "gentle": "спокойная",
+     "music": "музыка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Gus even bans phones at the counter.",
+    "ru": "Гус даже запрещает телефоны у стойки.",
+    "words": {
+     "gus": "Гус",
+     "even": "даже",
+     "bans": "запрещает",
+     "phones": "телефоны",
+     "at": "у",
+     "counter": "стойки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The sign says, and I quote, 'Talk to each other.",
+    "ru": "На вывеске написано, цитирую: «Разговаривайте друг с другом.",
+    "words": {
+     "sign": "вывеске",
+     "says": "написано",
+     "and": "цитирую",
+     "i": "(частица)",
+     "quote": "цитирую",
+     "talk": "разговаривайте",
+     "to": "с",
+     "each": "друг",
+     "other": "другом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's free.'\"",
+    "ru": "Бесплатно».»",
+    "words": {
+     "it's": "(частица)",
+     "free": "бесплатно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Told you.\"",
+    "ru": "«Я же говорила».",
+    "words": {
+     "told": "говорила",
+     "you": "(частица)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They ordered pancakes, eggs, and more coffee.",
+    "ru": "Они заказали панкейки, яйца и ещё кофе.",
+    "words": {
+     "they": "они",
+     "ordered": "заказали",
+     "pancakes": "панкейки",
+     "eggs": "яйца",
+     "and": "и",
+     "more": "ещё",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya says coffee is essential on a Saturday.",
+    "ru": "Мая говорит, что в субботу без кофе никак.",
+    "words": {
+     "maya": "Мая",
+     "says": "говорит",
+     "coffee": "кофе",
+     "is": "(вспом. глагол)",
+     "essential": "обязателен",
+     "on": "в",
+     "saturday": "субботу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya's eyes got big after the first bite.",
+    "ru": "Глаза Прии округлились после первого кусочка.",
+    "words": {
+     "priya's": "Прии",
+     "eyes": "глаза",
+     "got": "округлились",
+     "big": "округлились",
+     "after": "после",
+     "first": "первого",
+     "bite": "кусочка"
+    },
+    "phrases": [
+     {
+      "text": "got big",
+      "ru": "округлились"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, I get it now.",
+    "ru": "«Ладно, теперь понимаю.",
+    "words": {
+     "okay": "ладно",
+     "i": "я",
+     "get": "понимаю",
+     "it": "(частица)",
+     "now": "теперь"
+    },
+    "phrases": [
+     {
+      "text": "get it",
+      "ru": "понимать"
+     }
+    ]
+   },
+   {
+    "text": "This is amazing.\"",
+    "ru": "Это потрясающе».",
+    "words": {
+     "this": "это",
+     "is": "(связка)",
+     "amazing": "потрясающе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then the check came, and Gus pointed at a sign over the register.",
+    "ru": "Потом принесли счёт, и Гус показал на табличку над кассой.",
+    "words": {
+     "then": "потом",
+     "check": "счёт",
+     "came": "принесли",
+     "and": "и",
+     "gus": "Гус",
+     "pointed": "показал",
+     "at": "на",
+     "sign": "табличку",
+     "over": "над",
+     "register": "кассой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Cash only.",
+    "ru": "«Только наличные.",
+    "words": {
+     "cash": "наличные",
+     "only": "только"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Since 1987.\"",
+    "ru": "С 1987 года».",
+    "words": {
+     "since": "с"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh no,\" Maya said.",
+    "ru": "«Ой, нет», — сказала Мая.",
+    "words": {
+     "oh": "ой",
+     "no": "нет",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She opened her wallet.",
+    "ru": "Она открыла кошелёк.",
+    "words": {
+     "she": "она",
+     "opened": "открыла",
+     "her": "её",
+     "wallet": "кошелёк"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There was a gum wrapper and an old receipt.",
+    "ru": "Там лежали обёртка от жвачки и старый чек.",
+    "words": {
+     "there": "там",
+     "was": "лежали",
+     "gum": "жвачки",
+     "wrapper": "обёртка",
+     "and": "и",
+     "old": "старый",
+     "receipt": "чек"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I thought I had cash.\"",
+    "ru": "«Я думала, у меня есть наличные».",
+    "words": {
+     "i": "у меня",
+     "thought": "думала",
+     "had": "есть",
+     "cash": "наличные"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I never carry cash,\" Priya said.",
+    "ru": "«Я никогда не ношу наличные», — сказала Прия.",
+    "words": {
+     "i": "я",
+     "never": "никогда не",
+     "carry": "ношу",
+     "cash": "наличные",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Who does?\"",
+    "ru": "«А кто носит?»",
+    "words": {
+     "who": "кто",
+     "does": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"People who eat at Gus's,\" Gus said, and smiled.",
+    "ru": "«Люди, которые едят у Гуса», — сказал Гус и улыбнулся.",
+    "words": {
+     "people": "люди",
+     "who": "которые",
+     "eat": "едят",
+     "at": "у",
+     "gus's": "Гуса",
+     "gus": "Гус",
+     "said": "сказал",
+     "and": "и",
+     "smiled": "улыбнулся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sorry, kids.",
+    "ru": "«Простите, ребята.",
+    "words": {
+     "sorry": "простите",
+     "kids": "ребята"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's the one disadvantage of my place.",
+    "ru": "Это единственный минус моего заведения.",
+    "words": {
+     "that's": "это",
+     "one": "единственный",
+     "disadvantage": "минус",
+     "of": "моего",
+     "my": "моего",
+     "place": "заведения"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's an ATM at the gas station, two blocks down.\"",
+    "ru": "Банкомат на заправке, два квартала отсюда».",
+    "words": {
+     "there's": "банкомат",
+     "atm": "банкомат",
+     "at": "на",
+     "gas": "заправке",
+     "station": "заправке",
+     "two": "два",
+     "blocks": "квартала",
+     "down": "отсюда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll go,\" Maya said.",
+    "ru": "«Я схожу», — сказала Мая.",
+    "words": {
+     "i'll": "схожу",
+     "go": "схожу",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Priya, can you stay here?\"",
+    "ru": "«Прия, можешь побыть здесь?»",
+    "words": {
+     "priya": "Прия",
+     "can": "можешь",
+     "you": "ты",
+     "stay": "побыть",
+     "here": "здесь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Like a hostage?\" Priya asked.",
+    "ru": "«Как заложница?» — спросила Прия.",
+    "words": {
+     "like": "как",
+     "hostage": "заложница",
+     "priya": "Прия",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't worry,\" Gus said.",
+    "ru": "«Не волнуйся», — сказал Гус.",
+    "words": {
+     "don't": "не",
+     "worry": "волнуйся",
+     "gus": "Гус",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "don't worry",
+      "ru": "не волнуйся"
+     }
+    ]
+   },
+   {
+    "text": "\"I'll keep her busy.\"",
+    "ru": "«Я её займу».",
+    "words": {
+     "i'll": "(частица)",
+     "keep": "займу",
+     "her": "её",
+     "busy": "займу"
+    },
+    "phrases": [
+     {
+      "text": "keep her busy",
+      "ru": "занять её"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya ran out.",
+    "ru": "Мая выбежала.",
+    "words": {
+     "maya": "Мая",
+     "ran": "выбежала",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "ran out",
+      "ru": "выбежала"
+     }
+    ]
+   },
+   {
+    "text": "Gus sat down across from Priya.",
+    "ru": "Гус сел напротив Прии.",
+    "words": {
+     "gus": "Гус",
+     "sat": "сел",
+     "down": "(частица)",
+     "across": "напротив",
+     "from": "напротив",
+     "priya": "Прии"
+    },
+    "phrases": [
+     {
+      "text": "across from",
+      "ru": "напротив"
+     }
+    ]
+   },
+   {
+    "text": "He looked a little tired.",
+    "ru": "Он выглядел немного усталым.",
+    "words": {
+     "he": "он",
+     "looked": "выглядел",
+     "little": "немного",
+     "tired": "усталым"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"This neighborhood has changed a lot,\" he said.",
+    "ru": "«Район сильно изменился», — сказал он.",
+    "words": {
+     "this": "этот",
+     "neighborhood": "район",
+     "has": "(вспом. глагол)",
+     "changed": "изменился",
+     "lot": "сильно",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "сильно"
+     }
+    ]
+   },
+   {
+    "text": "\"New apartments, a gym, a juice bar.",
+    "ru": "«Новые квартиры, спортзал, соковарня.",
+    "words": {
+     "new": "новые",
+     "apartments": "квартиры",
+     "gym": "спортзал",
+     "juice": "соки",
+     "bar": "бар"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Some of it's a real improvement.",
+    "ru": "Что-то из этого — и правда к лучшему.",
+    "words": {
+     "some": "что-то",
+     "of": "из",
+     "it's": "это",
+     "real": "правда",
+     "improvement": "к лучшему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But with all this growth, my landlord wants to double the rent.\"",
+    "ru": "Но при всём этом росте мой арендодатель хочет вдвое поднять аренду».",
+    "words": {
+     "but": "но",
+     "with": "при",
+     "all": "всём",
+     "this": "этом",
+     "growth": "росте",
+     "my": "мой",
+     "landlord": "арендодатель",
+     "wants": "хочет",
+     "to": "(частица)",
+     "double": "вдвое поднять",
+     "rent": "аренду"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Can't you just raise your prices?\" Priya asked.",
+    "ru": "«Ты не можешь просто поднять цены?» — спросила Прия.",
+    "words": {
+     "can't": "не можешь",
+     "you": "ты",
+     "just": "просто",
+     "raise": "поднять",
+     "your": "свои",
+     "prices": "цены",
+     "priya": "Прия",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"My regulars would leave.",
+    "ru": "«Мои постоянные клиенты уйдут.",
+    "words": {
+     "my": "мои",
+     "regulars": "постоянные клиенты",
+     "would": "(модальный)",
+     "leave": "уйдут"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Some of them have been coming here for thirty years.\"",
+    "ru": "Некоторые ходят сюда тридцать лет».",
+    "words": {
+     "some": "некоторые",
+     "of": "(частица)",
+     "them": "них",
+     "have": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "coming": "ходят",
+     "here": "сюда",
+     "for": "уже",
+     "thirty": "тридцать",
+     "years": "лет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Priya thought for a second.",
+    "ru": "Прия немного подумала.",
+    "words": {
+     "priya": "Прия",
+     "thought": "подумала",
+     "for": "(частица)",
+     "second": "немного"
+    },
+    "phrases": [
+     {
+      "text": "for a second",
+      "ru": "немного"
+     }
+    ]
+   },
+   {
+    "text": "\"My employer does a team lunch every month.",
+    "ru": "«У моего работодателя каждый месяц корпоративный обед.",
+    "words": {
+     "my": "моего",
+     "employer": "работодателя",
+     "does": "(вспом. глагол)",
+     "team": "корпоративный",
+     "lunch": "обед",
+     "every": "каждый",
+     "month": "месяц"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Twenty-two people.",
+    "ru": "Двадцать два человека.",
+    "words": {
+     "twenty-two": "двадцать два",
+     "people": "человека"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Do you have room?\"",
+    "ru": "У вас найдётся место?»",
+    "words": {
+     "do": "(вспом. глагол)",
+     "you": "вас",
+     "have": "найдётся",
+     "room": "место"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I've got a back room for private parties,\" Gus said.",
+    "ru": "«У меня есть задний зал для частных мероприятий», — сказал Гус.",
+    "words": {
+     "i've": "у меня",
+     "got": "есть",
+     "back": "задний",
+     "room": "зал",
+     "for": "для",
+     "private": "частных",
+     "parties": "мероприятий",
+     "gus": "Гус",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But it's cash only.\"",
+    "ru": "«Но только наличные».",
+    "words": {
+     "but": "но",
+     "it's": "(частица)",
+     "cash": "наличные",
+     "only": "только"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We'll bring cash,\" Priya said, laughing.",
+    "ru": "«Мы принесём наличные», — сказала Прия, смеясь.",
+    "words": {
+     "we'll": "принесём",
+     "bring": "принесём",
+     "cash": "наличные",
+     "priya": "Прия",
+     "said": "сказала",
+     "laughing": "смеясь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Promise.\"",
+    "ru": "«Обещаю».",
+    "words": {
+     "promise": "обещаю"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Fifteen minutes later, Maya came back, out of breath.",
+    "ru": "Через пятнадцать минут Мая вернулась, запыхавшись.",
+    "words": {
+     "fifteen": "пятнадцать",
+     "minutes": "минут",
+     "later": "через",
+     "maya": "Мая",
+     "came": "вернулась",
+     "back": "(частица)",
+     "out": "(частица)",
+     "of": "(частица)",
+     "breath": "запыхавшись"
+    },
+    "phrases": [
+     {
+      "text": "out of breath",
+      "ru": "запыхавшись"
+     }
+    ]
+   },
+   {
+    "text": "\"The ATM was out of order!",
+    "ru": "«Банкомат не работает!",
+    "words": {
+     "atm": "банкомат",
+     "was": "не",
+     "out": "(частица)",
+     "of": "(частица)",
+     "order": "работает"
+    },
+    "phrases": [
+     {
+      "text": "out of order",
+      "ru": "не работает"
+     }
+    ]
+   },
+   {
+    "text": "I had to walk to the grocery store and buy gum just to get cash back.",
+    "ru": "Мне пришлось дойти до продуктового и купить жвачку, чтобы получить наличные сдачей.",
+    "words": {
+     "i": "мне",
+     "had": "пришлось",
+     "to": "(частица)",
+     "walk": "дойти",
+     "grocery": "продуктового",
+     "store": "магазин",
+     "and": "и",
+     "buy": "купить",
+     "gum": "жвачку",
+     "just": "только",
+     "get": "получить",
+     "cash": "наличные",
+     "back": "сдачей"
+    },
+    "phrases": [
+     {
+      "text": "get cash back",
+      "ru": "получить наличные сдачей"
+     }
+    ]
+   },
+   {
+    "text": "Here, I'm so sorry.\"",
+    "ru": "Вот, мне очень жаль.",
+    "words": {
+     "here": "вот",
+     "i'm": "мне",
+     "so": "очень",
+     "sorry": "жаль"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's fine,\" Gus said.",
+    "ru": "«Ничего страшного», — сказал Гус.",
+    "words": {
+     "it's": "ничего",
+     "fine": "страшного",
+     "gus": "Гус",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Your friend just booked a team lunch.\"",
+    "ru": "«Твоя подруга только что заказала корпоративный обед».",
+    "words": {
+     "your": "твоя",
+     "friend": "подруга",
+     "just": "только что",
+     "booked": "заказала",
+     "team": "корпоративный",
+     "lunch": "обед"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"She did what?\"",
+    "ru": "«Она что?»",
+    "words": {
+     "she": "она",
+     "did": "(вспом. глагол)",
+     "what": "что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You were right,\" Priya said.",
+    "ru": "«Ты была права», — сказала Прия.",
+    "words": {
+     "you": "ты",
+     "were": "была",
+     "right": "права",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"This place is great.",
+    "ru": "«Здесь здорово.",
+    "words": {
+     "this": "здесь",
+     "place": "место",
+     "is": "(связка)",
+     "great": "здорово"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I'm picking the date, and you're not allowed to be late.\"",
+    "ru": "Но дату выбираю я, и опаздывать тебе нельзя».",
+    "words": {
+     "but": "но",
+     "i'm": "выбираю",
+     "picking": "выбираю",
+     "date": "дату",
+     "and": "и",
+     "you're": "тебе",
+     "not": "нельзя",
+     "allowed": "можно",
+     "to": "(частица)",
+     "be": "(частица)",
+     "late": "опаздывать"
+    },
+    "phrases": [
+     {
+      "text": "not allowed",
+      "ru": "нельзя"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya laughed.",
+    "ru": "Мая рассмеялась.",
+    "words": {
+     "maya": "Мая",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She still had a few quarters from the store, so she walked over to the jukebox and dropped a coin in.",
+    "ru": "У неё ещё оставалось несколько монет из магазина, и она подошла к музыкальному автомату и бросила одну.",
+    "words": {
+     "she": "у неё",
+     "still": "ещё",
+     "had": "оставалось",
+     "few": "несколько",
+     "quarters": "монет",
+     "from": "из",
+     "store": "магазина",
+     "so": "и",
+     "walked": "подошла",
+     "over": "(частица)",
+     "to": "к",
+     "jukebox": "музыкальному автомату",
+     "and": "и",
+     "dropped": "бросила",
+     "coin": "монету",
+     "in": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "dropped a coin in",
+      "ru": "бросила монету"
+     }
+    ]
+   },
+   {
+    "text": "\"Gus, do me a favor and pick the song.\"",
+    "ru": "«Гус, сделай одолжение, выбери песню».",
+    "words": {
+     "gus": "Гус",
+     "do": "сделай",
+     "me": "мне",
+     "favor": "одолжение",
+     "and": "и",
+     "pick": "выбери",
+     "song": "песню"
+    },
+    "phrases": [
+     {
+      "text": "do me a favor",
+      "ru": "сделай одолжение"
+     }
+    ]
+   },
+   {
+    "text": "Gus smiled.",
+    "ru": "Гус улыбнулся.",
+    "words": {
+     "gus": "Гус",
+     "smiled": "улыбнулся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Well, this is a special occasion.\"",
+    "ru": "«Ну, это же особый случай».",
+    "words": {
+     "well": "ну",
+     "this": "это",
+     "is": "(связка)",
+     "special": "особый",
+     "occasion": "случай"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

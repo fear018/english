@@ -15,6 +15,8 @@ export interface LlmRequest {
   system: string;
   messages: LlmMessage[];
   maxTokens?: number;
+  /** Overrides the tier's request timeout (long batch outputs on the fast tier). */
+  timeoutMs?: number;
   sessionId?: string;
 }
 

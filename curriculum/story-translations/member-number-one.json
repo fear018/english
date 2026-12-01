@@ -1,0 +1,1050 @@
+{
+ "id": "member-number-one",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya's favorite place in Austin is a little café called Casa Luna, three blocks from her apartment.",
+    "ru": "Любимое место Майи в Остине — маленькое кафе «Casa Luna» в трёх кварталах от её квартиры.",
+    "words": {
+     "maya's": "Майи",
+     "favorite": "любимое",
+     "place": "место",
+     "in": "в",
+     "austin": "Остине",
+     "is": "(глагол-связка)",
+     "little": "маленькое",
+     "caf": "кафе",
+     "called": "под названием",
+     "casa": "Casa",
+     "luna": "Luna",
+     "three": "трёх",
+     "blocks": "кварталах",
+     "from": "от",
+     "her": "её",
+     "apartment": "квартиры"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Rosa, the owner, moved here from Oaxaca as an immigrant twenty years ago, and she still makes everything herself.",
+    "ru": "Роза, владелица, переехала сюда из Оахаки как иммигрантка двадцать лет назад, и до сих пор всё готовит сама.",
+    "words": {
+     "rosa": "Роза",
+     "owner": "владелица",
+     "moved": "переехала",
+     "here": "сюда",
+     "from": "из",
+     "oaxaca": "Оахаки",
+     "as": "как",
+     "immigrant": "иммигрантка",
+     "twenty": "двадцать",
+     "years": "лет",
+     "ago": "назад",
+     "and": "и",
+     "she": "она",
+     "still": "до сих пор",
+     "makes": "готовит",
+     "everything": "всё",
+     "herself": "сама"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every morning Maya ran in late, and every morning Rosa had a protein muffin and an artistic little heart in the foam, ready to go.",
+    "ru": "Каждое утро Майя опаздывала, а каждое утро Роза уже ждала её с протеиновым маффином и изящным маленьким сердечком из пены на кофе.",
+    "words": {
+     "every": "каждое",
+     "morning": "утро",
+     "maya": "Майя",
+     "ran": "торопилась",
+     "in": "(прийти)",
+     "late": "опаздывала",
+     "and": "а",
+     "rosa": "Роза",
+     "had": "уже имела",
+     "protein": "протеиновый",
+     "muffin": "маффин",
+     "artistic": "изящное",
+     "little": "маленькое",
+     "heart": "сердечко",
+     "foam": "из пены",
+     "ready": "готовое",
+     "to": "(частица)",
+     "go": "(для подачи)"
+    },
+    "phrases": [
+     {
+      "text": "ran in late",
+      "ru": "пришла с опозданием"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "One Tuesday, though, Rosa wasn't smiling.",
+    "ru": "Но в один вторник Роза не улыбалась.",
+    "words": {
+     "one": "один",
+     "tuesday": "вторник",
+     "though": "но",
+     "rosa": "Роза",
+     "wasn't": "не",
+     "smiling": "улыбалась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"What's wrong?\" Maya asked.",
+    "ru": "— Что случилось? — спросила Майя.",
+    "words": {
+     "what's": "что",
+     "wrong": "случилось",
+     "maya": "Майя",
+     "asked": "спросила"
+    },
+    "phrases": [
+     {
+      "text": "What's wrong",
+      "ru": "что случилось"
+     }
+    ]
+   },
+   {
+    "text": "\"The landlord's raising my rent by forty percent.",
+    "ru": "— Арендодатель поднимает мне аренду на сорок процентов.",
+    "words": {
+     "landlord's": "арендодатель",
+     "raising": "поднимает",
+     "my": "мне",
+     "rent": "аренду",
+     "by": "на",
+     "forty": "сорок",
+     "percent": "процентов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's a big new development going up next door, and he wants to cash in.\"",
+    "ru": "Рядом строят большой новый жилой комплекс, и он хочет на этом заработать.",
+    "words": {
+     "there's": "(рядом) есть",
+     "big": "большой",
+     "new": "новый",
+     "development": "жилой комплекс",
+     "next": "рядом",
+     "door": "(дом)",
+     "and": "и",
+     "he": "он",
+     "wants": "хочет",
+     "to": "(частица)",
+     "cash": "выручить",
+     "in": "(на этом)"
+    },
+    "phrases": [
+     {
+      "text": "going up",
+      "ru": "строится"
+     },
+     {
+      "text": "cash in",
+      "ru": "нажиться"
+     }
+    ]
+   },
+   {
+    "text": "Rosa wiped the counter and sighed.",
+    "ru": "Роза протёрла стойку и вздохнула.",
+    "words": {
+     "rosa": "Роза",
+     "wiped": "протёрла",
+     "counter": "стойку",
+     "and": "и",
+     "sighed": "вздохнула"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, I don't know if I can handle it.\"",
+    "ru": "— Честно говоря, не знаю, справлюсь ли я с этим.",
+    "words": {
+     "honestly": "честно говоря",
+     "i": "я",
+     "don't": "(отриц. вспом.)",
+     "know": "не знаю",
+     "if": "ли",
+     "can": "смогу",
+     "handle": "справиться",
+     "it": "с этим"
+    },
+    "phrases": [
+     {
+      "text": "can handle it",
+      "ru": "справлюсь с этим"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya was so upset she forgot to be late for work.",
+    "ru": "Майя так расстроилась, что забыла опоздать на работу.",
+    "words": {
+     "maya": "Майя",
+     "was": "была",
+     "so": "так",
+     "upset": "расстроена",
+     "she": "она",
+     "forgot": "забыла",
+     "to": "(частица)",
+     "be": "(опоздать)",
+     "late": "опоздать",
+     "for": "на",
+     "work": "работу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That night she told Leo, who was making eggs for dinner.",
+    "ru": "Той ночью она рассказала Лео, который жарил яичницу на ужин.",
+    "words": {
+     "that": "той",
+     "night": "ночью",
+     "she": "она",
+     "told": "рассказала",
+     "leo": "Лео",
+     "who": "который",
+     "was": "(вспом.)",
+     "making": "жарил",
+     "eggs": "яичницу",
+     "for": "на",
+     "dinner": "ужин"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"They can't close Casa Luna.",
+    "ru": "— Они не могут закрыть Casa Luna.",
+    "words": {
+     "they": "они",
+     "can't": "не могут",
+     "close": "закрыть",
+     "casa": "Casa",
+     "luna": "Luna"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's the best part of our neighborhood!\"",
+    "ru": "Это лучшая часть нашего района!",
+    "words": {
+     "it's": "это",
+     "best": "лучшая",
+     "part": "часть",
+     "of": "(нашего)",
+     "our": "нашего",
+     "neighborhood": "района"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Call Priya,\" Leo said.",
+    "ru": "— Позвони Прие, — сказал Лео.",
+    "words": {
+     "call": "позвони",
+     "priya": "Прие",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"She loves a project.\"",
+    "ru": "— Она обожает проекты.",
+    "words": {
+     "she": "она",
+     "loves": "обожает",
+     "project": "проекты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya picked up on the first ring.",
+    "ru": "Прия ответила после первого же гудка.",
+    "words": {
+     "priya": "Прия",
+     "picked": "ответила",
+     "up": "(трубку)",
+     "on": "(после)",
+     "first": "первого",
+     "ring": "гудка"
+    },
+    "phrases": [
+     {
+      "text": "picked up",
+      "ru": "ответила"
+     },
+     {
+      "text": "on the first ring",
+      "ru": "после первого гудка"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay.",
+    "ru": "— Ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We need a committee, a plan, and a spreadsheet.",
+    "ru": "Нам нужен комитет, план и таблица.",
+    "words": {
+     "we": "нам",
+     "need": "нужен",
+     "committee": "комитет",
+     "plan": "план",
+     "and": "и",
+     "spreadsheet": "таблица"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't argue.\"",
+    "ru": "И не спорь.",
+    "words": {
+     "don't": "не",
+     "argue": "спорь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The next morning, Mr. Daniels was at his usual table with his dog, Biscuit, asleep on his shoes.",
+    "ru": "На следующее утро мистер Дэниелс сидел за своим обычным столиком, а его собака Бисквит спала на его ботинках.",
+    "words": {
+     "next": "следующее",
+     "morning": "утро",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "сидел",
+     "at": "за",
+     "his": "своим",
+     "usual": "обычным",
+     "table": "столиком",
+     "with": "с",
+     "dog": "собакой",
+     "biscuit": "Бисквит",
+     "asleep": "спала",
+     "on": "на",
+     "shoes": "ботинках"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When he heard the news, he put down his coffee.",
+    "ru": "Услышав новости, он поставил чашку кофе.",
+    "words": {
+     "when": "когда",
+     "he": "он",
+     "heard": "услышал",
+     "news": "новости",
+     "put": "поставил",
+     "down": "(чашку)",
+     "his": "свою",
+     "coffee": "кофе"
+    },
+    "phrases": [
+     {
+      "text": "put down",
+      "ru": "поставил"
+     }
+    ]
+   },
+   {
+    "text": "\"I taught civics for thirty-five years.",
+    "ru": "— Я преподавал обществознание тридцать пять лет.",
+    "words": {
+     "i": "я",
+     "taught": "преподавал",
+     "civics": "обществознание",
+     "for": "(в течение)",
+     "thirty-five": "тридцать пять",
+     "years": "лет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't hold a protest.",
+    "ru": "Не устраивайте протест.",
+    "words": {
+     "don't": "не",
+     "hold": "устраивайте",
+     "protest": "протест"
+    },
+    "phrases": []
+   },
+   {
+    "text": "People just walk past those.",
+    "ru": "Люди просто проходят мимо таких.",
+    "words": {
+     "people": "люди",
+     "just": "просто",
+     "walk": "проходят",
+     "past": "мимо",
+     "those": "таких"
+    },
+    "phrases": [
+     {
+      "text": "walk past",
+      "ru": "проходят мимо"
+     }
+    ]
+   },
+   {
+    "text": "Give them something they actually want to join.\"",
+    "ru": "Дайте им то, к чему им действительно захочется присоединиться.",
+    "words": {
+     "give": "дайте",
+     "them": "им",
+     "something": "то",
+     "they": "что",
+     "actually": "действительно",
+     "want": "захочется",
+     "to": "(частица)",
+     "join": "присоединиться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Like what?\" Maya asked.",
+    "ru": "— Например что? — спросила Майя.",
+    "words": {
+     "like": "например",
+     "what": "что",
+     "maya": "Майя",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A membership,\" he said.",
+    "ru": "— Членство, — сказал он.",
+    "words": {
+     "membership": "членство",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Fifteen dollars a month, and you get a badge and a free refill.\"",
+    "ru": "— Пятнадцать долларов в месяц, и вы получаете значок и бесплатную добавку.",
+    "words": {
+     "fifteen": "пятнадцать",
+     "dollars": "долларов",
+     "month": "в месяц",
+     "and": "и",
+     "you": "вы",
+     "get": "получаете",
+     "badge": "значок",
+     "free": "бесплатную",
+     "refill": "добавку"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Rosa shook her head.",
+    "ru": "Роза покачала головой.",
+    "words": {
+     "rosa": "Роза",
+     "shook": "покачала",
+     "her": "своей",
+     "head": "головой"
+    },
+    "phrases": [
+     {
+      "text": "shook her head",
+      "ru": "покачала головой"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm not good at asking people for money.\"",
+    "ru": "— Я плохо умею просить людей о деньгах.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "good": "умею",
+     "at": "(в)",
+     "asking": "просить",
+     "people": "людей",
+     "for": "о",
+     "money": "деньгах"
+    },
+    "phrases": [
+     {
+      "text": "good at",
+      "ru": "умею хорошо"
+     }
+    ]
+   },
+   {
+    "text": "\"It's not asking,\" Priya said.",
+    "ru": "— Это не просьба, — сказала Прия.",
+    "words": {
+     "it's": "это",
+     "not": "не",
+     "asking": "просьба",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's giving them a way to keep their coffee.\"",
+    "ru": "— Это возможность дать им способ сохранить свой кофе.",
+    "words": {
+     "it's": "это",
+     "giving": "возможность дать",
+     "them": "им",
+     "way": "способ",
+     "to": "(частица)",
+     "keep": "сохранить",
+     "their": "свой",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Rosa took a breath and swallowed her pride.",
+    "ru": "Роза глубоко вздохнула и проглотила гордость.",
+    "words": {
+     "rosa": "Роза",
+     "took": "глубоко",
+     "breath": "вздохнула",
+     "and": "и",
+     "swallowed": "проглотила",
+     "her": "свою",
+     "pride": "гордость"
+    },
+    "phrases": [
+     {
+      "text": "took a breath",
+      "ru": "глубоко вздохнула"
+     },
+     {
+      "text": "swallowed her pride",
+      "ru": "переступила через гордость"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay.",
+    "ru": "— Ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Let's try.\"",
+    "ru": "Давайте попробуем.",
+    "words": {
+     "let's": "давайте",
+     "try": "попробуем"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They got to work.",
+    "ru": "Они взялись за дело.",
+    "words": {
+     "they": "они",
+     "got": "взялись",
+     "to": "(за)",
+     "work": "дело"
+    },
+    "phrases": [
+     {
+      "text": "got to work",
+      "ru": "взялись за дело"
+     }
+    ]
+   },
+   {
+    "text": "Leo baked two hundred cinnamon rolls for launch day.",
+    "ru": "Лео испёк двести булочек с корицей к дню открытия.",
+    "words": {
+     "leo": "Лео",
+     "baked": "испёк",
+     "two": "двести",
+     "hundred": "(двести)",
+     "cinnamon": "с корицей",
+     "rolls": "булочек",
+     "for": "к",
+     "launch": "открытия",
+     "day": "день"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya's muscles were sore from carrying chairs, and her friend Sam made the badges at his college print lab.",
+    "ru": "У Майи болели мышцы после переноски стульев, а её подруга Сэм делал значки в типографии своего колледжа.",
+    "words": {
+     "maya's": "Майи",
+     "muscles": "мышцы",
+     "were": "болели",
+     "sore": "болели",
+     "from": "после",
+     "carrying": "переноски",
+     "chairs": "стульев",
+     "and": "а",
+     "her": "её",
+     "friend": "подруга",
+     "sam": "Сэм",
+     "made": "делал",
+     "badges": "значки",
+     "at": "в",
+     "his": "своего",
+     "college": "колледжа",
+     "print": "типографии",
+     "lab": "лаборатории"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He was broke, as always, so Rosa was flexible and gave students a five-dollar rate.",
+    "ru": "Он был без денег, как всегда, поэтому Роза пошла навстречу и дала студентам ставку в пять долларов.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "broke": "без денег",
+     "as": "как",
+     "always": "всегда",
+     "so": "поэтому",
+     "rosa": "Роза",
+     "flexible": "пошла навстречу",
+     "and": "и",
+     "gave": "дала",
+     "students": "студентам",
+     "five-dollar": "в пять долларов",
+     "rate": "ставку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's the best deal I've ever seen,\" Sam said.",
+    "ru": "— Это лучшая сделка, какую я когда-либо видел, — сказал Сэм.",
+    "words": {
+     "that's": "это",
+     "best": "лучшая",
+     "deal": "сделка",
+     "i've": "какую я",
+     "ever": "когда-либо",
+     "seen": "видел",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm in.\"",
+    "ru": "— Я в деле.",
+    "words": {
+     "i'm": "я",
+     "in": "в деле"
+    },
+    "phrases": [
+     {
+      "text": "I'm in",
+      "ru": "я в деле"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "In two weeks, they had ninety members.",
+    "ru": "Через две недели у них было девяносто участников.",
+    "words": {
+     "in": "через",
+     "two": "две",
+     "weeks": "недели",
+     "they": "у них",
+     "had": "было",
+     "ninety": "девяносто",
+     "members": "участников"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A local bike shop even offered a small sponsorship and put the Casa Luna badge in its window.",
+    "ru": "Местный велосервис даже предложил небольшое спонсорство и выставил значок Casa Luna в витрине.",
+    "words": {
+     "local": "местный",
+     "bike": "велосервис",
+     "shop": "магазин",
+     "even": "даже",
+     "offered": "предложил",
+     "small": "небольшое",
+     "sponsorship": "спонсорство",
+     "and": "и",
+     "put": "выставил",
+     "casa": "Casa",
+     "luna": "Luna",
+     "badge": "значок",
+     "in": "в",
+     "its": "своей",
+     "window": "витрине"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Rosa took the numbers to her landlord, and he was firm at first.",
+    "ru": "Роза отнесла цифры арендодателю, и поначалу тот был непреклонен.",
+    "words": {
+     "rosa": "Роза",
+     "took": "отнесла",
+     "numbers": "цифры",
+     "to": "(арендодателю)",
+     "her": "(её)",
+     "landlord": "арендодателю",
+     "and": "и",
+     "he": "тот",
+     "was": "был",
+     "firm": "непреклонен",
+     "at": "поначалу",
+     "first": "поначалу"
+    },
+    "phrases": [
+     {
+      "text": "at first",
+      "ru": "поначалу"
+     }
+    ]
+   },
+   {
+    "text": "\"It's complicated,\" he said.",
+    "ru": "— Всё сложно, — сказал он.",
+    "words": {
+     "it's": "всё",
+     "complicated": "сложно",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have a mortgage too.\"",
+    "ru": "— У меня тоже есть ипотека.",
+    "words": {
+     "i": "у меня",
+     "have": "есть",
+     "mortgage": "ипотека",
+     "too": "тоже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But then Mr. Daniels walked in with Biscuit and a printed list of every name.",
+    "ru": "Но тут мистер Дэниелс вошёл с Бисквитом и распечатанным списком всех имён.",
+    "words": {
+     "but": "но",
+     "then": "тут",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "walked": "вошёл",
+     "in": "(вошёл)",
+     "with": "с",
+     "biscuit": "Бисквитом",
+     "and": "и",
+     "printed": "распечатанным",
+     "list": "списком",
+     "of": "всех",
+     "every": "всех",
+     "name": "имён"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The landlord read it for a long minute.",
+    "ru": "Арендодатель долго, целую минуту, изучал его.",
+    "words": {
+     "landlord": "арендодатель",
+     "read": "изучал",
+     "it": "его",
+     "for": "(долго)",
+     "long": "долго",
+     "minute": "минуту"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In the end, he agreed to a much smaller increase if Rosa signed a three-year lease.",
+    "ru": "В итоге он согласился на куда меньшее повышение, если Роза подпишет трёхлетний договор аренды.",
+    "words": {
+     "in": "в",
+     "end": "итоге",
+     "he": "он",
+     "agreed": "согласился",
+     "to": "на",
+     "much": "куда",
+     "smaller": "меньшее",
+     "increase": "повышение",
+     "if": "если",
+     "rosa": "Роза",
+     "signed": "подпишет",
+     "three-year": "трёхлетний",
+     "lease": "договор аренды"
+    },
+    "phrases": [
+     {
+      "text": "In the end",
+      "ru": "в итоге"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Three years!\" Rosa told them that afternoon.",
+    "ru": "— Три года! — сказала Роза им в тот же день.",
+    "words": {
+     "three": "три",
+     "years": "года",
+     "rosa": "Роза",
+     "told": "сказала",
+     "them": "им",
+     "that": "в тот",
+     "afternoon": "день"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I can plan for that.",
+    "ru": "— Я могу под это планировать.",
+    "words": {
+     "i": "я",
+     "can": "могу",
+     "plan": "планировать",
+     "for": "под",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's not forever, but it's long-term.\"",
+    "ru": "Это не навсегда, но это надолго.",
+    "words": {
+     "it's": "это",
+     "not": "не",
+     "forever": "навсегда",
+     "but": "но",
+     "long-term": "надолго"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Everybody cheered.",
+    "ru": "Все зааплодировали.",
+    "words": {
+     "everybody": "все",
+     "cheered": "зааплодировали"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then Priya checked her spreadsheet and frowned.",
+    "ru": "Тут Прия проверила свою таблицу и нахмурилась.",
+    "words": {
+     "then": "тут",
+     "priya": "Прия",
+     "checked": "проверила",
+     "her": "свою",
+     "spreadsheet": "таблицу",
+     "and": "и",
+     "frowned": "нахмурилась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wait.",
+    "ru": "— Подожди.",
+    "words": {
+     "wait": "подожди"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya, you're member number forty-one.\"",
+    "ru": "Майя, ты участница номер сорок один.",
+    "words": {
+     "maya": "Майя",
+     "you're": "ты",
+     "member": "участница",
+     "number": "номер",
+     "forty-one": "сорок один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"What?",
+    "ru": "— Что?",
+    "words": {
+     "what": "что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I started this whole thing!\"",
+    "ru": "Я же всё это затеяла!",
+    "words": {
+     "i": "я",
+     "started": "затеяла",
+     "this": "это",
+     "whole": "всё",
+     "thing": "дело"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You never paid,\" Priya said.",
+    "ru": "— Ты так и не заплатила, — сказала Прия.",
+    "words": {
+     "you": "ты",
+     "never": "так и не",
+     "paid": "заплатила",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "never paid",
+      "ru": "так и не заплатила"
+     }
+    ]
+   },
+   {
+    "text": "\"You were late.\"",
+    "ru": "— Ты же опаздывала.",
+    "words": {
+     "you": "ты",
+     "were": "опаздывала",
+     "late": "опаздывала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya laughed and handed Rosa fifteen dollars.",
+    "ru": "Майя рассмеялась и отдала Розе пятнадцать долларов.",
+    "words": {
+     "maya": "Майя",
+     "laughed": "рассмеялась",
+     "and": "и",
+     "handed": "отдала",
+     "rosa": "Розе",
+     "fifteen": "пятнадцать",
+     "dollars": "долларов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Rosa pinned the badge on her jacket and slid over the last muffin.",
+    "ru": "Роза приколола значок к её куртке и подвинула последний маффин.",
+    "words": {
+     "rosa": "Роза",
+     "pinned": "приколола",
+     "badge": "значок",
+     "on": "к",
+     "her": "её",
+     "jacket": "куртке",
+     "and": "и",
+     "slid": "подвинула",
+     "over": "(подвинула)",
+     "last": "последний",
+     "muffin": "маффин"
+    },
+    "phrases": [
+     {
+      "text": "slid over",
+      "ru": "подвинула"
+     }
+    ]
+   },
+   {
+    "text": "\"Number forty-one gets the last muffin,\" she said.",
+    "ru": "— Участница номер сорок один получает последний маффин, — сказала она.",
+    "words": {
+     "number": "номер",
+     "forty-one": "сорок один",
+     "gets": "получает",
+     "last": "последний",
+     "muffin": "маффин",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Number one gets it too, if they show up on time.\"",
+    "ru": "— Номер один тоже получит, если придёт вовремя.",
+    "words": {
+     "number": "номер",
+     "one": "один",
+     "gets": "получит",
+     "it": "его",
+     "too": "тоже",
+     "if": "если",
+     "they": "он",
+     "show": "придёт",
+     "up": "(придёт)",
+     "on": "вовремя",
+     "time": "вовремя"
+    },
+    "phrases": [
+     {
+      "text": "show up",
+      "ru": "придёт"
+     },
+     {
+      "text": "on time",
+      "ru": "вовремя"
+     }
+    ]
+   },
+   {
+    "text": "\"Then I'm gonna have to start getting here earlier,\" Maya said.",
+    "ru": "— Тогда мне придётся начать приходить пораньше, — сказала Майя.",
+    "words": {
+     "then": "тогда",
+     "i'm": "мне",
+     "gonna": "придётся",
+     "have": "(придётся)",
+     "to": "(начать)",
+     "start": "начать",
+     "getting": "приходить",
+     "here": "сюда",
+     "earlier": "пораньше",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "gonna have to",
+      "ru": "придётся"
+     }
+    ]
+   }
+  ]
+ ]
+}

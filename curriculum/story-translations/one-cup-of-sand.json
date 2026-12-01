@@ -1,0 +1,1106 @@
+{
+  "id": "one-cup-of-sand",
+  "paragraphs": [
+    [
+      {
+        "text": "On Thursday morning, Maya sat at the kitchen table with her laptop and her third coffee.",
+        "ru": "В четверг утром Мая сидела за кухонным столом с ноутбуком и третьей чашкой кофе.",
+        "words": {
+          "on": "(предлог)",
+          "thursday": "в четверг",
+          "morning": "утром",
+          "maya": "Мая",
+          "sat": "сидела",
+          "at": "за",
+          "kitchen": "кухонным",
+          "table": "столом",
+          "with": "с",
+          "her": "её",
+          "laptop": "ноутбуком",
+          "and": "и",
+          "third": "третьей",
+          "coffee": "кофе"
+        },
+        "phrases": []
+      },
+      {
+        "text": "The recipe application she was working on was due Friday at noon, and she was way behind.",
+        "ru": "Приложение для рецептов, над которым она работала, нужно было сдать в пятницу в полдень, а она сильно отставала.",
+        "words": {
+          "recipe": "рецептов",
+          "application": "приложение",
+          "she": "она",
+          "was": "(вспом. глагол)",
+          "working": "работала",
+          "on": "над",
+          "due": "должно быть сдано",
+          "friday": "в пятницу",
+          "at": "в",
+          "noon": "полдень",
+          "and": "а",
+          "way": "сильно",
+          "behind": "отставала"
+        },
+        "phrases": [
+          {
+            "text": "way behind",
+            "ru": "сильно отстать"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Leo came home from his night shift, still dressed in his hospital scrubs.",
+        "ru": "Лео вернулся домой с ночной смены, всё ещё в больничной форме.",
+        "words": {
+          "leo": "Лео",
+          "came": "вернулся",
+          "home": "домой",
+          "from": "с",
+          "his": "его",
+          "night": "ночной",
+          "shift": "смены",
+          "still": "всё ещё",
+          "dressed": "одетый",
+          "in": "в",
+          "hospital": "больничной",
+          "scrubs": "форме"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"You look terrible,\" he said.",
+        "ru": "«Ужасно выглядишь», — сказал он.",
+        "words": {
+          "you": "ты",
+          "look": "выглядишь",
+          "terrible": "ужасно",
+          "he": "он",
+          "said": "сказал"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"Thanks.",
+        "ru": "«Спасибо.",
+        "words": {
+          "thanks": "спасибо"
+        },
+        "phrases": []
+      },
+      {
+        "text": "I need a favor.",
+        "ru": "Мне нужна услуга.",
+        "words": {
+          "i": "мне",
+          "need": "нужна",
+          "favor": "услуга"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Can you test my app?",
+        "ru": "Можешь протестировать моё приложение?",
+        "words": {
+          "can": "можешь",
+          "you": "ты",
+          "test": "протестировать",
+          "my": "моё",
+          "app": "приложение"
+        },
+        "phrases": []
+      },
+      {
+        "text": "You cook every day, so you're perfect.\"",
+        "ru": "Ты каждый день готовишь, так что ты идеально подходишь».",
+        "words": {
+          "you": "ты",
+          "cook": "готовишь",
+          "every": "каждый",
+          "day": "день",
+          "so": "так что",
+          "you're": "ты",
+          "perfect": "идеально подходишь"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Can I eat first?\"",
+        "ru": "«Можно сначала поесть?»",
+        "words": {
+          "can": "можно",
+          "i": "я",
+          "eat": "поесть",
+          "first": "сначала"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"It's a food app, Leo.",
+        "ru": "«Это приложение про еду, Лео.",
+        "words": {
+          "it's": "это",
+          "food": "про еду",
+          "app": "приложение",
+          "leo": "Лео"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Eat while you test it.\"",
+        "ru": "Ешь и тестируй его заодно».",
+        "words": {
+          "eat": "ешь",
+          "while": "заодно",
+          "you": "ты",
+          "test": "тестируй",
+          "it": "его"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "Leo sat down and yawned.",
+        "ru": "Лео сел и зевнул.",
+        "words": {
+          "leo": "Лео",
+          "sat": "сел",
+          "down": "(частица)",
+          "and": "и",
+          "yawned": "зевнул"
+        },
+        "phrases": [
+          {
+            "text": "sat down",
+            "ru": "сесть"
+          }
+        ]
+      },
+      {
+        "text": "Maya explained, \"You search for a recipe, the app shows the ingredient list, and then it walks you through each step.",
+        "ru": "Мая объяснила: «Ты ищешь рецепт, приложение показывает список ингредиентов, а потом проводит тебя через каждый шаг.",
+        "words": {
+          "maya": "Мая",
+          "explained": "объяснила",
+          "you": "ты",
+          "search": "ищешь",
+          "for": "(предлог)",
+          "recipe": "рецепт",
+          "app": "приложение",
+          "shows": "показывает",
+          "ingredient": "ингредиентов",
+          "list": "список",
+          "and": "а",
+          "then": "потом",
+          "it": "оно",
+          "walks": "проводит",
+          "through": "через",
+          "each": "каждый",
+          "step": "шаг"
+        },
+        "phrases": [
+          {
+            "text": "walks you through",
+            "ru": "провести через"
+          }
+        ]
+      },
+      {
+        "text": "The standard method is to watch a real person use it without any help.",
+        "ru": "Стандартный метод — посмотреть, как настоящий человек пользуется им без всякой помощи.",
+        "words": {
+          "standard": "стандартный",
+          "method": "метод",
+          "is": "(глагол-связка)",
+          "to": "(частица)",
+          "watch": "посмотреть",
+          "real": "настоящий",
+          "person": "человек",
+          "use": "пользуется",
+          "it": "им",
+          "without": "без",
+          "any": "всякой",
+          "help": "помощи"
+        },
+        "phrases": []
+      },
+      {
+        "text": "So you can't ask me questions.\"",
+        "ru": "Так что спрашивать меня нельзя».",
+        "words": {
+          "so": "так что",
+          "you": "ты",
+          "can't": "не можешь",
+          "ask": "спрашивать",
+          "me": "меня",
+          "questions": "вопросы"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"Got it.",
+        "ru": "«Понял.",
+        "words": {
+          "got": "понял",
+          "it": "(частица)"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Where do I write stuff down?\"",
+        "ru": "Куда мне всё записывать?»",
+        "words": {
+          "where": "куда",
+          "do": "(вспом. глагол)",
+          "i": "мне",
+          "write": "записывать",
+          "stuff": "всё",
+          "down": "(частица)"
+        },
+        "phrases": [
+          {
+            "text": "write stuff down",
+            "ru": "записать"
+          }
+        ]
+      },
+      {
+        "text": "\"In my work journal.\"",
+        "ru": "«В мой рабочий журнал».",
+        "words": {
+          "in": "в",
+          "my": "мой",
+          "work": "рабочий",
+          "journal": "журнал"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "Leo tapped the screen.",
+        "ru": "Лео постучал по экрану.",
+        "words": {
+          "leo": "Лео",
+          "tapped": "постучал",
+          "screen": "экрану"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Okay, black bean chili.",
+        "ru": "«Ладно, чили с чёрной фасолью.",
+        "words": {
+          "okay": "ладно",
+          "black": "чёрной",
+          "bean": "фасолью",
+          "chili": "чили"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Nice.\"",
+        "ru": "Неплохо».",
+        "words": {
+          "nice": "неплохо"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Then he stopped.",
+        "ru": "Потом он остановился.",
+        "words": {
+          "then": "потом",
+          "he": "он",
+          "stopped": "остановился"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Maya, step one says, 'Fry the onions for zero minutes.'\"",
+        "ru": "«Мая, первый шаг говорит: «Обжарить лук ноль минут».",
+        "words": {
+          "maya": "Мая",
+          "step": "шаг",
+          "one": "первый",
+          "says": "говорит",
+          "fry": "обжарить",
+          "onions": "лук",
+          "for": "(предлог)",
+          "zero": "ноль",
+          "minutes": "минут"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"What?\"",
+        "ru": "«Что?»",
+        "words": {
+          "what": "что"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"And the ingredient list says one cup of sand.\"",
+        "ru": "«А в списке ингредиентов написано: одна чашка песка».",
+        "words": {
+          "and": "а",
+          "ingredient": "ингредиентов",
+          "list": "списке",
+          "says": "написано",
+          "one": "одна",
+          "cup": "чашка",
+          "of": "(предлог)",
+          "sand": "песка"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Maya put her head down on the table.",
+        "ru": "Мая уронила голову на стол.",
+        "words": {
+          "maya": "Мая",
+          "put": "уронила",
+          "her": "голову",
+          "head": "голову",
+          "down": "(частица)",
+          "on": "на",
+          "table": "стол"
+        },
+        "phrases": [
+          {
+            "text": "put her head down",
+            "ru": "уронить голову"
+          }
+        ]
+      },
+      {
+        "text": "\"That's placeholder text.",
+        "ru": "«Это заглушка-текст.",
+        "words": {
+          "that's": "это",
+          "placeholder": "заглушка",
+          "text": "текст"
+        },
+        "phrases": []
+      },
+      {
+        "text": "I forgot to change it!\"",
+        "ru": "Я забыла его поменять!»",
+        "words": {
+          "i": "я",
+          "forgot": "забыла",
+          "to": "(частица)",
+          "change": "поменять",
+          "it": "его"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "Leo laughed so hard he started coughing.",
+        "ru": "Лео так смеялся, что начал кашлять.",
+        "words": {
+          "leo": "Лео",
+          "laughed": "смеялся",
+          "so": "так",
+          "hard": "сильно",
+          "he": "он",
+          "started": "начал",
+          "coughing": "кашлять"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Sorry, my throat hurts now.",
+        "ru": "«Извини, теперь у меня горло болит.",
+        "words": {
+          "sorry": "извини",
+          "my": "у меня",
+          "throat": "горло",
+          "hurts": "болит",
+          "now": "теперь"
+        },
+        "phrases": []
+      },
+      {
+        "text": "But honestly, that's a pretty rare bug.\"",
+        "ru": "Но, честно говоря, баг довольно редкий».",
+        "words": {
+          "but": "но",
+          "honestly": "честно говоря",
+          "that's": "это",
+          "pretty": "довольно",
+          "rare": "редкий",
+          "bug": "баг"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "Maya called Priya on video.",
+        "ru": "Мая позвонила Прие по видеосвязи.",
+        "words": {
+          "maya": "Мая",
+          "called": "позвонила",
+          "priya": "Прие",
+          "on": "по",
+          "video": "видеосвязи"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"I'm in trouble.",
+        "ru": "«Я в беде.",
+        "words": {
+          "i'm": "я",
+          "in": "в",
+          "trouble": "беде"
+        },
+        "phrases": [
+          {
+            "text": "in trouble",
+            "ru": "в беде"
+          }
+        ]
+      },
+      {
+        "text": "The app is due tomorrow and it wants people to cook with sand.\"",
+        "ru": "Приложение нужно сдать завтра, а оно предлагает людям готовить с песком».",
+        "words": {
+          "app": "приложение",
+          "is": "нужно",
+          "due": "сдать",
+          "tomorrow": "завтра",
+          "and": "а",
+          "it": "оно",
+          "wants": "предлагает",
+          "people": "людям",
+          "to": "(частица)",
+          "cook": "готовить",
+          "with": "с",
+          "sand": "песком"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "Priya didn't even look surprised.",
+        "ru": "Прия даже не выглядела удивлённой.",
+        "words": {
+          "priya": "Прия",
+          "didn't": "не",
+          "even": "даже",
+          "look": "выглядела",
+          "surprised": "удивлённой"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Did you make a checklist for all the screens?\"",
+        "ru": "«Ты составила чек-лист для всех экранов?»",
+        "words": {
+          "did": "(вспом. глагол)",
+          "you": "ты",
+          "make": "составила",
+          "checklist": "чек-лист",
+          "for": "для",
+          "all": "всех",
+          "screens": "экранов"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"...No.\"",
+        "ru": "«...Нет.»",
+        "words": {
+          "no": "нет"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"Okay, send me the file.",
+        "ru": "«Ладно, отправь мне файл.",
+        "words": {
+          "okay": "ладно",
+          "send": "отправь",
+          "me": "мне",
+          "file": "файл"
+        },
+        "phrases": []
+      },
+      {
+        "text": "I'll help.",
+        "ru": "Я помогу.",
+        "words": {
+          "i'll": "я",
+          "help": "помогу"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Specifically, we'll check three things on every screen: text, timers, and photos.",
+        "ru": "Конкретно: на каждом экране проверим три вещи — текст, таймеры и фото.",
+        "words": {
+          "specifically": "конкретно",
+          "we'll": "проверим",
+          "check": "проверим",
+          "three": "три",
+          "things": "вещи",
+          "on": "на",
+          "every": "каждом",
+          "screen": "экране",
+          "text": "текст",
+          "timers": "таймеры",
+          "and": "и",
+          "photos": "фото"
+        },
+        "phrases": []
+      },
+      {
+        "text": "I know paper lists are old-fashioned, but they work.\"",
+        "ru": "Знаю, бумажные списки устарели, но они работают».",
+        "words": {
+          "i": "я",
+          "know": "знаю",
+          "paper": "бумажные",
+          "lists": "списки",
+          "are": "(глагол-связка)",
+          "old-fashioned": "устарели",
+          "but": "но",
+          "they": "они",
+          "work": "работают"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"I just thought I could keep it all in my head.\"",
+        "ru": "«Я просто думала, что смогу держать всё в голове».",
+        "words": {
+          "i": "я",
+          "just": "просто",
+          "thought": "думала",
+          "could": "смогу",
+          "keep": "держать",
+          "it": "всё",
+          "all": "всё",
+          "in": "в",
+          "my": "моей",
+          "head": "голове"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"And that's a waste of time when you end up fixing the same bug twice.",
+        "ru": "«А это пустая трата времени, когда в итоге чинишь один и тот же баг дважды.",
+        "words": {
+          "and": "а",
+          "that's": "это",
+          "waste": "пустая трата",
+          "of": "(предлог)",
+          "time": "времени",
+          "when": "когда",
+          "you": "ты",
+          "end": "в итоге",
+          "up": "(частица)",
+          "fixing": "чинишь",
+          "same": "один и тот же",
+          "bug": "баг",
+          "twice": "дважды"
+        },
+        "phrases": [
+          {
+            "text": "end up fixing",
+            "ru": "в итоге чинить"
+          }
+        ]
+      },
+      {
+        "text": "Come on, you know I'll persuade you anyway.",
+        "ru": "Ну же, ты же знаешь, что я всё равно тебя уговорю.",
+        "words": {
+          "come": "ну же",
+          "on": "(частица)",
+          "you": "ты",
+          "know": "знаешь",
+          "i'll": "я",
+          "persuade": "уговорю",
+          "anyway": "всё равно"
+        },
+        "phrases": [
+          {
+            "text": "come on",
+            "ru": "ну же"
+          }
+        ]
+      },
+      {
+        "text": "Just try it for an hour.\"",
+        "ru": "Просто попробуй час».",
+        "words": {
+          "just": "просто",
+          "try": "попробуй",
+          "it": "(частица)",
+          "for": "(предлог)",
+          "hour": "час"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"Fine, fine.",
+        "ru": "«Ладно, ладно.",
+        "words": {
+          "fine": "ладно"
+        },
+        "phrases": []
+      },
+      {
+        "text": "You win.\"",
+        "ru": "Ты победил».",
+        "words": {
+          "you": "ты",
+          "win": "победил"
+        },
+        "phrases": []
+      },
+      {
+        "text": "They worked all afternoon.",
+        "ru": "Они работали весь день.",
+        "words": {
+          "they": "они",
+          "worked": "работали",
+          "all": "весь",
+          "afternoon": "день"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Priya's strength was planning, and Maya's was design, so it went pretty well.",
+        "ru": "Сильная сторона Прии — планирование, а Маи — дизайн, так что всё прошло неплохо.",
+        "words": {
+          "priya's": "Прии",
+          "strength": "сильная сторона",
+          "was": "(глагол-связка)",
+          "planning": "планирование",
+          "and": "а",
+          "maya's": "Маи",
+          "design": "дизайн",
+          "so": "так что",
+          "it": "всё",
+          "went": "прошло",
+          "pretty": "довольно",
+          "well": "хорошо"
+        },
+        "phrases": [
+          {
+            "text": "went pretty well",
+            "ru": "прошло неплохо"
+          }
+        ]
+      },
+      {
+        "text": "Leo took a nap, then woke up and made the chili for real, following the app step by step.",
+        "ru": "Лео немного поспал, потом проснулся и приготовил чили по-настоящему, следуя приложению шаг за шагом.",
+        "words": {
+          "leo": "Лео",
+          "took": "немного поспал",
+          "nap": "поспал",
+          "then": "потом",
+          "woke": "проснулся",
+          "up": "(частица)",
+          "and": "и",
+          "made": "приготовил",
+          "chili": "чили",
+          "for": "(частица)",
+          "real": "по-настоящему",
+          "following": "следуя",
+          "app": "приложению",
+          "step": "шаг",
+          "by": "за"
+        },
+        "phrases": [
+          {
+            "text": "took a nap",
+            "ru": "немного поспать"
+          },
+          {
+            "text": "for real",
+            "ru": "по-настоящему"
+          },
+          {
+            "text": "step by step",
+            "ru": "шаг за шагом"
+          }
+        ]
+      },
+      {
+        "text": "\"Hey, what if someone can't eat beans?\" he asked.",
+        "ru": "«А что, если кто-то не может есть фасоль?» — спросил он.",
+        "words": {
+          "hey": "слушай",
+          "what": "что",
+          "if": "если",
+          "someone": "кто-то",
+          "can't": "не может",
+          "eat": "есть",
+          "beans": "фасоль",
+          "he": "он",
+          "asked": "спросил"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"There's no alternative here.\"",
+        "ru": "«Здесь нет альтернативы».",
+        "words": {
+          "there's": "здесь",
+          "no": "нет",
+          "alternative": "альтернативы",
+          "here": "здесь"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"Good point.",
+        "ru": "«Хорошее замечание.",
+        "words": {
+          "good": "хорошее",
+          "point": "замечание"
+        },
+        "phrases": []
+      },
+      {
+        "text": "I'll add a swap button.\"",
+        "ru": "Добавлю кнопку замены».",
+        "words": {
+          "i'll": "добавлю",
+          "add": "добавлю",
+          "swap": "замены",
+          "button": "кнопку"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"I'm glad I helped with this,\" Leo said, and went back to his bowl.",
+        "ru": "«Я рад, что помог с этим», — сказал Лео и вернулся к своей миске.",
+        "words": {
+          "i'm": "я",
+          "glad": "рад",
+          "i": "я",
+          "helped": "помог",
+          "with": "с",
+          "this": "этим",
+          "leo": "Лео",
+          "said": "сказал",
+          "and": "и",
+          "went": "вернулся",
+          "back": "назад",
+          "to": "к",
+          "his": "своей",
+          "bowl": "миске"
+        },
+        "phrases": [
+          {
+            "text": "went back to",
+            "ru": "вернуться к"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "On Friday morning, Maya showed the app to her boss.",
+        "ru": "В пятницу утром Мая показала приложение своему начальнику.",
+        "words": {
+          "on": "в",
+          "friday": "пятницу",
+          "morning": "утром",
+          "maya": "Мая",
+          "showed": "показала",
+          "app": "приложение",
+          "to": "(предлог)",
+          "her": "своему",
+          "boss": "начальнику"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Everything worked.",
+        "ru": "Всё работало.",
+        "words": {
+          "everything": "всё",
+          "worked": "работало"
+        },
+        "phrases": []
+      },
+      {
+        "text": "She used to think a good workday meant \"nothing breaks,\" but today she actually felt in control.",
+        "ru": "Раньше она думала, что хороший рабочий день — это когда «ничего не ломается», но сегодня она действительно чувствовала себя под контролем.",
+        "words": {
+          "she": "она",
+          "used": "(частица)",
+          "to": "раньше",
+          "think": "думала",
+          "good": "хороший",
+          "workday": "рабочий день",
+          "meant": "значит",
+          "nothing": "ничего",
+          "breaks": "не ломается",
+          "but": "но",
+          "today": "сегодня",
+          "actually": "действительно",
+          "felt": "чувствовала",
+          "in": "под",
+          "control": "контролем"
+        },
+        "phrases": [
+          {
+            "text": "used to think",
+            "ru": "раньше думать"
+          },
+          {
+            "text": "in control",
+            "ru": "под контролем"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "\"This is great,\" her boss said.",
+        "ru": "«Это здорово», — сказал её начальник.",
+        "words": {
+          "this": "это",
+          "is": "(глагол-связка)",
+          "great": "здорово",
+          "her": "её",
+          "boss": "начальник",
+          "said": "сказал"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Who tested it?\"",
+        "ru": "«Кто это тестировал?»",
+        "words": {
+          "who": "кто",
+          "tested": "тестировал",
+          "it": "это"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"My roommate.",
+        "ru": "«Мой сосед по квартире.",
+        "words": {
+          "my": "мой",
+          "roommate": "сосед по квартире"
+        },
+        "phrases": []
+      },
+      {
+        "text": "He found the sand bug.",
+        "ru": "Он нашёл баг с песком.",
+        "words": {
+          "he": "он",
+          "found": "нашёл",
+          "sand": "песком",
+          "bug": "баг"
+        },
+        "phrases": []
+      },
+      {
+        "text": "I want to give him credit.\"",
+        "ru": "Хочу отдать ему должное».",
+        "words": {
+          "i": "хочу",
+          "want": "хочу",
+          "to": "(частица)",
+          "give": "отдать",
+          "him": "ему",
+          "credit": "должное"
+        },
+        "phrases": [
+          {
+            "text": "give him credit",
+            "ru": "отдать должное"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "\"Sand?",
+        "ru": "«Песком?",
+        "words": {
+          "sand": "песком"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Wow.",
+        "ru": "Ого.",
+        "words": {
+          "wow": "ого"
+        },
+        "phrases": []
+      },
+      {
+        "text": "We should hire him.\"",
+        "ru": "Надо его нанять».",
+        "words": {
+          "we": "надо",
+          "should": "надо",
+          "hire": "нанять",
+          "him": "его"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"He already has a job.",
+        "ru": "«У него уже есть работа.",
+        "words": {
+          "he": "у него",
+          "already": "уже",
+          "has": "есть",
+          "job": "работа"
+        },
+        "phrases": []
+      },
+      {
+        "text": "He's a nurse.\"",
+        "ru": "Он медбрат».",
+        "words": {
+          "he's": "он",
+          "nurse": "медбрат"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "That night, Maya made Leo a thank-you dinner.",
+        "ru": "Той ночью Мая устроила Лео ужин в знак благодарности.",
+        "words": {
+          "that": "той",
+          "night": "ночью",
+          "maya": "Мая",
+          "made": "устроила",
+          "leo": "Лео",
+          "thank-you": "в знак благодарности",
+          "dinner": "ужин"
+        },
+        "phrases": [
+          {
+            "text": "thank-you dinner",
+            "ru": "ужин в знак благодарности"
+          }
+        ]
+      },
+      {
+        "text": "Priya came over too and held out her hand.",
+        "ru": "Прия тоже пришла и протянула руку.",
+        "words": {
+          "priya": "Прия",
+          "came": "пришла",
+          "over": "(частица)",
+          "too": "тоже",
+          "and": "и",
+          "held": "протянула",
+          "out": "(частица)",
+          "her": "её",
+          "hand": "руку"
+        },
+        "phrases": [
+          {
+            "text": "came over",
+            "ru": "зайти"
+          },
+          {
+            "text": "held out",
+            "ru": "протянуть"
+          }
+        ]
+      },
+      {
+        "text": "\"My price is one bowl of chili per bug.\"",
+        "ru": "«Моя цена — миска чили за каждый баг».",
+        "words": {
+          "my": "моя",
+          "price": "цена",
+          "is": "(глагол-связка)",
+          "one": "миска",
+          "bowl": "миска",
+          "of": "(предлог)",
+          "chili": "чили",
+          "per": "за",
+          "bug": "баг"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"Deal,\" Maya said.",
+        "ru": "«Договорились», — сказала Мая.",
+        "words": {
+          "deal": "договорились",
+          "maya": "Мая",
+          "said": "сказала"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"And I learned something.",
+        "ru": "«И я кое-что поняла.",
+        "words": {
+          "and": "и",
+          "i": "я",
+          "learned": "поняла",
+          "something": "кое-что"
+        },
+        "phrases": []
+      },
+      {
+        "text": "The checklist isn't magic, but it kind of feels like it.\"",
+        "ru": "Чек-лист — не волшебство, но ощущается почти как оно».",
+        "words": {
+          "checklist": "чек-лист",
+          "isn't": "не",
+          "magic": "волшебство",
+          "but": "но",
+          "it": "он",
+          "kind": "почти",
+          "of": "(частица)",
+          "feels": "ощущается",
+          "like": "как"
+        },
+        "phrases": [
+          {
+            "text": "kind of",
+            "ru": "почти"
+          }
+        ]
+      }
+    ]
+  ]
+}

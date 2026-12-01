@@ -1,0 +1,1011 @@
+{
+ "id": "shift-change-breakfast",
+ "paragraphs": [
+  [
+   {
+    "text": "On Sunday night, Maya made a plan.",
+    "ru": "В воскресенье вечером Мая составила план.",
+    "words": {
+     "on": "(предлог, здесь не переводится отдельно)",
+     "sunday": "воскресенье",
+     "night": "вечер",
+     "maya": "Мая",
+     "made": "составила",
+     "plan": "план"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was going to adopt a new morning routine: up at six, stretch, make coffee, and sketch for ten minutes before work.",
+    "ru": "Она собиралась завести новую утреннюю рутину: вставать в шесть, растягиваться, варить кофе и рисовать эскизы по десять минут перед работой.",
+    "words": {
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "going": "собиралась",
+     "to": "(частица)",
+     "adopt": "завести",
+     "new": "новую",
+     "morning": "утреннюю",
+     "routine": "рутину",
+     "up": "вставать",
+     "at": "в",
+     "six": "шесть",
+     "stretch": "растягиваться",
+     "make": "варить",
+     "coffee": "кофе",
+     "and": "и",
+     "sketch": "рисовать эскизы",
+     "for": "в течение",
+     "ten": "десять",
+     "minutes": "минут",
+     "before": "перед",
+     "work": "работой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Ten minutes,\" she told herself.",
+    "ru": "«Десять минут», — сказала она себе.",
+    "words": {
+     "ten": "десять",
+     "minutes": "минут",
+     "she": "она",
+     "told": "сказала",
+     "herself": "себе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"How hard can it be?\"",
+    "ru": "«Ну что тут сложного?»",
+    "words": {
+     "how": "насколько",
+     "hard": "сложно",
+     "can": "может",
+     "it": "это",
+     "be": "быть"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Monday, she got up at 6:50.",
+    "ru": "В понедельник она проснулась в 6:50.",
+    "words": {
+     "on": "(предлог, здесь не переводится отдельно)",
+     "monday": "понедельник",
+     "she": "она",
+     "got": "проснулась",
+     "up": "(часть фразового глагола)",
+     "at": "в"
+    },
+    "phrases": [
+     {
+      "text": "got up",
+      "ru": "встала"
+     }
+    ]
+   },
+   {
+    "text": "\"Partly because I hit snooze, like, six times,\" she told Priya at work.",
+    "ru": "«Отчасти потому, что я нажала «отложить» раз, наверное, шесть», — сказала она Прие на работе.",
+    "words": {
+     "partly": "отчасти",
+     "because": "потому что",
+     "i": "я",
+     "hit": "нажала",
+     "snooze": "«отложить» (будильник)",
+     "like": "типа",
+     "six": "шесть",
+     "times": "раз",
+     "she": "она",
+     "told": "сказала",
+     "priya": "Прие",
+     "at": "на",
+     "work": "работе"
+    },
+    "phrases": [
+     {
+      "text": "hit snooze",
+      "ru": "нажать «отложить»"
+     }
+    ]
+   },
+   {
+    "text": "\"I set a whole parade of alarms, and they just turned into one big noise.\" Priya laughed.",
+    "ru": "«Я поставила целую кучу будильников, и они слились в один громкий шум». Прия рассмеялась.",
+    "words": {
+     "i": "я",
+     "set": "поставила",
+     "whole": "целую",
+     "parade": "парад (кучу)",
+     "of": "(предлог, здесь не переводится отдельно)",
+     "alarms": "будильников",
+     "and": "и",
+     "they": "они",
+     "just": "просто",
+     "turned": "превратились",
+     "into": "в",
+     "one": "один",
+     "big": "большой",
+     "noise": "шум",
+     "priya": "Прия",
+     "laughed": "рассмеялась"
+    },
+    "phrases": [
+     {
+      "text": "turned into",
+      "ru": "превратились в"
+     }
+    ]
+   },
+   {
+    "text": "\"You need a sequence.",
+    "ru": "«Тебе нужна последовательность.",
+    "words": {
+     "you": "тебе",
+     "need": "нужна",
+     "sequence": "последовательность"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Same steps, same order, every day.",
+    "ru": "Одни и те же шаги, в одном и том же порядке, каждый день.",
+    "words": {
+     "same": "одни и те же",
+     "steps": "шаги",
+     "order": "порядок",
+     "every": "каждый",
+     "day": "день"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Alarm, water, stretch, coffee, sketch.\"",
+    "ru": "Будильник, вода, растяжка, кофе, эскиз».",
+    "words": {
+     "alarm": "будильник",
+     "water": "вода",
+     "stretch": "растяжка",
+     "coffee": "кофе",
+     "sketch": "эскиз"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"What if I'm permanently tired?\"",
+    "ru": "«А что, если я вечно буду уставшей?»",
+    "words": {
+     "what": "что",
+     "if": "если",
+     "i'm": "я",
+     "permanently": "постоянно",
+     "tired": "уставшей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, I don't think you're sleeping adequately.\"",
+    "ru": "«Честно говоря, по-моему, ты высыпаешься недостаточно».",
+    "words": {
+     "honestly": "честно говоря",
+     "i": "(вспом. глагол)",
+     "don't": "(вспом. глагол)",
+     "think": "думаю",
+     "you're": "ты",
+     "sleeping": "спишь",
+     "adequately": "достаточно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya pulled out her phone and calculated it.",
+    "ru": "Мая достала телефон и подсчитала.",
+    "words": {
+     "maya": "Мая",
+     "pulled": "достала",
+     "out": "(часть фразового глагола)",
+     "her": "свой",
+     "phone": "телефон",
+     "and": "и",
+     "calculated": "подсчитала",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "pulled out",
+      "ru": "достала"
+     }
+    ]
+   },
+   {
+    "text": "\"If I go to bed at one, that's... five hours.",
+    "ru": "«Если я ложусь в час… это всего пять часов.",
+    "words": {
+     "if": "если",
+     "i": "я",
+     "go": "ложусь",
+     "to": "(предлог, здесь не переводится отдельно)",
+     "bed": "спать",
+     "at": "в",
+     "one": "час",
+     "that's": "это",
+     "five": "пять",
+     "hours": "часов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Okay, that's a problem.\"",
+    "ru": "Ладно, это проблема».",
+    "words": {
+     "okay": "ладно",
+     "that's": "это",
+     "problem": "проблема"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And your phone usage at night doesn't help,\" Priya said.",
+    "ru": "«И то, что ты пользуешься телефоном ночью, не помогает», — сказала Прия.",
+    "words": {
+     "and": "и",
+     "your": "твоё",
+     "phone": "телефон",
+     "usage": "использование",
+     "at": "(предлог, здесь не переводится отдельно)",
+     "night": "ночью",
+     "doesn't": "(вспом. глагол)",
+     "help": "помогает",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Tuesday, Maya put her phone on the bookshelf, all the way across the room.",
+    "ru": "Во вторник Мая положила телефон на книжную полку, через всю комнату.",
+    "words": {
+     "on": "(предлог, здесь не переводится отдельно)",
+     "tuesday": "вторник",
+     "maya": "Мая",
+     "put": "положила",
+     "her": "свой",
+     "phone": "телефон",
+     "bookshelf": "книжную полку",
+     "all": "(часть выражения)",
+     "way": "(часть выражения)",
+     "across": "через",
+     "room": "комнату"
+    },
+    "phrases": [
+     {
+      "text": "all the way across",
+      "ru": "через всю"
+     }
+    ]
+   },
+   {
+    "text": "She walked over, half blind with sleep, shut it off, and went right back to bed.",
+    "ru": "Она поплелась туда, почти слепая от сна, выключила его и тут же вернулась в постель.",
+    "words": {
+     "she": "она",
+     "walked": "поплелась",
+     "over": "туда",
+     "half": "наполовину",
+     "blind": "слепая",
+     "with": "от",
+     "sleep": "сна",
+     "shut": "выключила",
+     "it": "его",
+     "off": "(часть фразового глагола)",
+     "and": "и",
+     "went": "вернулась",
+     "right": "тут же",
+     "back": "назад",
+     "to": "в",
+     "bed": "постель"
+    },
+    "phrases": [
+     {
+      "text": "shut it off",
+      "ru": "выключила"
+     },
+     {
+      "text": "went right back",
+      "ru": "тут же вернулась"
+     }
+    ]
+   },
+   {
+    "text": "On Wednesday, she did the exact same thing.",
+    "ru": "В среду она сделала ровно то же самое.",
+    "words": {
+     "on": "(предлог, здесь не переводится отдельно)",
+     "wednesday": "среду",
+     "she": "она",
+     "did": "(вспом. глагол)",
+     "exact": "ровно",
+     "same": "то же",
+     "thing": "самое"
+    },
+    "phrases": [
+     {
+      "text": "exact same thing",
+      "ru": "ровно то же самое"
+     }
+    ]
+   },
+   {
+    "text": "At lunch, Priya sent her a checklist via text.",
+    "ru": "За обедом Прия прислала ей чек-лист сообщением.",
+    "words": {
+     "at": "за",
+     "lunch": "обедом",
+     "priya": "Прия",
+     "sent": "прислала",
+     "her": "ей",
+     "checklist": "чек-лист",
+     "via": "через",
+     "text": "сообщение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Insert one more step,\" she wrote.",
+    "ru": "«Добавь ещё один шаг», — написала она.",
+    "words": {
+     "insert": "добавь",
+     "one": "ещё один",
+     "more": "ещё",
+     "step": "шаг",
+     "she": "она",
+     "wrote": "написала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"After you turn off the alarm, drink a glass of water.",
+    "ru": "«После того как выключишь будильник, выпей стакан воды.",
+    "words": {
+     "after": "после",
+     "you": "ты",
+     "turn": "выключишь",
+     "off": "(часть фразового глагола)",
+     "alarm": "будильник",
+     "drink": "выпей",
+     "glass": "стакан",
+     "of": "(предлог, здесь не переводится отдельно)",
+     "water": "воды"
+    },
+    "phrases": [
+     {
+      "text": "turn off",
+      "ru": "выключишь"
+     }
+    ]
+   },
+   {
+    "text": "Standing up.\"",
+    "ru": "Стоя».",
+    "words": {
+     "standing": "стоя",
+     "up": "(часть выражения)"
+    },
+    "phrases": [
+     {
+      "text": "standing up",
+      "ru": "стоя"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Thursday, it worked.",
+    "ru": "В четверг всё сработало.",
+    "words": {
+     "on": "(предлог, здесь не переводится отдельно)",
+     "thursday": "четверг",
+     "it": "всё",
+     "worked": "сработало"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya was up at 6:05, desperately looking for the coffee filters.",
+    "ru": "Мая проснулась в 6:05 и отчаянно искала фильтры для кофе.",
+    "words": {
+     "maya": "Мая",
+     "was": "(вспом. глагол)",
+     "up": "проснулась",
+     "at": "в",
+     "desperately": "отчаянно",
+     "looking": "искала",
+     "for": "(предлог, здесь не переводится отдельно)",
+     "coffee": "кофе",
+     "filters": "фильтры"
+    },
+    "phrases": [
+     {
+      "text": "looking for",
+      "ru": "искала"
+     }
+    ]
+   },
+   {
+    "text": "She sat at the kitchen table and drew the coffee maker.",
+    "ru": "Она села за кухонный стол и нарисовала кофеварку.",
+    "words": {
+     "she": "она",
+     "sat": "села",
+     "at": "за",
+     "kitchen": "кухонный",
+     "table": "стол",
+     "and": "и",
+     "drew": "нарисовала",
+     "coffee": "кофе",
+     "maker": "кофеварку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Ten minutes turned into an hour.",
+    "ru": "Десять минут превратились в час.",
+    "words": {
+     "ten": "десять",
+     "minutes": "минут",
+     "turned": "превратились",
+     "into": "в",
+     "hour": "час"
+    },
+    "phrases": [
+     {
+      "text": "turned into",
+      "ru": "превратились в"
+     }
+    ]
+   },
+   {
+    "text": "She was still drawing when the front door opened.",
+    "ru": "Она всё ещё рисовала, когда открылась входная дверь.",
+    "words": {
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "still": "всё ещё",
+     "drawing": "рисовала",
+     "when": "когда",
+     "front": "входная",
+     "door": "дверь",
+     "opened": "открылась"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It was Leo, back from the ER.",
+    "ru": "Это был Лео, вернувшийся из отделения экстренной помощи.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "leo": "Лео",
+     "back": "вернувшийся",
+     "from": "из",
+     "er": "приёмного покоя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His arrival was usually the loudest part of her morning.",
+    "ru": "Его появление обычно было самой шумной частью её утра.",
+    "words": {
+     "his": "его",
+     "arrival": "появление",
+     "was": "было",
+     "usually": "обычно",
+     "loudest": "самой шумной",
+     "part": "частью",
+     "of": "(предлог, здесь не переводится отдельно)",
+     "her": "её",
+     "morning": "утра"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Whoa,\" he said.",
+    "ru": "«Ого», — сказал он.",
+    "words": {
+     "whoa": "ого",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're up?",
+    "ru": "«Ты уже встала?",
+    "words": {
+     "you're": "ты",
+     "up": "встала"
+    },
+    "phrases": [
+     {
+      "text": "you're up",
+      "ru": "встала"
+     }
+    ]
+   },
+   {
+    "text": "Is everything okay?\"",
+    "ru": "У тебя всё в порядке?»",
+    "words": {
+     "is": "(глагол-связка)",
+     "everything": "всё",
+     "okay": "в порядке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm building a habit.\"",
+    "ru": "«Я вырабатываю привычку».",
+    "words": {
+     "i'm": "я",
+     "building": "вырабатываю",
+     "habit": "привычку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Nice.\"",
+    "ru": "«Здорово».",
+    "words": {
+     "nice": "здорово"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked over her shoulder at the artwork.",
+    "ru": "Он заглянул ей через плечо на рисунок.",
+    "words": {
+     "he": "он",
+     "looked": "заглянул",
+     "over": "через",
+     "her": "её",
+     "shoulder": "плечо",
+     "at": "на",
+     "artwork": "рисунок"
+    },
+    "phrases": [
+     {
+      "text": "looked over",
+      "ru": "заглянул"
+     }
+    ]
+   },
+   {
+    "text": "\"Is that our coffee maker?\"",
+    "ru": "«Это наша кофеварка?»",
+    "words": {
+     "is": "(глагол-связка)",
+     "that": "это",
+     "our": "наша",
+     "coffee": "кофе",
+     "maker": "кофеварка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yeah.",
+    "ru": "«Ага.",
+    "words": {
+     "yeah": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's the only other thing awake at this hour.\"",
+    "ru": "Это единственное, что в этот час ещё не спит».",
+    "words": {
+     "it's": "это",
+     "only": "единственное",
+     "other": "другое",
+     "thing": "что",
+     "awake": "не спит",
+     "at": "в",
+     "this": "этот",
+     "hour": "час"
+    },
+    "phrases": [
+     {
+      "text": "awake at",
+      "ru": "не спит в"
+     }
+    ]
+   },
+   {
+    "text": "\"It's got personality.\"",
+    "ru": "«У неё есть характер».",
+    "words": {
+     "it's": "у неё",
+     "got": "есть",
+     "personality": "характер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He dropped his bag and opened the fridge.",
+    "ru": "Он бросил сумку и открыл холодильник.",
+    "words": {
+     "he": "он",
+     "dropped": "бросил",
+     "his": "свою",
+     "bag": "сумку",
+     "and": "и",
+     "opened": "открыл",
+     "fridge": "холодильник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm making pancakes.",
+    "ru": "«Я делаю блинчики.",
+    "words": {
+     "i'm": "я",
+     "making": "делаю",
+     "pancakes": "блинчики"
+    },
+    "phrases": []
+   },
+   {
+    "text": "For me it's dinner, but for you it's breakfast.\"",
+    "ru": "Для меня это ужин, а для тебя завтрак».",
+    "words": {
+     "for": "для",
+     "me": "меня",
+     "it's": "это",
+     "dinner": "ужин",
+     "but": "а",
+     "you": "тебя",
+     "breakfast": "завтрак"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya watched him cook.",
+    "ru": "Мая смотрела, как он готовит.",
+    "words": {
+     "maya": "Мая",
+     "watched": "смотрела",
+     "him": "как он",
+     "cook": "готовит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He sang along to the radio and got half the lyrics wrong, so she drew that too.",
+    "ru": "Он подпевал радио и перевирал половину слов, так что она нарисовала и это.",
+    "words": {
+     "he": "он",
+     "sang": "подпевал",
+     "along": "(часть фразового глагола)",
+     "to": "(предлог, здесь не переводится отдельно)",
+     "radio": "радио",
+     "and": "и",
+     "got": "перевирал",
+     "half": "половину",
+     "lyrics": "слов",
+     "wrong": "неправильно",
+     "so": "так что",
+     "she": "она",
+     "drew": "нарисовала",
+     "that": "это",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "sang along",
+      "ru": "подпевал"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm even using real vanilla extract,\" he said, like it was a big deal.",
+    "ru": "«Я даже использую настоящий ванильный экстракт», — сказал он так, будто это большое дело.",
+    "words": {
+     "i'm": "я",
+     "even": "даже",
+     "using": "использую",
+     "real": "настоящий",
+     "vanilla": "ванильный",
+     "extract": "экстракт",
+     "he": "он",
+     "said": "сказал",
+     "like": "так",
+     "it": "это",
+     "was": "было",
+     "big": "большое",
+     "deal": "дело"
+    },
+    "phrases": [
+     {
+      "text": "big deal",
+      "ru": "большое дело"
+     }
+    ]
+   },
+   {
+    "text": "When the pancakes were ready, they ate at the counter like it was totally normal.",
+    "ru": "Когда блинчики были готовы, они ели за стойкой так, будто это совершенно обычное дело.",
+    "words": {
+     "when": "когда",
+     "pancakes": "блинчики",
+     "were": "были",
+     "ready": "готовы",
+     "they": "они",
+     "ate": "ели",
+     "at": "за",
+     "counter": "стойкой",
+     "like": "так",
+     "it": "будто",
+     "was": "это было",
+     "totally": "совершенно",
+     "normal": "обычное"
+    },
+    "phrases": [
+     {
+      "text": "totally normal",
+      "ru": "совершенно обычное"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Our schedules differ so much,\" Maya said, \"but we're finally eating at the same time.\"",
+    "ru": "«Наши графики так сильно расходятся», — сказала Мая, — «но мы наконец едим в одно и то же время».",
+    "words": {
+     "our": "наши",
+     "schedules": "графики",
+     "differ": "расходятся",
+     "so": "так",
+     "much": "сильно",
+     "maya": "Мая",
+     "said": "сказала",
+     "but": "но",
+     "we're": "мы",
+     "finally": "наконец",
+     "eating": "едим",
+     "at": "в",
+     "same": "same",
+     "time": "время"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yeah.",
+    "ru": "«Ага.",
+    "words": {
+     "yeah": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Let's call it shift-change breakfast,\" Leo said.",
+    "ru": "Назовём это «завтрак при смене графика», — сказал Лео.",
+    "words": {
+     "let's": "назовём",
+     "call": "назовём",
+     "it": "это",
+     "shift-change": "смена графика",
+     "breakfast": "завтрак",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You eat before work, and I eat before bed.\"",
+    "ru": "«Ты ешь до работы, а я ем перед сном».",
+    "words": {
+     "you": "ты",
+     "eat": "ешь",
+     "before": "до",
+     "work": "работы",
+     "and": "а",
+     "i": "я",
+     "bed": "сном"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya counted on her fingers.",
+    "ru": "Мая загибала пальцы.",
+    "words": {
+     "maya": "Мая",
+     "counted": "загибала",
+     "on": "(часть фразового глагола)",
+     "her": "свои",
+     "fingers": "пальцы"
+    },
+    "phrases": [
+     {
+      "text": "counted on",
+      "ru": "загибала"
+     }
+    ]
+   },
+   {
+    "text": "\"So if I wake up at six and draw until you get home, I get my ten minutes and pancakes.\"",
+    "ru": "«Значит, если я встаю в шесть и рисую, пока ты не вернёшься домой, я получаю свои десять минут и блинчики».",
+    "words": {
+     "so": "значит",
+     "if": "если",
+     "i": "я",
+     "wake": "встаю",
+     "up": "(часть фразового глагола)",
+     "at": "в",
+     "six": "шесть",
+     "and": "и",
+     "draw": "рисую",
+     "until": "пока",
+     "you": "ты",
+     "get": "не вернёшься",
+     "home": "домой",
+     "my": "свои",
+     "ten": "десять",
+     "minutes": "минут",
+     "pancakes": "блинчики"
+    },
+    "phrases": [
+     {
+      "text": "wake up",
+      "ru": "встаю"
+     },
+     {
+      "text": "get home",
+      "ru": "вернёшься домой"
+     }
+    ]
+   },
+   {
+    "text": "\"That's a good deal.\"",
+    "ru": "«Неплохая сделка».",
+    "words": {
+     "that's": "это",
+     "good": "неплохая",
+     "deal": "сделка"
+    },
+    "phrases": [
+     {
+      "text": "good deal",
+      "ru": "неплохая сделка"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Friday, Priya looked through Maya's sketchbook.",
+    "ru": "В пятницу Прия листала скетчбук Маи.",
+    "words": {
+     "on": "(предлог, здесь не переводится отдельно)",
+     "friday": "пятницу",
+     "priya": "Прия",
+     "looked": "листала",
+     "through": "(часть фразового глагола)",
+     "maya's": "Маи",
+     "sketchbook": "скетчбук"
+    },
+    "phrases": [
+     {
+      "text": "looked through",
+      "ru": "листала"
+     }
+    ]
+   },
+   {
+    "text": "There was a coffee maker, a guy flipping a pancake, and a speech bubble that said \"I don't know the words.\"",
+    "ru": "Там была кофеварка, парень, переворачивающий блинчик, и облачко с текстом «Я не знаю слов».",
+    "words": {
+     "there": "там",
+     "was": "была",
+     "coffee": "кофеварка",
+     "maker": "(часть слова)",
+     "guy": "парень",
+     "flipping": "переворачивающий",
+     "pancake": "блинчик",
+     "and": "и",
+     "speech": "речь",
+     "bubble": "облачко",
+     "that": "с",
+     "said": "текстом",
+     "i": "я",
+     "don't": "не",
+     "know": "знаю",
+     "words": "слов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So the routine works?\"",
+    "ru": "«Так рутина работает?»",
+    "words": {
+     "so": "так",
+     "routine": "рутина",
+     "works": "работает"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly?",
+    "ru": "«Честно?",
+    "words": {
+     "honestly": "честно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I get up at six for the drawing,\" Maya said.",
+    "ru": "Я встаю в шесть ради рисования», — сказала Мая.",
+    "words": {
+     "i": "я",
+     "get": "встаю",
+     "up": "(часть фразового глагола)",
+     "at": "в",
+     "six": "шесть",
+     "for": "ради",
+     "drawing": "рисования",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "get up",
+      "ru": "встаю"
+     }
+    ]
+   },
+   {
+    "text": "\"But I'm a part-time morning person.",
+    "ru": "«Но я утренний человек лишь наполовину.",
+    "words": {
+     "but": "но",
+     "i'm": "я",
+     "part-time": "наполовину",
+     "morning": "утренний",
+     "person": "человек"
+    },
+    "phrases": [
+     {
+      "text": "part-time morning person",
+      "ru": "утренний человек лишь наполовину"
+     }
+    ]
+   },
+   {
+    "text": "I stick around for the pancakes.\"",
+    "ru": "Я остаюсь ради блинчиков».",
+    "words": {
+     "i": "я",
+     "stick": "остаюсь",
+     "around": "(часть фразового глагола)",
+     "for": "ради",
+     "pancakes": "блинчиков"
+    },
+    "phrases": [
+     {
+      "text": "stick around",
+      "ru": "остаюсь"
+     }
+    ]
+   }
+  ]
+ ]
+}

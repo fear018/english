@@ -1,0 +1,1111 @@
+{
+ "id": "three-dollars-and-a-fake-text",
+ "paragraphs": [
+  [
+   {
+    "text": "Sam stood in the kitchen, staring at his cell phone like it had just insulted him.",
+    "ru": "Сэм стоял на кухне и смотрел на мобильник так, будто тот его только что оскорбил.",
+    "words": {
+     "sam": "Сэм",
+     "stood": "стоял",
+     "in": "в",
+     "kitchen": "кухне",
+     "staring": "смотрел",
+     "at": "на",
+     "his": "свой",
+     "cell": "мобильный",
+     "phone": "телефон",
+     "like": "как будто",
+     "it": "он",
+     "had": "(вспом. глагол)",
+     "just": "только что",
+     "insulted": "оскорбил",
+     "him": "его"
+    },
+    "phrases": [
+     {
+      "text": "staring at",
+      "ru": "пялиться на"
+     },
+     {
+      "text": "like it had just insulted him",
+      "ru": "так, будто только что его оскорбил"
+     }
+    ]
+   },
+   {
+    "text": "\"Maya, I think I have a financial crisis,\" he said.",
+    "ru": "«Мая, по-моему, у меня финансовый кризис», — сказал он.",
+    "words": {
+     "maya": "Мая",
+     "i": "я",
+     "think": "думаю",
+     "have": "у меня",
+     "financial": "финансовый",
+     "crisis": "кризис",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're always broke,\" Maya said.",
+    "ru": "«Ты вечно без денег», — сказала Мая.",
+    "words": {
+     "you're": "ты",
+     "always": "вечно",
+     "broke": "без денег",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was running late, as usual, and hopping around looking for her other shoe.",
+    "ru": "Она, как обычно, опаздывала и прыгала на одной ноге, разыскивая вторую туфлю.",
+    "words": {
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "running": "опаздывала",
+     "late": "поздно",
+     "as": "как",
+     "usual": "обычно",
+     "and": "и",
+     "hopping": "прыгала",
+     "around": "вокруг",
+     "looking": "искала",
+     "for": "(",
+     "her": "свою",
+     "other": "другую",
+     "shoe": "туфлю"
+    },
+    "phrases": [
+     {
+      "text": "running late",
+      "ru": "опаздывать"
+     },
+     {
+      "text": "looking for",
+      "ru": "искать"
+     }
+    ]
+   },
+   {
+    "text": "\"No, this is different.",
+    "ru": "«Нет, тут другое.",
+    "words": {
+     "no": "нет",
+     "this": "это",
+     "is": "(связка)",
+     "different": "другое"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My sneakers are stuck.\"",
+    "ru": "Мои кроссовки застряли».",
+    "words": {
+     "my": "мои",
+     "sneakers": "кроссовки",
+     "are": "(связка)",
+     "stuck": "застряли"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "He had ordered them online, forty bucks on sale, and he'd been saving for weeks.",
+    "ru": "Он заказал их через интернет, со скидкой за сорок баксов, и несколько недель копил деньги.",
+    "words": {
+     "he": "он",
+     "had": "(вспом. глагол)",
+     "ordered": "заказал",
+     "them": "их",
+     "online": "через интернет",
+     "forty": "сорок",
+     "bucks": "баксов",
+     "on": "со",
+     "sale": "скидкой",
+     "and": "и",
+     "he'd": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "saving": "копил",
+     "for": "в течение",
+     "weeks": "недель"
+    },
+    "phrases": [
+     {
+      "text": "saving for",
+      "ru": "копить на"
+     }
+    ]
+   },
+   {
+    "text": "Now a text said: \"Our delivery agent couldn't drop off your package.",
+    "ru": "Теперь в сообщении говорилось: «Наш курьер не смог доставить вашу посылку.",
+    "words": {
+     "now": "теперь",
+     "text": "сообщение",
+     "said": "говорилось",
+     "our": "наш",
+     "delivery": "доставка",
+     "agent": "курьер",
+     "couldn't": "не смог",
+     "drop": "доставить",
+     "off": "(часть фразового глагола)",
+     "your": "вашу",
+     "package": "посылку"
+    },
+    "phrases": [
+     {
+      "text": "drop off",
+      "ru": "оставить, доставить"
+     }
+    ]
+   },
+   {
+    "text": "Pay a $2.99 fee to reschedule.\"",
+    "ru": "Оплатите 2,99 $ комиссии, чтобы перенести доставку».",
+    "words": {
+     "pay": "оплатите",
+     "fee": "комиссию",
+     "to": "чтобы",
+     "reschedule": "перенести"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There was a link.",
+    "ru": "Там была ссылка.",
+    "words": {
+     "there": "там",
+     "was": "была",
+     "link": "ссылка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Just pay it,\" Maya said.",
+    "ru": "«Просто заплати», — сказала Мая.",
+    "words": {
+     "just": "просто",
+     "pay": "заплати",
+     "it": "(это)",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's three dollars.\"",
+    "ru": "«Это три доллара».",
+    "words": {
+     "it's": "это",
+     "three": "три",
+     "dollars": "доллара"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's what I was thinking.\"",
+    "ru": "«Я примерно так и думал».",
+    "words": {
+     "that's": "это",
+     "what": "то, что",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "thinking": "думал"
+    },
+    "phrases": [
+     {
+      "text": "That's what I was thinking",
+      "ru": "я примерно так и думал"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Right then, somebody knocked.",
+    "ru": "В этот момент кто-то постучал.",
+    "words": {
+     "right": "как раз",
+     "then": "в этот момент",
+     "somebody": "кто-то",
+     "knocked": "постучал"
+    },
+    "phrases": [
+     {
+      "text": "Right then",
+      "ru": "как раз в этот момент"
+     }
+    ]
+   },
+   {
+    "text": "Maya opened the door, and there was Mr. Daniels with Biscuit, holding Leo's casserole dish.",
+    "ru": "Мая открыла дверь, и там стоял мистер Дэниелс с Бисквитом и держал форму с запеканкой Лео.",
+    "words": {
+     "maya": "Мая",
+     "opened": "открыла",
+     "door": "дверь",
+     "and": "и",
+     "there": "там",
+     "was": "стоял",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "with": "с",
+     "biscuit": "Бисквитом",
+     "holding": "держал",
+     "leo's": "Лео",
+     "casserole": "запеканка",
+     "dish": "форма"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Shh, Leo's asleep,\" Maya whispered.",
+    "ru": "«Тсс, Лео спит», — прошептала Мая.",
+    "words": {
+     "shh": "тсс",
+     "leo's": "Лео",
+     "asleep": "спит",
+     "maya": "Мая",
+     "whispered": "прошептала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He just got off a night shift.\"",
+    "ru": "«Он только что после ночной смены».",
+    "words": {
+     "he": "он",
+     "just": "только что",
+     "got": "(",
+     "off": "отработал",
+     "night": "ночную",
+     "shift": "смену"
+    },
+    "phrases": [
+     {
+      "text": "got off",
+      "ru": "отработать (смену)"
+     }
+    ]
+   },
+   {
+    "text": "\"Understood,\" Mr. Daniels whispered back, which was still pretty loud.",
+    "ru": "«Понял», — прошептал в ответ мистер Дэниелс, что получилось все равно довольно громко.",
+    "words": {
+     "understood": "понял",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "whispered": "прошептал",
+     "back": "в ответ",
+     "which": "что",
+     "was": "получилось",
+     "still": "все равно",
+     "pretty": "довольно",
+     "loud": "громко"
+    },
+    "phrases": [
+     {
+      "text": "whispered back",
+      "ru": "прошептал в ответ"
+     }
+    ]
+   },
+   {
+    "text": "Then he saw Sam's phone.",
+    "ru": "Потом он заметил телефон Сэма.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "saw": "заметил",
+     "sam's": "Сэма",
+     "phone": "телефон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Is that a delivery text?",
+    "ru": "«Это сообщение о доставке?",
+    "words": {
+     "is": "(вспом. глагол)",
+     "that": "это",
+     "delivery": "о доставке",
+     "text": "сообщение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't tap that link.\"",
+    "ru": "Не нажимай на эту ссылку».",
+    "words": {
+     "don't": "не",
+     "tap": "нажимай",
+     "that": "на эту",
+     "link": "ссылку"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Why not?\" Sam asked.",
+    "ru": "«Почему?» — спросил Сэм.",
+    "words": {
+     "why": "почему",
+     "not": "(вспом. слово)",
+     "sam": "Сэм",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Because it's fraud.",
+    "ru": "«Потому что это мошенничество.",
+    "words": {
+     "because": "потому что",
+     "it's": "это",
+     "fraud": "мошенничество"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I got the same text last month.",
+    "ru": "Такое же сообщение я получил в прошлом месяце.",
+    "words": {
+     "i": "я",
+     "got": "получил",
+     "same": "такое же",
+     "text": "сообщение",
+     "last": "в прошлом",
+     "month": "месяце"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I paid the fee, and for three weeks after that there were weird charges on my card.",
+    "ru": "Я заплатил комиссию, и еще три недели после этого на карте появлялись странные списания.",
+    "words": {
+     "i": "я",
+     "paid": "заплатил",
+     "fee": "комиссию",
+     "and": "и",
+     "for": "еще",
+     "three": "три",
+     "weeks": "недели",
+     "after": "после",
+     "that": "этого",
+     "there": "появлялись",
+     "were": "(глагол)",
+     "weird": "странные",
+     "charges": "списания",
+     "on": "на",
+     "my": "моей",
+     "card": "карте"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I spent a whole afternoon with a clerk at the bank nearby.\"",
+    "ru": "Я провел целый день с операционистом в ближайшем банке».",
+    "words": {
+     "i": "я",
+     "spent": "провел",
+     "whole": "целый",
+     "afternoon": "день",
+     "with": "с",
+     "clerk": "операционистом",
+     "at": "в",
+     "bank": "банке",
+     "nearby": "ближайшем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He shook his head.",
+    "ru": "Он покачал головой.",
+    "words": {
+     "he": "он",
+     "shook": "покачал",
+     "his": "головой",
+     "head": "головой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Thirty-five years of teaching teenagers, and a text message got me.\"",
+    "ru": "«Тридцать пять лет преподаю подросткам, и на смс попался».",
+    "words": {
+     "thirty-five": "тридцать пять",
+     "years": "лет",
+     "of": "(",
+     "teaching": "преподаю",
+     "teenagers": "подросткам",
+     "and": "и",
+     "text": "смс",
+     "message": "сообщение",
+     "got": "поймало",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "got me",
+      "ru": "поймало меня, провели"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"No way,\" Maya said.",
+    "ru": "«Да ладно», — сказала Мая.",
+    "words": {
+     "no": "да",
+     "way": "ладно",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "No way",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "\"It's remarkably common,\" Mr. Daniels said.",
+    "ru": "«Это на удивление распространено», — сказал мистер Дэниелс.",
+    "words": {
+     "it's": "это",
+     "remarkably": "на удивление",
+     "common": "распространено",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"There was even coverage on the news.",
+    "ru": "«Об этом даже в новостях писали.",
+    "words": {
+     "there": "(",
+     "was": "писали",
+     "even": "даже",
+     "coverage": "освещение",
+     "on": "в",
+     "news": "новостях"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A spokesman for the post office said they'd never ask for a fee by text.",
+    "ru": "Представитель почты сказал, что никогда не попросят комиссию в смс.",
+    "words": {
+     "spokesman": "представитель",
+     "for": "(",
+     "post": "почты",
+     "office": "почты",
+     "said": "сказал",
+     "they'd": "что",
+     "never": "никогда",
+     "ask": "не попросят",
+     "fee": "комиссию",
+     "by": "в",
+     "text": "смс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's a whole campaign, and it's really widespread.",
+    "ru": "Это целая кампания мошенников, и она действительно широко распространена.",
+    "words": {
+     "it's": "она",
+     "whole": "целая",
+     "campaign": "кампания",
+     "and": "и",
+     "really": "действительно",
+     "widespread": "широко распространена"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Here, I'll demonstrate.\"",
+    "ru": "Вот, сейчас покажу».",
+    "words": {
+     "here": "вот",
+     "i'll": "сейчас",
+     "demonstrate": "покажу"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "He put on his glasses and held the phone at arm's length.",
+    "ru": "Он надел очки и вытянул телефон на расстояние вытянутой руки.",
+    "words": {
+     "he": "он",
+     "put": "надел",
+     "on": "(",
+     "his": "свои",
+     "glasses": "очки",
+     "and": "и",
+     "held": "держал",
+     "phone": "телефон",
+     "at": "на",
+     "arm's": "вытянутой руки",
+     "length": "длину"
+    },
+    "phrases": [
+     {
+      "text": "arm's length",
+      "ru": "на расстоянии вытянутой руки"
+     }
+    ]
+   },
+   {
+    "text": "\"First, look at the number.",
+    "ru": "«Сначала посмотри на номер.",
+    "words": {
+     "first": "сначала",
+     "look": "посмотри",
+     "at": "на",
+     "number": "номер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's totally random.",
+    "ru": "Он совершенно случайный.",
+    "words": {
+     "it's": "он",
+     "totally": "совершенно",
+     "random": "случайный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Second, the link.",
+    "ru": "Теперь ссылка.",
+    "words": {
+     "second": "теперь",
+     "link": "ссылка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Does that look like a real company to you?\"",
+    "ru": "Похоже это на настоящую компанию?»",
+    "words": {
+     "does": "(вспом. глагол)",
+     "that": "это",
+     "look": "похоже",
+     "like": "на",
+     "real": "настоящую",
+     "company": "компанию",
+     "to": "(",
+     "you": "тебе"
+    },
+    "phrases": [
+     {
+      "text": "look like",
+      "ru": "похоже на"
+     }
+    ]
+   },
+   {
+    "text": "Sam squinted.",
+    "ru": "Сэм прищурился.",
+    "words": {
+     "sam": "Сэм",
+     "squinted": "прищурился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It says 'delivery-help-now dot co.'\"",
+    "ru": "«Там написано: «delivery-help-now dot co»».",
+    "words": {
+     "it": "там",
+     "says": "написано",
+     "delivery-help-now": "delivery-help-now",
+     "dot": "точка",
+     "co": "co"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Exactly.",
+    "ru": "«Именно.",
+    "words": {
+     "exactly": "именно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A real company wouldn't require you to pay over text.",
+    "ru": "Настоящая компания не станет требовать оплату через смс.",
+    "words": {
+     "real": "настоящая",
+     "company": "компания",
+     "wouldn't": "не станет",
+     "require": "требовать",
+     "you": "(",
+     "to": "(",
+     "pay": "оплату",
+     "over": "через",
+     "text": "смс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Open the store's app instead.\" Sam did.",
+    "ru": "Открой лучше приложение магазина».",
+    "words": {
+     "open": "открой",
+     "store's": "магазина",
+     "app": "приложение",
+     "instead": "лучше",
+     "sam": "Сэм",
+     "did": "сделал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The app said: \"Out for delivery.",
+    "ru": "В приложении было написано: «Передано курьеру.",
+    "words": {
+     "app": "приложение",
+     "said": "было написано",
+     "out": "(",
+     "for": "(",
+     "delivery": "передано курьеру"
+    },
+    "phrases": [
+     {
+      "text": "out for delivery",
+      "ru": "передано курьеру"
+     }
+    ]
+   },
+   {
+    "text": "Arriving tomorrow.\"",
+    "ru": "Прибытие завтра».",
+    "words": {
+     "arriving": "прибытие",
+     "tomorrow": "завтра"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Oh, wow,\" Sam said.",
+    "ru": "«Ого», — сказал Сэм.",
+    "words": {
+     "oh": "ого",
+     "wow": "вот это",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So nothing's wrong.\"",
+    "ru": "«Значит, ничего не случилось».",
+    "words": {
+     "so": "значит",
+     "nothing's": "ничего",
+     "wrong": "не случилось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Nothing's wrong.",
+    "ru": "«Ничего не случилось.",
+    "words": {
+     "nothing's": "ничего",
+     "wrong": "не случилось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They consistently use the same trick.",
+    "ru": "Они постоянно используют один и тот же прием.",
+    "words": {
+     "they": "они",
+     "consistently": "постоянно",
+     "use": "используют",
+     "same": "один и тот же",
+     "trick": "прием"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They want you to panic, because the rush is the whole point.",
+    "ru": "Им нужно, чтобы вы запаниковали, потому что спешка и есть весь смысл.",
+    "words": {
+     "they": "им",
+     "want": "нужно",
+     "you": "вы",
+     "to": "(частица)",
+     "panic": "запаниковали",
+     "because": "потому что",
+     "rush": "спешка",
+     "is": "есть",
+     "whole": "весь",
+     "point": "смысл"
+    },
+    "phrases": [
+     {
+      "text": "the whole point",
+      "ru": "весь смысл"
+     }
+    ]
+   },
+   {
+    "text": "Never,\" Mr. Daniels said, tapping the screen to emphasize it, \"pay anything through a link in a text.\"",
+    "ru": "«Никогда», — сказал мистер Дэниелс, постукивая по экрану для выразительности, — «не платите ничего по ссылке из смс».",
+    "words": {
+     "never": "никогда",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "tapping": "постукивая",
+     "screen": "экрану",
+     "to": "(",
+     "emphasize": "для выразительности",
+     "it": "(",
+     "pay": "платите",
+     "anything": "ничего",
+     "through": "по",
+     "link": "ссылке",
+     "in": "из",
+     "text": "смс"
+    },
+    "phrases": [
+     {
+      "text": "through a link",
+      "ru": "по ссылке"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit sneezed, like he agreed.",
+    "ru": "Бисквит чихнул, будто соглашаясь.",
+    "words": {
+     "biscuit": "Бисквит",
+     "sneezed": "чихнул",
+     "like": "будто",
+     "he": "он",
+     "agreed": "соглашаясь"
+    },
+    "phrases": [
+     {
+      "text": "like he agreed",
+      "ru": "будто соглашаясь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya laughed.",
+    "ru": "Мая рассмеялась.",
+    "words": {
+     "maya": "Мая",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Forgive me for laughing, but I would've paid it too.\"",
+    "ru": "«Простите, что смеюсь, но я бы тоже заплатила».",
+    "words": {
+     "forgive": "простите",
+     "me": "меня",
+     "for": "за",
+     "laughing": "смех",
+     "but": "но",
+     "i": "я",
+     "would've": "бы",
+     "paid": "заплатила",
+     "it": "(",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "would've paid",
+      "ru": "бы заплатила"
+     }
+    ]
+   },
+   {
+    "text": "\"Don't feel bad.",
+    "ru": "«Не переживай.",
+    "words": {
+     "don't": "не",
+     "feel": "переживай",
+     "bad": "("
+    },
+    "phrases": [
+     {
+      "text": "Don't feel bad",
+      "ru": "не переживай"
+     }
+    ]
+   },
+   {
+    "text": "I can assure you, these people are good at it.",
+    "ru": "Уверяю вас, эти люди в этом очень хороши.",
+    "words": {
+     "i": "я",
+     "can": "могу",
+     "assure": "уверить",
+     "you": "вас",
+     "these": "эти",
+     "people": "люди",
+     "are": "(связка)",
+     "good": "хороши",
+     "at": "в",
+     "it": "этом"
+    },
+    "phrases": [
+     {
+      "text": "good at",
+      "ru": "хороший в"
+     }
+    ]
+   },
+   {
+    "text": "Delete the text, block the number, and forward it to 7726.",
+    "ru": "Удалите сообщение, заблокируйте номер и перешлите его на 7726.",
+    "words": {
+     "delete": "удалите",
+     "text": "сообщение",
+     "block": "заблокируйте",
+     "number": "номер",
+     "and": "и",
+     "forward": "перешлите",
+     "it": "его",
+     "to": "на"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That reports it.\"",
+    "ru": "Это отправит жалобу».",
+    "words": {
+     "that": "это",
+     "reports": "отправит жалобу",
+     "it": "("
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam did all of it, then thanked Mr. Daniels with so much enthusiasm that Biscuit barked.",
+    "ru": "Сэм все выполнил и так горячо поблагодарил мистера Дэниелса, что Бисквит залаял.",
+    "words": {
+     "sam": "Сэм",
+     "did": "выполнил",
+     "all": "все",
+     "of": "(",
+     "it": "(",
+     "then": "и",
+     "thanked": "поблагодарил",
+     "mr": "мистера",
+     "daniels": "Дэниелса",
+     "with": "(",
+     "so": "так",
+     "much": "горячо",
+     "enthusiasm": "(",
+     "that": "что",
+     "biscuit": "Бисквит",
+     "barked": "залаял"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You just saved me three dollars!\"",
+    "ru": "«Ты только что сэкономил мне три доллара!»",
+    "words": {
+     "you": "ты",
+     "just": "только что",
+     "saved": "сэкономил",
+     "me": "мне",
+     "three": "три",
+     "dollars": "доллара"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And your whole card, I bet,\" Mr. Daniels said.",
+    "ru": "«И всю карту, готов спорить», — сказал мистер Дэниелс.",
+    "words": {
+     "and": "и",
+     "your": "твою",
+     "whole": "всю",
+     "card": "карту",
+     "i": "я",
+     "bet": "готов спорить",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "I bet",
+      "ru": "готов спорить"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The next afternoon, the sneakers showed up on the porch.",
+    "ru": "На следующий день кроссовки появились на крыльце.",
+    "words": {
+     "next": "следующий",
+     "afternoon": "день",
+     "sneakers": "кроссовки",
+     "showed": "появились",
+     "up": "(",
+     "on": "на",
+     "porch": "крыльце"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "появились"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit was sitting on the box like he was guarding it.",
+    "ru": "Бисквит сидел на коробке, будто охранял ее.",
+    "words": {
+     "biscuit": "Бисквит",
+     "was": "сидел",
+     "sitting": "(",
+     "on": "на",
+     "box": "коробке",
+     "like": "будто",
+     "he": "он",
+     "guarding": "охранял",
+     "it": "ее"
+    },
+    "phrases": [
+     {
+      "text": "like he was guarding it",
+      "ru": "будто охранял ее"
+     }
+    ]
+   },
+   {
+    "text": "Under the door, Mr. Daniels had left an index card.",
+    "ru": "Под дверью мистер Дэниелс оставил карточку.",
+    "words": {
+     "under": "под",
+     "door": "дверью",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "had": "(вспом. глагол)",
+     "left": "оставил",
+     "index": "(",
+     "card": "карточку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In blue ink, it said: \"Stop.",
+    "ru": "Синими чернилами там было написано: «Стоп.",
+    "words": {
+     "in": "синими",
+     "blue": "синими",
+     "ink": "чернилами",
+     "it": "там",
+     "said": "было написано",
+     "stop": "стоп"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Breathe.",
+    "ru": "Дыши.",
+    "words": {
+     "breathe": "дыши"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Open the app.\"",
+    "ru": "Открой приложение».",
+    "words": {
+     "open": "открой",
+     "app": "приложение"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam stuck it on the fridge with a magnet.",
+    "ru": "Сэм прилепил карточку к холодильнику магнитом.",
+    "words": {
+     "sam": "Сэм",
+     "stuck": "прилепил",
+     "it": "ее",
+     "on": "к",
+     "fridge": "холодильнику",
+     "with": "(",
+     "magnet": "магнитом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya read it on her way out, late again.",
+    "ru": "Мая прочитала ее, выходя, опять опаздывая.",
+    "words": {
+     "maya": "Мая",
+     "read": "прочитала",
+     "it": "ее",
+     "on": "(",
+     "her": "(",
+     "way": "выходя",
+     "out": "(",
+     "late": "опаздывая",
+     "again": "опять"
+    },
+    "phrases": [
+     {
+      "text": "on her way out",
+      "ru": "выходя"
+     }
+    ]
+   },
+   {
+    "text": "\"I think I need one of these for my own phone,\" she said.",
+    "ru": "«Думаю, мне тоже нужна такая штука для своего телефона», — сказала она.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "need": "нужна",
+     "one": "такая",
+     "of": "(",
+     "these": "штука",
+     "for": "для",
+     "my": "моего",
+     "own": "своего",
+     "phone": "телефона",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

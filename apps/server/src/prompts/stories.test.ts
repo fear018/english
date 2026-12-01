@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { storyEditPrompt, storyPrompt } from './story.js';
+import { storyTranslatePrompt } from './story-translate.js';
 import { formatPromptSnapshot } from './types.js';
 
 describe('story prompts', () => {
@@ -27,6 +28,27 @@ describe('story prompts', () => {
           'The end.',
         ],
         words: ['fall asleep', 'order'],
+      }),
+    ).toMatchSnapshot();
+  });
+
+  it('renders the reader translation prompt (fast tier)', () => {
+    expect(storyTranslatePrompt.tier).toBe('fast');
+    expect(
+      formatPromptSnapshot(storyTranslatePrompt, {
+        title: 'The 6 A.M. Plan',
+        sentences: [
+          {
+            i: 1,
+            text: 'On Sunday night, Maya made an announcement.',
+            words: ['on', 'sunday', 'night', 'maya', 'made', 'announcement'],
+          },
+          {
+            i: 2,
+            text: '"We\'ll figure it out," Leo said.',
+            words: ["we'll", 'figure', 'it', 'out', 'leo', 'said'],
+          },
+        ],
       }),
     ).toMatchSnapshot();
   });

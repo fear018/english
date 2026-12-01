@@ -43,6 +43,31 @@ export const storyFileSchema = z
   .strict();
 export type StoryFile = z.infer<typeof storyFileSchema>;
 
+/* ---------- Reader translation (precomputed, no AI at reading time) ---------- */
+
+/** One sentence of a story with its translation and in-context word translations. */
+export const sentenceTranslationSchema = z.object({
+  /** The sentence as produced by `splitSentences`. */
+  text: nonEmpty,
+  /** Natural Russian translation of the whole sentence. */
+  ru: nonEmpty,
+  /** `wordKey(word)` → Russian for this word in this sentence. */
+  words: z.record(z.string(), nonEmpty),
+  /** Multi-word chunks of the sentence (phrasal verbs, idioms) with their meaning. */
+  phrases: z.array(z.object({ text: nonEmpty, ru: nonEmpty })).max(12),
+});
+export type SentenceTranslation = z.infer<typeof sentenceTranslationSchema>;
+
+/** Sentences per paragraph, in story order. */
+export const storyTranslationSchema = z.array(z.array(sentenceTranslationSchema));
+export type StoryTranslation = z.infer<typeof storyTranslationSchema>;
+
+/** File in `curriculum/story-translations/<story id>.json`. */
+export const storyTranslationFileSchema = z
+  .object({ id: slug, paragraphs: storyTranslationSchema })
+  .strict();
+export type StoryTranslationFile = z.infer<typeof storyTranslationFileSchema>;
+
 /* ---------- API ---------- */
 
 export const storySummarySchema = z.object({
@@ -69,5 +94,7 @@ export const storyDetailSchema = storySummarySchema.extend({
   glossary: z.array(storyGlossEntrySchema.extend({ level: cefrLevelSchema.nullable() })),
   retellPoints: z.array(z.string()),
   questions: z.array(z.string()),
+  /** Precomputed reader translation; null until `pnpm stories:translate` ran for this story. */
+  translation: storyTranslationSchema.nullable(),
 });
 export type StoryDetail = z.infer<typeof storyDetailSchema>;

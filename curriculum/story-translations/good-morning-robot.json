@@ -1,0 +1,1078 @@
+{
+ "id": "good-morning-robot",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya was on the porch with her coffee when a small white robot rolled down the street.",
+    "ru": "Майя сидела на крыльце с кофе, когда по улице медленно покатился маленький белый робот.",
+    "words": {
+     "maya": "Майя",
+     "was": "сидела",
+     "on": "на",
+     "porch": "крыльцо",
+     "with": "с",
+     "her": "её",
+     "coffee": "кофе",
+     "when": "когда",
+     "small": "маленький",
+     "white": "белый",
+     "robot": "робот",
+     "rolled": "покатился",
+     "down": "по",
+     "street": "улица"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It had six wheels and a tiny orange flag.",
+    "ru": "У него было шесть колёс и крошечный оранжевый флажок.",
+    "words": {
+     "it": "у него",
+     "had": "было",
+     "six": "шесть",
+     "wheels": "колёс",
+     "and": "и",
+     "tiny": "крошечный",
+     "orange": "оранжевый",
+     "flag": "флажок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It stopped right at Mr. Daniels's gate.",
+    "ru": "Он остановился прямо у калитки мистера Дэниелса.",
+    "words": {
+     "it": "он",
+     "stopped": "остановился",
+     "right": "прямо",
+     "at": "у",
+     "mr": "мистера",
+     "daniels's": "Дэниелса",
+     "gate": "калитка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, that's odd,\" Maya said.",
+    "ru": "«Ну и ну, это странно», — сказала Майя.",
+    "words": {
+     "okay": "ну",
+     "that's": "это",
+     "odd": "странно",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Is that a robot?\"",
+    "ru": "«Это что, робот?»",
+    "words": {
+     "is": "(вопр. частица)",
+     "that": "это",
+     "robot": "робот"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels came out with Biscuit.",
+    "ru": "Мистер Дэниелс вышел с Бисквитом.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "came": "вышел",
+     "out": "(наружу)",
+     "with": "с",
+     "biscuit": "Бисквит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's got my groceries,\" he said.",
+    "ru": "«Он привёз мои продукты», — сказал он.",
+    "words": {
+     "it's": "он",
+     "got": "привёз",
+     "my": "мои",
+     "groceries": "продукты",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "it's got",
+      "ru": "привёз"
+     }
+    ]
+   },
+   {
+    "text": "\"Don't look at me like that.\"",
+    "ru": "«Не смотри на меня так».",
+    "words": {
+     "don't": "не",
+     "look": "смотри",
+     "at": "на",
+     "me": "меня",
+     "like": "так",
+     "that": "(так)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Biscuit didn't like it.",
+    "ru": "Бисквиту это не понравилось.",
+    "words": {
+     "biscuit": "Бисквит",
+     "didn't": "не",
+     "like": "понравилось",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He barked, and the robot backed up slightly.",
+    "ru": "Он залаял, и робот слегка попятился назад.",
+    "words": {
+     "he": "он",
+     "barked": "залаял",
+     "and": "и",
+     "robot": "робот",
+     "backed": "попятился",
+     "up": "назад",
+     "slightly": "слегка"
+    },
+    "phrases": [
+     {
+      "text": "backed up",
+      "ru": "попятился назад"
+     }
+    ]
+   },
+   {
+    "text": "A woman in a bright vest hurried over with a tablet.",
+    "ru": "К ним поспешила женщина в яркой жилетке с планшетом.",
+    "words": {
+     "woman": "женщина",
+     "in": "в",
+     "bright": "яркой",
+     "vest": "жилетке",
+     "hurried": "поспешила",
+     "over": "к ним",
+     "with": "с",
+     "tablet": "планшет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Sorry, sorry!",
+    "ru": "«Простите, простите!",
+    "words": {
+     "sorry": "простите"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm Dana.",
+    "ru": "Я Дана.",
+    "words": {
+     "i'm": "я",
+     "dana": "Дана"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm a researcher at the university.",
+    "ru": "Я исследователь в университете.",
+    "words": {
+     "i'm": "я",
+     "researcher": "исследователь",
+     "at": "в",
+     "university": "университете"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We're testing these in the neighborhood.\"",
+    "ru": "Мы испытываем их здесь, в районе».",
+    "words": {
+     "we're": "мы",
+     "testing": "испытываем",
+     "these": "их",
+     "in": "в",
+     "neighborhood": "районе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Is it a commercial thing?\" Maya asked.",
+    "ru": "«Это что-то коммерческое?» — спросила Майя.",
+    "words": {
+     "is": "(вопр. частица)",
+     "it": "это",
+     "commercial": "коммерческое",
+     "thing": "что-то",
+     "maya": "Майя",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Eventually.",
+    "ru": "«Со временем.",
+    "words": {
+     "eventually": "со временем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Right now we just want to see how people react.\"",
+    "ru": "Пока же нам просто хочется понять, как люди реагируют».",
+    "words": {
+     "right": "пока",
+     "now": "же",
+     "we": "нам",
+     "just": "просто",
+     "want": "хочется",
+     "to": "(частица)",
+     "see": "понять",
+     "how": "как",
+     "people": "люди",
+     "react": "реагируют"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, I think it's fascinating,\" Maya said.",
+    "ru": "«Честно говоря, по-моему, это фантастика», — сказала Майя.",
+    "words": {
+     "honestly": "честно говоря",
+     "i": "по-моему",
+     "think": "(думаю)",
+     "it's": "это",
+     "fascinating": "фантастика",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels crossed his arms.",
+    "ru": "Мистер Дэниелс скрестил руки на груди.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "crossed": "скрестил",
+     "his": "свои",
+     "arms": "руки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I taught for thirty-five years.",
+    "ru": "«Я тридцать пять лет преподавал.",
+    "words": {
+     "i": "я",
+     "taught": "преподавал",
+     "for": "(в течение)",
+     "thirty-five": "тридцать пять",
+     "years": "лет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't trust anything that doesn't say hello.\"",
+    "ru": "Я не доверяю тому, кто не умеет поздороваться».",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "trust": "доверяю",
+     "anything": "тому",
+     "that": "кто",
+     "doesn't": "не",
+     "say": "умеет",
+     "hello": "поздороваться"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"That's kind of our problem,\" Dana said.",
+    "ru": "«В этом и наша проблема», — сказала Дана.",
+    "words": {
+     "that's": "в этом",
+     "kind": "(в этом)",
+     "of": "(в этом)",
+     "our": "наша",
+     "problem": "проблема",
+     "dana": "Дана",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "в каком-то смысле"
+     }
+    ]
+   },
+   {
+    "text": "\"People get nervous when they can't read a robot's emotions.\"",
+    "ru": "«Люди нервничают, когда не могут понять эмоции робота».",
+    "words": {
+     "people": "люди",
+     "get": "нервничают",
+     "nervous": "(нервничают)",
+     "when": "когда",
+     "they": "они",
+     "can't": "не могут",
+     "read": "понять",
+     "robot's": "робота",
+     "emotions": "эмоции"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's a box with wheels.",
+    "ru": "«Это коробка на колёсах.",
+    "words": {
+     "it's": "это",
+     "box": "коробка",
+     "with": "на",
+     "wheels": "колёсах"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It doesn't have emotions.\"",
+    "ru": "Эмоций у него нет».",
+    "words": {
+     "it": "у него",
+     "doesn't": "нет",
+     "have": "(нет)",
+     "emotions": "эмоций"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Right.",
+    "ru": "«Верно.",
+    "words": {
+     "right": "верно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But Biscuit thinks it does.\"",
+    "ru": "Но Бисквит думает, что есть».",
+    "words": {
+     "but": "но",
+     "biscuit": "Бисквит",
+     "thinks": "думает",
+     "it": "что",
+     "does": "есть"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Dana looked at her tablet.",
+    "ru": "Дана посмотрела на свой планшет.",
+    "words": {
+     "dana": "Дана",
+     "looked": "посмотрела",
+     "at": "на",
+     "her": "свой",
+     "tablet": "планшет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Here's something funny.",
+    "ru": "«Вот что забавно.",
+    "words": {
+     "here's": "вот",
+     "something": "что",
+     "funny": "забавно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A big percentage of people talk to it, and then feel silly.",
+    "ru": "Большой процент людей разговаривает с ним, а потом чувствует себя глупо.",
+    "words": {
+     "big": "большой",
+     "percentage": "процент",
+     "of": "(процент)",
+     "people": "людей",
+     "talk": "разговаривает",
+     "to": "с",
+     "it": "ним",
+     "and": "а",
+     "then": "потом",
+     "feel": "чувствует",
+     "silly": "глупо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You said 'Thank you' when you took your bag out, Mr. Daniels.",
+    "ru": "Вы сказали «спасибо», когда вынимали сумку, мистер Дэниелс.",
+    "words": {
+     "you": "вы",
+     "said": "сказали",
+     "thank": "спасибо",
+     "when": "когда",
+     "took": "вынимали",
+     "your": "свою",
+     "bag": "сумку",
+     "out": "(из)",
+     "mr": "мистер",
+     "daniels": "Дэниелс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The camera caught it.\"",
+    "ru": "Камера это засняла».",
+    "words": {
+     "camera": "камера",
+     "caught": "засняла",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I was being polite.\"",
+    "ru": "«Я просто был вежлив».",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "being": "(был)",
+     "polite": "вежлив"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"To a robot?\"",
+    "ru": "«С роботом?»",
+    "words": {
+     "to": "с",
+     "robot": "роботом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I was raised right.\"",
+    "ru": "«Меня так воспитали».",
+    "words": {
+     "i": "меня",
+     "was": "(так)",
+     "raised": "воспитали",
+     "right": "(правильно)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya laughed.",
+    "ru": "Майя рассмеялась.",
+    "words": {
+     "maya": "Майя",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Will robots take everybody's jobs, though?",
+    "ru": "«А роботы не заберут у всех работу?",
+    "words": {
+     "will": "(вопр. частица)",
+     "robots": "роботы",
+     "take": "заберут",
+     "everybody's": "у всех",
+     "jobs": "работу",
+     "though": "же"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That kind of scares me.\"",
+    "ru": "Меня это немного пугает».",
+    "words": {
+     "that": "это",
+     "kind": "немного",
+     "of": "(немного)",
+     "scares": "пугает",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "немного"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Not everybody's,\" Dana said.",
+    "ru": "«Не у всех», — сказала Дана.",
+    "words": {
+     "not": "не",
+     "everybody's": "у всех",
+     "dana": "Дана",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Our conclusion so far is that it changes employment more than it ends it.",
+    "ru": "«Пока наш вывод таков: это скорее меняет работу, чем её отменяет.",
+    "words": {
+     "our": "наш",
+     "conclusion": "вывод",
+     "so": "таков",
+     "far": "пока",
+     "is": "(таков)",
+     "that": "что",
+     "it": "это",
+     "changes": "меняет",
+     "employment": "занятость",
+     "more": "скорее",
+     "than": "чем",
+     "ends": "отменяет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Somebody has to fix these things, map the streets, and test them.",
+    "ru": "Кому-то всё равно нужно чинить эти штуки, размечать улицы и проверять их.",
+    "words": {
+     "somebody": "кому-то",
+     "has": "нужно",
+     "to": "(нужно)",
+     "fix": "чинить",
+     "these": "эти",
+     "things": "штуки",
+     "map": "размечать",
+     "streets": "улицы",
+     "and": "и",
+     "test": "проверять",
+     "them": "их"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Ten years ago, nobody had my profession.\"",
+    "ru": "Десять лет назад никто не занимался моей профессией».",
+    "words": {
+     "ten": "десять",
+     "years": "лет",
+     "ago": "назад",
+     "nobody": "никто",
+     "had": "занимался",
+     "my": "моей",
+     "profession": "профессией"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Then somebody has to educate this thing about dogs,\" Mr. Daniels said.",
+    "ru": "«Тогда кому-то придётся научить эту штуку, что такое собаки», — сказал мистер Дэниелс.",
+    "words": {
+     "then": "тогда",
+     "somebody": "кому-то",
+     "has": "придётся",
+     "to": "(придётся)",
+     "educate": "научить",
+     "this": "эту",
+     "thing": "штуку",
+     "about": "о",
+     "dogs": "собаках",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Dana stared at him.",
+    "ru": "Дана уставилась на него.",
+    "words": {
+     "dana": "Дана",
+     "stared": "уставилась",
+     "at": "на",
+     "him": "него"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You know what?",
+    "ru": "«Знаете что?",
+    "words": {
+     "you": "знаете",
+     "know": "знаете",
+     "what": "что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's not a bad idea.",
+    "ru": "Это неплохая идея.",
+    "words": {
+     "that's": "это",
+     "not": "не",
+     "bad": "плохая",
+     "idea": "идея"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's a funny similarity, actually.",
+    "ru": "Знаете, тут есть забавное сходство.",
+    "words": {
+     "there's": "тут есть",
+     "funny": "забавное",
+     "similarity": "сходство",
+     "actually": "на самом деле"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Training a robot is a lot like training a dog.",
+    "ru": "Обучать робота — очень похоже на дрессировку собаки.",
+    "words": {
+     "training": "обучать",
+     "robot": "робота",
+     "is": "(—)",
+     "lot": "очень",
+     "like": "похоже",
+     "dog": "собаки"
+    },
+    "phrases": [
+     {
+      "text": "a lot like",
+      "ru": "очень похоже на"
+     }
+    ]
+   },
+   {
+    "text": "Previously, we only used engineers.",
+    "ru": "Раньше мы использовали только инженеров.",
+    "words": {
+     "previously": "раньше",
+     "we": "мы",
+     "only": "только",
+     "used": "использовали",
+     "engineers": "инженеров"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But every time the robot enters a new street, some dog loses it.",
+    "ru": "Но каждый раз, когда робот заезжает на новую улицу, какая-нибудь собака его сбивает с толку.",
+    "words": {
+     "but": "но",
+     "every": "каждый",
+     "time": "раз",
+     "robot": "робот",
+     "enters": "заезжает",
+     "new": "новую",
+     "street": "улицу",
+     "some": "какая-нибудь",
+     "dog": "собака",
+     "loses": "сбивает",
+     "it": "его"
+    },
+    "phrases": [
+     {
+      "text": "loses it",
+      "ru": "сбивает с толку"
+     }
+    ]
+   },
+   {
+    "text": "We'd love someone patient with real passion for explaining things.",
+    "ru": "Нам нужен кто-то терпеливый, с настоящей страстью к объяснению вещей.",
+    "words": {
+     "we'd": "нам нужен",
+     "love": "(нужен)",
+     "someone": "кто-то",
+     "patient": "терпеливый",
+     "with": "с",
+     "real": "настоящей",
+     "passion": "страстью",
+     "for": "к",
+     "explaining": "объяснению",
+     "things": "вещей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You'd walk Biscuit past it every morning, and we'd write down what occurs.",
+    "ru": "Вы будете каждое утро проводить Бисквита мимо него, а мы будем записывать, что происходит.",
+    "words": {
+     "you'd": "вы будете",
+     "walk": "проводить",
+     "biscuit": "Бисквита",
+     "past": "мимо",
+     "it": "него",
+     "every": "каждое",
+     "morning": "утро",
+     "and": "а",
+     "we'd": "мы будем",
+     "write": "записывать",
+     "down": "(записывать)",
+     "what": "что",
+     "occurs": "происходит"
+    },
+    "phrases": [
+     {
+      "text": "write down",
+      "ru": "записывать"
+     }
+    ]
+   },
+   {
+    "text": "The pay is okay.",
+    "ru": "Платят нормально.",
+    "words": {
+     "pay": "платят",
+     "is": "(—)",
+     "okay": "нормально"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mostly gift cards.\"",
+    "ru": "В основном подарочными картами».",
+    "words": {
+     "mostly": "в основном",
+     "gift": "подарочными",
+     "cards": "картами"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"For dog treats?\"",
+    "ru": "«Для собачьих лакомств?»",
+    "words": {
+     "for": "для",
+     "dog": "собачьих",
+     "treats": "лакомств"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sure.",
+    "ru": "«Конечно.",
+    "words": {
+     "sure": "конечно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We'll need to run further tests across the whole region, but we have to start somewhere.\"",
+    "ru": "Нам понадобятся дальнейшие испытания по всему региону, но начинать всё равно надо с чего-то».",
+    "words": {
+     "we'll": "нам",
+     "need": "понадобятся",
+     "to": "(—)",
+     "run": "проводить",
+     "further": "дальнейшие",
+     "tests": "испытания",
+     "across": "по",
+     "whole": "всему",
+     "region": "региону",
+     "but": "но",
+     "we": "надо",
+     "have": "(надо)",
+     "start": "начинать",
+     "somewhere": "с чего-то"
+    },
+    "phrases": [
+     {
+      "text": "have to",
+      "ru": "надо"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels tried to hide his excitement.",
+    "ru": "Мистер Дэниелс пытался скрыть свой восторг.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "tried": "пытался",
+     "to": "(—)",
+     "hide": "скрыть",
+     "his": "свой",
+     "excitement": "восторг"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He didn't do a great job.",
+    "ru": "Получалось у него не очень.",
+    "words": {
+     "he": "у него",
+     "didn't": "не",
+     "do": "(—)",
+     "great": "очень",
+     "job": "получалось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Fine.",
+    "ru": "«Ладно.",
+    "words": {
+     "fine": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm in.\"",
+    "ru": "Я в деле».",
+    "words": {
+     "i'm": "я",
+     "in": "в деле"
+    },
+    "phrases": [
+     {
+      "text": "i'm in",
+      "ru": "я в деле"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Two weeks later, Maya saw them on the sidewalk.",
+    "ru": "Две недели спустя Майя увидела их на тротуаре.",
+    "words": {
+     "two": "две",
+     "weeks": "недели",
+     "later": "спустя",
+     "maya": "Майя",
+     "saw": "увидела",
+     "them": "их",
+     "on": "на",
+     "sidewalk": "тротуаре"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels was wearing a bright vest, too.",
+    "ru": "Мистер Дэниелс тоже был в яркой жилетке.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "был",
+     "wearing": "в",
+     "bright": "яркой",
+     "vest": "жилетке",
+     "too": "тоже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It said \"Neighborhood Host\" on the back.",
+    "ru": "На спине было написано «Хозяин района».",
+    "words": {
+     "it": "на",
+     "said": "было написано",
+     "neighborhood": "района",
+     "host": "хозяин",
+     "on": "(на)",
+     "back": "спине"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He walked Biscuit up to the robot, stopped, and waited.",
+    "ru": "Он подвёл Бисквита к роботу, остановился и стал ждать.",
+    "words": {
+     "he": "он",
+     "walked": "подвёл",
+     "biscuit": "Бисквита",
+     "up": "(к)",
+     "to": "к",
+     "robot": "роботу",
+     "stopped": "остановился",
+     "and": "и",
+     "waited": "стал ждать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit sat down.",
+    "ru": "Бисквит сел.",
+    "words": {
+     "biscuit": "Бисквит",
+     "sat": "сел",
+     "down": "(—)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The robot waited, too.",
+    "ru": "Робот тоже ждал.",
+    "words": {
+     "robot": "робот",
+     "waited": "ждал",
+     "too": "тоже"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Look at that,\" Maya said.",
+    "ru": "«Вы только посмотрите», — сказала Майя.",
+    "words": {
+     "look": "посмотрите",
+     "at": "(—)",
+     "that": "на",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "look at that",
+      "ru": "вы только посмотрите"
+     }
+    ]
+   },
+   {
+    "text": "\"You three have a connection.\"",
+    "ru": "«У вас трёх есть связь».",
+    "words": {
+     "you": "у вас",
+     "three": "трёх",
+     "have": "есть",
+     "connection": "связь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't say a word,\" Mr. Daniels said.",
+    "ru": "«Ни слова», — сказал мистер Дэниелс.",
+    "words": {
+     "don't": "ни",
+     "say": "(—)",
+     "word": "слова",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "don't say a word",
+      "ru": "ни слова"
+     }
+    ]
+   },
+   {
+    "text": "Then he looked at the robot.",
+    "ru": "Потом он посмотрел на робота.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "looked": "посмотрел",
+     "at": "на",
+     "robot": "робота"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Good morning.\"",
+    "ru": "«Доброе утро».",
+    "words": {
+     "good": "доброе",
+     "morning": "утро"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The robot beeped, and its little flag wiggled.",
+    "ru": "Робот пискнул, и его маленький флажок завилял.",
+    "words": {
+     "robot": "робот",
+     "beeped": "пискнул",
+     "and": "и",
+     "its": "его",
+     "little": "маленький",
+     "flag": "флажок",
+     "wiggled": "завилял"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No way,\" Maya said.",
+    "ru": "«Да ладно», — сказала Майя.",
+    "words": {
+     "no": "да",
+     "way": "ладно",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "no way",
+      "ru": "да ладно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels smiled.",
+    "ru": "Мистер Дэниелс улыбнулся.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "smiled": "улыбнулся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm putting that in my diary.\"",
+    "ru": "«Записываю это в свой дневник».",
+    "words": {
+     "i'm": "(—)",
+     "putting": "записываю",
+     "that": "это",
+     "in": "в",
+     "my": "свой",
+     "diary": "дневник"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

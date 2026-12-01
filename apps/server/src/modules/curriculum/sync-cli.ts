@@ -3,7 +3,7 @@ import { ConfigError, loadConfig, loadEnvFile } from '../../config/index.js';
 import { createDbClient } from '../../db/client.js';
 import { CurriculumError, loadCurriculum } from './loader.js';
 import { syncCurriculum } from './sync.js';
-import { loadStories } from '../stories/loader.js';
+import { loadStories, loadStoryTranslations } from '../stories/loader.js';
 import { syncStories } from '../stories/sync.js';
 
 loadEnvFile([fileURLToPath(new URL('../../../../../.env', import.meta.url))]);
@@ -13,6 +13,7 @@ async function main(): Promise<void> {
   const dir = process.argv[2];
   const files = await loadCurriculum(dir);
   const storyFiles = await loadStories(undefined, new Set(files.map((f) => f.id)));
+  const translations = await loadStoryTranslations(storyFiles);
   const client = createDbClient(config.databaseUrl, { max: 1 });
   try {
     const result = await syncCurriculum(client.db, files);
@@ -22,11 +23,16 @@ async function main(): Promise<void> {
         (result.softDeletedTargets ? `, soft-deleted ${result.softDeletedTargets} targets` : '') +
         (result.softDeletedUnits ? `, soft-deleted ${result.softDeletedUnits} units` : ''),
     );
-    const storyResult = await syncStories(client.db, storyFiles);
+    const storyResult = await syncStories(client.db, storyFiles, translations.byId);
     console.log(
-      `[curriculum] synced ${storyResult.stories} stories` +
+      `[curriculum] synced ${storyResult.stories} stories (${translations.byId.size} translated)` +
         (storyResult.softDeleted ? `, soft-deleted ${storyResult.softDeleted}` : ''),
     );
+    if (translations.stale.length > 0) {
+      console.log(
+        `[curriculum] outdated translations (run pnpm stories:translate): ${translations.stale.join(', ')}`,
+      );
+    }
   } finally {
     await client.close();
   }

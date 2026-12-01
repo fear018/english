@@ -1,0 +1,1179 @@
+{
+ "id": "red-yellow-green",
+ "paragraphs": [
+  [
+   {
+    "text": "Leo got home from work around eight in the morning.",
+    "ru": "Лео вернулся с работы домой около восьми утра.",
+    "words": {
+     "leo": "Лео",
+     "got": "вернулся",
+     "home": "домой",
+     "from": "с",
+     "work": "работы",
+     "around": "около",
+     "eight": "восьми",
+     "in": "(предлог времени)",
+     "morning": "утра"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya was at the kitchen table with a huge pile of sticky notes in front of her.",
+    "ru": "Майя сидела за кухонным столом, перед ней лежала огромная стопка липких стикеров.",
+    "words": {
+     "maya": "Майя",
+     "was": "сидела",
+     "at": "за",
+     "kitchen": "кухонным",
+     "table": "столом",
+     "with": "с",
+     "huge": "огромная",
+     "pile": "стопка",
+     "of": "(частица)",
+     "sticky": "липких",
+     "notes": "стикеров",
+     "in": "(предлог)",
+     "front": "перед",
+     "her": "ней"
+    },
+    "phrases": [
+     {
+      "text": "in front of her",
+      "ru": "перед ней"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Please don't tell me you've been up all night too,\" he said.",
+    "ru": "«Пожалуйста, не говори, что ты тоже всю ночь не спала», — сказал он.",
+    "words": {
+     "please": "пожалуйста",
+     "don't": "не",
+     "tell": "говори",
+     "me": "(частица)",
+     "you've": "ты",
+     "been": "(вспом. глагол)",
+     "up": "не спала",
+     "all": "всю",
+     "night": "ночь",
+     "too": "тоже",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "up all night",
+      "ru": "не спать всю ночь"
+     }
+    ]
+   },
+   {
+    "text": "\"Only since five,\" she said.",
+    "ru": "«Только с пяти», — ответила она.",
+    "words": {
+     "only": "только",
+     "since": "с",
+     "five": "пяти",
+     "she": "ответила",
+     "said": "(глагол речи)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have a big presentation on Friday.\"",
+    "ru": "«У меня в пятницу большая презентация».",
+    "words": {
+     "i": "у меня",
+     "have": "(глагол)",
+     "big": "большая",
+     "presentation": "презентация",
+     "on": "в",
+     "friday": "пятницу"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Her project was a new website for the community center in their neighborhood.",
+    "ru": "Её проект — новый сайт для общественного центра в их районе.",
+    "words": {
+     "her": "Её",
+     "project": "проект",
+     "was": "(глагол-связка)",
+     "new": "новый",
+     "website": "сайт",
+     "for": "для",
+     "community": "общественного",
+     "center": "центра",
+     "in": "в",
+     "their": "их",
+     "neighborhood": "районе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The center offers free classes, like cooking, yoga, and English.",
+    "ru": "Центр предлагает бесплатные занятия, например готовку, йогу и английский.",
+    "words": {
+     "center": "Центр",
+     "offers": "предлагает",
+     "free": "бесплатные",
+     "classes": "занятия",
+     "like": "например",
+     "cooking": "готовку",
+     "yoga": "йогу",
+     "and": "и",
+     "english": "английский"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But almost nobody signs up online.",
+    "ru": "Но почти никто не записывается через интернет.",
+    "words": {
+     "but": "Но",
+     "almost": "почти",
+     "nobody": "никто",
+     "signs": "записывается",
+     "up": "(часть фразы)",
+     "online": "через интернет"
+    },
+    "phrases": [
+     {
+      "text": "signs up",
+      "ru": "записываться"
+     }
+    ]
+   },
+   {
+    "text": "Most people just call the front desk.",
+    "ru": "Большинство просто звонит на стойку регистрации.",
+    "words": {
+     "most": "Большинство",
+     "people": "люди",
+     "just": "просто",
+     "call": "звонит",
+     "front": "стойку",
+     "desk": "регистрации"
+    },
+    "phrases": [
+     {
+      "text": "front desk",
+      "ru": "стойка регистрации"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I talked to twenty-eight people,\" Maya said, \"and I wrote every comment on a note.",
+    "ru": "«Я поговорила с двадцатью восемью людьми, — сказала Майя, — и каждый комментарий записала на стикер.",
+    "words": {
+     "i": "Я",
+     "talked": "поговорила",
+     "to": "с",
+     "twenty-eight": "двадцатью восемью",
+     "people": "людьми",
+     "maya": "Майя",
+     "said": "сказала",
+     "and": "и",
+     "wrote": "записала",
+     "every": "каждый",
+     "comment": "комментарий",
+     "on": "на",
+     "note": "стикер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Now I have to analyze all of it, and I have no idea where to start.\"",
+    "ru": "Теперь мне надо всё это проанализировать, а я понятия не имею, с чего начать».",
+    "words": {
+     "now": "Теперь",
+     "i": "мне",
+     "have": "надо",
+     "to": "(частица)",
+     "analyze": "проанализировать",
+     "all": "всё",
+     "of": "(частица)",
+     "it": "это",
+     "and": "а",
+     "no": "не",
+     "idea": "понятия",
+     "where": "где",
+     "start": "начать"
+    },
+    "phrases": [
+     {
+      "text": "no idea",
+      "ru": "понятия не иметь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Leo looked at the notes and laughed.",
+    "ru": "Лео посмотрел на стикеры и засмеялся.",
+    "words": {
+     "leo": "Лео",
+     "looked": "посмотрел",
+     "at": "на",
+     "notes": "стикеры",
+     "and": "и",
+     "laughed": "засмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly?",
+    "ru": "«Честно?",
+    "words": {
+     "honestly": "честно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It looks like our waiting room on a Saturday night.\"",
+    "ru": "Похоже на нашу приёмную в субботу вечером».",
+    "words": {
+     "it": "(подлежащее)",
+     "looks": "похоже",
+     "like": "на",
+     "our": "нашу",
+     "waiting": "приёмную",
+     "room": "(часть фразы)",
+     "on": "в",
+     "saturday": "субботу",
+     "night": "вечером"
+    },
+    "phrases": [
+     {
+      "text": "waiting room",
+      "ru": "приёмная"
+     }
+    ]
+   },
+   {
+    "text": "\"That's not helping.\"",
+    "ru": "«Это не помогает».",
+    "words": {
+     "that's": "Это",
+     "not": "не",
+     "helping": "помогает"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, okay.",
+    "ru": "«Ладно, ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Here's what we do at work.",
+    "ru": "Вот что мы делаем на работе.",
+    "words": {
+     "here's": "Вот",
+     "what": "что",
+     "we": "мы",
+     "do": "делаем",
+     "at": "на",
+     "work": "работе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We sort people.",
+    "ru": "Мы сортируем людей.",
+    "words": {
+     "we": "Мы",
+     "sort": "сортируем",
+     "people": "людей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Red means urgent, yellow means it can wait, green means they're fine.",
+    "ru": "Красный — срочно, жёлтый — может подождать, зелёный — всё в порядке.",
+    "words": {
+     "red": "Красный",
+     "means": "значит",
+     "urgent": "срочно",
+     "yellow": "жёлтый",
+     "it": "(подлежащее)",
+     "can": "может",
+     "wait": "подождать",
+     "green": "зелёный",
+     "they're": "(часть фразы)",
+     "fine": "в порядке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Give me a pen.\"",
+    "ru": "Дай мне ручку».",
+    "words": {
+     "give": "Дай",
+     "me": "мне",
+     "pen": "ручку"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "He picked up a note.",
+    "ru": "Он взял один стикер.",
+    "words": {
+     "he": "Он",
+     "picked": "взял",
+     "up": "(часть фразы)",
+     "note": "стикер"
+    },
+    "phrases": [
+     {
+      "text": "picked up",
+      "ru": "взять"
+     }
+    ]
+   },
+   {
+    "text": "\"'I can't find the class times.'",
+    "ru": "««Я не могу найти время занятий».",
+    "words": {
+     "i": "Я",
+     "can't": "не могу",
+     "find": "найти",
+     "class": "занятий",
+     "times": "время"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's red.",
+    "ru": "Это красный.",
+    "words": {
+     "that's": "Это",
+     "red": "красный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "'The text is too small.'",
+    "ru": "«Текст слишком мелкий».",
+    "words": {
+     "text": "Текст",
+     "is": "(глагол-связка)",
+     "too": "слишком",
+     "small": "мелкий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Yellow.",
+    "ru": "Жёлтый.",
+    "words": {
+     "yellow": "Жёлтый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "'I forgot my password.'",
+    "ru": "«Я забыл пароль».",
+    "words": {
+     "i": "Я",
+     "forgot": "забыл",
+     "my": "мой",
+     "password": "пароль"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Yellow.\"",
+    "ru": "Жёлтый.»",
+    "words": {
+     "yellow": "Жёлтый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He stopped.",
+    "ru": "Он остановился.",
+    "words": {
+     "he": "Он",
+     "stopped": "остановился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wait.",
+    "ru": "«Стой.",
+    "words": {
+     "wait": "стой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "'The form asks for my date of birth three times.'",
+    "ru": "«Форма три раза спрашивает мою дату рождения».",
+    "words": {
+     "form": "Форма",
+     "asks": "спрашивает",
+     "for": "(частица)",
+     "my": "мою",
+     "date": "дату",
+     "of": "(частица)",
+     "birth": "рождения",
+     "three": "три",
+     "times": "раза"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Red!",
+    "ru": "Красный!",
+    "words": {
+     "red": "Красный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's a careless mistake.\"",
+    "ru": "Это глупая ошибка».",
+    "words": {
+     "that's": "Это",
+     "careless": "глупая",
+     "mistake": "ошибка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya put her face in her hands.",
+    "ru": "Майя закрыла лицо руками.",
+    "words": {
+     "maya": "Майя",
+     "put": "закрыла",
+     "her": "(притяж.)",
+     "face": "лицо",
+     "in": "(предлог)",
+     "hands": "руками"
+    },
+    "phrases": [
+     {
+      "text": "put her face in her hands",
+      "ru": "закрыть лицо руками"
+     }
+    ]
+   },
+   {
+    "text": "\"I made that form.\"",
+    "ru": "«Я сама делала эту форму».",
+    "words": {
+     "i": "Я",
+     "made": "делала",
+     "that": "эту",
+     "form": "форму"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Ah.",
+    "ru": "«Ах.",
+    "words": {
+     "ah": "ах"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sorry.\"",
+    "ru": "Извини».",
+    "words": {
+     "sorry": "Извини"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No, you're right.",
+    "ru": "«Нет, ты права.",
+    "words": {
+     "no": "Нет",
+     "you're": "ты",
+     "right": "права"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's terrible.\"",
+    "ru": "Это ужасно».",
+    "words": {
+     "it's": "Это",
+     "terrible": "ужасно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo made spicy eggs, and they kept sorting for two hours.",
+    "ru": "Лео сделал острые яйца, а они сортировали стикеры два часа подряд.",
+    "words": {
+     "leo": "Лео",
+     "made": "сделал",
+     "spicy": "острые",
+     "eggs": "яйца",
+     "and": "а",
+     "they": "они",
+     "kept": "продолжали",
+     "sorting": "сортировать",
+     "for": "(частица)",
+     "two": "два",
+     "hours": "часа"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya bit her lip every time the red pile got bigger.",
+    "ru": "Майя кусала губу каждый раз, когда красная стопка становилась больше.",
+    "words": {
+     "maya": "Майя",
+     "bit": "кусала",
+     "her": "(притяж.)",
+     "lip": "губу",
+     "every": "каждый",
+     "time": "раз",
+     "red": "красная",
+     "pile": "стопка",
+     "got": "становилась",
+     "bigger": "больше"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When they finished, they stuck all the notes on the wall by color, and she counted.",
+    "ru": "Закончив, они приклеили все стикеры на стену по цветам, и она подсчитала.",
+    "words": {
+     "when": "Закончив",
+     "they": "они",
+     "finished": "закончив",
+     "stuck": "приклеили",
+     "all": "все",
+     "notes": "стикеры",
+     "on": "на",
+     "wall": "стену",
+     "by": "по",
+     "color": "цветам",
+     "and": "и",
+     "she": "она",
+     "counted": "подсчитала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Nineteen out of twenty-eight people had trouble on the same page,\" she said.",
+    "ru": "«Девятнадцать из двадцати восьми человек застряли на одной и той же странице», — сказала она.",
+    "words": {
+     "nineteen": "Девятнадцать",
+     "out": "из",
+     "of": "(частица)",
+     "twenty-eight": "двадцати восьми",
+     "people": "человек",
+     "had": "застряли",
+     "trouble": "(часть фразы)",
+     "on": "на",
+     "same": "одной и той же",
+     "page": "странице",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "had trouble",
+      "ru": "иметь проблемы, застрять"
+     }
+    ]
+   },
+   {
+    "text": "\"That's a real statistic.",
+    "ru": "«Это настоящая статистика.",
+    "words": {
+     "that's": "Это",
+     "real": "настоящая",
+     "statistic": "статистика"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I can show that!\"",
+    "ru": "Я могу это показать!»",
+    "words": {
+     "i": "Я",
+     "can": "могу",
+     "show": "показать",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"See?",
+    "ru": "«Видишь?",
+    "words": {
+     "see": "Видишь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "People tend to give up on the second page.",
+    "ru": "Люди обычно бросают на второй странице.",
+    "words": {
+     "people": "Люди",
+     "tend": "обычно",
+     "to": "(частица)",
+     "give": "бросают",
+     "up": "(часть фразы)",
+     "on": "на",
+     "second": "второй",
+     "page": "странице"
+    },
+    "phrases": [
+     {
+      "text": "give up",
+      "ru": "бросать, сдаваться"
+     }
+    ]
+   },
+   {
+    "text": "Same as patients who leave before the doctor sees them.\"",
+    "ru": "Как пациенты, которые уходят до того, как их примет врач».",
+    "words": {
+     "same": "Как",
+     "as": "(частица)",
+     "patients": "пациенты",
+     "who": "которые",
+     "leave": "уходят",
+     "before": "до того, как",
+     "doctor": "врач",
+     "sees": "примет",
+     "them": "их"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, that's kind of gross, but it makes sense.\"",
+    "ru": "«Ладно, это немного противно, но в этом есть смысл».",
+    "words": {
+     "okay": "Ладно",
+     "that's": "это",
+     "kind": "немного",
+     "of": "(частица)",
+     "gross": "противно",
+     "but": "но",
+     "it": "в этом",
+     "makes": "есть",
+     "sense": "смысл"
+    },
+    "phrases": [
+     {
+      "text": "makes sense",
+      "ru": "иметь смысл"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "One note was from Mr. Daniels, their neighbor.",
+    "ru": "Одна записка была от мистера Дэниелса, их соседа.",
+    "words": {
+     "one": "Одна",
+     "note": "записка",
+     "was": "была",
+     "from": "от",
+     "mr": "мистера",
+     "daniels": "Дэниелса",
+     "their": "их",
+     "neighbor": "соседа"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He had told her, \"I'm old-fashioned, so I'll always call.",
+    "ru": "Он ей сказал: «Я старомоден, поэтому всегда звоню.",
+    "words": {
+     "he": "Он",
+     "had": "(вспом. глагол)",
+     "told": "сказал",
+     "her": "ей",
+     "i'm": "я",
+     "old-fashioned": "старомоден",
+     "so": "поэтому",
+     "i'll": "я",
+     "always": "всегда",
+     "call": "звоню"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I'd sign up online if it didn't feel like a test.\"",
+    "ru": "Но я бы записался через интернет, если бы это не казалось экзаменом».",
+    "words": {
+     "but": "Но",
+     "i'd": "я бы",
+     "sign": "записался",
+     "up": "(часть фразы)",
+     "online": "через интернет",
+     "if": "если",
+     "it": "это",
+     "didn't": "не",
+     "feel": "казалось",
+     "like": "(частица)",
+     "test": "экзаменом"
+    },
+    "phrases": [
+     {
+      "text": "sign up",
+      "ru": "записаться"
+     }
+    ]
+   },
+   {
+    "text": "Maya stuck that note right in the middle of the wall.",
+    "ru": "Майя приклеила эту записку прямо в центр стены.",
+    "words": {
+     "maya": "Майя",
+     "stuck": "приклеила",
+     "that": "эту",
+     "note": "записку",
+     "right": "прямо",
+     "in": "в",
+     "middle": "центр",
+     "of": "(частица)",
+     "wall": "стены"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"He's such a gentleman, and a genius too,\" she said.",
+    "ru": "«Он такой джентльмен и ещё гений», — сказала она.",
+    "words": {
+     "he's": "Он",
+     "such": "такой",
+     "gentleman": "джентльмен",
+     "and": "и",
+     "genius": "гений",
+     "too": "ещё",
+     "she": "сказала она",
+     "said": "(часть фразы)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Let's not tell him that,\" Leo said.",
+    "ru": "«Не будем ему это говорить», — сказал Лео.",
+    "words": {
+     "let's": "Не будем",
+     "not": "не",
+     "tell": "говорить",
+     "him": "ему",
+     "that": "это",
+     "leo": "сказал Лео",
+     "said": "(часть фразы)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"His dog, Biscuit, will get jealous.\"",
+    "ru": "«Его собака Бисквит начнёт ревновать».",
+    "words": {
+     "his": "Его",
+     "dog": "собака",
+     "biscuit": "Бисквит",
+     "will": "(вспом. глагол)",
+     "get": "начнёт",
+     "jealous": "ревновать"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Friday, Maya showed the red pile to the center's director.",
+    "ru": "В пятницу Майя показала красную стопку директору центра.",
+    "words": {
+     "on": "В",
+     "friday": "пятницу",
+     "maya": "Майя",
+     "showed": "показала",
+     "red": "красную",
+     "pile": "стопку",
+     "to": "(предлог)",
+     "center's": "центра",
+     "director": "директору"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She didn't read the notes out loud.",
+    "ru": "Она не стала читать записки вслух.",
+    "words": {
+     "she": "Она",
+     "didn't": "не стала",
+     "read": "читать",
+     "notes": "записки",
+     "out": "(часть фразы)",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "She just let the director examine the wall.",
+    "ru": "Она просто дала директору осмотреть стену.",
+    "words": {
+     "she": "Она",
+     "just": "просто",
+     "let": "дала",
+     "director": "директору",
+     "examine": "осмотреть",
+     "wall": "стену"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It took about ten seconds.",
+    "ru": "Это заняло около десяти секунд.",
+    "words": {
+     "it": "Это",
+     "took": "заняло",
+     "about": "около",
+     "ten": "десяти",
+     "seconds": "секунд"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Wow,\" the director said.",
+    "ru": "«Ого», — сказал директор.",
+    "words": {
+     "wow": "Ого",
+     "director": "директор",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Let's fix these first.\"",
+    "ru": "«Давайте сначала исправим их».",
+    "words": {
+     "let's": "Давайте",
+     "fix": "исправим",
+     "these": "их",
+     "first": "сначала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Two weeks later, the new form was online.",
+    "ru": "Через две недели новая форма появилась в интернете.",
+    "words": {
+     "two": "Через две",
+     "weeks": "недели",
+     "later": "(часть фразы)",
+     "new": "новая",
+     "form": "форма",
+     "was": "появилась",
+     "online": "в интернете"
+    },
+    "phrases": [
+     {
+      "text": "two weeks later",
+      "ru": "через две недели"
+     }
+    ]
+   },
+   {
+    "text": "It had one date of birth box, bigger text, and a button that said, \"Sign up for a class.\"",
+    "ru": "В ней было одно поле для даты рождения, текст крупнее и кнопка «Записаться на занятие».",
+    "words": {
+     "it": "В ней",
+     "had": "было",
+     "one": "одно",
+     "date": "дата",
+     "of": "(частица)",
+     "birth": "рождения",
+     "box": "поле",
+     "bigger": "крупнее",
+     "text": "текст",
+     "and": "и",
+     "button": "кнопка",
+     "that": "(частица)",
+     "said": "«»",
+     "sign": "Записаться",
+     "up": "(часть фразы)",
+     "for": "на",
+     "class": "занятие"
+    },
+    "phrases": [
+     {
+      "text": "sign up for a class",
+      "ru": "записаться на занятие"
+     }
+    ]
+   },
+   {
+    "text": "Maya felt like she'd nailed it.",
+    "ru": "Майя почувствовала, что у неё получилось.",
+    "words": {
+     "maya": "Майя",
+     "felt": "почувствовала",
+     "like": "что",
+     "she'd": "у неё",
+     "nailed": "получилось",
+     "it": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "nailed it",
+      "ru": "справиться на отлично"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "A month later, Mr. Daniels knocked on their door with Biscuit.",
+    "ru": "Месяц спустя мистер Дэниелс постучал к ним в дверь с Бисквитом.",
+    "words": {
+     "month": "Месяц",
+     "later": "спустя",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "knocked": "постучал",
+     "on": "в",
+     "their": "их",
+     "door": "дверь",
+     "with": "с",
+     "biscuit": "Бисквитом"
+    },
+    "phrases": [
+     {
+      "text": "knocked on",
+      "ru": "постучать в"
+     }
+    ]
+   },
+   {
+    "text": "\"I signed up for the cooking class,\" he said.",
+    "ru": "«Я записался на курс готовки», — сказал он.",
+    "words": {
+     "i": "Я",
+     "signed": "записался",
+     "up": "(часть фразы)",
+     "for": "на",
+     "cooking": "курс готовки",
+     "class": "курс",
+     "he": "сказал он",
+     "said": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "signed up for",
+      "ru": "записаться на"
+     }
+    ]
+   },
+   {
+    "text": "\"On the computer.",
+    "ru": "«Через компьютер.",
+    "words": {
+     "on": "Через",
+     "computer": "компьютер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "By myself.\"",
+    "ru": "Сам».",
+    "words": {
+     "by": "Сам",
+     "myself": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "by myself",
+      "ru": "сам, самостоятельно"
+     }
+    ]
+   },
+   {
+    "text": "\"No way!\" Maya said.",
+    "ru": "«Да ладно!» — сказала Майя.",
+    "words": {
+     "no": "Да",
+     "way": "ладно",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "no way",
+      "ru": "да ладно, не может быть"
+     }
+    ]
+   },
+   {
+    "text": "\"It was easy.",
+    "ru": "«Было легко.",
+    "words": {
+     "it": "Было",
+     "was": "(часть фразы)",
+     "easy": "легко"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Unlike last time, when I ended up calling my niece.\"",
+    "ru": "В отличие от прошлого раза, когда я в итоге позвонил племяннице».",
+    "words": {
+     "unlike": "В отличие от",
+     "last": "прошлого",
+     "time": "раза",
+     "when": "когда",
+     "i": "я",
+     "ended": "в итоге",
+     "up": "(часть фразы)",
+     "calling": "позвонил",
+     "my": "моей",
+     "niece": "племяннице"
+    },
+    "phrases": [
+     {
+      "text": "ended up",
+      "ru": "в итоге оказаться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Leo smiled behind her.",
+    "ru": "Лео улыбнулся у неё за спиной.",
+    "words": {
+     "leo": "Лео",
+     "smiled": "улыбнулся",
+     "behind": "за",
+     "her": "спиной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maya, you owe me a favor.\"",
+    "ru": "«Майя, ты должна мне услугу».",
+    "words": {
+     "maya": "Майя",
+     "you": "ты",
+     "owe": "должна",
+     "me": "мне",
+     "favor": "услугу"
+    },
+    "phrases": [
+     {
+      "text": "owe me a favor",
+      "ru": "должна мне услугу"
+     }
+    ]
+   },
+   {
+    "text": "\"I know.",
+    "ru": "«Знаю.",
+    "words": {
+     "i": "Знаю",
+     "know": "(часть фразы)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I put your name on the last slide.",
+    "ru": "Я поставил твоё имя на последнем слайде.",
+    "words": {
+     "i": "Я",
+     "put": "поставил",
+     "your": "твоё",
+     "name": "имя",
+     "on": "на",
+     "last": "последнем",
+     "slide": "слайде"
+    },
+    "phrases": []
+   },
+   {
+    "text": "'Triage method by Leo, ER nurse.'\"",
+    "ru": "«Метод сортировки: Лео, медсестра приёмного отделения».",
+    "words": {
+     "triage": "Метод сортировки",
+     "method": "Метод",
+     "by": "(предлог)",
+     "leo": "Лео",
+     "er": "приёмного отделения",
+     "nurse": "медсестра"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Perfect,\" he said.",
+    "ru": "«Отлично», — сказал он.",
+    "words": {
+     "perfect": "Отлично",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Now go to sleep.",
+    "ru": "«Теперь иди спать.",
+    "words": {
+     "now": "Теперь",
+     "go": "иди",
+     "to": "(частица)",
+     "sleep": "спать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You look like a red note.\"",
+    "ru": "Ты выглядишь как красный стикер».",
+    "words": {
+     "you": "Ты",
+     "look": "выглядишь",
+     "like": "как",
+     "red": "красный",
+     "note": "стикер"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

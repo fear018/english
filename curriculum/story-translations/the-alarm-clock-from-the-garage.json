@@ -1,0 +1,1163 @@
+{
+ "id": "the-alarm-clock-from-the-garage",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya had a theory.",
+    "ru": "У Майи была одна идея.",
+    "words": {
+     "maya": "Мая",
+     "had": "была",
+     "theory": "идея"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If she got up at six every morning, she'd finally stop running late.",
+    "ru": "Если бы она вставала в шесть каждое утро, она бы наконец перестала опаздывать.",
+    "words": {
+     "if": "если",
+     "she": "она",
+     "got": "вставала",
+     "up": "вставала",
+     "at": "в",
+     "six": "шесть",
+     "every": "каждое",
+     "morning": "утро",
+     "she'd": "она бы",
+     "finally": "наконец",
+     "stop": "перестала",
+     "running": "опаздывать",
+     "late": "опаздывать"
+    },
+    "phrases": [
+     {
+      "text": "got up",
+      "ru": "вставала"
+     },
+     {
+      "text": "running late",
+      "ru": "опаздывать"
+     }
+    ]
+   },
+   {
+    "text": "\"Honestly, it's possibly the best idea I've ever had,\" she told Leo.",
+    "ru": "«Честно говоря, это, наверное, лучшая идея, которая у меня когда-либо была», — сказала она Лео.",
+    "words": {
+     "honestly": "честно говоря",
+     "it's": "это",
+     "possibly": "possibly: наверное",
+     "best": "лучшая",
+     "idea": "идея",
+     "i've": "у меня",
+     "ever": "когда-либо",
+     "had": "была",
+     "she": "она",
+     "told": "сказала",
+     "leo": "Лео"
+    },
+    "phrases": [
+     {
+      "text": "I've ever had",
+      "ru": "когда-либо была"
+     }
+    ]
+   },
+   {
+    "text": "Leo had just gotten home from a night shift.",
+    "ru": "Лео только что пришёл домой после ночной смены.",
+    "words": {
+     "leo": "Лео",
+     "had": "(вспом. глагол)",
+     "just": "только что",
+     "gotten": "пришёл",
+     "home": "домой",
+     "from": "после",
+     "night": "ночной",
+     "shift": "смены"
+    },
+    "phrases": [
+     {
+      "text": "just gotten home",
+      "ru": "только что пришёл домой"
+     }
+    ]
+   },
+   {
+    "text": "He was eating eggs at the kitchen counter, still in his scrubs.",
+    "ru": "Он ел яйца за кухонной стойкой, всё ещё в медицинской форме.",
+    "words": {
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "eating": "ел",
+     "eggs": "яйца",
+     "at": "за",
+     "kitchen": "кухонной",
+     "counter": "стойкой",
+     "still": "всё ещё",
+     "in": "в",
+     "his": "его",
+     "scrubs": "медицинской форме"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Your theory has one problem,\" he said.",
+    "ru": "«У твоей идеи одна проблема», — сказал он.",
+    "words": {
+     "your": "твоей",
+     "theory": "идея",
+     "has": "у",
+     "one": "одна",
+     "problem": "проблема",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You hit snooze nine times every day.\"",
+    "ru": "«Ты нажимаешь на повтор будильника девять раз каждый день».",
+    "words": {
+     "you": "ты",
+     "hit": "нажимаешь",
+     "snooze": "повтор будильника",
+     "nine": "девять",
+     "times": "раз",
+     "every": "каждый",
+     "day": "день"
+    },
+    "phrases": [
+     {
+      "text": "hit snooze",
+      "ru": "нажать на повтор будильника"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, that's true.\"",
+    "ru": "«Ладно, это правда».",
+    "words": {
+     "okay": "ладно",
+     "that's": "это",
+     "true": "правда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya looked at her phone.",
+    "ru": "Мая посмотрела на телефон.",
+    "words": {
+     "maya": "Мая",
+     "looked": "посмотрела",
+     "at": "на",
+     "her": "свой",
+     "phone": "телефон"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрела на"
+     }
+    ]
+   },
+   {
+    "text": "\"But this time it's different.\"",
+    "ru": "«Но на этот раз всё по-другому».",
+    "words": {
+     "but": "но",
+     "this": "этот",
+     "time": "раз",
+     "it's": "всё",
+     "different": "по-другому"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It wasn't different.",
+    "ru": "Ничего не изменилось.",
+    "words": {
+     "it": "ничего",
+     "wasn't": "не",
+     "different": "изменилось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "For three days, she did the same thing.",
+    "ru": "Три дня подряд она делала одно и то же.",
+    "words": {
+     "for": "в течение",
+     "three": "три",
+     "days": "дня",
+     "she": "она",
+     "did": "делала",
+     "same": "то же",
+     "thing": "самое"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She hit snooze, checked her email, and then it was 8:10.",
+    "ru": "Она нажимала повтор, проверяла почту, и вдруг было 8:10.",
+    "words": {
+     "she": "она",
+     "hit": "нажимала",
+     "snooze": "повтор",
+     "checked": "проверяла",
+     "her": "свою",
+     "email": "почту",
+     "and": "и",
+     "then": "вдруг",
+     "it": "было",
+     "was": "было"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Management had just moved the team meeting up to 8:30, and her office in central Austin was twenty minutes away.",
+    "ru": "Руководство только что перенесло совещание команды на 8:30, а до её офиса в центре Остина было двадцать минут езды.",
+    "words": {
+     "management": "руководство",
+     "had": "(вспом. глагол)",
+     "just": "только что",
+     "moved": "перенесло",
+     "team": "команды",
+     "meeting": "совещание",
+     "up": "на",
+     "to": "на",
+     "and": "а",
+     "her": "её",
+     "office": "офиса",
+     "in": "в",
+     "central": "центре",
+     "austin": "Остина",
+     "was": "было",
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "away": "езды"
+    },
+    "phrases": [
+     {
+      "text": "moved the team meeting up",
+      "ru": "перенесло совещание команды на более раннее время"
+     }
+    ]
+   },
+   {
+    "text": "On Thursday, she ran out the door with one shoe untied and one earring on.",
+    "ru": "В четверг она выбежала за дверь с одним незашнурованным ботинком и одной серёжкой.",
+    "words": {
+     "on": "в",
+     "thursday": "четверг",
+     "she": "она",
+     "ran": "выбежала",
+     "out": "за",
+     "door": "дверь",
+     "with": "с",
+     "one": "одним",
+     "shoe": "ботинком",
+     "untied": "незашнурованным",
+     "and": "и",
+     "earring": "серёжкой"
+    },
+    "phrases": [
+     {
+      "text": "ran out",
+      "ru": "выбежала"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels was outside with Biscuit.",
+    "ru": "Мистер Дэниелс стоял снаружи с Бисквитом.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "стоял",
+     "outside": "снаружи",
+     "with": "с",
+     "biscuit": "Бисквитом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maya, you look like you're running from a bear.\"",
+    "ru": "«Мая, ты выглядишь так, будто убегаешь от медведя».",
+    "words": {
+     "maya": "Мая",
+     "you": "ты",
+     "look": "выглядишь",
+     "like": "так, будто",
+     "you're": "ты",
+     "running": "убегаешь",
+     "from": "от",
+     "bear": "медведя"
+    },
+    "phrases": [
+     {
+      "text": "look like",
+      "ru": "выглядеть так, будто"
+     }
+    ]
+   },
+   {
+    "text": "\"Just late again,\" she said.",
+    "ru": "«Опять опоздала», — сказала она.",
+    "words": {
+     "just": "опять",
+     "late": "опоздала",
+     "again": "опять",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Some mornings I'm just unable to get out of bed.",
+    "ru": "«Иногда я просто не могу встать с постели.",
+    "words": {
+     "some": "иногда",
+     "mornings": "утра",
+     "i'm": "я",
+     "just": "просто",
+     "unable": "не могу",
+     "to": "(частица)",
+     "get": "встать",
+     "out": "с",
+     "of": "(предлог)",
+     "bed": "постели"
+    },
+    "phrases": [
+     {
+      "text": "get out of bed",
+      "ru": "встать с постели"
+     }
+    ]
+   },
+   {
+    "text": "It's kind of a disaster.\"",
+    "ru": "Это какой-то кошмар».",
+    "words": {
+     "it's": "это",
+     "kind": "какой-то",
+     "of": "(частица)",
+     "disaster": "кошмар"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "какой-то, вроде"
+     }
+    ]
+   },
+   {
+    "text": "\"Your phone is the problem,\" he said.",
+    "ru": "«Проблема в твоём телефоне», — сказал он.",
+    "words": {
+     "your": "твоём",
+     "phone": "телефоне",
+     "is": "в",
+     "problem": "проблема",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Forty years of teaching, and I was never late.",
+    "ru": "«Сорок лет преподавания, и я никогда не опаздывал.",
+    "words": {
+     "forty": "сорок",
+     "years": "лет",
+     "of": "(предлог)",
+     "teaching": "преподавания",
+     "and": "и",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "never": "никогда не",
+     "late": "опаздывал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You know why?",
+    "ru": "Знаешь почему?",
+    "words": {
+     "you": "ты",
+     "know": "знаешь",
+     "why": "почему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "An old-fashioned alarm clock.",
+    "ru": "Старомодный будильник.",
+    "words": {
+     "old-fashioned": "старомодный",
+     "alarm": "будильник",
+     "clock": "часы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Put it across the room.",
+    "ru": "Ставишь его на другой конец комнаты.",
+    "words": {
+     "put": "ставишь",
+     "it": "его",
+     "across": "на другой конец",
+     "room": "комнаты"
+    },
+    "phrases": [
+     {
+      "text": "across the room",
+      "ru": "на другой конец комнаты"
+     }
+    ]
+   },
+   {
+    "text": "I've got one in my garage.",
+    "ru": "У меня один есть в гараже.",
+    "words": {
+     "i've": "у меня",
+     "got": "есть",
+     "one": "один",
+     "in": "в",
+     "my": "моём",
+     "garage": "гараже"
+    },
+    "phrases": [
+     {
+      "text": "I've got",
+      "ru": "у меня есть"
+     }
+    ]
+   },
+   {
+    "text": "Go ahead and take it.\"",
+    "ru": "Бери, не стесняйся».",
+    "words": {
+     "go": "(частица)",
+     "ahead": "не стесняйся",
+     "and": "(частица)",
+     "take": "бери",
+     "it": "его"
+    },
+    "phrases": [
+     {
+      "text": "go ahead",
+      "ru": "не стесняйся, давай"
+     }
+    ]
+   },
+   {
+    "text": "\"Ah, that makes sense,\" Maya said.",
+    "ru": "«А, теперь понятно», — сказала Мая.",
+    "words": {
+     "ah": "а",
+     "that": "это",
+     "makes": "понятно",
+     "sense": "понятно",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "makes sense",
+      "ru": "имеет смысл, понятно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The clock had a layer of dust on it, and Biscuit sneezed when Maya blew it off.",
+    "ru": "На часах лежал слой пыли, и Бисквит чихнул, когда Мая сдула её.",
+    "words": {
+     "clock": "часах",
+     "had": "лежал",
+     "layer": "слой",
+     "of": "(предлог)",
+     "dust": "пыли",
+     "on": "(предлог)",
+     "it": "её",
+     "and": "и",
+     "biscuit": "Бисквит",
+     "sneezed": "чихнул",
+     "when": "когда",
+     "maya": "Мая",
+     "blew": "сдула",
+     "off": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "blew it off",
+      "ru": "сдула её"
+     }
+    ]
+   },
+   {
+    "text": "\"Thanks, Mr. Daniels.",
+    "ru": "«Спасибо, мистер Дэниелс.",
+    "words": {
+     "thanks": "спасибо",
+     "mr": "мистер",
+     "daniels": "Дэниелс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Really.\"",
+    "ru": "Правда».",
+    "words": {
+     "really": "правда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That night, she put the clock on her dresser, as far from her bed as possible.",
+    "ru": "В ту ночь она поставила часы на комод, как можно дальше от кровати.",
+    "words": {
+     "that": "ту",
+     "night": "ночь",
+     "she": "она",
+     "put": "поставила",
+     "clock": "часы",
+     "on": "на",
+     "her": "свой",
+     "dresser": "комод",
+     "as": "как",
+     "far": "дальше",
+     "from": "от",
+     "bed": "кровати",
+     "possible": "возможно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At six, it rang like a fire truck.",
+    "ru": "В шесть он зазвенел, как пожарная машина.",
+    "words": {
+     "at": "в",
+     "six": "шесть",
+     "it": "он",
+     "rang": "зазвенел",
+     "like": "как",
+     "fire": "пожарная",
+     "truck": "машина"
+    },
+    "phrases": [
+     {
+      "text": "fire truck",
+      "ru": "пожарная машина"
+     }
+    ]
+   },
+   {
+    "text": "Maya jumped up, ran across the room, and hit the button.",
+    "ru": "Мая вскочила, пробежала через комнату и нажала кнопку.",
+    "words": {
+     "maya": "Мая",
+     "jumped": "вскочила",
+     "up": "(частица)",
+     "ran": "пробежала",
+     "across": "через",
+     "room": "комнату",
+     "and": "и",
+     "hit": "нажала",
+     "button": "кнопку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "By then she was awake, so she made coffee and sat by the window.",
+    "ru": "К тому времени она уже проснулась, поэтому сварила кофе и села у окна.",
+    "words": {
+     "by": "к",
+     "then": "тому времени",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "awake": "проснулась",
+     "so": "поэтому",
+     "made": "сварила",
+     "coffee": "кофе",
+     "and": "и",
+     "sat": "села",
+     "window": "окна"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She watched the sun come up.",
+    "ru": "Она смотрела, как восходит солнце.",
+    "words": {
+     "she": "она",
+     "watched": "смотрела",
+     "sun": "солнце",
+     "come": "восходит",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "come up",
+      "ru": "восходить, всходить"
+     }
+    ]
+   },
+   {
+    "text": "She hadn't done that in years.",
+    "ru": "Она не делала этого уже много лет.",
+    "words": {
+     "she": "она",
+     "hadn't": "не",
+     "done": "делала",
+     "that": "этого",
+     "in": "уже",
+     "years": "лет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "When Leo got home at 7:30, she was making toast.",
+    "ru": "Когда Лео пришёл домой в 7:30, она делала тост.",
+    "words": {
+     "when": "когда",
+     "leo": "Лео",
+     "got": "пришёл",
+     "home": "домой",
+     "at": "в",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "making": "делала",
+     "toast": "тост"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wait,\" he said.",
+    "ru": "«Подожди», — сказал он.",
+    "words": {
+     "wait": "подожди",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're awake?",
+    "ru": "«Ты проснулась?",
+    "words": {
+     "you're": "ты",
+     "awake": "проснулась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And dressed?\"",
+    "ru": "И одета?»",
+    "words": {
+     "and": "и",
+     "dressed": "одета"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't make it weird.\"",
+    "ru": "«Не делай из этого странность».",
+    "words": {
+     "don't": "не",
+     "make": "делай",
+     "it": "из этого",
+     "weird": "странность"
+    },
+    "phrases": [
+     {
+      "text": "make it weird",
+      "ru": "делать из этого странность, устраивать неловкость"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm not!",
+    "ru": "«Я не!",
+    "words": {
+     "i'm": "я",
+     "not": "не"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm just proud.",
+    "ru": "Я просто горжусь.",
+    "words": {
+     "i'm": "я",
+     "just": "просто",
+     "proud": "горжусь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Honestly, that's the most sensible thing you've done all month.\"",
+    "ru": "Честно, это самая разумная вещь, которую ты сделала за весь месяц».",
+    "words": {
+     "honestly": "честно",
+     "that's": "это",
+     "most": "самая",
+     "sensible": "разумная",
+     "thing": "вещь",
+     "you've": "ты",
+     "done": "сделала",
+     "all": "за весь",
+     "month": "месяц"
+    },
+    "phrases": [
+     {
+      "text": "all month",
+      "ru": "за весь месяц"
+     }
+    ]
+   },
+   {
+    "text": "He sat down.",
+    "ru": "Он сел.",
+    "words": {
+     "he": "он",
+     "sat": "сел",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "sat down",
+      "ru": "сел"
+     }
+    ]
+   },
+   {
+    "text": "\"This is the first time we've had breakfast together in, like, a month.",
+    "ru": "«Это первый раз за долгое время, когда мы завтракаем вместе, типа за месяц.",
+    "words": {
+     "this": "это",
+     "is": "(вспом. глагол)",
+     "first": "первый",
+     "time": "раз",
+     "we've": "мы",
+     "had": "(вспом. глагол)",
+     "breakfast": "завтракаем",
+     "together": "вместе",
+     "in": "за",
+     "like": "типа",
+     "month": "месяц"
+    },
+    "phrases": [
+     {
+      "text": "in, like, a month",
+      "ru": "типа за месяц"
+     }
+    ]
+   },
+   {
+    "text": "For me it's basically dinner.\"",
+    "ru": "Для меня это почти ужин».",
+    "words": {
+     "for": "для",
+     "me": "меня",
+     "it's": "это",
+     "basically": "почти",
+     "dinner": "ужин"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She got to the office at 8:15.",
+    "ru": "Она пришла в офис в 8:15.",
+    "words": {
+     "she": "она",
+     "got": "пришла",
+     "to": "в",
+     "office": "офис",
+     "at": "в"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya, who's always early, almost dropped her coffee.",
+    "ru": "Прия, которая всегда приходит рано, чуть не уронила кофе.",
+    "words": {
+     "priya": "Прия",
+     "who's": "которая",
+     "always": "всегда",
+     "early": "рано",
+     "almost": "чуть не",
+     "dropped": "уронила",
+     "her": "кофе",
+     "coffee": "кофе"
+    },
+    "phrases": [
+     {
+      "text": "almost dropped",
+      "ru": "чуть не уронила"
+     }
+    ]
+   },
+   {
+    "text": "\"Who are you, and what did you do with Maya?\"",
+    "ru": "«Кто ты такая и что ты сделала с Майей?»",
+    "words": {
+     "who": "кто",
+     "are": "ты",
+     "you": "ты",
+     "and": "и",
+     "what": "что",
+     "did": "(вспом. глагол)",
+     "do": "сделала",
+     "with": "с",
+     "maya": "Майей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I got an alarm clock from the 1980s,\" Maya said.",
+    "ru": "«Я купила будильник из восьмидесятых», — сказала Мая.",
+    "words": {
+     "i": "я",
+     "got": "купила",
+     "alarm": "будильник",
+     "clock": "будильник",
+     "from": "из",
+     "s": "восьмидесятых",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's working.\"",
+    "ru": "«Он работает».",
+    "words": {
+     "it's": "он",
+     "working": "работает"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Well, I have a lot of respect for that,\" Priya said.",
+    "ru": "«Ну, я очень уважаю это», — сказала Прия.",
+    "words": {
+     "well": "ну",
+     "i": "я",
+     "have": "(вспом. глагол)",
+     "lot": "очень",
+     "of": "(частица)",
+     "respect": "уважаю",
+     "for": "за",
+     "that": "это",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "a lot of respect",
+      "ru": "очень уважаю"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It worked all week.",
+    "ru": "Всю неделю он работал.",
+    "words": {
+     "it": "он",
+     "worked": "работал",
+     "all": "всю",
+     "week": "неделю"
+    },
+    "phrases": [
+     {
+      "text": "all week",
+      "ru": "всю неделю"
+     }
+    ]
+   },
+   {
+    "text": "Then came Saturday.",
+    "ru": "Потом наступила суббота.",
+    "words": {
+     "then": "потом",
+     "came": "наступила",
+     "saturday": "суббота"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At six in the morning, the clock started ringing.",
+    "ru": "В шесть утра часы начали звонить.",
+    "words": {
+     "at": "в",
+     "six": "шесть",
+     "in": "(частица)",
+     "morning": "утра",
+     "clock": "часы",
+     "started": "начали",
+     "ringing": "звонить"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya had forgotten to turn it off.",
+    "ru": "Мая забыла их выключить.",
+    "words": {
+     "maya": "Мая",
+     "had": "(вспом. глагол)",
+     "forgotten": "забыла",
+     "to": "(частица)",
+     "turn": "выключить",
+     "it": "их",
+     "off": "(частица)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She jumped up, but before she could reach it, her bedroom door opened.",
+    "ru": "Она вскочила, но прежде чем успела дотянуться, дверь её спальни открылась.",
+    "words": {
+     "she": "она",
+     "jumped": "вскочила",
+     "up": "(частица)",
+     "but": "но",
+     "before": "прежде чем",
+     "could": "успела",
+     "reach": "дотянуться",
+     "it": "(частица)",
+     "her": "её",
+     "bedroom": "спальни",
+     "door": "дверь",
+     "opened": "открылась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo was standing there in his socks, with his hair sticking up.",
+    "ru": "Лео стоял там в носках, с торчащими волосами.",
+    "words": {
+     "leo": "Лео",
+     "was": "стоял",
+     "standing": "стоял",
+     "there": "там",
+     "in": "в",
+     "his": "своих",
+     "socks": "носках",
+     "with": "с",
+     "hair": "волосами",
+     "sticking": "торчащими",
+     "up": "вверх"
+    },
+    "phrases": [
+     {
+      "text": "sticking up",
+      "ru": "торчащими вверх"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Maya,\" he said slowly.",
+    "ru": "«Мая», — медленно сказал он.",
+    "words": {
+     "maya": "Мая",
+     "he": "он",
+     "said": "сказал",
+     "slowly": "медленно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's Saturday.",
+    "ru": "«Сегодня суббота.",
+    "words": {
+     "it's": "сегодня",
+     "saturday": "суббота"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was taking care of sick people all night, and I only got home at four.",
+    "ru": "Я всю ночь ухаживал за больными, и домой вернулся только в четыре.",
+    "words": {
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "taking": "ухаживал",
+     "care": "за",
+     "of": "(частица)",
+     "sick": "больными",
+     "people": "людьми",
+     "all": "всю",
+     "night": "ночь",
+     "and": "и",
+     "only": "только",
+     "got": "вернулся",
+     "home": "домой",
+     "at": "в",
+     "four": "четыре"
+    },
+    "phrases": [
+     {
+      "text": "taking care of",
+      "ru": "ухаживать за"
+     }
+    ]
+   },
+   {
+    "text": "I need sleep.\"",
+    "ru": "Мне нужно поспать».",
+    "words": {
+     "i": "мне",
+     "need": "нужно",
+     "sleep": "поспать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm so sorry!\"",
+    "ru": "«Мне так жаль!»",
+    "words": {
+     "i'm": "мне",
+     "so": "так",
+     "sorry": "жаль"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She hit the button.",
+    "ru": "Она нажала кнопку.",
+    "words": {
+     "she": "она",
+     "hit": "нажала",
+     "button": "кнопку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll turn it off, I promise.\"",
+    "ru": "«Я выключу, обещаю».",
+    "words": {
+     "i'll": "я",
+     "turn": "выключу",
+     "it": "его",
+     "off": "(частица)",
+     "i": "я",
+     "promise": "обещаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Good.\"",
+    "ru": "«Хорошо».",
+    "words": {
+     "good": "хорошо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He turned around, then stopped.",
+    "ru": "Он развернулся, затем остановился.",
+    "words": {
+     "he": "он",
+     "turned": "развернулся",
+     "around": "назад",
+     "then": "затем",
+     "stopped": "остановился"
+    },
+    "phrases": [
+     {
+      "text": "turned around",
+      "ru": "развернулся"
+     }
+    ]
+   },
+   {
+    "text": "\"But hey, nice work this week.\"",
+    "ru": "«Но, эй, отличная работа на этой неделе».",
+    "words": {
+     "but": "но",
+     "hey": "эй",
+     "nice": "отличная",
+     "work": "работа",
+     "this": "на этой",
+     "week": "неделе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Later, Mr. Daniels asked how the clock was going.",
+    "ru": "Позже мистер Дэниелс спросил, как идут дела с часами.",
+    "words": {
+     "later": "позже",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "asked": "спросил",
+     "how": "как",
+     "clock": "часы",
+     "was": "(вспом. глагол)",
+     "going": "идут"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Great,\" Maya said.",
+    "ru": "«Отлично», — сказала Мая.",
+    "words": {
+     "great": "отлично",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Except it's really loud on weekends.\" He laughed.",
+    "ru": "«Только по выходным он очень громкий». Он рассмеялся.",
+    "words": {
+     "except": "только",
+     "it's": "он",
+     "really": "очень",
+     "loud": "громкий",
+     "on": "по",
+     "weekends": "выходным",
+     "he": "он",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's the part nobody tells you.\"",
+    "ru": "«Об этом никто не предупреждает».",
+    "words": {
+     "that's": "это",
+     "part": "часть",
+     "nobody": "никто",
+     "tells": "рассказывает",
+     "you": "тебе"
+    },
+    "phrases": [
+     {
+      "text": "that's the part nobody tells you",
+      "ru": "об этом никто не предупреждает"
+     }
+    ]
+   }
+  ]
+ ]
+}

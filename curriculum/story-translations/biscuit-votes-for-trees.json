@@ -1,0 +1,1096 @@
+{
+ "id": "biscuit-votes-for-trees",
+ "paragraphs": [
+  [
+   {
+    "text": "Mr. Daniels showed up at our door on Saturday morning with Biscuit and a stack of paper.",
+    "ru": "В субботу утром мистер Дэниелс пришёл к нам с Бисквитом и пачкой бумаг.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "showed": "пришёл",
+     "up": "(в значении «появиться»)",
+     "at": "к",
+     "our": "нашей",
+     "door": "двери",
+     "on": "в",
+     "saturday": "субботу",
+     "morning": "утром",
+     "with": "с",
+     "biscuit": "Бисквитом",
+     "and": "и",
+     "stack": "пачкой",
+     "of": "(предлог, часть «пачка бумаг»)",
+     "paper": "бумаг"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "явился"
+     }
+    ]
+   },
+   {
+    "text": "\"Maya, I need a favor,\" he said.",
+    "ru": "«Мая, мне нужна услуга», — сказал он.",
+    "words": {
+     "maya": "Мая",
+     "i": "мне",
+     "need": "нужна",
+     "favor": "услуга",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm running for president of the neighborhood association.\"",
+    "ru": "«Я баллотируюсь в председатели соседской ассоциации».",
+    "words": {
+     "i'm": "я",
+     "running": "баллотируюсь",
+     "for": "в",
+     "president": "председатели",
+     "of": "(предлог, часть «председатель ассоциации»)",
+     "neighborhood": "соседской",
+     "association": "ассоциации"
+    },
+    "phrases": [
+     {
+      "text": "running for",
+      "ru": "баллотироваться на"
+     }
+    ]
+   },
+   {
+    "text": "\"No way!",
+    "ru": "«Да ладно!",
+    "words": {
+     "no": "(междометие, «нет»)",
+     "way": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "No way",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "You're a candidate?\"",
+    "ru": "Ты кандидат?»",
+    "words": {
+     "you're": "ты",
+     "candidate": "кандидат"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't look so surprised.",
+    "ru": "«Не делай такое удивлённое лицо.",
+    "words": {
+     "don't": "не",
+     "look": "делай (такое лицо)",
+     "so": "такое",
+     "surprised": "удивлённое"
+    },
+    "phrases": [
+     {
+      "text": "Don't look",
+      "ru": "не делай такой вид"
+     }
+    ]
+   },
+   {
+    "text": "I taught high school for thirty years.",
+    "ru": "Я тридцать лет преподавал в старшей школе.",
+    "words": {
+     "i": "я",
+     "taught": "преподавал",
+     "high": "старшей",
+     "school": "школе",
+     "for": "в течение",
+     "thirty": "тридцать",
+     "years": "лет"
+    },
+    "phrases": [
+     {
+      "text": "high school",
+      "ru": "старшая школа"
+     }
+    ]
+   },
+   {
+    "text": "Politics can't be worse than a room full of sophomores.\"",
+    "ru": "Политика не может быть хуже, чем класс, полный второкурсников».",
+    "words": {
+     "politics": "политика",
+     "can't": "не может",
+     "be": "быть",
+     "worse": "хуже",
+     "than": "чем",
+     "room": "класс",
+     "full": "полный",
+     "of": "(предлог, «полный»)",
+     "sophomores": "второкурсников"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "He handed me a flyer.",
+    "ru": "Он протянул мне листовку.",
+    "words": {
+     "he": "он",
+     "handed": "протянул",
+     "me": "мне",
+     "flyer": "листовку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was handwritten, with a drawing of a stop sign on it.",
+    "ru": "Она была написана от руки, с рисунком знака «стоп» сверху.",
+    "words": {
+     "it": "она",
+     "was": "была",
+     "handwritten": "написана от руки",
+     "with": "с",
+     "drawing": "рисунком",
+     "of": "(предлог, «рисунок»)",
+     "stop": "стоп",
+     "sign": "знака",
+     "on": "сверху"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's a little old-fashioned,\" I said.",
+    "ru": "«Это немного старомодно», — сказала я.",
+    "words": {
+     "it's": "это",
+     "little": "немного",
+     "old-fashioned": "старомодно",
+     "i": "я",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It looks like an advertisement for a garage sale.\"",
+    "ru": "«Похоже на объявление о распродаже в гараже».",
+    "words": {
+     "it": "это",
+     "looks": "похоже",
+     "like": "на",
+     "advertisement": "объявление",
+     "for": "о",
+     "garage": "гараже",
+     "sale": "распродаже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's got a plan on it,\" he said.",
+    "ru": "«Там есть план», — сказал он.",
+    "words": {
+     "it's": "там",
+     "got": "есть",
+     "plan": "план",
+     "on": "(предлог, «на»)",
+     "it": "(местоимение, «на нём»)",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm going to fix the parking signs on Elm Street.",
+    "ru": "«Я собираюсь исправить парковочные знаки на Элм-стрит.",
+    "words": {
+     "i'm": "я",
+     "going": "собираюсь",
+     "to": "(частица, перед глаголом)",
+     "fix": "исправить",
+     "parking": "парковочные",
+     "signs": "знаки",
+     "on": "на",
+     "elm": "Элм-",
+     "street": "стрит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then I'm going to knock on every door.\"",
+    "ru": "А потом я постучусь в каждую дверь».",
+    "words": {
+     "then": "потом",
+     "i'm": "я",
+     "going": "собираюсь",
+     "to": "(частица, перед глаголом)",
+     "knock": "постучусь",
+     "on": "в",
+     "every": "каждую",
+     "door": "дверь"
+    },
+    "phrases": [
+     {
+      "text": "knock on",
+      "ru": "стучать в"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Leo came out of the kitchen in his scrubs.",
+    "ru": "Лео вышел из кухни в медицинской форме.",
+    "words": {
+     "leo": "Лео",
+     "came": "вышел",
+     "out": "(наружу)",
+     "of": "из",
+     "kitchen": "кухни",
+     "in": "в",
+     "his": "своей",
+     "scrubs": "медицинской форме"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He'd just gotten home from the ER, and he was holding a spatula.",
+    "ru": "Он только что вернулся домой из отделения неотложной помощи и держал лопатку.",
+    "words": {
+     "he'd": "он",
+     "just": "только что",
+     "gotten": "вернулся",
+     "home": "домой",
+     "from": "из",
+     "er": "отделения неотложной помощи",
+     "and": "и",
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "holding": "держал",
+     "spatula": "лопатку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Why don't you ask people what they want first?",
+    "ru": "«Почему бы сначала не спросить людей, чего они хотят?",
+    "words": {
+     "why": "почему",
+     "don't": "бы не",
+     "you": "ты",
+     "ask": "спросить",
+     "people": "людей",
+     "what": "чего",
+     "they": "они",
+     "want": "хотят",
+     "first": "сначала"
+    },
+    "phrases": [
+     {
+      "text": "Why don't you",
+      "ru": "почему бы не"
+     }
+    ]
+   },
+   {
+    "text": "We could use AI.",
+    "ru": "Мы могли бы использовать ИИ.",
+    "words": {
+     "we": "мы",
+     "could": "могли бы",
+     "use": "использовать",
+     "ai": "ИИ"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Artificial intelligence can analyze the answers in like five minutes.\"",
+    "ru": "Искусственный интеллект может проанализировать ответы примерно за пять минут».",
+    "words": {
+     "artificial": "искусственный",
+     "intelligence": "интеллект",
+     "can": "может",
+     "analyze": "проанализировать",
+     "answers": "ответы",
+     "in": "за",
+     "like": "примерно",
+     "five": "пять",
+     "minutes": "минут"
+    },
+    "phrases": [
+     {
+      "text": "like five minutes",
+      "ru": "примерно за пять минут"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels frowned.",
+    "ru": "Мистер Дэниелс нахмурился.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "frowned": "нахмурился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A robot is going to tell me what my neighbors think?\"",
+    "ru": "«Робот собирается рассказать мне, что думают мои соседи?»",
+    "words": {
+     "robot": "робот",
+     "is": "(вспом. глагол)",
+     "going": "собирается",
+     "to": "(частица, перед глаголом)",
+     "tell": "рассказать",
+     "me": "мне",
+     "what": "что",
+     "my": "мои",
+     "neighbors": "соседи",
+     "think": "думают"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It just does the math,\" I said.",
+    "ru": "«Он просто считает», — сказала я.",
+    "words": {
+     "it": "он",
+     "just": "просто",
+     "does": "(вспом. глагол)",
+     "math": "считает",
+     "i": "я",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You still do the listening.\"",
+    "ru": "«А слушать всё равно ты должен».",
+    "words": {
+     "you": "ты",
+     "still": "всё равно",
+     "do": "(вспом. глагол, усиление)",
+     "listening": "слушать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Biscuit has plenty of intelligence, and he doesn't need a computer.\"",
+    "ru": "«У Бисквита достаточно ума, и ему не нужен компьютер».",
+    "words": {
+     "biscuit": "Бисквит",
+     "has": "имеет",
+     "plenty": "достаточно",
+     "of": "(предлог, «много»)",
+     "intelligence": "ума",
+     "and": "и",
+     "he": "ему",
+     "doesn't": "не",
+     "need": "нужен",
+     "computer": "компьютер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But he sat down at our table anyway.",
+    "ru": "Но он всё равно сел с нами за стол.",
+    "words": {
+     "but": "но",
+     "he": "он",
+     "sat": "сел",
+     "down": "(вниз, усаживаясь)",
+     "at": "за",
+     "our": "наш",
+     "table": "стол",
+     "anyway": "всё равно"
+    },
+    "phrases": [
+     {
+      "text": "sat down",
+      "ru": "сел"
+     }
+    ]
+   },
+   {
+    "text": "\"Fine.",
+    "ru": "«Ладно.",
+    "words": {
+     "fine": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm keen to try it.",
+    "ru": "Мне интересно попробовать.",
+    "words": {
+     "i'm": "мне",
+     "keen": "интересно",
+     "to": "(частица, перед глаголом)",
+     "try": "попробовать",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "keen to",
+      "ru": "горю желанием"
+     }
+    ]
+   },
+   {
+    "text": "Once.\"",
+    "ru": "Один раз».",
+    "words": {
+     "once": "один раз"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "We wrote a short survey with five questions and posted it in the neighborhood group chat.",
+    "ru": "Мы составили короткий опрос из пяти вопросов и выложили его в групповой чат соседей.",
+    "words": {
+     "we": "мы",
+     "wrote": "составили",
+     "short": "короткий",
+     "survey": "опрос",
+     "with": "из",
+     "five": "пяти",
+     "questions": "вопросов",
+     "and": "и",
+     "posted": "выложили",
+     "it": "его",
+     "in": "в",
+     "neighborhood": "соседский",
+     "group": "групповой",
+     "chat": "чат"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Two days later, 212 people had answered.",
+    "ru": "Через два дня ответили 212 человек.",
+    "words": {
+     "two": "два",
+     "days": "дня",
+     "later": "через",
+     "people": "человек",
+     "had": "(вспом. глагол)",
+     "answered": "ответили"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels read the statistics out loud, slowly, like they were a test.",
+    "ru": "Мистер Дэниелс медленно зачитал статистику вслух, словно это был экзамен.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "read": "зачитал",
+     "statistics": "статистику",
+     "out": "(вслух)",
+     "loud": "вслух",
+     "slowly": "медленно",
+     "like": "словно",
+     "they": "это",
+     "were": "был",
+     "test": "экзамен"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "\"Sixty-eight percent want more trees.",
+    "ru": "«Шестьдесят восемь процентов хотят больше деревьев.",
+    "words": {
+     "sixty-eight": "шестьдесят восемь",
+     "percent": "процентов",
+     "want": "хотят",
+     "more": "больше",
+     "trees": "деревьев"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Fifty-four percent are worried about fast cars.",
+    "ru": "Пятьдесят четыре процента беспокоятся из-за быстрых машин.",
+    "words": {
+     "fifty-four": "пятьдесят четыре",
+     "percent": "процента",
+     "are": "(связка)",
+     "worried": "беспокоятся",
+     "about": "из-за",
+     "fast": "быстрых",
+     "cars": "машин"
+    },
+    "phrases": [
+     {
+      "text": "worried about",
+      "ru": "беспокоиться о"
+     }
+    ]
+   },
+   {
+    "text": "And only nine percent care about the parking signs.\"",
+    "ru": "А только девять процентов волнуются из-за парковочных знаков».",
+    "words": {
+     "and": "а",
+     "only": "только",
+     "nine": "девять",
+     "percent": "процентов",
+     "care": "волнуются",
+     "about": "из-за",
+     "parking": "парковочных",
+     "signs": "знаков"
+    },
+    "phrases": [
+     {
+      "text": "care about",
+      "ru": "заботиться о"
+     }
+    ]
+   },
+   {
+    "text": "\"Nine?\"",
+    "ru": "«Девять?»",
+    "words": {
+     "nine": "девять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He put the paper down.",
+    "ru": "Он положил листок.",
+    "words": {
+     "he": "он",
+     "put": "положил",
+     "paper": "листок",
+     "down": "(на стол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I was going to spend my whole campaign on those signs.\"",
+    "ru": "«Я собирался потратить всю свою кампанию на эти знаки».",
+    "words": {
+     "i": "я",
+     "was": "собирался",
+     "going": "(часть «собирался»)",
+     "to": "(частица, перед глаголом)",
+     "spend": "потратить",
+     "my": "свою",
+     "whole": "всю",
+     "campaign": "кампанию",
+     "on": "на",
+     "those": "эти",
+     "signs": "знаки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, that's a good discovery,\" Leo said.",
+    "ru": "«Честно говоря, это хорошее открытие», — сказал Лео.",
+    "words": {
+     "honestly": "честно говоря",
+     "that's": "это",
+     "good": "хорошее",
+     "discovery": "открытие",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Better now than after you lose.\"",
+    "ru": "«Лучше сейчас, чем после поражения».",
+    "words": {
+     "better": "лучше",
+     "now": "сейчас",
+     "than": "чем",
+     "after": "после",
+     "you": "ты",
+     "lose": "проиграешь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The primary thing people wrote about was shade.",
+    "ru": "Главное, о чём писали люди, была тень.",
+    "words": {
+     "primary": "главное",
+     "thing": "вещь",
+     "people": "люди",
+     "wrote": "писали",
+     "about": "о",
+     "was": "была",
+     "shade": "тень"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Summers in Austin keep getting hotter.",
+    "ru": "Летом в Остине становится всё жарче.",
+    "words": {
+     "summers": "летом",
+     "in": "в",
+     "austin": "Остине",
+     "keep": "становится",
+     "getting": "(часть «становится»)",
+     "hotter": "жарче"
+    },
+    "phrases": [
+     {
+      "text": "keep getting",
+      "ru": "становится всё"
+     }
+    ]
+   },
+   {
+    "text": "One person wrote, \"With all this growth, we keep losing trees.",
+    "ru": "Один человек написал: «При всём этом росте мы продолжаем терять деревья.",
+    "words": {
+     "one": "один",
+     "person": "человек",
+     "wrote": "написал",
+     "with": "при",
+     "all": "всём",
+     "this": "этом",
+     "growth": "росте",
+     "we": "мы",
+     "keep": "продолжаем",
+     "losing": "терять",
+     "trees": "деревья"
+    },
+    "phrases": [
+     {
+      "text": "keep losing",
+      "ru": "продолжаем терять"
+     }
+    ]
+   },
+   {
+    "text": "Save the historical oak by the pub!\"",
+    "ru": "Спасите исторический дуб возле паба!»",
+    "words": {
+     "save": "спасите",
+     "historical": "исторический",
+     "oak": "дуб",
+     "by": "возле",
+     "pub": "паба"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Another wanted a community garden on the empty lot.",
+    "ru": "Другой хотел общественный сад на пустом участке.",
+    "words": {
+     "another": "другой",
+     "wanted": "хотел",
+     "community": "общественный",
+     "garden": "сад",
+     "on": "на",
+     "empty": "пустом",
+     "lot": "участке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Those are sensible ideas,\" Mr. Daniels said quietly.",
+    "ru": "«Это разумные идеи», — тихо сказал мистер Дэниелс.",
+    "words": {
+     "those": "это",
+     "are": "(связка)",
+     "sensible": "разумные",
+     "ideas": "идеи",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "quietly": "тихо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And it's an environmental plan, too.",
+    "ru": "«И это ещё и экологический план.",
+    "words": {
+     "and": "и",
+     "it's": "это",
+     "environmental": "экологический",
+     "plan": "план",
+     "too": "ещё и"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I've never heard any of this at the grocery store.\"",
+    "ru": "Я никогда не слышал ни о чём подобном в продуктовом магазине».",
+    "words": {
+     "i've": "я",
+     "never": "никогда не",
+     "heard": "слышал",
+     "any": "ни",
+     "of": "о",
+     "this": "чём подобном",
+     "at": "в",
+     "grocery": "продуктовом",
+     "store": "магазине"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That night I redesigned his flyer.",
+    "ru": "Той ночью я переделала его листовку.",
+    "words": {
+     "that": "той",
+     "night": "ночью",
+     "i": "я",
+     "redesigned": "переделала",
+     "his": "его",
+     "flyer": "листовку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I put a big photo of Biscuit in the middle with the line, \"Biscuit votes for trees.\"",
+    "ru": "В центре я поместила большое фото Бисквита с надписью: «Бисквит голосует за деревья».",
+    "words": {
+     "i": "я",
+     "put": "поместила",
+     "big": "большое",
+     "photo": "фото",
+     "of": "(предлог, «фото»)",
+     "biscuit": "Бисквита",
+     "in": "в",
+     "middle": "центре",
+     "with": "с",
+     "line": "надписью",
+     "votes": "голосует",
+     "for": "за",
+     "trees": "деревья"
+    },
+    "phrases": []
+   },
+   {
+    "text": "By Monday, half the block was talking about it.",
+    "ru": "К понедельнику об этом говорил весь квартал.",
+    "words": {
+     "by": "к",
+     "monday": "понедельнику",
+     "half": "весь",
+     "block": "квартал",
+     "was": "говорил",
+     "talking": "(часть «говорил»)",
+     "about": "об",
+     "it": "этом"
+    },
+    "phrases": [
+     {
+      "text": "half the block",
+      "ru": "весь квартал"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels still walked door to door.",
+    "ru": "Мистер Дэниелс всё равно ходил от двери к двери.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "still": "всё равно",
+     "walked": "ходил",
+     "door": "двери",
+     "to": "к"
+    },
+    "phrases": [
+     {
+      "text": "door to door",
+      "ru": "от двери к двери"
+     }
+    ]
+   },
+   {
+    "text": "\"Communication is mostly walking,\" he told me.",
+    "ru": "«Общение — это в основном хождение пешком», — сказал он мне.",
+    "words": {
+     "communication": "общение",
+     "is": "это",
+     "mostly": "в основном",
+     "walking": "хождение пешком",
+     "he": "он",
+     "told": "сказал",
+     "me": "мне"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On election night, the owner of the pub arranged a few tables for the vote.",
+    "ru": "В ночь выборов владелец паба поставил несколько столиков для голосования.",
+    "words": {
+     "on": "в",
+     "election": "выборов",
+     "night": "ночь",
+     "owner": "владелец",
+     "of": "(предлог, «паба»)",
+     "pub": "паба",
+     "arranged": "поставил",
+     "few": "несколько",
+     "tables": "столиков",
+     "for": "для",
+     "vote": "голосования"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The waiting was unpleasant.",
+    "ru": "Ждать было неприятно.",
+    "words": {
+     "waiting": "ждать",
+     "was": "было",
+     "unpleasant": "неприятно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels kept fixing his tie and checking on Biscuit.",
+    "ru": "Мистер Дэниелс то и дело поправлял галстук и проверял Бисквита.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "kept": "то и дело",
+     "fixing": "поправлял",
+     "his": "свой",
+     "tie": "галстук",
+     "and": "и",
+     "checking": "проверял",
+     "on": "(проверял)",
+     "biscuit": "Бисквита"
+    },
+    "phrases": [
+     {
+      "text": "kept fixing",
+      "ru": "то и дело поправлял"
+     }
+    ]
+   },
+   {
+    "text": "Then they counted the votes.",
+    "ru": "Потом пересчитали голоса.",
+    "words": {
+     "then": "потом",
+     "they": "они",
+     "counted": "пересчитали",
+     "votes": "голоса"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He won, 143 to 61.",
+    "ru": "Он победил, 143 против 61.",
+    "words": {
+     "he": "он",
+     "won": "победил",
+     "to": "против"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He stood up and said, \"I'd like to express my thanks to my neighbors.",
+    "ru": "Он встал и сказал: «Хочу выразить благодарность моим соседям.",
+    "words": {
+     "he": "он",
+     "stood": "встал",
+     "up": "(вставать)",
+     "and": "и",
+     "said": "сказал",
+     "i'd": "хочу",
+     "like": "(часть «хочу»)",
+     "to": "(частица, перед глаголом)",
+     "express": "выразить",
+     "my": "мою",
+     "thanks": "благодарность",
+     "neighbors": "соседям"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And to Biscuit.\" Everybody laughed.",
+    "ru": "И Бисквиту!» Все рассмеялись.",
+    "words": {
+     "and": "и",
+     "to": "(предлог, «Бисквиту»)",
+     "biscuit": "Бисквиту",
+     "everybody": "все",
+     "laughed": "рассмеялись"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was a lovely night.",
+    "ru": "Это была прекрасная ночь.",
+    "words": {
+     "it": "это",
+     "was": "была",
+     "lovely": "прекрасная",
+     "night": "ночь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Walking home, he said, \"I need you two to confirm something.",
+    "ru": "По дороге домой он сказал: «Мне нужно, чтобы вы двое подтвердили кое-что.",
+    "words": {
+     "walking": "по дороге",
+     "home": "домой",
+     "he": "он",
+     "said": "сказал",
+     "i": "мне",
+     "need": "нужно",
+     "you": "вы",
+     "two": "двое",
+     "to": "(частица, чтобы)",
+     "confirm": "подтвердили",
+     "something": "кое-что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody's going to find out a robot helped me.\"",
+    "ru": "Никто не должен узнать, что мне помог робот».",
+    "words": {
+     "nobody's": "никто",
+     "going": "должен",
+     "to": "(частица, перед глаголом)",
+     "find": "узнать",
+     "out": "(узнать)",
+     "robot": "робот",
+     "helped": "помог",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "find out",
+      "ru": "узнать"
+     }
+    ]
+   },
+   {
+    "text": "\"Your secret's safe,\" Leo said.",
+    "ru": "«Твой секрет в безопасности», — сказал Лео.",
+    "words": {
+     "your": "твой",
+     "secret's": "секрет",
+     "safe": "в безопасности",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Good.",
+    "ru": "«Хорошо.",
+    "words": {
+     "good": "хорошо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My aim is to get a tree on every block.\"",
+    "ru": "Моя цель — посадить дерево на каждом квартале.",
+    "words": {
+     "my": "моя",
+     "aim": "цель",
+     "is": "(связка)",
+     "to": "(частица, перед глаголом)",
+     "get": "посадить",
+     "tree": "дерево",
+     "on": "на",
+     "every": "каждом",
+     "block": "квартале"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He smiled.",
+    "ru": "Он улыбнулся.",
+    "words": {
+     "he": "он",
+     "smiled": "улыбнулся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Next week, can you teach me how to make a survey myself?\"",
+    "ru": "«На следующей неделе ты можешь научить меня самому составлять опрос?»",
+    "words": {
+     "next": "на следующей",
+     "week": "неделе",
+     "can": "можешь",
+     "you": "ты",
+     "teach": "научить",
+     "me": "меня",
+     "how": "(как)",
+     "to": "(частица, перед глаголом)",
+     "make": "составлять",
+     "survey": "опрос",
+     "myself": "самому"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sure,\" I said.",
+    "ru": "«Конечно», — сказала я.",
+    "words": {
+     "sure": "конечно",
+     "i": "я",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Great.",
+    "ru": "«Отлично.",
+    "words": {
+     "great": "отлично"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I'm writing my speech by hand.\"",
+    "ru": "Но свою речь я пишу от руки».",
+    "words": {
+     "but": "но",
+     "i'm": "я",
+     "writing": "пишу",
+     "my": "свою",
+     "speech": "речь",
+     "by": "от",
+     "hand": "руки"
+    },
+    "phrases": [
+     {
+      "text": "by hand",
+      "ru": "от руки"
+     }
+    ]
+   }
+  ]
+ ]
+}

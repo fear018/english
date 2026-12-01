@@ -1,0 +1,1046 @@
+{
+ "id": "ask-mr-daniels",
+ "paragraphs": [
+  [
+   {
+    "text": "On Sunday, Sam showed up at Maya's apartment looking stressed.",
+    "ru": "В воскресенье Сэм явился к Мае в квартиру, выглядя вымотанным.",
+    "words": {
+     "on": "(в, в день)",
+     "sunday": "воскресенье",
+     "sam": "Сэм",
+     "showed": "явился",
+     "up": "(частица)",
+     "at": "к",
+     "maya's": "Маи",
+     "apartment": "квартиру",
+     "looking": "выглядя",
+     "stressed": "вымотанным"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "явился"
+     }
+    ]
+   },
+   {
+    "text": "He had a paper due for his cultural studies class, and he had to interview a long-term resident of the neighborhood.",
+    "ru": "У него через день сдавать работу по культурологии, и нужно было взять интервью у давнего жителя района.",
+    "words": {
+     "he": "у него",
+     "had": "(глагол)",
+     "paper": "работу",
+     "due": "сдавать",
+     "for": "по",
+     "his": "(его)",
+     "cultural": "культурологии",
+     "studies": "(часть названия курса)",
+     "class": "курсу",
+     "and": "и",
+     "to": "(частица)",
+     "interview": "взять интервью",
+     "long-term": "давнего",
+     "resident": "жителя",
+     "of": "(из)",
+     "neighborhood": "района"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "нужно было"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I don't know anybody like that,\" he said.",
+    "ru": "«Я никого такого не знаю», — сказал он.",
+    "words": {
+     "i": "я",
+     "don't": "(вспом. глагол)",
+     "know": "знаю",
+     "anybody": "никого",
+     "like": "такого",
+     "that": "(такой)",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Everyone I know moves every year.\"",
+    "ru": "«Все, кого я знаю, переезжают каждый год».",
+    "words": {
+     "everyone": "все",
+     "i": "я",
+     "know": "знаю",
+     "moves": "переезжают",
+     "every": "каждый",
+     "year": "год"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Ask Mr. Daniels,\" Maya said.",
+    "ru": "«Спроси мистера Дэниелса», — сказала Мая.",
+    "words": {
+     "ask": "спроси",
+     "mr": "мистера",
+     "daniels": "Дэниелса",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He's lived next door for forty years.",
+    "ru": "«Он живёт в соседнем доме уже сорок лет.",
+    "words": {
+     "he's": "он",
+     "lived": "живёт",
+     "next": "в соседнем",
+     "door": "доме",
+     "for": "уже",
+     "forty": "сорок",
+     "years": "лет"
+    },
+    "phrases": [
+     {
+      "text": "next door",
+      "ru": "по соседству"
+     }
+    ]
+   },
+   {
+    "text": "Honestly, he's one of my favorite people.\"",
+    "ru": "Честно говоря, он один из моих любимых людей».",
+    "words": {
+     "honestly": "честно говоря",
+     "he's": "он",
+     "one": "один",
+     "of": "из",
+     "my": "моих",
+     "favorite": "любимых",
+     "people": "людей"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"The guy with the dog?",
+    "ru": "«Тот, с собакой?",
+    "words": {
+     "guy": "тот",
+     "with": "с",
+     "dog": "собакой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Isn't he gonna be boring?\"",
+    "ru": "Он же наверняка скучный?»",
+    "words": {
+     "isn't": "(частица)",
+     "he": "он",
+     "gonna": "(будет)",
+     "be": "быть",
+     "boring": "скучным"
+    },
+    "phrases": [
+     {
+      "text": "gonna be",
+      "ru": "наверняка будет"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Just go.",
+    "ru": "«Просто иди.",
+    "words": {
+     "just": "просто",
+     "go": "иди"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And do me a favor, okay?",
+    "ru": "И сделай мне одолжение, ладно?",
+    "words": {
+     "and": "и",
+     "do": "(вспом. глагол)",
+     "me": "мне",
+     "favor": "одолжение",
+     "okay": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "do me a favor",
+      "ru": "сделай одолжение"
+     }
+    ]
+   },
+   {
+    "text": "Be nice.\"",
+    "ru": "Будь вежлив».",
+    "words": {
+     "be": "будь",
+     "nice": "вежлив"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam knocked, and Biscuit started barking right away.",
+    "ru": "Сэм постучал, и Бисквит тут же начал лаять.",
+    "words": {
+     "sam": "Сэм",
+     "knocked": "постучал",
+     "and": "и",
+     "biscuit": "Бисквит",
+     "started": "начал",
+     "barking": "лаять",
+     "right": "тут",
+     "away": "же"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "тут же"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels opened the door and grinned.",
+    "ru": "Мистер Дэниелс открыл дверь и широко улыбнулся.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "opened": "открыл",
+     "door": "дверь",
+     "and": "и",
+     "grinned": "широко улыбнулся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A student with homework!",
+    "ru": "«Студент с домашкой!",
+    "words": {
+     "student": "студент",
+     "with": "с",
+     "homework": "домашкой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Come on in.",
+    "ru": "Заходи.",
+    "words": {
+     "come": "заходи",
+     "on": "(частица)",
+     "in": "(внутрь)"
+    },
+    "phrases": [
+     {
+      "text": "come on in",
+      "ru": "заходи"
+     }
+    ]
+   },
+   {
+    "text": "I've got lemonade.\"",
+    "ru": "У меня есть лимонад».",
+    "words": {
+     "i've": "у меня",
+     "got": "есть",
+     "lemonade": "лимонад"
+    },
+    "phrases": [
+     {
+      "text": "i've got",
+      "ru": "у меня есть"
+     }
+    ]
+   },
+   {
+    "text": "Sam set his phone on the table to record and asked, \"So, what was the neighborhood like when you moved here?\"",
+    "ru": "Сэм положил телефон на стол, чтобы записывать, и спросил: «Так каким был район, когда вы сюда переехали?»",
+    "words": {
+     "sam": "Сэм",
+     "set": "положил",
+     "his": "свой",
+     "phone": "телефон",
+     "on": "на",
+     "table": "стол",
+     "to": "чтобы",
+     "record": "записывать",
+     "and": "и",
+     "asked": "спросил",
+     "so": "так",
+     "what": "каким",
+     "was": "был",
+     "neighborhood": "район",
+     "like": "(каким)",
+     "when": "когда",
+     "you": "вы",
+     "moved": "переехали",
+     "here": "сюда"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Totally different,\" Mr. Daniels said.",
+    "ru": "«Совсем другим», — сказал мистер Дэниелс.",
+    "words": {
+     "totally": "совсем",
+     "different": "другим",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Where the taco place is now, there used to be a hardware store.",
+    "ru": "«Там, где сейчас тако-место, раньше был хозмагазин.",
+    "words": {
+     "where": "где",
+     "taco": "тако",
+     "place": "заведение",
+     "is": "(есть)",
+     "now": "сейчас",
+     "there": "там",
+     "used": "раньше",
+     "to": "(был)",
+     "be": "(был)",
+     "hardware": "хозяйственный",
+     "store": "магазин"
+    },
+    "phrases": [
+     {
+      "text": "used to be",
+      "ru": "раньше был"
+     }
+    ]
+   },
+   {
+    "text": "You'd go in for one screw and stay for an hour.\" He laughed.",
+    "ru": "Зайдёшь за одним шурупом, а проторчишь там час». Он рассмеялся.",
+    "words": {
+     "you'd": "(зайдёшь)",
+     "go": "зайдёшь",
+     "in": "(внутрь)",
+     "for": "за",
+     "one": "одним",
+     "screw": "шурупом",
+     "and": "а",
+     "stay": "проторчишь",
+     "hour": "час",
+     "he": "он",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Now it's all coffee shops and murals.",
+    "ru": "«Теперь тут одни кофейни и муралы.",
+    "words": {
+     "now": "теперь",
+     "it's": "тут",
+     "all": "одни",
+     "coffee": "кофейни",
+     "shops": "(кофейни)",
+     "and": "и",
+     "murals": "муралы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's colorful, I'll give it that.",
+    "ru": "Ярко, не спорю.",
+    "words": {
+     "it's": "(это)",
+     "colorful": "ярко",
+     "i'll": "(не)",
+     "give": "спорю",
+     "it": "(это)",
+     "that": "(признаю)"
+    },
+    "phrases": [
+     {
+      "text": "give it that",
+      "ru": "признаю"
+     }
+    ]
+   },
+   {
+    "text": "And I'm not gonna complain about those tacos.",
+    "ru": "И на эти тако я жаловаться не стану.",
+    "words": {
+     "and": "и",
+     "i'm": "я",
+     "not": "(не)",
+     "gonna": "стану",
+     "complain": "жаловаться",
+     "about": "на",
+     "those": "эти",
+     "tacos": "тако"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The flavor on that al pastor?",
+    "ru": "Вкус того аль-пастора?",
+    "words": {
+     "flavor": "вкус",
+     "on": "(у)",
+     "that": "того",
+     "al": "аль",
+     "pastor": "пастор"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Come on.\"",
+    "ru": "Ну давай же».",
+    "words": {
+     "come": "давай",
+     "on": "же"
+    },
+    "phrases": [
+     {
+      "text": "come on",
+      "ru": "ну давай"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Sam laughed.",
+    "ru": "Сэм рассмеялся.",
+    "words": {
+     "sam": "Сэм",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I work part-time at a coffee shop, and I'm still broke.\"",
+    "ru": "«Я подрабатываю в кофейне на неполный день и всё равно сижу без денег».",
+    "words": {
+     "i": "я",
+     "work": "подрабатываю",
+     "part-time": "на неполный день",
+     "at": "в",
+     "coffee": "кофейне",
+     "shop": "(кофейне)",
+     "and": "и",
+     "i'm": "я",
+     "still": "всё равно",
+     "broke": "без денег"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Welcome to being twenty-one,\" Mr. Daniels said.",
+    "ru": "«Добро пожаловать во взрослую жизнь в двадцать один», — сказал мистер Дэниелс.",
+    "words": {
+     "welcome": "добро пожаловать",
+     "to": "во",
+     "being": "жизнь",
+     "twenty-one": "в двадцать один",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I taught high school full-time for thirty-five years, and I still painted houses every summer to pay the bills.",
+    "ru": "«Я тридцать пять лет преподавал в старшей школе на полной ставке и всё равно каждое лето красил дома, чтобы платить по счетам.",
+    "words": {
+     "i": "я",
+     "taught": "преподавал",
+     "high": "старшей",
+     "school": "школе",
+     "full-time": "на полной ставке",
+     "for": "(в течение)",
+     "thirty-five": "тридцать пять",
+     "years": "лет",
+     "and": "и",
+     "still": "всё равно",
+     "painted": "красил",
+     "houses": "дома",
+     "every": "каждое",
+     "summer": "лето",
+     "to": "чтобы",
+     "pay": "платить",
+     "bills": "по счетам"
+    },
+    "phrases": [
+     {
+      "text": "pay the bills",
+      "ru": "платить по счетам"
+     }
+    ]
+   },
+   {
+    "text": "And I had the same rusty truck for fifteen years.\"",
+    "ru": "И пятнадцать лет ездил на одном и том же ржавом грузовике».",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "had": "ездил",
+     "same": "одном и том же",
+     "rusty": "ржавом",
+     "truck": "грузовике",
+     "for": "(в течение)",
+     "fifteen": "пятнадцать",
+     "years": "лет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He had a very dry sense of humor, and Sam couldn't tell when he was joking.",
+    "ru": "У него было очень сухое чувство юмора, и Сэм никак не мог понять, когда тот шутит.",
+    "words": {
+     "he": "у него",
+     "had": "было",
+     "very": "очень",
+     "dry": "сухое",
+     "sense": "чувство",
+     "of": "(юмора)",
+     "humor": "юмора",
+     "and": "и",
+     "sam": "Сэм",
+     "couldn't": "не мог",
+     "tell": "понять",
+     "when": "когда",
+     "was": "(он)",
+     "joking": "шутит"
+    },
+    "phrases": [
+     {
+      "text": "couldn't tell",
+      "ru": "не мог понять"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Did the neighborhood change for the better?\" Sam asked.",
+    "ru": "«Район стал лучше?» — спросил Сэм.",
+    "words": {
+     "did": "(вспом. глагол)",
+     "neighborhood": "район",
+     "change": "стал",
+     "for": "(в)",
+     "better": "лучше",
+     "sam": "Сэм",
+     "asked": "спросил"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Depends on the day.",
+    "ru": "«Смотря какой день.",
+    "words": {
+     "depends": "смотря",
+     "on": "(от)",
+     "day": "день"
+    },
+    "phrases": [
+     {
+      "text": "depends on",
+      "ru": "смотря"
+     }
+    ]
+   },
+   {
+    "text": "It used to be pretty old-fashioned.",
+    "ru": "Раньше здесь было довольно патриархально.",
+    "words": {
+     "it": "здесь",
+     "used": "раньше",
+     "to": "(было)",
+     "be": "(было)",
+     "pretty": "довольно",
+     "old-fashioned": "патриархально"
+    },
+    "phrases": [
+     {
+      "text": "used to be",
+      "ru": "раньше было"
+     }
+    ]
+   },
+   {
+    "text": "Everybody knew everybody's business.",
+    "ru": "Все знали дела всех.",
+    "words": {
+     "everybody": "все",
+     "knew": "знали",
+     "everybody's": "всех",
+     "business": "дела"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Now people wave and keep walking.",
+    "ru": "Теперь люди machут рукой и идут дальше.",
+    "words": {
+     "now": "теперь",
+     "people": "люди",
+     "wave": "машут рукой",
+     "and": "и",
+     "keep": "идут",
+     "walking": "дальше"
+    },
+    "phrases": [
+     {
+      "text": "keep walking",
+      "ru": "идут дальше"
+     }
+    ]
+   },
+   {
+    "text": "But last winter, when my knee went out, six neighbors showed up with food.",
+    "ru": "Но прошлой зимой, когда у меня подвело колено, ко мне пришли шесть соседей с едой.",
+    "words": {
+     "but": "но",
+     "last": "прошлой",
+     "winter": "зимой",
+     "when": "когда",
+     "my": "у меня",
+     "knee": "колено",
+     "went": "подвело",
+     "out": "(подвело)",
+     "six": "шесть",
+     "neighbors": "соседей",
+     "showed": "пришли",
+     "up": "(пришли)",
+     "with": "с",
+     "food": "едой"
+    },
+    "phrases": [
+     {
+      "text": "went out",
+      "ru": "подвело"
+     },
+     {
+      "text": "showed up",
+      "ru": "пришли"
+     }
+    ]
+   },
+   {
+    "text": "So the heart of the place is still here.\"",
+    "ru": "Так что душа этого места всё ещё здесь».",
+    "words": {
+     "so": "так что",
+     "heart": "душа",
+     "of": "(этого)",
+     "place": "места",
+     "is": "(есть)",
+     "still": "всё ещё",
+     "here": "здесь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "An hour later, Maya texted: \"Is he still alive over there?\"",
+    "ru": "Час спустя Мая написала: «Он там ещё жив?»",
+    "words": {
+     "hour": "час",
+     "later": "спустя",
+     "maya": "Мая",
+     "texted": "написала",
+     "is": "(он)",
+     "he": "он",
+     "still": "ещё",
+     "alive": "жив",
+     "over": "(там)",
+     "there": "там"
+    },
+    "phrases": [
+     {
+      "text": "still alive",
+      "ru": "ещё жив"
+     }
+    ]
+   },
+   {
+    "text": "Sam didn't answer.",
+    "ru": "Сэм не ответил.",
+    "words": {
+     "sam": "Сэм",
+     "didn't": "не",
+     "answer": "ответил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels had pulled out a box of old photos, and they were already on the third one.",
+    "ru": "Мистер Дэниелс достал коробку старых фотографий, и они уже дошли до третьей.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "had": "(вспом. глагол)",
+     "pulled": "достал",
+     "out": "(достал)",
+     "box": "коробку",
+     "of": "(старых)",
+     "old": "старых",
+     "photos": "фотографий",
+     "and": "и",
+     "they": "они",
+     "were": "(были)",
+     "already": "уже",
+     "on": "(дошли)",
+     "third": "третьей",
+     "one": "(фото)"
+    },
+    "phrases": [
+     {
+      "text": "pulled out",
+      "ru": "достал"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit was asleep on Sam's feet.",
+    "ru": "Бисквит спал у Сэма в ногах.",
+    "words": {
+     "biscuit": "Бисквит",
+     "was": "спал",
+     "asleep": "(спал)",
+     "on": "у",
+     "sam's": "Сэма",
+     "feet": "ногах"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Around five o'clock, Maya came over and knocked on the open door.",
+    "ru": "Около пяти Мая зашла и постучала в открытую дверь.",
+    "words": {
+     "around": "около",
+     "five": "пяти",
+     "o'clock": "(часов)",
+     "maya": "Мая",
+     "came": "зашла",
+     "over": "(зашла)",
+     "and": "и",
+     "knocked": "постучала",
+     "on": "в",
+     "open": "открытую",
+     "door": "дверь"
+    },
+    "phrases": [
+     {
+      "text": "came over",
+      "ru": "зашла"
+     }
+    ]
+   },
+   {
+    "text": "\"Sam!",
+    "ru": "«Сэм!",
+    "words": {
+     "sam": "Сэм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You've been here for three hours.\"",
+    "ru": "Ты тут уже три часа».",
+    "words": {
+     "you've": "ты",
+     "been": "(уже)",
+     "here": "тут",
+     "for": "(уже)",
+     "three": "три",
+     "hours": "часа"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"No way,\" Sam said, looking at his phone.",
+    "ru": "«Да ладно», — сказал Сэм, глядя в телефон.",
+    "words": {
+     "no": "(да)",
+     "way": "ладно",
+     "sam": "Сэм",
+     "said": "сказал",
+     "looking": "глядя",
+     "at": "в",
+     "his": "свой",
+     "phone": "телефон"
+    },
+    "phrases": [
+     {
+      "text": "no way",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "\"Oh, wow.",
+    "ru": "«Ого.",
+    "words": {
+     "oh": "ого",
+     "wow": "вау"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Yeah.",
+    "ru": "Ага.",
+    "words": {
+     "yeah": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sorry.\"",
+    "ru": "Извини».",
+    "words": {
+     "sorry": "извини"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He held up the recording.",
+    "ru": "Он поднял запись.",
+    "words": {
+     "he": "он",
+     "held": "поднял",
+     "up": "(поднял)",
+     "recording": "запись"
+    },
+    "phrases": [
+     {
+      "text": "held up",
+      "ru": "поднял"
+     }
+    ]
+   },
+   {
+    "text": "\"But I've got enough to fulfill all the requirements, and then some.",
+    "ru": "«Но у меня достаточно, чтобы выполнить все требования и даже больше.",
+    "words": {
+     "but": "но",
+     "i've": "у меня",
+     "got": "есть",
+     "enough": "достаточно",
+     "to": "(чтобы)",
+     "fulfill": "выполнить",
+     "all": "все",
+     "requirements": "требования",
+     "and": "и",
+     "then": "даже",
+     "some": "больше"
+    },
+    "phrases": [
+     {
+      "text": "and then some",
+      "ru": "и даже больше"
+     }
+    ]
+   },
+   {
+    "text": "Now I just have to analyze it.\"",
+    "ru": "Теперь осталось только всё разобрать».",
+    "words": {
+     "now": "теперь",
+     "i": "(мне)",
+     "just": "осталось только",
+     "have": "(нужно)",
+     "to": "(частица)",
+     "analyze": "разобрать",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Take these too,\" Mr. Daniels said, handing him two old Western movies.",
+    "ru": "«Возьми и это», — сказал мистер Дэниелс и протянул ему два старых вестерна.",
+    "words": {
+     "take": "возьми",
+     "these": "эти",
+     "too": "тоже",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "handing": "протянул",
+     "him": "ему",
+     "two": "два",
+     "old": "старых",
+     "western": "вестерна",
+     "movies": "(фильма)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"For your cultural research.\"",
+    "ru": "«Для твоего культурологического исследования».",
+    "words": {
+     "for": "для",
+     "your": "твоего",
+     "cultural": "культурологического",
+     "research": "исследования"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Two weeks later, Sam came back with an A-minus on his paper, and he brought a box of tacos.",
+    "ru": "Через две недели Сэм вернулся с оценкой «A-минус» за работу и принёс коробку тако.",
+    "words": {
+     "two": "две",
+     "weeks": "недели",
+     "later": "спустя",
+     "sam": "Сэм",
+     "came": "вернулся",
+     "back": "(вернулся)",
+     "with": "с",
+     "a-minus": "«A-минус»",
+     "on": "за",
+     "his": "свою",
+     "paper": "работу",
+     "and": "и",
+     "he": "он",
+     "brought": "принёс",
+     "box": "коробку",
+     "of": "(тако)",
+     "tacos": "тако"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels read the first page and got a little quiet.",
+    "ru": "Мистер Дэниелс прочитал первую страницу и немного притих.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "read": "прочитал",
+     "first": "первую",
+     "page": "страницу",
+     "and": "и",
+     "got": "немного",
+     "little": "немного",
+     "quiet": "притих"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"This is really good, Sam.",
+    "ru": "«Это правда хорошо, Сэм.",
+    "words": {
+     "this": "это",
+     "is": "(это)",
+     "really": "правда",
+     "good": "хорошо",
+     "sam": "Сэм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Thank you.\"",
+    "ru": "Спасибо».",
+    "words": {
+     "thank": "спасибо",
+     "you": "(спасибо)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then he pulled out his cell phone.",
+    "ru": "Потом он достал мобильник.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "pulled": "достал",
+     "out": "(достал)",
+     "his": "свой",
+     "cell": "мобильный",
+     "phone": "телефон"
+    },
+    "phrases": [
+     {
+      "text": "pulled out",
+      "ru": "достал"
+     }
+    ]
+   },
+   {
+    "text": "\"Now, do me a favor.",
+    "ru": "«Теперь сделай мне одолжение.",
+    "words": {
+     "now": "теперь",
+     "do": "(сделай)",
+     "me": "мне",
+     "favor": "одолжение"
+    },
+    "phrases": [
+     {
+      "text": "do me a favor",
+      "ru": "сделай одолжение"
+     }
+    ]
+   },
+   {
+    "text": "Can you show me how to send a text without calling my daughter first?\"",
+    "ru": "Покажешь, как отправить сообщение, не дожидаясь, пока мне позвонит дочка?»",
+    "words": {
+     "can": "(покажешь)",
+     "you": "ты",
+     "show": "покажешь",
+     "me": "мне",
+     "how": "как",
+     "to": "(отправить)",
+     "send": "отправить",
+     "text": "сообщение",
+     "without": "не",
+     "calling": "дожидаясь",
+     "my": "мне",
+     "daughter": "дочка",
+     "first": "пока"
+    },
+    "phrases": [
+     {
+      "text": "without calling",
+      "ru": "не дожидаясь"
+     }
+    ]
+   }
+  ]
+ ]
+}

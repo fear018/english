@@ -1,8 +1,14 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { storyFileSchema, type StoryFile } from '@engt/shared';
+import {
+  storyFileSchema,
+  storyTranslationFileSchema,
+  type StoryFile,
+  type StoryTranslation,
+} from '@engt/shared';
 import { CurriculumError } from '../curriculum/loader.js';
+import { isTranslationCurrent } from './translation.js';
 
 export const DEFAULT_STORIES_DIR = fileURLToPath(
   new URL('../../../../../curriculum/stories', import.meta.url),
@@ -57,4 +63,50 @@ export async function loadStories(
   }
   if (problems.length > 0) throw new CurriculumError(problems);
   return stories.sort((a, b) => a.order - b.order);
+}
+
+export const DEFAULT_TRANSLATIONS_DIR = fileURLToPath(
+  new URL('../../../../../curriculum/story-translations', import.meta.url),
+);
+
+export interface LoadedTranslations {
+  /** Story id → translation that matches the story's current text. */
+  byId: Map<string, StoryTranslation>;
+  /** Stories whose translation no longer matches the text (left out; re-run the translator). */
+  stale: string[];
+}
+
+/**
+ * Reads `<story id>.json` translation files for the given stories. Invalid files throw
+ * CurriculumError; translations of edited stories are reported as stale and left out.
+ */
+export async function loadStoryTranslations(
+  stories: StoryFile[],
+  dir: string = DEFAULT_TRANSLATIONS_DIR,
+): Promise<LoadedTranslations> {
+  const byId = new Map<string, StoryTranslation>();
+  const stale: string[] = [];
+  const problems: string[] = [];
+  for (const story of stories) {
+    let raw: unknown;
+    try {
+      raw = JSON.parse(await readFile(join(dir, `${story.id}.json`), 'utf8'));
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === 'ENOENT') continue;
+      problems.push(`${story.id}.json: invalid JSON`);
+      continue;
+    }
+    const parsed = storyTranslationFileSchema.safeParse(raw);
+    if (!parsed.success || parsed.data.id !== story.id) {
+      problems.push(`${story.id}.json: not a valid translation of "${story.id}"`);
+      continue;
+    }
+    if (isTranslationCurrent(story.paragraphs, parsed.data.paragraphs)) {
+      byId.set(story.id, parsed.data.paragraphs);
+    } else {
+      stale.push(story.id);
+    }
+  }
+  if (problems.length > 0) throw new CurriculumError(problems);
+  return { byId, stale };
 }

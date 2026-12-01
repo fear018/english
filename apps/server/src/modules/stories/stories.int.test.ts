@@ -94,6 +94,16 @@ describe('stories', () => {
     expect(list.stories[0]?.wordCount).toBeGreaterThan(30);
     expect(detail.glossary.map((g) => g.lemma)).toEqual(['end up', 'smoke alarm']);
     expect(detail.retellPoints).toHaveLength(3);
+    expect(detail.translation).toBeNull();
+
+    const translation = story.paragraphs.map((text) => [
+      { text, ru: 'Перевод.', words: { leo: 'Лео' }, phrases: [] },
+    ]);
+    await syncStories(testDb.client.db, [story], new Map([[story.id, translation]]));
+    const translated = storyDetailSchema.parse(
+      (await server.inject('/api/stories/the-burnt-lasagna')).json(),
+    );
+    expect(translated.translation).toEqual(translation);
     expect((await server.inject('/api/stories/nope')).statusCode).toBe(404);
   });
 

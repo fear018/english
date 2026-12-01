@@ -1,0 +1,1093 @@
+{
+ "id": "sam-gets-the-bass",
+ "paragraphs": [
+  [
+   {
+    "text": "On Sunday, Sam showed up at Maya's apartment with big news.",
+    "ru": "В воскресенье Сэм заявился в квартиру Майи с важной новостью.",
+    "words": {
+     "on": "в",
+     "sunday": "воскресенье",
+     "sam": "Сэм",
+     "showed": "заявился",
+     "up": "(усил. частица)",
+     "at": "в",
+     "maya's": "Майи",
+     "apartment": "квартира",
+     "with": "с",
+     "big": "важной",
+     "news": "новостью"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "явиться"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm learning bass,\" he said.",
+    "ru": "«Я учусь играть на бас-гитаре», — сказал он.",
+    "words": {
+     "i'm": "я",
+     "learning": "учусь",
+     "bass": "бас-гитаре",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I watched this video of a guy playing, and now I'm kind of obsessed.\"",
+    "ru": "«Я посмотрел один ролик, где парень играет, и теперь я просто помешался на этом».",
+    "words": {
+     "i": "я",
+     "watched": "посмотрел",
+     "this": "один",
+     "video": "ролик",
+     "of": "(предлог)",
+     "guy": "парень",
+     "playing": "играет",
+     "and": "и",
+     "now": "теперь",
+     "i'm": "я",
+     "kind": "как бы",
+     "obsessed": "помешался"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "как бы, типа"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Nice!",
+    "ru": "«Здорово!",
+    "words": {
+     "nice": "здорово"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Which bass are you getting?\"",
+    "ru": "Какую бас-гитару ты берешь?»",
+    "words": {
+     "which": "какую",
+     "bass": "бас-гитару",
+     "are": "(вспом. глагол)",
+     "you": "ты",
+     "getting": "берешь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Well, that's the thing.",
+    "ru": "«Ну, в том-то и дело.",
+    "words": {
+     "well": "ну",
+     "that's": "в этом",
+     "thing": "дело"
+    },
+    "phrases": [
+     {
+      "text": "that's the thing",
+      "ru": "в том-то и дело"
+     }
+    ]
+   },
+   {
+    "text": "I have forty dollars.\"",
+    "ru": "У меня сорок долларов».",
+    "words": {
+     "i": "у меня",
+     "have": "есть",
+     "forty": "сорок",
+     "dollars": "долларов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Of course you do,\" Maya said, and she gave him a hard time about it all the way out to the porch.",
+    "ru": "«Конечно, у тебя только они и есть», — сказала Майя и всю дорогу до крыльца подначивала его.",
+    "words": {
+     "of": "(предлог)",
+     "course": "конечно",
+     "you": "у тебя",
+     "do": "(вспом. глагол)",
+     "maya": "Майя",
+     "said": "сказала",
+     "and": "и",
+     "she": "она",
+     "gave": "устроила",
+     "him": "ему",
+     "hard": "жесткую",
+     "time": "взбучку",
+     "about": "по поводу",
+     "it": "этого",
+     "all": "всю",
+     "way": "дорогу",
+     "out": "(наружу)",
+     "to": "до",
+     "porch": "крыльца"
+    },
+    "phrases": [
+     {
+      "text": "gave him a hard time",
+      "ru": "подначивала, донимала"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels was walking by with Biscuit.",
+    "ru": "Мистер Дэниелс как раз проходил мимо с Бисквитом.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "(вспом. глагол)",
+     "walking": "проходил",
+     "by": "мимо",
+     "with": "с",
+     "biscuit": "Бисквитом"
+    },
+    "phrases": [
+     {
+      "text": "walking by",
+      "ru": "проходить мимо"
+     }
+    ]
+   },
+   {
+    "text": "\"Did I just hear the word bass?\"",
+    "ru": "«Я сейчас правда слышал слово „бас“?»",
+    "words": {
+     "did": "(вспом. глагол)",
+     "i": "я",
+     "just": "только что",
+     "hear": "слышал",
+     "word": "слово",
+     "bass": "бас"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sam wants to learn,\" Maya said.",
+    "ru": "«Сэм хочет научиться», — сказала Майя.",
+    "words": {
+     "sam": "Сэм",
+     "wants": "хочет",
+     "to": "(частица)",
+     "learn": "научиться",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He just doesn't have one.\"",
+    "ru": "«Просто инструмента у него нет».",
+    "words": {
+     "he": "у него",
+     "just": "просто",
+     "doesn't": "(отриц. вспом. глагол)",
+     "have": "нет",
+     "one": "инструмента"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Is it inappropriate to ask if you still have yours?\" Sam said.",
+    "ru": "«Это неудобно — спросить, есть ли у тебя свой?» — спросил Сэм.",
+    "words": {
+     "is": "(вспом. глагол)",
+     "it": "это",
+     "inappropriate": "неудобно",
+     "to": "(частица)",
+     "ask": "спросить",
+     "if": "ли",
+     "you": "у тебя",
+     "still": "до сих пор",
+     "have": "есть",
+     "yours": "свой",
+     "sam": "Сэм",
+     "said": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maya says you used to play.\" Mr. Daniels laughed.",
+    "ru": "«Майя говорит, ты раньше играл». Мистер Дэниелс рассмеялся.",
+    "words": {
+     "maya": "Майя",
+     "says": "говорит",
+     "you": "ты",
+     "used": "раньше",
+     "to": "(частица)",
+     "play": "играл",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "laughed": "рассмеялся"
+    },
+    "phrases": [
+     {
+      "text": "used to play",
+      "ru": "раньше играл"
+     }
+    ]
+   },
+   {
+    "text": "\"Inappropriate?",
+    "ru": "«Неудобно?",
+    "words": {
+     "inappropriate": "неудобно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Kid, that's an invitation.",
+    "ru": "Парень, это же приглашение.",
+    "words": {
+     "kid": "парень",
+     "that's": "это",
+     "invitation": "приглашение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My band was called the Rusty Nails.",
+    "ru": "Моя группа называлась «Ржавые гвозди».",
+    "words": {
+     "my": "моя",
+     "band": "группа",
+     "was": "(вспом. глагол)",
+     "called": "называлась",
+     "rusty": "Ржавые",
+     "nails": "гвозди"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We were legendary.",
+    "ru": "Мы были легендарными.",
+    "words": {
+     "we": "мы",
+     "were": "были",
+     "legendary": "легендарными"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Well, in my cousin's garage, anyway.\"",
+    "ru": "Ну, в гараже у моего кузена, во всяком случае».",
+    "words": {
+     "well": "ну",
+     "in": "в",
+     "my": "моего",
+     "cousin's": "кузена",
+     "garage": "гараже",
+     "anyway": "во всяком случае"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Ten minutes later, he came back with a dusty case.",
+    "ru": "Десять минут спустя он вернулся с пыльным футляром.",
+    "words": {
+     "ten": "десять",
+     "minutes": "минут",
+     "later": "спустя",
+     "he": "он",
+     "came": "вернулся",
+     "back": "назад",
+     "with": "с",
+     "dusty": "пыльным",
+     "case": "футляром"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's been sitting in the rear of my closet for thirty years.\"",
+    "ru": "«Тридцать лет он пролежал в глубине моего шкафа».",
+    "words": {
+     "it's": "он",
+     "been": "(вспом. глагол)",
+     "sitting": "пролежал",
+     "in": "в",
+     "rear": "глубине",
+     "of": "(предлог)",
+     "my": "моего",
+     "closet": "шкафа",
+     "for": "уже",
+     "thirty": "тридцать",
+     "years": "лет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Inside, there was an old bass and some sheet music scattered around it.",
+    "ru": "Внутри были старый бас и разбросанные вокруг него нотные листы.",
+    "words": {
+     "inside": "внутри",
+     "there": "были",
+     "was": "(вспом. глагол)",
+     "old": "старый",
+     "bass": "бас",
+     "and": "и",
+     "some": "некоторые",
+     "sheet": "нотные",
+     "music": "листы",
+     "scattered": "разбросанные",
+     "around": "вокруг",
+     "it": "него"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels tightened the strings, plugged it into a tiny amp, and handed it over.",
+    "ru": "Мистер Дэниелс подтянул струны, подключил инструмент к маленькому усилителю и передал его Сэму.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "tightened": "подтянул",
+     "strings": "струны",
+     "plugged": "подключил",
+     "it": "инструмент",
+     "into": "к",
+     "tiny": "маленькому",
+     "amp": "усилителю",
+     "and": "и",
+     "handed": "передал",
+     "over": "(передал)"
+    },
+    "phrases": [
+     {
+      "text": "handed it over",
+      "ru": "передал"
+     }
+    ]
+   },
+   {
+    "text": "\"Don't drop it.",
+    "ru": "«Не урони его.",
+    "words": {
+     "don't": "не",
+     "drop": "урони",
+     "it": "его"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's older than you are.\"",
+    "ru": "Он старше тебя».",
+    "words": {
+     "it's": "он",
+     "older": "старше",
+     "than": "чем",
+     "you": "тебя",
+     "are": "(вспом. глагол)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "By Wednesday, Sam was frustrated.",
+    "ru": "К среде Сэм уже был в отчаянии.",
+    "words": {
+     "by": "к",
+     "wednesday": "среде",
+     "sam": "Сэм",
+     "was": "был",
+     "frustrated": "в отчаянии"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He came over to Maya's holding up his hand.",
+    "ru": "Он пришел к Майе, держа руку на весу.",
+    "words": {
+     "he": "он",
+     "came": "пришел",
+     "over": "(к)",
+     "to": "к",
+     "maya's": "Майе",
+     "holding": "держа",
+     "up": "(на весу)",
+     "his": "свою",
+     "hand": "руку"
+    },
+    "phrases": [
+     {
+      "text": "holding up",
+      "ru": "держа на весу"
+     }
+    ]
+   },
+   {
+    "text": "\"My fingers hurt.",
+    "ru": "«У меня пальцы болят.",
+    "words": {
+     "my": "у меня",
+     "fingers": "пальцы",
+     "hurt": "болят"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I think I'm losing circulation in them.\"",
+    "ru": "Кажется, у меня из-за них нарушилось кровообращение».",
+    "words": {
+     "i": "мне",
+     "think": "кажется",
+     "i'm": "(вспом. глагол)",
+     "losing": "нарушилось",
+     "circulation": "кровообращение",
+     "in": "в",
+     "them": "них"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Your fingers are fine,\" Maya said.",
+    "ru": "«С твоими пальцами все в порядке», — сказала Майя.",
+    "words": {
+     "your": "с твоими",
+     "fingers": "пальцами",
+     "are": "(вспом. глагол)",
+     "fine": "в порядке",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I've practiced for three days and I still sound like a broken fridge.\"",
+    "ru": "«Я три дня занимаюсь, а звучу все равно как сломанный холодильник».",
+    "words": {
+     "i've": "я",
+     "practiced": "занимаюсь",
+     "for": "уже",
+     "three": "три",
+     "days": "дня",
+     "and": "а",
+     "i": "я",
+     "still": "все равно",
+     "sound": "звучу",
+     "like": "как",
+     "broken": "сломанный",
+     "fridge": "холодильник"
+    },
+    "phrases": [
+     {
+      "text": "sound like",
+      "ru": "звучать как"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That evening, Mr. Daniels found him on the porch.",
+    "ru": "Тем вечером мистер Дэниелс нашел его на крыльце.",
+    "words": {
+     "that": "тем",
+     "evening": "вечером",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "found": "нашел",
+     "him": "его",
+     "on": "на",
+     "porch": "крыльце"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, sit down and put it on your lap.",
+    "ru": "«Ладно, садись и положи его себе на колени.",
+    "words": {
+     "okay": "ладно",
+     "sit": "садись",
+     "down": "(садись)",
+     "and": "и",
+     "put": "положи",
+     "it": "его",
+     "on": "на",
+     "your": "себе",
+     "lap": "колени"
+    },
+    "phrases": [
+     {
+      "text": "sit down",
+      "ru": "садиться"
+     }
+    ]
+   },
+   {
+    "text": "You're trying to play too fast.",
+    "ru": "Ты пытаешься играть слишком быстро.",
+    "words": {
+     "you're": "ты",
+     "trying": "пытаешься",
+     "to": "(частица)",
+     "play": "играть",
+     "too": "слишком",
+     "fast": "быстро"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Bass isn't about being flashy.",
+    "ru": "В басу главное — не выпендриваться.",
+    "words": {
+     "bass": "в басу",
+     "isn't": "(отриц. глагол)",
+     "about": "главное",
+     "being": "выпендриваться",
+     "flashy": "выпендриваться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You and the drummer are a team, and you can't interfere with him.",
+    "ru": "Ты и барабанщик — одна команда, и тебе не стоит ему мешать.",
+    "words": {
+     "you": "ты",
+     "and": "и",
+     "drummer": "барабанщик",
+     "are": "(связка)",
+     "team": "команда",
+     "can't": "не",
+     "interfere": "мешать",
+     "with": "(с)",
+     "him": "ему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Just play one simple line, nice and slow.\"",
+    "ru": "Просто сыграй одну простую линию, спокойно и медленно».",
+    "words": {
+     "just": "просто",
+     "play": "сыграй",
+     "one": "одну",
+     "simple": "простую",
+     "line": "линию",
+     "nice": "спокойно",
+     "and": "и",
+     "slow": "медленно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam tried a more moderate tempo.",
+    "ru": "Сэм попробовал взять более умеренный темп.",
+    "words": {
+     "sam": "Сэм",
+     "tried": "попробовал",
+     "more": "более",
+     "moderate": "умеренный",
+     "tempo": "темп"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The sound was low and warm.",
+    "ru": "Звук был низкий и теплый.",
+    "words": {
+     "sound": "звук",
+     "was": "был",
+     "low": "низкий",
+     "and": "и",
+     "warm": "теплый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit lifted his head and howled.",
+    "ru": "Бисквит поднял голову и завыл.",
+    "words": {
+     "biscuit": "Бисквит",
+     "lifted": "поднял",
+     "his": "голову",
+     "head": "голову",
+     "and": "и",
+     "howled": "завыл"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"See?",
+    "ru": "«Видишь?",
+    "words": {
+     "see": "видишь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Even the dog agrees,\" Mr. Daniels said.",
+    "ru": "Даже собака согласна», — сказал мистер Дэниелс.",
+    "words": {
+     "even": "даже",
+     "dog": "собака",
+     "agrees": "согласна",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Now stop thinking so much.",
+    "ru": "«А теперь перестань так много думать.",
+    "words": {
+     "now": "теперь",
+     "stop": "перестань",
+     "thinking": "думать",
+     "so": "так",
+     "much": "много"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Trust your gut.\"",
+    "ru": "Доверяй своему чутью».",
+    "words": {
+     "trust": "доверяй",
+     "your": "своему",
+     "gut": "чутью"
+    },
+    "phrases": [
+     {
+      "text": "trust your gut",
+      "ru": "доверять чутью"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya got into it, too.",
+    "ru": "Майя тоже увлеклась.",
+    "words": {
+     "maya": "Майя",
+     "got": "увлеклась",
+     "into": "(в)",
+     "it": "(это)",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "got into it",
+      "ru": "увлеклась этим"
+     }
+    ]
+   },
+   {
+    "text": "She compiled a playlist of old funk songs for inspiration, and one bass line got so embedded in her head that she hummed it in the shower.",
+    "ru": "Она составила плейлист старых фанк-песен для вдохновения, и одна басовая линия так засела у нее в голове, что она напевала ее в душе.",
+    "words": {
+     "she": "она",
+     "compiled": "составила",
+     "playlist": "плейлист",
+     "of": "(из)",
+     "old": "старых",
+     "funk": "фанк",
+     "songs": "песен",
+     "for": "для",
+     "inspiration": "вдохновения",
+     "and": "и",
+     "one": "одна",
+     "bass": "басовая",
+     "line": "линия",
+     "got": "так засела",
+     "so": "так",
+     "embedded": "засела",
+     "in": "в",
+     "her": "у нее",
+     "head": "голове",
+     "that": "что",
+     "hummed": "напевала",
+     "it": "ее",
+     "shower": "душе"
+    },
+    "phrases": [
+     {
+      "text": "got so embedded in her head",
+      "ru": "так засела в голове"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, we need a goal,\" she said.",
+    "ru": "«Нам нужна цель», — сказала она.",
+    "words": {
+     "okay": "ладно",
+     "we": "нам",
+     "need": "нужна",
+     "goal": "цель",
+     "she": "сказала",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A short-term one.\"",
+    "ru": "«Краткосрочная».",
+    "words": {
+     "short-term": "краткосрочная",
+     "one": "(цель)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"The block party is Saturday,\" Mr. Daniels said.",
+    "ru": "«Уличная вечеринка в субботу», — сказал мистер Дэниелс.",
+    "words": {
+     "block": "уличная",
+     "party": "вечеринка",
+     "is": "(связка)",
+     "saturday": "в субботу",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"One song.",
+    "ru": "«Одна песня.",
+    "words": {
+     "one": "одна",
+     "song": "песня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's our line-up.\"",
+    "ru": "Вот наш состав».",
+    "words": {
+     "that's": "вот",
+     "our": "наш",
+     "line-up": "состав"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"One song,\" Sam said, with a lot more optimism than he really felt.",
+    "ru": "«Одна песня», — сказал Сэм с гораздо большим оптимизмом, чем на самом деле чувствовал.",
+    "words": {
+     "one": "одна",
+     "song": "песня",
+     "sam": "Сэм",
+     "said": "сказал",
+     "with": "с",
+     "lot": "гораздо",
+     "more": "большим",
+     "optimism": "оптимизмом",
+     "than": "чем",
+     "he": "он",
+     "really": "на самом деле",
+     "felt": "чувствовал"
+    },
+    "phrases": [
+     {
+      "text": "a lot more",
+      "ru": "гораздо больше"
+     },
+     {
+      "text": "really felt",
+      "ru": "на самом деле чувствовал"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Saturday, a whole delegation of neighbors showed up, with string lights hanging over the street as a backdrop.",
+    "ru": "В субботу пришла целая делегация соседей, над улицей висели гирлянды как задник.",
+    "words": {
+     "on": "в",
+     "saturday": "субботу",
+     "whole": "целая",
+     "delegation": "делегация",
+     "of": "(из)",
+     "neighbors": "соседей",
+     "showed": "пришла",
+     "up": "(пришла)",
+     "with": "с",
+     "string": "гирлянды",
+     "lights": "гирлянды",
+     "hanging": "висели",
+     "over": "над",
+     "street": "улицей",
+     "as": "как",
+     "backdrop": "задник"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "прийти"
+     },
+     {
+      "text": "as a backdrop",
+      "ru": "как фон"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels played a few chords on an old guitar, and Sam came in with the bass.",
+    "ru": "Мистер Дэниелс сыграл несколько аккордов на старой гитаре, и Сэм вступил с басом.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "played": "сыграл",
+     "few": "несколько",
+     "chords": "аккордов",
+     "on": "на",
+     "old": "старой",
+     "guitar": "гитаре",
+     "and": "и",
+     "sam": "Сэм",
+     "came": "вступил",
+     "in": "(вступил)",
+     "with": "с",
+     "bass": "басом"
+    },
+    "phrases": [
+     {
+      "text": "came in",
+      "ru": "вступить"
+     }
+    ]
+   },
+   {
+    "text": "In the middle segment of the song, he lost his place and froze.",
+    "ru": "В середине песни он потерял место и замер.",
+    "words": {
+     "in": "в",
+     "middle": "середине",
+     "segment": "части",
+     "of": "(песни)",
+     "song": "песни",
+     "he": "он",
+     "lost": "потерял",
+     "his": "свое",
+     "place": "место",
+     "and": "и",
+     "froze": "замер"
+    },
+    "phrases": [
+     {
+      "text": "lost his place",
+      "ru": "потерять место в песне"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels just snapped his fingers to the beat.",
+    "ru": "Мистер Дэниелс только щелкал пальцами в такт.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "just": "только",
+     "snapped": "щелкал",
+     "his": "пальцами",
+     "fingers": "пальцами",
+     "to": "в",
+     "beat": "такт"
+    },
+    "phrases": [
+     {
+      "text": "snapped his fingers",
+      "ru": "щелкать пальцами"
+     }
+    ]
+   },
+   {
+    "text": "\"Right here, Sam.",
+    "ru": "«Вот тут, Сэм.",
+    "words": {
+     "right": "вот",
+     "here": "тут",
+     "sam": "Сэм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Come on.\"",
+    "ru": "Давай, ну же».",
+    "words": {
+     "come": "давай",
+     "on": "ну же"
+    },
+    "phrases": [
+     {
+      "text": "come on",
+      "ru": "давай, ну же"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Sam found it, and he played the remainder of the song without a single mistake.",
+    "ru": "Сэм нашел место и доиграл песню до конца, не сделав ни единой ошибки.",
+    "words": {
+     "sam": "Сэм",
+     "found": "нашел",
+     "it": "место",
+     "and": "и",
+     "he": "он",
+     "played": "доиграл",
+     "remainder": "остаток",
+     "of": "(песни)",
+     "song": "песни",
+     "without": "без",
+     "single": "единой",
+     "mistake": "ошибки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit howled the whole time, and everybody cheered.",
+    "ru": "Бисквит все это время выл, а все вокруг кричали «ура».",
+    "words": {
+     "biscuit": "Бисквит",
+     "howled": "выл",
+     "whole": "все",
+     "time": "время",
+     "and": "а",
+     "everybody": "все",
+     "cheered": "кричали «ура»"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Afterward, someone had put twenty bucks in Sam's empty coffee cup.",
+    "ru": "Потом кто-то положил двадцатку в пустую кофейную чашку Сэма.",
+    "words": {
+     "afterward": "потом",
+     "someone": "кто-то",
+     "had": "(вспом. глагол)",
+     "put": "положил",
+     "twenty": "двадцатку",
+     "bucks": "двадцатку",
+     "in": "в",
+     "sam's": "Сэма",
+     "empty": "пустую",
+     "coffee": "кофейную",
+     "cup": "чашку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, that's a start,\" he said.",
+    "ru": "«Ну, хоть начало», — сказал он.",
+    "words": {
+     "okay": "ну",
+     "that's": "это",
+     "start": "начало",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Now I just need to save for a strap.\"",
+    "ru": "«Теперь мне только нужно накопить на ремень».",
+    "words": {
+     "now": "теперь",
+     "i": "мне",
+     "just": "только",
+     "need": "нужно",
+     "to": "(частица)",
+     "save": "накопить",
+     "for": "на",
+     "strap": "ремень"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Or,\" Mr. Daniels said, \"you can keep the bass.\"",
+    "ru": "«А может, — сказал мистер Дэниелс, — оставишь бас себе».",
+    "words": {
+     "or": "а может",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "you": "ты",
+     "can": "можешь",
+     "keep": "оставить",
+     "bass": "бас"
+    },
+    "phrases": [
+     {
+      "text": "keep the bass",
+      "ru": "оставить бас себе"
+     }
+    ]
+   },
+   {
+    "text": "Sam stared at him.",
+    "ru": "Сэм уставился на него.",
+    "words": {
+     "sam": "Сэм",
+     "stared": "уставился",
+     "at": "на",
+     "him": "него"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Seriously?\"",
+    "ru": "«Серьезно?»",
+    "words": {
+     "seriously": "серьезно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Seriously.",
+    "ru": "«Серьезно.",
+    "words": {
+     "seriously": "серьезно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's got more songs in it.\"",
+    "ru": "К нему прилагается еще и несколько песен».",
+    "words": {
+     "it's": "к нему",
+     "got": "прилагается",
+     "more": "еще",
+     "songs": "песни",
+     "in": "(в)",
+     "it": "него"
+    },
+    "phrases": [
+     {
+      "text": "it's got",
+      "ru": "в нем есть"
+     }
+    ]
+   }
+  ]
+ ]
+}

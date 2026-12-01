@@ -1,0 +1,1158 @@
+{
+ "id": "the-line-is-in",
+ "paragraphs": [
+  [
+   {
+    "text": "Priya had been talking about pickleball for two weeks.",
+    "ru": "Прия уже две недели говорила про пиклбол.",
+    "words": {
+     "priya": "Прия",
+     "had": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "talking": "говорила",
+     "about": "про",
+     "pickleball": "пиклбол",
+     "for": "уже",
+     "two": "две",
+     "weeks": "недели"
+    },
+    "phrases": [
+     {
+      "text": "had been talking",
+      "ru": "говорила без остановки"
+     }
+    ]
+   },
+   {
+    "text": "\"Half the nation plays it now,\" she told Maya at lunch.",
+    "ru": "«Сейчас в него играет пол-страны», — сказала она Майе за обедом.",
+    "words": {
+     "half": "пол",
+     "nation": "страны",
+     "plays": "играет",
+     "it": "в него",
+     "now": "сейчас",
+     "she": "она",
+     "told": "сказала",
+     "maya": "Майе",
+     "at": "за",
+     "lunch": "обедом"
+    },
+    "phrases": [
+     {
+      "text": "Half the nation",
+      "ru": "пол-страны"
+     }
+    ]
+   },
+   {
+    "text": "\"It's easy.",
+    "ru": "«Это же легко.",
+    "words": {
+     "it's": "это",
+     "easy": "легко"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You'll love it.\"",
+    "ru": "Тебе понравится».",
+    "words": {
+     "you'll": "тебе",
+     "love": "понравится",
+     "it": "(местоимение, без перевода)"
+    },
+    "phrases": [
+     {
+      "text": "You'll love it",
+      "ru": "тебе понравится"
+     }
+    ]
+   },
+   {
+    "text": "Maya wasn't so sure.",
+    "ru": "Майя не была в этом уверена.",
+    "words": {
+     "maya": "Майя",
+     "wasn't": "не была",
+     "so": "так",
+     "sure": "уверена"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She hadn't played a sport since high school.",
+    "ru": "Она не занималась спортом со школы.",
+    "words": {
+     "she": "она",
+     "hadn't": "не",
+     "played": "занималась",
+     "sport": "спортом",
+     "since": "со",
+     "high": "(старшей)",
+     "school": "школы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But the new courts in their neighborhood were only five minutes from the apartment, so on Saturday she finally said yes.",
+    "ru": "Но новые корты в их районе были всего в пяти минутах от квартиры, поэтому в субботу она наконец согласилась.",
+    "words": {
+     "but": "но",
+     "new": "новые",
+     "courts": "корты",
+     "in": "в",
+     "their": "их",
+     "neighborhood": "районе",
+     "were": "были",
+     "only": "всего",
+     "five": "пяти",
+     "minutes": "минутах",
+     "from": "от",
+     "apartment": "квартиры",
+     "so": "поэтому",
+     "on": "в",
+     "saturday": "субботу",
+     "she": "она",
+     "finally": "наконец",
+     "said": "согласилась",
+     "yes": "(да, без отдельного перевода)"
+    },
+    "phrases": [
+     {
+      "text": "said yes",
+      "ru": "согласилась"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Of course, she was late.",
+    "ru": "Конечно, она опоздала.",
+    "words": {
+     "of": "конечно",
+     "course": "(конечно)",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "late": "опоздала"
+    },
+    "phrases": [
+     {
+      "text": "Of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "She ran up at 9:20 with her shoes untied, and Priya was already warming up.",
+    "ru": "Она подбежала в 9:20 с развязанными кроссовками, а Прия уже разминалась.",
+    "words": {
+     "she": "она",
+     "ran": "подбежала",
+     "up": "(подбежала)",
+     "at": "в",
+     "with": "с",
+     "her": "(своими)",
+     "shoes": "кроссовками",
+     "untied": "развязанными",
+     "and": "а",
+     "priya": "Прия",
+     "was": "(вспом. глагол)",
+     "already": "уже",
+     "warming": "разминалась"
+    },
+    "phrases": [
+     {
+      "text": "warming up",
+      "ru": "разминалась"
+     }
+    ]
+   },
+   {
+    "text": "\"You're twenty minutes late.\"",
+    "ru": "«Ты опаздываешь на двадцать минут».",
+    "words": {
+     "you're": "ты",
+     "twenty": "на двадцать",
+     "minutes": "минут",
+     "late": "опаздываешь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I know, I know.",
+    "ru": "«Знаю, знаю.",
+    "words": {
+     "i": "я",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I couldn't find my keys.",
+    "ru": "Не могла найти ключи.",
+    "words": {
+     "i": "я",
+     "couldn't": "не могла",
+     "find": "найти",
+     "my": "мои",
+     "keys": "ключи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I don't have a paddle.\"",
+    "ru": "И у меня нет ракетки».",
+    "words": {
+     "and": "и",
+     "i": "у меня",
+     "don't": "нет",
+     "have": "(у меня)",
+     "paddle": "ракетки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh no.",
+    "ru": "«Ой, нет.",
+    "words": {
+     "oh": "ой",
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I only brought mine.\"",
+    "ru": "Я взяла только свою».",
+    "words": {
+     "i": "я",
+     "only": "только",
+     "brought": "взяла",
+     "mine": "свою"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Take this one,\" said a voice behind the fence.",
+    "ru": "«Возьми эту», — сказал голос из-за забора.",
+    "words": {
+     "take": "возьми",
+     "this": "эту",
+     "one": "(эту, см. выше)",
+     "said": "сказал",
+     "voice": "голос",
+     "behind": "из-за",
+     "fence": "забора"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was Mr. Daniels, holding out a wooden paddle.",
+    "ru": "Это был мистер Дэниелс, протягивавший деревянную ракетку.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "holding": "протягивавший",
+     "out": "(протягивавший)",
+     "wooden": "деревянную",
+     "paddle": "ракетку"
+    },
+    "phrases": [
+     {
+      "text": "holding out",
+      "ru": "протягивавший"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit was lying in the shade next to him.",
+    "ru": "Рядом с ним в тени лежал Бисквит.",
+    "words": {
+     "biscuit": "Бисквит",
+     "was": "(вспом. глагол)",
+     "lying": "лежал",
+     "in": "в",
+     "shade": "тени",
+     "next": "рядом",
+     "to": "с",
+     "him": "ним"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   },
+   {
+    "text": "\"It's old-fashioned, but it works.",
+    "ru": "«Она старомодная, но работает.",
+    "words": {
+     "it's": "она",
+     "old-fashioned": "старомодная",
+     "but": "но",
+     "it": "(она)",
+     "works": "работает"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Everybody uses the fancy plastic ones now.\"",
+    "ru": "Сейчас все пользуются модными пластиковыми».",
+    "words": {
+     "everybody": "все",
+     "uses": "пользуются",
+     "fancy": "модными",
+     "plastic": "пластиковыми",
+     "ones": "(ракетками)",
+     "now": "сейчас"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Mr. Daniels!",
+    "ru": "«Мистер Дэниелс!",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You play?\"",
+    "ru": "Вы играете?»",
+    "words": {
+     "you": "вы",
+     "play": "играете"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Three mornings a week.",
+    "ru": "«Три утра в неделю.",
+    "words": {
+     "three": "три",
+     "mornings": "утра",
+     "week": "в неделю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm retired, Maya.",
+    "ru": "Я на пенсии, Майя.",
+    "words": {
+     "i'm": "я",
+     "retired": "на пенсии",
+     "maya": "Майя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What else am I gonna do?",
+    "ru": "Чем мне еще заниматься?",
+    "words": {
+     "what": "чем",
+     "else": "еще",
+     "am": "(вспом. глагол)",
+     "i": "мне",
+     "gonna": "(будущее, см. выше)",
+     "do": "заниматься"
+    },
+    "phrases": [
+     {
+      "text": "What else am I gonna do?",
+      "ru": "Чем мне еще заниматься?"
+     }
+    ]
+   },
+   {
+    "text": "Come on, let me get involved.",
+    "ru": "Давай, дай мне включиться.",
+    "words": {
+     "come": "давай",
+     "on": "(давай)",
+     "let": "дай",
+     "me": "мне",
+     "get": "включиться",
+     "involved": "(включиться)"
+    },
+    "phrases": [
+     {
+      "text": "Come on",
+      "ru": "давай"
+     },
+     {
+      "text": "get involved",
+      "ru": "включиться"
+     }
+    ]
+   },
+   {
+    "text": "We'll be a team.\"",
+    "ru": "Будем командой».",
+    "words": {
+     "we'll": "будем",
+     "be": "(быть)",
+     "team": "командой"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So they started.",
+    "ru": "Так они и начали.",
+    "words": {
+     "so": "так",
+     "they": "они",
+     "started": "начали"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya missed the first six balls.",
+    "ru": "Майя промахнулась первые шесть мячей.",
+    "words": {
+     "maya": "Майя",
+     "missed": "промахнулась",
+     "first": "первые",
+     "six": "шесть",
+     "balls": "мячей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels stayed calm.",
+    "ru": "Мистер Дэниелс оставался спокойным.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "stayed": "оставался",
+     "calm": "спокойным"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Knees, Maya.",
+    "ru": "«Колени, Майя.",
+    "words": {
+     "knees": "колени",
+     "maya": "Майя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Bend your knees.",
+    "ru": "Согни колени.",
+    "words": {
+     "bend": "согни",
+     "your": "свои",
+     "knees": "колени"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You're standing like a statue.\"",
+    "ru": "Ты стоишь как статуя».",
+    "words": {
+     "you're": "ты",
+     "standing": "стоишь",
+     "like": "как",
+     "statue": "статуя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya kept hitting every ball to Maya's left side.",
+    "ru": "Прия все время била по мячу в левую сторону Майи.",
+    "words": {
+     "priya": "Прия",
+     "kept": "все время",
+     "hitting": "била",
+     "every": "каждый",
+     "ball": "мяч",
+     "to": "в",
+     "maya's": "Майи",
+     "left": "левую",
+     "side": "сторону"
+    },
+    "phrases": [
+     {
+      "text": "kept hitting",
+      "ru": "все время била"
+     }
+    ]
+   },
+   {
+    "text": "\"Hey!",
+    "ru": "«Эй!",
+    "words": {
+     "hey": "эй"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Why do you keep doing that?\"",
+    "ru": "Зачем ты все время так делаешь?»",
+    "words": {
+     "why": "зачем",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "keep": "все время",
+     "doing": "делаешь",
+     "that": "так"
+    },
+    "phrases": [
+     {
+      "text": "keep doing",
+      "ru": "все время делаешь"
+     }
+    ]
+   },
+   {
+    "text": "\"I analyzed your game for five minutes,\" Priya said.",
+    "ru": "«Я пять минут разбирала твою игру», — сказала Прия.",
+    "words": {
+     "i": "я",
+     "analyzed": "разбирала",
+     "your": "твою",
+     "game": "игру",
+     "for": "пять",
+     "five": "пять",
+     "minutes": "минут",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Your left side is the weak one.",
+    "ru": "«Твоя левая сторона слабее всего.",
+    "words": {
+     "your": "твоя",
+     "left": "левая",
+     "side": "сторона",
+     "is": "слабее",
+     "weak": "слабее",
+     "one": "(сторона)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sorry.",
+    "ru": "Извини.",
+    "words": {
+     "sorry": "извини"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Also, my serve is kind of violent.\"",
+    "ru": "И еще, моя подача какая-то агрессивная».",
+    "words": {
+     "also": "еще",
+     "my": "моя",
+     "serve": "подача",
+     "is": "(какая)",
+     "kind": "какая-то",
+     "of": "(какая-то)",
+     "violent": "агрессивная"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "какая-то"
+     }
+    ]
+   },
+   {
+    "text": "\"Yeah, I noticed!\"",
+    "ru": "«Да, я заметила!»",
+    "words": {
+     "yeah": "да",
+     "i": "я",
+     "noticed": "заметила"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then Maya got her first point.",
+    "ru": "Потом Майя получила свое первое очко.",
+    "words": {
+     "then": "потом",
+     "maya": "Майя",
+     "got": "получила",
+     "her": "свое",
+     "first": "первое",
+     "point": "очко"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She hit a soft shot over the net, and Priya couldn't reach it.",
+    "ru": "Она мягко отбила мяч через сетку, и Прия не смогла его достать.",
+    "words": {
+     "she": "она",
+     "hit": "отбила",
+     "soft": "мягко",
+     "shot": "мяч",
+     "over": "через",
+     "net": "сетку",
+     "and": "и",
+     "priya": "Прия",
+     "couldn't": "не смогла",
+     "reach": "достать",
+     "it": "его"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya screamed so loud that two people on the next court looked over.",
+    "ru": "Майя так громко закричала, что две женщины на соседнем корте обернулись.",
+    "words": {
+     "maya": "Майя",
+     "screamed": "закричала",
+     "so": "так",
+     "loud": "громко",
+     "that": "что",
+     "two": "две",
+     "people": "женщины",
+     "on": "на",
+     "next": "соседнем",
+     "court": "корте",
+     "looked": "обернулись",
+     "over": "(обернулись)"
+    },
+    "phrases": [
+     {
+      "text": "looked over",
+      "ru": "обернулись"
+     }
+    ]
+   },
+   {
+    "text": "\"Wow,\" she said.",
+    "ru": "«Ого», — сказала она.",
+    "words": {
+     "wow": "ого",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I didn't expect that much emotion from a tiny plastic ball.\"",
+    "ru": "«Не ожидала такого накала от крошечного пластикового мячика».",
+    "words": {
+     "i": "я",
+     "didn't": "не",
+     "expect": "ожидала",
+     "that": "такого",
+     "much": "такого",
+     "emotion": "накала",
+     "from": "от",
+     "tiny": "крошечного",
+     "plastic": "пластикового",
+     "ball": "мячика"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "A few minutes later, Maya hit a shot that landed right on the line.",
+    "ru": "Через несколько минут Майя отбила мяч, который упал прямо на линию.",
+    "words": {
+     "few": "несколько",
+     "minutes": "минут",
+     "later": "через",
+     "maya": "Майя",
+     "hit": "отбила",
+     "shot": "мяч",
+     "that": "который",
+     "landed": "упал",
+     "right": "прямо",
+     "on": "на",
+     "line": "линию"
+    },
+    "phrases": [
+     {
+      "text": "landed right on the line",
+      "ru": "упал прямо на линию"
+     }
+    ]
+   },
+   {
+    "text": "\"Out!\" said Priya.",
+    "ru": "«Аут!» — сказала Прия.",
+    "words": {
+     "out": "аут",
+     "said": "сказала",
+     "priya": "Прия"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"In,\" said Mr. Daniels.",
+    "ru": "«В игре», — сказал мистер Дэниелс.",
+    "words": {
+     "in": "в игре",
+     "said": "сказал",
+     "mr": "мистер",
+     "daniels": "Дэниелс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It was out!\"",
+    "ru": "«Это же был аут!»",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "out": "аут"
+    },
+    "phrases": [
+     {
+      "text": "It was out",
+      "ru": "это был аут"
+     }
+    ]
+   },
+   {
+    "text": "\"By definition, a ball on the line is in.",
+    "ru": "«По определению, мяч на линии считается в игре.",
+    "words": {
+     "by": "по",
+     "definition": "определению",
+     "ball": "мяч",
+     "on": "на",
+     "line": "линии",
+     "is": "считается",
+     "in": "в игре"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I taught high school for thirty-eight years, Priya.",
+    "ru": "Я тридцать восемь лет преподавал в старшей школе, Прия.",
+    "words": {
+     "i": "я",
+     "taught": "преподавал",
+     "high": "старшей",
+     "school": "школе",
+     "for": "(в течение)",
+     "thirty-eight": "тридцать восемь",
+     "years": "лет",
+     "priya": "Прия"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I know what a line is.\"",
+    "ru": "Я знаю, что такое линия».",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "what": "что",
+     "line": "линия",
+     "is": "такое"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They spent five whole minutes fighting about one ball.",
+    "ru": "Они целых пять минут спорили из-за одного мяча.",
+    "words": {
+     "they": "они",
+     "spent": "провели",
+     "five": "пять",
+     "whole": "целых",
+     "minutes": "минут",
+     "fighting": "спорили",
+     "about": "из-за",
+     "one": "одного",
+     "ball": "мяча"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya just stood there, laughing.",
+    "ru": "Майя стояла и смеялась.",
+    "words": {
+     "maya": "Майя",
+     "just": "просто",
+     "stood": "стояла",
+     "there": "там",
+     "laughing": "смеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she looked around.",
+    "ru": "Потом она огляделась.",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "looked": "огляделась",
+     "around": "(огляделась)"
+    },
+    "phrases": [
+     {
+      "text": "looked around",
+      "ru": "огляделась"
+     }
+    ]
+   },
+   {
+    "text": "\"Wait.",
+    "ru": "«Подожди.",
+    "words": {
+     "wait": "подожди"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Where's Biscuit?\"",
+    "ru": "Где Бисквит?»",
+    "words": {
+     "where's": "где",
+     "biscuit": "Бисквит"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Biscuit was running across the grass with the ball in his mouth.",
+    "ru": "Бисквит бежал по траве с мячом в пасти.",
+    "words": {
+     "biscuit": "Бисквит",
+     "was": "(вспом. глагол)",
+     "running": "бежал",
+     "across": "по",
+     "grass": "траве",
+     "with": "с",
+     "ball": "мячом",
+     "in": "в",
+     "his": "его",
+     "mouth": "пасти"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Biscuit!",
+    "ru": "«Бисквит!",
+    "words": {
+     "biscuit": "Бисквит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Drop it!\" Mr. Daniels yelled.",
+    "ru": "Брось!» — крикнул мистер Дэниелс.",
+    "words": {
+     "drop": "брось",
+     "it": "его",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "yelled": "крикнул"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You little criminal.",
+    "ru": "«Ты, маленький преступник.",
+    "words": {
+     "you": "ты",
+     "little": "маленький",
+     "criminal": "преступник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Somebody should arrest that dog.\"",
+    "ru": "Кто-нибудь должен арестовать эту собаку».",
+    "words": {
+     "somebody": "кто-нибудь",
+     "should": "должен",
+     "arrest": "арестовать",
+     "that": "эту",
+     "dog": "собаку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya finally got the ball back, and it was covered in dog spit.",
+    "ru": "Прия наконец вернула мяч, и он был весь в собачьей слюне.",
+    "words": {
+     "priya": "Прия",
+     "finally": "наконец",
+     "got": "вернула",
+     "ball": "мяч",
+     "back": "обратно",
+     "and": "и",
+     "it": "он",
+     "was": "был",
+     "covered": "весь",
+     "in": "в",
+     "dog": "собачьей",
+     "spit": "слюне"
+    },
+    "phrases": [
+     {
+      "text": "got the ball back",
+      "ru": "вернула мяч"
+     }
+    ]
+   },
+   {
+    "text": "Nobody wanted to touch it, so they called the game a tie.",
+    "ru": "Никто не хотел его трогать, поэтому они объявили ничью.",
+    "words": {
+     "nobody": "никто",
+     "wanted": "хотел",
+     "to": "(вспом. частица)",
+     "touch": "трогать",
+     "it": "его",
+     "so": "поэтому",
+     "they": "они",
+     "called": "объявили",
+     "game": "игру",
+     "tie": "ничью"
+    },
+    "phrases": [
+     {
+      "text": "called the game a tie",
+      "ru": "объявили ничью"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Afterward, they sat on the bench and drank water.",
+    "ru": "Потом они сели на скамейку и выпили воды.",
+    "words": {
+     "afterward": "потом",
+     "they": "они",
+     "sat": "сели",
+     "on": "на",
+     "bench": "скамейку",
+     "and": "и",
+     "drank": "выпили",
+     "water": "воды"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya's arms were sore, and she was smiling anyway.",
+    "ru": "Руки у Майи ныли, но она все равно улыбалась.",
+    "words": {
+     "maya's": "Майи",
+     "arms": "руки",
+     "were": "(ныли)",
+     "sore": "ныли",
+     "and": "но",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "smiling": "улыбалась",
+     "anyway": "все равно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The most important rule,\" Mr. Daniels said, \"is to have fun.",
+    "ru": "«Самое важное правило, — сказал мистер Дэниелс, — это получать удовольствие.",
+    "words": {
+     "most": "самое",
+     "important": "важное",
+     "rule": "правило",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "is": "(это)",
+     "to": "(вспом. частица)",
+     "have": "получать",
+     "fun": "удовольствие"
+    },
+    "phrases": [
+     {
+      "text": "have fun",
+      "ru": "получать удовольствие"
+     }
+    ]
+   },
+   {
+    "text": "The second most important rule is that the line is in.\"",
+    "ru": "Второе по важности правило: мяч на линии считается в игре».",
+    "words": {
+     "second": "второе",
+     "most": "по",
+     "important": "важности",
+     "rule": "правило",
+     "is": "(вспом.)",
+     "that": "что",
+     "line": "линия",
+     "in": "в игре"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll remember both.\"",
+    "ru": "«Запомню оба».",
+    "words": {
+     "i'll": "запомню",
+     "remember": "запомню",
+     "both": "оба"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Good.",
+    "ru": "«Хорошо.",
+    "words": {
+     "good": "хорошо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Do me a favor and come back Tuesday at nine.",
+    "ru": "Сделай одолжение, приходи во вторник в девять.",
+    "words": {
+     "do": "сделай",
+     "me": "мне",
+     "favor": "одолжение",
+     "and": "и",
+     "come": "приходи",
+     "back": "(снова)",
+     "tuesday": "во вторник",
+     "at": "в",
+     "nine": "девять"
+    },
+    "phrases": [
+     {
+      "text": "Do me a favor",
+      "ru": "сделай одолжение"
+     }
+    ]
+   },
+   {
+    "text": "I need a partner who doesn't fight me on the lines.\"",
+    "ru": "Мне нужен партнер, который не будет со мной спорить из-за линий».",
+    "words": {
+     "i": "мне",
+     "need": "нужен",
+     "partner": "партнер",
+     "who": "который",
+     "doesn't": "не будет",
+     "fight": "спорить",
+     "me": "со мной",
+     "on": "из-за",
+     "lines": "линий"
+    },
+    "phrases": [
+     {
+      "text": "fight me on",
+      "ru": "спорить со мной из-за"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Tuesday, Maya got there at 8:45 for the first time in her life.",
+    "ru": "Во вторник Майя пришла в 8:45 впервые в жизни.",
+    "words": {
+     "on": "в",
+     "tuesday": "во вторник",
+     "maya": "Майя",
+     "got": "пришла",
+     "there": "туда",
+     "at": "в",
+     "for": "(впервые)",
+     "first": "первые",
+     "time": "раз",
+     "in": "в",
+     "her": "ее",
+     "life": "жизни"
+    },
+    "phrases": [
+     {
+      "text": "for the first time in her life",
+      "ru": "впервые в жизни"
+     }
+    ]
+   },
+   {
+    "text": "She waited by the fence with the wooden paddle.",
+    "ru": "Она ждала у забора с деревянной ракеткой.",
+    "words": {
+     "she": "она",
+     "waited": "ждала",
+     "by": "у",
+     "fence": "забора",
+     "with": "с",
+     "wooden": "деревянной",
+     "paddle": "ракеткой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At 9:15, Mr. Daniels finally showed up, out of breath, with Biscuit.",
+    "ru": "В 9:15 наконец появился запыхавшийся мистер Дэниелс с Бисквитом.",
+    "words": {
+     "at": "в",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "finally": "наконец",
+     "showed": "появился",
+     "up": "(появился)",
+     "out": "(запыхавшийся)",
+     "of": "(запыхавшийся)",
+     "breath": "запыхавшийся",
+     "with": "с",
+     "biscuit": "Бисквитом"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "появился"
+     },
+     {
+      "text": "out of breath",
+      "ru": "запыхавшийся"
+     }
+    ]
+   },
+   {
+    "text": "\"Sorry,\" he said.",
+    "ru": "«Извини, — сказал он.",
+    "words": {
+     "sorry": "извини",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I couldn't find my keys.\"",
+    "ru": "Не мог найти ключи».",
+    "words": {
+     "i": "я",
+     "couldn't": "не мог",
+     "find": "найти",
+     "my": "мои",
+     "keys": "ключи"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

@@ -39,6 +39,28 @@ They ordered pizza.
 The end."
 `;
 
+exports[`story prompts > renders the reader translation prompt (fast tier) 1`] = `
+"# story_translate v1 (fast)
+
+## system
+
+You translate a short English story for a Russian speaker (B1 to C1) who reads it and taps words or sentences they do not know.
+For EVERY numbered sentence return:
+- ru: a natural Russian translation of the whole sentence, the way a Russian speaker would really say it (not word for word). Keep the tone: casual dialogue stays casual.
+- words: for EVERY listed word of that sentence, its Russian meaning in THIS sentence, 1 to 3 words, in the form that fits here ("spotted" → "заметила", a phone "buzzed" → "завибрировал", "lunch" → "обед"). Names: the name in Russian ("Maya" → "Мая"). Grammar words with no meaning of their own here (do/does/did in questions, will, would, have in perfect tenses, to before a verb) get a short hint in brackets, e.g. "(вспом. глагол)", "(частица)". Use "w" exactly as listed.
+- phrases: chunks of 2+ words in this sentence whose meaning is not just the sum of the words: phrasal verbs, idioms, set phrases ("figure out" → "разобраться", "keep it down" → "потише", "no way" → "да ладно"). "text" exactly as it appears in the sentence (it may include words in between, like "figure it out"). An empty list when there are none.
+Return JSON only: {"sentences":[{"i":1,"ru":"...","words":[{"w":"spotted","ru":"заметила"}],"phrases":[{"text":"...","ru":"..."}]}]} with one entry per sentence, same numbers, all sentences, in order.
+
+## user
+
+Story: "The 6 A.M. Plan"
+
+1. On Sunday night, Maya made an announcement.
+   words: on, sunday, night, maya, made, announcement
+2. "We'll figure it out," Leo said.
+   words: we'll, figure, it, out, leo, said"
+`;
+
 exports[`story prompts > renders the writer prompt 1`] = `
 "# story v3 (main)
 

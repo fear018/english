@@ -88,14 +88,14 @@ export class AnthropicTransport implements LlmTransport {
 
   async complete(request: ResolvedLlmRequest): Promise<LlmCompletion> {
     const message = await this.client.beta.messages.create(buildParams(request), {
-      timeout: this.timeoutMs[request.tier],
+      timeout: request.timeoutMs ?? this.timeoutMs[request.tier],
     });
     return { text: textOf(message), usage: usageOf(message) };
   }
 
   stream(request: ResolvedLlmRequest): LlmStreamResult {
     const stream = this.client.beta.messages.stream(buildParams(request), {
-      timeout: this.timeoutMs[request.tier],
+      timeout: request.timeoutMs ?? this.timeoutMs[request.tier],
     });
     const usage = stream.finalMessage().then((message) => {
       textOf(message); // throws on refusal

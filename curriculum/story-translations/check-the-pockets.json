@@ -1,0 +1,1163 @@
+{
+ "id": "check-the-pockets",
+ "paragraphs": [
+  [
+   {
+    "text": "Sam called Maya from a thrift store on Tuesday, and he sounded way too excited.",
+    "ru": "Сэм позвонил Maя из секонд-хенда во вторник, и он звучал слишком возбуждённо.",
+    "words": {
+     "sam": "Сэм",
+     "called": "позвонил",
+     "maya": "Мая",
+     "from": "из",
+     "thrift": "секонд-хенд",
+     "store": "магазин",
+     "on": "в",
+     "tuesday": "вторник",
+     "and": "и",
+     "he": "он",
+     "sounded": "звучал",
+     "way": "слишком",
+     "too": "слишком",
+     "excited": "возбуждённо"
+    },
+    "phrases": [
+     {
+      "text": "way too",
+      "ru": "слишком"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, don't laugh.",
+    "ru": "«Ладно, не смейся.",
+    "words": {
+     "okay": "ладно",
+     "don't": "не",
+     "laugh": "смейся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I found a jacket.",
+    "ru": "Я нашёл куртку.",
+    "words": {
+     "i": "я",
+     "found": "нашёл",
+     "jacket": "куртку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Tweed, my size, fourteen dollars.\"",
+    "ru": "Твидовая, мой размер, четырнадцать долларов».",
+    "words": {
+     "tweed": "твидовая",
+     "my": "мой",
+     "size": "размер",
+     "fourteen": "четырнадцать",
+     "dollars": "долларов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"What do you need a tweed jacket for?\"",
+    "ru": "«Зачем тебе твидовая куртка?»",
+    "words": {
+     "what": "зачем",
+     "do": "(вспом. глагол)",
+     "you": "тебе",
+     "need": "нужна",
+     "tweed": "твидовая",
+     "jacket": "куртка",
+     "for": "для"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"My interview!",
+    "ru": "«Для собеседования!",
+    "words": {
+     "my": "моего",
+     "interview": "собеседования"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The part-time job at the finance office downtown.",
+    "ru": "Подработка в финансовом офисе в центре города.",
+    "words": {
+     "part-time": "подработка",
+     "job": "работа",
+     "at": "в",
+     "finance": "финансовом",
+     "office": "офисе",
+     "downtown": "в центре города"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My wage at the coffee shop is pretty sad, so I really need this.\"",
+    "ru": "Моя зарплата в кофейне довольно убогая, так что мне это очень нужно».",
+    "words": {
+     "my": "моя",
+     "wage": "зарплата",
+     "at": "в",
+     "coffee": "кофейне",
+     "shop": "магазине",
+     "is": "довольно",
+     "pretty": "довольно",
+     "sad": "убогая",
+     "so": "так что",
+     "i": "мне",
+     "really": "очень",
+     "need": "нужно",
+     "this": "это"
+    },
+    "phrases": [
+     {
+      "text": "pretty sad",
+      "ru": "довольно убогая"
+     },
+     {
+      "text": "really need",
+      "ru": "очень нужно"
+     }
+    ]
+   },
+   {
+    "text": "\"Sam, you have a tendency to show up to things in a hoodie.\"",
+    "ru": "«Сэм, ты любишь приходить куда-нибудь в толстовке.",
+    "words": {
+     "sam": "Сэм",
+     "you": "ты",
+     "have": "(вспом. глагол)",
+     "tendency": "склонность",
+     "to": "(частица)",
+     "show": "появляться",
+     "up": "(частица)",
+     "things": "на что-либо",
+     "in": "в",
+     "hoodie": "толстовке"
+    },
+    "phrases": [
+     {
+      "text": "show up",
+      "ru": "появляться"
+     },
+     {
+      "text": "have a tendency to",
+      "ru": "склонен"
+     }
+    ]
+   },
+   {
+    "text": "\"That's exactly why I'm buying the jacket.\"",
+    "ru": "«Именно поэтому я и покупаю куртку».",
+    "words": {
+     "that's": "это",
+     "exactly": "именно",
+     "why": "поэтому",
+     "i'm": "я",
+     "buying": "покупаю",
+     "jacket": "куртку"
+    },
+    "phrases": [
+     {
+      "text": "that's exactly why",
+      "ru": "именно поэтому"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That night, Sam put it on in the living room.",
+    "ru": "В тот вечер Сэм надел её в гостиной.",
+    "words": {
+     "that": "тот",
+     "night": "вечер",
+     "sam": "Сэм",
+     "put": "надел",
+     "it": "её",
+     "on": "на себя",
+     "in": "в",
+     "living": "жилой",
+     "room": "комнате"
+    },
+    "phrases": [
+     {
+      "text": "put it on",
+      "ru": "надел"
+     }
+    ]
+   },
+   {
+    "text": "Maya sat on the couch to assess the outfit, and Leo watched from the kitchen while he ate before his shift.",
+    "ru": "Мая села на диван, чтобы оценить наряд, а Лео смотрел из кухни, пока ел перед сменой.",
+    "words": {
+     "maya": "Мая",
+     "sat": "села",
+     "on": "на",
+     "couch": "диван",
+     "to": "(частица)",
+     "assess": "оценить",
+     "outfit": "наряд",
+     "and": "а",
+     "leo": "Лео",
+     "watched": "смотрел",
+     "from": "из",
+     "kitchen": "кухни",
+     "while": "пока",
+     "he": "он",
+     "ate": "ел",
+     "before": "перед",
+     "his": "своей",
+     "shift": "сменой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's pure wool,\" Leo said.",
+    "ru": "«Это чистая шерсть», — сказал Лео.",
+    "words": {
+     "it's": "это",
+     "pure": "чистая",
+     "wool": "шерсть",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, that's totally appropriate for an interview.\"",
+    "ru": "«Честно, это абсолютно уместно для собеседования».",
+    "words": {
+     "honestly": "честно",
+     "that's": "это",
+     "totally": "абсолютно",
+     "appropriate": "уместно",
+     "for": "для",
+     "interview": "собеседования"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It smells a little like a library,\" Maya said.",
+    "ru": "«От неё немного пахнет библиотекой», — сказала Мая.",
+    "words": {
+     "it": "от неё",
+     "smells": "пахнет",
+     "little": "немного",
+     "like": "как",
+     "library": "библиотекой",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's called character,\" Sam said.",
+    "ru": "«Это называется характер», — сказал Сэм.",
+    "words": {
+     "that's": "это",
+     "called": "называется",
+     "character": "характер",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Come on, take a picture.",
+    "ru": "«Да ладно, сфотографируй.",
+    "words": {
+     "come": "ну",
+     "on": "(частица)",
+     "take": "сфотографируй",
+     "picture": "фото"
+    },
+    "phrases": [
+     {
+      "text": "come on",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "Capture the moment.\"",
+    "ru": "Запечатлей момент».",
+    "words": {
+     "capture": "запечатлей",
+     "moment": "момент"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He struck a pose, and Leo laughed so hard he almost dropped his fork.",
+    "ru": "Он принял позу, и Лео так сильно расхохотался, что чуть не уронил вилку.",
+    "words": {
+     "he": "он",
+     "struck": "принял",
+     "pose": "позу",
+     "and": "и",
+     "leo": "Лео",
+     "laughed": "расхохотался",
+     "so": "так",
+     "hard": "сильно",
+     "almost": "чуть",
+     "dropped": "не уронил",
+     "his": "свою",
+     "fork": "вилку"
+    },
+    "phrases": [
+     {
+      "text": "struck a pose",
+      "ru": "принял позу"
+     },
+     {
+      "text": "so hard",
+      "ru": "так сильно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then Sam reached into the pocket and pulled out a folded card.",
+    "ru": "Затем Сэм залез в карман и вытащил сложенную карточку.",
+    "words": {
+     "then": "затем",
+     "sam": "Сэм",
+     "reached": "залез",
+     "into": "в",
+     "pocket": "карман",
+     "and": "и",
+     "pulled": "вытащил",
+     "out": "(частица)",
+     "folded": "сложенную",
+     "card": "карточку"
+    },
+    "phrases": [
+     {
+      "text": "pulled out",
+      "ru": "вытащил"
+     }
+    ]
+   },
+   {
+    "text": "On the front was a detailed drawing of a school building.",
+    "ru": "На лицевой стороне был подробный рисунок школьного здания.",
+    "words": {
+     "on": "на",
+     "front": "лицевой стороне",
+     "was": "был",
+     "detailed": "подробный",
+     "drawing": "рисунок",
+     "of": "школьного",
+     "school": "школьного",
+     "building": "здания"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Inside, there were dozens of signatures.",
+    "ru": "Внутри было несколько десятков подписей.",
+    "words": {
+     "inside": "внутри",
+     "there": "было",
+     "were": "было",
+     "dozens": "несколько десятков",
+     "of": "(частица)",
+     "signatures": "подписей"
+    },
+    "phrases": [
+     {
+      "text": "dozens of",
+      "ru": "несколько десятков"
+     }
+    ]
+   },
+   {
+    "text": "Maya read it out loud.",
+    "ru": "Мая прочитала вслух.",
+    "words": {
+     "maya": "Мая",
+     "read": "прочитала",
+     "it": "(частица)",
+     "out": "вслух",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "\"'Happy retirement, Mr. Daniels!",
+    "ru": "«Счастливой отставки, мистер Дэниэлс!",
+    "words": {
+     "happy": "счастливой",
+     "retirement": "отставки",
+     "mr": "мистер",
+     "daniels": "Дэниэлс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Thirty-four years of economics, and you never once let us leave early.'",
+    "ru": "Тридцать четыре года экономики, и вы ни разу не отпустили нас пораньше».",
+    "words": {
+     "thirty-four": "тридцать четыре",
+     "years": "года",
+     "of": "(частица)",
+     "economics": "экономики",
+     "and": "и",
+     "you": "вы",
+     "never": "ни разу",
+     "once": "(частица)",
+     "let": "отпустили",
+     "us": "нас",
+     "leave": "уйти",
+     "early": "пораньше"
+    },
+    "phrases": [
+     {
+      "text": "never once",
+      "ru": "ни разу"
+     }
+    ]
+   },
+   {
+    "text": "Wait.",
+    "ru": "Погоди.",
+    "words": {
+     "wait": "погоди"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels?",
+    "ru": "Мистер Дэниэлс?",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниэлс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Our Mr. Daniels?\"",
+    "ru": "Наш мистер Дэниэлс?»",
+    "words": {
+     "our": "наш",
+     "mr": "мистер",
+     "daniels": "Дэниэлс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No way,\" Sam said.",
+    "ru": "«Да ну», — сказал Сэм.",
+    "words": {
+     "no": "да",
+     "way": "ну",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "no way",
+      "ru": "да ну"
+     }
+    ]
+   },
+   {
+    "text": "\"The principal signed it first.\"",
+    "ru": "«Директор подписал первым».",
+    "words": {
+     "principal": "директор",
+     "signed": "подписал",
+     "it": "(частица)",
+     "first": "первым"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They walked next door right away.",
+    "ru": "Они сразу же пошли в соседний дом.",
+    "words": {
+     "they": "они",
+     "walked": "пошли",
+     "next": "соседний",
+     "door": "дом",
+     "right": "сразу",
+     "away": "же"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу же"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels opened the door, and his dog, Biscuit, was instantly engaged in a battle with Sam's shoelace.",
+    "ru": "Мистер Дэниэлс открыл дверь, и его пёс Бисквит тут же вступил в схватку со шнурком Сэма.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниэлс",
+     "opened": "открыл",
+     "door": "дверь",
+     "and": "и",
+     "his": "его",
+     "dog": "пёс",
+     "biscuit": "Бисквит",
+     "was": "(частица)",
+     "instantly": "тут же",
+     "engaged": "вступил",
+     "in": "в",
+     "battle": "схватку",
+     "with": "с",
+     "sam's": "Сэма",
+     "shoelace": "шнурком"
+    },
+    "phrases": [
+     {
+      "text": "engaged in a battle",
+      "ru": "вступил в схватку"
+     }
+    ]
+   },
+   {
+    "text": "\"Hey, Mr. Daniels.",
+    "ru": "«Привет, мистер Дэниэлс.",
+    "words": {
+     "hey": "привет",
+     "mr": "мистер",
+     "daniels": "Дэниэлс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I think this is yours,\" Sam said.",
+    "ru": "Думаю, это ваше», — сказал Сэм.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "this": "это",
+     "is": "(частица)",
+     "yours": "ваше",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It was in the pocket of a jacket at the thrift store.\"",
+    "ru": "«Она была в кармане куртки в секонд-хенде».",
+    "words": {
+     "it": "она",
+     "was": "была",
+     "in": "в",
+     "pocket": "кармане",
+     "of": "(частица)",
+     "jacket": "куртки",
+     "at": "в",
+     "thrift": "секонд-хенде",
+     "store": "секонд-хенде"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels went quiet.",
+    "ru": "Мистер Дэниэлс замолчал.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниэлс",
+     "went": "замолчал",
+     "quiet": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "went quiet",
+      "ru": "замолчал"
+     }
+    ]
+   },
+   {
+    "text": "Then he laughed.",
+    "ru": "Потом он рассмеялся.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"My daughter made me do a thorough closet cleanout last month.",
+    "ru": "«Моя дочь в прошлом месяце заставила меня основательно разобрать шкаф.",
+    "words": {
+     "my": "моя",
+     "daughter": "дочь",
+     "made": "заставила",
+     "me": "меня",
+     "do": "(частица)",
+     "thorough": "основательно",
+     "closet": "шкаф",
+     "cleanout": "разобрать",
+     "last": "в прошлом",
+     "month": "месяце"
+    },
+    "phrases": [
+     {
+      "text": "made me do",
+      "ru": "заставила меня"
+     }
+    ]
+   },
+   {
+    "text": "We filled four bags for donation.",
+    "ru": "Мы набрали четыре мешка для пожертвования.",
+    "words": {
+     "we": "мы",
+     "filled": "набрали",
+     "four": "четыре",
+     "bags": "мешка",
+     "for": "для",
+     "donation": "пожертвования"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I kept that card for years, and then I gave it away with the jacket.\"",
+    "ru": "Я годами хранил эту карточку, а потом отдал её вместе с курткой».",
+    "words": {
+     "i": "я",
+     "kept": "хранил",
+     "that": "эту",
+     "card": "карточку",
+     "for": "(частица)",
+     "years": "годами",
+     "and": "а",
+     "then": "потом",
+     "gave": "отдал",
+     "it": "её",
+     "away": "(частица)",
+     "with": "вместе с",
+     "jacket": "курткой"
+    },
+    "phrases": [
+     {
+      "text": "gave it away",
+      "ru": "отдал"
+     }
+    ]
+   },
+   {
+    "text": "He held it against his chest.",
+    "ru": "Он прижал её к груди.",
+    "words": {
+     "he": "он",
+     "held": "прижал",
+     "it": "её",
+     "against": "к",
+     "his": "его",
+     "chest": "груди"
+    },
+    "phrases": [
+     {
+      "text": "held it against",
+      "ru": "прижал к"
+     }
+    ]
+   },
+   {
+    "text": "\"I thought it was gone for good.\"",
+    "ru": "«Я думал, что она пропала навсегда».",
+    "words": {
+     "i": "я",
+     "thought": "думал",
+     "it": "она",
+     "was": "(частица)",
+     "gone": "пропала",
+     "for": "(частица)",
+     "good": "навсегда"
+    },
+    "phrases": [
+     {
+      "text": "gone for good",
+      "ru": "пропала навсегда"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I wore that jacket on my first day of teaching,\" he said.",
+    "ru": "«В этой куртке я пришёл в первый день работы учителем», — сказал он.",
+    "words": {
+     "i": "я",
+     "wore": "пришёл",
+     "that": "в этой",
+     "jacket": "куртке",
+     "on": "(частица)",
+     "my": "в мой",
+     "first": "первый",
+     "day": "день",
+     "of": "(частица)",
+     "teaching": "работы учителем",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And my last.",
+    "ru": "«И в последний.",
+    "words": {
+     "and": "и",
+     "my": "в мой",
+     "last": "последний"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My daughter said it was falling apart.\"",
+    "ru": "Дочь говорила, что она разваливается».",
+    "words": {
+     "my": "дочь",
+     "daughter": "дочь",
+     "said": "говорила",
+     "it": "что она",
+     "was": "(частица)",
+     "falling": "разваливается",
+     "apart": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "falling apart",
+      "ru": "разваливается"
+     }
+    ]
+   },
+   {
+    "text": "\"It's not falling apart,\" Sam said.",
+    "ru": "«Она не разваливается», — сказал Сэм.",
+    "words": {
+     "it's": "она",
+     "not": "не",
+     "falling": "разваливается",
+     "apart": "(частица)",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "falling apart",
+      "ru": "разваливается"
+     }
+    ]
+   },
+   {
+    "text": "\"I feel like I have an obligation to give it back.\"",
+    "ru": "«Мне кажется, я обязан вернуть её».",
+    "words": {
+     "i": "я",
+     "feel": "кажется",
+     "like": "(частица)",
+     "have": "(частица)",
+     "obligation": "обязан",
+     "to": "(частица)",
+     "give": "вернуть",
+     "it": "её",
+     "back": "назад"
+    },
+    "phrases": [
+     {
+      "text": "give it back",
+      "ru": "вернуть"
+     }
+    ]
+   },
+   {
+    "text": "\"Absolutely not.",
+    "ru": "«Ни в коем случае.",
+    "words": {
+     "absolutely": "ни в коем случае",
+     "not": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "absolutely not",
+      "ru": "ни в коем случае"
+     }
+    ]
+   },
+   {
+    "text": "Keep it.\"",
+    "ru": "Оставь её себе».",
+    "words": {
+     "keep": "оставь",
+     "it": "её"
+    },
+    "phrases": [
+     {
+      "text": "keep it",
+      "ru": "оставь себе"
+     }
+    ]
+   },
+   {
+    "text": "\"Are you sure?\"",
+    "ru": "«Вы уверены?»",
+    "words": {
+     "are": "(вспом. глагол)",
+     "you": "вы",
+     "sure": "уверены"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Let me clarify something.",
+    "ru": "«Позвольте прояснить кое-что.",
+    "words": {
+     "let": "позвольте",
+     "me": "мне",
+     "clarify": "прояснить",
+     "something": "кое-что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's not a loan.",
+    "ru": "Это не заём.",
+    "words": {
+     "it's": "это",
+     "not": "не",
+     "loan": "заём"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A jacket like that should get worn, not sit in a closet.",
+    "ru": "Такую куртку нужно носить, а не держать в шкафу.",
+    "words": {
+     "jacket": "куртку",
+     "like": "такую",
+     "that": "(частица)",
+     "should": "нужно",
+     "get": "(частица)",
+     "worn": "носить",
+     "not": "а не",
+     "sit": "держать",
+     "in": "в",
+     "closet": "шкафу"
+    },
+    "phrases": [
+     {
+      "text": "should get worn",
+      "ru": "нужно носить"
+     },
+     {
+      "text": "sit in",
+      "ru": "держать в"
+     }
+    ]
+   },
+   {
+    "text": "And you look nervous, kid.",
+    "ru": "И ты выглядишь нервным, парень.",
+    "words": {
+     "and": "и",
+     "you": "ты",
+     "look": "выглядишь",
+     "nervous": "нервным",
+     "kid": "парень"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I taught teenagers for thirty-four years.",
+    "ru": "Я тридцать четыре года учил подростков.",
+    "words": {
+     "i": "я",
+     "taught": "учил",
+     "teenagers": "подростков",
+     "for": "(частица)",
+     "thirty-four": "тридцать четыре",
+     "years": "года"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I know a nervous kid when I see one.\"",
+    "ru": "Нервного парня я узнаю сразу».",
+    "words": {
+     "i": "я",
+     "know": "узнаю",
+     "nervous": "нервного",
+     "kid": "парня",
+     "when": "сразу",
+     "see": "(частица)",
+     "one": "(частица)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam laughed.",
+    "ru": "Сэм рассмеялся.",
+    "words": {
+     "sam": "Сэм",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have an interview Friday.\"",
+    "ru": "«У меня собеседование в пятницу».",
+    "words": {
+     "i": "у меня",
+     "have": "(частица)",
+     "interview": "собеседование",
+     "friday": "в пятницу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Then you need it more than I do.",
+    "ru": "«Тогда тебе она нужнее, чем мне.",
+    "words": {
+     "then": "тогда",
+     "you": "тебе",
+     "need": "нужнее",
+     "it": "она",
+     "more": "нужнее",
+     "than": "чем",
+     "i": "мне",
+     "do": "(частица)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "No harm done.\"",
+    "ru": "Ничего страшного».",
+    "words": {
+     "no": "ничего",
+     "harm": "страшного",
+     "done": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "no harm done",
+      "ru": "ничего страшного"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels tapped the pocket.",
+    "ru": "Мистер Дэниэлс похлопал по карману.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниэлс",
+     "tapped": "похлопал",
+     "pocket": "карману"
+    },
+    "phrases": [
+     {
+      "text": "tapped the pocket",
+      "ru": "похлопал по карману"
+     }
+    ]
+   },
+   {
+    "text": "\"Just one rule.",
+    "ru": "«Только одно правило.",
+    "words": {
+     "just": "только",
+     "one": "одно",
+     "rule": "правило"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Check the pockets before you ever give it away.\"",
+    "ru": "Всегда проверяй карманы, прежде чем что-то отдать».",
+    "words": {
+     "check": "проверяй",
+     "pockets": "карманы",
+     "before": "прежде чем",
+     "you": "(частица)",
+     "ever": "всегда",
+     "give": "отдать",
+     "it": "что-то",
+     "away": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "give it away",
+      "ru": "отдать"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Friday afternoon, Sam knocked on Mr. Daniels's door, grinning like crazy.",
+    "ru": "В пятницу днём Сэм постучал в дверь мистера Дэниэлса, широко улыбаясь.",
+    "words": {
+     "on": "в",
+     "friday": "пятницу",
+     "afternoon": "днём",
+     "sam": "Сэм",
+     "knocked": "постучал",
+     "mr": "мистера",
+     "daniels's": "Дэниэлса",
+     "door": "дверь",
+     "grinning": "широко улыбаясь",
+     "like": "(частица)",
+     "crazy": "без меры"
+    },
+    "phrases": [
+     {
+      "text": "grinning like crazy",
+      "ru": "широко улыбаясь"
+     }
+    ]
+   },
+   {
+    "text": "\"I got the job!\"",
+    "ru": "«Я получил работу!»",
+    "words": {
+     "i": "я",
+     "got": "получил",
+     "job": "работу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Of course you did,\" Mr. Daniels said.",
+    "ru": "«Конечно, получил», — сказал мистер Дэниэлс.",
+    "words": {
+     "of": "конечно",
+     "course": "конечно",
+     "you": "ты",
+     "did": "(вспом. глагол)",
+     "mr": "мистер",
+     "daniels": "Дэниэлс",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "\"The regional manager said, 'Nice jacket.' She even said there's room for a promotion next year.\"",
+    "ru": "«Региональный менеджер сказала: „Отличная куртка“. Она даже сказала, что в следующем году есть возможность для повышения».",
+    "words": {
+     "regional": "региональный",
+     "manager": "менеджер",
+     "said": "сказала",
+     "nice": "отличная",
+     "jacket": "куртка",
+     "she": "она",
+     "even": "даже",
+     "there's": "есть",
+     "room": "возможность",
+     "for": "для",
+     "promotion": "повышения",
+     "next": "в следующем",
+     "year": "году"
+    },
+    "phrases": [
+     {
+      "text": "room for",
+      "ru": "возможность для"
+     }
+    ]
+   },
+   {
+    "text": "\"See?",
+    "ru": "«Видишь?",
+    "words": {
+     "see": "видишь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Tweed never lies.\"",
+    "ru": "Твид никогда не врёт».",
+    "words": {
+     "tweed": "Твид",
+     "never": "никогда",
+     "lies": "врёт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Behind him, on the shelf over the fireplace, Sam could see the retirement card, standing open right where it should've been all along.",
+    "ru": "За его спиной, на полке над камином, Сэм увидел открытку к выходу на пенсию, стоявшую открытой именно там, где ей и следовало быть.",
+    "words": {
+     "behind": "за",
+     "him": "его",
+     "on": "на",
+     "shelf": "полке",
+     "over": "над",
+     "fireplace": "камином",
+     "sam": "Сэм",
+     "could": "увидел",
+     "see": "(частица)",
+     "retirement": "выходу на пенсию",
+     "card": "открытку",
+     "standing": "стоявшую",
+     "open": "открытой",
+     "right": "именно",
+     "where": "где",
+     "it": "ей",
+     "should've": "следовало",
+     "been": "(частица)",
+     "all": "(частица)",
+     "along": "всё это время"
+    },
+    "phrases": [
+     {
+      "text": "right where",
+      "ru": "именно там, где"
+     },
+     {
+      "text": "all along",
+      "ru": "всё это время"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit just wanted the rest of Sam's shoelace.",
+    "ru": "Бисквит хотел лишь остаток шнурка Сэма.",
+    "words": {
+     "biscuit": "Бисквит",
+     "just": "лишь",
+     "wanted": "хотел",
+     "rest": "остаток",
+     "of": "(частица)",
+     "sam's": "Сэма",
+     "shoelace": "шнурка"
+    },
+    "phrases": [
+     {
+      "text": "just wanted",
+      "ru": "лишь хотел"
+     }
+    ]
+   }
+  ]
+ ]
+}

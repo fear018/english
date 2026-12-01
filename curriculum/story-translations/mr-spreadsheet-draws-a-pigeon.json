@@ -1,0 +1,1082 @@
+{
+ "id": "mr-spreadsheet-draws-a-pigeon",
+ "paragraphs": [
+  [
+   {
+    "text": "Sam showed up at Maya's apartment on Sunday with a bag of dirty laundry and a very serious face.",
+    "ru": "В воскресенье Сэм заявился к Мае в квартиру с пакетом грязного белья и очень серьёзным лицом.",
+    "words": {
+     "sam": "Сэм",
+     "showed": "заявился",
+     "up": "(частица)",
+     "at": "к",
+     "maya's": "Маи",
+     "apartment": "квартира",
+     "on": "в",
+     "sunday": "воскресенье",
+     "with": "с",
+     "bag": "пакет",
+     "of": "с",
+     "dirty": "грязного",
+     "laundry": "белья",
+     "and": "и",
+     "very": "очень",
+     "serious": "серьёзным",
+     "face": "лицом"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "заявился"
+     }
+    ]
+   },
+   {
+    "text": "\"I need to tell you something,\" he said.",
+    "ru": "«Мне нужно кое-что тебе сказать», — сказал он.",
+    "words": {
+     "i": "мне",
+     "need": "нужно",
+     "to": "(частица)",
+     "tell": "сказать",
+     "you": "тебе",
+     "something": "кое-что",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Please don't freak out.\"",
+    "ru": "«Пожалуйста, не паникуй».",
+    "words": {
+     "please": "пожалуйста",
+     "don't": "не",
+     "freak": "паникуй",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "freak out",
+      "ru": "психовать"
+     }
+    ]
+   },
+   {
+    "text": "\"Is this about money?\" Maya asked.",
+    "ru": "«Это из-за денег?» — спросила Мая.",
+    "words": {
+     "is": "(глагол-связка)",
+     "this": "это",
+     "about": "из-за",
+     "money": "денег",
+     "maya": "Мая",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's always about money.",
+    "ru": "«Всегда дело в деньгах.",
+    "words": {
+     "it's": "дело",
+     "always": "всегда",
+     "about": "в",
+     "money": "деньгах"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But no, not this time.\"",
+    "ru": "Но нет, не в этот раз».",
+    "words": {
+     "but": "но",
+     "no": "нет",
+     "not": "не",
+     "this": "этот",
+     "time": "раз"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo had just gotten home from a night shift and was making pasta, because that's what he does when he's tired.",
+    "ru": "Лео только что пришёл домой после ночной смены и варил пасту, потому что так он делает, когда устал.",
+    "words": {
+     "leo": "Лео",
+     "had": "(вспом. глагол)",
+     "just": "только что",
+     "gotten": "пришёл",
+     "home": "домой",
+     "from": "после",
+     "night": "ночной",
+     "shift": "смены",
+     "and": "и",
+     "was": "(вспом. глагол)",
+     "making": "варил",
+     "pasta": "пасту",
+     "because": "потому что",
+     "that's": "так",
+     "what": "(частица)",
+     "he": "он",
+     "does": "делает",
+     "when": "когда",
+     "he's": "он",
+     "tired": "устал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sit down and eat first,\" he said.",
+    "ru": "«Сначала сядь и поешь», — сказал он.",
+    "words": {
+     "sit": "сядь",
+     "down": "(частица)",
+     "and": "и",
+     "eat": "поешь",
+     "first": "сначала",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "Sit down",
+      "ru": "садись"
+     }
+    ]
+   },
+   {
+    "text": "\"Bad news is easier with garlic bread.\"",
+    "ru": "«Плохие новости легче переживаются с чесночным хлебом».",
+    "words": {
+     "bad": "плохие",
+     "news": "новости",
+     "is": "(глагол-связка)",
+     "easier": "легче",
+     "with": "с",
+     "garlic": "чесночным",
+     "bread": "хлебом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Halfway through dinner, Sam put down his fork.",
+    "ru": "Ближе к середине ужина Сэм отложил вилку.",
+    "words": {
+     "halfway": "ближе к",
+     "through": "(частица)",
+     "dinner": "ужина",
+     "sam": "Сэм",
+     "put": "отложил",
+     "down": "(частица)",
+     "his": "свою",
+     "fork": "вилку"
+    },
+    "phrases": [
+     {
+      "text": "put down",
+      "ru": "отложил"
+     },
+     {
+      "text": "Halfway through",
+      "ru": "на полпути через"
+     }
+    ]
+   },
+   {
+    "text": "\"I want to switch my major.",
+    "ru": "«Я хочу сменить специальность.",
+    "words": {
+     "i": "я",
+     "want": "хочу",
+     "to": "(частица)",
+     "switch": "сменить",
+     "my": "свою",
+     "major": "специальность"
+    },
+    "phrases": []
+   },
+   {
+    "text": "From accounting to animation.\"",
+    "ru": "С бухгалтерского учёта на анимацию».",
+    "words": {
+     "from": "с",
+     "accounting": "бухгалтерского учёта",
+     "to": "на",
+     "animation": "анимацию"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya almost choked.",
+    "ru": "Мая чуть не поперхнулась.",
+    "words": {
+     "maya": "Мая",
+     "almost": "чуть не",
+     "choked": "поперхнулась"
+    },
+    "phrases": [
+     {
+      "text": "almost choked",
+      "ru": "чуть не поперхнулась"
+     }
+    ]
+   },
+   {
+    "text": "\"Wait, you?",
+    "ru": "«Подожди, ты?",
+    "words": {
+     "wait": "подожди",
+     "you": "ты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Spreadsheet?\"",
+    "ru": "Мистер Таблица?»",
+    "words": {
+     "mr": "мистер",
+     "spreadsheet": "Таблица"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I've been drawing since I was twelve,\" Sam said.",
+    "ru": "«Я рисую с двенадцати лет», — сказал Сэм.",
+    "words": {
+     "i've": "я",
+     "been": "(вспом. глагол)",
+     "drawing": "рисую",
+     "since": "с",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "twelve": "двенадцати",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He opened his laptop and played a short clip.",
+    "ru": "Он открыл ноутбук и включил короткий ролик.",
+    "words": {
+     "he": "он",
+     "opened": "открыл",
+     "his": "свой",
+     "laptop": "ноутбук",
+     "and": "и",
+     "played": "включил",
+     "short": "короткий",
+     "clip": "ролик"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A pigeon was trying to steal a french fry from a very tired cat.",
+    "ru": "Голубь пытался стянуть картофель фри у очень уставшего кота.",
+    "words": {
+     "pigeon": "голубь",
+     "was": "(вспом. глагол)",
+     "trying": "пытался",
+     "to": "(частица)",
+     "steal": "стянуть",
+     "french": "картофель",
+     "fry": "фри",
+     "from": "у",
+     "very": "очень",
+     "tired": "уставшего",
+     "cat": "кота"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The pigeon's face was perfect.",
+    "ru": "Мордочка голубя была идеальной.",
+    "words": {
+     "pigeon's": "голубя",
+     "face": "мордочка",
+     "was": "была",
+     "perfect": "идеальной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, that's truly good,\" Leo said.",
+    "ru": "«Ладно, это правда хорошо», — сказал Лео.",
+    "words": {
+     "okay": "ладно",
+     "that's": "это",
+     "truly": "правда",
+     "good": "хорошо",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm not just being nice.\"",
+    "ru": "«Я не просто из вежливости».",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "just": "просто",
+     "being": "(вспом. глагол)",
+     "nice": "из вежливости"
+    },
+    "phrases": [
+     {
+      "text": "being nice",
+      "ru": "из вежливости"
+     }
+    ]
+   },
+   {
+    "text": "\"When did you make this?\" Maya asked.",
+    "ru": "«Когда ты это сделал?» — спросила Мая.",
+    "words": {
+     "when": "когда",
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "make": "сделал",
+     "this": "это",
+     "maya": "Мая",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"At night, when I should've been studying.",
+    "ru": "«Ночью, когда должен был заниматься.",
+    "words": {
+     "at": "ночью",
+     "night": "ночью",
+     "when": "когда",
+     "i": "я",
+     "should've": "должен был",
+     "been": "(вспом. глагол)",
+     "studying": "заниматься"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The concept took five minutes.",
+    "ru": "Сама идея заняла пять минут.",
+    "words": {
+     "concept": "идея",
+     "took": "заняла",
+     "five": "пять",
+     "minutes": "минут"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The rest took three weeks.\"",
+    "ru": "Остальное заняло три недели».",
+    "words": {
+     "rest": "остальное",
+     "took": "заняло",
+     "three": "три",
+     "weeks": "недели"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"So what's the problem?\" Maya asked.",
+    "ru": "«Так в чём проблема?» — спросила Мая.",
+    "words": {
+     "so": "так",
+     "what's": "в чём",
+     "problem": "проблема",
+     "maya": "Мая",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam shrugged.",
+    "ru": "Сэм пожал плечами.",
+    "words": {
+     "sam": "Сэм",
+     "shrugged": "пожал плечами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Mom and Dad think accounting is the reasonable choice.",
+    "ru": "«Мама с папой считают, что бухгалтерия — разумный выбор.",
+    "words": {
+     "mom": "мама",
+     "and": "с",
+     "dad": "папой",
+     "think": "считают",
+     "accounting": "бухгалтерия",
+     "is": "—",
+     "reasonable": "разумный",
+     "choice": "выбор"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every company needs an accountant.",
+    "ru": "Любой компании нужен бухгалтер.",
+    "words": {
+     "every": "любой",
+     "company": "компании",
+     "needs": "нужен",
+     "accountant": "бухгалтер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I initially picked it because it felt safe.",
+    "ru": "Я изначально выбрал его, потому что это казалось безопасным.",
+    "words": {
+     "i": "я",
+     "initially": "изначально",
+     "picked": "выбрал",
+     "it": "его",
+     "because": "потому что",
+     "felt": "казалось",
+     "safe": "безопасным"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I'm good at it.",
+    "ru": "И у меня хорошо получается.",
+    "words": {
+     "and": "и",
+     "i'm": "у меня",
+     "good": "хорошо",
+     "at": "получается",
+     "it": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "good at",
+      "ru": "хорошо получается"
+     }
+    ]
+   },
+   {
+    "text": "I'm just kind of bored.",
+    "ru": "Мне просто как-то скучно.",
+    "words": {
+     "i'm": "мне",
+     "just": "просто",
+     "kind": "как-то",
+     "of": "(частица)",
+     "bored": "скучно"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "как-то"
+     }
+    ]
+   },
+   {
+    "text": "But animation?",
+    "ru": "А анимация?",
+    "words": {
+     "but": "а",
+     "animation": "анимация"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I wouldn't have any real qualifications, just a portfolio.",
+    "ru": "У меня не будет настоящих квалификаций, только портфолио.",
+    "words": {
+     "i": "у меня",
+     "wouldn't": "не будет",
+     "have": "(глагол)",
+     "any": "никаких",
+     "real": "настоящих",
+     "qualifications": "квалификаций",
+     "just": "только",
+     "portfolio": "портфолио"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I'm already broke.\"",
+    "ru": "И у меня уже нет денег».",
+    "words": {
+     "and": "и",
+     "i'm": "у меня",
+     "already": "уже",
+     "broke": "нет денег"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The next morning, Mr. Daniels walked by with Biscuit while Maya and Sam were taking out the trash.",
+    "ru": "На следующее утро мистер Дэниелс прошёл мимо с Бисквитом, пока Мая и Сэм выносили мусор.",
+    "words": {
+     "next": "следующее",
+     "morning": "утро",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "walked": "прошёл",
+     "by": "мимо",
+     "with": "с",
+     "biscuit": "Бисквитом",
+     "while": "пока",
+     "maya": "Мая",
+     "and": "и",
+     "sam": "Сэм",
+     "were": "(вспом. глагол)",
+     "taking": "выносили",
+     "out": "(частица)",
+     "trash": "мусор"
+    },
+    "phrases": [
+     {
+      "text": "taking out",
+      "ru": "выносили"
+     }
+    ]
+   },
+   {
+    "text": "Sam told him everything.",
+    "ru": "Сэм рассказал ему всё.",
+    "words": {
+     "sam": "Сэм",
+     "told": "рассказал",
+     "him": "ему",
+     "everything": "всё"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels listened the whole time, which is a teacher thing.",
+    "ru": "Мистер Дэниелс слушал всё это время, что вполне в духе учителей.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "listened": "слушал",
+     "whole": "всё",
+     "time": "время",
+     "which": "что",
+     "is": "(глагол-связка)",
+     "teacher": "учителей",
+     "thing": "в духе"
+    },
+    "phrases": [
+     {
+      "text": "whole time",
+      "ru": "всё это время"
+     }
+    ]
+   },
+   {
+    "text": "\"I had a student once who was brilliant at chemistry and loved drumming,\" he said.",
+    "ru": "«Однажды у меня был ученик, блестящий в химии и любивший барабаны», — сказал он.",
+    "words": {
+     "i": "у меня",
+     "had": "был",
+     "student": "ученик",
+     "once": "однажды",
+     "who": "который",
+     "was": "был",
+     "brilliant": "блестящий",
+     "at": "в",
+     "chemistry": "химии",
+     "and": "и",
+     "loved": "любивший",
+     "drumming": "барабаны",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He quit the drums because they seemed useless.",
+    "ru": "«Он бросил барабаны, потому что они казались бесполезными.",
+    "words": {
+     "he": "он",
+     "quit": "бросил",
+     "drums": "барабаны",
+     "because": "потому что",
+     "they": "они",
+     "seemed": "казались",
+     "useless": "бесполезными"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Twenty years later, he told me he still thought about it every week.\"",
+    "ru": "Двадцать лет спустя он сказал мне, что до сих пор думает об этом каждую неделю».",
+    "words": {
+     "twenty": "двадцать",
+     "years": "лет",
+     "later": "спустя",
+     "he": "он",
+     "told": "сказал",
+     "me": "мне",
+     "still": "до сих пор",
+     "thought": "думает",
+     "about": "об",
+     "it": "этом",
+     "every": "каждую",
+     "week": "неделю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So I should just go for it?\" Sam asked.",
+    "ru": "«Так мне просто взять и рискнуть?» — спросил Сэм.",
+    "words": {
+     "so": "так",
+     "i": "мне",
+     "should": "(модальный)",
+     "just": "просто",
+     "go": "взять",
+     "for": "(частица)",
+     "it": "и рискнуть",
+     "sam": "Сэм",
+     "asked": "спросил"
+    },
+    "phrases": [
+     {
+      "text": "go for it",
+      "ru": "рискнуть"
+     }
+    ]
+   },
+   {
+    "text": "\"I didn't say that.",
+    "ru": "«Я этого не говорил.",
+    "words": {
+     "i": "я",
+     "didn't": "(вспом. глагол)",
+     "say": "говорил",
+     "that": "этого"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't make any big, bold moves overnight.",
+    "ru": "Не делай никаких больших, смелых шагов за одну ночь.",
+    "words": {
+     "don't": "не",
+     "make": "делай",
+     "any": "никаких",
+     "big": "больших",
+     "bold": "смелых",
+     "moves": "шагов",
+     "overnight": "за одну ночь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Start with one basic class and keep your accounting going.",
+    "ru": "Начни с одного базового курса и продолжай учиться на бухгалтера.",
+    "words": {
+     "start": "начни",
+     "with": "с",
+     "one": "одного",
+     "basic": "базового",
+     "class": "курса",
+     "and": "и",
+     "keep": "продолжай",
+     "your": "(притяж.)",
+     "accounting": "учиться на бухгалтера",
+     "going": "(частица)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Call it a trial.",
+    "ru": "Назови это пробой.",
+    "words": {
+     "call": "назови",
+     "it": "это",
+     "trial": "пробой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can always modify the plan.\"",
+    "ru": "Ты всегда можешь изменить план».",
+    "words": {
+     "you": "ты",
+     "can": "можешь",
+     "always": "всегда",
+     "modify": "изменить",
+     "plan": "план"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Plus,\" he added, \"every animation studio needs someone who can read a budget.",
+    "ru": "«К тому же, — добавил он, — каждой анимационной студии нужен человек, который умеет читать бюджет.",
+    "words": {
+     "plus": "к тому же",
+     "he": "он",
+     "added": "добавил",
+     "every": "каждой",
+     "animation": "анимационной",
+     "studio": "студии",
+     "needs": "нужен",
+     "someone": "человек",
+     "who": "который",
+     "can": "умеет",
+     "read": "читать",
+     "budget": "бюджет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You could incorporate both into your plan.\"",
+    "ru": "Ты мог бы включить оба варианта в свой план».",
+    "words": {
+     "you": "ты",
+     "could": "мог бы",
+     "incorporate": "включить",
+     "both": "оба",
+     "into": "в",
+     "your": "свой",
+     "plan": "план"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit barked, as if he agreed.",
+    "ru": "Бисквит гавкнул, будто соглашаясь.",
+    "words": {
+     "biscuit": "Бисквит",
+     "barked": "гавкнул",
+     "as": "будто",
+     "if": "(частица)",
+     "he": "он",
+     "agreed": "соглашаясь"
+    },
+    "phrases": [
+     {
+      "text": "as if",
+      "ru": "будто"
+     }
+    ]
+   },
+   {
+    "text": "Sam laughed.",
+    "ru": "Сэм рассмеялся.",
+    "words": {
+     "sam": "Сэм",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay.",
+    "ru": "«Ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That actually makes sense.\"",
+    "ru": "Это и правда имеет смысл».",
+    "words": {
+     "that": "это",
+     "actually": "и правда",
+     "makes": "имеет",
+     "sense": "смысл"
+    },
+    "phrases": [
+     {
+      "text": "makes sense",
+      "ru": "имеет смысл"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Monday, Maya sent Sam a text.",
+    "ru": "В понедельник Мая отправила Сэму сообщение.",
+    "words": {
+     "on": "в",
+     "monday": "понедельник",
+     "maya": "Мая",
+     "sent": "отправила",
+     "sam": "Сэму",
+     "text": "сообщение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"My team needs a short animation for the help page in our app.",
+    "ru": "«Моей команде нужна короткая анимация для страницы помощи в нашем приложении.",
+    "words": {
+     "my": "моей",
+     "team": "команде",
+     "needs": "нужна",
+     "short": "короткая",
+     "animation": "анимация",
+     "for": "для",
+     "help": "помощи",
+     "page": "страницы",
+     "in": "в",
+     "our": "нашем",
+     "app": "приложении"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We don't have much money, but my boss loved your pigeon clip.",
+    "ru": "Денег у нас немного, но моему боссу понравился твой ролик с голубем.",
+    "words": {
+     "we": "у нас",
+     "don't": "(отриц.)",
+     "have": "есть",
+     "much": "немного",
+     "money": "денег",
+     "but": "но",
+     "my": "моему",
+     "boss": "боссу",
+     "loved": "понравился",
+     "your": "твой",
+     "pigeon": "голубем",
+     "clip": "ролик"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She said it has a lot of appeal.\" Sam wrote back in two seconds.",
+    "ru": "Она сказала, что в нём много привлекательности». Сэм ответил через две секунды.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "it": "в нём",
+     "has": "есть",
+     "lot": "много",
+     "of": "(частица)",
+     "appeal": "привлекательности",
+     "sam": "Сэм",
+     "wrote": "ответил",
+     "back": "(частица)",
+     "in": "через",
+     "two": "две",
+     "seconds": "секунды"
+    },
+    "phrases": [
+     {
+      "text": "wrote back",
+      "ru": "ответил"
+     }
+    ]
+   },
+   {
+    "text": "\"How much?\"",
+    "ru": "«Сколько?»",
+    "words": {
+     "how": "сколько",
+     "much": "(частица)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Two hundred bucks.\"",
+    "ru": "«Двести баксов».",
+    "words": {
+     "two": "двести",
+     "hundred": "(частица)",
+     "bucks": "баксов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Two hundred bucks is precious to a broke student.",
+    "ru": "«Двести баксов — это очень кстати для студента без гроша.",
+    "words": {
+     "two": "двести",
+     "hundred": "(частица)",
+     "bucks": "баксов",
+     "is": "(глагол-связка)",
+     "precious": "очень кстати",
+     "to": "для",
+     "broke": "без гроша",
+     "student": "студента"
+    },
+    "phrases": [
+     {
+      "text": "broke student",
+      "ru": "студента без гроша"
+     }
+    ]
+   },
+   {
+    "text": "I'm in!\"",
+    "ru": "Я в деле!»",
+    "words": {
+     "i'm": "я",
+     "in": "в деле"
+    },
+    "phrases": [
+     {
+      "text": "I'm in",
+      "ru": "я в деле"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "By Friday, he'd signed up for Intro to Animation and kept his accounting classes.",
+    "ru": "К пятнице он записался на вводный курс по анимации и сохранил занятия по бухгалтерии.",
+    "words": {
+     "by": "к",
+     "friday": "пятнице",
+     "he'd": "он",
+     "signed": "записался",
+     "up": "(частица)",
+     "for": "на",
+     "intro": "вводный",
+     "to": "по",
+     "animation": "анимации",
+     "and": "и",
+     "kept": "сохранил",
+     "his": "свои",
+     "accounting": "бухгалтерии",
+     "classes": "занятия"
+    },
+    "phrases": [
+     {
+      "text": "signed up",
+      "ru": "записался"
+     }
+    ]
+   },
+   {
+    "text": "Leo hung the first draft of the pigeon on the fridge.",
+    "ru": "Лео повесил первый набросок голубя на холодильник.",
+    "words": {
+     "leo": "Лео",
+     "hung": "повесил",
+     "first": "первый",
+     "draft": "набросок",
+     "of": "(частица)",
+     "pigeon": "голубя",
+     "on": "на",
+     "fridge": "холодильник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Look at you,\" Leo said.",
+    "ru": "«Ну надо же, — сказал Лео, — настоящий консультант».",
+    "words": {
+     "look": "ну надо же",
+     "at": "(частица)",
+     "you": "ты",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "Look at you",
+      "ru": "ну надо же"
+     }
+    ]
+   },
+   {
+    "text": "\"A real consultant.\"",
+    "ru": "Настоящий консультант.",
+    "words": {
+     "real": "настоящий",
+     "consultant": "консультант"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't call me that yet,\" Sam said.",
+    "ru": "«Пока не называй меня так», — сказал Сэм.",
+    "words": {
+     "don't": "не",
+     "call": "называй",
+     "me": "меня",
+     "that": "так",
+     "yet": "пока",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But hey, it's my first revenue.\"",
+    "ru": "«Но, эй, это мой первый заработок».",
+    "words": {
+     "but": "но",
+     "hey": "эй",
+     "it's": "это",
+     "my": "мой",
+     "first": "первый",
+     "revenue": "заработок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Great.",
+    "ru": "«Отлично.",
+    "words": {
+     "great": "отлично"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So you're buying dinner.\"",
+    "ru": "Значит, ужин за тобой».",
+    "words": {
+     "so": "значит",
+     "you're": "за тобой",
+     "buying": "ужин",
+     "dinner": "ужин"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I get paid in two weeks.\"",
+    "ru": "«Мне заплатят через две недели».",
+    "words": {
+     "i": "мне",
+     "get": "заплатят",
+     "paid": "(частица)",
+     "in": "через",
+     "two": "две",
+     "weeks": "недели"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya grinned.",
+    "ru": "Мая ухмыльнулась.",
+    "words": {
+     "maya": "Мая",
+     "grinned": "ухмыльнулась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Typical.\"",
+    "ru": "«Ну конечно».",
+    "words": {
+     "typical": "ну конечно"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

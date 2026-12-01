@@ -1,0 +1,1003 @@
+{
+ "id": "biscuit-joins-the-band",
+ "paragraphs": [
+  [
+   {
+    "text": "Three months ago, Maya bought a ukulele at a garage sale for twenty bucks.",
+    "ru": "Три месяца назад Мая купила укулеле на гаражной распродаже за двадцать баксов.",
+    "words": {
+     "three": "три",
+     "months": "месяца",
+     "ago": "назад",
+     "maya": "Мая",
+     "bought": "купила",
+     "ukulele": "укулеле",
+     "at": "на",
+     "garage": "гаражной",
+     "sale": "распродаже",
+     "for": "за",
+     "twenty": "двадцать",
+     "bucks": "баксов"
+    },
+    "phrases": [
+     {
+      "text": "garage sale",
+      "ru": "гаражная распродажа"
+     }
+    ]
+   },
+   {
+    "text": "She'd never played an instrument before, but she figured, how hard could it be?",
+    "ru": "Она никогда раньше не играла на инструменте, но подумала: ну что тут сложного?",
+    "words": {
+     "she'd": "она (никогда не)",
+     "never": "никогда",
+     "played": "играла",
+     "instrument": "инструменте",
+     "before": "раньше",
+     "but": "но",
+     "she": "она",
+     "figured": "подумала",
+     "how": "как",
+     "hard": "сложно",
+     "could": "могло",
+     "it": "это",
+     "be": "быть"
+    },
+    "phrases": [
+     {
+      "text": "how hard could it be",
+      "ru": "что тут сложного"
+     }
+    ]
+   },
+   {
+    "text": "Pretty hard, it turned out.",
+    "ru": "Оказалось, что очень сложно.",
+    "words": {
+     "pretty": "очень",
+     "hard": "сложно",
+     "it": "это",
+     "turned": "оказалось",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "turned out",
+      "ru": "оказалось"
+     }
+    ]
+   },
+   {
+    "text": "She knew four chords and had a lot of confidence she hadn't earned yet.",
+    "ru": "Она знала четыре аккорда и была очень уверена в себе, хотя ещё не заслужила этой уверенности.",
+    "words": {
+     "she": "она",
+     "knew": "знала",
+     "four": "четыре",
+     "chords": "аккорда",
+     "and": "и",
+     "had": "была",
+     "lot": "очень",
+     "of": "(частица)",
+     "confidence": "уверенности",
+     "hadn't": "не",
+     "earned": "заслужила",
+     "yet": "ещё"
+    },
+    "phrases": [
+     {
+      "text": "a lot of",
+      "ru": "очень много"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Can you play something else?\" Leo called from the kitchen.",
+    "ru": "«Можешь сыграть что-нибудь другое?» — крикнул Лео из кухни.",
+    "words": {
+     "can": "можешь",
+     "you": "ты",
+     "play": "сыграть",
+     "something": "что-нибудь",
+     "else": "другое",
+     "leo": "Лео",
+     "called": "крикнул",
+     "from": "из",
+     "kitchen": "кухни"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He was stirring a big pot of chili.",
+    "ru": "Он мешал в большой кастрюле чили.",
+    "words": {
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "stirring": "мешал",
+     "big": "большой",
+     "pot": "кастрюле",
+     "of": "(частица)",
+     "chili": "чили"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And I'm being sincere here.",
+    "ru": "«И я говорю это совершенно серьёзно.",
+    "words": {
+     "and": "и",
+     "i'm": "я",
+     "being": "(вспом. глагол)",
+     "sincere": "серьёзно",
+     "here": "здесь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I love you, but I've heard that same song forty times this week.\"",
+    "ru": "Я тебя люблю, но я уже слышал эту песню сорок раз за эту неделю».",
+    "words": {
+     "i": "я",
+     "love": "люблю",
+     "you": "тебя",
+     "but": "но",
+     "i've": "я уже",
+     "heard": "слышал",
+     "that": "эту",
+     "same": "same",
+     "song": "песню",
+     "forty": "сорок",
+     "times": "раз",
+     "this": "эту",
+     "week": "неделю"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I'm trying to get it right!\"",
+    "ru": "«Я стараюсь выучить её как следует!»",
+    "words": {
+     "i'm": "я",
+     "trying": "стараюсь",
+     "to": "(частица)",
+     "get": "выучить",
+     "it": "её",
+     "right": "как следует"
+    },
+    "phrases": [
+     {
+      "text": "get it right",
+      "ru": "сыграть как надо"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I know.",
+    "ru": "«Знаю.",
+    "words": {
+     "i": "я",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's why I can hum it in my sleep.\"",
+    "ru": "Поэтому я могу напевать её даже во сне».",
+    "words": {
+     "that's": "это",
+     "why": "поэтому",
+     "i": "я",
+     "can": "могу",
+     "hum": "напевать",
+     "it": "её",
+     "in": "(частица)",
+     "my": "мой",
+     "sleep": "сне"
+    },
+    "phrases": [
+     {
+      "text": "in my sleep",
+      "ru": "во сне"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then somebody knocked on the door.",
+    "ru": "Тут в дверь кто-то постучал.",
+    "words": {
+     "then": "тут",
+     "somebody": "кто-то",
+     "knocked": "постучал",
+     "on": "в",
+     "door": "дверь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was Mr. Daniels, with his dog, Biscuit, sitting next to him.",
+    "ru": "Это был мистер Дэниелс со своим псом Бисквитом, который сидел рядом с ним.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "with": "с",
+     "his": "своим",
+     "dog": "псом",
+     "biscuit": "Бисквитом",
+     "sitting": "сидел",
+     "next": "рядом",
+     "to": "с",
+     "him": "ним"
+    },
+    "phrases": [
+     {
+      "text": "sitting next to",
+      "ru": "сидел рядом с"
+     }
+    ]
+   },
+   {
+    "text": "\"Maya, I'm the chairman of the block party committee,\" he said.",
+    "ru": "«Мая, я председатель комитета по организации вечеринки в квартале», — сказал он.",
+    "words": {
+     "maya": "Мая",
+     "i'm": "я",
+     "chairman": "председатель",
+     "of": "по",
+     "block": "квартала",
+     "party": "вечеринки",
+     "committee": "комитета",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "block party",
+      "ru": "вечеринка в квартале"
+     }
+    ]
+   },
+   {
+    "text": "\"Yes, that's a real title.",
+    "ru": "«Да-да, это настоящий титул.",
+    "words": {
+     "yes": "да",
+     "that's": "это",
+     "real": "настоящий",
+     "title": "титул"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And we're short an act for Saturday.",
+    "ru": "А нам в субботу не хватает одного выступающего.",
+    "words": {
+     "and": "а",
+     "we're": "нам",
+     "short": "не хватает",
+     "act": "выступающего",
+     "for": "в",
+     "saturday": "субботу"
+    },
+    "phrases": [
+     {
+      "text": "short an act",
+      "ru": "не хватает выступающего"
+     }
+    ]
+   },
+   {
+    "text": "I've heard you practicing through the wall.\"",
+    "ru": "Я слышал, как ты репетируешь через стену».",
+    "words": {
+     "i've": "я",
+     "heard": "слышал",
+     "you": "ты",
+     "practicing": "репетируешь",
+     "through": "через",
+     "wall": "стену"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Oh no.",
+    "ru": "«Ой, нет.",
+    "words": {
+     "oh": "ой",
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels, I'm not a full-time musician.",
+    "ru": "Мистер Дэниелс, я не музыкант на полную ставку.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "i'm": "я",
+     "not": "не",
+     "full-time": "на полную ставку",
+     "musician": "музыкант"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm not even a part-time one.\"",
+    "ru": "Я даже на полставки не музыкант».",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "even": "даже",
+     "part-time": "на полставки",
+     "one": "музыкант"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Nobody's asking you to be.",
+    "ru": "«Никто не просит тебя им становиться.",
+    "words": {
+     "nobody's": "никто",
+     "asking": "просит",
+     "you": "тебя",
+     "to": "(частица)",
+     "be": "становиться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Do me a favor and just think about it.",
+    "ru": "Сделай одолжение, просто подумай об этом.",
+    "words": {
+     "do": "(повел. наклонение)",
+     "me": "мне",
+     "favor": "одолжение",
+     "and": "и",
+     "just": "просто",
+     "think": "подумай",
+     "about": "об",
+     "it": "этом"
+    },
+    "phrases": [
+     {
+      "text": "do me a favor",
+      "ru": "сделай одолжение"
+     }
+    ]
+   },
+   {
+    "text": "I'll accompany you on my harmonica.",
+    "ru": "Я буду аккомпанировать тебе на губной гармошке.",
+    "words": {
+     "i'll": "я буду",
+     "accompany": "аккомпанировать",
+     "you": "тебе",
+     "on": "на",
+     "my": "моей",
+     "harmonica": "губной гармошке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I mostly play old blues, nothing contemporary, but we'll figure it out.\"",
+    "ru": "Я в основном играю старый блюз, ничего современного, но мы что-нибудь придумаем».",
+    "words": {
+     "i": "я",
+     "mostly": "в основном",
+     "play": "играю",
+     "old": "старый",
+     "blues": "блюз",
+     "nothing": "ничего",
+     "contemporary": "современного",
+     "but": "но",
+     "we'll": "мы",
+     "figure": "придумаем",
+     "it": "(частица)",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "figure it out",
+      "ru": "разобраться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya wanted to say no, but he looked so hopeful.",
+    "ru": "Мая хотела отказаться, но он смотрел так с надеждой.",
+    "words": {
+     "maya": "Мая",
+     "wanted": "хотела",
+     "to": "(частица)",
+     "say": "сказать",
+     "no": "нет",
+     "but": "но",
+     "he": "он",
+     "looked": "смотрел",
+     "so": "так",
+     "hopeful": "с надеждой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay.",
+    "ru": "«Ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I'm not going to master anything by Saturday.\"",
+    "ru": "Но я не собираюсь освоить ничего к субботе».",
+    "words": {
+     "but": "но",
+     "i'm": "я",
+     "not": "не",
+     "going": "собираюсь",
+     "to": "(частица)",
+     "master": "освоить",
+     "anything": "ничего",
+     "by": "к",
+     "saturday": "субботе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Good.",
+    "ru": "«Отлично.",
+    "words": {
+     "good": "отлично"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mastering things is overrated.",
+    "ru": "Осваивать что-то переоценивают.",
+    "words": {
+     "mastering": "осваивать",
+     "things": "что-то",
+     "is": "(вспом. глагол)",
+     "overrated": "переоценивают"
+    },
+    "phrases": []
+   },
+   {
+    "text": "First, we establish a routine.",
+    "ru": "Сначала мы введём распорядок.",
+    "words": {
+     "first": "сначала",
+     "we": "мы",
+     "establish": "введём",
+     "routine": "распорядок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Twenty minutes a day on my porch.\"",
+    "ru": "Двадцать минут в день на моём крыльце».",
+    "words": {
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "day": "в день",
+     "on": "на",
+     "my": "моём",
+     "porch": "крыльце"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They practiced all week.",
+    "ru": "Всю неделю они репетировали.",
+    "words": {
+     "they": "они",
+     "practiced": "репетировали",
+     "all": "всю",
+     "week": "неделю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya did fine when it was just the two of them, but every time she thought about people watching, her hands got sweaty.",
+    "ru": "Когда они были вдвоём, у Маи всё получалось, но каждый раз, когда она думала о том, что люди смотрят, ладони у неё потели.",
+    "words": {
+     "maya": "Мая",
+     "did": "(вспом. глагол)",
+     "fine": "получалось",
+     "when": "когда",
+     "it": "(частица)",
+     "was": "были",
+     "just": "только",
+     "two": "вдвоём",
+     "of": "(частица)",
+     "them": "(частица)",
+     "but": "но",
+     "every": "каждый",
+     "time": "раз",
+     "she": "она",
+     "thought": "думала",
+     "about": "о",
+     "people": "люди",
+     "watching": "смотрят",
+     "her": "у неё",
+     "hands": "ладони",
+     "got": "стали",
+     "sweaty": "потными"
+    },
+    "phrases": [
+     {
+      "text": "did fine",
+      "ru": "справлялась"
+     }
+    ]
+   },
+   {
+    "text": "\"That's the barrier,\" Mr. Daniels said.",
+    "ru": "«Вот в чём проблема», — сказал мистер Дэниелс.",
+    "words": {
+     "that's": "вот",
+     "barrier": "проблема",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Here's a secret from forty years of teaching.",
+    "ru": "«Вот вам секрет из сорока лет преподавания.",
+    "words": {
+     "here's": "вот",
+     "secret": "секрет",
+     "from": "из",
+     "forty": "сорока",
+     "years": "лет",
+     "of": "(частица)",
+     "teaching": "преподавания"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every spectator wants you to do well.",
+    "ru": "Каждый зритель хочет, чтобы у тебя всё получилось.",
+    "words": {
+     "every": "каждый",
+     "spectator": "зритель",
+     "wants": "хочет",
+     "you": "тебя",
+     "to": "(частица)",
+     "do": "(частица)",
+     "well": "хорошо"
+    },
+    "phrases": [
+     {
+      "text": "do well",
+      "ru": "справиться"
+     }
+    ]
+   },
+   {
+    "text": "Nobody comes to watch someone fail.\"",
+    "ru": "Никто не приходит смотреть, как кто-то провалится».",
+    "words": {
+     "nobody": "никто",
+     "comes": "приходит",
+     "to": "(частица)",
+     "watch": "смотреть",
+     "someone": "кто-то",
+     "fail": "провалится"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit howled whenever they hit a minor chord, which was kind of distracting.",
+    "ru": "Бисквит выл каждый раз, когда они брали минорный аккорд, и это было довольно отвлекающе.",
+    "words": {
+     "biscuit": "Бисквит",
+     "howled": "выл",
+     "whenever": "каждый раз, когда",
+     "they": "они",
+     "hit": "брали",
+     "minor": "минорный",
+     "chord": "аккорд",
+     "which": "что",
+     "was": "было",
+     "kind": "довольно",
+     "of": "(частица)",
+     "distracting": "отвлекающе"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "довольно"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels just shrugged.",
+    "ru": "Мистер Дэниелс только пожал плечами.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "just": "только",
+     "shrugged": "пожал плечами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He's got opinions.\"",
+    "ru": "«У него есть свое мнение».",
+    "words": {
+     "he's": "у него",
+     "got": "есть",
+     "opinions": "мнение"
+    },
+    "phrases": [
+     {
+      "text": "got opinions",
+      "ru": "есть свое мнение"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Saturday, half the neighborhood sat on lawn chairs in the street.",
+    "ru": "В субботу полрайона сидело на складных стульях прямо на улице.",
+    "words": {
+     "on": "в",
+     "saturday": "субботу",
+     "half": "полрайона",
+     "neighborhood": "района",
+     "sat": "сидело",
+     "lawn": "складных",
+     "chairs": "стульях",
+     "in": "на",
+     "street": "улице"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo showed up with a tray of chili cups.",
+    "ru": "Лео пришёл с подносом стаканчиков чили.",
+    "words": {
+     "leo": "Лео",
+     "showed": "пришёл",
+     "up": "(частица)",
+     "with": "с",
+     "tray": "подносом",
+     "of": "(частица)",
+     "chili": "чили",
+     "cups": "стаканчиков"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "пришёл"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm here to witness history,\" he whispered.",
+    "ru": "«Я здесь, чтобы стать свидетелем истории», — прошептал он.",
+    "words": {
+     "i'm": "я",
+     "here": "здесь",
+     "to": "(частица)",
+     "witness": "стать свидетелем",
+     "history": "истории",
+     "he": "он",
+     "whispered": "прошептал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya sat down, looked at all the faces, and her mind went completely blank.",
+    "ru": "Мая села, оглядела все лица, и в голове у неё стало совершенно пусто.",
+    "words": {
+     "maya": "Мая",
+     "sat": "села",
+     "down": "(частица)",
+     "looked": "оглядела",
+     "at": "(частица)",
+     "all": "все",
+     "faces": "лица",
+     "and": "и",
+     "her": "у неё",
+     "mind": "голове",
+     "went": "стало",
+     "completely": "совершенно",
+     "blank": "пусто"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It got deadly quiet.",
+    "ru": "Стало жутко тихо.",
+    "words": {
+     "it": "(частица)",
+     "got": "стало",
+     "deadly": "жутко",
+     "quiet": "тихо"
+    },
+    "phrases": [
+     {
+      "text": "deadly quiet",
+      "ru": "жутко тихо"
+     }
+    ]
+   },
+   {
+    "text": "Her fingers wouldn't move.",
+    "ru": "Пальцы не слушались.",
+    "words": {
+     "her": "пальцы",
+     "fingers": "пальцы",
+     "wouldn't": "не слушались",
+     "move": "двигаться"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then Biscuit lifted his head and let out a long, sad howl, right on time.",
+    "ru": "Тут Бисквит поднял голову и протяжно, печально завыл, как раз вовремя.",
+    "words": {
+     "then": "тут",
+     "biscuit": "Бисквит",
+     "lifted": "поднял",
+     "his": "свою",
+     "head": "голову",
+     "and": "и",
+     "let": "(частица)",
+     "out": "(частица)",
+     "long": "протяжно",
+     "sad": "печально",
+     "howl": "завыл",
+     "right": "как раз",
+     "on": "(частица)",
+     "time": "вовремя"
+    },
+    "phrases": [
+     {
+      "text": "right on time",
+      "ru": "как раз вовремя"
+     }
+    ]
+   },
+   {
+    "text": "Everybody burst out laughing.",
+    "ru": "Все расхохотались.",
+    "words": {
+     "everybody": "все",
+     "burst": "расхохотались",
+     "out": "(частица)",
+     "laughing": "расхохотались"
+    },
+    "phrases": [
+     {
+      "text": "burst out laughing",
+      "ru": "расхохотались"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels started the harmonica, and Maya's shoulders finally relaxed.",
+    "ru": "Мистер Дэниелс заиграл на губной гармошке, и плечи Маи наконец расслабились.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "started": "заиграл",
+     "harmonica": "губной гармошке",
+     "and": "и",
+     "maya's": "плечи Маи",
+     "shoulders": "плечи",
+     "finally": "наконец",
+     "relaxed": "расслабились"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Once she got in the zone, she played the whole song without a single mistake.",
+    "ru": "Как только она вошла в ритм, она сыграла всю песню без единой ошибки.",
+    "words": {
+     "once": "как только",
+     "she": "она",
+     "got": "вошла",
+     "in": "в",
+     "zone": "ритм",
+     "played": "сыграла",
+     "whole": "всю",
+     "song": "песню",
+     "without": "без",
+     "single": "единой",
+     "mistake": "ошибки"
+    },
+    "phrases": [
+     {
+      "text": "in the zone",
+      "ru": "в ритме"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit howled on every chorus.",
+    "ru": "Бисквит выл на каждом припеве.",
+    "words": {
+     "biscuit": "Бисквит",
+     "howled": "выл",
+     "on": "на",
+     "every": "каждом",
+     "chorus": "припеве"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Afterward, people were lining up to pet the star of the show.",
+    "ru": "После выступления люди выстроились в очередь, чтобы погладить звезду шоу.",
+    "words": {
+     "afterward": "после",
+     "people": "люди",
+     "were": "(вспом. глагол)",
+     "lining": "выстроились",
+     "up": "(частица)",
+     "to": "(частица)",
+     "pet": "погладить",
+     "star": "звезду",
+     "of": "(частица)",
+     "show": "шоу"
+    },
+    "phrases": [
+     {
+      "text": "lining up",
+      "ru": "выстроились в очередь"
+     }
+    ]
+   },
+   {
+    "text": "\"That dog's going to be a household name,\" Mr. Daniels said proudly.",
+    "ru": "«Этот пёс скоро станет известен всем», — гордо сказал мистер Дэниелс.",
+    "words": {
+     "that": "этот",
+     "dog's": "пёс",
+     "going": "станет",
+     "to": "(частица)",
+     "be": "(частица)",
+     "household": "известен всем",
+     "name": "(частица)",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "proudly": "гордо"
+    },
+    "phrases": [
+     {
+      "text": "household name",
+      "ru": "известное имя"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Honestly, he's way better than me,\" Maya said.",
+    "ru": "«Честно говоря, он намного лучше меня», — сказала Мая.",
+    "words": {
+     "honestly": "честно говоря",
+     "he's": "он",
+     "way": "намного",
+     "better": "лучше",
+     "than": "чем",
+     "me": "меня",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "way better",
+      "ru": "намного лучше"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Don't sell yourself short,\" Leo said, handing her a cup of chili.",
+    "ru": "«Не прибедняйся», — сказал Лео, передавая ей стаканчик чили.",
+    "words": {
+     "don't": "не",
+     "sell": "прибедняйся",
+     "yourself": "(частица)",
+     "short": "(частица)",
+     "leo": "Лео",
+     "said": "сказал",
+     "handing": "передавая",
+     "her": "ей",
+     "cup": "стаканчик",
+     "of": "(частица)",
+     "chili": "чили"
+    },
+    "phrases": [
+     {
+      "text": "sell yourself short",
+      "ru": "прибедняться, недооценивать себя"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, maybe a little.",
+    "ru": "«Ну ладно, может, немного.",
+    "words": {
+     "okay": "ладно",
+     "maybe": "может",
+     "little": "немного"
+    },
+    "phrases": [
+     {
+      "text": "maybe a little",
+      "ru": "может, немного"
+     }
+    ]
+   },
+   {
+    "text": "But you've got four chords and a great dog.",
+    "ru": "Но у вас есть четыре аккорда и отличная собака.",
+    "words": {
+     "but": "но",
+     "you've": "у вас",
+     "got": "есть",
+     "four": "четыре",
+     "chords": "аккорда",
+     "and": "и",
+     "great": "отличная",
+     "dog": "собака"
+    },
+    "phrases": [
+     {
+      "text": "got four chords",
+      "ru": "есть четыре аккорда"
+     }
+    ]
+   },
+   {
+    "text": "Next year, we should call you guys the Biscuit Band.\"",
+    "ru": "В следующем году нам стоит назваться «Группа Бисквит».»",
+    "words": {
+     "next": "в следующем",
+     "year": "году",
+     "we": "нам",
+     "should": "стоит",
+     "call": "назваться",
+     "you": "(частица)",
+     "guys": "(частица)",
+     "biscuit": "Бисквит",
+     "band": "группа"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

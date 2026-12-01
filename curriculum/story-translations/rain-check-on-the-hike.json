@@ -1,0 +1,972 @@
+{
+ "id": "rain-check-on-the-hike",
+ "paragraphs": [
+  [
+   {
+    "text": "On Friday at lunch, Priya looked at her phone and frowned.",
+    "ru": "В пятницу за обедом Прия посмотрела на телефон и нахмурилась.",
+    "words": {
+     "on": "(предлог, в пятницу)",
+     "friday": "пятница",
+     "at": "(предлог, за)",
+     "lunch": "обед",
+     "priya": "Прия",
+     "looked": "посмотрела",
+     "her": "свой",
+     "phone": "телефон",
+     "and": "и",
+     "frowned": "нахмурилась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maya, I hate to say it, but the weather's not looking good.\"",
+    "ru": "«Мая, мне неприятно это говорить, но погода выглядит не очень.»",
+    "words": {
+     "maya": "Мая",
+     "i": "я",
+     "hate": "не люблю",
+     "to": "(частица, перед глаголом)",
+     "say": "говорить",
+     "it": "это",
+     "but": "но",
+     "weather's": "погода",
+     "not": "не",
+     "looking": "выглядит",
+     "good": "хорошо"
+    },
+    "phrases": [
+     {
+      "text": "hate to say it",
+      "ru": "неприятно это говорить"
+     },
+     {
+      "text": "looking good",
+      "ru": "выглядит хорошо"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"For our hike?\" Maya asked.",
+    "ru": "«Для нашего похода?» — спросила Мая.",
+    "words": {
+     "for": "для",
+     "our": "наш",
+     "hike": "поход",
+     "maya": "Мая",
+     "asked": "спросила"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Yep.",
+    "ru": "«Ага.",
+    "words": {
+     "yep": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If I'm reading this correctly, it's going to rain all day Saturday.",
+    "ru": "Если я правильно понимаю, весь день в субботу будет лить дождь.",
+    "words": {
+     "if": "если",
+     "i'm": "я",
+     "reading": "читаю (понимаю)",
+     "this": "это",
+     "correctly": "правильно",
+     "it's": "будет",
+     "going": "(вспом. глагол)",
+     "to": "(частица, перед глаголом)",
+     "rain": "лить дождь",
+     "all": "весь",
+     "day": "день",
+     "saturday": "суббота"
+    },
+    "phrases": [
+     {
+      "text": "going to rain",
+      "ru": "будет лить дождь"
+     }
+    ]
+   },
+   {
+    "text": "Thunder is likely after noon.\"",
+    "ru": "После полудня, скорее всего, будет гроза.»",
+    "words": {
+     "thunder": "гроза",
+     "is": "будет",
+     "likely": "вероятно",
+     "after": "после",
+     "noon": "полудень"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Seriously?",
+    "ru": "«Серьёзно?",
+    "words": {
+     "seriously": "серьёзно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's so cruel.",
+    "ru": "Это так обидно.",
+    "words": {
+     "that's": "это",
+     "so": "так",
+     "cruel": "жестоко"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We've had this planned for a month!\" Maya said.",
+    "ru": "Мы это планировали целый месяц!» — сказала Мая.",
+    "words": {
+     "we've": "(вспом. глагол)",
+     "had": "(вспом. глагол)",
+     "this": "это",
+     "planned": "спланировали",
+     "for": "(предлог, на)",
+     "month": "месяц",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I know.",
+    "ru": "«Знаю.",
+    "words": {
+     "i": "я",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I even packed a bag already,\" Priya said.",
+    "ru": "Я даже уже собрала рюкзак», — сказала Прия.",
+    "words": {
+     "i": "я",
+     "even": "даже",
+     "packed": "собрала",
+     "bag": "рюкзак",
+     "already": "уже",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have sunflower seeds and everything.\"",
+    "ru": "«У меня даже семечки подсолнуха есть и всё такое.»",
+    "words": {
+     "i": "у меня",
+     "have": "есть",
+     "sunflower": "подсолнуха",
+     "seeds": "семечки",
+     "and": "и",
+     "everything": "всё"
+    },
+    "phrases": [
+     {
+      "text": "and everything",
+      "ru": "и всё такое"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya thought for a second.",
+    "ru": "Мая задумалась на секунду.",
+    "words": {
+     "maya": "Мая",
+     "thought": "задумалась",
+     "for": "(предлог, на)",
+     "second": "секунду"
+    },
+    "phrases": [
+     {
+      "text": "thought for a second",
+      "ru": "задумалась на секунду"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, I do have one idea.",
+    "ru": "«Ладно, у меня есть одна идея.",
+    "words": {
+     "okay": "ладно",
+     "i": "у меня",
+     "do": "(вспом. глагол, для усиления)",
+     "have": "есть",
+     "one": "одна",
+     "idea": "идея"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's a new pizza place in central Austin with a coal oven.",
+    "ru": "В центре Остина открылась новая пиццерия с угольной печью.",
+    "words": {
+     "there's": "есть",
+     "new": "новая",
+     "pizza": "пицца",
+     "place": "заведение",
+     "in": "в",
+     "central": "центральной",
+     "austin": "Остин",
+     "with": "с",
+     "coal": "угольной",
+     "oven": "печью"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I've wanted to try it forever, but I never booked anything.\"",
+    "ru": "Я сто лет хотела её попробовать, но так и не собралась.»",
+    "words": {
+     "i've": "(вспом. глагол)",
+     "wanted": "хотела",
+     "to": "(частица, перед глаголом)",
+     "try": "попробовать",
+     "it": "её",
+     "forever": "сто лет",
+     "but": "но",
+     "i": "я",
+     "never": "так и не",
+     "booked": "забронировала",
+     "anything": "ничего"
+    },
+    "phrases": [
+     {
+      "text": "wanted to try it forever",
+      "ru": "сто лет хотела её попробовать"
+     },
+     {
+      "text": "never booked anything",
+      "ru": "так и не собралась"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Priya laughed.",
+    "ru": "Прия рассмеялась.",
+    "words": {
+     "priya": "Прия",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm all in favor of pizza.",
+    "ru": "«Я за пиццу обеими руками.",
+    "words": {
+     "i'm": "я",
+     "all": "полностью",
+     "in": "(предлог, за)",
+     "favor": "за",
+     "of": "(предлог)",
+     "pizza": "пиццу"
+    },
+    "phrases": [
+     {
+      "text": "all in favor of",
+      "ru": "полностью за"
+     }
+    ]
+   },
+   {
+    "text": "Let's do it.\"",
+    "ru": "Давай так и сделаем».",
+    "words": {
+     "let's": "давай",
+     "do": "сделаем",
+     "it": "так"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So on Saturday, they sat inside by the window and watched the rain come down.",
+    "ru": "Так что в субботу они сидели внутри у окна и смотрели, как льёт дождь.",
+    "words": {
+     "so": "так что",
+     "on": "(предлог, в)",
+     "saturday": "субботу",
+     "they": "они",
+     "sat": "сидели",
+     "inside": "внутри",
+     "by": "у",
+     "window": "окна",
+     "and": "и",
+     "watched": "смотрели",
+     "rain": "дождь",
+     "come": "(частица, как)",
+     "down": "льёт"
+    },
+    "phrases": [
+     {
+      "text": "come down",
+      "ru": "лить (о дожде)"
+     }
+    ]
+   },
+   {
+    "text": "The pizza was incredible.",
+    "ru": "Пицца была потрясающей.",
+    "words": {
+     "pizza": "пицца",
+     "was": "была",
+     "incredible": "потрясающей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The crust was crispy and a little smoky.",
+    "ru": "Корочка была хрустящей и слегка с дымком.",
+    "words": {
+     "crust": "корочка",
+     "was": "была",
+     "crispy": "хрустящей",
+     "and": "и",
+     "little": "слегка",
+     "smoky": "с дымком"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, personally, I'm not even sad about the hike anymore,\" Maya said with her mouth full.",
+    "ru": "«Ну, честно говоря, я уже даже не расстроена из-за похода», — сказала Мая с набитым ртом.",
+    "words": {
+     "okay": "ну",
+     "personally": "честно говоря",
+     "i'm": "я",
+     "not": "не",
+     "even": "даже",
+     "sad": "расстроена",
+     "about": "из-за",
+     "hike": "похода",
+     "anymore": "уже",
+     "maya": "Мая",
+     "said": "сказала",
+     "with": "с",
+     "her": "её",
+     "mouth": "ртом",
+     "full": "набитым"
+    },
+    "phrases": [
+     {
+      "text": "not even sad about",
+      "ru": "даже не расстроена из-за"
+     },
+     {
+      "text": "with her mouth full",
+      "ru": "с набитым ртом"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Don't tell the mountain,\" Priya said.",
+    "ru": "«Только горе не говори», — сказала Прия.",
+    "words": {
+     "don't": "не",
+     "tell": "говори",
+     "mountain": "горе",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "don't tell the mountain",
+      "ru": "только горе не говори"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "When they got home, Mr. Daniels was on his porch with his dog, Biscuit, looking at the sky.",
+    "ru": "Когда они пришли домой, мистер Дэниелс сидел на крыльце со своей собакой Бисквит и смотрел на небо.",
+    "words": {
+     "when": "когда",
+     "they": "они",
+     "got": "пришли",
+     "home": "домой",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "сидел",
+     "on": "на",
+     "his": "своём",
+     "porch": "крыльце",
+     "with": "с",
+     "dog": "собакой",
+     "biscuit": "Бисквит",
+     "looking": "смотрел",
+     "at": "на",
+     "sky": "небо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hey, you two!",
+    "ru": "«Эй, вы двое!",
+    "words": {
+     "hey": "эй",
+     "you": "вы",
+     "two": "двое"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Not hiking today?\"",
+    "ru": "Сегодня без похода?»",
+    "words": {
+     "not": "(частица, без)",
+     "hiking": "похода",
+     "today": "сегодня"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Rain,\" Maya said.",
+    "ru": "«Дождь», — сказала Мая.",
+    "words": {
+     "rain": "дождь",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"What about you?",
+    "ru": "«А у вас?",
+    "words": {
+     "what": "а",
+     "about": "(частица, а у)",
+     "you": "вас"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Any big plans?\"",
+    "ru": "Какие-нибудь большие планы?»",
+    "words": {
+     "any": "какие-нибудь",
+     "big": "большие",
+     "plans": "планы"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I'm hosting a movie afternoon tomorrow,\" he said.",
+    "ru": "«Завтра днём устраиваю киновечер», — сказал он.",
+    "words": {
+     "i'm": "я",
+     "hosting": "устраиваю",
+     "movie": "киновечер",
+     "afternoon": "днём",
+     "tomorrow": "завтра",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Old-fashioned western, popcorn, the whole thing.",
+    "ru": "«Старый добрый вестерн, попкорн, всё как полагается.",
+    "words": {
+     "old-fashioned": "старый добрый",
+     "western": "вестерн",
+     "popcorn": "попкорн",
+     "whole": "всё",
+     "thing": "как полагается"
+    },
+    "phrases": [
+     {
+      "text": "the whole thing",
+      "ru": "всё как полагается"
+     }
+    ]
+   },
+   {
+    "text": "You should come.",
+    "ru": "Вам стоит прийти.",
+    "words": {
+     "you": "вам",
+     "should": "стоит",
+     "come": "прийти"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit's going to be there, so you can't say no.\"",
+    "ru": "Бисквит тоже будет, так что отказы не принимаются».",
+    "words": {
+     "biscuit's": "Бисквит",
+     "going": "(вспом. глагол)",
+     "to": "(частица, перед глаголом)",
+     "be": "будет",
+     "there": "там",
+     "so": "так что",
+     "you": "вы",
+     "can't": "не можете",
+     "say": "сказать",
+     "no": "нет"
+    },
+    "phrases": [
+     {
+      "text": "can't say no",
+      "ru": "отказы не принимаются"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya looked at Priya.",
+    "ru": "Мая посмотрела на Прию.",
+    "words": {
+     "maya": "Мая",
+     "looked": "посмотрела",
+     "at": "на",
+     "priya": "Прию"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Neither of them was really into westerns, but it sounded kind of peaceful, so they said yes.",
+    "ru": "Ни одна из них особо не любила вестерны, но звучало это довольно умиротворяюще, так что они согласились.",
+    "words": {
+     "neither": "ни одна",
+     "of": "из",
+     "them": "них",
+     "was": "не",
+     "really": "особо",
+     "into": "любила",
+     "westerns": "вестерны",
+     "but": "но",
+     "it": "это",
+     "sounded": "звучало",
+     "kind": "довольно",
+     "peaceful": "умиротворяюще",
+     "so": "так что",
+     "they": "они",
+     "said": "сказали",
+     "yes": "да"
+    },
+    "phrases": [
+     {
+      "text": "into westerns",
+      "ru": "любила вестерны"
+     },
+     {
+      "text": "kind of",
+      "ru": "довольно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Sunday, the rain was still coming down.",
+    "ru": "В воскресенье дождь всё ещё лил.",
+    "words": {
+     "on": "в",
+     "sunday": "воскресенье",
+     "rain": "дождь",
+     "was": "был",
+     "still": "всё ещё",
+     "coming": "лил",
+     "down": "(частица, вниз)"
+    },
+    "phrases": [
+     {
+      "text": "still coming down",
+      "ru": "всё ещё лил"
+     }
+    ]
+   },
+   {
+    "text": "They sat on Mr. Daniels' couch with a huge bowl of popcorn, and Biscuit fell asleep on Maya's feet.",
+    "ru": "Они сидели на диване мистера Дэниелса с огромной миской попкорна, а Бисквит уснул у Маи в ногах.",
+    "words": {
+     "they": "они",
+     "sat": "сидели",
+     "on": "на",
+     "mr": "мистера",
+     "daniels": "Дэниелса",
+     "couch": "диване",
+     "with": "с",
+     "huge": "огромной",
+     "bowl": "миской",
+     "of": "(предлог, с)",
+     "popcorn": "попкорна",
+     "and": "а",
+     "biscuit": "Бисквит",
+     "fell": "уснул",
+     "asleep": "уснул",
+     "maya's": "Маи",
+     "feet": "ногах"
+    },
+    "phrases": [
+     {
+      "text": "fell asleep",
+      "ru": "уснул"
+     }
+    ]
+   },
+   {
+    "text": "\"Honestly, this isn't bad,\" Priya whispered.",
+    "ru": "«Честно говоря, неплохо», — прошептала Прия.",
+    "words": {
+     "honestly": "честно говоря",
+     "this": "это",
+     "isn't": "не",
+     "bad": "плохо",
+     "priya": "Прия",
+     "whispered": "прошептала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The horses are great.\"",
+    "ru": "«Лошади классные.»",
+    "words": {
+     "horses": "лошади",
+     "are": "(связка)",
+     "great": "классные"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "After the movie, Maya got out her phone.",
+    "ru": "После фильма Мая достала телефон.",
+    "words": {
+     "after": "после",
+     "movie": "фильма",
+     "maya": "Мая",
+     "got": "достала",
+     "out": "(частица, достала)",
+     "her": "свой",
+     "phone": "телефон"
+    },
+    "phrases": [
+     {
+      "text": "got out",
+      "ru": "достала"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, while we're here, let's talk about our next vacation.",
+    "ru": "«Ладно, раз уж мы здесь, давай обсудим наш следующий отпуск.",
+    "words": {
+     "okay": "ладно",
+     "while": "раз уж",
+     "we're": "мы",
+     "here": "здесь",
+     "let's": "давай",
+     "talk": "обсудим",
+     "about": "(предлог, о)",
+     "our": "наш",
+     "next": "следующий",
+     "vacation": "отпуск"
+    },
+    "phrases": [
+     {
+      "text": "while we're here",
+      "ru": "раз уж мы здесь"
+     }
+    ]
+   },
+   {
+    "text": "I'm thinking Lisbon.",
+    "ru": "Я думаю про Лиссабон.",
+    "words": {
+     "i'm": "я",
+     "thinking": "думаю",
+     "lisbon": "Лиссабон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I found some cheap flights.",
+    "ru": "Я нашла дешёвые билеты.",
+    "words": {
+     "i": "я",
+     "found": "нашла",
+     "some": "несколько",
+     "cheap": "дешёвые",
+     "flights": "билеты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We'd fly economy, but I don't care.\"",
+    "ru": "Полетим эконом-классом, но мне всё равно.»",
+    "words": {
+     "we'd": "полетим",
+     "fly": "полетим",
+     "economy": "эконом-классом",
+     "but": "но",
+     "i": "мне",
+     "don't": "не",
+     "care": "важно"
+    },
+    "phrases": [
+     {
+      "text": "don't care",
+      "ru": "всё равно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Lisbon would be amazing,\" Priya said.",
+    "ru": "«Лиссабон был бы потрясающим», — сказала Прия.",
+    "words": {
+     "lisbon": "Лиссабон",
+     "would": "был бы",
+     "be": "быть",
+     "amazing": "потрясающим",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I've never been to a foreign country where I couldn't read the signs.\"",
+    "ru": "«Я никогда не была в стране, где не могла бы читать вывески.»",
+    "words": {
+     "i've": "я",
+     "never": "никогда",
+     "been": "была",
+     "to": "в",
+     "foreign": "иностранной",
+     "country": "стране",
+     "where": "где",
+     "i": "я",
+     "couldn't": "не могла",
+     "read": "читать",
+     "signs": "вывески"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels looked up.",
+    "ru": "Мистер Дэниелс поднял голову.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "looked": "поднял",
+     "up": "(частица, вверх)"
+    },
+    "phrases": [
+     {
+      "text": "looked up",
+      "ru": "поднял голову"
+     }
+    ]
+   },
+   {
+    "text": "\"Do you guys have passports?",
+    "ru": "«У вас у всех есть паспорта?",
+    "words": {
+     "do": "(вспом. глагол)",
+     "you": "вы",
+     "guys": "все",
+     "have": "есть",
+     "passports": "паспорта"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't get careless about that.",
+    "ru": "Не отнеситесь к этому легкомысленно.",
+    "words": {
+     "don't": "не",
+     "get": "отнеситесь",
+     "careless": "легкомысленно",
+     "about": "к",
+     "that": "этому"
+    },
+    "phrases": [
+     {
+      "text": "get careless about",
+      "ru": "отнестись легкомысленно к"
+     }
+    ]
+   },
+   {
+    "text": "Check the date first.\"",
+    "ru": "Сначала проверьте срок».",
+    "words": {
+     "check": "проверьте",
+     "date": "срок",
+     "first": "сначала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Mine's fine,\" Maya said.",
+    "ru": "«Мой в порядке», — сказала Мая.",
+    "words": {
+     "mine's": "мой",
+     "fine": "в порядке",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But when she got home, she opened her desk drawer and checked.",
+    "ru": "Но, вернувшись домой, она открыла ящик стола и проверила.",
+    "words": {
+     "but": "но",
+     "when": "когда",
+     "she": "она",
+     "got": "вернувшись",
+     "home": "домой",
+     "opened": "открыла",
+     "her": "свой",
+     "desk": "стола",
+     "drawer": "ящик",
+     "and": "и",
+     "checked": "проверила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It had expired in March.",
+    "ru": "Срок его действия истёк в марте.",
+    "words": {
+     "it": "он",
+     "had": "(вспом. глагол)",
+     "expired": "истёк",
+     "in": "в",
+     "march": "марте"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She sent Priya a text right away: \"Good news and bad news.",
+    "ru": "Она сразу написала Прие сообщение: «Есть хорошая и плохая новость.",
+    "words": {
+     "she": "она",
+     "sent": "написала",
+     "priya": "Прие",
+     "text": "сообщение",
+     "right": "сразу",
+     "away": "(частица, сразу)",
+     "good": "хорошая",
+     "news": "новость",
+     "and": "и",
+     "bad": "плохая"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу"
+     }
+    ]
+   },
+   {
+    "text": "Good news: we have a vacation idea.",
+    "ru": "Хорошая новость: у нас есть идея для отпуска.",
+    "words": {
+     "good": "хорошая",
+     "news": "новость",
+     "we": "у нас",
+     "have": "есть",
+     "vacation": "отпуска",
+     "idea": "идея"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Bad news: my passport expired, so I'm unable to go anywhere until I renew it.\"",
+    "ru": "Плохая новость: мой паспорт просрочен, так что я не могу никуда ехать, пока его не обновлю.»",
+    "words": {
+     "bad": "плохая",
+     "news": "новость",
+     "my": "мой",
+     "passport": "паспорт",
+     "expired": "просрочен",
+     "so": "так что",
+     "i'm": "я",
+     "unable": "не могу",
+     "to": "(частица, перед глаголом)",
+     "go": "ехать",
+     "anywhere": "никуда",
+     "until": "пока",
+     "i": "я",
+     "renew": "обновлю",
+     "it": "его"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Classic Maya,\" Priya wrote back.",
+    "ru": "«Типичная Мая», — ответила Прия.",
+    "words": {
+     "classic": "типичная",
+     "maya": "Мая",
+     "priya": "Прия",
+     "wrote": "ответила",
+     "back": "(частица, в ответ)"
+    },
+    "phrases": [
+     {
+      "text": "wrote back",
+      "ru": "ответила"
+     }
+    ]
+   },
+   {
+    "text": "\"I'll bring the sunflower seeds to the passport office.\"",
+    "ru": "«Я захвачу семечки подсолнуха в паспортный отдел.»",
+    "words": {
+     "i'll": "я",
+     "bring": "захвачу",
+     "sunflower": "подсолнуха",
+     "seeds": "семечки",
+     "to": "(предлог, в)",
+     "passport": "паспортный",
+     "office": "отдел"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

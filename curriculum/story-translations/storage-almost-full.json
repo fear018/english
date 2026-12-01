@@ -1,0 +1,1095 @@
+{
+ "id": "storage-almost-full",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya and Priya were hiking in the greenbelt on Saturday morning.",
+    "ru": "В субботу утром Мая и Прия ходили в поход по зелёной зоне.",
+    "words": {
+     "maya": "Мая",
+     "and": "и",
+     "priya": "Прия",
+     "were": "(вспом. глагол)",
+     "hiking": "ходили в поход",
+     "in": "в",
+     "greenbelt": "зелёная зона",
+     "on": "в",
+     "saturday": "субботу",
+     "morning": "утром"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya was telling her about the audiobook she was listening to.",
+    "ru": "Прия рассказывала ей про аудиокнигу, которую слушала.",
+    "words": {
+     "priya": "Прия",
+     "was": "(вспом. глагол)",
+     "telling": "рассказывала",
+     "her": "ей",
+     "about": "про",
+     "audiobook": "аудиокнигу",
+     "she": "которую",
+     "listening": "слушала",
+     "to": "(предлог)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm on chapter nine, and the guy still hasn't found the treasure.\"",
+    "ru": "«Я на девятой главе, и этот парень так и не нашёл сокровище».",
+    "words": {
+     "i'm": "я",
+     "on": "на",
+     "chapter": "главе",
+     "nine": "девятой",
+     "and": "и",
+     "guy": "парень",
+     "still": "до сих пор",
+     "hasn't": "не",
+     "found": "нашёл",
+     "treasure": "сокровище"
+    },
+    "phrases": [
+     {
+      "text": "hasn't found",
+      "ru": "так и не нашёл"
+     }
+    ]
+   },
+   {
+    "text": "Then Maya's phone buzzed.",
+    "ru": "Тут у Маи завибрировал телефон.",
+    "words": {
+     "then": "тут",
+     "maya's": "у Маи",
+     "phone": "телефон",
+     "buzzed": "завибрировал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Storage almost full.\"",
+    "ru": "«Память почти заполнена».",
+    "words": {
+     "storage": "память",
+     "almost": "почти",
+     "full": "заполнена"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She tapped \"Remind me later,\" the way she had for three weeks.",
+    "ru": "Она нажала «Напомнить позже», как делала уже три недели.",
+    "words": {
+     "she": "она",
+     "tapped": "нажала",
+     "remind": "напомнить",
+     "me": "мне",
+     "later": "позже",
+     "way": "как",
+     "had": "(вспом. глагол)",
+     "for": "за",
+     "three": "три",
+     "weeks": "недели"
+    },
+    "phrases": [
+     {
+      "text": "Remind me later",
+      "ru": "Напомнить позже"
+     }
+    ]
+   },
+   {
+    "text": "Despite all the warnings, she never did anything about it.",
+    "ru": "Несмотря на все предупреждения, она так ничего и не сделала.",
+    "words": {
+     "despite": "несмотря на",
+     "all": "все",
+     "warnings": "предупреждения",
+     "she": "она",
+     "never": "так и не",
+     "did": "(вспом. глагол)",
+     "anything": "ничего",
+     "about": "с",
+     "it": "этим"
+    },
+    "phrases": [
+     {
+      "text": "never did anything about it",
+      "ru": "так ничего и не сделала с этим"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"That's the fourth time I've seen that,\" Priya said.",
+    "ru": "«Это уже четвёртый раз, когда я такое вижу», — сказала Прия.",
+    "words": {
+     "that's": "это",
+     "fourth": "четвёртый",
+     "time": "раз",
+     "i've": "я",
+     "seen": "вижу",
+     "that": "такое",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Just delete some stuff.\"",
+    "ru": "«Просто удали что-нибудь».",
+    "words": {
+     "just": "просто",
+     "delete": "удали",
+     "some": "что-нибудь",
+     "stuff": "лишнее"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I will.",
+    "ru": "«Удалю».",
+    "words": {
+     "i": "я",
+     "will": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Later.",
+    "ru": "Потом.",
+    "words": {
+     "later": "потом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Right now we need to find the trail.",
+    "ru": "А сейчас нам нужно найти тропу.",
+    "words": {
+     "right": "прямо",
+     "now": "сейчас",
+     "we": "нам",
+     "need": "нужно",
+     "to": "(частица)",
+     "find": "найти",
+     "trail": "тропу"
+    },
+    "phrases": [
+     {
+      "text": "Right now",
+      "ru": "сейчас"
+     }
+    ]
+   },
+   {
+    "text": "I'm pretty confident it's to the left.\"",
+    "ru": "Я почти уверена, что она слева».",
+    "words": {
+     "i'm": "я",
+     "pretty": "почти",
+     "confident": "уверена",
+     "it's": "что она",
+     "to": "(предлог)",
+     "left": "слева"
+    },
+    "phrases": [
+     {
+      "text": "pretty confident",
+      "ru": "почти уверена"
+     }
+    ]
+   },
+   {
+    "text": "Maya opened her map app.",
+    "ru": "Мая открыла приложение карт.",
+    "words": {
+     "maya": "Мая",
+     "opened": "открыла",
+     "her": "(притяж.)",
+     "map": "карт",
+     "app": "приложение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The little blue circle kept spinning.",
+    "ru": "Маленький синий кружок всё крутился.",
+    "words": {
+     "little": "маленький",
+     "blue": "синий",
+     "circle": "кружок",
+     "kept": "всё",
+     "spinning": "крутился"
+    },
+    "phrases": [
+     {
+      "text": "kept spinning",
+      "ru": "всё крутился"
+     }
+    ]
+   },
+   {
+    "text": "The app couldn't locate her.",
+    "ru": "Приложение не могло определить её местоположение.",
+    "words": {
+     "app": "приложение",
+     "couldn't": "не могло",
+     "locate": "определить местоположение",
+     "her": "её"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Come on.",
+    "ru": "«Ну давай же».",
+    "words": {
+     "come": "давай",
+     "on": "же"
+    },
+    "phrases": [
+     {
+      "text": "Come on",
+      "ru": "ну давай же"
+     }
+    ]
+   },
+   {
+    "text": "It's a worldwide app.",
+    "ru": "Это же мировое приложение.",
+    "words": {
+     "it's": "это",
+     "worldwide": "мировое",
+     "app": "приложение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's supposed to work everywhere!\"",
+    "ru": "Оно должно работать везде!»",
+    "words": {
+     "it's": "оно",
+     "supposed": "должно",
+     "to": "(частица)",
+     "work": "работать",
+     "everywhere": "везде"
+    },
+    "phrases": [
+     {
+      "text": "supposed to work",
+      "ru": "должно работать"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Not without signal,\" Priya said.",
+    "ru": "«Без сигнала — никак», — сказала Прия.",
+    "words": {
+     "not": "никак",
+     "without": "без",
+     "signal": "сигнала",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maybe my phone has a virus,\" Maya said.",
+    "ru": "«Может, у меня в телефоне вирус», — сказала Мая.",
+    "words": {
+     "maybe": "может",
+     "my": "у меня",
+     "phone": "телефоне",
+     "has": "есть",
+     "virus": "вирус",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maya, your phone has eleven thousand photos.\"",
+    "ru": "«Мая, у тебя в телефоне одиннадцать тысяч фотографий».",
+    "words": {
+     "maya": "Мая",
+     "your": "у тебя",
+     "phone": "телефоне",
+     "has": "есть",
+     "eleven": "одиннадцать",
+     "thousand": "тысяч",
+     "photos": "фотографий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya pulled a paper map out of her backpack.",
+    "ru": "Прия достала из рюкзака бумажную карту.",
+    "words": {
+     "priya": "Прия",
+     "pulled": "достала",
+     "paper": "бумажную",
+     "map": "карту",
+     "out": "из",
+     "of": "(предлог)",
+     "her": "(притяж.)",
+     "backpack": "рюкзака"
+    },
+    "phrases": [
+     {
+      "text": "pulled a paper map out of",
+      "ru": "достала бумажную карту из"
+     }
+    ]
+   },
+   {
+    "text": "\"Ah, here we are.",
+    "ru": "«Ага, вот мы где».",
+    "words": {
+     "ah": "ага",
+     "here": "вот",
+     "we": "мы",
+     "are": "где"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We need to go right.\"",
+    "ru": "Нам нужно идти направо.",
+    "words": {
+     "we": "нам",
+     "need": "нужно",
+     "to": "(частица)",
+     "go": "идти",
+     "right": "направо"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"That's so old-fashioned,\" Maya said.",
+    "ru": "«Это так старомодно», — сказала Мая.",
+    "words": {
+     "that's": "это",
+     "so": "так",
+     "old-fashioned": "старомодно",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I kind of love it.\"",
+    "ru": "«Но мне это даже нравится».",
+    "words": {
+     "but": "но",
+     "i": "мне",
+     "kind": "даже",
+     "of": "(частица)",
+     "love": "нравится",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "kind of love",
+      "ru": "даже нравится"
+     }
+    ]
+   },
+   {
+    "text": "\"The beauty of a paper map is that it never runs out of battery,\" Priya said.",
+    "ru": "«Прелесть бумажной карты в том, что она никогда не садится», — сказала Прия.",
+    "words": {
+     "beauty": "прелесть",
+     "of": "(предлог)",
+     "paper": "бумажной",
+     "map": "карты",
+     "is": "в",
+     "that": "том",
+     "it": "что она",
+     "never": "никогда",
+     "runs": "не",
+     "out": "садится",
+     "battery": "батарея",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "runs out of battery",
+      "ru": "садится (о батарее)"
+     }
+    ]
+   },
+   {
+    "text": "\"You're the queen of being prepared.\"",
+    "ru": "«Ты же королева подготовки».",
+    "words": {
+     "you're": "ты",
+     "queen": "королева",
+     "of": "(предлог)",
+     "being": "подготовки",
+     "prepared": "подготовленности"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya looked at her screen.",
+    "ru": "Мая посмотрела на экран.",
+    "words": {
+     "maya": "Мая",
+     "looked": "посмотрела",
+     "at": "на",
+     "her": "(притяж.)",
+     "screen": "экран"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm at four percent, by the way.",
+    "ru": "«Кстати, у меня четыре процента заряда.",
+    "words": {
+     "i'm": "у меня",
+     "at": "(предлог)",
+     "four": "четыре",
+     "percent": "процента",
+     "by": "(предлог)",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "And my charging port is kind of loose.\"",
+    "ru": "И разъём для зарядки какой-то расшатанный».",
+    "words": {
+     "and": "и",
+     "my": "разъём",
+     "charging": "для зарядки",
+     "port": "разъём",
+     "is": "(вспом. глагол)",
+     "kind": "какой-то",
+     "of": "(частица)",
+     "loose": "расшатанный"
+    },
+    "phrases": [
+     {
+      "text": "kind of loose",
+      "ru": "какой-то расшатанный"
+     }
+    ]
+   },
+   {
+    "text": "\"Of course it is,\" Priya said.",
+    "ru": "«Ну конечно», — сказала Прия.",
+    "words": {
+     "of": "(предлог)",
+     "course": "конечно",
+     "it": "(вспом. глагол)",
+     "is": "(вспом. глагол)",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "Of course",
+      "ru": "ну конечно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They followed the map, and an hour later they got to a small waterfall.",
+    "ru": "Они шли по карте и через час вышли к маленькому водопаду.",
+    "words": {
+     "they": "они",
+     "followed": "шли по",
+     "map": "карте",
+     "and": "и",
+     "hour": "час",
+     "later": "спустя",
+     "got": "вышли",
+     "to": "к",
+     "small": "маленькому",
+     "waterfall": "водопаду"
+    },
+    "phrases": [
+     {
+      "text": "an hour later",
+      "ru": "через час"
+     }
+    ]
+   },
+   {
+    "text": "The water was so clear, and they were the only people there.",
+    "ru": "Вода была такой прозрачной, и, кроме них, там никого не было.",
+    "words": {
+     "water": "вода",
+     "was": "была",
+     "so": "такой",
+     "clear": "прозрачной",
+     "and": "и",
+     "they": "них",
+     "were": "(вспом. глагол)",
+     "only": "кроме",
+     "people": "никого",
+     "there": "там"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya felt a rush of excitement and grabbed her phone.",
+    "ru": "Мая почувствовала прилив восторга и схватила телефон.",
+    "words": {
+     "maya": "Мая",
+     "felt": "почувствовала",
+     "rush": "прилив",
+     "of": "(предлог)",
+     "excitement": "восторга",
+     "and": "и",
+     "grabbed": "схватила",
+     "her": "(притяж.)",
+     "phone": "телефон"
+    },
+    "phrases": [
+     {
+      "text": "rush of excitement",
+      "ru": "прилив восторга"
+     }
+    ]
+   },
+   {
+    "text": "\"Cannot take photo.",
+    "ru": "«Не могу сфотографировать.",
+    "words": {
+     "cannot": "не могу",
+     "take": "сфотографировать",
+     "photo": "фото"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Storage full.\"",
+    "ru": "Память заполнена».",
+    "words": {
+     "storage": "память",
+     "full": "заполнена"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then the screen went black.",
+    "ru": "Тут экран погас.",
+    "words": {
+     "then": "тут",
+     "screen": "экран",
+     "went": "погас",
+     "black": "чёрным"
+    },
+    "phrases": [
+     {
+      "text": "went black",
+      "ru": "погас"
+     }
+    ]
+   },
+   {
+    "text": "Priya laughed so hard she had to sit down.",
+    "ru": "Прия так смеялась, что ей пришлось присесть.",
+    "words": {
+     "priya": "Прия",
+     "laughed": "смеялась",
+     "so": "так",
+     "hard": "сильно",
+     "she": "ей",
+     "had": "пришлось",
+     "to": "(частица)",
+     "sit": "присесть",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "laughed so hard",
+      "ru": "так смеялась"
+     },
+     {
+      "text": "sit down",
+      "ru": "присесть"
+     }
+    ]
+   },
+   {
+    "text": "Then she took a photo with her own phone.",
+    "ru": "Потом она сфотографировала своим телефоном.",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "took": "сфотографировала",
+     "photo": "фото",
+     "with": "(предлог)",
+     "her": "(притяж.)",
+     "own": "своим",
+     "phone": "телефоном"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll send it to you when we get signal.",
+    "ru": "«Скину тебе, как только появится сигнал.",
+    "words": {
+     "i'll": "скину",
+     "send": "скину",
+     "it": "его",
+     "to": "тебе",
+     "you": "тебе",
+     "when": "как только",
+     "we": "мы",
+     "get": "появится",
+     "signal": "сигнал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You owe me.\"",
+    "ru": "Ты мне должна».",
+    "words": {
+     "you": "ты",
+     "owe": "должна",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "You owe me",
+      "ru": "ты мне должна"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Sunday, Maya sat in the kitchen while Leo made pancakes after his night shift.",
+    "ru": "В воскресенье Мая сидела на кухне, пока Лео готовил блины после ночной смены.",
+    "words": {
+     "on": "в",
+     "sunday": "воскресенье",
+     "maya": "Мая",
+     "sat": "сидела",
+     "in": "на",
+     "kitchen": "кухне",
+     "while": "пока",
+     "leo": "Лео",
+     "made": "готовил",
+     "pancakes": "блины",
+     "after": "после",
+     "his": "(притяж.)",
+     "night": "ночной",
+     "shift": "смены"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She finally went through her photos.",
+    "ru": "Наконец она просмотрела свои фотографии.",
+    "words": {
+     "she": "она",
+     "finally": "наконец",
+     "went": "просмотрела",
+     "through": "(частица)",
+     "her": "(притяж.)",
+     "photos": "фотографии"
+    },
+    "phrases": [
+     {
+      "text": "went through",
+      "ru": "просмотрела"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, this is odd,\" she said.",
+    "ru": "«Ладно, это странно», — сказала она.",
+    "words": {
+     "okay": "ладно",
+     "this": "это",
+     "is": "(связка)",
+     "odd": "странно",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have two hundred pictures of the same parking sign.\"",
+    "ru": "«У меня двести снимков одного и того же парковочного знака».",
+    "words": {
+     "i": "у меня",
+     "have": "есть",
+     "two": "двести",
+     "hundred": "сотни",
+     "pictures": "снимков",
+     "of": "(предлог)",
+     "same": "одного и того же",
+     "parking": "парковочного",
+     "sign": "знака"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo looked over her shoulder.",
+    "ru": "Лео заглянул ей через плечо.",
+    "words": {
+     "leo": "Лео",
+     "looked": "заглянул",
+     "over": "через",
+     "her": "(притяж.)",
+     "shoulder": "плечо"
+    },
+    "phrases": [
+     {
+      "text": "looked over",
+      "ru": "заглянул"
+     }
+    ]
+   },
+   {
+    "text": "\"And forty pictures of a lemon?\"",
+    "ru": "«А сорок фотографий лимона?»",
+    "words": {
+     "and": "а",
+     "forty": "сорок",
+     "pictures": "фотографий",
+     "of": "(предлог)",
+     "lemon": "лимона"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It was a really nice lemon!\"",
+    "ru": "«Он был очень красивый, этот лимон!»",
+    "words": {
+     "it": "он",
+     "was": "был",
+     "really": "очень",
+     "nice": "красивый",
+     "lemon": "лимон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Videos consume most of your storage, you know.",
+    "ru": "«Видео занимают больше всего места, ты знаешь.",
+    "words": {
+     "videos": "видео",
+     "consume": "занимают",
+     "most": "больше всего",
+     "of": "(предлог)",
+     "your": "(притяж.)",
+     "storage": "места",
+     "you": "ты",
+     "know": "знаешь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Start there.\"",
+    "ru": "Начни с них».",
+    "words": {
+     "start": "начни",
+     "there": "с них"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She deleted six thousand photos and videos.",
+    "ru": "Она удалила шесть тысяч фотографий и видео.",
+    "words": {
+     "she": "она",
+     "deleted": "удалила",
+     "six": "шесть",
+     "thousand": "тысяч",
+     "photos": "фотографий",
+     "and": "и",
+     "videos": "видео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she finally let the phone do its update.",
+    "ru": "Потом наконец разрешила телефону установить обновление.",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "finally": "наконец",
+     "let": "разрешила",
+     "phone": "телефону",
+     "do": "установить",
+     "its": "(притяж.)",
+     "update": "обновление"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, I feel lighter,\" she said.",
+    "ru": "«Честно, как будто стало легче», — сказала она.",
+    "words": {
+     "honestly": "честно",
+     "i": "мне",
+     "feel": "стало",
+     "lighter": "легче",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maybe I'm more of an indoor person anyway.",
+    "ru": "«Может, я всё-таки больше домашний человек.",
+    "words": {
+     "maybe": "может",
+     "i'm": "я",
+     "more": "больше",
+     "of": "(частица)",
+     "indoor": "домашний",
+     "person": "человек",
+     "anyway": "всё-таки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At least I don't need a map in here.\"",
+    "ru": "По крайней мере здесь карта мне не нужна».",
+    "words": {
+     "at": "по",
+     "least": "крайней мере",
+     "i": "мне",
+     "don't": "не",
+     "need": "нужна",
+     "map": "карта",
+     "in": "(предлог)",
+     "here": "здесь"
+    },
+    "phrases": [
+     {
+      "text": "At least",
+      "ru": "по крайней мере"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Sam walked in just then, looking for free food.",
+    "ru": "Как раз в этот момент пришёл Сэм в поисках бесплатной еды.",
+    "words": {
+     "sam": "Сэм",
+     "walked": "пришёл",
+     "in": "в",
+     "just": "как раз",
+     "then": "момент",
+     "looking": "в поисках",
+     "for": "(предлог)",
+     "free": "бесплатной",
+     "food": "еды"
+    },
+    "phrases": [
+     {
+      "text": "walked in",
+      "ru": "пришёл"
+     },
+     {
+      "text": "just then",
+      "ru": "как раз в этот момент"
+     }
+    ]
+   },
+   {
+    "text": "His phone screen was cracked in three places.",
+    "ru": "Экран его телефона был в трёх местах треснут.",
+    "words": {
+     "his": "его",
+     "phone": "телефона",
+     "screen": "экран",
+     "was": "был",
+     "cracked": "треснут",
+     "in": "в",
+     "three": "трёх",
+     "places": "местах"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Money's tight right now,\" he said, and he grabbed a pancake.",
+    "ru": "«Сейчас с деньгами туго», — сказал он и взял блин.",
+    "words": {
+     "money's": "с деньгами",
+     "tight": "туго",
+     "right": "сейчас",
+     "now": "сейчас",
+     "he": "он",
+     "said": "сказал",
+     "and": "и",
+     "grabbed": "взял",
+     "pancake": "блин"
+    },
+    "phrases": [
+     {
+      "text": "Money's tight",
+      "ru": "с деньгами туго"
+     }
+    ]
+   },
+   {
+    "text": "\"I can't fix it until next month.\"",
+    "ru": "«Починить смогу только в следующем месяце».",
+    "words": {
+     "i": "я",
+     "can't": "не смогу",
+     "fix": "починить",
+     "it": "его",
+     "until": "только",
+     "next": "в следующем",
+     "month": "месяце"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya looked at him.",
+    "ru": "Мая посмотрела на него.",
+    "words": {
+     "maya": "Мая",
+     "looked": "посмотрела",
+     "at": "на",
+     "him": "него"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have my old phone in a drawer.",
+    "ru": "«У меня в ящике лежит мой старый телефон.",
+    "words": {
+     "i": "у меня",
+     "have": "лежит",
+     "my": "мой",
+     "old": "старый",
+     "phone": "телефон",
+     "in": "в",
+     "drawer": "ящике"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I can donate it to you.\"",
+    "ru": "Могу отдать его тебе».",
+    "words": {
+     "i": "я",
+     "can": "могу",
+     "donate": "отдать",
+     "it": "его",
+     "to": "(предлог)",
+     "you": "тебе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Donate?",
+    "ru": "«Пожертвовать?",
+    "words": {
+     "donate": "пожертвовать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm a charity now?\"",
+    "ru": "Теперь я благотворительная организация?»",
+    "words": {
+     "i'm": "я",
+     "charity": "благотворительная организация",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Do you want it or not?\"",
+    "ru": "«Ты хочешь его или нет?»",
+    "words": {
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "want": "хочешь",
+     "it": "его",
+     "or": "или",
+     "not": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yes.",
+    "ru": "«Да.",
+    "words": {
+     "yes": "да"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Yes, I do.\"",
+    "ru": "Да, хочу».",
+    "words": {
+     "yes": "да",
+     "i": "хочу",
+     "do": "(вспом. глагол)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That night, Maya downloaded an offline map, and Priya sent her the waterfall photo.",
+    "ru": "Той ночью Мая скачала офлайн-карту, а Прия отправила ей фото водопада.",
+    "words": {
+     "that": "той",
+     "night": "ночью",
+     "maya": "Мая",
+     "downloaded": "скачала",
+     "offline": "офлайн",
+     "map": "карту",
+     "and": "а",
+     "priya": "Прия",
+     "sent": "отправила",
+     "her": "ей",
+     "waterfall": "водопада",
+     "photo": "фото"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya made it her lock screen.",
+    "ru": "Мая поставила его на экран блокировки.",
+    "words": {
+     "maya": "Мая",
+     "made": "поставила",
+     "it": "его",
+     "her": "(притяж.)",
+     "lock": "блокировки",
+     "screen": "экран"
+    },
+    "phrases": [
+     {
+      "text": "made it her lock screen",
+      "ru": "поставила его на экран блокировки"
+     }
+    ]
+   }
+  ]
+ ]
+}

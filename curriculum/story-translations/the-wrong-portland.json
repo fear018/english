@@ -1,0 +1,1154 @@
+{
+ "id": "the-wrong-portland",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya got to the Austin airport with ten minutes to spare.",
+    "ru": "Мая добралась до аэропорта Остина за десять минут до вылета.",
+    "words": {
+     "maya": "Мая",
+     "got": "добралась",
+     "to": "до",
+     "austin": "Остина",
+     "airport": "аэропорта",
+     "with": "с",
+     "ten": "десять",
+     "minutes": "минут",
+     "spare": "в запасе"
+    },
+    "phrases": [
+     {
+      "text": "with ten minutes to spare",
+      "ru": "в запасе оставалось десять минут"
+     }
+    ]
+   },
+   {
+    "text": "For once, she wasn't running late!",
+    "ru": "Для разнообразия она не опаздывала!",
+    "words": {
+     "for": "для",
+     "once": "разок",
+     "she": "она",
+     "wasn't": "не",
+     "running": "опаздывала",
+     "late": "(в значении опоздания)"
+    },
+    "phrases": [
+     {
+      "text": "For once",
+      "ru": "для разнообразия"
+     },
+     {
+      "text": "running late",
+      "ru": "опаздывать"
+     }
+    ]
+   },
+   {
+    "text": "She was really proud of herself.",
+    "ru": "Она очень гордилась собой.",
+    "words": {
+     "she": "она",
+     "was": "была",
+     "really": "очень",
+     "proud": "горда",
+     "of": "(предлог)",
+     "herself": "собой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She'd booked the whole trip on her own, and she hadn't even used a travel agent.",
+    "ru": "Она сама забронировала всю поездку и даже не обращалась к турагенту.",
+    "words": {
+     "she'd": "она (вспом. глагол)",
+     "booked": "забронировала",
+     "whole": "всю",
+     "trip": "поездку",
+     "on": "(предлог)",
+     "her": "свою",
+     "own": "сама",
+     "and": "и",
+     "she": "она",
+     "hadn't": "не (вспом. глагол)",
+     "even": "даже",
+     "used": "обращалась",
+     "travel": "туристического",
+     "agent": "агента"
+    },
+    "phrases": [
+     {
+      "text": "on her own",
+      "ru": "самостоятельно"
+     }
+    ]
+   },
+   {
+    "text": "Her friend Priya had flown out the previous day, and the two of them were going to hike together all weekend.",
+    "ru": "Её подруга Прия улетела накануне, и они вдвоём собирались весь уик-энд ходить в походы.",
+    "words": {
+     "her": "её",
+     "friend": "подруга",
+     "priya": "Прия",
+     "had": "(вспом. глагол)",
+     "flown": "улетела",
+     "out": "(часть фразового глагола)",
+     "previous": "предыдущий",
+     "day": "день",
+     "and": "и",
+     "two": "вдвоём",
+     "of": "(часть выражения)",
+     "them": "них",
+     "were": "собирались",
+     "going": "(вспом. глагол)",
+     "to": "(частица)",
+     "hike": "ходить в походы",
+     "together": "вместе",
+     "all": "весь",
+     "weekend": "уик-энд"
+    },
+    "phrases": [
+     {
+      "text": "flown out",
+      "ru": "улетела"
+     },
+     {
+      "text": "the previous day",
+      "ru": "накануне"
+     },
+     {
+      "text": "all weekend",
+      "ru": "весь уик-энд"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "After two flights and one very long snack break, Maya landed.",
+    "ru": "После двух перелётов и одного очень долгого перекуса Мая приземлилась.",
+    "words": {
+     "after": "после",
+     "two": "двух",
+     "flights": "перелётов",
+     "and": "и",
+     "one": "одного",
+     "very": "очень",
+     "long": "долгого",
+     "snack": "перекуса",
+     "break": "перерыва",
+     "maya": "Мая",
+     "landed": "приземлилась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She jumped in a taxi and showed the driver her hotel reservation.",
+    "ru": "Она села в такси и показала водителю бронь отеля.",
+    "words": {
+     "she": "она",
+     "jumped": "села",
+     "in": "в",
+     "taxi": "такси",
+     "and": "и",
+     "showed": "показала",
+     "driver": "водителю",
+     "her": "свою",
+     "hotel": "отеля",
+     "reservation": "бронь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Old Port, huh?\" he said.",
+    "ru": "«Старый порт, да?» — сказал он.",
+    "words": {
+     "old": "Старый",
+     "port": "порт",
+     "huh": "да (частица)",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Nice neighborhood.",
+    "ru": "«Хороший район.",
+    "words": {
+     "nice": "хороший",
+     "neighborhood": "район"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You're gonna love it.\"",
+    "ru": "Тебе там понравится».",
+    "words": {
+     "you're": "тебе (ты будешь)",
+     "gonna": "(вспом. глагол будущего)",
+     "love": "понравится",
+     "it": "там"
+    },
+    "phrases": [
+     {
+      "text": "gonna love",
+      "ru": "понравится"
+     }
+    ]
+   },
+   {
+    "text": "Maya looked out the window.",
+    "ru": "Мая посмотрела в окно.",
+    "words": {
+     "maya": "Мая",
+     "looked": "посмотрела",
+     "out": "в",
+     "window": "окно"
+    },
+    "phrases": [
+     {
+      "text": "looked out",
+      "ru": "посмотрела в"
+     }
+    ]
+   },
+   {
+    "text": "There were boats everywhere.",
+    "ru": "Повсюду были лодки.",
+    "words": {
+     "there": "(вводное слово)",
+     "were": "были",
+     "boats": "лодки",
+     "everywhere": "повсюду"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's a lot of water for a mountain trip,\" she thought.",
+    "ru": "«Для горной поездки многовато воды», — подумала она.",
+    "words": {
+     "that's": "многовато (это)",
+     "lot": "много",
+     "of": "(часть выражения)",
+     "water": "воды",
+     "for": "для",
+     "mountain": "горной",
+     "trip": "поездки",
+     "she": "она",
+     "thought": "подумала"
+    },
+    "phrases": [
+     {
+      "text": "a lot of",
+      "ru": "многовато"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then her phone buzzed.",
+    "ru": "Тут у неё завибрировал телефон.",
+    "words": {
+     "then": "тут",
+     "her": "у неё",
+     "phone": "телефон",
+     "buzzed": "завибрировал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was Priya.",
+    "ru": "Это была Прия.",
+    "words": {
+     "it": "это",
+     "was": "была",
+     "priya": "Прия"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hey!",
+    "ru": "«Привет!",
+    "words": {
+     "hey": "привет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm sending you an update from the trail.",
+    "ru": "Пишу тебе с тропы, чтобы ты была в курсе.",
+    "words": {
+     "i'm": "пишу",
+     "sending": "отправляю",
+     "you": "тебе",
+     "update": "новость",
+     "from": "с",
+     "trail": "тропы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mount Hood is unreal.",
+    "ru": "Маунт-Худ потрясающий.",
+    "words": {
+     "mount": "Маунт",
+     "hood": "Худ",
+     "is": "(глагол-связка)",
+     "unreal": "потрясающий"
+    },
+    "phrases": [
+     {
+      "text": "is unreal",
+      "ru": "потрясающий"
+     }
+    ]
+   },
+   {
+    "text": "Where are you?\"",
+    "ru": "Ты где?»",
+    "words": {
+     "where": "где",
+     "are": "(глагол-связка)",
+     "you": "ты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"In a taxi.",
+    "ru": "«В такси.",
+    "words": {
+     "in": "в",
+     "taxi": "такси"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I think I see a port.\"",
+    "ru": "Кажется, вижу порт».",
+    "words": {
+     "i": "я",
+     "think": "кажется",
+     "see": "вижу",
+     "port": "порт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A port?\"",
+    "ru": "«Порт?»",
+    "words": {
+     "port": "порт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya went quiet.",
+    "ru": "Прия замолчала.",
+    "words": {
+     "priya": "Прия",
+     "went": "замолчала",
+     "quiet": "(в значении замолчать)"
+    },
+    "phrases": [
+     {
+      "text": "went quiet",
+      "ru": "замолчала"
+     }
+    ]
+   },
+   {
+    "text": "\"Maya, what's your destination?\"",
+    "ru": "«Мая, какой у тебя пункт назначения?»",
+    "words": {
+     "maya": "Мая",
+     "what's": "какой (что у)",
+     "your": "у тебя",
+     "destination": "пункт назначения"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Portland!\"",
+    "ru": "«Портленд!»",
+    "words": {
+     "portland": "Портленд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Portland, where?\"",
+    "ru": "«Портленд, а какой?»",
+    "words": {
+     "portland": "Портленд",
+     "where": "какой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"What do you mean, where?",
+    "ru": "«Что значит, какой?",
+    "words": {
+     "what": "что",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "mean": "значит",
+     "where": "какой"
+    },
+    "phrases": [
+     {
+      "text": "what do you mean",
+      "ru": "что значит"
+     }
+    ]
+   },
+   {
+    "text": "Oh no.",
+    "ru": "Ох нет.",
+    "words": {
+     "oh": "ох",
+     "no": "нет"
+    },
+    "phrases": [
+     {
+      "text": "Oh no",
+      "ru": "ох нет"
+     }
+    ]
+   },
+   {
+    "text": "Oh no.\"",
+    "ru": "Ох нет».",
+    "words": {
+     "oh": "ох",
+     "no": "нет"
+    },
+    "phrases": [
+     {
+      "text": "Oh no",
+      "ru": "ох нет"
+     }
+    ]
+   },
+   {
+    "text": "Maya looked up.",
+    "ru": "Мая подняла глаза.",
+    "words": {
+     "maya": "Мая",
+     "looked": "подняла",
+     "up": "(часть выражения)"
+    },
+    "phrases": [
+     {
+      "text": "looked up",
+      "ru": "подняла глаза"
+     }
+    ]
+   },
+   {
+    "text": "A big white lighthouse was sitting on the hill.",
+    "ru": "На холме стоял большой белый маяк.",
+    "words": {
+     "big": "большой",
+     "white": "белый",
+     "lighthouse": "маяк",
+     "was": "стоял",
+     "sitting": "(в значении стоять)",
+     "on": "на",
+     "hill": "холме"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Is there a lighthouse in Oregon?\"",
+    "ru": "«Разве в Орегоне есть маяк?»",
+    "words": {
+     "is": "(глагол-связка)",
+     "there": "есть",
+     "lighthouse": "маяк",
+     "in": "в",
+     "oregon": "Орегоне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya was laughing so hard she could barely talk.",
+    "ru": "Прия так смеялась, что едва могла говорить.",
+    "words": {
+     "priya": "Прия",
+     "was": "(вспом. глагол)",
+     "laughing": "смеялась",
+     "so": "так",
+     "hard": "сильно",
+     "she": "она",
+     "could": "могла",
+     "barely": "едва",
+     "talk": "говорить"
+    },
+    "phrases": [
+     {
+      "text": "so hard",
+      "ru": "так сильно"
+     },
+     {
+      "text": "barely talk",
+      "ru": "едва могла говорить"
+     }
+    ]
+   },
+   {
+    "text": "\"You booked Portland, Maine!\"",
+    "ru": "«Ты забронировала Портленд в Мэне!»",
+    "words": {
+     "you": "ты",
+     "booked": "забронировала",
+     "portland": "Портленд",
+     "maine": "Мэне"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya felt really uncomfortable.",
+    "ru": "Мая почувствовала себя очень неловко.",
+    "words": {
+     "maya": "Мая",
+     "felt": "почувствовала",
+     "really": "очень",
+     "uncomfortable": "неловко"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It had never occurred to her to check the state.",
+    "ru": "Ей и в голову не приходило проверить штат.",
+    "words": {
+     "it": "(оборот)",
+     "had": "(вспом. глагол)",
+     "never": "никогда",
+     "occurred": "приходило",
+     "to": "в",
+     "her": "ей",
+     "check": "проверить",
+     "state": "штат"
+    },
+    "phrases": [
+     {
+      "text": "occurred to her",
+      "ru": "приходило в голову"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm so sorry!\" she said.",
+    "ru": "«Мне так жаль!» — сказала она.",
+    "words": {
+     "i'm": "мне",
+     "so": "так",
+     "sorry": "жаль",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't be,\" said Priya.",
+    "ru": "«Не переживай», — сказала Прия.",
+    "words": {
+     "don't": "не",
+     "be": "переживай",
+     "said": "сказала",
+     "priya": "Прия"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Let's be practical.",
+    "ru": "«Давай рассуждать практично.",
+    "words": {
+     "let's": "давай",
+     "be": "рассуждать",
+     "practical": "практично"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Book a flight for tomorrow morning, and tonight, eat a lobster roll for me.\"",
+    "ru": "Закажи билет на завтра утром, а сегодня вечером съешь за меня лобстер-ролл».",
+    "words": {
+     "book": "закажи",
+     "flight": "билет",
+     "for": "на",
+     "tomorrow": "завтра",
+     "morning": "утром",
+     "and": "а",
+     "tonight": "сегодня вечером",
+     "eat": "съешь",
+     "lobster": "лобстер",
+     "roll": "ролл",
+     "me": "меня (за меня)"
+    },
+    "phrases": [
+     {
+      "text": "for me",
+      "ru": "за меня"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So Maya did.",
+    "ru": "Так Мая и сделала.",
+    "words": {
+     "so": "так",
+     "maya": "Мая",
+     "did": "сделала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She dropped her heavy backpack at the hotel.",
+    "ru": "Она оставила тяжёлый рюкзак в отеле.",
+    "words": {
+     "she": "она",
+     "dropped": "оставила",
+     "her": "свой",
+     "heavy": "тяжёлый",
+     "backpack": "рюкзак",
+     "at": "в",
+     "hotel": "отеле"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She'd packed for hiking: boots, a rain jacket, seven pairs of underwear, and no phone charger.",
+    "ru": "Собиралась она для походов: ботинки, дождевик, семь пар белья и ни одного зарядного устройства для телефона.",
+    "words": {
+     "she'd": "она (вспом. глагол)",
+     "packed": "собиралась",
+     "for": "для",
+     "hiking": "походов",
+     "boots": "ботинки",
+     "rain": "дождевик",
+     "jacket": "куртка",
+     "seven": "семь",
+     "pairs": "пар",
+     "of": "(часть выражения)",
+     "underwear": "белья",
+     "and": "и",
+     "no": "ни одного",
+     "phone": "телефона",
+     "charger": "зарядки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She bought a charger at a corner store, then wandered into a little gallery.",
+    "ru": "Она купила зарядку в маленьком магазинчике на углу, а потом забрела в небольшую галерею.",
+    "words": {
+     "she": "она",
+     "bought": "купила",
+     "charger": "зарядку",
+     "at": "в",
+     "corner": "на углу",
+     "store": "магазинчике",
+     "then": "потом",
+     "wandered": "забрела",
+     "into": "в",
+     "little": "небольшую",
+     "gallery": "галерею"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A man named Frank was hanging photos on the wall.",
+    "ru": "Мужчина по имени Фрэнк развешивал фотографии на стене.",
+    "words": {
+     "man": "мужчина",
+     "named": "по имени",
+     "frank": "Фрэнк",
+     "was": "(вспом. глагол)",
+     "hanging": "развешивал",
+     "photos": "фотографии",
+     "on": "на",
+     "wall": "стене"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He was a retired architect, about seventy, and he'd come in on a motorcycle.",
+    "ru": "Он был уже на пенсии, архитектор, около семидесяти, и приехал на мотоцикле.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "retired": "на пенсии",
+     "architect": "архитектор",
+     "about": "около",
+     "seventy": "семидесяти",
+     "and": "и",
+     "he'd": "(вспом. глагол)",
+     "come": "приехал",
+     "in": "(часть фразового глагола)",
+     "on": "на",
+     "motorcycle": "мотоцикле"
+    },
+    "phrases": [
+     {
+      "text": "come in",
+      "ru": "зашёл"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"You flew here by accident?\" he said.",
+    "ru": "«Ты сюда случайно приехала?» — спросил он.",
+    "words": {
+     "you": "ты",
+     "flew": "приехала",
+     "here": "сюда",
+     "by": "по",
+     "accident": "случайно",
+     "he": "он",
+     "said": "спросил"
+    },
+    "phrases": [
+     {
+      "text": "by accident",
+      "ru": "случайно"
+     }
+    ]
+   },
+   {
+    "text": "\"That's the best kind of trip.\" He told her he'd traveled alone to forty countries.",
+    "ru": "«Это лучший вид путешествия». Он рассказал, что ездил в одиночку в сорок стран.",
+    "words": {
+     "that's": "это",
+     "best": "лучший",
+     "kind": "вид",
+     "of": "(часть выражения)",
+     "trip": "путешествия",
+     "he": "он",
+     "told": "рассказал",
+     "her": "ей",
+     "he'd": "(вспом. глагол)",
+     "traveled": "ездил",
+     "alone": "в одиночку",
+     "to": "в",
+     "forty": "сорок",
+     "countries": "стран"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's impressive,\" said Maya.",
+    "ru": "«Впечатляет», — сказала Мая.",
+    "words": {
+     "that's": "это",
+     "impressive": "впечатляет",
+     "said": "сказала",
+     "maya": "Мая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Not really,\" he said.",
+    "ru": "«Да не особо», — сказал он.",
+    "words": {
+     "not": "не",
+     "really": "особо",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "Not really",
+      "ru": "да не особо"
+     }
+    ]
+   },
+   {
+    "text": "\"I got lost all the time.",
+    "ru": "«Я постоянно терялся.",
+    "words": {
+     "i": "я",
+     "got": "(в значении стал)",
+     "lost": "терялся",
+     "all": "(частица)",
+     "time": "постоянно"
+    },
+    "phrases": [
+     {
+      "text": "all the time",
+      "ru": "постоянно"
+     }
+    ]
+   },
+   {
+    "text": "Same as you.\"",
+    "ru": "Как и ты».",
+    "words": {
+     "same": "так же",
+     "as": "как",
+     "you": "и ты"
+    },
+    "phrases": [
+     {
+      "text": "Same as you",
+      "ru": "как и ты"
+     }
+    ]
+   },
+   {
+    "text": "Then he gave her a recommendation.",
+    "ru": "Потом он дал ей совет.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "gave": "дал",
+     "her": "ей",
+     "recommendation": "совет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Go to the lighthouse at sunset.",
+    "ru": "«Сходи к маяку на закате.",
+    "words": {
+     "go": "сходи",
+     "to": "к",
+     "lighthouse": "маяку",
+     "at": "на",
+     "sunset": "закате"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then eat at Dot's. It's old-fashioned, but the pie is amazing.\"",
+    "ru": "Потом поешь у Дот. Там старомодно, зато пирог потрясающий».",
+    "words": {
+     "then": "потом",
+     "eat": "поешь",
+     "at": "у",
+     "dot's": "Дот",
+     "it's": "там",
+     "old-fashioned": "старомодно",
+     "but": "зато",
+     "pie": "пирог",
+     "is": "(глагол-связка)",
+     "amazing": "потрясающий"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya took his advice.",
+    "ru": "Мая последовала его совету.",
+    "words": {
+     "maya": "Мая",
+     "took": "последовала",
+     "his": "его",
+     "advice": "совету"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The sunset was beautiful, and the teenage waiter at Dot's gave her a free sample of blueberry pie.",
+    "ru": "Закат был прекрасным, а молоденький официант у Дот угостил её бесплатным кусочком черничного пирога.",
+    "words": {
+     "sunset": "закат",
+     "was": "был",
+     "beautiful": "прекрасным",
+     "and": "а",
+     "teenage": "молоденький",
+     "waiter": "официант",
+     "at": "у",
+     "dot's": "Дот",
+     "gave": "угостил",
+     "her": "её",
+     "free": "бесплатным",
+     "sample": "кусочком",
+     "of": "(часть выражения)",
+     "blueberry": "черничного",
+     "pie": "пирога"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She ate it slowly, alone at the counter, and she was surprisingly happy.",
+    "ru": "Она ела его медленно, одна за стойкой, и неожиданно была очень довольна.",
+    "words": {
+     "she": "она",
+     "ate": "ела",
+     "it": "его",
+     "slowly": "медленно",
+     "alone": "одна",
+     "at": "за",
+     "counter": "стойкой",
+     "and": "и",
+     "was": "была",
+     "surprisingly": "неожиданно",
+     "happy": "довольна"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The next morning she caught her flight.",
+    "ru": "На следующее утро она улетела на свой рейс.",
+    "words": {
+     "next": "следующее",
+     "morning": "утро",
+     "she": "она",
+     "caught": "улетела на",
+     "her": "свой",
+     "flight": "рейс"
+    },
+    "phrases": [
+     {
+      "text": "caught her flight",
+      "ru": "успела на свой рейс"
+     }
+    ]
+   },
+   {
+    "text": "At the Oregon airport, Priya was waiting with a sign: \"Welcome to the RIGHT Portland.\"",
+    "ru": "В аэропорту Орегона Прия ждала её с табличкой: «Добро пожаловать в ПРАВИЛЬНЫЙ Портленд!»",
+    "words": {
+     "at": "в",
+     "oregon": "Орегона",
+     "airport": "аэропорту",
+     "priya": "Прия",
+     "was": "(вспом. глагол)",
+     "waiting": "ждала",
+     "with": "с",
+     "sign": "табличкой",
+     "welcome": "добро пожаловать",
+     "to": "в",
+     "right": "правильный",
+     "portland": "Портленд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So how was Maine?\" Priya asked.",
+    "ru": "«Ну как Мэн?» — спросила Прия.",
+    "words": {
+     "so": "ну",
+     "how": "как",
+     "was": "(глагол-связка)",
+     "maine": "Мэн",
+     "priya": "Прия",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly?",
+    "ru": "«Честно?",
+    "words": {
+     "honestly": "честно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Amazing.",
+    "ru": "Потрясающе.",
+    "words": {
+     "amazing": "потрясающе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't tell anyone.",
+    "ru": "Никому не рассказывай.",
+    "words": {
+     "don't": "не",
+     "tell": "рассказывай",
+     "anyone": "никому"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I effectively expanded my trip from one Portland to two.\"",
+    "ru": "По сути, я расширила поездку с одного Портленда до двух».",
+    "words": {
+     "i": "я",
+     "effectively": "по сути",
+     "expanded": "расширила",
+     "my": "мою",
+     "trip": "поездку",
+     "from": "с",
+     "one": "одного",
+     "portland": "Портленда",
+     "to": "до",
+     "two": "двух"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"All that drama for a lobster roll?\"",
+    "ru": "«Ради лобстер-ролла столько драмы?»",
+    "words": {
+     "all": "столько",
+     "that": "этой",
+     "drama": "драмы",
+     "for": "ради",
+     "lobster": "лобстер",
+     "roll": "ролла"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And pie.",
+    "ru": "«И пирога.",
+    "words": {
+     "and": "и",
+     "pie": "пирога"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I wish you'd been there, though.",
+    "ru": "Жаль, что тебя там не было.",
+    "words": {
+     "i": "(оборот)",
+     "wish": "жаль",
+     "you'd": "(вспом. глагол)",
+     "been": "тебя (не) было",
+     "there": "там",
+     "though": "правда"
+    },
+    "phrases": [
+     {
+      "text": "I wish you'd been there",
+      "ru": "жаль, что тебя там не было"
+     }
+    ]
+   },
+   {
+    "text": "Pie's better with a friend.\"",
+    "ru": "С подругой пирог вкуснее».",
+    "words": {
+     "pie's": "пирог",
+     "better": "вкуснее",
+     "with": "с",
+     "friend": "подругой"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"That's the nicest thing you've said all week,\" Priya said.",
+    "ru": "«Это самое милое, что ты сказала за неделю», — сказала Прия.",
+    "words": {
+     "that's": "это",
+     "nicest": "самое милое",
+     "thing": "что",
+     "you've": "ты (вспом. глагол)",
+     "said": "сказала",
+     "all": "за",
+     "week": "неделю",
+     "priya": "Прия"
+    },
+    "phrases": [
+     {
+      "text": "all week",
+      "ru": "за неделю"
+     }
+    ]
+   },
+   {
+    "text": "\"Do me a favor, okay?",
+    "ru": "«Сделай мне одолжение, ладно?",
+    "words": {
+     "do": "сделай",
+     "me": "мне",
+     "favor": "одолжение",
+     "okay": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "do me a favor",
+      "ru": "сделай мне одолжение"
+     }
+    ]
+   },
+   {
+    "text": "Next time, I'll book.\"",
+    "ru": "В следующий раз бронирую я».",
+    "words": {
+     "next": "следующий",
+     "time": "раз",
+     "i'll": "я (буду)",
+     "book": "бронировать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Deal,\" said Maya.",
+    "ru": "«Договорились», — сказала Мая.",
+    "words": {
+     "deal": "договорились",
+     "said": "сказала",
+     "maya": "Мая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But no more jokes about how easily I get lost.\"",
+    "ru": "«Только без шуточек о том, как я легко теряюсь».",
+    "words": {
+     "but": "только",
+     "no": "без",
+     "more": "больше",
+     "jokes": "шуточек",
+     "about": "о",
+     "how": "том, как",
+     "easily": "легко",
+     "i": "я",
+     "get": "теряюсь",
+     "lost": "(в значении потеряться)"
+    },
+    "phrases": [
+     {
+      "text": "no more jokes",
+      "ru": "без шуточек"
+     }
+    ]
+   },
+   {
+    "text": "\"Maya.",
+    "ru": "«Мая.",
+    "words": {
+     "maya": "Мая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You flew to the wrong coast.\"",
+    "ru": "Ты улетела на другое побережье».",
+    "words": {
+     "you": "ты",
+     "flew": "улетела",
+     "to": "на",
+     "wrong": "не то",
+     "coast": "побережье"
+    },
+    "phrases": [
+     {
+      "text": "wrong coast",
+      "ru": "не то побережье"
+     }
+    ]
+   }
+  ]
+ ]
+}

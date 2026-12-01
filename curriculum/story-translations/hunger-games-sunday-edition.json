@@ -1,0 +1,993 @@
+{
+ "id": "hunger-games-sunday-edition",
+ "paragraphs": [
+  [
+   {
+    "text": "Sam showed up at the apartment around noon on Sunday.",
+    "ru": "Сэм заглянул к ним в квартиру примерно в полдень в воскресенье.",
+    "words": {
+     "sam": "Сэм",
+     "showed": "заглянул",
+     "up": "(частица)",
+     "at": "к",
+     "apartment": "в квартиру",
+     "around": "примерно",
+     "noon": "полдень",
+     "on": "в",
+     "sunday": "воскресенье"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "заявился"
+     }
+    ]
+   },
+   {
+    "text": "He looked pale, and he was holding a giant water bottle like it was a baby.",
+    "ru": "Он выглядел бледным и прижимал к себе огромную бутылку воды, как будто это ребёнок.",
+    "words": {
+     "he": "он",
+     "looked": "выглядел",
+     "pale": "бледным",
+     "and": "и",
+     "was": "(вспом. глагол)",
+     "holding": "прижимал",
+     "giant": "огромную",
+     "water": "воды",
+     "bottle": "бутылку",
+     "like": "как будто",
+     "it": "это",
+     "baby": "ребёнок"
+    },
+    "phrases": [
+     {
+      "text": "like it was a baby",
+      "ru": "как будто это младенец"
+     }
+    ]
+   },
+   {
+    "text": "Maya was hunting for her keys, as usual.",
+    "ru": "Майя, как обычно, искала ключи.",
+    "words": {
+     "maya": "Майя",
+     "was": "(вспом. глагол)",
+     "hunting": "искала",
+     "for": "(предлог)",
+     "her": "свои",
+     "keys": "ключи",
+     "as": "как",
+     "usual": "обычно"
+    },
+    "phrases": [
+     {
+      "text": "as usual",
+      "ru": "как обычно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Whoa, you look terrible,\" she said.",
+    "ru": "«Ого, ты ужасно выглядишь», — сказала она.",
+    "words": {
+     "whoa": "ого",
+     "you": "ты",
+     "look": "выглядишь",
+     "terrible": "ужасно",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Thanks.",
+    "ru": "«Спасибо.",
+    "words": {
+     "thanks": "спасибо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm doing intermittent fasting,\" Sam said.",
+    "ru": "Я соблюдаю прерывистое голодание», — сказал Сэм.",
+    "words": {
+     "i'm": "я",
+     "doing": "соблюдаю",
+     "intermittent": "прерывистое",
+     "fasting": "голодание",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I haven't eaten since last night.\"",
+    "ru": "«Я ничего не ел с прошлой ночи».",
+    "words": {
+     "i": "я",
+     "haven't": "(вспом. глагол)",
+     "eaten": "ел",
+     "since": "с",
+     "last": "прошлой",
+     "night": "ночи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Why?\"",
+    "ru": "«Почему?»",
+    "words": {
+     "why": "почему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"This guy online says you should only eat during a six-hour window.",
+    "ru": "«Один тип в интернете говорит, что есть можно только в течение шестичасового окна.",
+    "words": {
+     "this": "этот",
+     "guy": "тип",
+     "online": "в интернете",
+     "says": "говорит",
+     "you": "(местоим.)",
+     "should": "should",
+     "only": "только",
+     "eat": "есть",
+     "during": "в течение",
+     "six-hour": "шестичасового",
+     "window": "окна"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His video is really educational.",
+    "ru": "Его видео очень познавательное.",
+    "words": {
+     "his": "его",
+     "video": "видео",
+     "is": "(связка)",
+     "really": "очень",
+     "educational": "познавательное"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Plus, food's expensive.\" Maya laughed.",
+    "ru": "К тому же еда дорогая», — Майя рассмеялась.",
+    "words": {
+     "plus": "к тому же",
+     "food's": "еда",
+     "expensive": "дорогая",
+     "maya": "Майя",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Of course it is.\"",
+    "ru": "«Конечно, ещё бы».",
+    "words": {
+     "of": "(частица)",
+     "course": "конечно",
+     "it": "(местоим.)",
+     "is": "(связка)"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Sam dropped onto the couch.",
+    "ru": "Сэм плюхнулся на диван.",
+    "words": {
+     "sam": "Сэм",
+     "dropped": "плюхнулся",
+     "onto": "на",
+     "couch": "диван"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He even had a document on his phone with a fasting schedule.",
+    "ru": "У него в телефоне даже был документ с графиком голодания.",
+    "words": {
+     "he": "у него",
+     "even": "даже",
+     "had": "был",
+     "document": "документ",
+     "on": "в",
+     "his": "его",
+     "phone": "телефоне",
+     "with": "с",
+     "fasting": "голодания",
+     "schedule": "графиком"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Today my diet consists of water and hope,\" he said.",
+    "ru": "«Сегодня мой рацион — это вода и надежда», — сказал он.",
+    "words": {
+     "today": "сегодня",
+     "my": "мой",
+     "diet": "рацион",
+     "consists": "состоит",
+     "of": "из",
+     "water": "воды",
+     "and": "и",
+     "hope": "надежды",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm fighting a headache, and I have a mathematics test tomorrow.",
+    "ru": "«У меня болит голова, и завтра контрольная по математике.",
+    "words": {
+     "i'm": "у меня",
+     "fighting": "борюсь",
+     "headache": "головная боль",
+     "and": "и",
+     "i": "у меня",
+     "have": "(глагол)",
+     "mathematics": "математике",
+     "test": "контрольная",
+     "tomorrow": "завтра"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I feel fine, except for the shaky hands.\"",
+    "ru": "Но я чувствую себя нормально, не считая дрожащих рук».",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "feel": "чувствую",
+     "fine": "нормально",
+     "except": "не считая",
+     "for": "(предлог)",
+     "shaky": "дрожащих",
+     "hands": "рук"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The front door opened.",
+    "ru": "Входная дверь открылась.",
+    "words": {
+     "front": "входная",
+     "door": "дверь",
+     "opened": "открылась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo walked in, still in his scrubs after a long night shift in the ER.",
+    "ru": "Вошёл Лео, всё ещё в медицинской форме после долгой ночной смены в приёмном отделении.",
+    "words": {
+     "leo": "Лео",
+     "walked": "вошёл",
+     "in": "(частица)",
+     "still": "всё ещё",
+     "his": "в",
+     "scrubs": "медицинской форме",
+     "after": "после",
+     "long": "долгой",
+     "night": "ночной",
+     "shift": "смены",
+     "er": "приёмном отделении"
+    },
+    "phrases": [
+     {
+      "text": "walked in",
+      "ru": "вошёл"
+     }
+    ]
+   },
+   {
+    "text": "\"Who's shaky?\" he asked.",
+    "ru": "«Кто тут дрожит?» — спросил он.",
+    "words": {
+     "who's": "кто",
+     "shaky": "дрожит",
+     "he": "он",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sam,\" Maya said.",
+    "ru": "«Сэм», — сказала Майя.",
+    "words": {
+     "sam": "Сэм",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He's fasting.\"",
+    "ru": "«Он голодает».",
+    "words": {
+     "he's": "он",
+     "fasting": "голодает"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo looked at him.",
+    "ru": "Лео посмотрел на него.",
+    "words": {
+     "leo": "Лео",
+     "looked": "посмотрел",
+     "at": "на",
+     "him": "него"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay.",
+    "ru": "«Ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What symptoms do you have?\"",
+    "ru": "Какие у тебя симптомы?»",
+    "words": {
+     "what": "какие",
+     "symptoms": "симптомы",
+     "do": "(вспом. глагол)",
+     "you": "у тебя",
+     "have": "есть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Headache.",
+    "ru": "«Головная боль.",
+    "words": {
+     "headache": "головная боль"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Dizzy.",
+    "ru": "Головокружение.",
+    "words": {
+     "dizzy": "головокружение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Kind of shaky.\"",
+    "ru": "Немного трясёт».",
+    "words": {
+     "kind": "немного",
+     "of": "(частица)",
+     "shaky": "трясёт"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "немного"
+     }
+    ]
+   },
+   {
+    "text": "\"Those are symptoms of 'you need to eat.'\"",
+    "ru": "«Это симптомы того, что тебе нужно поесть».",
+    "words": {
+     "those": "это",
+     "are": "(связка)",
+     "symptoms": "симптомы",
+     "of": "того",
+     "you": "тебе",
+     "need": "нужно",
+     "to": "(частица)",
+     "eat": "поесть"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"The guy has a million followers,\" Sam said.",
+    "ru": "«У этого парня миллион подписчиков», — сказал Сэм.",
+    "words": {
+     "guy": "парня",
+     "has": "у",
+     "million": "миллион",
+     "followers": "подписчиков",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He's an authority.\"",
+    "ru": "«Он авторитет».",
+    "words": {
+     "he's": "он",
+     "authority": "авторитет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He's a guy with a ring light.\"",
+    "ru": "«Он просто парень с кольцевой лампой».",
+    "words": {
+     "he's": "он",
+     "guy": "парень",
+     "with": "с",
+     "ring": "кольцевой",
+     "light": "лампой"
+    },
+    "phrases": [
+     {
+      "text": "ring light",
+      "ru": "кольцевая лампа"
+     }
+    ]
+   },
+   {
+    "text": "Leo put his bag down.",
+    "ru": "Лео поставил сумку на пол.",
+    "words": {
+     "leo": "Лео",
+     "put": "поставил",
+     "his": "свою",
+     "bag": "сумку",
+     "down": "на пол"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Last month a guy fainted at my gym and ended up with a head injury.",
+    "ru": "«В прошлом месяце один парень упал в обморок в моём спортзале и получил травму головы.",
+    "words": {
+     "last": "в прошлом",
+     "month": "месяце",
+     "guy": "парень",
+     "fainted": "упал в обморок",
+     "at": "в",
+     "my": "моём",
+     "gym": "спортзале",
+     "and": "и",
+     "ended": "в итоге",
+     "up": "(частица)",
+     "with": "получил",
+     "head": "головы",
+     "injury": "травму"
+    },
+    "phrases": [
+     {
+      "text": "ended up",
+      "ru": "в итоге оказался"
+     }
+    ]
+   },
+   {
+    "text": "He hadn't eaten all day.",
+    "ru": "Он весь день ничего не ел.",
+    "words": {
+     "he": "он",
+     "hadn't": "(вспом. глагол)",
+     "eaten": "ел",
+     "all": "весь",
+     "day": "день"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You have to protect your brain, man.",
+    "ru": "Ты должен беречь мозг, дружище.",
+    "words": {
+     "you": "ты",
+     "have": "должен",
+     "to": "(частица)",
+     "protect": "беречь",
+     "your": "свой",
+     "brain": "мозг",
+     "man": "дружище"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It burns a lot of energy.\" Sam sighed.",
+    "ru": "Он сжигает много энергии». Сэм вздохнул.",
+    "words": {
+     "it": "он",
+     "burns": "сжигает",
+     "lot": "много",
+     "of": "(предлог)",
+     "energy": "энергии",
+     "sam": "Сэм",
+     "sighed": "вздохнул"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have to attend a review session at two.",
+    "ru": "«В два часа мне нужно быть на консультации перед экзаменом.",
+    "words": {
+     "i": "мне",
+     "have": "нужно",
+     "to": "(частица)",
+     "attend": "быть",
+     "review": "перед экзаменом",
+     "session": "консультации",
+     "at": "в",
+     "two": "два часа"
+    },
+    "phrases": [
+     {
+      "text": "review session",
+      "ru": "консультация перед экзаменом"
+     }
+    ]
+   },
+   {
+    "text": "And my stomach is punishing me.\"",
+    "ru": "А мой желудок меня наказывает».",
+    "words": {
+     "and": "а",
+     "my": "мой",
+     "stomach": "желудок",
+     "is": "(связка)",
+     "punishing": "наказывает",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's the natural consequence of skipping breakfast,\" Maya said.",
+    "ru": "«Это естественное последствие пропуска завтрака», — сказала Майя.",
+    "words": {
+     "that's": "это",
+     "natural": "естественное",
+     "consequence": "последствие",
+     "of": "(предлог)",
+     "skipping": "пропуска",
+     "breakfast": "завтрака",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Do you mind if I cook?\" Leo asked.",
+    "ru": "«Ты не против, если я приготовлю?» — спросил Лео.",
+    "words": {
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "mind": "против",
+     "if": "если",
+     "i": "я",
+     "cook": "приготовлю",
+     "leo": "Лео",
+     "asked": "спросил"
+    },
+    "phrases": [
+     {
+      "text": "do you mind",
+      "ru": "ты не против"
+     }
+    ]
+   },
+   {
+    "text": "\"I'd rather make food than watch you faint.\"",
+    "ru": "«Лучше я приготовлю еду, чем буду смотреть, как ты падаешь в обморок».",
+    "words": {
+     "i'd": "лучше бы я",
+     "rather": "лучше",
+     "make": "приготовлю",
+     "food": "еду",
+     "than": "чем",
+     "watch": "смотреть",
+     "you": "ты",
+     "faint": "падаешь в обморок"
+    },
+    "phrases": [
+     {
+      "text": "i'd rather",
+      "ru": "лучше бы я"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm not gonna say no,\" Sam said.",
+    "ru": "«Я не собираюсь отказываться», — сказал Сэм.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "gonna": "собираюсь",
+     "say": "говорить",
+     "no": "нет",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "gonna say no",
+      "ru": "откажусь"
+     }
+    ]
+   },
+   {
+    "text": "He was never shy about free food.",
+    "ru": "Бесплатной еде он никогда не отказывал.",
+    "words": {
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "never": "никогда",
+     "shy": "не стеснялся",
+     "about": "по поводу",
+     "free": "бесплатной",
+     "food": "еды"
+    },
+    "phrases": [
+     {
+      "text": "shy about",
+      "ru": "не стеснялся"
+     }
+    ]
+   },
+   {
+    "text": "Twenty minutes later, there was a tower of pancakes on the table, plus eggs and fruit.",
+    "ru": "Через двадцать минут на столе была гора блинчиков, а также яйца и фрукты.",
+    "words": {
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "later": "спустя",
+     "there": "там",
+     "was": "была",
+     "tower": "гора",
+     "of": "(предлог)",
+     "pancakes": "блинчиков",
+     "on": "на",
+     "table": "столе",
+     "plus": "а также",
+     "eggs": "яйца",
+     "and": "и",
+     "fruit": "фрукты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The kitchen smelled pleasant, like butter and coffee.",
+    "ru": "На кухне пахло приятно, маслом и кофе.",
+    "words": {
+     "kitchen": "кухне",
+     "smelled": "пахло",
+     "pleasant": "приятно",
+     "like": "маслом",
+     "butter": "масло",
+     "and": "и",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam ate four pancakes without saying a word.",
+    "ru": "Сэм съел четыре блинчика, не сказав ни слова.",
+    "words": {
+     "sam": "Сэм",
+     "ate": "съел",
+     "four": "четыре",
+     "pancakes": "блинчика",
+     "without": "не",
+     "saying": "сказав",
+     "word": "слова"
+    },
+    "phrases": [
+     {
+      "text": "without saying a word",
+      "ru": "не сказав ни слова"
+     }
+    ]
+   },
+   {
+    "text": "Maya stole one.",
+    "ru": "Майя стащила один.",
+    "words": {
+     "maya": "Майя",
+     "stole": "стащила",
+     "one": "один"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo pointed at the energy drink sticking out of Sam's backpack.",
+    "ru": "Лео показал на энергетик, торчащий из рюкзака Сэма.",
+    "words": {
+     "leo": "Лео",
+     "pointed": "показал",
+     "at": "на",
+     "energy": "энергетик",
+     "drink": "энергетик",
+     "sticking": "торчащий",
+     "out": "из",
+     "of": "(предлог)",
+     "sam's": "Сэма",
+     "backpack": "рюкзака"
+    },
+    "phrases": [
+     {
+      "text": "sticking out",
+      "ru": "торчащий"
+     }
+    ]
+   },
+   {
+    "text": "\"That's a sugar bomb, by the way.",
+    "ru": "«Кстати, это сахарная бомба.",
+    "words": {
+     "that's": "это",
+     "sugar": "сахарная",
+     "bomb": "бомба",
+     "by": "кстати",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "Your blood sugar rises, then it crashes.\"",
+    "ru": "Уровень сахара в крови сначала растёт, а потом резко падает».",
+    "words": {
+     "your": "уровень",
+     "blood": "крови",
+     "sugar": "сахара",
+     "rises": "растёт",
+     "then": "потом",
+     "it": "он",
+     "crashes": "резко падает"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, okay,\" Sam said.",
+    "ru": "«Ладно, ладно», — сказал Сэм.",
+    "words": {
+     "okay": "ладно",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Look, I'm not saying fasting is evil.",
+    "ru": "«Слушай, я не говорю, что голодание — это зло.",
+    "words": {
+     "look": "слушай",
+     "i'm": "я",
+     "not": "не",
+     "saying": "говорю",
+     "fasting": "голодание",
+     "is": "(связка)",
+     "evil": "зло"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Some people do it with a doctor.",
+    "ru": "Некоторые люди так делают, но с врачом.",
+    "words": {
+     "some": "некоторые",
+     "people": "люди",
+     "do": "делают",
+     "it": "так",
+     "with": "с",
+     "doctor": "врачом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But you have to separate the facts from the internet stuff.",
+    "ru": "Но нужно отделять факты от интернет-болтовни.",
+    "words": {
+     "but": "но",
+     "you": "нужно",
+     "have": "нужно",
+     "to": "(частица)",
+     "separate": "отделять",
+     "facts": "факты",
+     "from": "от",
+     "internet": "интернет",
+     "stuff": "болтовни"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Honestly, the old-fashioned way works: three meals and some sleep.\"",
+    "ru": "Честно говоря, старый добрый способ работает: три приёма пищи и немного сна».",
+    "words": {
+     "honestly": "честно говоря",
+     "old-fashioned": "старый добрый",
+     "way": "способ",
+     "works": "работает",
+     "three": "три",
+     "meals": "приёма пищи",
+     "and": "и",
+     "some": "немного",
+     "sleep": "сна"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Therefore, the experiment is over,\" Maya said in a fake lawyer voice.",
+    "ru": "«Итак, эксперимент окончен», — сказала Майя голосом фальшивого адвоката.",
+    "words": {
+     "therefore": "итак",
+     "experiment": "эксперимент",
+     "is": "(связка)",
+     "over": "окончен",
+     "maya": "Майя",
+     "said": "сказала",
+     "in": "голосом",
+     "fake": "фальшивого",
+     "lawyer": "адвоката",
+     "voice": "голосом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Experiment over,\" Sam said.",
+    "ru": "«Эксперимент окончен», — сказал Сэм.",
+    "words": {
+     "experiment": "эксперимент",
+     "over": "окончен",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I feel human again.\"",
+    "ru": "«Я снова чувствую себя человеком».",
+    "words": {
+     "i": "я",
+     "feel": "чувствую",
+     "human": "человеком",
+     "again": "снова"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Eggs, rice, beans,\" Leo said.",
+    "ru": "«Яйца, рис, фасоль», — сказал Лео.",
+    "words": {
+     "eggs": "яйца",
+     "rice": "рис",
+     "beans": "фасоль",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Cheap, and it works.\" He wrote it on a sticky note and stuck it on Sam's forehead.",
+    "ru": "«Дёшево и работает». Он записал это на стикер и приклеил Сэму на лоб.",
+    "words": {
+     "cheap": "дёшево",
+     "and": "и",
+     "it": "это",
+     "works": "работает",
+     "he": "он",
+     "wrote": "записал",
+     "on": "на",
+     "sticky": "липкий",
+     "note": "стикер",
+     "stuck": "приклеил",
+     "sam's": "Сэму",
+     "forehead": "лоб"
+    },
+    "phrases": [
+     {
+      "text": "stuck it on",
+      "ru": "приклеил на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Monday night, Sam texted them: \"Got an A on the test.",
+    "ru": "В понедельник вечером Сэм написал им: «Получил пятёрку за контрольную.",
+    "words": {
+     "on": "в",
+     "monday": "понедельник",
+     "night": "вечером",
+     "sam": "Сэм",
+     "texted": "написал",
+     "them": "им",
+     "got": "получил",
+     "test": "контрольную"
+    },
+    "phrases": [
+     {
+      "text": "got an A",
+      "ru": "получил пятёрку"
+     }
+    ]
+   },
+   {
+    "text": "Ate breakfast.",
+    "ru": "Позавтракал.",
+    "words": {
+     "ate": "позавтракал",
+     "breakfast": "завтрак"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Thank you, Leo.\"",
+    "ru": "Спасибо, Лео».",
+    "words": {
+     "thank": "спасибо",
+     "you": "тебе",
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya typed back, \"I told you so.\"",
+    "ru": "Майя ответила: «Я же говорила».",
+    "words": {
+     "maya": "Майя",
+     "typed": "ответила",
+     "back": "в ответ",
+     "i": "я",
+     "told": "говорила",
+     "you": "тебе",
+     "so": "же"
+    },
+    "phrases": [
+     {
+      "text": "told you so",
+      "ru": "я же говорила"
+     }
+    ]
+   },
+   {
+    "text": "Then she realized she'd lost her keys again.",
+    "ru": "Тут она поняла, что снова потеряла ключи.",
+    "words": {
+     "then": "тут",
+     "she": "она",
+     "realized": "поняла",
+     "she'd": "она",
+     "lost": "потеряла",
+     "her": "свои",
+     "keys": "ключи",
+     "again": "снова"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

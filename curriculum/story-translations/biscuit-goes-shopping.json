@@ -1,0 +1,1034 @@
+{
+  "id": "biscuit-goes-shopping",
+  "paragraphs": [
+    [
+      {
+        "text": "Mr. Daniels knocked on Maya's door around three.",
+        "ru": "Мистер Дэниелс постучал в дверь Майи примерно в три часа.",
+        "words": {
+          "mr": "мистер",
+          "daniels": "Дэниелс",
+          "knocked": "постучал",
+          "on": "в",
+          "maya's": "Майи",
+          "door": "дверь",
+          "around": "примерно",
+          "three": "три"
+        },
+        "phrases": []
+      },
+      {
+        "text": "He had on his nice jacket, and he looked a little nervous.",
+        "ru": "На нём был хороший пиджак, и выглядел он немного нервным.",
+        "words": {
+          "he": "он",
+          "had": "был",
+          "on": "надето",
+          "his": "его",
+          "nice": "хороший",
+          "jacket": "пиджак",
+          "and": "и",
+          "looked": "выглядел",
+          "little": "немного",
+          "nervous": "нервным"
+        },
+        "phrases": [
+          {
+            "text": "had on",
+            "ru": "был одет"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "\"Maya, I hate to ask, but could you take Biscuit for an hour?\" he said.",
+        "ru": "«Майя, мне неловко просить, но не могла бы ты выгулять Бисквита часок?» — сказал он.",
+        "words": {
+          "maya": "Майя",
+          "i": "мне",
+          "hate": "неловко",
+          "to": "(частица)",
+          "ask": "просить",
+          "but": "но",
+          "could": "могла",
+          "you": "ты",
+          "take": "выгулять",
+          "biscuit": "Бисквита",
+          "for": "на",
+          "hour": "час",
+          "he": "он",
+          "said": "сказал"
+        },
+        "phrases": [
+          {
+            "text": "hate to ask",
+            "ru": "неловко просить"
+          },
+          {
+            "text": "take Biscuit for an hour",
+            "ru": "выгулять Бисквита часок"
+          }
+        ]
+      },
+      {
+        "text": "\"I'm speaking at the city council meeting.",
+        "ru": "Я выступаю на заседании городского совета.",
+        "words": {
+          "i'm": "я",
+          "speaking": "выступаю",
+          "at": "на",
+          "city": "городского",
+          "council": "совета",
+          "meeting": "заседании"
+        },
+        "phrases": [
+          {
+            "text": "city council meeting",
+            "ru": "заседание городского совета"
+          }
+        ]
+      },
+      {
+        "text": "They're having a big debate about the new bike lane.\"",
+        "ru": "Там будут большие дебаты о новой велополосе.",
+        "words": {
+          "they're": "там",
+          "having": "будут",
+          "big": "большие",
+          "debate": "дебаты",
+          "about": "о",
+          "new": "новой",
+          "bike": "велосипедной",
+          "lane": "полосе"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Absolutely,\" Maya said.",
+        "ru": "«Конечно», — сказала Майя.",
+        "words": {
+          "absolutely": "конечно",
+          "maya": "Майя",
+          "said": "сказала"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Go!",
+        "ru": "«Давайте!",
+        "words": {
+          "go": "давай"
+        },
+        "phrases": []
+      },
+      {
+        "text": "You'll be great.\"",
+        "ru": "У тебя всё получится отлично».",
+        "words": {
+          "you'll": "у тебя",
+          "be": "будет",
+          "great": "отлично"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"I'm currently a total mess,\" he said.",
+        "ru": "«Сейчас я в полном раздрае», — сказал он.",
+        "words": {
+          "i'm": "я",
+          "currently": "сейчас",
+          "total": "полном",
+          "mess": "раздрае",
+          "he": "он",
+          "said": "сказал"
+        },
+        "phrases": [
+          {
+            "text": "total mess",
+            "ru": "полный бардак"
+          }
+        ]
+      },
+      {
+        "text": "\"Biscuit's super calm, though.",
+        "ru": "«Но Бисквит у нас супер спокойный.",
+        "words": {
+          "biscuit's": "Бисквит",
+          "super": "супер",
+          "calm": "спокойный",
+          "though": "но"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Just don't let him pull.\"",
+        "ru": "Главное, не давай ему тянуть поводок».",
+        "words": {
+          "just": "главное",
+          "don't": "не",
+          "let": "давай",
+          "him": "ему",
+          "pull": "тянуть"
+        },
+        "phrases": [
+          {
+            "text": "don't let him pull",
+            "ru": "не давай ему тянуть (поводок)"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Biscuit was not calm.",
+        "ru": "Бисквит был совсем не спокойным.",
+        "words": {
+          "biscuit": "Бисквит",
+          "was": "был",
+          "not": "не",
+          "calm": "спокойным"
+        },
+        "phrases": []
+      },
+      {
+        "text": "He was a seventy-pound golden retriever with a ton of fur, and he was basically a big, happy monster.",
+        "ru": "Это был золотистый ретривер весом семьдесят фунтов, с кучей шерсти, и вообще он был настоящим большим счастливым монстром.",
+        "words": {
+          "he": "он",
+          "was": "был",
+          "seventy-pound": "весом в семьдесят фунтов",
+          "golden": "золотистый",
+          "retriever": "ретривер",
+          "with": "с",
+          "ton": "кучей",
+          "of": "(предлог)",
+          "fur": "шерсти",
+          "and": "и",
+          "basically": "вообще",
+          "big": "большим",
+          "happy": "счастливым",
+          "monster": "монстром"
+        },
+        "phrases": [
+          {
+            "text": "a ton of",
+            "ru": "куча"
+          }
+        ]
+      },
+      {
+        "text": "It was supposed to be a casual walk around the block.",
+        "ru": "Предполагалось, что это будет спокойная прогулка вокруг квартала.",
+        "words": {
+          "it": "это",
+          "was": "было",
+          "supposed": "предполагалось",
+          "to": "(частица)",
+          "be": "быть",
+          "casual": "спокойная",
+          "walk": "прогулка",
+          "around": "вокруг",
+          "block": "квартала"
+        },
+        "phrases": [
+          {
+            "text": "was supposed to be",
+            "ru": "должно было быть"
+          }
+        ]
+      },
+      {
+        "text": "The first ten minutes were fine.",
+        "ru": "Первые десять минут всё было нормально.",
+        "words": {
+          "first": "первые",
+          "ten": "десять",
+          "minutes": "минут",
+          "were": "были",
+          "fine": "нормально"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Then they got to the mall, and Biscuit saw a squirrel.",
+        "ru": "Потом они дошли до торгового центра, и Бисквит заметил белку.",
+        "words": {
+          "then": "потом",
+          "they": "они",
+          "got": "дошли",
+          "to": "до",
+          "mall": "торгового центра",
+          "and": "и",
+          "biscuit": "Бисквит",
+          "saw": "заметил",
+          "squirrel": "белку"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Maya had wrapped the leash around her hand twice, which was a bad idea.",
+        "ru": "Майя дважды обмотала поводок вокруг руки, что было плохой идеей.",
+        "words": {
+          "maya": "Майя",
+          "had": "(вспом. глагол)",
+          "wrapped": "обмотала",
+          "leash": "поводок",
+          "around": "вокруг",
+          "her": "её",
+          "hand": "руки",
+          "twice": "дважды",
+          "which": "что",
+          "was": "было",
+          "bad": "плохой",
+          "idea": "идеей"
+        },
+        "phrases": []
+      },
+      {
+        "text": "He took off, and her thumb bent back and her wrist went *ow*.",
+        "ru": "Он рванул, её большой палец неестественно вывернулся, и запястье пронзила боль: «ой!».",
+        "words": {
+          "he": "он",
+          "took": "рванул",
+          "off": "(с места)",
+          "and": "и",
+          "her": "её",
+          "thumb": "большой палец",
+          "bent": "вывернулся",
+          "back": "назад",
+          "wrist": "запястье",
+          "went": "пронзила",
+          "ow": "ой"
+        },
+        "phrases": [
+          {
+            "text": "took off",
+            "ru": "рванул с места"
+          }
+        ]
+      },
+      {
+        "text": "\"Biscuit, stop!",
+        "ru": "«Бисквит, стой!",
+        "words": {
+          "biscuit": "Бисквит",
+          "stop": "стой"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Sit!\" she yelled.",
+        "ru": "Сидеть!» — крикнула она.",
+        "words": {
+          "sit": "сидеть",
+          "she": "она",
+          "yelled": "крикнула"
+        },
+        "phrases": []
+      },
+      {
+        "text": "He didn't obey.",
+        "ru": "Он не послушался.",
+        "words": {
+          "he": "он",
+          "didn't": "не",
+          "obey": "послушался"
+        },
+        "phrases": []
+      },
+      {
+        "text": "He barely even heard her.",
+        "ru": "Он её почти не слышал.",
+        "words": {
+          "he": "он",
+          "barely": "почти",
+          "even": "даже",
+          "heard": "слышал",
+          "her": "её"
+        },
+        "phrases": [
+          {
+            "text": "barely even heard",
+            "ru": "почти не слышал"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "They flew through the mall entrance, past a guy with flyers, and straight into a little shop that was having an exhibition of handmade silk scarves.",
+        "ru": "Они пронеслись через вход в торговый центр мимо парня с листовками и влетели прямо в маленький магазинчик, где проходила выставка ручных шёлковых шарфов.",
+        "words": {
+          "they": "они",
+          "flew": "пронеслись",
+          "through": "через",
+          "mall": "торговый центр",
+          "entrance": "вход",
+          "past": "мимо",
+          "guy": "парня",
+          "with": "с",
+          "flyers": "листовками",
+          "and": "и",
+          "straight": "прямо",
+          "into": "в",
+          "little": "маленький",
+          "shop": "магазинчик",
+          "that": "где",
+          "was": "проходила",
+          "having": "(вспом.)",
+          "exhibition": "выставка",
+          "of": "(предлог)",
+          "handmade": "ручных",
+          "silk": "шёлковых",
+          "scarves": "шарфов"
+        },
+        "phrases": [
+          {
+            "text": "straight into",
+            "ru": "прямо в"
+          }
+        ]
+      },
+      {
+        "text": "The squirrel was gone, but Biscuit was so excited that he crashed into a table.",
+        "ru": "Белки уже не было, но Бисквит так обрадовался, что врезался в стол.",
+        "words": {
+          "squirrel": "белки",
+          "was": "было",
+          "gone": "уже не было",
+          "but": "но",
+          "biscuit": "Бисквит",
+          "so": "так",
+          "excited": "обрадовался",
+          "that": "что",
+          "he": "он",
+          "crashed": "врезался",
+          "into": "в",
+          "table": "стол"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Scarves went everywhere.",
+        "ru": "Шарфы разлетелись повсюду.",
+        "words": {
+          "scarves": "шарфы",
+          "went": "разлетелись",
+          "everywhere": "повсюду"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Then he lay down and started to roll in them.",
+        "ru": "Потом он лёг и начал на них валяться.",
+        "words": {
+          "then": "потом",
+          "he": "он",
+          "lay": "лёг",
+          "down": "(вниз)",
+          "and": "и",
+          "started": "начал",
+          "to": "(частица)",
+          "roll": "валяться",
+          "in": "на",
+          "them": "них"
+        },
+        "phrases": [
+          {
+            "text": "lay down",
+            "ru": "лёг"
+          }
+        ]
+      },
+      {
+        "text": "A little kid at the counter started to cheer.",
+        "ru": "Маленький мальчик у прилавка начал радостно кричать.",
+        "words": {
+          "little": "маленький",
+          "kid": "мальчик",
+          "at": "у",
+          "counter": "прилавка",
+          "started": "начал",
+          "to": "(частица)",
+          "cheer": "радостно кричать"
+        },
+        "phrases": []
+      },
+      {
+        "text": "The woman who owned the shop looked frightened.",
+        "ru": "Женщина, владевшая магазином, выглядела испуганной.",
+        "words": {
+          "woman": "женщина",
+          "who": "которая",
+          "owned": "владела",
+          "shop": "магазином",
+          "looked": "выглядела",
+          "frightened": "испуганной"
+        },
+        "phrases": []
+      }
+    ],
+    [
+      {
+        "text": "\"Oh my goodness!\" she said.",
+        "ru": "«Ой, боже мой!» — сказала она.",
+        "words": {
+          "oh": "ой",
+          "my": "мой",
+          "goodness": "боже",
+          "she": "она",
+          "said": "сказала"
+        },
+        "phrases": [
+          {
+            "text": "oh my goodness",
+            "ru": "ой, боже мой"
+          }
+        ]
+      },
+      {
+        "text": "\"Those are really valuable!\"",
+        "ru": "«Они же очень дорогие!»",
+        "words": {
+          "those": "они",
+          "are": "же",
+          "really": "очень",
+          "valuable": "дорогие"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"I'm so sorry!\" Maya said, holding her sore wrist and the leash at the same time.",
+        "ru": "«Мне так жаль!» — сказала Майя, одновременно держась за больное запястье и поводок.",
+        "words": {
+          "i'm": "мне",
+          "so": "так",
+          "sorry": "жаль",
+          "maya": "Майя",
+          "said": "сказала",
+          "holding": "держась",
+          "her": "за её",
+          "sore": "больное",
+          "wrist": "запястье",
+          "and": "и",
+          "leash": "поводок",
+          "at": "(предлог)",
+          "same": "одно",
+          "time": "время"
+        },
+        "phrases": [
+          {
+            "text": "at the same time",
+            "ru": "одновременно"
+          }
+        ]
+      },
+      {
+        "text": "\"I'll pay for whatever he messed up.\"",
+        "ru": "«Я заплачу за всё, что он тут натворил».",
+        "words": {
+          "i'll": "я",
+          "pay": "заплачу",
+          "for": "за",
+          "whatever": "всё, что",
+          "he": "он",
+          "messed": "натворил",
+          "up": "(частица)"
+        },
+        "phrases": [
+          {
+            "text": "messed up",
+            "ru": "натворил"
+          }
+        ]
+      },
+      {
+        "text": "The woman picked up a blue scarf.",
+        "ru": "Женщина подняла синий шарф.",
+        "words": {
+          "woman": "женщина",
+          "picked": "подняла",
+          "up": "(вверх)",
+          "blue": "синий",
+          "scarf": "шарф"
+        },
+        "phrases": [
+          {
+            "text": "picked up",
+            "ru": "подняла"
+          }
+        ]
+      },
+      {
+        "text": "It was covered in golden fur.",
+        "ru": "Он был весь в золотистой шерсти.",
+        "words": {
+          "it": "он",
+          "was": "был",
+          "covered": "весь в",
+          "in": "в",
+          "golden": "золотистой",
+          "fur": "шерсти"
+        },
+        "phrases": [
+          {
+            "text": "covered in",
+            "ru": "покрыт"
+          }
+        ]
+      },
+      {
+        "text": "\"Well, I can't sell this one now,\" she said.",
+        "ru": "«Ну, этот я теперь точно не продам», — сказала она.",
+        "words": {
+          "well": "ну",
+          "i": "я",
+          "can't": "не",
+          "sell": "продам",
+          "this": "этот",
+          "one": "(местоим.)",
+          "now": "теперь",
+          "she": "она",
+          "said": "сказала"
+        },
+        "phrases": []
+      },
+      {
+        "text": "The part-time worker behind the counter was trying really hard not to laugh.",
+        "ru": "Продавец на полставки за прилавком изо всех сил старался не рассмеяться.",
+        "words": {
+          "part-time": "на полставки",
+          "worker": "продавец",
+          "behind": "за",
+          "counter": "прилавком",
+          "was": "(вспом.)",
+          "trying": "старался",
+          "really": "изо всех",
+          "hard": "сил",
+          "not": "не",
+          "to": "(частица)",
+          "laugh": "рассмеяться"
+        },
+        "phrases": [
+          {
+            "text": "trying really hard",
+            "ru": "изо всех сил старался"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Maya paid sixty dollars.",
+        "ru": "Майя заплатила шестьдесят долларов.",
+        "words": {
+          "maya": "Майя",
+          "paid": "заплатила",
+          "sixty": "шестьдесят",
+          "dollars": "долларов"
+        },
+        "phrases": []
+      },
+      {
+        "text": "It was a lot, but it was only fair.",
+        "ru": "Сумма была немалой, но справедливой.",
+        "words": {
+          "it": "это",
+          "was": "было",
+          "lot": "немало",
+          "but": "но",
+          "only": "только",
+          "fair": "справедливо"
+        },
+        "phrases": [
+          {
+            "text": "a lot",
+            "ru": "немало"
+          }
+        ]
+      },
+      {
+        "text": "She was getting impatient to get home and put some ice on her wrist.",
+        "ru": "Ей не терпелось добраться домой и приложить лёд к запястью.",
+        "words": {
+          "she": "ей",
+          "was": "(вспом.)",
+          "getting": "не терпелось",
+          "impatient": "нетерпеливо",
+          "to": "(частица)",
+          "get": "добраться",
+          "home": "домой",
+          "and": "и",
+          "put": "приложить",
+          "some": "немного",
+          "ice": "лёд",
+          "on": "к",
+          "her": "её",
+          "wrist": "запястью"
+        },
+        "phrases": [
+          {
+            "text": "getting impatient",
+            "ru": "не терпелось"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Her roommate Leo was getting ready for his night shift when she walked in.",
+        "ru": "Когда она вошла, её сосед Лео собирался на ночную смену.",
+        "words": {
+          "her": "её",
+          "roommate": "сосед",
+          "leo": "Лео",
+          "was": "(вспом.)",
+          "getting": "собирался",
+          "ready": "готов",
+          "for": "на",
+          "his": "свою",
+          "night": "ночную",
+          "shift": "смену",
+          "when": "когда",
+          "she": "она",
+          "walked": "вошла",
+          "in": "(внутрь)"
+        },
+        "phrases": [
+          {
+            "text": "getting ready",
+            "ru": "собирался"
+          },
+          {
+            "text": "walked in",
+            "ru": "вошла"
+          }
+        ]
+      },
+      {
+        "text": "He checked her hand like a real nurse.",
+        "ru": "Он осмотрел её руку, как настоящий медбрат.",
+        "words": {
+          "he": "он",
+          "checked": "осмотрел",
+          "her": "её",
+          "hand": "руку",
+          "like": "как",
+          "real": "настоящий",
+          "nurse": "медбрат"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Can you make a fist?\"",
+        "ru": "«Можешь сжать кулак?»",
+        "words": {
+          "can": "можешь",
+          "you": "(местоим.)",
+          "make": "сжать",
+          "fist": "кулак"
+        },
+        "phrases": [
+          {
+            "text": "make a fist",
+            "ru": "сжать кулак"
+          }
+        ]
+      },
+      {
+        "text": "\"Kind of.\"",
+        "ru": "«Типа того».",
+        "words": {
+          "kind": "типа",
+          "of": "того"
+        },
+        "phrases": [
+          {
+            "text": "kind of",
+            "ru": "типа"
+          }
+        ]
+      },
+      {
+        "text": "She did make one, but it hurt.",
+        "ru": "Она сжала, но было больно.",
+        "words": {
+          "she": "она",
+          "did": "(вспом.)",
+          "make": "сжала",
+          "one": "(местоим.)",
+          "but": "но",
+          "it": "было",
+          "hurt": "больно"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Okay, it's not broken,\" he said.",
+        "ru": "«Ладно, не сломана», — сказал он.",
+        "words": {
+          "okay": "ладно",
+          "it's": "она",
+          "not": "не",
+          "broken": "сломана",
+          "he": "он",
+          "said": "сказал"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"You're lucky.",
+        "ru": "«Тебе повезло.",
+        "words": {
+          "you're": "тебе",
+          "lucky": "повезло"
+        },
+        "phrases": []
+      },
+      {
+        "text": "It's just a sprain.",
+        "ru": "Это просто растяжение.",
+        "words": {
+          "it's": "это",
+          "just": "просто",
+          "sprain": "растяжение"
+        },
+        "phrases": []
+      },
+      {
+        "text": "Ice it tonight, and it should be fully better in a few days.",
+        "ru": "Приложи лёд сегодня вечером, и через пару дней всё должно полностью пройти.",
+        "words": {
+          "ice": "приложи лёд",
+          "it": "(рука)",
+          "tonight": "сегодня вечером",
+          "and": "и",
+          "should": "должно",
+          "be": "быть",
+          "fully": "полностью",
+          "better": "лучше",
+          "in": "через",
+          "few": "несколько",
+          "days": "дней"
+        },
+        "phrases": [
+          {
+            "text": "fully better",
+            "ru": "полностью пройти"
+          }
+        ]
+      },
+      {
+        "text": "And maybe stop walking monsters.\"",
+        "ru": "И, может, хватит выгуливать монстров».",
+        "words": {
+          "and": "и",
+          "maybe": "может",
+          "stop": "хватит",
+          "walking": "выгуливать",
+          "monsters": "монстров"
+        },
+        "phrases": [
+          {
+            "text": "stop walking",
+            "ru": "хватит выгуливать"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "An hour later, Mr. Daniels came back, all smiles.",
+        "ru": "Час спустя мистер Дэниелс вернулся, сияя улыбкой.",
+        "words": {
+          "hour": "час",
+          "later": "спустя",
+          "mr": "мистер",
+          "daniels": "Дэниелс",
+          "came": "вернулся",
+          "back": "(назад)",
+          "all": "весь",
+          "smiles": "улыбкой"
+        },
+        "phrases": [
+          {
+            "text": "all smiles",
+            "ru": "сияя улыбкой"
+          }
+        ]
+      },
+      {
+        "text": "\"They voted yes on the bike lane!\" Then Maya told him everything, and he laughed so hard he had to sit down.",
+        "ru": "«Они проголосовали за велополосу!» Потом Майя рассказала ему всё, и он так смеялся, что пришлось сесть.",
+        "words": {
+          "they": "они",
+          "voted": "проголосовали",
+          "yes": "за",
+          "on": "(предлог)",
+          "bike": "велосипедную",
+          "lane": "полосу",
+          "then": "потом",
+          "maya": "Майя",
+          "told": "рассказала",
+          "him": "ему",
+          "everything": "всё",
+          "and": "и",
+          "he": "он",
+          "laughed": "смеялся",
+          "so": "так",
+          "hard": "сильно",
+          "had": "(вспом.)",
+          "to": "(частица)",
+          "sit": "сесть",
+          "down": "(вниз)"
+        },
+        "phrases": [
+          {
+            "text": "sit down",
+            "ru": "сесть"
+          }
+        ]
+      },
+      {
+        "text": "\"Sixty dollars altogether?\" he said.",
+        "ru": "«Шестьдесят долларов, всего?» — спросил он.",
+        "words": {
+          "sixty": "шестьдесят",
+          "dollars": "долларов",
+          "altogether": "всего",
+          "he": "он",
+          "said": "спросил"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"No way.",
+        "ru": "«Да ладно.",
+        "words": {
+          "no": "да",
+          "way": "ладно"
+        },
+        "phrases": [
+          {
+            "text": "no way",
+            "ru": "да ладно"
+          }
+        ]
+      },
+      {
+        "text": "Let me split it with you.\"",
+        "ru": "Давай я поделю с тобой.»",
+        "words": {
+          "let": "давай",
+          "me": "я",
+          "split": "поделю",
+          "it": "(расходы)",
+          "with": "с",
+          "you": "тобой"
+        },
+        "phrases": [
+          {
+            "text": "split it",
+            "ru": "поделю"
+          }
+        ]
+      },
+      {
+        "text": "\"Deal,\" Maya said.",
+        "ru": "«Договорились», — сказала Майя.",
+        "words": {
+          "deal": "договорились",
+          "maya": "Майя",
+          "said": "сказала"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"But what do I do with a scarf full of dog hair?\"",
+        "ru": "«Но что мне делать с шарфом, полным собачьей шерсти?»",
+        "words": {
+          "but": "но",
+          "what": "что",
+          "do": "(вспом.)",
+          "i": "мне",
+          "with": "с",
+          "scarf": "шарфом",
+          "full": "полным",
+          "of": "(предлог)",
+          "dog": "собачьей",
+          "hair": "шерсти"
+        },
+        "phrases": []
+      },
+      {
+        "text": "He tied it around Biscuit's neck.",
+        "ru": "Он повязал шарф Бисквиту на шею.",
+        "words": {
+          "he": "он",
+          "tied": "повязал",
+          "it": "шарф",
+          "around": "на",
+          "biscuit's": "Бисквиту",
+          "neck": "шею"
+        },
+        "phrases": [
+          {
+            "text": "tied it around",
+            "ru": "повязал на"
+          }
+        ]
+      },
+      {
+        "text": "Biscuit looked proud.",
+        "ru": "Бисквит выглядел гордым.",
+        "words": {
+          "biscuit": "Бисквит",
+          "looked": "выглядел",
+          "proud": "гордым"
+        },
+        "phrases": []
+      },
+      {
+        "text": "\"Honestly, he's got decent taste,\" Mr. Daniels said.",
+        "ru": "«Честно говоря, у него неплохой вкус», — сказал мистер Дэниелс.",
+        "words": {
+          "honestly": "честно говоря",
+          "he's": "у него",
+          "got": "(есть)",
+          "decent": "неплохой",
+          "taste": "вкус",
+          "mr": "мистер",
+          "daniels": "Дэниелс",
+          "said": "сказал"
+        },
+        "phrases": [
+          {
+            "text": "got decent taste",
+            "ru": "неплохой вкус"
+          }
+        ]
+      },
+      {
+        "text": "\"Next time,\" Maya said, \"I'm using the short leash.\"",
+        "ru": "«В следующий раз, — сказала Майя, — я возьму короткий поводок».",
+        "words": {
+          "next": "следующий",
+          "time": "раз",
+          "maya": "Майя",
+          "said": "сказала",
+          "i'm": "я",
+          "using": "возьму",
+          "short": "короткий",
+          "leash": "поводок"
+        },
+        "phrases": [
+          {
+            "text": "next time",
+            "ru": "в следующий раз"
+          }
+        ]
+      }
+    ]
+  ]
+}

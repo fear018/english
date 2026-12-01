@@ -2,8 +2,9 @@ import { Link, useNavigate, useParams } from 'react-router';
 import { useRetellStory, useStory } from '../../api/stories';
 import { Button, Card, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
 import { LevelBadge } from './StoriesPage';
+import { StoryText } from './StoryText';
 
-/** Read a story, then retell it. */
+/** Read a story (tap a word or select text to see it in Russian), then retell it. */
 export function StoryReaderPage() {
   const { storyId } = useParams();
   const story = useStory(storyId);
@@ -33,13 +34,12 @@ export function StoryReaderPage() {
       />
       <div className="mb-4 flex items-center gap-3 text-sm text-slate-500">
         <LevelBadge level={data.level} />
+        {data.translation ? (
+          <span>Tap a word to see it in Russian. Select a sentence to translate it.</span>
+        ) : null}
       </div>
       <Card>
-        <div className="space-y-4 text-[17px] leading-8 text-slate-800">
-          {data.paragraphs.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
-        </div>
+        <StoryText paragraphs={data.paragraphs} translation={data.translation} />
       </Card>
 
       <Card className="mt-6">

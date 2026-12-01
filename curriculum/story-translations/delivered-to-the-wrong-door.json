@@ -1,0 +1,1129 @@
+{
+ "id": "delivered-to-the-wrong-door",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya had a plan.",
+    "ru": "У Майи был план.",
+    "words": {
+     "maya": "Мая",
+     "had": "было",
+     "plan": "план"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo's birthday was on Saturday, and she wanted to make his favorite mushroom dish for once.",
+    "ru": "День рождения Лео был в субботу, и она хотела наконец приготовить его любимое блюдо с грибами.",
+    "words": {
+     "leo's": "Лео",
+     "birthday": "день рождения",
+     "was": "был",
+     "on": "в",
+     "saturday": "субботу",
+     "and": "и",
+     "she": "она",
+     "wanted": "хотела",
+     "to": "(частица)",
+     "make": "приготовить",
+     "his": "его",
+     "favorite": "любимое",
+     "mushroom": "грибное",
+     "dish": "блюдо",
+     "for": "за",
+     "once": "хоть раз"
+    },
+    "phrases": [
+     {
+      "text": "for once",
+      "ru": "хоть раз"
+     }
+    ]
+   },
+   {
+    "text": "She ordered everything on her phone while he was at work: organic mushrooms, a bag of farro, some kind of ancient grain she couldn't pronounce, and a bottle of vitamin water for herself.",
+    "ru": "Пока он был на работе, она заказала всё через телефон: органические грибы, пакет фарро, какую-то древнюю крупу, которую не могла выговорить, и бутылку витаминной воды для себя.",
+    "words": {
+     "she": "она",
+     "ordered": "заказала",
+     "everything": "всё",
+     "on": "через",
+     "her": "свой",
+     "phone": "телефон",
+     "while": "пока",
+     "he": "он",
+     "was": "был",
+     "at": "на",
+     "work": "работе",
+     "organic": "органические",
+     "mushrooms": "грибы",
+     "bag": "пакет",
+     "of": "(предлог)",
+     "farro": "фарро",
+     "some": "какую-то",
+     "kind": "вид",
+     "ancient": "древнюю",
+     "grain": "крупу",
+     "couldn't": "не могла",
+     "pronounce": "выговорить",
+     "and": "и",
+     "bottle": "бутылку",
+     "vitamin": "витаминной",
+     "water": "воды",
+     "for": "для",
+     "herself": "себя"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "какой-то"
+     }
+    ]
+   },
+   {
+    "text": "She wanted to keep it a secret so she wouldn't spoil the surprise.",
+    "ru": "Она хотела сохранить это в секрете, чтобы не испортить сюрприз.",
+    "words": {
+     "she": "она",
+     "wanted": "хотела",
+     "to": "(частица)",
+     "keep": "сохранить",
+     "it": "это",
+     "secret": "в секрете",
+     "so": "чтобы",
+     "wouldn't": "не",
+     "spoil": "испортить",
+     "surprise": "сюрприз"
+    },
+    "phrases": [
+     {
+      "text": "keep it a secret",
+      "ru": "сохранить в секрете"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "At 4:12, her phone buzzed.",
+    "ru": "В 4:12 у неё завибрировал телефон.",
+    "words": {
+     "at": "в",
+     "her": "у неё",
+     "phone": "телефон",
+     "buzzed": "завибрировал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Your order has been delivered!\"",
+    "ru": "«Ваш заказ доставлен!»",
+    "words": {
+     "your": "ваш",
+     "order": "заказ",
+     "has": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "delivered": "доставлен"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There was even a photo.",
+    "ru": "Там даже было фото.",
+    "words": {
+     "there": "там",
+     "was": "было",
+     "even": "даже",
+     "photo": "фото"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya opened it and frowned.",
+    "ru": "Майя открыла его и нахмурилась.",
+    "words": {
+     "maya": "Майя",
+     "opened": "открыла",
+     "it": "его",
+     "and": "и",
+     "frowned": "нахмурилась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It showed a green door, a doormat with a little ceramic frog on it, and her grocery bag.",
+    "ru": "На нём была зелёная дверь, коврик с маленькой керамической лягушкой и её продуктовый пакет.",
+    "words": {
+     "it": "на нём",
+     "showed": "была",
+     "green": "зелёная",
+     "door": "дверь",
+     "doormat": "коврик",
+     "with": "с",
+     "little": "маленькой",
+     "ceramic": "керамической",
+     "frog": "лягушкой",
+     "on": "(предлог)",
+     "and": "и",
+     "her": "её",
+     "grocery": "продуктовый",
+     "bag": "пакет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"That's not our door,\" she said out loud.",
+    "ru": "«Это не наша дверь», — сказала она вслух.",
+    "words": {
+     "that's": "это",
+     "not": "не",
+     "our": "наша",
+     "door": "дверь",
+     "she": "сказала она",
+     "said": "сказала",
+     "out": "(часть фразы)",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "She checked the hallway anyway.",
+    "ru": "Она всё равно осмотрела коридор.",
+    "words": {
+     "she": "она",
+     "checked": "осмотрела",
+     "hallway": "коридор",
+     "anyway": "всё равно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nothing.",
+    "ru": "Ничего.",
+    "words": {
+     "nothing": "ничего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She checked it again, like the bag might show up if she just had a little more patience.",
+    "ru": "Она проверила ещё раз, как будто пакет появится, если просто набраться побольше терпения.",
+    "words": {
+     "she": "она",
+     "checked": "проверила",
+     "it": "(повтор)",
+     "again": "ещё раз",
+     "like": "как будто",
+     "bag": "пакет",
+     "might": "может",
+     "show": "появиться",
+     "up": "(часть фразы)",
+     "if": "если",
+     "just": "просто",
+     "had": "набраться",
+     "little": "побольше",
+     "more": "(часть фразы)",
+     "patience": "терпения"
+    },
+    "phrases": [
+     {
+      "text": "show up",
+      "ru": "появиться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Right then, Leo emerged from his room in a wrinkled T-shirt, with his hair sticking up.",
+    "ru": "Тут из своей комнаты вышел Лео в помятой футболке, с торчащими волосами.",
+    "words": {
+     "right": "тут",
+     "then": "(часть фразы)",
+     "leo": "Лео",
+     "emerged": "вышел",
+     "from": "из",
+     "his": "своей",
+     "room": "комнаты",
+     "in": "в",
+     "wrinkled": "помятой",
+     "t-shirt": "футболке",
+     "with": "с",
+     "hair": "волосами",
+     "sticking": "торчащими",
+     "up": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "Right then",
+      "ru": "Тут же"
+     },
+     {
+      "text": "sticking up",
+      "ru": "торчащими"
+     }
+    ]
+   },
+   {
+    "text": "He'd been napping since he got home from work.",
+    "ru": "Он спал с тех пор, как пришёл с работы.",
+    "words": {
+     "he'd": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "napping": "спал",
+     "since": "с тех пор, как",
+     "he": "он",
+     "got": "пришёл",
+     "home": "домой",
+     "from": "с",
+     "work": "работы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Why are you pacing?\" he asked.",
+    "ru": "«Почему ты ходишь туда-сюда?» — спросил он.",
+    "words": {
+     "why": "почему",
+     "are": "(вспом. глагол)",
+     "you": "ты",
+     "pacing": "ходишь туда-сюда",
+     "he": "он",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Is everything okay?\"",
+    "ru": "«Всё в порядке?»",
+    "words": {
+     "is": "(вспом. глагол)",
+     "everything": "всё",
+     "okay": "в порядке"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, so I just ruined a surprise,\" Maya said.",
+    "ru": "«Ладно, я только что испортила сюрприз», — сказала Майя.",
+    "words": {
+     "okay": "ладно",
+     "so": "(связка)",
+     "i": "я",
+     "just": "только что",
+     "ruined": "испортила",
+     "surprise": "сюрприз",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I ordered stuff for your birthday dinner, and the app says it's delivered, but it's not here.\"",
+    "ru": "«Я заказала всякое для ужина на твой день рождения, а в приложении написано, что доставлено, но здесь этого нет».",
+    "words": {
+     "i": "я",
+     "ordered": "заказала",
+     "stuff": "всякое",
+     "for": "для",
+     "your": "твой",
+     "birthday": "день рождения",
+     "dinner": "ужин",
+     "and": "а",
+     "app": "приложении",
+     "says": "написано",
+     "it's": "(что)",
+     "delivered": "доставлено",
+     "but": "но",
+     "not": "нет",
+     "here": "здесь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo laughed.",
+    "ru": "Лео засмеялся.",
+    "words": {
+     "leo": "Лео",
+     "laughed": "засмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's so sweet.",
+    "ru": "«Как же это мило.",
+    "words": {
+     "that's": "(это)",
+     "so": "как",
+     "sweet": "мило"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Let me see the photo.\"",
+    "ru": "Дай посмотрю фото».",
+    "words": {
+     "let": "дай",
+     "me": "мне",
+     "see": "посмотреть",
+     "photo": "фото"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked at it for a second.",
+    "ru": "Он несколько секунд смотрел на него.",
+    "words": {
+     "he": "он",
+     "looked": "смотрел",
+     "at": "на",
+     "it": "него",
+     "for": "(предлог)",
+     "second": "секунд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hold on.",
+    "ru": "«Подожди.",
+    "words": {
+     "hold": "подожди",
+     "on": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "Hold on",
+      "ru": "подожди"
+     }
+    ]
+   },
+   {
+    "text": "I know that frog.",
+    "ru": "Я знаю эту лягушку.",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "that": "эту",
+     "frog": "лягушку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's Mr. Daniels's door.\"",
+    "ru": "Это дверь мистера Дэниелса».",
+    "words": {
+     "that's": "это",
+     "mr": "мистера",
+     "daniels's": "Дэниелса",
+     "door": "дверь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"No way!",
+    "ru": "«Да ладно!",
+    "words": {
+     "no": "да",
+     "way": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "No way",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "The driver left it on the wrong side of the landing?\"",
+    "ru": "Водитель оставил её не с той стороны площадки?»",
+    "words": {
+     "driver": "водитель",
+     "left": "оставил",
+     "it": "её",
+     "on": "с",
+     "wrong": "не той",
+     "side": "стороны",
+     "of": "(предлог)",
+     "landing": "площадки"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Looks like it.",
+    "ru": "«Похоже на то.",
+    "words": {
+     "looks": "похоже",
+     "like": "на",
+     "it": "то"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Come on, let's go knock.\"",
+    "ru": "Пойдём, постучим».",
+    "words": {
+     "come": "пойдём",
+     "on": "(частица)",
+     "let's": "давай",
+     "go": "(часть фразы)",
+     "knock": "постучим"
+    },
+    "phrases": [
+     {
+      "text": "Come on",
+      "ru": "пойдём"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They crossed the hall, and Maya knocked.",
+    "ru": "Они перешли коридор, и Майя постучала.",
+    "words": {
+     "they": "они",
+     "crossed": "перешли",
+     "hall": "коридор",
+     "and": "и",
+     "maya": "Майя",
+     "knocked": "постучала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "After a minute, Mr. Daniels opened the door in his slippers.",
+    "ru": "Через минуту мистер Дэниелс открыл дверь в тапочках.",
+    "words": {
+     "after": "через",
+     "minute": "минуту",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "opened": "открыл",
+     "door": "дверь",
+     "in": "в",
+     "his": "его",
+     "slippers": "тапочках"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit was right at his heel, wagging his tail like crazy.",
+    "ru": "Бисквит был прямо у его ноги и отчаянно вилял хвостом.",
+    "words": {
+     "biscuit": "Бисквит",
+     "was": "был",
+     "right": "прямо",
+     "at": "у",
+     "his": "его",
+     "heel": "ноги",
+     "wagging": "вилял",
+     "tail": "хвостом",
+     "like": "(часть фразы)",
+     "crazy": "отчаянно"
+    },
+    "phrases": [
+     {
+      "text": "like crazy",
+      "ru": "отчаянно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Oh, good, you two,\" Mr. Daniels said.",
+    "ru": "«Ох, как хорошо, что вы обе здесь», — сказал мистер Дэниелс.",
+    "words": {
+     "oh": "ох",
+     "good": "хорошо",
+     "you": "вы",
+     "two": "обе",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I was hoping somebody would come looking.",
+    "ru": "«Я надеялся, что кто-нибудь придёт искать.",
+    "words": {
+     "i": "я",
+     "was": "(вспом.)",
+     "hoping": "надеялся",
+     "somebody": "кто-нибудь",
+     "would": "(вспом.)",
+     "come": "придёт",
+     "looking": "искать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A bag showed up at 4:00, and I didn't know whose it was.",
+    "ru": "Пакет появился в 4:00, и я не знал, чей он.",
+    "words": {
+     "bag": "пакет",
+     "showed": "появился",
+     "up": "(часть фразы)",
+     "at": "в",
+     "and": "и",
+     "i": "я",
+     "didn't": "не",
+     "know": "знал",
+     "whose": "чей",
+     "it": "он",
+     "was": "(часть фразы)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I didn't touch it.",
+    "ru": "Я его не трогал.",
+    "words": {
+     "i": "я",
+     "didn't": "не",
+     "touch": "трогал",
+     "it": "его"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit's been guarding it ever since.\"",
+    "ru": "Бисквит с тех пор его охраняет».",
+    "words": {
+     "biscuit's": "Бисквит",
+     "been": "(вспом.)",
+     "guarding": "охраняет",
+     "it": "его",
+     "ever": "(часть фразы)",
+     "since": "с тех пор"
+    },
+    "phrases": [
+     {
+      "text": "ever since",
+      "ru": "с тех пор"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"You didn't open it?\" Maya asked.",
+    "ru": "«Вы его не открывали?» — спросила Майя.",
+    "words": {
+     "you": "вы",
+     "didn't": "не",
+     "open": "открывали",
+     "it": "его",
+     "maya": "Майя",
+     "asked": "спросила"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Of course not.",
+    "ru": "«Конечно нет.",
+    "words": {
+     "of": "(часть фразы)",
+     "course": "конечно",
+     "not": "нет"
+    },
+    "phrases": [
+     {
+      "text": "Of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "It's not mine.\"",
+    "ru": "Он не мой».",
+    "words": {
+     "it's": "он",
+     "not": "не",
+     "mine": "мой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He smiled.",
+    "ru": "Он улыбнулся.",
+    "words": {
+     "he": "он",
+     "smiled": "улыбнулся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I taught high school for thirty years.",
+    "ru": "«Я тридцать лет преподавал в старшей школе.",
+    "words": {
+     "i": "я",
+     "taught": "преподавал",
+     "high": "старшей",
+     "school": "школе",
+     "for": "в течение",
+     "thirty": "тридцать",
+     "years": "лет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I know a mystery when I see one.\"",
+    "ru": "Я узнаю загадку, когда её вижу».",
+    "words": {
+     "i": "я",
+     "know": "узнаю",
+     "mystery": "загадку",
+     "when": "когда",
+     "see": "вижу",
+     "one": "её"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He handed her the bag.",
+    "ru": "Он передал ей пакет.",
+    "words": {
+     "he": "он",
+     "handed": "передал",
+     "her": "ей",
+     "bag": "пакет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Everything was still inside, even the mushrooms, and not one of them looked bad.",
+    "ru": "Всё было внутри, даже грибы, и ни один из них не выглядел испорченным.",
+    "words": {
+     "everything": "всё",
+     "was": "было",
+     "still": "ещё",
+     "inside": "внутри",
+     "even": "даже",
+     "mushrooms": "грибы",
+     "and": "и",
+     "not": "не",
+     "one": "ни один",
+     "of": "из",
+     "them": "них",
+     "looked": "выглядел",
+     "bad": "испорченным"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"We're really fortunate you're so honest,\" Leo said.",
+    "ru": "«Нам очень повезло, что вы такая честная», — сказал Лео.",
+    "words": {
+     "we're": "нам",
+     "really": "очень",
+     "fortunate": "повезло",
+     "you're": "вы",
+     "so": "такая",
+     "honest": "честная",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Honestly, I'm just old-fashioned.",
+    "ru": "«Честно говоря, я просто старомоден.",
+    "words": {
+     "honestly": "честно говоря",
+     "i'm": "я",
+     "just": "просто",
+     "old-fashioned": "старомоден"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I still write thank-you notes.",
+    "ru": "Я до сих пор пишу благодарственные записки.",
+    "words": {
+     "i": "я",
+     "still": "до сих пор",
+     "write": "пишу",
+     "thank-you": "благодарственные",
+     "notes": "записки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't trust half of these apps.\"",
+    "ru": "Я не доверяю половине этих приложений».",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "trust": "доверяю",
+     "half": "половине",
+     "of": "(предлог)",
+     "these": "этих",
+     "apps": "приложений"
+    },
+    "phrases": [
+     {
+      "text": "half of",
+      "ru": "половине"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels scratched Biscuit's head.",
+    "ru": "Мистер Дэниелс почесал Бисквита за ухом.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "scratched": "почесал",
+     "biscuit's": "Бисквита",
+     "head": "голову"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I'll admit, that photo thing is pretty useful.",
+    "ru": "«Но надо признать, эта штука с фото очень полезная.",
+    "words": {
+     "but": "но",
+     "i'll": "надо",
+     "admit": "признать",
+     "that": "эта",
+     "photo": "фото",
+     "thing": "штука",
+     "is": "(вспом.)",
+     "pretty": "очень",
+     "useful": "полезная"
+    },
+    "phrases": []
+   },
+   {
+    "text": "How did you know where it went?\"",
+    "ru": "Как вы поняли, куда она делась?»",
+    "words": {
+     "how": "как",
+     "did": "(вспом.)",
+     "you": "вы",
+     "know": "поняли",
+     "where": "куда",
+     "it": "она",
+     "went": "делась"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya showed him the picture on her phone.",
+    "ru": "Майя показала ему фото на телефоне.",
+    "words": {
+     "maya": "Майя",
+     "showed": "показала",
+     "him": "ему",
+     "picture": "фото",
+     "on": "на",
+     "her": "её",
+     "phone": "телефоне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The driver takes it when he drops the bag off.",
+    "ru": "«Водитель его фотографирует, когда оставляет пакет.",
+    "words": {
+     "driver": "водитель",
+     "takes": "фотографирует",
+     "it": "его",
+     "when": "когда",
+     "he": "он",
+     "drops": "оставляет",
+     "bag": "пакет",
+     "off": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "drops the bag off",
+      "ru": "оставляет пакет"
+     }
+    ]
+   },
+   {
+    "text": "It's proof, kind of.\"",
+    "ru": "Это вроде как доказательство».",
+    "words": {
+     "it's": "это",
+     "proof": "доказательство",
+     "kind": "вроде",
+     "of": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "вроде как"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Huh.",
+    "ru": "«Ага.",
+    "words": {
+     "huh": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So the app didn't fail.",
+    "ru": "Значит, приложение не подвело.",
+    "words": {
+     "so": "значит",
+     "app": "приложение",
+     "didn't": "не",
+     "fail": "подвело"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It just showed us the mistake.\" He laughed.",
+    "ru": "Оно просто показало нам ошибку». Он засмеялся.",
+    "words": {
+     "it": "оно",
+     "just": "просто",
+     "showed": "показало",
+     "us": "нам",
+     "mistake": "ошибку",
+     "he": "он",
+     "laughed": "засмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Could you show me how to use it?",
+    "ru": "«Не покажешь, как им пользоваться?",
+    "words": {
+     "could": "(вежл.)",
+     "you": "ты",
+     "show": "покажешь",
+     "me": "мне",
+     "how": "как",
+     "to": "(частица)",
+     "use": "пользоваться",
+     "it": "им"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit's treats are getting expensive at the corner store, and my knees aren't what they used to be.\"",
+    "ru": "Лакомства для Бисквита в магазине на углу стали дорогими, а мои колени уже не те, что раньше».",
+    "words": {
+     "biscuit's": "Бисквита",
+     "treats": "лакомства",
+     "are": "(вспом.)",
+     "getting": "стали",
+     "expensive": "дорогими",
+     "at": "в",
+     "corner": "на углу",
+     "store": "магазине",
+     "and": "а",
+     "my": "мои",
+     "knees": "колени",
+     "aren't": "не",
+     "what": "то, что",
+     "they": "(часть фразы)",
+     "used": "(часть фразы)",
+     "to": "(часть фразы)",
+     "be": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "used to be",
+      "ru": "раньше"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Sure,\" said Maya.",
+    "ru": "«Конечно», — сказала Майя.",
+    "words": {
+     "sure": "конечно",
+     "said": "сказала",
+     "maya": "Майя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll show you real quick.\"",
+    "ru": "«Покажу прямо сейчас».",
+    "words": {
+     "i'll": "покажу",
+     "show": "показать",
+     "you": "тебе",
+     "real": "прямо",
+     "quick": "быстро"
+    },
+    "phrases": [
+     {
+      "text": "real quick",
+      "ru": "прямо сейчас"
+     }
+    ]
+   },
+   {
+    "text": "She briefly walked him through it right there in the doorway: how to search, how to add something to the cart, and where to type in his apartment number.",
+    "ru": "Она быстро провела его по всем шагам прямо в дверях: как искать, как добавить что-то в корзину и куда ввести номер квартиры.",
+    "words": {
+     "she": "она",
+     "briefly": "быстро",
+     "walked": "провела",
+     "him": "его",
+     "through": "по",
+     "it": "всем шагам",
+     "right": "прямо",
+     "there": "там",
+     "in": "в",
+     "doorway": "дверях",
+     "how": "как",
+     "to": "(частица)",
+     "search": "искать",
+     "add": "добавить",
+     "something": "что-то",
+     "cart": "корзину",
+     "and": "и",
+     "where": "куда",
+     "type": "ввести",
+     "his": "его",
+     "apartment": "квартиры",
+     "number": "номер"
+    },
+    "phrases": [
+     {
+      "text": "walked him through",
+      "ru": "провела по шагам"
+     }
+    ]
+   },
+   {
+    "text": "This time she made sure to tell him to double-check it.",
+    "ru": "На этот раз она велела ему всё перепроверить.",
+    "words": {
+     "this": "этот",
+     "time": "раз",
+     "she": "она",
+     "made": "велела",
+     "sure": "(часть фразы)",
+     "to": "(частица)",
+     "tell": "сказать",
+     "him": "ему",
+     "double-check": "перепроверить",
+     "it": "всё"
+    },
+    "phrases": [
+     {
+      "text": "made sure",
+      "ru": "велела"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Saturday, Leo cooked his own birthday dinner anyway, because he said he couldn't help it.",
+    "ru": "В субботу Лео всё равно приготовил свой ужин на день рождения, потому что, как он сказал, не мог удержаться.",
+    "words": {
+     "on": "в",
+     "saturday": "субботу",
+     "leo": "Лео",
+     "cooked": "приготовил",
+     "his": "свой",
+     "own": "(часть фразы)",
+     "birthday": "день рождения",
+     "dinner": "ужин",
+     "anyway": "всё равно",
+     "because": "потому что",
+     "he": "он",
+     "said": "сказал",
+     "couldn't": "не мог",
+     "help": "удержаться",
+     "it": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "help it",
+      "ru": "удержаться"
+     }
+    ]
+   },
+   {
+    "text": "Maya sat at the counter and watched.",
+    "ru": "Майя сидела за столешницей и смотрела.",
+    "words": {
+     "maya": "Майя",
+     "sat": "сидела",
+     "at": "за",
+     "counter": "столешницей",
+     "and": "и",
+     "watched": "смотрела"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels came over with a card in his careful handwriting, and Biscuit got a brand-new bag of treats that arrived at the right door.",
+    "ru": "Мистер Дэниелс зашёл с открыткой, написанной его аккуратным почерком, а Бисквит получил новенький пакет лакомств, который пришёл к нужной двери.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "came": "зашёл",
+     "over": "(часть фразы)",
+     "with": "с",
+     "card": "открыткой",
+     "in": "(часть фразы)",
+     "his": "его",
+     "careful": "аккуратным",
+     "handwriting": "почерком",
+     "and": "а",
+     "biscuit": "Бисквит",
+     "got": "получил",
+     "brand-new": "новенький",
+     "bag": "пакет",
+     "of": "(предлог)",
+     "treats": "лакомств",
+     "that": "который",
+     "arrived": "пришёл",
+     "at": "к",
+     "right": "нужной",
+     "door": "двери"
+    },
+    "phrases": [
+     {
+      "text": "came over",
+      "ru": "зашёл"
+     }
+    ]
+   }
+  ]
+ ]
+}

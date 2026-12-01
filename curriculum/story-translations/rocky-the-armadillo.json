@@ -1,0 +1,993 @@
+{
+ "id": "rocky-the-armadillo",
+ "paragraphs": [
+  [
+   {
+    "text": "Sam called Maya on a Sunday night.",
+    "ru": "Сэм позвонил Мае в воскресенье вечером.",
+    "words": {
+     "sam": "Сэм",
+     "called": "позвонил",
+     "maya": "Мае",
+     "on": "в",
+     "sunday": "воскресенье",
+     "night": "вечером"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, don't hang up,\" he said.",
+    "ru": "«Ладно, не клади трубку», — сказал он.",
+    "words": {
+     "okay": "ладно",
+     "don't": "не",
+     "hang": "клади",
+     "up": "(частица в составе глагола)",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "hang up",
+      "ru": "положить трубку"
+     }
+    ]
+   },
+   {
+    "text": "\"I need money for my textbooks.\"",
+    "ru": "«Мне нужны деньги на учебники».",
+    "words": {
+     "i": "мне",
+     "need": "нужны",
+     "money": "деньги",
+     "for": "на",
+     "my": "учебники",
+     "textbooks": "учебники"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sam.",
+    "ru": "«Сэм.",
+    "words": {
+     "sam": "Сэм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Again?\"",
+    "ru": "Опять?»",
+    "words": {
+     "again": "опять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I know, I know.",
+    "ru": "«Знаю, знаю.",
+    "words": {
+     "i": "я",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I have eleven dollars in my account, and the books cost two hundred.",
+    "ru": "На моём счёте одиннадцать долларов, а книги стоят двести.",
+    "words": {
+     "i": "у",
+     "have": "меня",
+     "eleven": "одиннадцать",
+     "dollars": "долларов",
+     "in": "на",
+     "my": "моём",
+     "account": "счёте",
+     "and": "а",
+     "books": "книги",
+     "cost": "стоят",
+     "two": "двести",
+     "hundred": "(часть числа)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I just can't afford them.\"",
+    "ru": "Я просто не могу их себе позволить».",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "can't": "не",
+     "afford": "могу позволить",
+     "them": "их"
+    },
+    "phrases": [
+     {
+      "text": "can't afford",
+      "ru": "не могу позволить себе"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya sighed.",
+    "ru": "Мая вздохнула.",
+    "words": {
+     "maya": "Мая",
+     "sighed": "вздохнула"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She loved her brother, but she was tired of being his bank.",
+    "ru": "Она любила брата, но ей надоело быть его банком.",
+    "words": {
+     "she": "она",
+     "loved": "любила",
+     "her": "(его)",
+     "brother": "брата",
+     "but": "но",
+     "was": "ей",
+     "tired": "надоело",
+     "of": "(предлог)",
+     "being": "быть",
+     "his": "его",
+     "bank": "банком"
+    },
+    "phrases": [
+     {
+      "text": "tired of",
+      "ru": "устала от, надоело"
+     }
+    ]
+   },
+   {
+    "text": "\"Have you looked for a job?\"",
+    "ru": "«Ты искал работу?»",
+    "words": {
+     "have": "(вспом. глагол)",
+     "you": "ты",
+     "looked": "искал",
+     "for": "(предлог)",
+     "job": "работу"
+    },
+    "phrases": [
+     {
+      "text": "looked for",
+      "ru": "искал"
+     }
+    ]
+   },
+   {
+    "text": "\"Yeah, but everybody wants me to work nights, and I hardly ever wake up before ten.\"",
+    "ru": "«Да, но все хотят, чтобы я работал по ночам, а я почти никогда не просыпаюсь раньше десяти».",
+    "words": {
+     "yeah": "да",
+     "but": "но",
+     "everybody": "все",
+     "wants": "хотят",
+     "me": "чтобы я",
+     "to": "(частица)",
+     "work": "работал",
+     "nights": "по ночам",
+     "and": "а",
+     "i": "я",
+     "hardly": "почти",
+     "ever": "никогда",
+     "wake": "просыпаюсь",
+     "up": "(частица)",
+     "before": "раньше",
+     "ten": "десяти"
+    },
+    "phrases": [
+     {
+      "text": "hardly ever",
+      "ru": "почти никогда"
+     },
+     {
+      "text": "wake up",
+      "ru": "просыпаться"
+     }
+    ]
+   },
+   {
+    "text": "He paused.",
+    "ru": "Он помолчал.",
+    "words": {
+     "he": "он",
+     "paused": "помолчал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"There's one thing, though.",
+    "ru": "«Хотя есть одна штука.",
+    "words": {
+     "there's": "есть",
+     "one": "одна",
+     "thing": "штука",
+     "though": "хотя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The baseball team needs someone to wear the mascot costume.",
+    "ru": "Бейсбольной команде нужен человек, который наденет костюм талисмана.",
+    "words": {
+     "baseball": "бейсбольной",
+     "team": "команде",
+     "needs": "нужен",
+     "someone": "человек",
+     "to": "(частица)",
+     "wear": "наденет",
+     "mascot": "талисмана",
+     "costume": "костюм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Weekends only.\"",
+    "ru": "Только по выходным».",
+    "words": {
+     "weekends": "по выходным",
+     "only": "только"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No way.",
+    "ru": "«Ни за что.",
+    "words": {
+     "no": "ни",
+     "way": "за что"
+    },
+    "phrases": [
+     {
+      "text": "no way",
+      "ru": "ни за что, да ладно"
+     }
+    ]
+   },
+   {
+    "text": "The giant armadillo?\"",
+    "ru": "Огромный броненосец?»",
+    "words": {
+     "giant": "огромный",
+     "armadillo": "броненосец"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yeah.",
+    "ru": "«Ага.",
+    "words": {
+     "yeah": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Is that a terrible idea?\"",
+    "ru": "Это ужасная идея?»",
+    "words": {
+     "is": "(вспом. глагол)",
+     "that": "это",
+     "terrible": "ужасная",
+     "idea": "идея"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Honestly, I think it's a great opportunity,\" Maya said.",
+    "ru": "«Честно говоря, по-моему, это отличная возможность», — сказала Мая.",
+    "words": {
+     "honestly": "честно говоря",
+     "i": "по-моему",
+     "think": "(часть фразы)",
+     "it's": "это",
+     "great": "отличная",
+     "opportunity": "возможность",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Whether you love it or hate it, it's money.",
+    "ru": "«Нравится тебе это или нет, но это деньги.",
+    "words": {
+     "whether": "нравится ли",
+     "you": "тебе",
+     "love": "нравится",
+     "it": "это",
+     "or": "или",
+     "hate": "не нравится",
+     "it's": "это",
+     "money": "деньги"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And you'd get paid to goof around.\"",
+    "ru": "А тебе за это ещё и заплатят за то, что дурачишься».",
+    "words": {
+     "and": "а",
+     "you'd": "тебе",
+     "get": "заплатят",
+     "paid": "(заплатят)",
+     "to": "(частица)",
+     "goof": "дурачишься",
+     "around": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "goof around",
+      "ru": "дурачиться, валять дурака"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm kind of scared, though.",
+    "ru": "«Мне немного страшно, правда.",
+    "words": {
+     "i'm": "мне",
+     "kind": "немного",
+     "of": "(частица)",
+     "scared": "страшно",
+     "though": "правда"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "немного, как-то"
+     }
+    ]
+   },
+   {
+    "text": "The stadium holds like ten thousand people.\"",
+    "ru": "На стадион помещается около десяти тысяч человек».",
+    "words": {
+     "stadium": "стадион",
+     "holds": "помещается",
+     "like": "около",
+     "ten": "десять",
+     "thousand": "тысяч",
+     "people": "человек"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Nobody sees your face.",
+    "ru": "«Никто не увидит твоего лица.",
+    "words": {
+     "nobody": "никто",
+     "sees": "увидит",
+     "your": "твоего",
+     "face": "лица"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Be brave.",
+    "ru": "Будь смелым.",
+    "words": {
+     "be": "будь",
+     "brave": "смелым"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'll come to the first game and support you.\"",
+    "ru": "Я приду на первую игру и поддержу тебя».",
+    "words": {
+     "i'll": "я приду",
+     "come": "приду",
+     "to": "на",
+     "first": "первую",
+     "game": "игру",
+     "and": "и",
+     "support": "поддержу",
+     "you": "тебя"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo was cooking dinner when Maya told him.",
+    "ru": "Лео готовил ужин, когда Мая ему рассказала.",
+    "words": {
+     "leo": "Лео",
+     "was": "(вспом. глагол)",
+     "cooking": "готовил",
+     "dinner": "ужин",
+     "when": "когда",
+     "maya": "Мая",
+     "told": "рассказала",
+     "him": "ему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He's an ER nurse, so he had advice right away.",
+    "ru": "Он медсестра в приёмном отделении, поэтому сразу же дал совет.",
+    "words": {
+     "he's": "он",
+     "er": "приёмного отделения",
+     "nurse": "медсестра",
+     "so": "поэтому",
+     "he": "он",
+     "had": "дал",
+     "advice": "совет",
+     "right": "сразу",
+     "away": "же"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу же, немедленно"
+     }
+    ]
+   },
+   {
+    "text": "\"Those costumes get super hot,\" he said.",
+    "ru": "«В таких костюмах страшно жарко», — сказал он.",
+    "words": {
+     "those": "в таких",
+     "costumes": "костюмах",
+     "get": "становится",
+     "super": "страшно",
+     "hot": "жарко",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "super hot",
+      "ru": "очень жарко"
+     }
+    ]
+   },
+   {
+    "text": "\"Drink water whenever you can.",
+    "ru": "«Пей воду, когда только можешь.",
+    "words": {
+     "drink": "пей",
+     "water": "воду",
+     "whenever": "когда",
+     "you": "только",
+     "can": "можешь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mainly, just don't pass out in front of ten thousand people.\"",
+    "ru": "Главное, просто не упади в обморок на глазах у десяти тысяч человек».",
+    "words": {
+     "mainly": "главное",
+     "just": "просто",
+     "don't": "не",
+     "pass": "упади",
+     "out": "(частица)",
+     "in": "на",
+     "front": "глазах",
+     "of": "у",
+     "ten": "десяти",
+     "thousand": "тысяч",
+     "people": "человек"
+    },
+    "phrases": [
+     {
+      "text": "pass out",
+      "ru": "упасть в обморок"
+     },
+     {
+      "text": "in front of",
+      "ru": "на глазах у"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Saturday, Sam got to the stadium two hours early.",
+    "ru": "В субботу Сэм приехал на стадион за два часа до начала.",
+    "words": {
+     "on": "в",
+     "saturday": "субботу",
+     "sam": "Сэм",
+     "got": "приехал",
+     "to": "на",
+     "stadium": "стадион",
+     "two": "за два",
+     "hours": "часа",
+     "early": "до начала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His boss, Dana, gave him the costume: a big furry head, a pair of giant gloves, and a red baseball cap.",
+    "ru": "Его начальница Дана выдала ему костюм: большую меховую голову, пару огромных перчаток и красную бейсболку.",
+    "words": {
+     "his": "его",
+     "boss": "начальница",
+     "dana": "Дана",
+     "gave": "выдала",
+     "him": "ему",
+     "costume": "костюм",
+     "big": "большую",
+     "furry": "меховую",
+     "head": "голову",
+     "pair": "пару",
+     "of": "(предлог)",
+     "giant": "огромных",
+     "gloves": "перчаток",
+     "and": "и",
+     "red": "красную",
+     "baseball": "бейсбольную",
+     "cap": "кепку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was way too big.",
+    "ru": "Он был слишком велик.",
+    "words": {
+     "it": "он",
+     "was": "был",
+     "way": "слишком",
+     "too": "(частица)",
+     "big": "велик"
+    },
+    "phrases": [
+     {
+      "text": "way too",
+      "ru": "слишком, намного"
+     }
+    ]
+   },
+   {
+    "text": "Sam had only ever worn a costume on Halloween.",
+    "ru": "Сэм надевал костюм только на Хэллоуин.",
+    "words": {
+     "sam": "Сэм",
+     "had": "(вспом. глагол)",
+     "only": "только",
+     "ever": "(частица)",
+     "worn": "надевал",
+     "costume": "костюм",
+     "on": "на",
+     "halloween": "Хэллоуин"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You'll grow into it,\" Dana joked.",
+    "ru": "«Ещё вырастешь в него», — пошутила Дана.",
+    "words": {
+     "you'll": "вырастешь",
+     "grow": "вырастешь",
+     "into": "в",
+     "it": "него",
+     "dana": "Дана",
+     "joked": "пошутила"
+    },
+    "phrases": [
+     {
+      "text": "grow into",
+      "ru": "дорасти до, влезть со временем"
+     }
+    ]
+   },
+   {
+    "text": "\"Just put in a lot of effort.",
+    "ru": "«Просто старайся изо всех сил.",
+    "words": {
+     "just": "просто",
+     "put": "старайся",
+     "in": "(частица)",
+     "lot": "изо всех",
+     "of": "(частица)",
+     "effort": "сил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Kids love big moves.\"",
+    "ru": "Детям нравятся яркие движения».",
+    "words": {
+     "kids": "детям",
+     "love": "нравятся",
+     "big": "яркие",
+     "moves": "движения"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The stadium was really crowded.",
+    "ru": "Стадион был очень переполнен.",
+    "words": {
+     "stadium": "стадион",
+     "was": "был",
+     "really": "очень",
+     "crowded": "переполнен"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya and Leo found their seats.",
+    "ru": "Мая и Лео нашли свои места.",
+    "words": {
+     "maya": "Мая",
+     "and": "и",
+     "leo": "Лео",
+     "found": "нашли",
+     "their": "свои",
+     "seats": "места"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo was still in his scrubs and holding a huge coffee.",
+    "ru": "Лео всё ещё был в медицинской форме и держал огромный кофе.",
+    "words": {
+     "leo": "Лео",
+     "was": "был",
+     "still": "всё ещё",
+     "in": "в",
+     "his": "его",
+     "scrubs": "медицинской форме",
+     "and": "и",
+     "holding": "держал",
+     "huge": "огромный",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then Rocky ran out, waved at everybody, and hugged the statue of an old champion by the first-base line.",
+    "ru": "Затем выбежал Рокки, помахал всем и обнял статую старого чемпиона у линии первой базы.",
+    "words": {
+     "then": "затем",
+     "rocky": "Рокки",
+     "ran": "выбежал",
+     "out": "(частица)",
+     "waved": "помахал",
+     "at": "(предлог)",
+     "everybody": "всем",
+     "and": "и",
+     "hugged": "обнял",
+     "statue": "статую",
+     "of": "(предлог)",
+     "old": "старого",
+     "champion": "чемпиона",
+     "by": "у",
+     "first-base": "первой базы",
+     "line": "линии"
+    },
+    "phrases": [
+     {
+      "text": "ran out",
+      "ru": "выбежал"
+     }
+    ]
+   },
+   {
+    "text": "\"Why is he hugging a statue?\" Leo asked.",
+    "ru": "«Почему он обнимает статую?» — спросил Лео.",
+    "words": {
+     "why": "почему",
+     "is": "(вспом. глагол)",
+     "he": "он",
+     "hugging": "обнимает",
+     "statue": "статую",
+     "leo": "спросил Лео",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He can't see anything in that head,\" Maya said, laughing.",
+    "ru": "«Он в этой голове ничего не видит», — сказала Мая, смеясь.",
+    "words": {
+     "he": "он",
+     "can't": "не",
+     "see": "видит",
+     "anything": "ничего",
+     "in": "в",
+     "that": "этой",
+     "head": "голове",
+     "maya": "Мая",
+     "said": "сказала",
+     "laughing": "смеясь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He's totally confused.\"",
+    "ru": "«Он совершенно растерян».",
+    "words": {
+     "he's": "он",
+     "totally": "совершенно",
+     "confused": "растерян"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was a pretty funny sight.",
+    "ru": "Зрелище было довольно смешное.",
+    "words": {
+     "it": "зрелище",
+     "was": "было",
+     "pretty": "довольно",
+     "funny": "смешное",
+     "sight": "зрелище"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "A few minutes later, Rocky noticed a little boy crying.",
+    "ru": "Через несколько минут Рокки заметил плачущего маленького мальчика.",
+    "words": {
+     "few": "несколько",
+     "minutes": "минут",
+     "later": "через",
+     "rocky": "Рокки",
+     "noticed": "заметил",
+     "little": "маленького",
+     "boy": "мальчика",
+     "crying": "плачущего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The kid was upset because he'd dropped his ice cream.",
+    "ru": "Малыш расстроился, потому что уронил мороженое.",
+    "words": {
+     "kid": "малыш",
+     "was": "расстроился",
+     "upset": "расстроился",
+     "because": "потому что",
+     "he'd": "он",
+     "dropped": "уронил",
+     "his": "его",
+     "ice": "(мороженое)",
+     "cream": "мороженое"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Rocky sat down next to him and pretended to cry too, with huge fake sobs.",
+    "ru": "Рокки сел рядом с ним и притворился, что тоже плачет, громко и смешно всхлипывая.",
+    "words": {
+     "rocky": "Рокки",
+     "sat": "сел",
+     "down": "(частица)",
+     "next": "рядом",
+     "to": "с",
+     "him": "ним",
+     "and": "и",
+     "pretended": "притворился",
+     "cry": "плачет",
+     "too": "тоже",
+     "with": "(предлог)",
+     "huge": "громко",
+     "fake": "смешно",
+     "sobs": "всхлипывая"
+    },
+    "phrases": [
+     {
+      "text": "pretended to",
+      "ru": "притворился, что"
+     }
+    ]
+   },
+   {
+    "text": "The boy stared, and then he started laughing.",
+    "ru": "Мальчик уставился на него, а потом начал смеяться.",
+    "words": {
+     "boy": "мальчик",
+     "stared": "уставился",
+     "and": "а",
+     "then": "потом",
+     "he": "он",
+     "started": "начал",
+     "laughing": "смеяться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Rocky gave him a giant high five with his glove.",
+    "ru": "Рокки дал ему огромную «пятёрку» своей перчаткой.",
+    "words": {
+     "rocky": "Рокки",
+     "gave": "дал",
+     "him": "ему",
+     "giant": "огромную",
+     "high": "«пятёрку»",
+     "five": "(часть выражения)",
+     "with": "(предлог)",
+     "his": "своей",
+     "glove": "перчаткой"
+    },
+    "phrases": [
+     {
+      "text": "high five",
+      "ru": "«пятёрка», хлопок ладонью"
+     }
+    ]
+   },
+   {
+    "text": "A crowd gathered, and an older lady took a video.",
+    "ru": "Собралась толпа, а одна пожилая женщина сняла всё на видео.",
+    "words": {
+     "crowd": "толпа",
+     "gathered": "собралась",
+     "and": "а",
+     "older": "пожилая",
+     "lady": "женщина",
+     "took": "сняла",
+     "video": "на видео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Eventually, the whole section was cheering.",
+    "ru": "В конце концов весь сектор болел.",
+    "words": {
+     "eventually": "в конце концов",
+     "whole": "весь",
+     "section": "сектор",
+     "was": "болел",
+     "cheering": "болел"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "After the game, Dana found Sam.",
+    "ru": "После игры Дана нашла Сэма.",
+    "words": {
+     "after": "после",
+     "game": "игры",
+     "dana": "Дана",
+     "found": "нашла",
+     "sam": "Сэма"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That was the best thing I've seen all season,\" she said.",
+    "ru": "«Это лучшее, что я видела за весь сезон», — сказала она.",
+    "words": {
+     "that": "это",
+     "was": "было",
+     "best": "лучшее",
+     "thing": "что",
+     "i've": "я",
+     "seen": "видела",
+     "all": "за весь",
+     "season": "сезон",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Can you work every home game?\"",
+    "ru": "«Ты можешь работать на каждой домашней игре?»",
+    "words": {
+     "can": "можешь ли",
+     "you": "ты",
+     "work": "работать",
+     "every": "каждой",
+     "home": "домашней",
+     "game": "игре"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Most of them are on weekends, right?",
+    "ru": "«Большинство из них приходятся на выходные, верно?",
+    "words": {
+     "most": "большинство",
+     "of": "из",
+     "them": "них",
+     "are": "приходятся",
+     "on": "на",
+     "weekends": "выходные",
+     "right": "верно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then my schedule works.\"",
+    "ru": "Тогда мой график подходит».",
+    "words": {
+     "then": "тогда",
+     "my": "мой",
+     "schedule": "график",
+     "works": "подходит"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Two weeks later, Sam texted Maya a photo of a receipt.",
+    "ru": "Через две недели Сэм отправил Мае фото чека.",
+    "words": {
+     "two": "две",
+     "weeks": "недели",
+     "later": "через",
+     "sam": "Сэм",
+     "texted": "отправил",
+     "maya": "Мае",
+     "photo": "фото",
+     "of": "(предлог)",
+     "receipt": "чека"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Textbooks.",
+    "ru": "«Учебники.",
+    "words": {
+     "textbooks": "учебники"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Paid for with my own money.\"",
+    "ru": "Оплачено моими собственными деньгами».",
+    "words": {
+     "paid": "оплачено",
+     "for": "(частица)",
+     "with": "моими",
+     "my": "моими",
+     "own": "собственными",
+     "money": "деньгами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then another text came in: \"Also, here's forty dollars.",
+    "ru": "Затем пришло ещё одно сообщение: «И вот, держи сорок долларов.",
+    "words": {
+     "then": "затем",
+     "another": "ещё одно",
+     "text": "сообщение",
+     "came": "пришло",
+     "in": "(частица)",
+     "also": "и",
+     "here's": "вот",
+     "forty": "сорок",
+     "dollars": "долларов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Rocky pays his debts.\"",
+    "ru": "Рокки платит по долгам».",
+    "words": {
+     "rocky": "Рокки",
+     "pays": "платит",
+     "his": "по",
+     "debts": "долгам"
+    },
+    "phrases": [
+     {
+      "text": "pays his debts",
+      "ru": "платит по долгам, возвращает долги"
+     }
+    ]
+   }
+  ]
+ ]
+}

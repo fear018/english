@@ -13,7 +13,8 @@
     "curriculum:sync": "tsx --conditions=source src/modules/curriculum/sync-cli.ts",
     "wordlist:import": "tsx --conditions=source src/modules/wordlist/import-cli.ts",
     "profiles:import": "tsx --conditions=source src/modules/profiles/import-cli.ts",
-    "stories:generate": "tsx --conditions=source src/modules/stories/generate-cli.ts"
+    "stories:generate": "tsx --conditions=source src/modules/stories/generate-cli.ts",
+    "stories:translate": "tsx --conditions=source src/modules/stories/translate-cli.ts"
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^12.2.1",

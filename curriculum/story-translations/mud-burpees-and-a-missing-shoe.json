@@ -1,0 +1,953 @@
+{
+ "id": "mud-burpees-and-a-missing-shoe",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+    "ru": "Мая записала их всех четверых на Eastside Mud Run — большой забег в их районе — в один вторник вечером, и, конечно, подробности она не прочитала.",
+    "words": {
+     "maya": "Мая",
+     "signed": "записала",
+     "four": "четверых",
+     "of": "(часть конструкции)",
+     "them": "их",
+     "up": "(частица, для записи)",
+     "for": "на",
+     "eastside": "Eastside",
+     "mud": "грязевой",
+     "run": "забег",
+     "big": "большой",
+     "race": "гонка",
+     "in": "в",
+     "their": "их",
+     "district": "район",
+     "on": "во",
+     "tuesday": "вторник",
+     "night": "ночь",
+     "and": "и",
+     "course": "конечно",
+     "she": "она",
+     "didn't": "не",
+     "read": "читала",
+     "details": "подробности"
+    },
+    "phrases": [
+     {
+      "text": "signed the four of them up",
+      "ru": "записала их всех четверых"
+     },
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "Priya did, the next morning, at work.",
+    "ru": "Прия прочитала на следующее утро, на работе.",
+    "words": {
+     "priya": "Прия",
+     "did": "прочитала",
+     "next": "следующим",
+     "morning": "утром",
+     "at": "на",
+     "work": "работе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, so there's a requirement,\" Priya said.",
+    "ru": "«Ну так, тут есть условие», — сказала Прия.",
+    "words": {
+     "okay": "ладно",
+     "so": "итак",
+     "there's": "есть",
+     "requirement": "условие",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Teams of four, matching shirts, and a forty-dollar deposit each.\"",
+    "ru": "«Команды по четыре человека, одинаковые футболки и залог по сорок долларов с каждого».",
+    "words": {
+     "teams": "команды",
+     "of": "по",
+     "four": "четыре",
+     "matching": "одинаковые",
+     "shirts": "футболки",
+     "and": "и",
+     "forty-dollar": "по сорок долларов",
+     "deposit": "залог",
+     "each": "каждый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Matching shirts are compulsory?\"",
+    "ru": "«Одинаковые футболки обязательны?»",
+    "words": {
+     "matching": "одинаковые",
+     "shirts": "футболки",
+     "are": "(вспом. глагол)",
+     "compulsory": "обязательны"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yep.",
+    "ru": "«Ага.",
+    "words": {
+     "yep": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's in the email you didn't read.\"",
+    "ru": "Это в письме, которое ты не читала».",
+    "words": {
+     "it's": "это",
+     "in": "в",
+     "email": "письме",
+     "you": "ты",
+     "didn't": "не",
+     "read": "читала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam almost choked on his cereal when Maya told him.",
+    "ru": "Сэм чуть не подавился хлопьями, когда Мая ему сказала.",
+    "words": {
+     "sam": "Сэм",
+     "almost": "чуть не",
+     "choked": "подавился",
+     "on": "(предлог, с)",
+     "his": "своими",
+     "cereal": "хлопьями",
+     "when": "когда",
+     "maya": "Мая",
+     "told": "сказала",
+     "him": "ему"
+    },
+    "phrases": [
+     {
+      "text": "almost choked",
+      "ru": "чуть не подавился"
+     }
+    ]
+   },
+   {
+    "text": "\"Forty bucks?",
+    "ru": "«Сорок баксов?",
+    "words": {
+     "forty": "сорок",
+     "bucks": "баксов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My income this month is basically zero.\"",
+    "ru": "У меня в этом месяце доход почти нулевой».",
+    "words": {
+     "my": "у меня",
+     "income": "доход",
+     "this": "этом",
+     "month": "месяце",
+     "is": "(глагол-связка)",
+     "basically": "практически",
+     "zero": "нулевой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll cover you,\" Maya said.",
+    "ru": "«Я за тебя заплачу», — сказала Мая.",
+    "words": {
+     "i'll": "я",
+     "cover": "заплачу",
+     "you": "за тебя",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "cover you",
+      "ru": "заплачу за тебя"
+     }
+    ]
+   },
+   {
+    "text": "\"You can pay me back in pizza.\" Leo said he was in, too, even though he'd be coming straight off a night shift.",
+    "ru": "«Отдашь мне пиццей». Лео сказал, что тоже в деле, хотя ему пришлось бы выходить прямо после ночной смены.",
+    "words": {
+     "you": "ты",
+     "can": "сможешь",
+     "pay": "отдать",
+     "me": "мне",
+     "back": "обратно",
+     "in": "в",
+     "pizza": "пиццей",
+     "leo": "Лео",
+     "said": "сказал",
+     "he": "он",
+     "was": "(в деле)",
+     "too": "тоже",
+     "even": "хотя",
+     "though": "хотя",
+     "he'd": "ему бы",
+     "be": "(вспом. глагол)",
+     "coming": "выходить",
+     "straight": "прямо",
+     "off": "после",
+     "night": "ночной",
+     "shift": "смены"
+    },
+    "phrases": [
+     {
+      "text": "pay me back",
+      "ru": "отдать"
+     },
+     {
+      "text": "in, too",
+      "ru": "тоже в деле"
+     },
+     {
+      "text": "straight off",
+      "ru": "прямо после"
+     },
+     {
+      "text": "night shift",
+      "ru": "ночная смена"
+     }
+    ]
+   },
+   {
+    "text": "\"I'll be half dead, but I'm in.\"",
+    "ru": "«Буду полуживым, но я в деле».",
+    "words": {
+     "i'll": "буду",
+     "be": "(вспом. глагол)",
+     "half": "наполовину",
+     "dead": "мёртвым",
+     "but": "но",
+     "i'm": "я",
+     "in": "в деле"
+    },
+    "phrases": [
+     {
+      "text": "half dead",
+      "ru": "полуживой"
+     },
+     {
+      "text": "I'm in",
+      "ru": "я в деле"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Priya made a color-coded training plan, because being organized is her best trait.",
+    "ru": "Прия составила план тренировок с цветовой кодировкой, потому что организованность — её сильная сторона.",
+    "words": {
+     "priya": "Прия",
+     "made": "составила",
+     "color-coded": "с цветовой кодировкой",
+     "training": "тренировок",
+     "plan": "план",
+     "because": "потому что",
+     "being": "(быть)",
+     "organized": "организованной",
+     "is": "(глагол-связка)",
+     "her": "её",
+     "best": "лучшая",
+     "trait": "черта"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya missed the first two runs.",
+    "ru": "Мая пропустила первые два забега.",
+    "words": {
+     "maya": "Мая",
+     "missed": "пропустила",
+     "first": "первые",
+     "two": "два",
+     "runs": "забега"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, I've done a fraction of the training you have,\" Maya admitted.",
+    "ru": "«Честно говоря, я потренировалась и вполовину не так, как ты», — призналась Мая.",
+    "words": {
+     "honestly": "честно говоря",
+     "i've": "(вспом. глагол)",
+     "done": "потренировалась",
+     "fraction": "вполовину",
+     "of": "(часть конструкции)",
+     "training": "тренировок",
+     "you": "ты",
+     "have": "(вспом. глагол)",
+     "maya": "Мая",
+     "admitted": "призналась"
+    },
+    "phrases": [
+     {
+      "text": "a fraction of",
+      "ru": "лишь малая часть"
+     }
+    ]
+   },
+   {
+    "text": "\"You'll probably be late to the actual race, too,\" Priya said.",
+    "ru": "«Ты, наверное, тоже опоздаешь на сам забег», — сказала Прия.",
+    "words": {
+     "you'll": "ты",
+     "probably": "наверное",
+     "be": "(вспом. глагол)",
+     "late": "опоздаешь",
+     "to": "на",
+     "actual": "сам",
+     "race": "забег",
+     "too": "тоже",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Rude.",
+    "ru": "«Грубо.",
+    "words": {
+     "rude": "грубо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But fair.\"",
+    "ru": "Но справедливо».",
+    "words": {
+     "but": "но",
+     "fair": "справедливо"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On race day, Maya showed up ten minutes early.",
+    "ru": "В день гонки Мая пришла на десять минут раньше.",
+    "words": {
+     "on": "в",
+     "race": "гонки",
+     "day": "день",
+     "maya": "Мая",
+     "showed": "пришла",
+     "up": "(частица, появилась)",
+     "ten": "десять",
+     "minutes": "минут",
+     "early": "раньше"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "пришла"
+     }
+    ]
+   },
+   {
+    "text": "There wasn't a soul in the parking lot except Priya.",
+    "ru": "На парковке не было ни души, кроме Прии.",
+    "words": {
+     "there": "(было)",
+     "wasn't": "не было",
+     "soul": "души",
+     "in": "на",
+     "parking": "парковке",
+     "lot": "площадке",
+     "except": "кроме",
+     "priya": "Прии"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Who are you, and what did you do with Maya?\"",
+    "ru": "«Кто ты такая и что ты сделала с Маей?»",
+    "words": {
+     "who": "кто",
+     "are": "ты",
+     "you": "ты",
+     "and": "и",
+     "what": "что",
+     "did": "(вспом. глагол)",
+     "do": "сделала",
+     "with": "с",
+     "maya": "Маей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Look, I'm early, and I dressed appropriately.",
+    "ru": "«Слушай, я пришла рано, и я оделась как надо.",
+    "words": {
+     "look": "слушай",
+     "i'm": "я",
+     "early": "рано",
+     "and": "и",
+     "i": "я",
+     "dressed": "оделась",
+     "appropriately": "как надо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm wearing my oldest shoes!\"",
+    "ru": "Я в своих самых старых кроссовках!»",
+    "words": {
+     "i'm": "я",
+     "wearing": "в",
+     "my": "своих",
+     "oldest": "самых старых",
+     "shoes": "кроссовках"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "There were twelve obstacles.",
+    "ru": "Препятствий было двенадцать.",
+    "words": {
+     "there": "(было)",
+     "were": "было",
+     "twelve": "двенадцать",
+     "obstacles": "препятствий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The first few were easy: crawl under a net, jump over some hay bales.",
+    "ru": "Первые несколько были легкими: проползти под сеткой, перепрыгнуть через тюки сена.",
+    "words": {
+     "first": "первые",
+     "few": "несколько",
+     "were": "были",
+     "easy": "легкими",
+     "crawl": "проползти",
+     "under": "под",
+     "net": "сеткой",
+     "jump": "перепрыгнуть",
+     "over": "через",
+     "some": "несколько",
+     "hay": "сена",
+     "bales": "тюков"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then they got to the rope wall, and Maya froze.",
+    "ru": "Потом они добрались до канатной стены, и Мая замерла.",
+    "words": {
+     "then": "потом",
+     "they": "они",
+     "got": "добрались",
+     "to": "до",
+     "rope": "канатной",
+     "wall": "стены",
+     "and": "и",
+     "maya": "Мая",
+     "froze": "замерла"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You can skip it,\" a volunteer said, \"but there's a penalty.",
+    "ru": "«Можешь пропустить», — сказал волонтёр, «но за это штраф.",
+    "words": {
+     "you": "можешь",
+     "can": "можешь",
+     "skip": "пропустить",
+     "it": "его",
+     "volunteer": "волонтёр",
+     "said": "сказал",
+     "but": "но",
+     "there's": "есть",
+     "penalty": "штраф"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Twenty burpees.\"",
+    "ru": "Двадцать берпи».",
+    "words": {
+     "twenty": "двадцать",
+     "burpees": "берпи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya looked up, then down at the mud.",
+    "ru": "Мая посмотрела вверх, потом вниз, на грязь.",
+    "words": {
+     "maya": "Мая",
+     "looked": "посмотрела",
+     "up": "вверх",
+     "then": "потом",
+     "down": "вниз",
+     "at": "на",
+     "mud": "грязь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Burpees it is.\"",
+    "ru": "«Значит, берпи».",
+    "words": {
+     "burpees": "берпи",
+     "it": "(значит)",
+     "is": "(значит)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam barked commands like a drill sergeant.",
+    "ru": "Сэм отдавал команды, как строевой сержант.",
+    "words": {
+     "sam": "Сэм",
+     "barked": "отдавал (рявкая)",
+     "commands": "команды",
+     "like": "как",
+     "drill": "строевой",
+     "sergeant": "сержант"
+    },
+    "phrases": [
+     {
+      "text": "barked commands",
+      "ru": "отдавал команды резким голосом"
+     }
+    ]
+   },
+   {
+    "text": "\"Down and give me twenty!\"",
+    "ru": "«Вниз и давай двадцать!»",
+    "words": {
+     "down": "вниз",
+     "and": "и",
+     "give": "давай",
+     "me": "мне",
+     "twenty": "двадцать"
+    },
+    "phrases": [
+     {
+      "text": "give me twenty",
+      "ru": "давай двадцать"
+     }
+    ]
+   },
+   {
+    "text": "\"That's the equivalent of my whole training week,\" Maya gasped.",
+    "ru": "«Это равно всей моей тренировочной неделе», — выдохнула Мая.",
+    "words": {
+     "that's": "это",
+     "equivalent": "равно",
+     "of": "(часть конструкции)",
+     "my": "моей",
+     "whole": "всей",
+     "training": "тренировочной",
+     "week": "неделе",
+     "maya": "Мая",
+     "gasped": "выдохнула"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "At the mud pit, Maya slid downwards on her stomach and came up with only one shoe.",
+    "ru": "У грязевой ямы Мая съехала вниз на животе и вылезла только с одним кроссовком.",
+    "words": {
+     "at": "у",
+     "mud": "грязевой",
+     "pit": "ямы",
+     "maya": "Мая",
+     "slid": "съехала",
+     "downwards": "вниз",
+     "on": "на",
+     "her": "своём",
+     "stomach": "животе",
+     "and": "и",
+     "came": "вылезла",
+     "up": "(частица)",
+     "with": "с",
+     "only": "только",
+     "one": "одним",
+     "shoe": "кроссовком"
+    },
+    "phrases": [
+     {
+      "text": "came up",
+      "ru": "вылезла"
+     }
+    ]
+   },
+   {
+    "text": "\"Some unknown creature just ate my shoe!\"",
+    "ru": "«Какое-то неизвестное существо только что съело мой кроссовок!»",
+    "words": {
+     "some": "какое-то",
+     "unknown": "неизвестное",
+     "creature": "существо",
+     "just": "только что",
+     "ate": "съело",
+     "my": "мой",
+     "shoe": "кроссовок"
+    },
+    "phrases": [
+     {
+      "text": "just ate",
+      "ru": "только что съело"
+     }
+    ]
+   },
+   {
+    "text": "\"It's mud, Maya,\" Priya said.",
+    "ru": "«Это же грязь, Мая», — сказала Прия.",
+    "words": {
+     "it's": "это",
+     "mud": "грязь",
+     "maya": "Мая",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then Sam jumped off the last wall and landed wrong.",
+    "ru": "Потом Сэм спрыгнул с последней стены и неудачно приземлился.",
+    "words": {
+     "then": "потом",
+     "sam": "Сэм",
+     "jumped": "спрыгнул",
+     "off": "с",
+     "last": "последней",
+     "wall": "стены",
+     "and": "и",
+     "landed": "приземлился",
+     "wrong": "неудачно"
+    },
+    "phrases": [
+     {
+      "text": "landed wrong",
+      "ru": "неудачно приземлился"
+     }
+    ]
+   },
+   {
+    "text": "He yelled and grabbed his ankle.",
+    "ru": "Он вскрикнул и схватился за лодыжку.",
+    "words": {
+     "he": "он",
+     "yelled": "вскрикнул",
+     "and": "и",
+     "grabbed": "схватился",
+     "his": "за свою",
+     "ankle": "лодыжку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo knelt down right away.",
+    "ru": "Лео сразу опустился на колени.",
+    "words": {
+     "leo": "Лео",
+     "knelt": "опустился на колени",
+     "down": "(частица)",
+     "right": "сразу",
+     "away": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу"
+     }
+    ]
+   },
+   {
+    "text": "\"I can't detect anything broken, and it doesn't look severely swollen,\" Leo said.",
+    "ru": "«Ничего сломанного я не нахожу, и он не выглядит сильно опухшим», — сказал Лео.",
+    "words": {
+     "i": "я",
+     "can't": "не",
+     "detect": "нахожу",
+     "anything": "ничего",
+     "broken": "сломанного",
+     "and": "и",
+     "it": "он",
+     "doesn't": "не",
+     "look": "выглядит",
+     "severely": "сильно",
+     "swollen": "опухшим",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "doesn't look",
+      "ru": "не выглядит"
+     }
+    ]
+   },
+   {
+    "text": "\"But it's probably a bad sprain.\"",
+    "ru": "«Но, похоже, сильное растяжение».",
+    "words": {
+     "but": "но",
+     "it's": "похоже",
+     "probably": "скорее всего",
+     "bad": "сильное",
+     "sprain": "растяжение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A medic by the ambulance wrapped it up.",
+    "ru": "Медик у машины скорой помощи перевязал ногу.",
+    "words": {
+     "medic": "медик",
+     "by": "у",
+     "ambulance": "скорой помощи",
+     "wrapped": "перевязал",
+     "it": "ногу",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "wrapped it up",
+      "ru": "перевязал"
+     }
+    ]
+   },
+   {
+    "text": "\"If it's still swollen tomorrow, go to a clinic,\" the medic told him.",
+    "ru": "«Если завтра всё ещё опухнет, идите в клинику», — сказал ему медик.",
+    "words": {
+     "if": "если",
+     "it's": "(опухнет)",
+     "still": "всё ещё",
+     "swollen": "опухнет",
+     "tomorrow": "завтра",
+     "go": "идите",
+     "to": "в",
+     "clinic": "клинику",
+     "medic": "медик",
+     "told": "сказал",
+     "him": "ему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm finishing this,\" Sam said.",
+    "ru": "«Я это доведу до конца», — сказал Сэм.",
+    "words": {
+     "i'm": "я",
+     "finishing": "доведу до конца",
+     "this": "это",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "finishing this",
+      "ru": "доведу до конца"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They crossed the finish line last, with Sam between Maya and Leo, all of them wearing broad, muddy smiles.",
+    "ru": "Они финишировали последними: Сэм шёл между Маей и Лео, и у всех на лицах были широкие, измазанные грязью улыбки.",
+    "words": {
+     "they": "они",
+     "crossed": "пересекли",
+     "finish": "финиш",
+     "line": "линию",
+     "last": "последними",
+     "with": "(Сэм) шёл",
+     "sam": "Сэм",
+     "between": "между",
+     "maya": "Маей",
+     "and": "и",
+     "leo": "Лео",
+     "all": "все",
+     "of": "(часть конструкции)",
+     "them": "они",
+     "wearing": "(с улыбками)",
+     "broad": "широкие",
+     "muddy": "измазанные грязью",
+     "smiles": "улыбки"
+    },
+    "phrases": [
+     {
+      "text": "crossed the finish line",
+      "ru": "пересекли финишную черту"
+     }
+    ]
+   },
+   {
+    "text": "Maya's neighbor, Mr. Daniels, was waiting with his dog, Biscuit.",
+    "ru": "Соседка Маи, мистер Дэниелс, ждала их со своей собакой Бисквит.",
+    "words": {
+     "maya's": "Маи",
+     "neighbor": "соседка",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "ждала",
+     "waiting": "ждала",
+     "with": "со",
+     "his": "своей",
+     "dog": "собакой",
+     "biscuit": "Бисквит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I reckon that's the muddiest team I've seen in forty years,\" he said.",
+    "ru": "«Думаю, это самая грязная команда, какую я видел за сорок лет», — сказал он.",
+    "words": {
+     "i": "я",
+     "reckon": "думаю",
+     "that's": "это",
+     "muddiest": "самая грязная",
+     "team": "команда",
+     "i've": "(вспом. глагол)",
+     "seen": "видел",
+     "in": "за",
+     "forty": "сорок",
+     "years": "лет",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit jumped up on Maya, and now she was even muddier.",
+    "ru": "Бисквит запрыгнула на Маю, и теперь она была ещё грязнее.",
+    "words": {
+     "biscuit": "Бисквит",
+     "jumped": "запрыгнула",
+     "up": "(частица)",
+     "on": "на",
+     "maya": "Маю",
+     "and": "и",
+     "now": "теперь",
+     "she": "она",
+     "was": "была",
+     "even": "ещё",
+     "muddier": "грязнее"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"This photo is our ticket to fame,\" Sam said.",
+    "ru": "«Это фото — наш билет к славе», — сказал Сэм.",
+    "words": {
+     "this": "это",
+     "photo": "фото",
+     "is": "(глагол-связка)",
+     "our": "наш",
+     "ticket": "билет",
+     "to": "к",
+     "fame": "славе",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Zero regret,\" Maya said, holding up her one shoe.",
+    "ru": "«Ни капли не жалею», — сказала Мая, подняв свой единственный кроссовок.",
+    "words": {
+     "zero": "ни капли",
+     "regret": "сожаления",
+     "maya": "Мая",
+     "said": "сказала",
+     "holding": "подняв",
+     "up": "(частица)",
+     "her": "свой",
+     "one": "единственный",
+     "shoe": "кроссовок"
+    },
+    "phrases": [
+     {
+      "text": "holding up",
+      "ru": "подняв"
+     }
+    ]
+   },
+   {
+    "text": "\"Is there an age restriction on this thing?\" Mr. Daniels asked.",
+    "ru": "«Есть ли здесь возрастное ограничение?» — спросил мистер Дэниелс.",
+    "words": {
+     "is": "(вопрос)",
+     "there": "есть ли",
+     "age": "возрастное",
+     "restriction": "ограничение",
+     "on": "на",
+     "this": "этот",
+     "thing": "забег",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya was already typing on her phone.",
+    "ru": "Прия уже печатала что-то в телефоне.",
+    "words": {
+     "priya": "Прия",
+     "was": "(печатала)",
+     "already": "уже",
+     "typing": "печатала",
+     "on": "в",
+     "her": "своём",
+     "phone": "телефоне"
+    },
+    "phrases": [
+     {
+      "text": "already typing",
+      "ru": "уже печатала"
+     }
+    ]
+   },
+   {
+    "text": "\"Next year, I'm making a spreadsheet for him, too.\"",
+    "ru": "«В следующем году я сделаю таблицу и для него тоже».",
+    "words": {
+     "next": "следующем",
+     "year": "году",
+     "i'm": "я",
+     "making": "сделаю",
+     "spreadsheet": "таблицу",
+     "for": "для",
+     "him": "него",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "next year",
+      "ru": "в следующем году"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,993 @@
+{
+ "id": "thirty-minutes-before-coffee",
+ "paragraphs": [
+  [
+   {
+    "text": "In January, Maya set one big goal for the year: learn how to analyze data.",
+    "ru": "В январе Мая поставила себе одну большую цель на год: научиться анализировать данные.",
+    "words": {
+     "in": "в",
+     "january": "январе",
+     "maya": "Мая",
+     "set": "поставила",
+     "one": "одну",
+     "big": "большую",
+     "goal": "цель",
+     "for": "на",
+     "year": "год",
+     "learn": "научиться",
+     "how": "(частица)",
+     "to": "(частица)",
+     "analyze": "анализировать",
+     "data": "данные"
+    },
+    "phrases": [
+     {
+      "text": "set one big goal",
+      "ru": "поставить себе цель"
+     }
+    ]
+   },
+   {
+    "text": "She's a UX designer, and she was tired of saying \"I have a feeling\" in meetings.",
+    "ru": "Она UX-дизайнер, и ей надоело говорить «у меня такое ощущение» на совещаниях.",
+    "words": {
+     "she's": "она",
+     "ux": "UX",
+     "designer": "дизайнер",
+     "and": "и",
+     "she": "ей",
+     "was": "(вспом. глагол)",
+     "tired": "надоело",
+     "of": "(частица)",
+     "saying": "говорить",
+     "i": "у меня",
+     "have": "(вспом. глагол)",
+     "feeling": "ощущение",
+     "in": "на",
+     "meetings": "совещаниях"
+    },
+    "phrases": [
+     {
+      "text": "I have a feeling",
+      "ru": "у меня такое ощущение"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I want real numbers,\" she told Leo.",
+    "ru": "«Мне нужны реальные цифры», — сказала она Лео.",
+    "words": {
+     "i": "мне",
+     "want": "нужны",
+     "real": "реальные",
+     "numbers": "цифры",
+     "she": "она",
+     "told": "сказала",
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He was making eggs after a night shift at the hospital.",
+    "ru": "Он жарил яичницу после ночной смены в больнице.",
+    "words": {
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "making": "жарил",
+     "eggs": "яичницу",
+     "after": "после",
+     "night": "ночной",
+     "shift": "смены",
+     "at": "в",
+     "hospital": "больнице"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Numbers are great,\" he said.",
+    "ru": "«Цифры — это здорово», — сказал он.",
+    "words": {
+     "numbers": "цифры",
+     "are": "(связка)",
+     "great": "здорово",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Eggs are better.\"",
+    "ru": "«Яичница лучше».",
+    "words": {
+     "eggs": "яичница",
+     "are": "(связка)",
+     "better": "лучше"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya signed up for an online course.",
+    "ru": "Мая записалась на онлайн-курс.",
+    "words": {
+     "maya": "Мая",
+     "signed": "записалась",
+     "up": "(частица)",
+     "for": "на",
+     "online": "онлайн",
+     "course": "курс"
+    },
+    "phrases": [
+     {
+      "text": "signed up for",
+      "ru": "записаться на"
+     }
+    ]
+   },
+   {
+    "text": "By March, she'd watched exactly two videos.",
+    "ru": "К марту она посмотрела ровно два видео.",
+    "words": {
+     "by": "к",
+     "march": "марту",
+     "she'd": "она",
+     "watched": "посмотрела",
+     "exactly": "ровно",
+     "two": "два",
+     "videos": "видео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Ah, so that's why you keep asking me what a pivot table is,\" Priya said at lunch.",
+    "ru": "«Ах, вот почему ты всё время спрашиваешь меня, что такое сводная таблица», — сказала Прия за обедом.",
+    "words": {
+     "ah": "ах",
+     "so": "вот",
+     "that's": "почему",
+     "why": "почему",
+     "you": "ты",
+     "keep": "всё время",
+     "asking": "спрашиваешь",
+     "me": "меня",
+     "what": "что",
+     "pivot": "сводная",
+     "table": "таблица",
+     "is": "(связка)",
+     "priya": "Прия",
+     "said": "сказала",
+     "at": "за",
+     "lunch": "обедом"
+    },
+    "phrases": [
+     {
+      "text": "keep asking",
+      "ru": "всё время спрашивать"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm a visual person!\" Maya said.",
+    "ru": "«Я визуал!» — сказала Мая.",
+    "words": {
+     "i'm": "я",
+     "visual": "визуал",
+     "person": "человек",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, can I ask you a favor?",
+    "ru": "«Слушай, можешь об одолжении попросить?",
+    "words": {
+     "okay": "слушай",
+     "can": "можешь",
+     "i": "(частица)",
+     "ask": "попросить",
+     "you": "тебя",
+     "favor": "одолжение"
+    },
+    "phrases": [
+     {
+      "text": "ask you a favor",
+      "ru": "попросить об одолжении"
+     }
+    ]
+   },
+   {
+    "text": "Be my study buddy.\"",
+    "ru": "Будь моим напарником по занятиям».",
+    "words": {
+     "be": "будь",
+     "my": "моим",
+     "study": "занятиям",
+     "buddy": "напарником"
+    },
+    "phrases": [
+     {
+      "text": "study buddy",
+      "ru": "напарник по занятиям"
+     }
+    ]
+   },
+   {
+    "text": "\"Only if we have a plan.",
+    "ru": "«Только если у нас будет план.",
+    "words": {
+     "only": "только",
+     "if": "если",
+     "we": "у нас",
+     "have": "будет",
+     "plan": "план"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A real one.\"",
+    "ru": "Настоящий».",
+    "words": {
+     "real": "настоящий",
+     "one": "(о плане)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Priya's plan was simple: thirty minutes every morning, before email.",
+    "ru": "План Прии был простым: тридцать минут каждое утро, до почты.",
+    "words": {
+     "priya's": "Прии",
+     "plan": "план",
+     "was": "был",
+     "simple": "простым",
+     "thirty": "тридцать",
+     "minutes": "минут",
+     "every": "каждое",
+     "morning": "утро",
+     "before": "до",
+     "email": "почты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Before coffee?",
+    "ru": "«До кофе?",
+    "words": {
+     "before": "до",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That sounds unpleasant,\" Maya said.",
+    "ru": "Это звучит неприятно», — сказала Мая.",
+    "words": {
+     "that": "это",
+     "sounds": "звучит",
+     "unpleasant": "неприятно",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Then bring your coffee.",
+    "ru": "«Тогда неси свой кофе.",
+    "words": {
+     "then": "тогда",
+     "bring": "неси",
+     "your": "свой",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can't learn this in one weekend.",
+    "ru": "За одни выходные этому не научишься.",
+    "words": {
+     "you": "(неопр.)",
+     "can't": "не",
+     "learn": "научишься",
+     "this": "этому",
+     "in": "за",
+     "one": "одни",
+     "weekend": "выходные"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's like hiking.",
+    "ru": "Это как поход.",
+    "words": {
+     "it's": "это",
+     "like": "как",
+     "hiking": "поход"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You just keep walking.\"",
+    "ru": "Просто продолжай идти».",
+    "words": {
+     "you": "(неопр.)",
+     "just": "просто",
+     "keep": "продолжай",
+     "walking": "идти"
+    },
+    "phrases": [
+     {
+      "text": "keep walking",
+      "ru": "продолжать идти"
+     }
+    ]
+   },
+   {
+    "text": "So Maya tried.",
+    "ru": "Так Мая и попробовала.",
+    "words": {
+     "so": "так",
+     "maya": "Мая",
+     "tried": "попробовала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Some mornings she was late and only did ten minutes, but she kept going.",
+    "ru": "Некоторые утра она опаздывала и занималась всего десять минут, но продолжала.",
+    "words": {
+     "some": "некоторые",
+     "mornings": "утра",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "late": "опаздывала",
+     "and": "и",
+     "only": "всего",
+     "did": "занималась",
+     "ten": "десять",
+     "minutes": "минут",
+     "but": "но",
+     "kept": "продолжала",
+     "going": "(продолжать)"
+    },
+    "phrases": [
+     {
+      "text": "kept going",
+      "ru": "продолжала"
+     }
+    ]
+   },
+   {
+    "text": "She even started leaving work by six, which Leo said was good for her mental health.",
+    "ru": "Она даже стала уходить с работы к шести, что, по словам Лео, было полезно для её психического здоровья.",
+    "words": {
+     "she": "она",
+     "even": "даже",
+     "started": "стала",
+     "leaving": "уходить",
+     "work": "работы",
+     "by": "к",
+     "six": "шести",
+     "which": "что",
+     "leo": "Лео",
+     "said": "по словам",
+     "was": "было",
+     "good": "полезно",
+     "for": "для",
+     "her": "её",
+     "mental": "психического",
+     "health": "здоровья"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "In May, a big global coffee client with shops in three countries sent over a huge survey.",
+    "ru": "В мае крупный мировой клиент с кофейнями в трёх странах прислал огромный опрос.",
+    "words": {
+     "in": "в",
+     "may": "мае",
+     "big": "крупный",
+     "global": "мировой",
+     "coffee": "кофейнями",
+     "client": "клиент",
+     "with": "с",
+     "shops": "кофейнями",
+     "three": "трёх",
+     "countries": "странах",
+     "sent": "прислал",
+     "over": "(частица)",
+     "huge": "огромный",
+     "survey": "опрос"
+    },
+    "phrases": [
+     {
+      "text": "sent over",
+      "ru": "прислал"
+     }
+    ]
+   },
+   {
+    "text": "Their boss, Dan, looked around the room.",
+    "ru": "Их босс Дэн окинул взглядом комнату.",
+    "words": {
+     "their": "их",
+     "boss": "босс",
+     "dan": "Дэн",
+     "looked": "окинул взглядом",
+     "around": "(частица)",
+     "room": "комнату"
+    },
+    "phrases": [
+     {
+      "text": "looked around",
+      "ru": "окинуть взглядом"
+     }
+    ]
+   },
+   {
+    "text": "\"Who can look at this data?\"",
+    "ru": "«Кто может проанализировать эти данные?»",
+    "words": {
+     "who": "кто",
+     "can": "может",
+     "look": "проанализировать",
+     "at": "(частица)",
+     "this": "эти",
+     "data": "данные"
+    },
+    "phrases": [
+     {
+      "text": "look at",
+      "ru": "смотреть на"
+     }
+    ]
+   },
+   {
+    "text": "The whole staff suddenly got very interested in their laptops.",
+    "ru": "Весь персонал вдруг с большим интересом уткнулся в свои ноутбуки.",
+    "words": {
+     "whole": "весь",
+     "staff": "персонал",
+     "suddenly": "вдруг",
+     "got": "уткнулся",
+     "very": "с большим",
+     "interested": "интересом",
+     "in": "в",
+     "their": "свои",
+     "laptops": "ноутбуки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya raised her hand.",
+    "ru": "Мая подняла руку.",
+    "words": {
+     "maya": "Мая",
+     "raised": "подняла",
+     "her": "свою",
+     "hand": "руку"
+    },
+    "phrases": [
+     {
+      "text": "raised her hand",
+      "ru": "подняла руку"
+     }
+    ]
+   },
+   {
+    "text": "\"You?\" Priya whispered.",
+    "ru": "«Ты?» — прошептала Прия.",
+    "words": {
+     "you": "ты",
+     "priya": "Прия",
+     "whispered": "прошептала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You still write everything in a paper notebook.\"",
+    "ru": "«Ты всё ещё всё записываешь в бумажный блокнот».",
+    "words": {
+     "you": "ты",
+     "still": "всё ещё",
+     "write": "записываешь",
+     "everything": "всё",
+     "in": "в",
+     "paper": "бумажный",
+     "notebook": "блокнот"
+    },
+    "phrases": [
+     {
+      "text": "still write everything",
+      "ru": "всё ещё всё записывать"
+     }
+    ]
+   },
+   {
+    "text": "\"I know, it's old-fashioned.",
+    "ru": "«Знаю, это старомодно.",
+    "words": {
+     "i": "(неопр.)",
+     "know": "знаю",
+     "it's": "это",
+     "old-fashioned": "старомодно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I'm ready.\"",
+    "ru": "Но я готова».",
+    "words": {
+     "but": "но",
+     "i'm": "я",
+     "ready": "готова"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya spent two days on the analysis.",
+    "ru": "Мая потратила два дня на анализ.",
+    "words": {
+     "maya": "Мая",
+     "spent": "потратила",
+     "two": "два",
+     "days": "дня",
+     "on": "на",
+     "analysis": "анализ"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She noticed a pattern that kept repeating: people loved the coffee, but a lot of them gave up on the app right at the payment screen.",
+    "ru": "Она заметила закономерность, которая постоянно повторялась: людям нравился кофе, но многие бросали приложение прямо на экране оплаты.",
+    "words": {
+     "she": "она",
+     "noticed": "заметила",
+     "pattern": "закономерность",
+     "that": "которая",
+     "kept": "постоянно",
+     "repeating": "повторялась",
+     "people": "людям",
+     "loved": "нравился",
+     "coffee": "кофе",
+     "but": "но",
+     "lot": "многие",
+     "of": "(частица)",
+     "them": "(частица)",
+     "gave": "бросали",
+     "up": "(частица)",
+     "on": "(частица)",
+     "app": "приложение",
+     "right": "прямо",
+     "at": "на",
+     "payment": "оплаты",
+     "screen": "экране"
+    },
+    "phrases": [
+     {
+      "text": "gave up on",
+      "ru": "бросить"
+     },
+     {
+      "text": "right at",
+      "ru": "прямо на"
+     }
+    ]
+   },
+   {
+    "text": "\"Honestly, it's kind of simple,\" she told Priya.",
+    "ru": "«Честно говоря, всё довольно просто», — сказала она Прие.",
+    "words": {
+     "honestly": "честно говоря",
+     "it's": "всё",
+     "kind": "довольно",
+     "of": "(частица)",
+     "simple": "просто",
+     "she": "она",
+     "told": "сказала",
+     "priya": "Прие"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "довольно"
+     }
+    ]
+   },
+   {
+    "text": "\"Their behavior is basically saying, 'This is too many steps.'\"",
+    "ru": "«Их поведение, по сути, говорит: „Слишком много шагов“».",
+    "words": {
+     "their": "их",
+     "behavior": "поведение",
+     "is": "(связка)",
+     "basically": "по сути",
+     "saying": "говорит",
+     "this": "(частица)",
+     "too": "слишком",
+     "many": "много",
+     "steps": "шагов"
+    },
+    "phrases": [
+     {
+      "text": "basically saying",
+      "ru": "по сути говорит"
+     }
+    ]
+   },
+   {
+    "text": "She made a prediction: if they cut two steps, more people would finish their orders.",
+    "ru": "Она сделала прогноз: если убрать два шага, больше людей доведут заказ до конца.",
+    "words": {
+     "she": "она",
+     "made": "сделала",
+     "prediction": "прогноз",
+     "if": "если",
+     "they": "(неопр.)",
+     "cut": "убрать",
+     "two": "два",
+     "steps": "шага",
+     "more": "больше",
+     "people": "людей",
+     "would": "(вспом. глагол)",
+     "finish": "доведут до конца",
+     "their": "их",
+     "orders": "заказ"
+    },
+    "phrases": [
+     {
+      "text": "finish their orders",
+      "ru": "доводить заказы до конца"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "At the meeting, her hands were shaking a little.",
+    "ru": "На совещании у неё немного дрожали руки.",
+    "words": {
+     "at": "на",
+     "meeting": "совещании",
+     "her": "у неё",
+     "hands": "руки",
+     "were": "(вспом. глагол)",
+     "shaking": "дрожали",
+     "little": "немного"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was aware that everyone was looking at her.",
+    "ru": "Она понимала, что все смотрят на неё.",
+    "words": {
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "aware": "понимала",
+     "that": "что",
+     "everyone": "все",
+     "looking": "смотрят",
+     "at": "на",
+     "her": "неё"
+    },
+    "phrases": [
+     {
+      "text": "looking at",
+      "ru": "смотреть на"
+     }
+    ]
+   },
+   {
+    "text": "Dan asked some technical questions, like \"How did you get this number?\" Maya answered every one directly, and she didn't even look at her notes.",
+    "ru": "Дэн задал несколько технических вопросов, например: «Откуда вы взяли эту цифру?» Мая ответила на каждый прямо и даже не взглянула на свои заметки.",
+    "words": {
+     "dan": "Дэн",
+     "asked": "задал",
+     "some": "несколько",
+     "technical": "технических",
+     "questions": "вопросов",
+     "like": "например",
+     "how": "откуда",
+     "did": "(вспом. глагол)",
+     "you": "вы",
+     "get": "взяли",
+     "this": "эту",
+     "number": "цифру",
+     "maya": "Мая",
+     "answered": "ответила",
+     "every": "каждый",
+     "one": "(о вопросе)",
+     "directly": "прямо",
+     "and": "и",
+     "she": "она",
+     "didn't": "не",
+     "even": "даже",
+     "look": "взглянула",
+     "at": "на",
+     "her": "свои",
+     "notes": "заметки"
+    },
+    "phrases": [
+     {
+      "text": "didn't even look at",
+      "ru": "даже не взглянула на"
+     }
+    ]
+   },
+   {
+    "text": "The client smiled.",
+    "ru": "Клиент улыбнулся.",
+    "words": {
+     "client": "клиент",
+     "smiled": "улыбнулся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Let's test it.\"",
+    "ru": "«Давайте проверим».",
+    "words": {
+     "let's": "давайте",
+     "test": "проверим",
+     "it": "(неопр.)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "A month later, the orders were up twelve percent.",
+    "ru": "Месяц спустя заказы выросли на двенадцать процентов.",
+    "words": {
+     "month": "месяц",
+     "later": "спустя",
+     "orders": "заказы",
+     "were": "(вспом. глагол)",
+     "up": "выросли",
+     "twelve": "двенадцать",
+     "percent": "процентов"
+    },
+    "phrases": [
+     {
+      "text": "were up",
+      "ru": "выросли"
+     }
+    ]
+   },
+   {
+    "text": "\"That's a definite win,\" Dan said.",
+    "ru": "«Это явная победа», — сказал Дэн.",
+    "words": {
+     "that's": "это",
+     "definite": "явная",
+     "win": "победа",
+     "dan": "Дэн",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Great work, Maya.\"",
+    "ru": "«Отличная работа, Мая».",
+    "words": {
+     "great": "отличная",
+     "work": "работа",
+     "maya": "Мая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Afterward, Maya found Priya in the kitchen.",
+    "ru": "Потом Мая нашла Прию на кухне.",
+    "words": {
+     "afterward": "потом",
+     "maya": "Мая",
+     "found": "нашла",
+     "priya": "Прию",
+     "in": "на",
+     "kitchen": "кухне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I really admire how you stuck with it,\" Priya said.",
+    "ru": "«Я правда восхищаюсь тем, как ты не бросила это», — сказала Прия.",
+    "words": {
+     "i": "я",
+     "really": "правда",
+     "admire": "восхищаюсь",
+     "how": "тем, как",
+     "you": "ты",
+     "stuck": "не бросила",
+     "with": "(частица)",
+     "it": "это",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "stuck with it",
+      "ru": "не бросить, держаться до конца"
+     }
+    ]
+   },
+   {
+    "text": "\"You planted the seed,\" Maya said.",
+    "ru": "«Ты посадила семя», — сказала Мая.",
+    "words": {
+     "you": "ты",
+     "planted": "посадила",
+     "seed": "семя",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "planted the seed",
+      "ru": "заронить зерно"
+     }
+    ]
+   },
+   {
+    "text": "\"You're a talented teacher, you know.\"",
+    "ru": "«Ты ведь талантливый учитель, знаешь?»",
+    "words": {
+     "you're": "ты",
+     "talented": "талантливый",
+     "teacher": "учитель",
+     "you": "(частица)",
+     "know": "знаешь"
+    },
+    "phrases": [
+     {
+      "text": "you know",
+      "ru": "знаешь"
+     }
+    ]
+   },
+   {
+    "text": "\"It's your achievement.",
+    "ru": "«Это твоё достижение.",
+    "words": {
+     "it's": "это",
+     "your": "твоё",
+     "achievement": "достижение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I just gave you practical advice and bad coffee.\"",
+    "ru": "Я только дала тебе практичный совет и плохой кофе».",
+    "words": {
+     "i": "я",
+     "just": "только",
+     "gave": "дала",
+     "you": "тебе",
+     "practical": "практичный",
+     "advice": "совет",
+     "and": "и",
+     "bad": "плохой",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That night, Leo cooked a big dinner to celebrate, and Priya came too.",
+    "ru": "Той ночью Лео приготовил большой ужин в честь праздника, и Прия тоже пришла.",
+    "words": {
+     "that": "той",
+     "night": "ночью",
+     "leo": "Лео",
+     "cooked": "приготовил",
+     "big": "большой",
+     "dinner": "ужин",
+     "to": "в",
+     "celebrate": "честь праздника",
+     "and": "и",
+     "priya": "Прия",
+     "came": "пришла",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "came too",
+      "ru": "тоже пришла"
+     }
+    ]
+   },
+   {
+    "text": "Maya showed up twenty minutes late.",
+    "ru": "Мая появилась на двадцать минут позже.",
+    "words": {
+     "maya": "Мая",
+     "showed": "появилась",
+     "up": "(частица)",
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "late": "позже"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "появиться"
+     }
+    ]
+   },
+   {
+    "text": "\"Of course,\" Leo said, laughing.",
+    "ru": "«Конечно», — сказал Лео, смеясь.",
+    "words": {
+     "of": "(частица)",
+     "course": "конечно",
+     "leo": "Лео",
+     "said": "сказал",
+     "laughing": "смеясь"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "\"Next goal,\" Maya said.",
+    "ru": "«Следующая цель», — сказала Мая.",
+    "words": {
+     "next": "следующая",
+     "goal": "цель",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Being on time.\"",
+    "ru": "«Приходить вовремя».",
+    "words": {
+     "being": "приходить",
+     "on": "(частица)",
+     "time": "вовремя"
+    },
+    "phrases": [
+     {
+      "text": "on time",
+      "ru": "вовремя"
+     }
+    ]
+   },
+   {
+    "text": "\"Let's not get crazy,\" said Priya.",
+    "ru": "«Давай не будем впадать в крайности», — сказала Прия.",
+    "words": {
+     "let's": "давай",
+     "not": "не",
+     "get": "будем впадать",
+     "crazy": "в крайности",
+     "said": "сказала",
+     "priya": "Прия"
+    },
+    "phrases": [
+     {
+      "text": "get crazy",
+      "ru": "впадать в крайности"
+     }
+    ]
+   }
+  ]
+ ]
+}

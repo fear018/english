@@ -1,0 +1,1041 @@
+{
+ "id": "the-button-nobody-understood",
+ "paragraphs": [
+  [
+   {
+    "text": "On Thursday morning, Maya was in a mild panic.",
+    "ru": "В четверг утром Мая была в лёгкой панике.",
+    "words": {
+     "on": "(предлог, без перевода)",
+     "thursday": "в четверг",
+     "morning": "утром",
+     "maya": "Мая",
+     "was": "была",
+     "in": "в",
+     "mild": "лёгкой",
+     "panic": "панике"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Her team was going to release a new feature in their mobile recipe app the next day, and she still wasn't sure about one button.",
+    "ru": "Её команда должна была на следующий день выпустить новую функцию в мобильном приложении с рецептами, а она всё ещё не была уверена насчёт одной кнопки.",
+    "words": {
+     "her": "её",
+     "team": "команда",
+     "was": "(вспом. глагол)",
+     "going": "(вспом. глагол)",
+     "to": "(частица)",
+     "release": "выпустить",
+     "new": "новую",
+     "feature": "функцию",
+     "in": "в",
+     "their": "их",
+     "mobile": "мобильном",
+     "recipe": "с рецептами",
+     "app": "приложении",
+     "next": "следующий",
+     "day": "день",
+     "and": "а",
+     "she": "она",
+     "still": "всё ещё",
+     "wasn't": "не была",
+     "sure": "уверена",
+     "about": "насчёт",
+     "one": "одной",
+     "button": "кнопки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It said \"Export.\"",
+    "ru": "Там было написано «Экспорт».",
+    "words": {
+     "it": "там",
+     "said": "было написано",
+     "export": "«Экспорт»"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She'd been staring at it all week.",
+    "ru": "Она весь неделю пялилась на неё.",
+    "words": {
+     "she'd": "она",
+     "been": "(вспом. глагол)",
+     "staring": "пялилась",
+     "at": "на",
+     "it": "неё",
+     "all": "всю",
+     "week": "неделю"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Priya, look at this,\" she said.",
+    "ru": "«Прия, глянь-ка на это», — сказала она.",
+    "words": {
+     "priya": "Прия",
+     "look": "глянь",
+     "at": "на",
+     "this": "это",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "look at this",
+      "ru": "глянь-ка на это"
+     }
+    ]
+   },
+   {
+    "text": "\"Does 'Export' make sense to you?\"",
+    "ru": "«Тебе понятно, что значит «Экспорт»?»",
+    "words": {
+     "does": "(вспом. глагол)",
+     "export": "«Экспорт»",
+     "make": "значит",
+     "sense": "понятно",
+     "to": "тебе",
+     "you": "тебе"
+    },
+    "phrases": [
+     {
+      "text": "make sense",
+      "ru": "иметь смысл, быть понятным"
+     }
+    ]
+   },
+   {
+    "text": "\"Sure.",
+    "ru": "«Конечно.",
+    "words": {
+     "sure": "конечно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It sends your shopping list somewhere else.\"",
+    "ru": "Он отправляет твой список покупок куда-то ещё».",
+    "words": {
+     "it": "он",
+     "sends": "отправляет",
+     "your": "твой",
+     "shopping": "покупок",
+     "list": "список",
+     "somewhere": "куда-то",
+     "else": "ещё"
+    },
+    "phrases": [
+     {
+      "text": "somewhere else",
+      "ru": "куда-то ещё, в другое место"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Right, but I've looked at it for two weeks.",
+    "ru": "«Да, но я смотрю на неё уже две недели.",
+    "words": {
+     "right": "да",
+     "but": "но",
+     "i've": "я",
+     "looked": "смотрю",
+     "at": "на",
+     "it": "неё",
+     "for": "уже",
+     "two": "две",
+     "weeks": "недели"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I can't tell anymore.\"",
+    "ru": "Я уже ничего не могу понять».",
+    "words": {
+     "i": "я",
+     "can't": "не могу",
+     "tell": "понять",
+     "anymore": "уже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Then test it on a real person,\" Priya said.",
+    "ru": "«Тогда проверь на живом человеке», — сказала Прия.",
+    "words": {
+     "then": "тогда",
+     "test": "проверь",
+     "it": "на",
+     "on": "(предлог)",
+     "real": "живом",
+     "person": "человеке",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't you have a roommate who cooks?\"",
+    "ru": "«У тебя же есть сосед по квартире, который готовит?»",
+    "words": {
+     "don't": "(вспом. глагол)",
+     "you": "у тебя",
+     "have": "есть",
+     "roommate": "сосед по квартире",
+     "who": "который",
+     "cooks": "готовит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Leo!",
+    "ru": "«Лео!",
+    "words": {
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Oh nice, that's perfect.\"",
+    "ru": "Ой, отлично, это идеально».",
+    "words": {
+     "oh": "ой",
+     "nice": "отлично",
+     "that's": "это",
+     "perfect": "идеально"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That night, Maya got home late, as usual.",
+    "ru": "В тот вечер Мая, как обычно, пришла домой поздно.",
+    "words": {
+     "that": "тот",
+     "night": "вечер",
+     "maya": "Мая",
+     "got": "пришла",
+     "home": "домой",
+     "late": "поздно",
+     "as": "как",
+     "usual": "обычно"
+    },
+    "phrases": [
+     {
+      "text": "as usual",
+      "ru": "как обычно"
+     }
+    ]
+   },
+   {
+    "text": "Leo was making soup with an oven glove on one hand.",
+    "ru": "Лео варил суп, на одной руке у него была прихватка.",
+    "words": {
+     "leo": "Лео",
+     "was": "(вспом. глагол)",
+     "making": "варил",
+     "soup": "суп",
+     "with": "с",
+     "oven": "духовки",
+     "glove": "прихватка",
+     "on": "на",
+     "one": "одной",
+     "hand": "руке"
+    },
+    "phrases": [
+     {
+      "text": "oven glove",
+      "ru": "прихватка"
+     }
+    ]
+   },
+   {
+    "text": "\"Do me a favor,\" she said.",
+    "ru": "«Сделай одолжение», — сказала она.",
+    "words": {
+     "do": "(вспом. глагол)",
+     "me": "мне",
+     "favor": "одолжение",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "do me a favor",
+      "ru": "сделай одолжение"
+     }
+    ]
+   },
+   {
+    "text": "\"Tap this button and tell me what you think it does.\"",
+    "ru": "«Нажми на эту кнопку и скажи, что, по-твоему, она делает».",
+    "words": {
+     "tap": "нажми",
+     "this": "эту",
+     "button": "кнопку",
+     "and": "и",
+     "tell": "скажи",
+     "me": "мне",
+     "what": "что",
+     "you": "по-твоему",
+     "think": "(часть конструкции)",
+     "it": "она",
+     "does": "делает"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo took the phone with his other hand.",
+    "ru": "Лео взял телефон другой рукой.",
+    "words": {
+     "leo": "Лео",
+     "took": "взял",
+     "phone": "телефон",
+     "with": "(предлог)",
+     "his": "своей",
+     "other": "другой",
+     "hand": "рукой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Export.",
+    "ru": "«Экспорт.",
+    "words": {
+     "export": "«Экспорт»"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Huh.",
+    "ru": "Хм.",
+    "words": {
+     "huh": "хм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Is it like shipping stuff to another country?\"",
+    "ru": "Это что-то вроде отправки вещей в другую страну?»",
+    "words": {
+     "is": "(вспом. глагол)",
+     "it": "это",
+     "like": "что-то вроде",
+     "shipping": "отправки",
+     "stuff": "вещей",
+     "to": "в",
+     "another": "другую",
+     "country": "страну"
+    },
+    "phrases": [
+     {
+      "text": "like shipping stuff",
+      "ru": "что-то вроде отправки вещей"
+     }
+    ]
+   },
+   {
+    "text": "\"No way.",
+    "ru": "«Да ладно.",
+    "words": {
+     "no": "да",
+     "way": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "no way",
+      "ru": "да ладно, ни за что"
+     }
+    ]
+   },
+   {
+    "text": "It's for your shopping list!\"",
+    "ru": "Это для твоего списка покупок!»",
+    "words": {
+     "it's": "это",
+     "for": "для",
+     "your": "твоего",
+     "shopping": "покупок",
+     "list": "списка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Then why doesn't it say that?",
+    "ru": "«Тогда почему там так не написано?",
+    "words": {
+     "then": "тогда",
+     "why": "почему",
+     "doesn't": "(вспом. глагол)",
+     "it": "там",
+     "say": "написано",
+     "that": "так"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm buying onions, not running a business.\" He laughed.",
+    "ru": "Я покупаю лук, а не веду бизнес». Он рассмеялся.",
+    "words": {
+     "i'm": "я",
+     "buying": "покупаю",
+     "onions": "лук",
+     "not": "не",
+     "running": "веду",
+     "business": "бизнес",
+     "he": "он",
+     "laughed": "рассмеялся"
+    },
+    "phrases": [
+     {
+      "text": "running a business",
+      "ru": "вести бизнес"
+     }
+    ]
+   },
+   {
+    "text": "\"Honestly, I'm kind of old-fashioned.",
+    "ru": "«Если честно, я довольно старомодный.",
+    "words": {
+     "honestly": "честно",
+     "i'm": "я",
+     "kind": "довольно",
+     "of": "(частица)",
+     "old-fashioned": "старомодный"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "довольно, как-то"
+     }
+    ]
+   },
+   {
+    "text": "I still write my lists on paper and stick them on the fridge.",
+    "ru": "Я до сих пор пишу списки на бумаге и вешаю их на холодильник.",
+    "words": {
+     "i": "я",
+     "still": "до сих пор",
+     "write": "пишу",
+     "my": "мои",
+     "lists": "списки",
+     "on": "на",
+     "paper": "бумаге",
+     "and": "и",
+     "stick": "вешаю",
+     "them": "их",
+     "fridge": "холодильник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I only use the app because you made me.\"",
+    "ru": "Приложение я использую только потому, что ты меня заставила».",
+    "words": {
+     "i": "я",
+     "only": "только",
+     "use": "использую",
+     "app": "приложение",
+     "because": "потому что",
+     "you": "ты",
+     "made": "заставила",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "made me",
+      "ru": "заставила меня"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, that's good to know,\" Maya said.",
+    "ru": "«Ладно, хорошо, что знаю», — сказала Мая.",
+    "words": {
+     "okay": "ладно",
+     "that's": "это",
+     "good": "хорошо",
+     "to": "(частица)",
+     "know": "знаю",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "good to know",
+      "ru": "хорошо, что знаю, учту"
+     }
+    ]
+   },
+   {
+    "text": "\"What would you call the button?\"",
+    "ru": "«Как бы ты назвал эту кнопку?»",
+    "words": {
+     "what": "как",
+     "would": "(вспом. глагол)",
+     "you": "ты",
+     "call": "назвал",
+     "button": "кнопку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I don't know.",
+    "ru": "«Не знаю.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "'Send to my phone'?",
+    "ru": "«Отправить на мой телефон»?",
+    "words": {
+     "send": "отправить",
+     "to": "на",
+     "my": "мой",
+     "phone": "телефон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Even with no context, I'd get that right away.\"",
+    "ru": "Даже без контекста я бы сразу поняла.»",
+    "words": {
+     "even": "даже",
+     "with": "без",
+     "no": "никакого",
+     "context": "контекста",
+     "i'd": "я бы",
+     "get": "поняла",
+     "that": "(частица)",
+     "right": "сразу",
+     "away": "сразу"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу, немедленно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The next morning, Maya told the team.",
+    "ru": "На следующее утро Мая рассказала команде.",
+    "words": {
+     "next": "следующее",
+     "morning": "утро",
+     "maya": "Мая",
+     "told": "рассказала",
+     "team": "команде"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya, the champion of checklists, had already opened a document.",
+    "ru": "Прия, чемпионка по чек-листам, уже открыла документ.",
+    "words": {
+     "priya": "Прия",
+     "champion": "чемпионка",
+     "of": "по",
+     "checklists": "чек-листам",
+     "had": "(вспом. глагол)",
+     "already": "уже",
+     "opened": "открыла",
+     "document": "документ"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We have to watch the length, though,\" she said.",
+    "ru": "«Но надо следить за длиной», — сказала она.",
+    "words": {
+     "we": "надо",
+     "have": "(часть конструкции)",
+     "to": "(частица)",
+     "watch": "следить",
+     "length": "длиной",
+     "though": "но",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"On a small screen, 'Send to my phone' is way too long.\"",
+    "ru": "«На маленьком экране „Отправить на мой телефон“ слишком длинно».",
+    "words": {
+     "on": "на",
+     "small": "маленьком",
+     "screen": "экране",
+     "send": "Отправить",
+     "to": "на",
+     "my": "мой",
+     "phone": "телефон",
+     "is": "(вспом. глагол)",
+     "way": "слишком",
+     "too": "слишком",
+     "long": "длинно"
+    },
+    "phrases": [
+     {
+      "text": "way too long",
+      "ru": "слишком длинно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Jo, the editor, thought about it.",
+    "ru": "Джо, редактор, задумалась.",
+    "words": {
+     "jo": "Джо",
+     "editor": "редактор",
+     "thought": "задумалась",
+     "about": "над",
+     "it": "этим"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"What about 'Send list'?",
+    "ru": "«А как насчёт „Отправить список“?",
+    "words": {
+     "what": "как",
+     "about": "насчёт",
+     "send": "Отправить",
+     "list": "список"
+    },
+    "phrases": [
+     {
+      "text": "what about",
+      "ru": "а как насчёт"
+     }
+    ]
+   },
+   {
+    "text": "It's short and it's clear.\"",
+    "ru": "Коротко и понятно».",
+    "words": {
+     "it's": "это",
+     "short": "коротко",
+     "and": "и",
+     "clear": "понятно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I like it,\" Maya said.",
+    "ru": "«Мне нравится», — сказала Мая.",
+    "words": {
+     "i": "мне",
+     "like": "нравится",
+     "it": "(часть конструкции)",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Can we make it the main button?",
+    "ru": "«Можем сделать её основной кнопкой?",
+    "words": {
+     "can": "можем",
+     "we": "(часть конструкции)",
+     "make": "сделать",
+     "it": "её",
+     "main": "основной",
+     "button": "кнопкой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Right now it looks like a secondary one.\"",
+    "ru": "Сейчас она выглядит как второстепенная».",
+    "words": {
+     "right": "сейчас",
+     "now": "сейчас",
+     "it": "она",
+     "looks": "выглядит",
+     "like": "как",
+     "secondary": "второстепенная",
+     "one": "(замена существительного)"
+    },
+    "phrases": [
+     {
+      "text": "looks like",
+      "ru": "выглядит как"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Sure, but we don't have much time,\" said Dana, the producer.",
+    "ru": "«Конечно, но у нас мало времени», — сказала Дана, продюсер.",
+    "words": {
+     "sure": "конечно",
+     "but": "но",
+     "we": "у нас",
+     "don't": "(вспом. глагол)",
+     "have": "есть",
+     "much": "много",
+     "time": "времени",
+     "said": "сказала",
+     "dana": "Дана",
+     "producer": "продюсер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"There are only five of us, and the release is at four.",
+    "ru": "Нас всего пятеро, а релиз в четыре.",
+    "words": {
+     "there": "нас",
+     "are": "(вспом. глагол)",
+     "only": "всего",
+     "five": "пятеро",
+     "of": "(часть конструкции)",
+     "us": "нас",
+     "and": "а",
+     "release": "релиз",
+     "is": "(вспом. глагол)",
+     "at": "в",
+     "four": "четыре"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Is the screen done?\"",
+    "ru": "Экран готов?»",
+    "words": {
+     "is": "(вспом. глагол)",
+     "screen": "экран",
+     "done": "готов"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya looked at it.",
+    "ru": "Мая посмотрела на него.",
+    "words": {
+     "maya": "Мая",
+     "looked": "посмотрела",
+     "at": "на",
+     "it": "него"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Does a half-finished screen qualify as done?\"",
+    "ru": "«Можно ли считать готовым экран, который наполовину сделан?»",
+    "words": {
+     "does": "(вспом. глагол)",
+     "half-finished": "наполовину сделанный",
+     "screen": "экран",
+     "qualify": "считать",
+     "as": "(часть конструкции)",
+     "done": "готовым"
+    },
+    "phrases": [
+     {
+      "text": "qualify as",
+      "ru": "считаться, подходить под определение"
+     }
+    ]
+   },
+   {
+    "text": "\"No,\" everybody said at the same time.",
+    "ru": "«Нет», — хором ответили все.",
+    "words": {
+     "no": "нет",
+     "everybody": "все",
+     "said": "ответили",
+     "at": "(часть конструкции)",
+     "same": "один",
+     "time": "момент"
+    },
+    "phrases": [
+     {
+      "text": "at the same time",
+      "ru": "одновременно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So they got to work.",
+    "ru": "Так что они принялись за работу.",
+    "words": {
+     "so": "так",
+     "they": "они",
+     "got": "принялись",
+     "to": "(часть конструкции)",
+     "work": "работу"
+    },
+    "phrases": [
+     {
+      "text": "got to work",
+      "ru": "принялись за работу"
+     }
+    ]
+   },
+   {
+    "text": "Priya was super reliable, as always.",
+    "ru": "Прия, как всегда, была невероятно надёжной.",
+    "words": {
+     "priya": "Прия",
+     "was": "была",
+     "super": "невероятно",
+     "reliable": "надёжной",
+     "as": "как",
+     "always": "всегда"
+    },
+    "phrases": [
+     {
+      "text": "as always",
+      "ru": "как всегда"
+     }
+    ]
+   },
+   {
+    "text": "She ran the continuous tests while Maya fixed the colors.",
+    "ru": "Она запускала непрерывные тесты, пока Мая исправляла цвета.",
+    "words": {
+     "she": "она",
+     "ran": "запускала",
+     "continuous": "непрерывные",
+     "tests": "тесты",
+     "while": "пока",
+     "maya": "Мая",
+     "fixed": "исправляла",
+     "colors": "цвета"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Jo changed the label.",
+    "ru": "Джо поменяла подпись.",
+    "words": {
+     "jo": "Джо",
+     "changed": "поменяла",
+     "label": "подпись"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Dana checked the legal clause at the bottom of the screen, and Leo even texted Maya a joke to help her relax.",
+    "ru": "Дана проверила юридическую оговорку внизу экрана, а Лео даже написал Мае шутку, чтобы она расслабилась.",
+    "words": {
+     "dana": "Дана",
+     "checked": "проверила",
+     "legal": "юридическую",
+     "clause": "оговорку",
+     "at": "внизу",
+     "bottom": "внизу",
+     "of": "(часть конструкции)",
+     "screen": "экрана",
+     "and": "а",
+     "leo": "Лео",
+     "even": "даже",
+     "texted": "написал",
+     "maya": "Мае",
+     "joke": "шутку",
+     "to": "чтобы",
+     "help": "помочь",
+     "her": "ей",
+     "relax": "расслабиться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At 3:45, Maya pressed the last button herself.",
+    "ru": "В 3:45 Мая сама нажала последнюю кнопку.",
+    "words": {
+     "at": "в",
+     "maya": "Мая",
+     "pressed": "нажала",
+     "last": "последнюю",
+     "button": "кнопку",
+     "herself": "сама"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"We're live,\" Dana said.",
+    "ru": "«Мы в эфире», — сказала Дана.",
+    "words": {
+     "we're": "мы",
+     "live": "в эфире",
+     "dana": "Дана",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "we're live",
+      "ru": "мы в эфире, всё запущено"
+     }
+    ]
+   },
+   {
+    "text": "\"Great work, everybody.\"",
+    "ru": "«Отличная работа, всем».",
+    "words": {
+     "great": "отличная",
+     "work": "работа",
+     "everybody": "всем"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That evening, Maya's phone buzzed.",
+    "ru": "Вечером у Маи зазвонил телефон.",
+    "words": {
+     "that": "(часть конструкции)",
+     "evening": "вечером",
+     "maya's": "у Маи",
+     "phone": "телефон",
+     "buzzed": "зазвонил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was a text from Leo with a long grocery list: onions, carrots, bread, and dog treats for Biscuit.",
+    "ru": "Это было сообщение от Лео с длинным списком покупок: лук, морковь, хлеб и лакомства для собаки Бискита.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "text": "сообщение",
+     "from": "от",
+     "leo": "Лео",
+     "with": "с",
+     "long": "длинным",
+     "grocery": "продуктовым",
+     "list": "списком",
+     "onions": "лук",
+     "carrots": "морковь",
+     "bread": "хлеб",
+     "and": "и",
+     "dog": "собачьи",
+     "treats": "лакомства",
+     "for": "для",
+     "biscuit": "Бискита"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Under it he wrote, \"It worked.",
+    "ru": "Ниже он написал: «Сработало.",
+    "words": {
+     "under": "ниже",
+     "it": "(часть конструкции)",
+     "he": "он",
+     "wrote": "написал",
+     "worked": "сработало"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't tell anyone, but I kind of like it.\"",
+    "ru": "Только никому не говори, но мне вроде как понравилось».",
+    "words": {
+     "don't": "не",
+     "tell": "говори",
+     "anyone": "никому",
+     "but": "но",
+     "i": "мне",
+     "kind": "вроде",
+     "of": "(частица)",
+     "like": "понравилось",
+     "it": "(часть конструкции)"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "вроде как, отчасти"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya smiled and typed back, \"I won't. But I'm putting that on a poster at work.\"",
+    "ru": "Мая улыбнулась и напечатала в ответ: «Не скажу. Но я повешу это на плакат на работе».",
+    "words": {
+     "maya": "Мая",
+     "smiled": "улыбнулась",
+     "and": "и",
+     "typed": "напечатала",
+     "back": "в ответ",
+     "i": "я",
+     "won't": "не",
+     "but": "но",
+     "i'm": "я",
+     "putting": "повешу",
+     "that": "это",
+     "on": "на",
+     "poster": "плакат",
+     "at": "на",
+     "work": "работе"
+    },
+    "phrases": [
+     {
+      "text": "putting that on a poster",
+      "ru": "повесить это на плакат"
+     }
+    ]
+   },
+   {
+    "text": "On Monday morning, she bought Priya a coffee, because she definitely owed her one.",
+    "ru": "В понедельник утром она купила Прие кофе, ведь она точно была ей должна.",
+    "words": {
+     "on": "в",
+     "monday": "понедельник",
+     "morning": "утром",
+     "she": "она",
+     "bought": "купила",
+     "priya": "Прие",
+     "coffee": "кофе",
+     "because": "ведь",
+     "definitely": "точно",
+     "owed": "была должна",
+     "her": "ей",
+     "one": "(часть конструкции)"
+    },
+    "phrases": [
+     {
+      "text": "owed her one",
+      "ru": "должна ей одну услугу"
+     }
+    ]
+   }
+  ]
+ ]
+}

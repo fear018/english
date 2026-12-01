@@ -1,0 +1,942 @@
+{
+ "id": "the-gray-button-test",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya was deep into phase two of the biggest project she'd ever had: an app that helps seniors book rides to the doctor.",
+    "ru": "Мая была глубоко погружена во вторую фазу самого большого проекта в своей жизни: приложения, которое помогает пожилым людям заказывать поездки к врачу.",
+    "words": {
+     "maya": "Мая",
+     "was": "была",
+     "deep": "глубоко",
+     "into": "в",
+     "phase": "фазу",
+     "two": "вторую",
+     "of": "(предлог)",
+     "biggest": "самого большого",
+     "project": "проекта",
+     "she'd": "(она) была",
+     "ever": "когда-либо",
+     "had": "(имела)",
+     "app": "приложения",
+     "that": "которое",
+     "helps": "помогает",
+     "seniors": "пожилым людям",
+     "book": "заказывать",
+     "rides": "поездки",
+     "to": "к",
+     "doctor": "врачу"
+    },
+    "phrases": [
+     {
+      "text": "deep into",
+      "ru": "глубоко погружена в"
+     }
+    ]
+   },
+   {
+    "text": "The goal was to help them keep their independence.",
+    "ru": "Цель состояла в том, чтобы помочь им сохранить самостоятельность.",
+    "words": {
+     "goal": "цель",
+     "was": "состояла",
+     "to": "(частица)",
+     "help": "помочь",
+     "them": "им",
+     "keep": "сохранить",
+     "their": "свою",
+     "independence": "самостоятельность"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A local bank was the sponsor, and the big demo was on Friday.",
+    "ru": "Спонсором выступил местный банк, а большая демонстрация была назначена на пятницу.",
+    "words": {
+     "local": "местный",
+     "bank": "банк",
+     "was": "выступил",
+     "sponsor": "спонсором",
+     "and": "а",
+     "big": "большая",
+     "demo": "демонстрация",
+     "on": "на",
+     "friday": "пятницу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya, of course, had a checklist.",
+    "ru": "У Прии, конечно, был чек-лист.",
+    "words": {
+     "priya": "Прия",
+     "of": "(предлог)",
+     "course": "конечно",
+     "had": "был",
+     "checklist": "чек-лист"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, here's our main criterion,\" Priya said, tapping her screen.",
+    "ru": "«Ладно, вот наш главный критерий», — сказала Прия, постукивая по экрану.",
+    "words": {
+     "okay": "ладно",
+     "here's": "вот",
+     "our": "наш",
+     "main": "главный",
+     "criterion": "критерий",
+     "priya": "Прия",
+     "said": "сказала",
+     "tapping": "постукивая",
+     "her": "по",
+     "screen": "экрану"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A new user has to book a ride in under two minutes.\"",
+    "ru": "Новый пользователь должен заказать поездку меньше чем за две минуты.",
+    "words": {
+     "new": "новый",
+     "user": "пользователь",
+     "has": "должен",
+     "to": "(частица)",
+     "book": "заказать",
+     "ride": "поездку",
+     "in": "за",
+     "under": "меньше",
+     "two": "две",
+     "minutes": "минуты"
+    },
+    "phrases": [
+     {
+      "text": "in under two minutes",
+      "ru": "меньше чем за две минуты"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"We already tested that,\" Maya said.",
+    "ru": "«Это мы уже проверяли», — сказала Мая.",
+    "words": {
+     "we": "мы",
+     "already": "уже",
+     "tested": "проверяли",
+     "that": "это",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Twelve people did it.",
+    "ru": "«Двенадцать человек справились.",
+    "words": {
+     "twelve": "двенадцать",
+     "people": "человек",
+     "did": "справились",
+     "it": "(это)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The average was ninety seconds.\"",
+    "ru": "В среднем на это ушло девяносто секунд».",
+    "words": {
+     "average": "в среднем",
+     "was": "ушло",
+     "ninety": "девяносто",
+     "seconds": "секунд"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Twelve coworkers, all under thirty-five.\"",
+    "ru": "«Двенадцать коллег, все моложе тридцати пяти».",
+    "words": {
+     "twelve": "двенадцать",
+     "coworkers": "коллег",
+     "all": "все",
+     "under": "моложе",
+     "thirty-five": "тридцати пяти"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya raised an eyebrow.",
+    "ru": "Прия приподняла бровь.",
+    "words": {
+     "priya": "Прия",
+     "raised": "приподняла",
+     "eyebrow": "бровь"
+    },
+    "phrases": [
+     {
+      "text": "raised an eyebrow",
+      "ru": "приподняла бровь"
+     }
+    ]
+   },
+   {
+    "text": "\"Those are nice statistics, but they're not our real users.\"",
+    "ru": "«Статистика неплохая, но это не наши реальные пользователи».",
+    "words": {
+     "those": "(это)",
+     "are": "(вспом. глагол)",
+     "nice": "неплохая",
+     "statistics": "статистика",
+     "but": "но",
+     "they're": "это",
+     "not": "не",
+     "our": "наши",
+     "real": "реальные",
+     "users": "пользователи"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya groaned, because she knew Priya was right.",
+    "ru": "Мая простонала, потому что знала, что Прия права.",
+    "words": {
+     "maya": "Мая",
+     "groaned": "простонала",
+     "because": "потому что",
+     "she": "она",
+     "knew": "знала",
+     "priya": "Прия",
+     "was": "была",
+     "right": "права"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she got an idea.",
+    "ru": "Тут её осенила идея.",
+    "words": {
+     "then": "тут",
+     "she": "её",
+     "got": "осенила",
+     "idea": "идея"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I know exactly who we need.\"",
+    "ru": "«Я точно знаю, кто нам нужен».",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "exactly": "точно",
+     "who": "кто",
+     "we": "нам",
+     "need": "нужен"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The next morning, Mr. Daniels walked into the conference room with Biscuit on a leash.",
+    "ru": "На следующее утро мистер Дэниелс вошёл в переговорную с Бисквитом на поводке.",
+    "words": {
+     "next": "следующее",
+     "morning": "утро",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "walked": "вошёл",
+     "into": "в",
+     "conference": "переговорную",
+     "room": "(комнату)",
+     "with": "с",
+     "biscuit": "Бисквитом",
+     "on": "на",
+     "leash": "поводке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I was told there'd be coffee,\" he said.",
+    "ru": "«Мне сказали, что здесь будет кофе», — сказал он.",
+    "words": {
+     "i": "мне",
+     "was": "(страд. залог)",
+     "told": "сказали",
+     "there'd": "что будет",
+     "be": "будет",
+     "coffee": "кофе",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I demand coffee.\"",
+    "ru": "«Требую кофе».",
+    "words": {
+     "i": "я",
+     "demand": "требую",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya handed him a cup and her laptop.",
+    "ru": "Мая протянула ему чашку и свой ноутбук.",
+    "words": {
+     "maya": "Мая",
+     "handed": "протянула",
+     "him": "ему",
+     "cup": "чашку",
+     "and": "и",
+     "her": "свой",
+     "laptop": "ноутбук"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Just try to book a ride.",
+    "ru": "«Просто попробуйте заказать поездку.",
+    "words": {
+     "just": "просто",
+     "try": "попробуйте",
+     "to": "(частица)",
+     "book": "заказать",
+     "ride": "поездку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Say everything you're thinking out loud.\"",
+    "ru": "Вслух проговаривайте всё, что думаете».",
+    "words": {
+     "say": "проговаривайте",
+     "everything": "всё",
+     "you're": "что",
+     "thinking": "думаете",
+     "out": "вслух",
+     "loud": "(громко)"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Okay.",
+    "ru": "«Ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The page is loading.",
+    "ru": "Страница загружается.",
+    "words": {
+     "page": "страница",
+     "is": "(вспом. глагол)",
+     "loading": "загружается"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And loading.",
+    "ru": "И всё загружается.",
+    "words": {
+     "and": "и",
+     "loading": "загружается"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Is it supposed to take this long?\"",
+    "ru": "Так и должно долго грузиться?»",
+    "words": {
+     "is": "(вопр. частица)",
+     "it": "это",
+     "supposed": "должно",
+     "to": "(частица)",
+     "take": "грузиться",
+     "this": "так",
+     "long": "долго"
+    },
+    "phrases": [
+     {
+      "text": "supposed to",
+      "ru": "должно"
+     }
+    ]
+   },
+   {
+    "text": "He squinted.",
+    "ru": "Он прищурился.",
+    "words": {
+     "he": "он",
+     "squinted": "прищурился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Where's the button?",
+    "ru": "«Где кнопка?",
+    "words": {
+     "where's": "где",
+     "button": "кнопка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I just see a gray word on a gray box.\"",
+    "ru": "Я вижу только серое слово на сером квадрате».",
+    "words": {
+     "i": "я",
+     "just": "только",
+     "see": "вижу",
+     "gray": "сером",
+     "word": "слово",
+     "on": "на",
+     "box": "квадрате"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"That's the button,\" Maya said, a little embarrassed.",
+    "ru": "«Это и есть кнопка», — сказала Мая, немного смутившись.",
+    "words": {
+     "that's": "это",
+     "button": "кнопка",
+     "maya": "Мая",
+     "said": "сказала",
+     "little": "немного",
+     "embarrassed": "смутившись"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Maya, that's not a button.",
+    "ru": "«Мая, это не кнопка.",
+    "words": {
+     "maya": "Мая",
+     "that's": "это",
+     "not": "не",
+     "button": "кнопка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's an illusion.\"",
+    "ru": "Это иллюзия».",
+    "words": {
+     "that's": "это",
+     "illusion": "иллюзия"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya covered her mouth to hide a laugh.",
+    "ru": "Прия прикрыла рот, чтобы спрятать смех.",
+    "words": {
+     "priya": "Прия",
+     "covered": "прикрыла",
+     "her": "рот",
+     "mouth": "рот",
+     "to": "чтобы",
+     "hide": "спрятать",
+     "laugh": "смех"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels kept going.",
+    "ru": "Мистер Дэниелс не сдавался.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "kept": "не",
+     "going": "сдавался"
+    },
+    "phrases": [
+     {
+      "text": "kept going",
+      "ru": "не сдавался"
+     }
+    ]
+   },
+   {
+    "text": "He typed his address, then tapped the tiny arrow at the top to go back and check his zip code.",
+    "ru": "Он ввёл свой адрес, затем тапнул крошечную стрелку вверху, чтобы вернуться назад и проверить почтовый индекс.",
+    "words": {
+     "he": "он",
+     "typed": "ввёл",
+     "his": "свой",
+     "address": "адрес",
+     "then": "затем",
+     "tapped": "тапнул",
+     "tiny": "крошечную",
+     "arrow": "стрелку",
+     "at": "вверху",
+     "top": "(вверху)",
+     "to": "(частица)",
+     "go": "вернуться",
+     "back": "назад",
+     "and": "и",
+     "check": "проверить",
+     "zip": "почтовый",
+     "code": "индекс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The whole form went blank.",
+    "ru": "Вся форма вдруг очистилась.",
+    "words": {
+     "whole": "вся",
+     "form": "форма",
+     "went": "стала",
+     "blank": "пустой"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Well, that's gone,\" he said.",
+    "ru": "«Ну вот, всё пропало», — сказал он.",
+    "words": {
+     "well": "ну",
+     "that's": "вот",
+     "gone": "пропало",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya was writing fast.",
+    "ru": "Прия быстро что-то записывала.",
+    "words": {
+     "priya": "Прия",
+     "was": "(вспом. глагол)",
+     "writing": "записывала",
+     "fast": "быстро"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We never caught that,\" she whispered.",
+    "ru": "«Мы этого не заметили», — прошептала она.",
+    "words": {
+     "we": "мы",
+     "never": "не",
+     "caught": "заметили",
+     "that": "этого",
+     "she": "она",
+     "whispered": "прошептала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Nobody on our team ever goes back.\"",
+    "ru": "«Никто в нашей команде никогда не возвращается назад».",
+    "words": {
+     "nobody": "никто",
+     "on": "в",
+     "our": "нашей",
+     "team": "команде",
+     "ever": "никогда",
+     "goes": "возвращается",
+     "back": "назад"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"You know, there's a myth that people my age hate technology,\" Mr. Daniels said.",
+    "ru": "«Знаете, есть миф, что люди моего возраста ненавидят технологии», — сказал мистер Дэниелс.",
+    "words": {
+     "you": "знаете",
+     "know": "(вводное слово)",
+     "there's": "есть",
+     "myth": "миф",
+     "that": "что",
+     "people": "люди",
+     "my": "моего",
+     "age": "возраста",
+     "hate": "ненавидят",
+     "technology": "технологии",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I don't hate it.",
+    "ru": "«Я их не ненавижу.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "hate": "ненавижу",
+     "it": "их"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I just hate guessing.",
+    "ru": "Я просто ненавижу гадать.",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "hate": "ненавижу",
+     "guessing": "гадать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Make the buttons big, tell me what happens next in plain words, and don't erase my stuff.\"",
+    "ru": "Делайте кнопки большими, говорите мне простым языком, что произойдёт дальше, и не стирайте мои данные».",
+    "words": {
+     "make": "делайте",
+     "buttons": "кнопки",
+     "big": "большими",
+     "tell": "говорите",
+     "me": "мне",
+     "what": "что",
+     "happens": "произойдёт",
+     "next": "дальше",
+     "in": "простым",
+     "plain": "простым",
+     "words": "языком",
+     "and": "и",
+     "don't": "не",
+     "erase": "стирайте",
+     "my": "мои",
+     "stuff": "данные"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Honestly, that's the best feedback we've gotten,\" Maya said.",
+    "ru": "«Честно говоря, это лучший отзыв, который мы получали», — сказала Мая.",
+    "words": {
+     "honestly": "честно говоря",
+     "that's": "это",
+     "best": "лучший",
+     "feedback": "отзыв",
+     "we've": "который мы",
+     "gotten": "получали",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Can I hire you?\"",
+    "ru": "«Можно вас нанять?»",
+    "words": {
+     "can": "можно",
+     "i": "я",
+     "hire": "нанять",
+     "you": "вас"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I work for cookies,\" he said, and Biscuit barked like he agreed.",
+    "ru": "«Я работаю за печенье», — сказал он, и Бисквит гавкнул так, будто соглашается.",
+    "words": {
+     "i": "я",
+     "work": "работаю",
+     "for": "за",
+     "cookies": "печенье",
+     "he": "он",
+     "said": "сказал",
+     "and": "и",
+     "biscuit": "Бисквит",
+     "barked": "гавкнул",
+     "like": "будто",
+     "agreed": "соглашается"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya and Priya spent two days fixing everything.",
+    "ru": "Мая и Прия провели два дня, исправляя всё подряд.",
+    "words": {
+     "maya": "Мая",
+     "and": "и",
+     "priya": "Прия",
+     "spent": "провели",
+     "two": "два",
+     "days": "дня",
+     "fixing": "исправляя",
+     "everything": "всё"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They made the buttons bigger, added a save-as-you-go feature, and rewrote the messages in plain English.",
+    "ru": "Они сделали кнопки крупнее, добавили функцию автосохранения и переписали сообщения простым английским.",
+    "words": {
+     "they": "они",
+     "made": "сделали",
+     "buttons": "кнопки",
+     "bigger": "крупнее",
+     "added": "добавили",
+     "save-as-you-go": "автосохранения",
+     "feature": "функцию",
+     "and": "и",
+     "rewrote": "переписали",
+     "messages": "сообщения",
+     "in": "(предлог)",
+     "plain": "простым",
+     "english": "английским"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The login was just as secure as before.",
+    "ru": "Вход в систему был таким же надёжным, как и раньше.",
+    "words": {
+     "login": "вход в систему",
+     "was": "был",
+     "just": "точно",
+     "as": "так же",
+     "secure": "надёжным",
+     "before": "раньше"
+    },
+    "phrases": [
+     {
+      "text": "just as",
+      "ru": "точно так же"
+     }
+    ]
+   },
+   {
+    "text": "It was just easier to find.",
+    "ru": "Просто стало легче его найти.",
+    "words": {
+     "it": "(это)",
+     "was": "стало",
+     "just": "просто",
+     "easier": "легче",
+     "to": "(частица)",
+     "find": "найти"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Thursday, Mr. Daniels came back to test it again.",
+    "ru": "В четверг мистер Дэниелс пришёл снова, чтобы протестировать всё ещё раз.",
+    "words": {
+     "on": "в",
+     "thursday": "четверг",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "came": "пришёл",
+     "back": "снова",
+     "to": "(частица)",
+     "test": "протестировать",
+     "it": "это",
+     "again": "ещё раз"
+    },
+    "phrases": [
+     {
+      "text": "came back",
+      "ru": "пришёл снова"
+     }
+    ]
+   },
+   {
+    "text": "This time he booked a ride in ninety-five seconds, with no help and no gray surprises.",
+    "ru": "На этот раз он заказал поездку за девяносто пять секунд, без всякой помощи и без серых сюрпризов.",
+    "words": {
+     "this": "этот",
+     "time": "раз",
+     "he": "он",
+     "booked": "заказал",
+     "ride": "поездку",
+     "in": "за",
+     "ninety-five": "девяносто пять",
+     "seconds": "секунд",
+     "with": "без",
+     "no": "без",
+     "help": "помощи",
+     "and": "и",
+     "gray": "серых",
+     "surprises": "сюрпризов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I feel like I just won a prize,\" he said.",
+    "ru": "«Такое ощущение, что я только что выиграл приз», — сказал он.",
+    "words": {
+     "i": "я",
+     "feel": "ощущение",
+     "like": "что",
+     "just": "только что",
+     "won": "выиграл",
+     "prize": "приз",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "feel like",
+      "ru": "такое ощущение, что"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Friday, the bank's rep loved the demo.",
+    "ru": "В пятницу представитель банка был в восторге от демонстрации.",
+    "words": {
+     "on": "в",
+     "friday": "пятницу",
+     "bank's": "банка",
+     "rep": "представитель",
+     "loved": "был в восторге от",
+     "demo": "демонстрации"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Could this scale up to other cities?\" he asked.",
+    "ru": "«Можно ли масштабировать это на другие города?» — спросил он.",
+    "words": {
+     "could": "можно ли",
+     "this": "это",
+     "scale": "масштабировать",
+     "up": "(усиление)",
+     "to": "на",
+     "other": "другие",
+     "cities": "города",
+     "he": "он",
+     "asked": "спросил"
+    },
+    "phrases": [
+     {
+      "text": "scale up",
+      "ru": "масштабировать"
+     }
+    ]
+   },
+   {
+    "text": "\"Definitely,\" Maya said.",
+    "ru": "«Безусловно», — сказала Мая.",
+    "words": {
+     "definitely": "безусловно",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she pointed at the credits on the last slide.",
+    "ru": "Затем она указала на титры на последнем слайде.",
+    "words": {
+     "then": "затем",
+     "she": "она",
+     "pointed": "указала",
+     "at": "на",
+     "credits": "титры",
+     "on": "на",
+     "last": "последнем",
+     "slide": "слайде"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It said, \"Special thanks to Mr. Daniels and Biscuit.\"",
+    "ru": "Там было написано: «Особая благодарность мистеру Дэниелсу и Бисквиту».",
+    "words": {
+     "it": "там",
+     "said": "было написано",
+     "special": "особая",
+     "thanks": "благодарность",
+     "to": "(предлог)",
+     "mr": "мистеру",
+     "daniels": "Дэниелсу",
+     "and": "и",
+     "biscuit": "Бисквиту"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Later, Priya added a new line to her checklist: \"Test with real people.",
+    "ru": "Позже Прия добавила новую строчку в свой чек-лист: «Тестировать с реальными людьми.",
+    "words": {
+     "later": "позже",
+     "priya": "Прия",
+     "added": "добавила",
+     "new": "новую",
+     "line": "строчку",
+     "to": "в",
+     "her": "свой",
+     "checklist": "чек-лист",
+     "test": "тестировать",
+     "with": "с",
+     "real": "реальными",
+     "people": "людьми"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Early.\"",
+    "ru": "Рано».",
+    "words": {
+     "early": "рано"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya just smiled and ate the last cookie.",
+    "ru": "Мая просто улыбнулась и съела последнее печенье.",
+    "words": {
+     "maya": "Мая",
+     "just": "просто",
+     "smiled": "улыбнулась",
+     "and": "и",
+     "ate": "съела",
+     "last": "последнее",
+     "cookie": "печенье"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

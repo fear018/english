@@ -1,0 +1,1076 @@
+{
+ "id": "the-blazer-with-a-name-tag",
+ "paragraphs": [
+  [
+   {
+    "text": "Sam called Maya on Saturday morning, and he sounded stressed.",
+    "ru": "В субботу утром Сэм позвонил Maя, и он звучал взвинченно.",
+    "words": {
+     "sam": "Сэм",
+     "called": "позвонил",
+     "maya": "Maя",
+     "on": "в",
+     "saturday": "субботу",
+     "morning": "утром",
+     "and": "и",
+     "he": "он",
+     "sounded": "звучал",
+     "stressed": "взвинченно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I got an interview for a summer gig at a design studio,\" he said.",
+    "ru": "«Мне назначили собеседование на летнюю подработку в дизайн-студии», — сказал он.",
+    "words": {
+     "i": "мне",
+     "got": "назначили",
+     "interview": "собеседование",
+     "for": "на",
+     "summer": "летнюю",
+     "gig": "подработку",
+     "at": "в",
+     "design": "дизайн",
+     "studio": "студии",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "summer gig",
+      "ru": "летняя подработка"
+     }
+    ]
+   },
+   {
+    "text": "\"It's on Monday.",
+    "ru": "Это в понедельник.",
+    "words": {
+     "it's": "это",
+     "on": "в",
+     "monday": "понедельник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I have nothing to wear.\"",
+    "ru": "А мне нечего надеть.",
+    "words": {
+     "and": "а",
+     "i": "мне",
+     "have": "(вспом. глагол)",
+     "nothing": "нечего",
+     "to": "(частица)",
+     "wear": "надеть"
+    },
+    "phrases": [
+     {
+      "text": "have nothing to wear",
+      "ru": "нечего надеть"
+     }
+    ]
+   },
+   {
+    "text": "\"Sam, that's great!",
+    "ru": "«Сэм, это здорово!",
+    "words": {
+     "sam": "Сэм",
+     "that's": "это",
+     "great": "здорово"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Congrats!\" Maya said.",
+    "ru": "Поздравляю!» — сказала Maя.",
+    "words": {
+     "congrats": "поздравляю",
+     "maya": "Maя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But don't you already owe me seventy bucks?\"",
+    "ru": "«Но ты же уже должен мне семьдесят баксов?»",
+    "words": {
+     "but": "но",
+     "don't": "(вспом. глагол)",
+     "you": "ты",
+     "already": "уже",
+     "owe": "должен",
+     "me": "мне",
+     "seventy": "семьдесят",
+     "bucks": "баксов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I know, I know.",
+    "ru": "«Знаю, знаю.",
+    "words": {
+     "i": "я",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm not gonna beg.",
+    "ru": "Я не буду клянчить.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "gonna": "(вспом. глагол будущего)",
+     "beg": "клянчить"
+    },
+    "phrases": [
+     {
+      "text": "not gonna beg",
+      "ru": "не буду клянчить"
+     }
+    ]
+   },
+   {
+    "text": "I just need a jacket.",
+    "ru": "Мне просто нужна куртка.",
+    "words": {
+     "i": "мне",
+     "just": "просто",
+     "need": "нужна",
+     "jacket": "куртка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A cheap one.\"",
+    "ru": "Дешевая.»",
+    "words": {
+     "cheap": "дешевая",
+     "one": "(замена существительного)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So they met at the flea market that afternoon.",
+    "ru": "Так что днём они встретились на блошином рынке.",
+    "words": {
+     "so": "так что",
+     "they": "они",
+     "met": "встретились",
+     "at": "на",
+     "flea": "блошином",
+     "market": "рынке",
+     "that": "тем",
+     "afternoon": "днём"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya was actually prompt for once, and Sam said it was a miracle.",
+    "ru": "Maя на этот раз действительно пришла вовремя, и Сэм сказал, что это чудо.",
+    "words": {
+     "maya": "Maя",
+     "was": "была",
+     "actually": "действительно",
+     "prompt": "пунктуальна",
+     "for": "(предлог)",
+     "once": "на этот раз",
+     "and": "и",
+     "sam": "Сэм",
+     "said": "сказал",
+     "it": "(местоимение)",
+     "miracle": "чудо"
+    },
+    "phrases": [
+     {
+      "text": "for once",
+      "ru": "на этот раз"
+     }
+    ]
+   },
+   {
+    "text": "There was a huge selection of stuff: a dozen racks of used clothes, boxes of old records, and a guy selling cameras.",
+    "ru": "Товаров было огромное множество: десяток стоек с подержанной одеждой, коробки со старыми пластинками и парень, продававший фотоаппараты.",
+    "words": {
+     "there": "там",
+     "was": "было",
+     "huge": "огромное",
+     "selection": "множество",
+     "of": "(предлог)",
+     "stuff": "товаров",
+     "dozen": "десяток",
+     "racks": "стоек",
+     "used": "подержанной",
+     "clothes": "одежды",
+     "boxes": "коробки",
+     "old": "старыми",
+     "records": "пластинками",
+     "and": "и",
+     "guy": "парень",
+     "selling": "продававший",
+     "cameras": "фотоаппараты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam found a gray wool blazer with big brown buttons and held it up.",
+    "ru": "Сэм нашёл серый шерстяной пиджак с крупными коричневыми пуговицами и поднял его.",
+    "words": {
+     "sam": "Сэм",
+     "found": "нашёл",
+     "gray": "серый",
+     "wool": "шерстяной",
+     "blazer": "пиджак",
+     "with": "с",
+     "big": "крупными",
+     "brown": "коричневыми",
+     "buttons": "пуговицами",
+     "and": "и",
+     "held": "поднял",
+     "it": "его",
+     "up": "вверх"
+    },
+    "phrases": [
+     {
+      "text": "held it up",
+      "ru": "поднял вверх"
+     }
+    ]
+   },
+   {
+    "text": "\"It's kind of old-fashioned,\" he said.",
+    "ru": "«Он какой-то старомодный», — сказал он.",
+    "words": {
+     "it's": "он",
+     "kind": "какой-то",
+     "of": "(частица)",
+     "old-fashioned": "старомодный",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "какой-то"
+     }
+    ]
+   },
+   {
+    "text": "\"It's unique,\" Maya said.",
+    "ru": "«Он неповторимый», — сказала Maя.",
+    "words": {
+     "it's": "он",
+     "unique": "неповторимый",
+     "maya": "Maя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Trust my judgement.",
+    "ru": "«Доверься моему вкусу.",
+    "words": {
+     "trust": "доверься",
+     "my": "моему",
+     "judgement": "вкусу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And don't take this as criticism, but your closet is all hoodies.\"",
+    "ru": "И не воспринимай это как критику, но твой гардероб состоит одни толстовки».",
+    "words": {
+     "and": "и",
+     "don't": "не",
+     "take": "воспринимай",
+     "this": "это",
+     "as": "как",
+     "criticism": "критику",
+     "but": "но",
+     "your": "твой",
+     "closet": "гардероб",
+     "is": "состоит",
+     "all": "одни",
+     "hoodies": "толстовки"
+    },
+    "phrases": [
+     {
+      "text": "all hoodies",
+      "ru": "одни толстовки"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The seller looked at them.",
+    "ru": "Продавец посмотрел на них.",
+    "words": {
+     "seller": "продавец",
+     "looked": "посмотрел",
+     "at": "на",
+     "them": "них"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Eighty bucks.\"",
+    "ru": "«Восемьдесят баксов».",
+    "words": {
+     "eighty": "восемьдесят",
+     "bucks": "баксов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Eighty?",
+    "ru": "«Восемьдесят?",
+    "words": {
+     "eighty": "восемьдесят"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's shocking,\" Maya said.",
+    "ru": "Это возмутительно», — сказала Maя.",
+    "words": {
+     "that's": "это",
+     "shocking": "возмутительно",
+     "maya": "Maя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was a smooth talker, and she loved a good negotiation.",
+    "ru": "Она умела уговаривать и любила хороший торг.",
+    "words": {
+     "she": "она",
+     "was": "умела",
+     "smooth": "(приятно говорила)",
+     "talker": "уговаривать",
+     "and": "и",
+     "loved": "любила",
+     "good": "хороший",
+     "negotiation": "торг"
+    },
+    "phrases": [
+     {
+      "text": "smooth talker",
+      "ru": "краснобай, умеющий уговорить"
+     }
+    ]
+   },
+   {
+    "text": "\"He's a student.",
+    "ru": "«Он студент.",
+    "words": {
+     "he's": "он",
+     "student": "студент"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He's an applicant for his first real job.",
+    "ru": "Он претендент на первую настоящую работу.",
+    "words": {
+     "he's": "он",
+     "applicant": "претендент",
+     "for": "на",
+     "his": "его",
+     "first": "первую",
+     "real": "настоящую",
+     "job": "работу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "How about forty?\"",
+    "ru": "Как насчёт сорока?»",
+    "words": {
+     "how": "как",
+     "about": "насчёт",
+     "forty": "сорока"
+    },
+    "phrases": [
+     {
+      "text": "how about",
+      "ru": "как насчёт"
+     }
+    ]
+   },
+   {
+    "text": "\"Fifty-five.\"",
+    "ru": "«Пятьдесят пять».",
+    "words": {
+     "fifty-five": "пятьдесят пять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Forty-five, and we'll tell all our friends about your booth.\" The guy laughed.",
+    "ru": "«Сорок пять, и мы расскажем всем нашим друзьям о твоём лотке». Парень рассмеялся.",
+    "words": {
+     "forty-five": "сорок пять",
+     "and": "и",
+     "we'll": "мы",
+     "tell": "расскажем",
+     "all": "всем",
+     "our": "нашим",
+     "friends": "друзьям",
+     "about": "о",
+     "your": "твоём",
+     "booth": "лотке",
+     "guy": "парень",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Fine.",
+    "ru": "«Ладно.",
+    "words": {
+     "fine": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Forty-five.\"",
+    "ru": "Сорок пять».",
+    "words": {
+     "forty-five": "сорок пять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam was so relieved.",
+    "ru": "Сэм очень обрадовался.",
+    "words": {
+     "sam": "Сэм",
+     "was": "(вспом. глагол)",
+     "so": "очень",
+     "relieved": "обрадовался"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But he only had twelve dollars, so Maya paid the rest.",
+    "ru": "Но у него было всего двенадцать долларов, поэтому остальное заплатила Maя.",
+    "words": {
+     "but": "но",
+     "he": "у него",
+     "only": "всего",
+     "had": "было",
+     "twelve": "двенадцать",
+     "dollars": "долларов",
+     "so": "поэтому",
+     "maya": "Maя",
+     "paid": "заплатила",
+     "rest": "остальное"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, now I owe you, like, a hundred and three,\" he said.",
+    "ru": "«Ладно, теперь я тебе типа должен сто три», — сказал он.",
+    "words": {
+     "okay": "ладно",
+     "now": "теперь",
+     "i": "я",
+     "owe": "должен",
+     "you": "тебе",
+     "like": "типа",
+     "hundred": "сто",
+     "and": "(частица)",
+     "three": "три",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm keeping a list,\" Maya said.",
+    "ru": "«Я веду список», — сказала Maя.",
+    "words": {
+     "i'm": "я",
+     "keeping": "веду",
+     "list": "список",
+     "maya": "Maя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "keeping a list",
+      "ru": "веду список"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On the way home, they ran into Mr. Daniels and Biscuit.",
+    "ru": "По дороге домой они столкнулись с мистером Дэниелсом и Бисквитом.",
+    "words": {
+     "on": "по",
+     "way": "дороге",
+     "home": "домой",
+     "they": "они",
+     "ran": "столкнулись",
+     "into": "с",
+     "mr": "мистером",
+     "daniels": "Дэниелсом",
+     "and": "и",
+     "biscuit": "Бисквитом"
+    },
+    "phrases": [
+     {
+      "text": "ran into",
+      "ru": "столкнулись с"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit sniffed Sam's shoes.",
+    "ru": "Бисквит обнюхал ботинки Сэма.",
+    "words": {
+     "biscuit": "Бисквит",
+     "sniffed": "обнюхал",
+     "sam's": "Сэма",
+     "shoes": "ботинки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels didn't say hi.",
+    "ru": "Мистер Дэниелс не поздоровался.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "didn't": "не",
+     "say": "поздоровался",
+     "hi": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He just stared at the blazer.",
+    "ru": "Он просто уставился на пиджак.",
+    "words": {
+     "he": "он",
+     "just": "просто",
+     "stared": "уставился",
+     "at": "на",
+     "blazer": "пиджак"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Where did you get that?\"",
+    "ru": "«Где ты это взял?»",
+    "words": {
+     "where": "где",
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "get": "взял",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"At the flea market,\" Sam said.",
+    "ru": "«На блошином рынке», — сказал Сэм.",
+    "words": {
+     "at": "на",
+     "flea": "блошином",
+     "market": "рынке",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Why?",
+    "ru": "«А что?",
+    "words": {
+     "why": "а что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Is something wrong?\"",
+    "ru": "Что-то не так?»",
+    "words": {
+     "is": "(вспом. глагол)",
+     "something": "что-то",
+     "wrong": "не так"
+    },
+    "phrases": [
+     {
+      "text": "is something wrong",
+      "ru": "что-то не так"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels turned the collar over.",
+    "ru": "Мистер Дэниелс перевернул воротник.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "turned": "перевернул",
+     "collar": "воротник",
+     "over": "(наизнанку)"
+    },
+    "phrases": [
+     {
+      "text": "turned the collar over",
+      "ru": "перевернул воротник"
+     }
+    ]
+   },
+   {
+    "text": "There was a tiny name tag inside: R. DANIELS.",
+    "ru": "Внутри была крошечная бирка: Р. ДЭНИЕЛС.",
+    "words": {
+     "there": "там",
+     "was": "была",
+     "tiny": "крошечная",
+     "name": "имя",
+     "tag": "бирка",
+     "inside": "внутри",
+     "r": "Р.",
+     "daniels": "ДЭНИЕЛС"
+    },
+    "phrases": [
+     {
+      "text": "name tag",
+      "ru": "бирка с именем"
+     }
+    ]
+   },
+   {
+    "text": "\"That's mine,\" he said.",
+    "ru": "«Это моё», — сказал он.",
+    "words": {
+     "that's": "это",
+     "mine": "моё",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"My wife gave away a bag of my old clothes last spring.",
+    "ru": "«Прошлой весной жена отдала большой мешок моей старой одежды.",
+    "words": {
+     "my": "моей",
+     "wife": "жена",
+     "gave": "отдала",
+     "away": "(отдала)",
+     "bag": "мешок",
+     "of": "(предлог)",
+     "old": "старой",
+     "clothes": "одежды",
+     "last": "прошлой",
+     "spring": "весной"
+    },
+    "phrases": [
+     {
+      "text": "gave away",
+      "ru": "отдала"
+     }
+    ]
+   },
+   {
+    "text": "I wore that jacket every day when I taught, for thirty years.\"",
+    "ru": "Эту куртку я носил каждый день, когда преподавал, тридцать лет».",
+    "words": {
+     "i": "я",
+     "wore": "носил",
+     "that": "эту",
+     "jacket": "куртку",
+     "every": "каждый",
+     "day": "день",
+     "when": "когда",
+     "taught": "преподавал",
+     "for": "(в течение)",
+     "thirty": "тридцать",
+     "years": "лет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh no, I'm so sorry,\" Sam said.",
+    "ru": "«Ой, простите, мне очень жаль», — сказал Сэм.",
+    "words": {
+     "oh": "ой",
+     "no": "ой",
+     "i'm": "мне",
+     "so": "очень",
+     "sorry": "жаль",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "oh no",
+      "ru": "ой, нет"
+     }
+    ]
+   },
+   {
+    "text": "\"I can give it back.",
+    "ru": "«Я могу вернуть его.",
+    "words": {
+     "i": "я",
+     "can": "могу",
+     "give": "вернуть",
+     "it": "его",
+     "back": "назад"
+    },
+    "phrases": [
+     {
+      "text": "give it back",
+      "ru": "вернуть"
+     }
+    ]
+   },
+   {
+    "text": "Really.\"",
+    "ru": "Правда.»",
+    "words": {
+     "really": "правда"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I don't need an apology, son.",
+    "ru": "«Не нужно извиняться, сынок.",
+    "words": {
+     "i": "(не нужно)",
+     "don't": "(не нужно)",
+     "need": "нужно",
+     "apology": "извиняться",
+     "son": "сынок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It looks better on you.\"",
+    "ru": "На тебе он смотрится лучше».",
+    "words": {
+     "it": "он",
+     "looks": "смотрится",
+     "better": "лучше",
+     "on": "на",
+     "you": "тебе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels checked the pocket and pulled out a little piece of chalk.",
+    "ru": "Мистер Дэниелс проверил карман и вытащил маленький кусочек мела.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "checked": "проверил",
+     "pocket": "карман",
+     "and": "и",
+     "pulled": "вытащил",
+     "out": "(вытащил)",
+     "little": "маленький",
+     "piece": "кусочек",
+     "of": "(предлог)",
+     "chalk": "мела"
+    },
+    "phrases": [
+     {
+      "text": "pulled out",
+      "ru": "вытащил"
+     }
+    ]
+   },
+   {
+    "text": "\"Ha!",
+    "ru": "«Ха!",
+    "words": {
+     "ha": "ха"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Still in there.",
+    "ru": "Всё ещё там.",
+    "words": {
+     "still": "всё ещё",
+     "in": "там",
+     "there": "(там)"
+    },
+    "phrases": [
+     {
+      "text": "still in there",
+      "ru": "всё ещё там"
+     }
+    ]
+   },
+   {
+    "text": "I was horrible about cleaning that thing.",
+    "ru": "Я ужасно забывал чистить этот пиджак.",
+    "words": {
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "horrible": "ужасно",
+     "about": "(в плане)",
+     "cleaning": "чистить",
+     "that": "этот",
+     "thing": "пиджак"
+    },
+    "phrases": [
+     {
+      "text": "horrible about",
+      "ru": "ужасно забывал о"
+     }
+    ]
+   },
+   {
+    "text": "Keep it, but get it dry cleaned.",
+    "ru": "Оставь себе, но отдай в химчистку.",
+    "words": {
+     "keep": "оставь себе",
+     "it": "его",
+     "but": "но",
+     "get": "отдай",
+     "dry": "(в)",
+     "cleaned": "химчистку"
+    },
+    "phrases": [
+     {
+      "text": "dry cleaned",
+      "ru": "в химчистку"
+     }
+    ]
+   },
+   {
+    "text": "It smells like chalk and old coffee.\"",
+    "ru": "От него пахнет мелом и старым кофе».",
+    "words": {
+     "it": "от него",
+     "smells": "пахнет",
+     "like": "мелом",
+     "chalk": "мелом",
+     "and": "и",
+     "old": "старым",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The dry cleaning cost an additional twelve dollars, so Maya's list got longer.",
+    "ru": "Химчистка стоила ещё двенадцать долларов, так что список Maи вырос.",
+    "words": {
+     "dry": "химчистка",
+     "cleaning": "химчистка",
+     "cost": "стоила",
+     "additional": "ещё",
+     "twelve": "двенадцать",
+     "dollars": "долларов",
+     "so": "так что",
+     "maya's": "Maи",
+     "list": "список",
+     "got": "вырос",
+     "longer": "(длиннее)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Monday it was ninety-eight degrees in Austin, which is particularly bad for a wool blazer.",
+    "ru": "В понедельник в Остине было девяносто восемь градусов, что особенно плохо для шерстяного пиджака.",
+    "words": {
+     "on": "в",
+     "monday": "понедельник",
+     "it": "(было)",
+     "was": "было",
+     "ninety-eight": "девяносто восемь",
+     "degrees": "градусов",
+     "in": "в",
+     "austin": "Остине",
+     "which": "что",
+     "is": "(особенно)",
+     "particularly": "особенно",
+     "bad": "плохо",
+     "for": "для",
+     "wool": "шерстяного",
+     "blazer": "пиджака"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam sweated like crazy, but he kept it on the whole time.",
+    "ru": "Сэм жутко потел, но всё время не снимал его.",
+    "words": {
+     "sam": "Сэм",
+     "sweated": "потел",
+     "like": "жутко",
+     "crazy": "жутко",
+     "but": "но",
+     "he": "он",
+     "kept": "не снимал",
+     "it": "его",
+     "on": "(на себе)",
+     "whole": "всё",
+     "time": "время"
+    },
+    "phrases": [
+     {
+      "text": "like crazy",
+      "ru": "жутко"
+     },
+     {
+      "text": "kept it on",
+      "ru": "не снимал"
+     }
+    ]
+   },
+   {
+    "text": "That night he called Maya.",
+    "ru": "В тот вечер он позвонил Maе.",
+    "words": {
+     "that": "тот",
+     "night": "вечер",
+     "he": "он",
+     "called": "позвонил",
+     "maya": "Maе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I got the gig!\" he said.",
+    "ru": "«Меня взяли на работу!» — сказал он.",
+    "words": {
+     "i": "меня",
+     "got": "взяли",
+     "gig": "работу",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "got the gig",
+      "ru": "взяли на работу"
+     }
+    ]
+   },
+   {
+    "text": "\"They said I was the only applicant who wore a blazer in July.",
+    "ru": "«Они сказали, что я был единственным претендентом, кто пришёл в пиджаке в июле.",
+    "words": {
+     "they": "они",
+     "said": "сказали",
+     "i": "я",
+     "was": "был",
+     "only": "единственным",
+     "applicant": "претендентом",
+     "who": "кто",
+     "wore": "пришёл",
+     "blazer": "пиджаке",
+     "in": "в",
+     "july": "июле"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They said it took courage.\"",
+    "ru": "Сказали, что для этого нужна смелость».",
+    "words": {
+     "they": "они",
+     "said": "сказали",
+     "it": "(нужна)",
+     "took": "нужна",
+     "courage": "смелость"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It took stupidity,\" Maya said.",
+    "ru": "«Нужна была глупость», — сказала Maя.",
+    "words": {
+     "it": "(нужна)",
+     "took": "была",
+     "stupidity": "глупость",
+     "maya": "Maя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I'll take it.\"",
+    "ru": "«Но я возьму её.»",
+    "words": {
+     "but": "но",
+     "i'll": "я",
+     "take": "возьму",
+     "it": "её"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"When I get my first paycheck, I'll pay you back.",
+    "ru": "«Когда получу первую зарплату, верну тебе долг.",
+    "words": {
+     "when": "когда",
+     "i": "я",
+     "get": "получу",
+     "my": "мою",
+     "first": "первую",
+     "paycheck": "зарплату",
+     "i'll": "(верну)",
+     "pay": "верну",
+     "you": "тебе",
+     "back": "долг"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I'll buy Mr. Daniels a coffee.\"",
+    "ru": "И куплю мистеру Дэниелсу кофе».",
+    "words": {
+     "and": "и",
+     "i'll": "куплю",
+     "buy": "куплю",
+     "mr": "мистеру",
+     "daniels": "Дэниелсу",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Get him two,\" Maya said.",
+    "ru": "«Купи ему два», — сказала Maя.",
+    "words": {
+     "get": "купи",
+     "him": "ему",
+     "two": "два",
+     "maya": "Maя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"One for Biscuit.\"",
+    "ru": "«Один для Бисквита».",
+    "words": {
+     "one": "один",
+     "for": "для",
+     "biscuit": "Бисквита"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

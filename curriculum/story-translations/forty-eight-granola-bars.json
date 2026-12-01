@@ -1,0 +1,1140 @@
+{
+ "id": "forty-eight-granola-bars",
+ "paragraphs": [
+  [
+   {
+    "text": "On Saturday morning, Sam texted Maya.",
+    "ru": "В субботу утром Сэм написал Майе.",
+    "words": {
+     "on": "(предлог, в значении «в»)",
+     "saturday": "субботу",
+     "morning": "утром",
+     "sam": "Сэм",
+     "texted": "написал (SMS)",
+     "maya": "Майе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're going to the warehouse store today, right?",
+    "ru": "Ты ведь сегодня едешь в оптовый магазин, да?",
+    "words": {
+     "you're": "ты",
+     "going": "едешь",
+     "to": "(предлог, в)",
+     "warehouse": "оптовый",
+     "store": "магазин",
+     "today": "сегодня",
+     "right": "ведь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Can I come?\"",
+    "ru": "Можно мне с вами?",
+    "words": {
+     "can": "можно",
+     "i": "мне",
+     "come": "пойти (с вами)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sure,\" Maya wrote back.",
+    "ru": "Конечно, — ответила Майя.",
+    "words": {
+     "sure": "конечно",
+     "maya": "Майя",
+     "wrote": "ответила (написала)",
+     "back": "в ответ"
+    },
+    "phrases": [
+     {
+      "text": "wrote back",
+      "ru": "ответила"
+     }
+    ]
+   },
+   {
+    "text": "\"But you can't just eat samples the whole time.\"",
+    "ru": "Но нельзя же весь вечер есть пробники.",
+    "words": {
+     "but": "но",
+     "you": "(местоимение, обобщённо)",
+     "can't": "нельзя",
+     "just": "просто",
+     "eat": "есть",
+     "samples": "пробники",
+     "whole": "весь",
+     "time": "время"
+    },
+    "phrases": [
+     {
+      "text": "the whole time",
+      "ru": "всё время"
+     }
+    ]
+   },
+   {
+    "text": "\"Of course not,\" Sam wrote.",
+    "ru": "Разумеется, нет, — написал Сэм.",
+    "words": {
+     "of": "(часть выражения)",
+     "course": "разумеется",
+     "not": "нет",
+     "sam": "Сэм",
+     "wrote": "написал"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "разумеется"
+     }
+    ]
+   },
+   {
+    "text": "He totally could.",
+    "ru": "Он вполне мог бы.",
+    "words": {
+     "he": "он",
+     "totally": "вполне",
+     "could": "мог бы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He had twenty dollars to last until Friday.",
+    "ru": "У него было двадцать долларов, чтобы дотянуть до пятницы.",
+    "words": {
+     "he": "у него",
+     "had": "было",
+     "twenty": "двадцать",
+     "dollars": "долларов",
+     "to": "(частица, чтобы)",
+     "last": "дотянуть",
+     "until": "до",
+     "friday": "пятницы"
+    },
+    "phrases": [
+     {
+      "text": "last until",
+      "ru": "дотянуть до"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "At the store, a woman at the first stand handed him a tiny cup of mac and cheese.",
+    "ru": "В магазине женщина у первого прилавка протянула ему крошечный стаканчик макарон с сыром.",
+    "words": {
+     "at": "в",
+     "store": "магазине",
+     "woman": "женщина",
+     "first": "первого",
+     "stand": "прилавка",
+     "handed": "протянула",
+     "him": "ему",
+     "tiny": "крошечный",
+     "cup": "стаканчик",
+     "of": "(предлог)",
+     "mac": "макароны",
+     "and": "и",
+     "cheese": "сыр"
+    },
+    "phrases": [
+     {
+      "text": "mac and cheese",
+      "ru": "макароны с сыром"
+     }
+    ]
+   },
+   {
+    "text": "Sam tried it.",
+    "ru": "Сэм попробовал.",
+    "words": {
+     "sam": "Сэм",
+     "tried": "попробовал",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wow.",
+    "ru": "Ого.",
+    "words": {
+     "wow": "ого"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's excellent,\" he said.",
+    "ru": "Отлично, — сказал он.",
+    "words": {
+     "that's": "это",
+     "excellent": "отлично",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Can I have another one?\"",
+    "ru": "Можно мне ещё один?",
+    "words": {
+     "can": "можно",
+     "i": "мне",
+     "have": "взять",
+     "another": "ещё один",
+     "one": "один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"One per customer,\" she said with a smile.",
+    "ru": "«По одному на покупателя», — сказала она с улыбкой.",
+    "words": {
+     "one": "один",
+     "per": "на",
+     "customer": "покупателя",
+     "she": "она",
+     "said": "сказала",
+     "with": "с",
+     "smile": "улыбкой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's your third sample, and we've been here five minutes,\" Maya said.",
+    "ru": "Это твой третий пробник, а мы тут уже пять минут, — сказала Майя.",
+    "words": {
+     "that's": "это",
+     "your": "твой",
+     "third": "третий",
+     "sample": "пробник",
+     "and": "а",
+     "we've": "мы",
+     "been": "(вспом. глагол)",
+     "here": "здесь",
+     "five": "пять",
+     "minutes": "минут",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm doing consumer research,\" Sam said.",
+    "ru": "Я провожу исследование потребителей, — сказал Сэм.",
+    "words": {
+     "i'm": "я",
+     "doing": "провожу",
+     "consumer": "потребителей",
+     "research": "исследование",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's basically an analysis of the whole store.\"",
+    "ru": "По сути, это анализ всего магазина.",
+    "words": {
+     "it's": "это",
+     "basically": "по сути",
+     "analysis": "анализ",
+     "of": "(предлог, для)",
+     "whole": "всего",
+     "store": "магазина"
+    },
+    "phrases": [
+     {
+      "text": "basically an analysis",
+      "ru": "по сути анализ"
+     }
+    ]
+   },
+   {
+    "text": "\"It's lunch, Sam.\"",
+    "ru": "Это обед, Сэм.",
+    "words": {
+     "it's": "это",
+     "lunch": "обед",
+     "sam": "Сэм"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They kept walking.",
+    "ru": "Они продолжили идти.",
+    "words": {
+     "they": "они",
+     "kept": "продолжили",
+     "walking": "идти"
+    },
+    "phrases": [
+     {
+      "text": "kept walking",
+      "ru": "продолжили идти"
+     }
+    ]
+   },
+   {
+    "text": "A man at the cheese stand was talking to a small audience.",
+    "ru": "Мужчина у прилавка с сыром разговаривал с небольшой группой слушателей.",
+    "words": {
+     "man": "мужчина",
+     "at": "у",
+     "cheese": "сыра",
+     "stand": "прилавка",
+     "was": "(вспом. глагол)",
+     "talking": "разговаривал",
+     "to": "с",
+     "small": "небольшой",
+     "audience": "группой слушателей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"This cheddar is made the traditional way,\" he said.",
+    "ru": "Этот чеддер делают по традиционной технологии, — сказал он.",
+    "words": {
+     "this": "этот",
+     "cheddar": "чеддер",
+     "is": "(вспом. глагол)",
+     "made": "делают",
+     "traditional": "традиционной",
+     "way": "способом",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Old-fashioned, no shortcuts.",
+    "ru": "По старинке, без всяких сокращений.",
+    "words": {
+     "old-fashioned": "по старинке",
+     "no": "без",
+     "shortcuts": "сокращений"
+    },
+    "phrases": [
+     {
+      "text": "no shortcuts",
+      "ru": "без всяких сокращений"
+     }
+    ]
+   },
+   {
+    "text": "Best value in the store.\"",
+    "ru": "Лучшее соотношение цены и качества в магазине.",
+    "words": {
+     "best": "лучшее",
+     "value": "соотношение цены и качества",
+     "in": "в",
+     "store": "магазине"
+    },
+    "phrases": [
+     {
+      "text": "best value",
+      "ru": "лучшее соотношение цены и качества"
+     }
+    ]
+   },
+   {
+    "text": "Sam ate a piece.",
+    "ru": "Сэм съел кусочек.",
+    "words": {
+     "sam": "Сэм",
+     "ate": "съел",
+     "piece": "кусочек"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, that's actually really good.\"",
+    "ru": "Ладно, это и правда очень вкусно.",
+    "words": {
+     "okay": "ладно",
+     "that's": "это",
+     "actually": "правда",
+     "really": "очень",
+     "good": "вкусно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Eight bucks,\" the man said.",
+    "ru": "Восемь баксов, — сказал мужчина.",
+    "words": {
+     "eight": "восемь",
+     "bucks": "баксов",
+     "man": "мужчина",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm broke,\" Sam said.",
+    "ru": "Я на мели, — сказал Сэм.",
+    "words": {
+     "i'm": "я",
+     "broke": "на мели",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I'll think about it.\"",
+    "ru": "Но я подумаю.",
+    "words": {
+     "but": "но",
+     "i'll": "я",
+     "think": "подумаю",
+     "about": "о",
+     "it": "этом"
+    },
+    "phrases": [
+     {
+      "text": "think about it",
+      "ru": "подумаю об этом"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then Sam stopped in front of a huge stack of granola bars.",
+    "ru": "Потом Сэм остановился перед огромной стопкой батончиков мюсли.",
+    "words": {
+     "then": "потом",
+     "sam": "Сэм",
+     "stopped": "остановился",
+     "in": "перед",
+     "front": "перед",
+     "of": "(предлог)",
+     "huge": "огромной",
+     "stack": "стопкой",
+     "granola": "мюсли",
+     "bars": "батончиков"
+    },
+    "phrases": [
+     {
+      "text": "in front of",
+      "ru": "перед"
+     }
+    ]
+   },
+   {
+    "text": "The sign said, \"48 bars, only $14!\"",
+    "ru": "На табличке было написано: «48 батончиков, всего 14 долларов!»",
+    "words": {
+     "sign": "табличка",
+     "said": "было написано",
+     "bars": "батончиков",
+     "only": "всего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He did the math in his head.",
+    "ru": "Он в уме прикинул расчёт.",
+    "words": {
+     "he": "он",
+     "did": "(вспом. глагол)",
+     "math": "расчёт",
+     "in": "в",
+     "his": "своей",
+     "head": "голове"
+    },
+    "phrases": [
+     {
+      "text": "did the math",
+      "ru": "прикинул расчёт"
+     }
+    ]
+   },
+   {
+    "text": "\"That's about thirty cents a bar.",
+    "ru": "Это примерно тридцать центов за батончик.",
+    "words": {
+     "that's": "это",
+     "about": "примерно",
+     "thirty": "тридцать",
+     "cents": "центов",
+     "bar": "батончик"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's a great deal.\"",
+    "ru": "Отличная выгода.",
+    "words": {
+     "that's": "это",
+     "great": "отличная",
+     "deal": "выгода"
+    },
+    "phrases": [
+     {
+      "text": "great deal",
+      "ru": "отличная выгода"
+     }
+    ]
+   },
+   {
+    "text": "\"You'd have to eat two a day for almost a month,\" Maya said.",
+    "ru": "Тебе придётся есть по два в день почти месяц, — сказала Майя.",
+    "words": {
+     "you'd": "тебе",
+     "have": "придётся",
+     "to": "(частица)",
+     "eat": "есть",
+     "two": "по два",
+     "day": "день",
+     "for": "(предлог)",
+     "almost": "почти",
+     "month": "месяц",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Where would you even put them?\"",
+    "ru": "Куда ты их вообще денешь?",
+    "words": {
+     "where": "куда",
+     "would": "(вспом. глагол)",
+     "you": "ты",
+     "even": "вообще",
+     "put": "денешь",
+     "them": "их"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm being responsible.",
+    "ru": "Я веду себя ответственно.",
+    "words": {
+     "i'm": "я",
+     "being": "веду себя",
+     "responsible": "ответственно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm saving money.\"",
+    "ru": "Я экономлю деньги.",
+    "words": {
+     "i'm": "я",
+     "saving": "экономлю",
+     "money": "деньги"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're buying forty-eight granola bars.",
+    "ru": "Ты покупаешь сорок восемь батончиков мюсли.",
+    "words": {
+     "you're": "ты",
+     "buying": "покупаешь",
+     "forty-eight": "сорок восемь",
+     "granola": "мюсли",
+     "bars": "батончиков"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's not the same thing.\"",
+    "ru": "Это совсем не то же самое.",
+    "words": {
+     "that's": "это",
+     "not": "не",
+     "same": "то же самое",
+     "thing": "(вещь)"
+    },
+    "phrases": [
+     {
+      "text": "not the same thing",
+      "ru": "совсем не то же самое"
+     }
+    ]
+   },
+   {
+    "text": "But she let him put the box in the cart.",
+    "ru": "Но она позволила ему положить коробку в тележку.",
+    "words": {
+     "but": "но",
+     "she": "она",
+     "let": "позволила",
+     "him": "ему",
+     "put": "положить",
+     "box": "коробку",
+     "in": "в",
+     "cart": "тележку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam could barely lift it.",
+    "ru": "Сэм едва смог её поднять.",
+    "words": {
+     "sam": "Сэм",
+     "could": "смог",
+     "barely": "едва",
+     "lift": "поднять",
+     "it": "её"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Focus, Sam,\" Maya said.",
+    "ru": "«Сосредоточься, Сэм», — сказала Майя.",
+    "words": {
+     "focus": "сосредоточься",
+     "sam": "Сэм",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're gonna drop it.\"",
+    "ru": "Ты её уронишь.",
+    "words": {
+     "you're": "ты",
+     "gonna": "(вспом. глагол, собираешься)",
+     "drop": "уронишь",
+     "it": "её"
+    },
+    "phrases": [
+     {
+      "text": "gonna drop",
+      "ru": "уронишь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Back at the apartment, Leo was making coffee before his night shift.",
+    "ru": "Вернувшись в квартиру, Лео варил кофе перед ночной сменой.",
+    "words": {
+     "back": "вернувшись",
+     "at": "в",
+     "apartment": "квартиру",
+     "leo": "Лео",
+     "was": "(вспом. глагол)",
+     "making": "варил",
+     "coffee": "кофе",
+     "before": "перед",
+     "his": "его",
+     "night": "ночной",
+     "shift": "смены"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked at the giant box.",
+    "ru": "Он посмотрел на огромную коробку.",
+    "words": {
+     "he": "он",
+     "looked": "посмотрел",
+     "at": "на",
+     "giant": "огромную",
+     "box": "коробку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No way.",
+    "ru": "Ни за что.",
+    "words": {
+     "no": "ни",
+     "way": "за что"
+    },
+    "phrases": [
+     {
+      "text": "no way",
+      "ru": "ни за что"
+     }
+    ]
+   },
+   {
+    "text": "Can I have some?",
+    "ru": "Можно мне немного?",
+    "words": {
+     "can": "можно",
+     "i": "мне",
+     "have": "взять",
+     "some": "немного"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I never have time to eat at work.\"",
+    "ru": "У меня никогда нет времени поесть на работе.",
+    "words": {
+     "i": "у меня",
+     "never": "никогда",
+     "have": "есть",
+     "time": "времени",
+     "to": "(частица)",
+     "eat": "поесть",
+     "at": "на",
+     "work": "работе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sure,\" Sam said.",
+    "ru": "«Конечно», — сказал Сэм.",
+    "words": {
+     "sure": "конечно",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"They're only thirty cents each.\"",
+    "ru": "Они стоят всего по тридцать центов.",
+    "words": {
+     "they're": "они",
+     "only": "всего",
+     "thirty": "тридцать",
+     "cents": "центов",
+     "each": "каждый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't tell me the price.",
+    "ru": "Не говори мне про цену.",
+    "words": {
+     "don't": "не",
+     "tell": "говори",
+     "me": "мне",
+     "price": "цену"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Just give me the bars.\"",
+    "ru": "Просто дай мне батончики.",
+    "words": {
+     "just": "просто",
+     "give": "дай",
+     "me": "мне",
+     "bars": "батончики"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels was walking Biscuit outside, so Sam held up a bar through the window.",
+    "ru": "Мистер Дэниелс выгуливал Бисквита на улице, поэтому Сэм через окно показал ему батончик.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "(вспом. глагол)",
+     "walking": "выгуливал",
+     "biscuit": "Бисквита",
+     "outside": "на улице",
+     "so": "поэтому",
+     "sam": "Сэм",
+     "held": "показал",
+     "up": "(вверх)",
+     "bar": "батончик",
+     "through": "через",
+     "window": "окно"
+    },
+    "phrases": [
+     {
+      "text": "held up",
+      "ru": "поднял (показал)"
+     }
+    ]
+   },
+   {
+    "text": "\"Want one?\"",
+    "ru": "Хочешь?",
+    "words": {
+     "want": "хочешь",
+     "one": "один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Throughout my whole teaching career, I lived on granola bars and bad coffee,\" Mr. Daniels said.",
+    "ru": "«За всю мою учительскую карьеру я жил на батончиках мюсли и плохом кофе», — сказал мистер Дэниелс.",
+    "words": {
+     "throughout": "за всю",
+     "my": "мою",
+     "whole": "всю",
+     "teaching": "учительскую",
+     "career": "карьеру",
+     "i": "я",
+     "lived": "жил",
+     "on": "на",
+     "granola": "мюсли",
+     "bars": "батончиках",
+     "and": "и",
+     "bad": "плохом",
+     "coffee": "кофе",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "lived on",
+      "ru": "жил на"
+     }
+    ]
+   },
+   {
+    "text": "\"I'll take a few.\"",
+    "ru": "Возьму парочку.",
+    "words": {
+     "i'll": "возьму",
+     "take": "взять",
+     "few": "парочку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit stared at the bar.",
+    "ru": "Бисквит уставился на батончик.",
+    "words": {
+     "biscuit": "Бисквит",
+     "stared": "уставился",
+     "at": "на",
+     "bar": "батончик"
+    },
+    "phrases": [
+     {
+      "text": "stared at",
+      "ru": "уставился на"
+     }
+    ]
+   },
+   {
+    "text": "\"No, Biscuit.",
+    "ru": "Нет, Бисквит.",
+    "words": {
+     "no": "нет",
+     "biscuit": "Бисквит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "These are not for dogs.\"",
+    "ru": "Это не для собак.",
+    "words": {
+     "these": "это",
+     "are": "(связка)",
+     "not": "не",
+     "for": "для",
+     "dogs": "собак"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're such a character, Sam,\" Maya said.",
+    "ru": "«Ты такой колоритный, Сэм», — сказала Майя.",
+    "words": {
+     "you're": "ты",
+     "such": "такой",
+     "character": "колоритный тип",
+     "sam": "Сэм",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "such a character",
+      "ru": "такой колоритный тип"
+     }
+    ]
+   },
+   {
+    "text": "\"Honestly, you entertain this whole building.\"",
+    "ru": "Честно, ты развлекаешь весь этот дом.",
+    "words": {
+     "honestly": "честно",
+     "you": "ты",
+     "entertain": "развлекаешь",
+     "this": "этот",
+     "whole": "весь",
+     "building": "дом"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya taped a sheet of paper to the fridge and wrote, \"Who took what.\"",
+    "ru": "Майя прилепила к холодильнику лист бумаги и написала: «Кто что взял».",
+    "words": {
+     "maya": "Майя",
+     "taped": "прилепила",
+     "sheet": "лист",
+     "of": "(предлог)",
+     "paper": "бумаги",
+     "to": "к",
+     "fridge": "холодильнику",
+     "and": "и",
+     "wrote": "написала",
+     "who": "кто",
+     "took": "взял",
+     "what": "что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They decided to divide the box equally, twelve bars each for Sam, Maya, Leo and Mr. Daniels.",
+    "ru": "Они решили поделить коробку поровну: по двенадцать батончиков на Сэма, Майю, Лео и мистера Дэниелса.",
+    "words": {
+     "they": "они",
+     "decided": "решили",
+     "to": "(частица)",
+     "divide": "поделить",
+     "box": "коробку",
+     "equally": "поровну",
+     "twelve": "по двенадцать",
+     "bars": "батончиков",
+     "each": "каждому",
+     "for": "на",
+     "sam": "Сэма",
+     "maya": "Майю",
+     "leo": "Лео",
+     "and": "и",
+     "mr": "мистера",
+     "daniels": "Дэниелса"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya, Leo and Mr. Daniels each paid Sam three fifty.",
+    "ru": "Майя, Лео и мистер Дэниелс заплатили Сэму по три пятьдесят.",
+    "words": {
+     "maya": "Майя",
+     "leo": "Лео",
+     "and": "и",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "each": "каждый",
+     "paid": "заплатили",
+     "sam": "Сэму",
+     "three": "три",
+     "fifty": "пятьдесят"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wait,\" Sam said.",
+    "ru": "«Погодите», — сказал Сэм.",
+    "words": {
+     "wait": "погодите",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So I got twelve bars for three-fifty?\"",
+    "ru": "Так я получил двенадцать батончиков за три пятьдесят?",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "got": "получил",
+     "twelve": "двенадцать",
+     "bars": "батончиков",
+     "for": "за",
+     "three-fifty": "три пятьдесят"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yep,\" Maya said.",
+    "ru": "«Ага», — сказала Майя.",
+    "words": {
+     "yep": "ага",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Is that even legal?\"",
+    "ru": "Это вообще законно?",
+    "words": {
+     "is": "(связка)",
+     "that": "это",
+     "even": "вообще",
+     "legal": "законно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm not getting involved,\" Leo said.",
+    "ru": "«Я в это не вмешиваюсь», — сказал Лео.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "getting": "вмешиваюсь",
+     "involved": "в это",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "getting involved",
+      "ru": "вмешиваюсь"
+     }
+    ]
+   },
+   {
+    "text": "\"But if anyone touches my bars, I'm calling the police.",
+    "ru": "«Но если кто-нибудь тронет мои батончики, я вызову полицию.",
+    "words": {
+     "but": "но",
+     "if": "если",
+     "anyone": "кто-нибудь",
+     "touches": "тронет",
+     "my": "мои",
+     "bars": "батончики",
+     "i'm": "я",
+     "calling": "вызову",
+     "police": "полицию"
+    },
+    "phrases": [
+     {
+      "text": "calling the police",
+      "ru": "вызову полицию"
+     }
+    ]
+   },
+   {
+    "text": "That's my property now.\"",
+    "ru": "Теперь это моя собственность».",
+    "words": {
+     "that's": "это",
+     "my": "моя",
+     "property": "собственность",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Later, he took six of his twelve to donate to the hospital break room.",
+    "ru": "Позже он отдал шесть из своих двенадцати в комнату отдыха больничного персонала.",
+    "words": {
+     "later": "позже",
+     "he": "он",
+     "took": "отдал",
+     "six": "шесть",
+     "of": "из",
+     "his": "своих",
+     "twelve": "двенадцати",
+     "to": "(частица, чтобы)",
+     "donate": "пожертвовать",
+     "hospital": "больничного",
+     "break": "перерыва",
+     "room": "комнату"
+    },
+    "phrases": [
+     {
+      "text": "break room",
+      "ru": "комната отдыха"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That night, Sam texted Maya again.",
+    "ru": "Той ночью Сэм снова написал Майе.",
+    "words": {
+     "that": "той",
+     "night": "ночью",
+     "sam": "Сэм",
+     "texted": "написал",
+     "maya": "Майе",
+     "again": "снова"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Warehouse store next Saturday?\"",
+    "ru": "Оптовый магазин в следующую субботу?",
+    "words": {
+     "warehouse": "оптовый",
+     "store": "магазин",
+     "next": "следующую",
+     "saturday": "субботу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya didn't respond for a minute.",
+    "ru": "Майя минуту не отвечала.",
+    "words": {
+     "maya": "Майя",
+     "didn't": "(вспом. глагол)",
+     "respond": "отвечала",
+     "for": "(предлог)",
+     "minute": "минуту"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she wrote, \"Only if you eat breakfast first.\"",
+    "ru": "Потом написала: «Только если сначала позавтракаешь».",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "wrote": "написала",
+     "only": "только",
+     "if": "если",
+     "you": "ты",
+     "eat": "позавтракаешь",
+     "breakfast": "позавтракаешь",
+     "first": "сначала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Deal,\" Sam wrote.",
+    "ru": "«По рукам», — написал Сэм.",
+    "words": {
+     "deal": "по рукам",
+     "sam": "Сэм",
+     "wrote": "написал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Unless they have samples.\"",
+    "ru": "«Если только у них не будет пробников».",
+    "words": {
+     "unless": "если только",
+     "they": "у них",
+     "have": "будет",
+     "samples": "пробников"
+    },
+    "phrases": [
+     {
+      "text": "unless they have samples",
+      "ru": "если только у них не будет пробников"
+     }
+    ]
+   }
+  ]
+ ]
+}

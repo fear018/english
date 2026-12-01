@@ -1,0 +1,983 @@
+{
+ "id": "wrong-field-right-team",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya watched a documentary about rugby on some sports channel Sunday night, and by Monday morning she was genuinely inspired.",
+    "ru": "В воскресенье вечером Мая посмотрела документальный фильм о регби на каком-то спортивном канале, и к утру понедельника она была по-настоящему вдохновлена.",
+    "words": {
+     "maya": "Мая",
+     "watched": "посмотрела",
+     "documentary": "документальный фильм",
+     "about": "о",
+     "rugby": "регби",
+     "on": "на",
+     "some": "каком-то",
+     "sports": "спортивном",
+     "channel": "канале",
+     "sunday": "воскресенье",
+     "night": "ночь",
+     "and": "и",
+     "by": "к",
+     "monday": "понедельник",
+     "morning": "утро",
+     "she": "она",
+     "was": "была",
+     "genuinely": "по-настоящему",
+     "inspired": "вдохновлена"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm going to play rugby,\" she told Priya at work.",
+    "ru": "«Я собираюсь играть в регби», — сказала она Прие на работе.",
+    "words": {
+     "i'm": "я",
+     "going": "собираюсь",
+     "to": "(частица)",
+     "play": "играть",
+     "rugby": "в регби",
+     "she": "она",
+     "told": "сказала",
+     "priya": "Прие",
+     "at": "на",
+     "work": "работе"
+    },
+    "phrases": [
+     {
+      "text": "going to",
+      "ru": "собираюсь"
+     }
+    ]
+   },
+   {
+    "text": "\"There's a beginner league for adults.\"",
+    "ru": "«Там есть лига для взрослых новичков».",
+    "words": {
+     "there's": "есть",
+     "beginner": "новичков",
+     "league": "лига",
+     "for": "для",
+     "adults": "взрослых"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"You?",
+    "ru": "«А ты?",
+    "words": {
+     "you": "ты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You're late to everything,\" Priya said.",
+    "ru": "Ты всегда опаздываешь на всё», — сказала Прия.",
+    "words": {
+     "you're": "ты",
+     "late": "опаздываешь",
+     "to": "на",
+     "everything": "всё",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Registration closes at six tonight.\"",
+    "ru": "«Регистрация заканчивается сегодня в шесть вечера».",
+    "words": {
+     "registration": "регистрация",
+     "closes": "заканчивается",
+     "at": "в",
+     "six": "шесть",
+     "tonight": "вечера"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Are you accusing me of being late?\"",
+    "ru": "«Ты меня обвиняешь в том, что я опаздываю?»",
+    "words": {
+     "are": "(вспом. глагол)",
+     "you": "ты",
+     "accusing": "обвиняешь",
+     "me": "меня",
+     "of": "в",
+     "being": "том, что",
+     "late": "опаздываю"
+    },
+    "phrases": [
+     {
+      "text": "accusing me of",
+      "ru": "обвиняешь меня в"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Yes.",
+    "ru": "«Да.",
+    "words": {
+     "yes": "да"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every day.\"",
+    "ru": "Каждый день».",
+    "words": {
+     "every": "каждый",
+     "day": "день"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Well, I'm feeling optimistic.",
+    "ru": "«Ну, я настроена оптимистично.",
+    "words": {
+     "well": "ну",
+     "i'm": "я",
+     "feeling": "настроена",
+     "optimistic": "оптимистично"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'll do it at lunch.\"",
+    "ru": "Сделаю это на обеде».",
+    "words": {
+     "i'll": "сделаю",
+     "do": "сделаю",
+     "it": "это",
+     "at": "на",
+     "lunch": "обеде"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Hopefully before lunch ends,\" Priya said.",
+    "ru": "«Надеюсь, до конца обеда», — сказала Прия.",
+    "words": {
+     "hopefully": "надеюсь",
+     "before": "до",
+     "lunch": "обеда",
+     "ends": "конца",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She frequently had to rescue Maya from deadlines, so she was already sending her the link.",
+    "ru": "Она часто выручала Maю с дедлайнами, поэтому уже отправляла ей ссылку.",
+    "words": {
+     "she": "она",
+     "frequently": "часто",
+     "had": "(вспом. глагол)",
+     "to": "(частица)",
+     "rescue": "выручала",
+     "maya": "Maю",
+     "from": "с",
+     "deadlines": "дедлайнами",
+     "so": "поэтому",
+     "was": "(вспом. глагол)",
+     "already": "уже",
+     "sending": "отправляла",
+     "her": "ей",
+     "link": "ссылку"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya signed up with ten minutes to spare.",
+    "ru": "Мая записалась за десять минут до конца срока.",
+    "words": {
+     "maya": "Мая",
+     "signed": "записалась",
+     "up": "(часть глагола)",
+     "with": "за",
+     "ten": "десять",
+     "minutes": "минут",
+     "to": "до",
+     "spare": "конца срока"
+    },
+    "phrases": [
+     {
+      "text": "signed up",
+      "ru": "записалась"
+     },
+     {
+      "text": "with ten minutes to spare",
+      "ru": "за десять минут до конца срока"
+     }
+    ]
+   },
+   {
+    "text": "When she asked her brother Sam to join too, he groaned.",
+    "ru": "Когда она предложила присоединиться и своему брату Сэму, он застонал.",
+    "words": {
+     "when": "когда",
+     "she": "она",
+     "asked": "предложила",
+     "her": "своему",
+     "brother": "брату",
+     "sam": "Сэму",
+     "to": "(частица)",
+     "join": "присоединиться",
+     "too": "тоже",
+     "he": "он",
+     "groaned": "застонал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Sixty bucks?",
+    "ru": "«Шестьдесят баксов?",
+    "words": {
+     "sixty": "шестьдесят",
+     "bucks": "баксов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd love to, but I'm broke.\"",
+    "ru": "Я бы с радостью, но я на мели».",
+    "words": {
+     "i'd": "бы",
+     "love": "с радостью",
+     "to": "(частица)",
+     "but": "но",
+     "i'm": "я",
+     "broke": "на мели"
+    },
+    "phrases": [
+     {
+      "text": "i'd love to",
+      "ru": "с радостью бы"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Then just come watch Saturday.",
+    "ru": "«Тогда просто приходи посмотреть в субботу.",
+    "words": {
+     "then": "тогда",
+     "just": "просто",
+     "come": "приходи",
+     "watch": "посмотреть",
+     "saturday": "в субботу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's free.\"",
+    "ru": "Это бесплатно».",
+    "words": {
+     "it's": "это",
+     "free": "бесплатно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Free?",
+    "ru": "«Бесплатно?",
+    "words": {
+     "free": "бесплатно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Okay, what's the trap?\"",
+    "ru": "Ладно, в чём подвох?»",
+    "words": {
+     "okay": "ладно",
+     "what's": "в чём",
+     "trap": "подвох"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"There's no trap.",
+    "ru": "«Никакого подвоха.",
+    "words": {
+     "there's": "никакого",
+     "no": "никакого",
+     "trap": "подвоха"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Just come.\"",
+    "ru": "Просто приходи».",
+    "words": {
+     "just": "просто",
+     "come": "приходи"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Saturday, Maya left late, of course.",
+    "ru": "В субботу Мая, конечно, опоздала.",
+    "words": {
+     "on": "в",
+     "saturday": "субботу",
+     "maya": "Мая",
+     "left": "опоздала",
+     "late": "(часть глагола)",
+     "of": "(часть выражения)",
+     "course": "конечно"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "The email said the venue was Pecan Field, but she typed in the wrong address and ended up at an old park by the creek.",
+    "ru": "В письме говорилось, что место проведения — Пекан-Филд, но она ввела неправильный адрес и оказалась у старого парка у ручья.",
+    "words": {
+     "email": "письме",
+     "said": "говорилось",
+     "venue": "место проведения",
+     "was": "(вспом. глагол)",
+     "pecan": "Пекан",
+     "field": "Филд",
+     "but": "но",
+     "she": "она",
+     "typed": "ввела",
+     "in": "(часть глагола)",
+     "wrong": "неправильный",
+     "address": "адрес",
+     "and": "и",
+     "ended": "оказалась",
+     "up": "(часть глагола)",
+     "at": "у",
+     "old": "старого",
+     "park": "парка",
+     "by": "у",
+     "creek": "ручья"
+    },
+    "phrases": [
+     {
+      "text": "ended up",
+      "ru": "оказалась"
+     }
+    ]
+   },
+   {
+    "text": "There was litter everywhere and a rusty steel goalpost.",
+    "ru": "Повсюду валялся мусор и стояла ржавая стальная футбольная стойка.",
+    "words": {
+     "there": "(оборот)",
+     "was": "стояла",
+     "litter": "мусор",
+     "everywhere": "повсюду",
+     "and": "и",
+     "rusty": "ржавая",
+     "steel": "стальная",
+     "goalpost": "стойка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A bunch of teens were kicking a soccer ball around.",
+    "ru": "Группа подростков гоняла по полю футбольный мяч.",
+    "words": {
+     "bunch": "группа",
+     "of": "(часть выражения)",
+     "teens": "подростков",
+     "were": "(вспом. глагол)",
+     "kicking": "гоняла",
+     "soccer": "футбольный",
+     "ball": "мяч",
+     "around": "по полю"
+    },
+    "phrases": [
+     {
+      "text": "bunch of",
+      "ru": "группа"
+     }
+    ]
+   },
+   {
+    "text": "\"Is this where the rugby thing is?\" she asked.",
+    "ru": "«Здесь проходит та самая регбийная штука?» — спросила она.",
+    "words": {
+     "is": "(вспом. глагол)",
+     "this": "здесь",
+     "where": "(частица)",
+     "rugby": "регбийная",
+     "thing": "штука",
+     "she": "она",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Nope,\" one of them said.",
+    "ru": "«Не-а», — ответил один из них.",
+    "words": {
+     "nope": "не-а",
+     "one": "один",
+     "of": "из",
+     "them": "них",
+     "said": "ответил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Never seen it here.\"",
+    "ru": "«Здесь такого никогда не видели».",
+    "words": {
+     "never": "никогда",
+     "seen": "видели",
+     "it": "такого",
+     "here": "здесь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Her phone estimated a twenty-minute walk to Pecan Field.",
+    "ru": "Телефон показал, что до Пекан-Филд двадцать минут пешком.",
+    "words": {
+     "her": "Телефон",
+     "phone": "телефон",
+     "estimated": "показал",
+     "twenty-minute": "двадцать минут",
+     "walk": "пешком",
+     "to": "до",
+     "pecan": "Пекан",
+     "field": "Филд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She ran it in twelve.",
+    "ru": "Она добежала за двенадцать.",
+    "words": {
+     "she": "она",
+     "ran": "добежала",
+     "it": "(дополнение)",
+     "in": "за",
+     "twelve": "двенадцать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam was already there, sitting on the grass with a bag of chips, and the coach was just blowing her whistle.",
+    "ru": "Сэм уже был там, сидел на траве с пакетом чипсов, а тренер как раз свистела в свисток.",
+    "words": {
+     "sam": "Сэм",
+     "was": "был",
+     "already": "уже",
+     "there": "там",
+     "sitting": "сидел",
+     "on": "на",
+     "grass": "траве",
+     "with": "с",
+     "bag": "пакетом",
+     "of": "(часть выражения)",
+     "chips": "чипсов",
+     "and": "а",
+     "coach": "тренер",
+     "just": "как раз",
+     "blowing": "свистела",
+     "her": "в",
+     "whistle": "свисток"
+    },
+    "phrases": [
+     {
+      "text": "blowing her whistle",
+      "ru": "свистела в свисток"
+     }
+    ]
+   },
+   {
+    "text": "Maya was so relieved.",
+    "ru": "Мая страшно обрадовалась.",
+    "words": {
+     "maya": "Мая",
+     "was": "(вспом. глагол)",
+     "so": "страшно",
+     "relieved": "обрадовалась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're late, but you're here,\" Coach Dana said.",
+    "ru": "«Ты опоздала, но ты здесь», — сказала тренер Дана.",
+    "words": {
+     "you're": "ты",
+     "late": "опоздала",
+     "but": "но",
+     "here": "здесь",
+     "coach": "тренер",
+     "dana": "Дана",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm going to assign you to wing.",
+    "ru": "«Я поставлю тебя на фланг.",
+    "words": {
+     "i'm": "я",
+     "going": "поставлю",
+     "to": "(частица)",
+     "assign": "поставлю",
+     "you": "тебя",
+     "wing": "на фланг"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Catch the ball, run, don't drop it.",
+    "ru": "Ловишь мяч, бежишь, не роняешь его.",
+    "words": {
+     "catch": "ловишь",
+     "ball": "мяч",
+     "run": "бежишь",
+     "don't": "не",
+     "drop": "роняешь",
+     "it": "его"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Today the emphasis is on passing, and we'll go for approximately two hours.",
+    "ru": "Сегодня упор на передачи, и мы позанимаемся примерно два часа.",
+    "words": {
+     "today": "сегодня",
+     "emphasis": "упор",
+     "is": "(вспом. глагол)",
+     "on": "на",
+     "passing": "передачи",
+     "and": "и",
+     "we'll": "мы",
+     "go": "позанимаемся",
+     "for": "примерно",
+     "approximately": "примерно",
+     "two": "два",
+     "hours": "часа"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then there's pizza.\"",
+    "ru": "А потом будет пицца».",
+    "words": {
+     "then": "потом",
+     "there's": "будет",
+     "pizza": "пицца"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On her very first play, Maya got careless.",
+    "ru": "На своём самом первом розыгрыше Мая допустила ошибку.",
+    "words": {
+     "on": "на",
+     "her": "своём",
+     "very": "самом",
+     "first": "первом",
+     "play": "розыгрыше",
+     "maya": "Мая",
+     "got": "допустила",
+     "careless": "ошибку"
+    },
+    "phrases": [
+     {
+      "text": "got careless",
+      "ru": "допустила ошибку"
+     }
+    ]
+   },
+   {
+    "text": "She held the ball out like a sandwich, and a woman named Rosa took her down in about two seconds.",
+    "ru": "Она держала мяч перед собой, как бутерброд, и женщина по имени Роза сбила её примерно за две секунды.",
+    "words": {
+     "she": "она",
+     "held": "держала",
+     "ball": "мяч",
+     "out": "перед собой",
+     "like": "как",
+     "sandwich": "бутерброд",
+     "and": "и",
+     "woman": "женщина",
+     "named": "по имени",
+     "rosa": "Роза",
+     "took": "сбила",
+     "her": "её",
+     "down": "(часть глагола)",
+     "in": "за",
+     "about": "примерно",
+     "two": "две",
+     "seconds": "секунды"
+    },
+    "phrases": [
+     {
+      "text": "took her down",
+      "ru": "сбила её"
+     }
+    ]
+   },
+   {
+    "text": "Maya lay there looking at the sky.",
+    "ru": "Мая лежала и смотрела в небо.",
+    "words": {
+     "maya": "Мая",
+     "lay": "лежала",
+     "there": "(наречие)",
+     "looking": "смотрела",
+     "at": "в",
+     "sky": "небо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She hadn't gained an inch.",
+    "ru": "Она не продвинулась ни на дюйм.",
+    "words": {
+     "she": "она",
+     "hadn't": "не",
+     "gained": "продвинулась",
+     "inch": "дюйм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You okay?\" Rosa asked.",
+    "ru": "«Ты в порядке?» — спросила Роза.",
+    "words": {
+     "you": "ты",
+     "okay": "в порядке",
+     "rosa": "Роза",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm great,\" Maya said.",
+    "ru": "«Отлично», — сказала Мая.",
+    "words": {
+     "i'm": "(оборот)",
+     "great": "отлично",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm bound to feel this tomorrow, though.\"",
+    "ru": "«Завтра, правда, наверняка всё почувствую».",
+    "words": {
+     "i'm": "я",
+     "bound": "наверняка",
+     "to": "(частица)",
+     "feel": "почувствую",
+     "this": "это",
+     "tomorrow": "завтра",
+     "though": "правда"
+    },
+    "phrases": [
+     {
+      "text": "bound to",
+      "ru": "наверняка"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Shortly after that, Coach Dana looked over at the sideline.",
+    "ru": "Вскоре после этого тренер Дана посмотрела в сторону боковой линии.",
+    "words": {
+     "shortly": "вскоре",
+     "after": "после",
+     "that": "этого",
+     "coach": "тренер",
+     "dana": "Дана",
+     "looked": "посмотрела",
+     "over": "(часть глагола)",
+     "at": "в",
+     "sideline": "боковой линии"
+    },
+    "phrases": [
+     {
+      "text": "looked over",
+      "ru": "посмотрела"
+     }
+    ]
+   },
+   {
+    "text": "\"We're one player short.",
+    "ru": "«Нам не хватает одного игрока.",
+    "words": {
+     "we're": "нам",
+     "one": "одного",
+     "player": "игрока",
+     "short": "не хватает"
+    },
+    "phrases": [
+     {
+      "text": "one player short",
+      "ru": "не хватает одного игрока"
+     }
+    ]
+   },
+   {
+    "text": "Sam, want to jump in?\"",
+    "ru": "Сэм, хочешь присоединиться?»",
+    "words": {
+     "sam": "Сэм",
+     "want": "хочешь",
+     "to": "(частица)",
+     "jump": "присоединиться",
+     "in": "(часть глагола)"
+    },
+    "phrases": [
+     {
+      "text": "jump in",
+      "ru": "присоединиться"
+     }
+    ]
+   },
+   {
+    "text": "\"Does it cost anything?\"",
+    "ru": "«Это стоит денег?»",
+    "words": {
+     "does": "(вспом. глагол)",
+     "it": "это",
+     "cost": "стоит",
+     "anything": "денег"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"First practice is free.\"",
+    "ru": "«Первая тренировка бесплатная».",
+    "words": {
+     "first": "первая",
+     "practice": "тренировка",
+     "is": "(вспом. глагол)",
+     "free": "бесплатная"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam dropped his chips and ran onto the field in jeans and a cotton T-shirt.",
+    "ru": "Сэм бросил чипсы и выбежал на поле в джинсах и хлопковой футболке.",
+    "words": {
+     "sam": "Сэм",
+     "dropped": "бросил",
+     "his": "свои",
+     "chips": "чипсы",
+     "and": "и",
+     "ran": "выбежал",
+     "onto": "на",
+     "field": "поле",
+     "in": "в",
+     "jeans": "джинсах",
+     "cotton": "хлопковой",
+     "t-shirt": "футболке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Someone passed him the ball, and he just ran.",
+    "ru": "Кто-то передал ему мяч, и он просто побежал.",
+    "words": {
+     "someone": "кто-то",
+     "passed": "передал",
+     "him": "ему",
+     "ball": "мяч",
+     "and": "и",
+     "he": "он",
+     "just": "просто",
+     "ran": "побежал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody could catch him, and he scored.",
+    "ru": "Никто не мог его догнать, и он забил.",
+    "words": {
+     "nobody": "никто",
+     "could": "не мог",
+     "catch": "догнать",
+     "him": "его",
+     "and": "и",
+     "he": "он",
+     "scored": "забил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He grinned like he'd won the lottery.",
+    "ru": "Он ухмылялся так, будто выиграл в лотерею.",
+    "words": {
+     "he": "он",
+     "grinned": "ухмылялся",
+     "like": "так, будто",
+     "he'd": "(вспом. глагол)",
+     "won": "выиграл",
+     "lottery": "лотерею"
+    },
+    "phrases": [
+     {
+      "text": "like he'd won the lottery",
+      "ru": "так, будто выиграл в лотерею"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Sunday morning, Maya was so stiff she couldn't lift the coffee pot.",
+    "ru": "В воскресенье утром Мая так одеревенела, что не могла поднять кофейник.",
+    "words": {
+     "on": "в",
+     "sunday": "воскресенье",
+     "morning": "утром",
+     "maya": "Мая",
+     "was": "(вспом. глагол)",
+     "so": "так",
+     "stiff": "одеревенела",
+     "she": "она",
+     "couldn't": "не могла",
+     "lift": "поднять",
+     "coffee": "кофейник",
+     "pot": "(часть слова)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam was lying on the couch, suffering.",
+    "ru": "Сэм лежал на диване и страдал.",
+    "words": {
+     "sam": "Сэм",
+     "was": "(вспом. глагол)",
+     "lying": "лежал",
+     "on": "на",
+     "couch": "диване",
+     "suffering": "страдал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I can't turn my head,\" he said.",
+    "ru": "«Я не могу повернуть голову», — сказал он.",
+    "words": {
+     "i": "я",
+     "can't": "не могу",
+     "turn": "повернуть",
+     "my": "свою",
+     "head": "голову",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Same,\" Maya said.",
+    "ru": "«Я тоже», — сказала Мая.",
+    "words": {
+     "same": "тоже",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Same time next Saturday?\"",
+    "ru": "«Тот же час в следующую субботу?»",
+    "words": {
+     "same": "тот же",
+     "time": "час",
+     "next": "следующую",
+     "saturday": "субботу"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Obviously,\" Sam said.",
+    "ru": "«Конечно», — сказал Сэм.",
+    "words": {
+     "obviously": "конечно",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But we're leaving earlier.\"",
+    "ru": "«Но мы будем уходить раньше».",
+    "words": {
+     "but": "но",
+     "we're": "мы",
+     "leaving": "будем уходить",
+     "earlier": "раньше"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Sure,\" Maya said.",
+    "ru": "«Конечно», — сказала Мая.",
+    "words": {
+     "sure": "конечно",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They both knew she wouldn't.",
+    "ru": "Они оба знали, что она не будет.",
+    "words": {
+     "they": "они",
+     "both": "оба",
+     "knew": "знали",
+     "she": "она",
+     "wouldn't": "не будет"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

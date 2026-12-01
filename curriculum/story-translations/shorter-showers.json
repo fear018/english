@@ -1,0 +1,1105 @@
+{
+ "id": "shorter-showers",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya was twenty minutes late, as usual.",
+    "ru": "Майя опоздала на двадцать минут, как обычно.",
+    "words": {
+     "maya": "Майя",
+     "was": "(вспом. глагол)",
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "late": "опоздала",
+     "as": "как",
+     "usual": "обычно"
+    },
+    "phrases": [
+     {
+      "text": "as usual",
+      "ru": "как обычно"
+     }
+    ]
+   },
+   {
+    "text": "Priya was already waiting at the trailhead with two water bottles and a little first aid kit, tapping her watch.",
+    "ru": "Прия уже ждала у начала тропы с двумя бутылками воды и маленькой аптечкой, постукивая по часам.",
+    "words": {
+     "priya": "Прия",
+     "was": "(вспом. глагол)",
+     "already": "уже",
+     "waiting": "ждала",
+     "at": "у",
+     "trailhead": "начала тропы",
+     "with": "с",
+     "two": "двумя",
+     "water": "воды",
+     "bottles": "бутылками",
+     "and": "и",
+     "little": "маленькой",
+     "first": "первой",
+     "aid": "помощи",
+     "kit": "аптечкой",
+     "tapping": "постукивая",
+     "her": "по",
+     "watch": "часам"
+    },
+    "phrases": [
+     {
+      "text": "first aid kit",
+      "ru": "аптечка первой помощи"
+     }
+    ]
+   },
+   {
+    "text": "\"Sorry, sorry!",
+    "ru": "«Извини, извини!",
+    "words": {
+     "sorry": "извини"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo made breakfast and I couldn't say no.\"",
+    "ru": "Лео приготовил завтрак, и я не смогла отказать.»",
+    "words": {
+     "leo": "Лео",
+     "made": "приготовил",
+     "breakfast": "завтрак",
+     "and": "и",
+     "i": "я",
+     "couldn't": "не смогла",
+     "say": "сказать",
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Of course he did.",
+    "ru": "«Конечно, он же приготовил.",
+    "words": {
+     "of": "(частица)",
+     "course": "конечно",
+     "he": "он",
+     "did": "(вспом. глагол)"
+    },
+    "phrases": [
+     {
+      "text": "Of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "Come on, I want to get to the cliff before it gets hot.\"",
+    "ru": "Ну давай, я хочу дойти до скалы, пока не стало жарко.»",
+    "words": {
+     "come": "давай",
+     "on": "ну",
+     "i": "я",
+     "want": "хочу",
+     "to": "(частица)",
+     "get": "дойти",
+     "cliff": "скалы",
+     "before": "до того как",
+     "it": "там",
+     "gets": "становится",
+     "hot": "жарко"
+    },
+    "phrases": [
+     {
+      "text": "Come on",
+      "ru": "ну давай"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The trail followed a creek and made a long curve around some big rocks.",
+    "ru": "Тропа шла вдоль ручья и огибала большие камни длинной петлёй.",
+    "words": {
+     "trail": "тропа",
+     "followed": "шла вдоль",
+     "creek": "ручья",
+     "and": "и",
+     "made": "делала",
+     "long": "длинный",
+     "curve": "изгиб",
+     "around": "вокруг",
+     "some": "некоторые",
+     "big": "большие",
+     "rocks": "камни"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya stopped and looked down.",
+    "ru": "Майя остановилась и посмотрела вниз.",
+    "words": {
+     "maya": "Майя",
+     "stopped": "остановилась",
+     "and": "и",
+     "looked": "посмотрела",
+     "down": "вниз"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wait, this is the creek?",
+    "ru": "«Подожди, это и есть ручей?",
+    "words": {
+     "wait": "подожди",
+     "this": "это",
+     "is": "есть",
+     "creek": "ручей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's so shallow.\"",
+    "ru": "Он такой мелкий.»",
+    "words": {
+     "it's": "он",
+     "so": "такой",
+     "shallow": "мелкий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I know,\" Priya said.",
+    "ru": "«Знаю, — сказала Прия.",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"In April it was up to my knees.",
+    "ru": "В апреле мне было по колено.",
+    "words": {
+     "in": "в",
+     "april": "апреле",
+     "it": "(безл.)",
+     "was": "было",
+     "up": "(до)",
+     "to": "(до)",
+     "my": "мне",
+     "knees": "колен"
+    },
+    "phrases": [
+     {
+      "text": "up to my knees",
+      "ru": "по колено"
+     }
+    ]
+   },
+   {
+    "text": "We've had a water shortage all summer, and it's gradually getting worse.",
+    "ru": "Всё лето у нас нехватка воды, и ситуация постепенно становится хуже.",
+    "words": {
+     "we've": "у нас",
+     "had": "была",
+     "water": "воды",
+     "shortage": "нехватка",
+     "all": "всё",
+     "summer": "лето",
+     "and": "и",
+     "it's": "ситуация",
+     "gradually": "постепенно",
+     "getting": "становится",
+     "worse": "хуже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Park management already closed the swimming spots on the eastern side.\"",
+    "ru": "Администрация парка уже закрыла места для купания на восточной стороне.»",
+    "words": {
+     "park": "парка",
+     "management": "администрация",
+     "already": "уже",
+     "closed": "закрыла",
+     "swimming": "для купания",
+     "spots": "места",
+     "on": "на",
+     "eastern": "восточной",
+     "side": "стороне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Huh.",
+    "ru": "«Вот как.",
+    "words": {
+     "huh": "вот как"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I kind of assumed it always looked like this.\"",
+    "ru": "Я почему-то думала, что он всегда такой.»",
+    "words": {
+     "i": "я",
+     "kind": "почему-то",
+     "of": "(частица)",
+     "assumed": "думала",
+     "it": "он",
+     "always": "всегда",
+     "looked": "был",
+     "like": "таким",
+     "this": "как сейчас"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "как бы, почему-то"
+     }
+    ]
+   },
+   {
+    "text": "\"Nope.",
+    "ru": "«Нет.",
+    "words": {
+     "nope": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's why I wanted to show you.\"",
+    "ru": "Поэтому я и хотела тебе показать.»",
+    "words": {
+     "that's": "поэтому",
+     "why": "почему",
+     "i": "я",
+     "wanted": "хотела",
+     "to": "(частица)",
+     "show": "показать",
+     "you": "тебе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Two turtles sat on a log, looking almost identical.",
+    "ru": "На бревне сидели две черепахи, почти неотличимые друг от друга.",
+    "words": {
+     "two": "две",
+     "turtles": "черепахи",
+     "sat": "сидели",
+     "on": "на",
+     "log": "бревне",
+     "looking": "выглядевшие",
+     "almost": "почти",
+     "identical": "одинаковые"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya reached out her hand.",
+    "ru": "Майя протянула руку.",
+    "words": {
+     "maya": "Майя",
+     "reached": "протянула",
+     "out": "(вперёд)",
+     "her": "свою",
+     "hand": "руку"
+    },
+    "phrases": [
+     {
+      "text": "reached out",
+      "ru": "протянула"
+     }
+    ]
+   },
+   {
+    "text": "\"Don't,\" Priya said.",
+    "ru": "«Не надо, — сказала Прия.",
+    "words": {
+     "don't": "не надо",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We're supposed to make sure we don't interact with wildlife.",
+    "ru": "«Нам нужно следить, чтобы не трогать диких животных.",
+    "words": {
+     "we're": "нам",
+     "supposed": "нужно",
+     "to": "(частица)",
+     "make": "следить",
+     "sure": "чтобы",
+     "we": "мы",
+     "don't": "не",
+     "interact": "контактировать",
+     "with": "с",
+     "wildlife": "дикими животными"
+    },
+    "phrases": [
+     {
+      "text": "make sure",
+      "ru": "следить, чтобы"
+     }
+    ]
+   },
+   {
+    "text": "Even the cute ones.",
+    "ru": "Даже милых.",
+    "words": {
+     "even": "даже",
+     "cute": "милых",
+     "ones": "(те)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It can be harmful to them.\"",
+    "ru": "Это может им навредить.»",
+    "words": {
+     "it": "это",
+     "can": "может",
+     "be": "быть",
+     "harmful": "вредным",
+     "to": "для",
+     "them": "них"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I wasn't gonna pick one up!",
+    "ru": "«Я и не собиралась её брать!",
+    "words": {
+     "i": "я",
+     "wasn't": "не",
+     "gonna": "собиралась",
+     "pick": "брать",
+     "one": "её",
+     "up": "(частица)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I just wanted to say hi.\"",
+    "ru": "Я просто хотела поздороваться.»",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "wanted": "хотела",
+     "to": "(частица)",
+     "say": "сказать",
+     "hi": "привет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Say hi from here.\"",
+    "ru": "«Здоровайся отсюда.»",
+    "words": {
+     "say": "здоровайся",
+     "hi": "привет",
+     "from": "с",
+     "here": "отсюда"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "When they got to the cliff, a TV crew was setting up a camera.",
+    "ru": "Когда они дошли до скалы, съёмочная группа телевидения как раз устанавливала камеру.",
+    "words": {
+     "when": "когда",
+     "they": "они",
+     "got": "дошли",
+     "to": "до",
+     "cliff": "скалы",
+     "tv": "телевидения",
+     "crew": "группа",
+     "was": "(вспом. глагол)",
+     "setting": "устанавливала",
+     "up": "(частица)",
+     "camera": "камеру"
+    },
+    "phrases": [
+     {
+      "text": "setting up",
+      "ru": "устанавливала"
+     }
+    ]
+   },
+   {
+    "text": "A woman with a microphone waved at them.",
+    "ru": "Женщина с микрофоном помахала им.",
+    "words": {
+     "woman": "женщина",
+     "with": "с",
+     "microphone": "микрофоном",
+     "waved": "помахала",
+     "at": "им",
+     "them": "им"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hi!",
+    "ru": "«Привет!",
+    "words": {
+     "hi": "привет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We're doing a live broadcast about the drought.",
+    "ru": "Мы ведём прямой эфир о засухе.",
+    "words": {
+     "we're": "мы",
+     "doing": "ведём",
+     "live": "прямой",
+     "broadcast": "эфир",
+     "about": "о",
+     "drought": "засухе"
+    },
+    "phrases": [
+     {
+      "text": "live broadcast",
+      "ru": "прямой эфир"
+     }
+    ]
+   },
+   {
+    "text": "Do you hike here a lot?\"",
+    "ru": "Вы часто тут ходите в походы?»",
+    "words": {
+     "do": "(вспом. глагол)",
+     "you": "вы",
+     "hike": "ходите в походы",
+     "here": "здесь",
+     "lot": "часто"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "часто"
+     }
+    ]
+   },
+   {
+    "text": "Maya froze.",
+    "ru": "Майя замерла.",
+    "words": {
+     "maya": "Майя",
+     "froze": "замерла"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Who, me?\"",
+    "ru": "«Я? »",
+    "words": {
+     "who": "кто",
+     "me": "я"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Just be honest,\" Priya whispered.",
+    "ru": "«Просто будь честной, — прошептала Прия.",
+    "words": {
+     "just": "просто",
+     "be": "будь",
+     "honest": "честной",
+     "priya": "Прия",
+     "whispered": "прошептала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Um, honestly, I'm not a regular,\" Maya said.",
+    "ru": "«Ну, если честно, я не постоянная гостья, — сказала Майя.",
+    "words": {
+     "um": "ну",
+     "honestly": "честно говоря",
+     "i'm": "я",
+     "not": "не",
+     "regular": "постоянная гостья",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But the view is extraordinary, and my friend says the creek is way lower than usual.",
+    "ru": "Но вид потрясающий, а моя подруга говорит, что ручей гораздо мельче обычного.",
+    "words": {
+     "but": "но",
+     "view": "вид",
+     "is": "потрясающий",
+     "extraordinary": "потрясающий",
+     "and": "а",
+     "my": "моя",
+     "friend": "подруга",
+     "says": "говорит",
+     "creek": "ручей",
+     "way": "гораздо",
+     "lower": "мельче",
+     "than": "чем",
+     "usual": "обычно"
+    },
+    "phrases": [
+     {
+      "text": "way lower than usual",
+      "ru": "гораздо мельче обычного"
+     }
+    ]
+   },
+   {
+    "text": "So, that's not great?\"",
+    "ru": "Так это плохо?»",
+    "words": {
+     "so": "так",
+     "that's": "это",
+     "not": "не",
+     "great": "хорошо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And what can people do to help?\" the reporter asked.",
+    "ru": "«И что люди могут сделать, чтобы помочь?» — спросил репортёр.",
+    "words": {
+     "and": "и",
+     "what": "что",
+     "can": "могут",
+     "people": "люди",
+     "do": "сделать",
+     "to": "(частица)",
+     "help": "помочь",
+     "reporter": "репортёр",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya glanced at Priya, who mouthed, \"Showers.\"",
+    "ru": "Майя посмотрела на Прию, которая беззвучно произнесла: «Душ».",
+    "words": {
+     "maya": "Майя",
+     "glanced": "посмотрела",
+     "at": "на",
+     "priya": "Прию",
+     "who": "которая",
+     "mouthed": "беззвучно произнесла",
+     "showers": "душ"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Shorter showers!\" Maya said.",
+    "ru": "«Короче душ!» — сказала Майя.",
+    "words": {
+     "shorter": "короче",
+     "showers": "душ",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "shorter showers",
+      "ru": "короче душ"
+     }
+    ]
+   },
+   {
+    "text": "\"And don't water your lawn at noon.",
+    "ru": "«И не поливайте газон в полдень.",
+    "words": {
+     "and": "и",
+     "don't": "не",
+     "water": "поливайте",
+     "your": "свой",
+     "lawn": "газон",
+     "at": "в",
+     "noon": "полдень"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Oh, and don't touch the turtles.\" The reporter laughed.",
+    "ru": "Ах да, и не трогайте черепах». Репортёр рассмеялась.",
+    "words": {
+     "oh": "ах",
+     "and": "и",
+     "don't": "не",
+     "touch": "трогайте",
+     "turtles": "черепах",
+     "reporter": "репортёр",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Great insight.",
+    "ru": "«Отличное замечание.",
+    "words": {
+     "great": "отличное",
+     "insight": "замечание"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Thanks!\"",
+    "ru": "Спасибо!»",
+    "words": {
+     "thanks": "спасибо"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Priya pulled her away from the camera.",
+    "ru": "Прия оттащила её от камеры.",
+    "words": {
+     "priya": "Прия",
+     "pulled": "оттащила",
+     "her": "её",
+     "away": "прочь",
+     "from": "от",
+     "camera": "камеры"
+    },
+    "phrases": [
+     {
+      "text": "pulled her away",
+      "ru": "оттащила её"
+     }
+    ]
+   },
+   {
+    "text": "\"That was genius.",
+    "ru": "«Это было гениально.",
+    "words": {
+     "that": "это",
+     "was": "было",
+     "genius": "гениально"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Seriously.\"",
+    "ru": "Серьёзно.»",
+    "words": {
+     "seriously": "серьёзно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I panicked,\" Maya said.",
+    "ru": "«Я запаниковала, — сказала Майя.",
+    "words": {
+     "i": "я",
+     "panicked": "запаниковала",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I know, but it worked.",
+    "ru": "«Знаю, но сработало.",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "but": "но",
+     "it": "это",
+     "worked": "сработало"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Look, the creek will probably recover if we get a good rain this fall.",
+    "ru": "Слушай, ручей, скорее всего, восстановится, если этой осенью пойдёт хороший дождь.",
+    "words": {
+     "look": "слушай",
+     "creek": "ручей",
+     "will": "(будущее, вспом.)",
+     "probably": "скорее всего",
+     "recover": "восстановится",
+     "if": "если",
+     "we": "мы",
+     "get": "пойдёт",
+     "good": "хороший",
+     "rain": "дождь",
+     "this": "этой",
+     "fall": "осенью"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't want to speculate, though.",
+    "ru": "Но я не хочу гадать.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "want": "хочу",
+     "to": "(частица)",
+     "speculate": "гадать",
+     "though": "впрочем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If it stays dry, it's pretty much inevitable that the creek will keep shrinking, and the park doesn't have the funding to fix that.\"",
+    "ru": "Если не будет дождей, ручей почти наверняка будет и дальше пересыхать, а у парка нет денег, чтобы это исправить.»",
+    "words": {
+     "if": "если",
+     "it": "не",
+     "stays": "будет",
+     "dry": "сухо",
+     "it's": "(это)",
+     "pretty": "почти",
+     "much": "почти",
+     "inevitable": "неизбежно",
+     "that": "что",
+     "creek": "ручей",
+     "will": "(будущее, вспом.)",
+     "keep": "будет",
+     "shrinking": "пересыхать",
+     "and": "а",
+     "park": "парка",
+     "doesn't": "нет",
+     "have": "(нет)",
+     "funding": "денег",
+     "to": "(частица)",
+     "fix": "исправить"
+    },
+    "phrases": [
+     {
+      "text": "pretty much",
+      "ru": "почти"
+     }
+    ]
+   },
+   {
+    "text": "Maya looked down at the little creek and was quiet for a second.",
+    "ru": "Майя посмотрела на маленький ручей и несколько секунд молчала.",
+    "words": {
+     "maya": "Майя",
+     "looked": "посмотрела",
+     "down": "вниз",
+     "at": "на",
+     "little": "маленький",
+     "creek": "ручей",
+     "and": "и",
+     "was": "была",
+     "quiet": "молчала",
+     "for": "в течение",
+     "second": "секунду"
+    },
+    "phrases": [
+     {
+      "text": "looked down",
+      "ru": "посмотрела вниз"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On the walk back, her phone started buzzing.",
+    "ru": "На обратном пути у неё зазвонил телефон.",
+    "words": {
+     "on": "на",
+     "walk": "пути",
+     "back": "обратном",
+     "her": "у неё",
+     "phone": "телефон",
+     "started": "начал",
+     "buzzing": "звонить"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam had texted: \"YOU'RE ON TV.",
+    "ru": "Сэм написал: «ТЫ ПО ТЕЛЕВИЗОРУ.",
+    "words": {
+     "sam": "Сэм",
+     "had": "написал",
+     "texted": "(написал)",
+     "you're": "ты",
+     "on": "по",
+     "tv": "телевизору"
+    },
+    "phrases": [
+     {
+      "text": "on tv",
+      "ru": "по телевизору"
+     }
+    ]
+   },
+   {
+    "text": "Best entertainment all week.",
+    "ru": "Лучшее развлечение за неделю.",
+    "words": {
+     "best": "лучшее",
+     "entertainment": "развлечение",
+     "all": "за",
+     "week": "неделю"
+    },
+    "phrases": [
+     {
+      "text": "all week",
+      "ru": "за неделю"
+     }
+    ]
+   },
+   {
+    "text": "Why are you so sweaty?\" Then Mr. Daniels texted: \"Biscuit barked at the screen when you came on.",
+    "ru": "Почему ты такая потная?» Потом мистер Дэниелс написал: «Бисквит лаял на экран, когда ты появилась.",
+    "words": {
+     "why": "почему",
+     "are": "ты",
+     "you": "ты",
+     "so": "такая",
+     "sweaty": "потная",
+     "then": "потом",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "texted": "написал",
+     "biscuit": "Бисквит",
+     "barked": "лаял",
+     "at": "на",
+     "screen": "экран",
+     "when": "когда",
+     "came": "появилась",
+     "on": "(появилась на экране)"
+    },
+    "phrases": [
+     {
+      "text": "came on",
+      "ru": "появилась"
+     }
+    ]
+   },
+   {
+    "text": "Good advice, by the way.",
+    "ru": "Кстати, хороший совет.",
+    "words": {
+     "good": "хороший",
+     "advice": "совет",
+     "by": "(кстати)",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "I've taken three-minute showers for forty years.\"",
+    "ru": "Я сорок лет принимаю душ по три минуты».",
+    "words": {
+     "i've": "я",
+     "taken": "принимаю",
+     "three-minute": "трёхминутный",
+     "showers": "душ",
+     "for": "в течение",
+     "forty": "сорок",
+     "years": "лет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You said 'shorter showers' on live TV,\" Priya said.",
+    "ru": "«Ты сказал „короче душ“ в прямом эфире», — сказала Прия.",
+    "words": {
+     "you": "ты",
+     "said": "сказал",
+     "shorter": "короче",
+     "showers": "душ",
+     "on": "в",
+     "live": "прямом",
+     "tv": "эфире",
+     "priya": "Прия"
+    },
+    "phrases": [
+     {
+      "text": "on live TV",
+      "ru": "в прямом эфире"
+     }
+    ]
+   },
+   {
+    "text": "\"Now you have to do it.\"",
+    "ru": "«Теперь придётся так и делать.»",
+    "words": {
+     "now": "теперь",
+     "you": "тебе",
+     "have": "придётся",
+     "to": "(частица)",
+     "do": "делать",
+     "it": "так"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That night Maya told Leo the whole story while he stirred a pot of chili.",
+    "ru": "Вечером Майя рассказала Лео всю историю, пока он мешал кастрюлю с чили.",
+    "words": {
+     "that": "вечером",
+     "night": "(вечером)",
+     "maya": "Майя",
+     "told": "рассказала",
+     "leo": "Лео",
+     "whole": "всю",
+     "story": "историю",
+     "while": "пока",
+     "he": "он",
+     "stirred": "мешал",
+     "pot": "кастрюлю",
+     "of": "с",
+     "chili": "чили"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"From now on, four-minute showers,\" she said.",
+    "ru": "«С этого дня душ по четыре минуты», — сказала она.",
+    "words": {
+     "from": "с",
+     "now": "этого",
+     "on": "дня",
+     "four-minute": "четырёхминутный",
+     "showers": "душ",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "From now on",
+      "ru": "с этого дня"
+     }
+    ]
+   },
+   {
+    "text": "\"I work in an ER.",
+    "ru": "«Я работаю в приёмном отделении.",
+    "words": {
+     "i": "я",
+     "work": "работаю",
+     "in": "в",
+     "er": "приёмном отделении"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I take three,\" Leo said.",
+    "ru": "Я трачу три», — сказал Лео.",
+    "words": {
+     "i": "я",
+     "take": "трачу",
+     "three": "три",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And your showers are a marathon.",
+    "ru": "«А твои души — настоящий марафон.",
+    "words": {
+     "and": "а",
+     "your": "твои",
+     "showers": "души",
+     "are": "—",
+     "marathon": "марафон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Ten minutes in the shower is a luxury, Maya.\"",
+    "ru": "Десять минут под душем — это роскошь, Майя».",
+    "words": {
+     "ten": "десять",
+     "minutes": "минут",
+     "in": "под",
+     "shower": "душем",
+     "is": "—",
+     "luxury": "роскошь",
+     "maya": "Майя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, okay!\"",
+    "ru": "«Ладно, ладно!»",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The next morning she put a timer on the bathroom shelf.",
+    "ru": "На следующее утро она поставила таймер на полку в ванной.",
+    "words": {
+     "next": "следующее",
+     "morning": "утро",
+     "she": "она",
+     "put": "поставила",
+     "timer": "таймер",
+     "on": "на",
+     "bathroom": "ванной",
+     "shelf": "полку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It rang while she was still shampooing.",
+    "ru": "Он зазвонил, пока она ещё намыливала голову шампунем.",
+    "words": {
+     "it": "он",
+     "rang": "зазвонил",
+     "while": "пока",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "still": "ещё",
+     "shampooing": "намыливала голову шампунем"
+    },
+    "phrases": [
+     {
+      "text": "still shampooing",
+      "ru": "ещё намыливала голову шампунем"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm still learning!\" she yelled.",
+    "ru": "«Я ещё учусь!» — крикнула она.",
+    "words": {
+     "i'm": "я",
+     "still": "ещё",
+     "learning": "учусь",
+     "she": "она",
+     "yelled": "крикнула"
+    },
+    "phrases": [
+     {
+      "text": "still learning",
+      "ru": "ещё учусь"
+     }
+    ]
+   }
+  ]
+ ]
+}

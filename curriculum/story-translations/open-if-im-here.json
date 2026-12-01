@@ -1,0 +1,1030 @@
+{
+ "id": "open-if-im-here",
+ "paragraphs": [
+  [
+   {
+    "text": "Last October, Maya talked her brother Sam into a road trip to an old silver mining town in Colorado.",
+    "ru": "В прошлом октябре Мая уговорила брата Сэма поехать в путешествие на машине в старый серебряный горняцкий город в Колорадо.",
+    "words": {
+     "last": "в прошлом",
+     "october": "октябре",
+     "maya": "Мая",
+     "talked": "уговорила",
+     "her": "свою",
+     "brother": "брата",
+     "sam": "Сэма",
+     "into": "на",
+     "road": "автомобильное",
+     "trip": "поездку",
+     "to": "в",
+     "old": "старый",
+     "silver": "серебряный",
+     "mining": "горняцкий",
+     "town": "город",
+     "in": "в",
+     "colorado": "Колорадо"
+    },
+    "phrases": [
+     {
+      "text": "talked her brother Sam into",
+      "ru": "уговорила брата Сэма"
+     }
+    ]
+   },
+   {
+    "text": "Sam picked it for his history class, and it was cheap, which is always his main requirement.",
+    "ru": "Сэм выбрал её для своего занятия по истории, да и стоила она недорого, а это для него всегда главное условие.",
+    "words": {
+     "sam": "Сэм",
+     "picked": "выбрал",
+     "it": "её",
+     "for": "для",
+     "his": "своего",
+     "history": "истории",
+     "class": "занятия",
+     "and": "да",
+     "was": "стоила",
+     "cheap": "недорого",
+     "which": "а это",
+     "is": "является",
+     "always": "всегда",
+     "main": "главным",
+     "requirement": "условием"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Before they left, their neighbor, Mr. Daniels, handed them an old-fashioned paper map.",
+    "ru": "Перед отъездом их сосед, мистер Дэниелс, вручил им старомодную бумажную карту.",
+    "words": {
+     "before": "перед",
+     "they": "они",
+     "left": "уехали",
+     "their": "их",
+     "neighbor": "сосед",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "handed": "вручил",
+     "them": "им",
+     "old-fashioned": "старомодную",
+     "paper": "бумажную",
+     "map": "карту"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Phones die,\" he said.",
+    "ru": "«Телефоны садятся», — сказал он.",
+    "words": {
+     "phones": "телефоны",
+     "die": "садятся",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Paper doesn't.\" Maya laughed.",
+    "ru": "«А бумага — нет». Мая рассмеялась.",
+    "words": {
+     "paper": "бумага",
+     "doesn't": "не",
+     "maya": "Мая",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "By the second afternoon, she wasn't laughing.",
+    "ru": "К полудню второго дня ей уже было не до смеха.",
+    "words": {
+     "by": "к",
+     "second": "второго",
+     "afternoon": "полудню",
+     "she": "ей",
+     "wasn't": "было",
+     "laughing": "до смеха"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Her phone had no signal and no battery.",
+    "ru": "Телефон не ловил сеть и сел.",
+    "words": {
+     "her": "её",
+     "phone": "телефон",
+     "had": "(вспом. глагол)",
+     "no": "не",
+     "signal": "ловил сеть",
+     "and": "и",
+     "battery": "батарея"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, don't panic,\" Sam said, holding the map upside down.",
+    "ru": "«Ладно, не паникуй», — сказал Сэм, держа карту вверх ногами.",
+    "words": {
+     "okay": "ладно",
+     "don't": "не",
+     "panic": "паникуй",
+     "sam": "Сэм",
+     "said": "сказал",
+     "holding": "держа",
+     "map": "карту"
+    },
+    "phrases": [
+     {
+      "text": "upside down",
+      "ru": "вверх ногами"
+     }
+    ]
+   },
+   {
+    "text": "\"There's a road that runs parallel to the river.\"",
+    "ru": "«Есть дорога, которая идёт параллельно реке».",
+    "words": {
+     "there's": "есть",
+     "road": "дорога",
+     "that": "которая",
+     "runs": "идёт",
+     "parallel": "параллельно",
+     "to": "(предлог)",
+     "river": "реке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Which river?\"",
+    "ru": "«Какой реке?»",
+    "words": {
+     "which": "какой",
+     "river": "реке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"...Good question.\"",
+    "ru": "«...Хороший вопрос».",
+    "words": {
+     "good": "хороший",
+     "question": "вопрос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They took a dirt road up a steep slope, and mountains surrounded them on every side.",
+    "ru": "Они свернули на грунтовку, ведущую в крутой подъём, а со всех сторон их окружали горы.",
+    "words": {
+     "they": "они",
+     "took": "свернули",
+     "dirt": "грунтовку",
+     "road": "дорогу",
+     "up": "в",
+     "steep": "крутой",
+     "slope": "подъём",
+     "and": "а",
+     "mountains": "горы",
+     "surrounded": "окружали",
+     "them": "их",
+     "on": "с",
+     "every": "каждой",
+     "side": "стороны"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya was getting increasingly nervous.",
+    "ru": "Мая всё больше нервничала.",
+    "words": {
+     "maya": "Мая",
+     "was": "(вспом. глагол)",
+     "getting": "становилась",
+     "increasingly": "всё больше",
+     "nervous": "нервной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Consequently, we're lost,\" Sam said.",
+    "ru": "«Значит, мы заблудились», — сказал Сэм.",
+    "words": {
+     "consequently": "значит",
+     "we're": "мы",
+     "lost": "заблудились",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Thanks, Professor.\"",
+    "ru": "«Спасибо, профессор».",
+    "words": {
+     "thanks": "спасибо",
+     "professor": "профессор"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then they saw a handmade sign: \"MUSEUM.",
+    "ru": "Потом они увидели самодельную табличку: «МУЗЕЙ.",
+    "words": {
+     "then": "потом",
+     "they": "они",
+     "saw": "увидели",
+     "handmade": "самодельную",
+     "sign": "табличку",
+     "museum": "музей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Open if I'm here.\"",
+    "ru": "Открыто, если я здесь».",
+    "words": {
+     "open": "открыто",
+     "if": "если",
+     "i'm": "я",
+     "here": "здесь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Behind it was a tiny wooden house, and an old man was sitting on the porch.",
+    "ru": "За ней стоял крошечный деревянный домик, а на крыльце сидел пожилой мужчина.",
+    "words": {
+     "behind": "за",
+     "it": "ней",
+     "was": "стоял",
+     "tiny": "крошечный",
+     "wooden": "деревянный",
+     "house": "домик",
+     "and": "а",
+     "old": "пожилой",
+     "man": "мужчина",
+     "sitting": "сидел",
+     "on": "на",
+     "porch": "крыльце"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You two lost?\" he asked.",
+    "ru": "«Вы двое заблудились?» — спросил он.",
+    "words": {
+     "you": "вы",
+     "two": "двое",
+     "lost": "заблудились",
+     "he": "он",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Kind of,\" Maya said.",
+    "ru": "«Ну, вроде того», — сказала Мая.",
+    "words": {
+     "kind": "вроде",
+     "of": "(частица)",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "вроде того"
+     }
+    ]
+   },
+   {
+    "text": "\"Everybody is.",
+    "ru": "«Все мы такие».",
+    "words": {
+     "everybody": "все",
+     "is": "(глагол-связка)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm Walt.",
+    "ru": "Я Уолт.",
+    "words": {
+     "i'm": "я",
+     "walt": "Уолт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Come on in.\"",
+    "ru": "Заходите».",
+    "words": {
+     "come": "заходите",
+     "on": "(наречие)",
+     "in": "внутрь"
+    },
+    "phrases": [
+     {
+      "text": "come on in",
+      "ru": "заходите"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Inside, there were shelves full of rocks.",
+    "ru": "Внутри стояли полки, полные камней.",
+    "words": {
+     "inside": "внутри",
+     "there": "(формальное подлежащее)",
+     "were": "стояли",
+     "shelves": "полки",
+     "full": "полные",
+     "of": "(предлог)",
+     "rocks": "камней"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I was a miner for forty years,\" Walt said.",
+    "ru": "«Я сорок лет проработал шахтёром», — сказал Уолт.",
+    "words": {
+     "i": "я",
+     "was": "проработал",
+     "miner": "шахтёром",
+     "for": "в течение",
+     "forty": "сорока",
+     "years": "лет",
+     "walt": "Уолт",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It was the only occupation this town ever had.",
+    "ru": "«Это было единственное занятие, которое когда-либо было в этом городе.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "only": "единственное",
+     "occupation": "занятие",
+     "this": "в этом",
+     "town": "городе",
+     "ever": "когда-либо",
+     "had": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Now I'm a collector.\"",
+    "ru": "Теперь я коллекционер».",
+    "words": {
+     "now": "теперь",
+     "i'm": "я",
+     "collector": "коллекционер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He picked up a bright blue rock.",
+    "ru": "Он поднял ярко-синий камень.",
+    "words": {
+     "he": "он",
+     "picked": "поднял",
+     "up": "(частица)",
+     "bright": "ярко",
+     "blue": "синий",
+     "rock": "камень"
+    },
+    "phrases": [
+     {
+      "text": "picked up",
+      "ru": "поднял"
+     }
+    ]
+   },
+   {
+    "text": "\"This mineral has copper in it.",
+    "ru": "«В этом минерале есть медь.",
+    "words": {
+     "this": "в этом",
+     "mineral": "минерале",
+     "has": "есть",
+     "copper": "медь",
+     "in": "(предлог)",
+     "it": "(местоимение)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And this one came from that rock formation up the hill.",
+    "ru": "А этот пришёл из той скальной породы на холме.",
+    "words": {
+     "and": "а",
+     "this": "этот",
+     "one": "(замещающее слово)",
+     "came": "пришёл",
+     "from": "из",
+     "that": "той",
+     "rock": "скальной",
+     "formation": "породы",
+     "up": "на",
+     "hill": "холме"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can see it from the porch.\"",
+    "ru": "Его отсюда, с крыльца, видно».",
+    "words": {
+     "you": "его",
+     "can": "можно",
+     "see": "увидеть",
+     "it": "(местоимение)",
+     "from": "с",
+     "porch": "крыльца"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sam's eyes got huge.",
+    "ru": "Глаза Сэма округлились.",
+    "words": {
+     "sam's": "Сэма",
+     "eyes": "глаза",
+     "got": "стали",
+     "huge": "огромными"
+    },
+    "phrases": [
+     {
+      "text": "got huge",
+      "ru": "округлились"
+     }
+    ]
+   },
+   {
+    "text": "\"Can I record you?",
+    "ru": "«Можно вас записать?",
+    "words": {
+     "can": "можно",
+     "i": "мне",
+     "record": "записать",
+     "you": "вас"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I want to get everything accurate for my paper.\"",
+    "ru": "Я хочу всё точно передать для своей работы».",
+    "words": {
+     "i": "я",
+     "want": "хочу",
+     "to": "(частица)",
+     "get": "передать",
+     "everything": "всё",
+     "accurate": "точно",
+     "for": "для",
+     "my": "своей",
+     "paper": "работы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sure.",
+    "ru": "«Конечно.",
+    "words": {
+     "sure": "конечно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Just don't make me sound boring.\"",
+    "ru": "Только не делайте меня скучным».",
+    "words": {
+     "just": "только",
+     "don't": "не",
+     "make": "делайте",
+     "me": "меня",
+     "sound": "звучащим",
+     "boring": "скучным"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Walt told them the town used to be like a little empire, with three thousand people, a theater, and six bars.",
+    "ru": "Уолт рассказал им, что город когда-то был чем-то вроде маленькой империи: три тысячи жителей, театр и шесть баров.",
+    "words": {
+     "walt": "Уолт",
+     "told": "рассказал",
+     "them": "им",
+     "town": "город",
+     "used": "когда-то",
+     "to": "(частица)",
+     "be": "был",
+     "like": "вроде",
+     "little": "маленькой",
+     "empire": "империи",
+     "with": "с",
+     "three": "три",
+     "thousand": "тысячи",
+     "people": "жителей",
+     "theater": "театр",
+     "and": "и",
+     "six": "шесть",
+     "bars": "баров"
+    },
+    "phrases": [
+     {
+      "text": "like a little empire",
+      "ru": "чем-то вроде маленькой империи"
+     }
+    ]
+   },
+   {
+    "text": "\"The Ute tribe lived here way before any of us showed up,\" he said.",
+    "ru": "«Племя уте жило здесь задолго до того, как появился кто-либо из нас», — сказал он.",
+    "words": {
+     "ute": "уте",
+     "tribe": "племя",
+     "lived": "жило",
+     "here": "здесь",
+     "way": "задолго",
+     "before": "до",
+     "any": "кто-либо",
+     "of": "из",
+     "us": "нас",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "way before",
+      "ru": "задолго до"
+     },
+     {
+      "text": "showed up",
+      "ru": "появился"
+     }
+    ]
+   },
+   {
+    "text": "\"Don't forget that part.",
+    "ru": "«Не забудьте об этом.",
+    "words": {
+     "don't": "не",
+     "forget": "забудьте",
+     "that": "об этом",
+     "part": "части"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And this house is the only survivor.",
+    "ru": "И этот дом — единственный уцелевший.",
+    "words": {
+     "and": "и",
+     "this": "этот",
+     "house": "дом",
+     "is": "(глагол-связка)",
+     "only": "единственный",
+     "survivor": "уцелевший"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Everything else burned down.\"",
+    "ru": "Всё остальное сгорело дотла».",
+    "words": {
+     "everything": "всё",
+     "else": "остальное",
+     "burned": "сгорело",
+     "down": "дотла"
+    },
+    "phrases": [
+     {
+      "text": "burned down",
+      "ru": "сгорело дотла"
+     }
+    ]
+   },
+   {
+    "text": "He pointed at an empty spot on a shelf.",
+    "ru": "Он показал на пустое место на полке.",
+    "words": {
+     "he": "он",
+     "pointed": "показал",
+     "at": "на",
+     "empty": "пустое",
+     "spot": "место",
+     "on": "на",
+     "shelf": "полке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Somebody stole my best rock in 1998.",
+    "ru": "«В 1998 году кто-то украл мой лучший камень.",
+    "words": {
+     "somebody": "кто-то",
+     "stole": "украл",
+     "my": "мой",
+     "best": "лучший",
+     "rock": "камень",
+     "in": "в"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A theft, in a town with nine people!\"",
+    "ru": "Кража в городе, где девять человек!»",
+    "words": {
+     "theft": "кража",
+     "in": "в",
+     "town": "городе",
+     "with": "где",
+     "nine": "девять",
+     "people": "человек"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Did you find out who did it?\" Maya asked.",
+    "ru": "«Вы выяснили, кто это сделал?» — спросила Мая.",
+    "words": {
+     "did": "(вспом. глагол)",
+     "you": "вы",
+     "who": "кто",
+     "it": "(местоимение)",
+     "maya": "Мая",
+     "asked": "спросила"
+    },
+    "phrases": [
+     {
+      "text": "find out",
+      "ru": "выяснили"
+     }
+    ]
+   },
+   {
+    "text": "\"Sure.",
+    "ru": "«Конечно.",
+    "words": {
+     "sure": "конечно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Everybody here is related, and the thief was no exception.",
+    "ru": "Здесь все в родстве, и вор тоже не был исключением.",
+    "words": {
+     "everybody": "все",
+     "here": "здесь",
+     "is": "(глагол-связка)",
+     "related": "в родстве",
+     "and": "и",
+     "thief": "вор",
+     "was": "был",
+     "no": "не",
+     "exception": "исключением"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My nephew.\"",
+    "ru": "Мой племянник».",
+    "words": {
+     "my": "мой",
+     "nephew": "племянник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya cracked up.",
+    "ru": "Мая расхохоталась.",
+    "words": {
+     "maya": "Мая",
+     "cracked": "расхохоталась",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "cracked up",
+      "ru": "расхохоталась"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Sam was absorbing every word.",
+    "ru": "Сэм впитывал каждое слово.",
+    "words": {
+     "sam": "Сэм",
+     "was": "(вспом. глагол)",
+     "absorbing": "впитывал",
+     "every": "каждое",
+     "word": "слово"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then Maya looked at her watch.",
+    "ru": "Потом Мая посмотрела на часы.",
+    "words": {
+     "then": "потом",
+     "maya": "Мая",
+     "looked": "посмотрела",
+     "at": "на",
+     "her": "свои",
+     "watch": "часы"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрела на"
+     }
+    ]
+   },
+   {
+    "text": "\"Oh no.",
+    "ru": "«Ой, нет.",
+    "words": {
+     "oh": "ой",
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Our hotel stopped doing check-in hours ago.\"",
+    "ru": "Наш отель уже давно не принимает заселение».",
+    "words": {
+     "our": "наш",
+     "hotel": "отель",
+     "stopped": "уже давно не",
+     "doing": "принимает",
+     "check-in": "заселение",
+     "hours": "(часы приёма)",
+     "ago": "назад"
+    },
+    "phrases": [
+     {
+      "text": "stopped doing",
+      "ru": "перестал"
+     }
+    ]
+   },
+   {
+    "text": "\"Hang on,\" Walt said.",
+    "ru": "«Минуточку», — сказал Уолт.",
+    "words": {
+     "hang": "минуточку",
+     "on": "(частица)",
+     "walt": "Уолт",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "hang on",
+      "ru": "минуточку"
+     }
+    ]
+   },
+   {
+    "text": "\"Let me consult the boss.\"",
+    "ru": "«Сейчас спрошу у начальства».",
+    "words": {
+     "let": "(частица)",
+     "me": "я",
+     "consult": "спрошу",
+     "boss": "начальства"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He walked into the kitchen.",
+    "ru": "Он вошёл на кухню.",
+    "words": {
+     "he": "он",
+     "walked": "вошёл",
+     "into": "на",
+     "kitchen": "кухню"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Dolores!",
+    "ru": "«Долорес!",
+    "words": {
+     "dolores": "Долорес"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Two lost kids.",
+    "ru": "Двое заблудившихся детей.",
+    "words": {
+     "two": "двое",
+     "lost": "заблудившихся",
+     "kids": "детей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Can they stay?\"",
+    "ru": "Можно они останутся?»",
+    "words": {
+     "can": "можно",
+     "they": "они",
+     "stay": "останутся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Are they hungry?\" a voice yelled back.",
+    "ru": "«Они голодные?» — крикнул в ответ голос.",
+    "words": {
+     "are": "(вспом. глагол)",
+     "they": "они",
+     "hungry": "голодные",
+     "voice": "голос",
+     "yelled": "крикнул",
+     "back": "в ответ"
+    },
+    "phrases": [
+     {
+      "text": "yelled back",
+      "ru": "крикнул в ответ"
+     }
+    ]
+   },
+   {
+    "text": "\"I made way too much chili.\"",
+    "ru": "«Я наварила слишком много чили».",
+    "words": {
+     "i": "я",
+     "made": "наварила",
+     "way": "слишком",
+     "too": "слишком",
+     "much": "много",
+     "chili": "чили"
+    },
+    "phrases": [
+     {
+      "text": "way too much",
+      "ru": "слишком много"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They slept in the spare room under a heavy quilt.",
+    "ru": "Они спали в запасной комнате под тяжёлым стёганым одеялом.",
+    "words": {
+     "they": "они",
+     "slept": "спали",
+     "in": "в",
+     "spare": "запасной",
+     "room": "комнате",
+     "under": "под",
+     "heavy": "тяжёлым",
+     "quilt": "стёганым одеялом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In the morning, Walt drew them a new map by hand.",
+    "ru": "Утром Уолт нарисовал им новую карту от руки.",
+    "words": {
+     "in": "утром",
+     "morning": "утром",
+     "walt": "Уолт",
+     "drew": "нарисовал",
+     "them": "им",
+     "new": "новую",
+     "map": "карту",
+     "by": "от",
+     "hand": "руки"
+    },
+    "phrases": [
+     {
+      "text": "by hand",
+      "ru": "от руки"
+     }
+    ]
+   },
+   {
+    "text": "\"That paper one is from 1974,\" he said.",
+    "ru": "«Та бумажная карта датируется 1974 годом», — сказал он.",
+    "words": {
+     "that": "та",
+     "paper": "бумажная",
+     "one": "карта",
+     "is": "датируется",
+     "from": "(предлог)",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The river moved.\"",
+    "ru": "«Река переместилась».",
+    "words": {
+     "river": "река",
+     "moved": "переместилась"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Back in Austin, Sam got an A on his paper.",
+    "ru": "Вернувшись в Остин, Сэм получил за свою работу пятёрку.",
+    "words": {
+     "back": "вернувшись",
+     "in": "в",
+     "austin": "Остин",
+     "sam": "Сэм",
+     "got": "получил",
+     "on": "за",
+     "his": "свою",
+     "paper": "работу"
+    },
+    "phrases": [
+     {
+      "text": "got an A",
+      "ru": "получил пятёрку"
+     }
+    ]
+   },
+   {
+    "text": "Maya gave Mr. Daniels a little piece of copper from Walt.",
+    "ru": "Мая подарила мистеру Дэниелсу маленький кусочек меди, полученный от Уолта.",
+    "words": {
+     "maya": "Мая",
+     "gave": "подарила",
+     "mr": "мистеру",
+     "daniels": "Дэниелсу",
+     "little": "маленький",
+     "piece": "кусочек",
+     "of": "(предлог)",
+     "copper": "меди",
+     "from": "от",
+     "walt": "Уолта"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His dog, Biscuit, tried to eat it.",
+    "ru": "Его собака Бисквит попыталась его съесть.",
+    "words": {
+     "his": "его",
+     "dog": "собака",
+     "biscuit": "Бисквит",
+     "tried": "попыталась",
+     "to": "(частица)",
+     "eat": "съесть",
+     "it": "его"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So, the paper map worked great,\" Maya said.",
+    "ru": "«Так что бумажная карта сработала отлично», — сказала Мая.",
+    "words": {
+     "so": "так что",
+     "paper": "бумажная",
+     "map": "карта",
+     "worked": "сработала",
+     "great": "отлично",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sure it did,\" Mr. Daniels said, and smiled.",
+    "ru": "«Ещё бы», — сказал мистер Дэниелс и улыбнулся.",
+    "words": {
+     "sure": "ещё бы",
+     "it": "(местоимение)",
+     "did": "(вспом. глагол)",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "and": "и",
+     "smiled": "улыбнулся"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

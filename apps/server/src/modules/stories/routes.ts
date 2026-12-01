@@ -102,6 +102,7 @@ export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> =
         })),
         retellPoints: item.row.retellPoints,
         questions: item.row.questions,
+        translation: item.row.translation ?? null,
       };
     },
   );

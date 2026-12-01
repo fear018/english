@@ -1,12 +1,16 @@
-import type { StoryFile } from '@engt/shared';
+import type { StoryFile, StoryTranslation } from '@engt/shared';
 import { and, isNull, notInArray } from 'drizzle-orm';
 import type { Db } from '../../db/client.js';
 import { stories } from '../../db/schema/index.js';
 
-/** Upserts stories from validated files; stories missing from the files are soft-deleted. */
+/**
+ * Upserts stories from validated files; stories missing from the files are soft-deleted.
+ * `translations` holds the current reader translation per story id (others are stored as null).
+ */
 export async function syncStories(
   db: Db,
   files: StoryFile[],
+  translations: Map<string, StoryTranslation> = new Map(),
 ): Promise<{ stories: number; softDeleted: number }> {
   return db.transaction(async (tx) => {
     const now = new Date();
@@ -21,6 +25,7 @@ export async function syncStories(
         glossary: file.glossary,
         retellPoints: file.retell_points,
         questions: file.questions,
+        translation: translations.get(file.id) ?? null,
         deletedAt: null,
         updatedAt: now,
       };

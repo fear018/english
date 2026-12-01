@@ -1,0 +1,1086 @@
+{
+ "id": "check-before-you-share",
+ "paragraphs": [
+  [
+   {
+    "text": "On Sunday morning, Maya was on the couch with her phone when she yelled, \"No way!\"",
+    "ru": "В воскресенье утром Мая сидела на диване с телефоном, как вдруг воскликнула: «Да ладно!»",
+    "words": {
+     "on": "в",
+     "sunday": "воскресенье",
+     "morning": "утром",
+     "maya": "Мая",
+     "was": "сидела",
+     "couch": "диван",
+     "with": "с",
+     "her": "её",
+     "phone": "телефоном",
+     "when": "как вдруг",
+     "she": "она",
+     "yelled": "воскликнула",
+     "no": "нет",
+     "way": "ну"
+    },
+    "phrases": [
+     {
+      "text": "No way",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "Leo was flipping pancakes in the kitchen.",
+    "ru": "Лео переворачивал блины на кухне.",
+    "words": {
+     "leo": "Лео",
+     "was": "(вспом. глагол)",
+     "flipping": "переворачивал",
+     "pancakes": "блины",
+     "in": "на",
+     "kitchen": "кухне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"What happened?\"",
+    "ru": "«Что случилось?»",
+    "words": {
+     "what": "что",
+     "happened": "случилось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The city's tearing down the Hillside Library to build a parking garage!",
+    "ru": "«Город сносит библиотеку Хиллсайд, чтобы построить паркинг!",
+    "words": {
+     "city's": "город",
+     "tearing": "сносит",
+     "down": "(часть глагола)",
+     "hillside": "Хиллсайд",
+     "library": "библиотеку",
+     "to": "чтобы",
+     "build": "построить",
+     "parking": "парковочный",
+     "garage": "гараж"
+    },
+    "phrases": [
+     {
+      "text": "tearing down",
+      "ru": "сносит"
+     }
+    ]
+   },
+   {
+    "text": "Look, there's even a letter from the mayor.\"",
+    "ru": "Смотри, там даже письмо от мэра есть».",
+    "words": {
+     "look": "смотри",
+     "there's": "там есть",
+     "even": "даже",
+     "letter": "письмо",
+     "from": "от",
+     "mayor": "мэра"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Seriously?",
+    "ru": "«Серьёзно?",
+    "words": {
+     "seriously": "серьёзно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That would suck.\"",
+    "ru": "Это было бы ужасно.»",
+    "words": {
+     "that": "это",
+     "would": "бы",
+     "suck": "ужасно"
+    },
+    "phrases": [
+     {
+      "text": "would suck",
+      "ru": "было бы ужасно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Right?",
+    "ru": "«Правда?",
+    "words": {
+     "right": "правда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Taxpayers paid for that place.",
+    "ru": "Это место оплачивали налогоплательщики.",
+    "words": {
+     "taxpayers": "налогоплательщики",
+     "paid": "оплачивали",
+     "for": "за",
+     "that": "это",
+     "place": "место"
+    },
+    "phrases": [
+     {
+      "text": "paid for",
+      "ru": "оплачивали"
+     }
+    ]
+   },
+   {
+    "text": "And I can't stand injustice, you know?",
+    "ru": "А я не выношу несправедливости, понимаешь?",
+    "words": {
+     "and": "а",
+     "i": "я",
+     "can't": "не",
+     "stand": "выношу",
+     "injustice": "несправедливости",
+     "you": "ты",
+     "know": "понимаешь"
+    },
+    "phrases": [
+     {
+      "text": "can't stand",
+      "ru": "не выношу"
+     },
+     {
+      "text": "you know",
+      "ru": "понимаешь"
+     }
+    ]
+   },
+   {
+    "text": "I'm starting a petition right now.\"",
+    "ru": "Я прямо сейчас начинаю петицию».",
+    "words": {
+     "i'm": "я",
+     "starting": "начинаю",
+     "petition": "петицию",
+     "right": "прямо",
+     "now": "сейчас"
+    },
+    "phrases": [
+     {
+      "text": "right now",
+      "ru": "прямо сейчас"
+     }
+    ]
+   },
+   {
+    "text": "She shared the post with everybody she knew.",
+    "ru": "Она поделилась постом со всеми знакомыми.",
+    "words": {
+     "she": "она",
+     "shared": "поделилась",
+     "post": "постом",
+     "with": "с",
+     "everybody": "всеми",
+     "knew": "знакомыми"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Within ten minutes, it had two hundred shares, and the comments were getting pretty hostile.",
+    "ru": "За десять минут пост набрал двести репостов, а комментарии становились довольно агрессивными.",
+    "words": {
+     "within": "за",
+     "ten": "десять",
+     "minutes": "минут",
+     "it": "пост",
+     "had": "набрал",
+     "two": "двести",
+     "hundred": "(часть числа)",
+     "shares": "репостов",
+     "and": "а",
+     "comments": "комментарии",
+     "were": "становились",
+     "getting": "(часть глагола)",
+     "pretty": "довольно",
+     "hostile": "агрессивными"
+    },
+    "phrases": [
+     {
+      "text": "getting pretty hostile",
+      "ru": "становились довольно агрессивными"
+     }
+    ]
+   },
+   {
+    "text": "Somebody wanted to march to City Hall with signs.",
+    "ru": "Кто-то предложил пойти с плакатами к мэрии.",
+    "words": {
+     "somebody": "кто-то",
+     "wanted": "предложил",
+     "to": "(частица)",
+     "march": "пойти маршем",
+     "city": "городскую",
+     "hall": "мэрию",
+     "with": "с",
+     "signs": "плакатами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya was kind of proud of the sheer number of angry people.",
+    "ru": "Мая немного гордилась таким количеством злых людей.",
+    "words": {
+     "maya": "Мая",
+     "was": "(вспом. глагол)",
+     "kind": "немного",
+     "of": "(часть фразы)",
+     "proud": "гордилась",
+     "sheer": "таким",
+     "number": "количеством",
+     "angry": "злых",
+     "people": "людей"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "немного"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then someone knocked.",
+    "ru": "Тут кто-то постучал.",
+    "words": {
+     "then": "тут",
+     "someone": "кто-то",
+     "knocked": "постучал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was Mr. Daniels, with his dog and best companion, Biscuit.",
+    "ru": "Это был мистер Дэниелс со своей собакой и лучшим другом Бисквитом.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "with": "со",
+     "his": "своей",
+     "dog": "собакой",
+     "and": "и",
+     "best": "лучшим",
+     "companion": "другом",
+     "biscuit": "Бисквитом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm returning your dish, Leo.",
+    "ru": "«Я принёс твою тарелку, Лео.",
+    "words": {
+     "i'm": "я",
+     "returning": "принёс обратно",
+     "your": "твою",
+     "dish": "тарелку",
+     "leo": "Лео"
+    },
+    "phrases": [
+     {
+      "text": "returning your dish",
+      "ru": "принёс обратно твою тарелку"
+     }
+    ]
+   },
+   {
+    "text": "That lasagna was incredible.\"",
+    "ru": "Та лазанья была потрясающая».",
+    "words": {
+     "that": "та",
+     "lasagna": "лазанья",
+     "was": "была",
+     "incredible": "потрясающая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Mr. Daniels, come in!",
+    "ru": "«Мистер Дэниелс, заходите!",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "come": "заходите",
+     "in": "(часть глагола)"
+    },
+    "phrases": [
+     {
+      "text": "come in",
+      "ru": "заходите"
+     }
+    ]
+   },
+   {
+    "text": "They're destroying our library!\"",
+    "ru": "Они уничтожают нашу библиотеку!»",
+    "words": {
+     "they're": "они",
+     "destroying": "уничтожают",
+     "our": "нашу",
+     "library": "библиотеку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya held up her phone.",
+    "ru": "Мая подняла телефон.",
+    "words": {
+     "maya": "Мая",
+     "held": "подняла",
+     "up": "(часть глагола)",
+     "her": "свой",
+     "phone": "телефон"
+    },
+    "phrases": [
+     {
+      "text": "held up",
+      "ru": "подняла"
+     }
+    ]
+   },
+   {
+    "text": "He put on his glasses and read for a minute.",
+    "ru": "Он надел очки и минуту читал.",
+    "words": {
+     "he": "он",
+     "put": "надел",
+     "on": "(часть глагола)",
+     "his": "свои",
+     "glasses": "очки",
+     "and": "и",
+     "read": "читал",
+     "for": "(предлог)",
+     "minute": "минуту"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "надел"
+     }
+    ]
+   },
+   {
+    "text": "\"Who posted this?\"",
+    "ru": "«Кто это опубликовал?»",
+    "words": {
+     "who": "кто",
+     "posted": "опубликовал",
+     "this": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A page called Austin Daily Truth.\"",
+    "ru": "«Страница под названием «Austin Daily Truth».»",
+    "words": {
+     "page": "страница",
+     "called": "под названием",
+     "austin": "Остин",
+     "daily": "Daily",
+     "truth": "Truth"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Never heard of it.",
+    "ru": "«Никогда о ней не слышал.",
+    "words": {
+     "never": "никогда",
+     "heard": "слышал",
+     "of": "о",
+     "it": "ней"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And look at the letter.",
+    "ru": "И посмотри на письмо.",
+    "words": {
+     "and": "и",
+     "look": "посмотри",
+     "at": "на",
+     "letter": "письмо"
+    },
+    "phrases": [
+     {
+      "text": "look at",
+      "ru": "посмотри на"
+     }
+    ]
+   },
+   {
+    "text": "The mayor's name doesn't correspond to the real one.",
+    "ru": "Имя мэра не совпадает с настоящим.",
+    "words": {
+     "mayor's": "мэра",
+     "name": "имя",
+     "doesn't": "не",
+     "correspond": "совпадает",
+     "to": "с",
+     "real": "настоящим",
+     "one": "(замещает имя)"
+    },
+    "phrases": [
+     {
+      "text": "correspond to",
+      "ru": "совпадает с"
+     }
+    ]
+   },
+   {
+    "text": "They spelled it wrong.\"",
+    "ru": "Имя написали с ошибкой».",
+    "words": {
+     "they": "его",
+     "spelled": "написали",
+     "it": "(имя)",
+     "wrong": "с ошибкой"
+    },
+    "phrases": [
+     {
+      "text": "spelled it wrong",
+      "ru": "написали с ошибкой"
+     }
+    ]
+   },
+   {
+    "text": "Maya squinted.",
+    "ru": "Мая прищурилась.",
+    "words": {
+     "maya": "Мая",
+     "squinted": "прищурилась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh no.\"",
+    "ru": "«О нет».",
+    "words": {
+     "oh": "ох",
+     "no": "нет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I taught history for thirty years,\" he said.",
+    "ru": "«Я тридцать лет преподавал историю», — сказал он.",
+    "words": {
+     "i": "я",
+     "taught": "преподавал",
+     "history": "историю",
+     "for": "в течение",
+     "thirty": "тридцать",
+     "years": "лет",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"First rule: find the original source.\"",
+    "ru": "«Первое правило: найди первоисточник.»",
+    "words": {
+     "first": "первое",
+     "rule": "правило",
+     "find": "найди",
+     "original": "первоначальный",
+     "source": "источник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo grabbed his laptop, and they started to probe around the city's website.",
+    "ru": "Лео схватил ноутбук, и они стали искать информацию на сайте города.",
+    "words": {
+     "leo": "Лео",
+     "grabbed": "схватил",
+     "his": "свой",
+     "laptop": "ноутбук",
+     "and": "и",
+     "they": "они",
+     "started": "стали",
+     "to": "(частица)",
+     "probe": "искать",
+     "around": "по",
+     "city's": "городскому",
+     "website": "сайту"
+    },
+    "phrases": [
+     {
+      "text": "probe around",
+      "ru": "искать по"
+     }
+    ]
+   },
+   {
+    "text": "There was nothing about a garage.",
+    "ru": "Про гараж ничего не было.",
+    "words": {
+     "there": "там",
+     "was": "было",
+     "nothing": "ничего",
+     "about": "про",
+     "garage": "гараж"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Instead, there was a real article.",
+    "ru": "Вместо этого нашлась настоящая статья.",
+    "words": {
+     "instead": "вместо этого",
+     "there": "нашлась",
+     "was": "(часть глагола)",
+     "real": "настоящая",
+     "article": "статья"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The city had pledged money for a new roof and a bigger kids' section, and the budget allocation was right there.",
+    "ru": "Город выделил деньги на новую крышу и расширенный детский отдел, и распределение бюджета было указано прямо там.",
+    "words": {
+     "city": "город",
+     "had": "(вспом. глагол)",
+     "pledged": "выделил",
+     "money": "деньги",
+     "for": "на",
+     "new": "новую",
+     "roof": "крышу",
+     "and": "и",
+     "bigger": "расширенный",
+     "kids": "детский",
+     "section": "отдел",
+     "budget": "бюджета",
+     "allocation": "распределение",
+     "was": "было",
+     "right": "прямо",
+     "there": "там"
+    },
+    "phrases": [
+     {
+      "text": "right there",
+      "ru": "прямо там"
+     }
+    ]
+   },
+   {
+    "text": "The library board would oversee the whole project.",
+    "ru": "Совет библиотеки будет контролировать весь проект.",
+    "words": {
+     "library": "библиотеки",
+     "board": "совет",
+     "would": "будет",
+     "oversee": "контролировать",
+     "whole": "весь",
+     "project": "проект"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Somebody forged that letter,\" Leo said.",
+    "ru": "«Кто-то подделал это письмо», — сказал Лео.",
+    "words": {
+     "somebody": "кто-то",
+     "forged": "подделал",
+     "that": "это",
+     "letter": "письмо",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's just bait for clicks.\"",
+    "ru": "«Это просто приманка ради кликов».",
+    "words": {
+     "it's": "это",
+     "just": "просто",
+     "bait": "приманка",
+     "for": "ради",
+     "clicks": "кликов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya's stomach dropped.",
+    "ru": "У Маи всё внутри похолодело.",
+    "words": {
+     "maya's": "у Маи",
+     "stomach": "внутри",
+     "dropped": "похолодело"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Forty people signed my petition.",
+    "ru": "«Сорок человек подписали мою петицию.",
+    "words": {
+     "forty": "сорок",
+     "people": "человек",
+     "signed": "подписали",
+     "my": "мою",
+     "petition": "петицию"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I feel like I betrayed everybody who trusted me.",
+    "ru": "Такое ощущение, что я предала всех, кто мне доверял.",
+    "words": {
+     "i": "я",
+     "feel": "ощущение",
+     "like": "что",
+     "betrayed": "предала",
+     "everybody": "всех",
+     "who": "кто",
+     "trusted": "доверял",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "feel like",
+      "ru": "такое ощущение, что"
+     }
+    ]
+   },
+   {
+    "text": "My conscience is killing me.\"",
+    "ru": "Совесть меня заедает».",
+    "words": {
+     "my": "совесть",
+     "conscience": "совесть",
+     "is": "меня",
+     "killing": "заедает",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "is killing me",
+      "ru": "заедает"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"It happens to everyone,\" Mr. Daniels said.",
+    "ru": "«Это случается со всеми», — сказал мистер Дэниелс.",
+    "words": {
+     "it": "это",
+     "happens": "случается",
+     "to": "с",
+     "everyone": "всеми",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Fake stories work because they make you angry fast.",
+    "ru": "«Фейковые истории работают, потому что быстро злят.",
+    "words": {
+     "fake": "фейковые",
+     "stories": "истории",
+     "work": "работают",
+     "because": "потому что",
+     "they": "(частица)",
+     "make": "злят",
+     "you": "тебя",
+     "angry": "злым",
+     "fast": "быстро"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And the subtle ones are even worse, like a real photo with a fake caption.\"",
+    "ru": "А самые тонкие — ещё хуже, например настоящее фото с фальшивой подписью».",
+    "words": {
+     "and": "а",
+     "subtle": "тонкие",
+     "ones": "(истории)",
+     "are": "(связка)",
+     "even": "ещё",
+     "worse": "хуже",
+     "like": "например",
+     "real": "настоящее",
+     "photo": "фото",
+     "with": "с",
+     "fake": "фальшивой",
+     "caption": "подписью"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Like that movie we watched, where the whole town believes a rumor,\" Leo said.",
+    "ru": "«Как тот фильм, который мы смотрели, где весь город верит слуху», — сказал Лео.",
+    "words": {
+     "like": "как",
+     "that": "тот",
+     "movie": "фильм",
+     "we": "мы",
+     "watched": "смотрели",
+     "where": "где",
+     "whole": "весь",
+     "town": "город",
+     "believes": "верит",
+     "rumor": "слуху",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The book is better,\" Mr. Daniels said.",
+    "ru": "«Книга лучше», — сказал мистер Дэниелс.",
+    "words": {
+     "book": "книга",
+     "is": "(связка)",
+     "better": "лучше",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The movie is mostly spectacle.",
+    "ru": "«В фильме в основном много зрелищности.",
+    "words": {
+     "movie": "фильм",
+     "is": "(связка)",
+     "mostly": "в основном",
+     "spectacle": "зрелищности"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The book shows how it all starts with one small lie.\"",
+    "ru": "А в книге показано, как всё начинается с одной маленькой лжи».",
+    "words": {
+     "book": "книге",
+     "shows": "показано",
+     "how": "как",
+     "it": "всё",
+     "all": "всё",
+     "starts": "начинается",
+     "with": "с",
+     "one": "одной",
+     "small": "маленькой",
+     "lie": "лжи"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya took a deep breath, deleted her post, and wrote a new one: \"I was wrong.",
+    "ru": "Мая глубоко вздохнула, удалила свой пост и написала новый: «Я ошиблась.",
+    "words": {
+     "maya": "Мая",
+     "took": "(часть фразы)",
+     "deep": "глубоко",
+     "breath": "вздохнула",
+     "deleted": "удалила",
+     "her": "свой",
+     "post": "пост",
+     "and": "и",
+     "wrote": "написала",
+     "new": "новый",
+     "one": "(пост)",
+     "i": "я",
+     "was": "была",
+     "wrong": "неправа"
+    },
+    "phrases": [
+     {
+      "text": "took a deep breath",
+      "ru": "глубоко вздохнула"
+     }
+    ]
+   },
+   {
+    "text": "The library isn't closing.",
+    "ru": "Библиотеку не закрывают.",
+    "words": {
+     "library": "библиотеку",
+     "isn't": "не",
+     "closing": "закрывают"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Here's the real article.",
+    "ru": "Вот настоящая статья.",
+    "words": {
+     "here's": "вот",
+     "real": "настоящая",
+     "article": "статья"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sorry, everybody!\"",
+    "ru": "Простите, всем!»",
+    "words": {
+     "sorry": "простите",
+     "everybody": "всем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Short-term, that's kind of embarrassing,\" Leo said.",
+    "ru": "«В краткосрочной перспективе это немного неловко», — сказал Лео.",
+    "words": {
+     "short-term": "краткосрочной",
+     "that's": "это",
+     "kind": "немного",
+     "of": "(часть фразы)",
+     "embarrassing": "неловко",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "немного"
+     }
+    ]
+   },
+   {
+    "text": "\"Yeah, but it's better than letting the lie keep going.\"",
+    "ru": "«Да, но это лучше, чем позволять лжи продолжаться.»",
+    "words": {
+     "yeah": "да",
+     "but": "но",
+     "it's": "это",
+     "better": "лучше",
+     "than": "чем",
+     "letting": "позволять",
+     "lie": "ложи",
+     "keep": "продолжаться",
+     "going": "(часть глагола)"
+    },
+    "phrases": [
+     {
+      "text": "keep going",
+      "ru": "продолжаться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "An hour later, her new post had three hundred shares.",
+    "ru": "Через час её новый пост собрал триста репостов.",
+    "words": {
+     "hour": "час",
+     "later": "через",
+     "her": "её",
+     "new": "новый",
+     "post": "пост",
+     "had": "собрал",
+     "three": "триста",
+     "hundred": "(часть числа)",
+     "shares": "репостов"
+    },
+    "phrases": [
+     {
+      "text": "an hour later",
+      "ru": "через час"
+     }
+    ]
+   },
+   {
+    "text": "Priya texted: \"Thank you!!",
+    "ru": "Прия написала: «Спасибо!!",
+    "words": {
+     "priya": "Прия",
+     "texted": "написала",
+     "thank": "спасибо",
+     "you": "(часть фразы)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I almost made a sign.\"",
+    "ru": "Я чуть не сделала плакат».",
+    "words": {
+     "i": "я",
+     "almost": "чуть не",
+     "made": "сделала",
+     "sign": "плакат"
+    },
+    "phrases": [
+     {
+      "text": "almost made",
+      "ru": "чуть не сделала"
+     }
+    ]
+   },
+   {
+    "text": "Maya even turned her petition into one that supported the new kids' section, and people kept signing it all afternoon.",
+    "ru": "Мая даже переделала свою петицию в поддержку нового детского отдела, и люди подписывали её весь день.",
+    "words": {
+     "maya": "Мая",
+     "even": "даже",
+     "turned": "переделала",
+     "her": "свою",
+     "petition": "петицию",
+     "into": "в",
+     "one": "(петицию)",
+     "that": "которая",
+     "supported": "поддерживала",
+     "new": "новый",
+     "kids": "детский",
+     "section": "отдел",
+     "and": "и",
+     "people": "люди",
+     "kept": "продолжали",
+     "signing": "подписывать",
+     "it": "её",
+     "all": "весь",
+     "afternoon": "день"
+    },
+    "phrases": [
+     {
+      "text": "kept signing",
+      "ru": "продолжали подписывать"
+     },
+     {
+      "text": "all afternoon",
+      "ru": "весь день"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"New house rule,\" Leo said.",
+    "ru": "«Новое домашнее правило», — сказал Лео.",
+    "words": {
+     "new": "новое",
+     "house": "домашнее",
+     "rule": "правило",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Ten minutes and one real source before anybody shares anything.",
+    "ru": "«Десять минут и один настоящий источник, прежде чем кто-либо что-то выложит.",
+    "words": {
+     "ten": "десять",
+     "minutes": "минут",
+     "and": "и",
+     "one": "один",
+     "real": "настоящий",
+     "source": "источник",
+     "before": "прежде чем",
+     "anybody": "кто-либо",
+     "shares": "выложит",
+     "anything": "что-либо"
+    },
+    "phrases": [
+     {
+      "text": "before anybody",
+      "ru": "прежде чем кто-либо"
+     }
+    ]
+   },
+   {
+    "text": "And I'll enforce it.\"",
+    "ru": "И я буду это контролировать».",
+    "words": {
+     "and": "и",
+     "i'll": "я",
+     "enforce": "буду контролировать",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "enforce it",
+      "ru": "буду это контролировать"
+     }
+    ]
+   },
+   {
+    "text": "\"Deal,\" Maya said.",
+    "ru": "«Договорились», — сказала Мая.",
+    "words": {
+     "deal": "договорились",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels smiled.",
+    "ru": "Мистер Дэниелс улыбнулся.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "smiled": "улыбнулся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's the best legacy a teacher could ask for.\"",
+    "ru": "«Это лучшее наследие, о котором может мечтать учитель».",
+    "words": {
+     "that's": "это",
+     "best": "лучшее",
+     "legacy": "наследие",
+     "teacher": "учитель",
+     "could": "может",
+     "ask": "мечтать",
+     "for": "о"
+    },
+    "phrases": [
+     {
+      "text": "could ask for",
+      "ru": "может мечтать о"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit barked, like he agreed.",
+    "ru": "Бисквит гавкнул, будто соглашаясь.",
+    "words": {
+     "biscuit": "Бисквит",
+     "barked": "гавкнул",
+     "like": "будто",
+     "he": "он",
+     "agreed": "соглашаясь"
+    },
+    "phrases": [
+     {
+      "text": "like he agreed",
+      "ru": "будто соглашаясь"
+     }
+    ]
+   }
+  ]
+ ]
+}

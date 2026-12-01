@@ -1,0 +1,1205 @@
+{
+ "id": "the-gray-button",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya had a big week at work.",
+    "ru": "У Майи выдалась напряжённая неделя на работе.",
+    "words": {
+     "maya": "Майя",
+     "had": "выдалась",
+     "big": "напряжённая",
+     "week": "неделя",
+     "at": "на",
+     "work": "работе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was building a new website for the Eastside Garden Club, a small organization that teaches people how to grow their own food in the city.",
+    "ru": "Она делала новый сайт для Садового клуба Истсайда — небольшой организации, которая учит горожан выращивать собственную еду.",
+    "words": {
+     "she": "Она",
+     "was": "делала",
+     "building": "делала",
+     "new": "новый",
+     "website": "сайт",
+     "for": "для",
+     "eastside": "Истсайда",
+     "garden": "Садового",
+     "club": "клуба",
+     "small": "небольшой",
+     "organization": "организации",
+     "that": "которая",
+     "teaches": "учит",
+     "people": "горожан",
+     "how": "как",
+     "to": "(частица)",
+     "grow": "выращивать",
+     "their": "собственную",
+     "own": "собственную",
+     "food": "еду",
+     "in": "в",
+     "city": "городе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The old site was pretty old-fashioned.",
+    "ru": "Старый сайт был довольно устаревшим.",
+    "words": {
+     "old": "старый",
+     "site": "сайт",
+     "was": "был",
+     "pretty": "довольно",
+     "old-fashioned": "устаревшим"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It looked like it came from 2003.",
+    "ru": "Он выглядел так, будто его сделали в 2003 году.",
+    "words": {
+     "it": "Он",
+     "looked": "выглядел",
+     "like": "так, будто",
+     "came": "сделали",
+     "from": "в"
+    },
+    "phrases": [
+     {
+      "text": "looked like",
+      "ru": "выглядел так, будто"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Monday, Priya made an announcement at the team meeting.",
+    "ru": "В понедельник Прия объявила на совещании команды.",
+    "words": {
+     "on": "в",
+     "monday": "понедельник",
+     "priya": "Прия",
+     "made": "объявила",
+     "announcement": "объявила",
+     "at": "на",
+     "team": "команды",
+     "meeting": "совещании"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The club wants to see a demo on Friday,\" she said.",
+    "ru": "«Клуб хочет посмотреть демо в пятницу», — сказала она.",
+    "words": {
+     "club": "Клуб",
+     "wants": "хочет",
+     "to": "(частица)",
+     "see": "посмотреть",
+     "demo": "демо",
+     "on": "в",
+     "friday": "пятницу",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Are we going to be ready?\"",
+    "ru": "«Мы успеем подготовиться?»",
+    "words": {
+     "are": "(вспом. глагол)",
+     "we": "мы",
+     "going": "собираемся",
+     "to": "(частица)",
+     "be": "быть",
+     "ready": "готовыми"
+    },
+    "phrases": [
+     {
+      "text": "going to be",
+      "ru": "собираемся"
+     }
+    ]
+   },
+   {
+    "text": "\"Sure,\" Maya said.",
+    "ru": "«Конечно», — ответила Майя.",
+    "words": {
+     "sure": "Конечно",
+     "maya": "Майя",
+     "said": "ответила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Totally.\"",
+    "ru": "«Ещё как».",
+    "words": {
+     "totally": "ещё как"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She wasn't sure at all.",
+    "ru": "Она совсем не была в этом уверена.",
+    "words": {
+     "she": "Она",
+     "wasn't": "не была",
+     "sure": "уверена",
+     "at": "в",
+     "all": "совсем"
+    },
+    "phrases": [
+     {
+      "text": "at all",
+      "ru": "совсем"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "By Wednesday, she'd finished the home page.",
+    "ru": "К среде она закончила главную страницу.",
+    "words": {
+     "by": "к",
+     "wednesday": "среде",
+     "she'd": "она",
+     "finished": "закончила",
+     "home": "главную",
+     "page": "страницу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She'd also done a quick analysis of the old site, and the numbers were bad.",
+    "ru": "Она также быстро проанализировала старый сайт, и цифры были плохими.",
+    "words": {
+     "she'd": "она",
+     "also": "также",
+     "done": "проанализировала",
+     "quick": "быстро",
+     "analysis": "проанализировала",
+     "of": "(предлог)",
+     "old": "старый",
+     "site": "сайт",
+     "and": "и",
+     "numbers": "цифры",
+     "were": "были",
+     "bad": "плохими"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Almost everybody gives up on the sign-up form,\" she told Priya.",
+    "ru": "«Почти все бросают заполнять форму регистрации», — сказала она Прии.",
+    "words": {
+     "almost": "почти",
+     "everybody": "все",
+     "gives": "бросают",
+     "up": "(часть фразы)",
+     "on": "на",
+     "sign-up": "регистрации",
+     "form": "форму",
+     "she": "она",
+     "told": "сказала",
+     "priya": "Прии"
+    },
+    "phrases": [
+     {
+      "text": "gives up on",
+      "ru": "бросают"
+     }
+    ]
+   },
+   {
+    "text": "\"Sixty percent!\"",
+    "ru": "«Шестьдесят процентов!»",
+    "words": {
+     "sixty": "Шестьдесят",
+     "percent": "процентов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wow.",
+    "ru": "«Ого.",
+    "words": {
+     "wow": "Ого"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Why?\"",
+    "ru": "Почему?»",
+    "words": {
+     "why": "Почему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have no idea.",
+    "ru": "«Понятия не имею.",
+    "words": {
+     "i": "я",
+     "have": "(вспом. глагол)",
+     "no": "не",
+     "idea": "имею"
+    },
+    "phrases": [
+     {
+      "text": "no idea",
+      "ru": "понятия не имею"
+     }
+    ]
+   },
+   {
+    "text": "I need a real person to try it.",
+    "ru": "Мне нужен живой человек, чтобы это попробовать.",
+    "words": {
+     "i": "Мне",
+     "need": "нужен",
+     "real": "живой",
+     "person": "человек",
+     "to": "чтобы",
+     "try": "попробовать",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I know the site too well.",
+    "ru": "Я слишком хорошо знаю сайт.",
+    "words": {
+     "i": "Я",
+     "know": "знаю",
+     "site": "сайт",
+     "too": "слишком",
+     "well": "хорошо"
+    },
+    "phrases": [
+     {
+      "text": "too well",
+      "ru": "слишком хорошо"
+     }
+    ]
+   },
+   {
+    "text": "That's the disadvantage of being the designer.\"",
+    "ru": "Это минус того, что ты дизайнер».",
+    "words": {
+     "that's": "Это",
+     "disadvantage": "минус",
+     "of": "того, что",
+     "being": "ты",
+     "designer": "дизайнер"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So that night she walked next door.",
+    "ru": "Поэтому в тот вечер она пошла к соседу.",
+    "words": {
+     "so": "Поэтому",
+     "that": "тот",
+     "night": "вечер",
+     "she": "она",
+     "walked": "пошла",
+     "next": "к",
+     "door": "соседу"
+    },
+    "phrases": [
+     {
+      "text": "next door",
+      "ru": "к соседу"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels was on his porch with Biscuit.",
+    "ru": "Мистер Дэниелс сидел на крыльце с Бисквитом.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "сидел",
+     "on": "на",
+     "his": "своём",
+     "porch": "крыльце",
+     "with": "с",
+     "biscuit": "Бисквитом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Can I ask you for a favor?\" Maya said.",
+    "ru": "«Можно попросить тебя об одолжении?» — спросила Майя.",
+    "words": {
+     "can": "можно",
+     "i": "(частица)",
+     "ask": "попросить",
+     "you": "тебя",
+     "for": "об",
+     "favor": "одолжении",
+     "maya": "Майя",
+     "said": "спросила"
+    },
+    "phrases": [
+     {
+      "text": "ask you for a favor",
+      "ru": "попросить об одолжении"
+     }
+    ]
+   },
+   {
+    "text": "\"Can you test my new website?\"",
+    "ru": "«Можешь протестировать мой новый сайт?»",
+    "words": {
+     "can": "Можешь",
+     "you": "(частица)",
+     "test": "протестировать",
+     "my": "мой",
+     "new": "новый",
+     "website": "сайт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Me?",
+    "ru": "«Я?",
+    "words": {
+     "me": "Я"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm seventy.",
+    "ru": "Мне семьдесят.",
+    "words": {
+     "i'm": "Мне",
+     "seventy": "семьдесят"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm not exactly qualified.",
+    "ru": "Я не особо подхожу для этого.",
+    "words": {
+     "i'm": "Я",
+     "not": "не",
+     "exactly": "особо",
+     "qualified": "подхожу для этого"
+    },
+    "phrases": [
+     {
+      "text": "not exactly",
+      "ru": "не особо"
+     }
+    ]
+   },
+   {
+    "text": "I barely know how to use the web.\"",
+    "ru": "Я едва умею пользоваться интернетом».",
+    "words": {
+     "i": "Я",
+     "barely": "едва",
+     "know": "умею",
+     "how": "(частица)",
+     "to": "(частица)",
+     "use": "пользоваться",
+     "web": "интернетом"
+    },
+    "phrases": [
+     {
+      "text": "barely know how to",
+      "ru": "едва умею"
+     }
+    ]
+   },
+   {
+    "text": "\"That's why you're perfect.",
+    "ru": "«Поэтому ты и подходишь идеально.",
+    "words": {
+     "that's": "Поэтому",
+     "why": "ты",
+     "you're": "ты",
+     "perfect": "идеально"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You don't need any special knowledge.\"",
+    "ru": "Никаких особых знаний не нужно».",
+    "words": {
+     "you": "(частица)",
+     "don't": "не",
+     "need": "нужно",
+     "any": "никаких",
+     "special": "особых",
+     "knowledge": "знаний"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay,\" he said.",
+    "ru": "«Ладно», — сказал он.",
+    "words": {
+     "okay": "Ладно",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But in exchange, you get the first tomato I grow.\"",
+    "ru": "«Но взамен ты получишь первый помидор, который я вырощу».",
+    "words": {
+     "but": "Но",
+     "in": "взамен",
+     "exchange": "взамен",
+     "you": "ты",
+     "get": "получишь",
+     "first": "первый",
+     "tomato": "помидор",
+     "i": "который я",
+     "grow": "вырощу"
+    },
+    "phrases": [
+     {
+      "text": "in exchange",
+      "ru": "взамен"
+     }
+    ]
+   },
+   {
+    "text": "\"Deal.\"",
+    "ru": "«По рукам».",
+    "words": {
+     "deal": "По рукам"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "He put on his glasses and started clicking.",
+    "ru": "Он надел очки и начал кликать.",
+    "words": {
+     "he": "Он",
+     "put": "надел",
+     "on": "(часть фразы)",
+     "his": "свои",
+     "glasses": "очки",
+     "and": "и",
+     "started": "начал",
+     "clicking": "кликать"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "надел"
+     }
+    ]
+   },
+   {
+    "text": "The porch had a nice, quiet atmosphere, except for Biscuit snoring.",
+    "ru": "На крыльце было приятно и тихо, если не считать храпа Бисквита.",
+    "words": {
+     "porch": "крыльце",
+     "had": "было",
+     "nice": "приятно",
+     "quiet": "тихо",
+     "atmosphere": "обстановка",
+     "except": "если не считать",
+     "for": "(часть фразы)",
+     "biscuit": "Бисквита",
+     "snoring": "храпа"
+    },
+    "phrases": [
+     {
+      "text": "except for",
+      "ru": "если не считать"
+     }
+    ]
+   },
+   {
+    "text": "Then Mr. Daniels stopped.",
+    "ru": "Тут мистер Дэниелс остановился.",
+    "words": {
+     "then": "Тут",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "stopped": "остановился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It says, 'Enter your garden preference.'",
+    "ru": "«Тут написано: „Укажите ваши предпочтения по саду“.",
+    "words": {
+     "it": "Тут",
+     "says": "написано",
+     "enter": "Укажите",
+     "your": "ваши",
+     "garden": "по саду",
+     "preference": "предпочтения"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What does that mean?",
+    "ru": "Что это значит?",
+    "words": {
+     "what": "Что",
+     "does": "(вспом. глагол)",
+     "that": "это",
+     "mean": "значит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Do I want good soil?",
+    "ru": "Мне нужна хорошая почва?",
+    "words": {
+     "do": "(вспом. глагол)",
+     "i": "Мне",
+     "want": "нужна",
+     "good": "хорошая",
+     "soil": "почва"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A sunny spot?\"",
+    "ru": "Солнечное место?»",
+    "words": {
+     "sunny": "Солнечное",
+     "spot": "место"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It means a plot or a pot.\"",
+    "ru": "«Это значит — грядку или горшок».",
+    "words": {
+     "it": "Это",
+     "means": "значит",
+     "plot": "грядку",
+     "or": "или",
+     "pot": "горшок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Then why doesn't it just say that?\" Maya wrote that down.",
+    "ru": "«Тогда почему бы просто так и не написать?» Майя записала это.",
+    "words": {
+     "then": "Тогда",
+     "why": "почему",
+     "doesn't": "(вспом. глагол)",
+     "it": "бы",
+     "just": "просто",
+     "say": "написать",
+     "that": "так",
+     "maya": "Майя",
+     "wrote": "записала",
+     "down": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "wrote that down",
+      "ru": "записала это"
+     }
+    ]
+   },
+   {
+    "text": "Good question.",
+    "ru": "Хороший вопрос.",
+    "words": {
+     "good": "Хороший",
+     "question": "вопрос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And where's the button?\" he asked.",
+    "ru": "«А где кнопка?» — спросил он.",
+    "words": {
+     "and": "А",
+     "where's": "где",
+     "button": "кнопка",
+     "he": "он",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I filled everything out, and now nothing happens.\"",
+    "ru": "«Я всё заполнил, но ничего не происходит».",
+    "words": {
+     "i": "Я",
+     "filled": "заполнил",
+     "everything": "всё",
+     "out": "(часть фразы)",
+     "and": "но",
+     "now": "ничего",
+     "nothing": "ничего",
+     "happens": "происходит"
+    },
+    "phrases": [
+     {
+      "text": "filled everything out",
+      "ru": "заполнил всё"
+     }
+    ]
+   },
+   {
+    "text": "\"It's right there, at the bottom.",
+    "ru": "«Она прямо там, внизу.",
+    "words": {
+     "it's": "Она",
+     "right": "прямо",
+     "there": "там",
+     "at": "(часть фразы)",
+     "bottom": "внизу"
+    },
+    "phrases": [
+     {
+      "text": "right there",
+      "ru": "прямо там"
+     }
+    ]
+   },
+   {
+    "text": "The light gray one.\"",
+    "ru": "Светло-серая».",
+    "words": {
+     "light": "Светло-",
+     "gray": "серая",
+     "one": "(часть фразы)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's a button?",
+    "ru": "«Это кнопка?",
+    "words": {
+     "that's": "Это",
+     "button": "кнопка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I thought it was turned off.\"",
+    "ru": "Я думал, она выключена».",
+    "words": {
+     "i": "Я",
+     "thought": "думал",
+     "it": "она",
+     "was": "(вспом. глагол)",
+     "turned": "выключена",
+     "off": "выключена"
+    },
+    "phrases": [
+     {
+      "text": "turned off",
+      "ru": "выключена"
+     }
+    ]
+   },
+   {
+    "text": "He frowned.",
+    "ru": "Он нахмурился.",
+    "words": {
+     "he": "Он",
+     "frowned": "нахмурился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Am I stupid?\"",
+    "ru": "«Я что, тупой?»",
+    "words": {
+     "am": "(вспом. глагол)",
+     "i": "я",
+     "stupid": "тупой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No!",
+    "ru": "«Нет!",
+    "words": {
+     "no": "Нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's the design.",
+    "ru": "Дело в дизайне.",
+    "words": {
+     "it's": "Дело",
+     "design": "дизайне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's so light it barely exists.\"",
+    "ru": "Она такая светлая, что почти не видна».",
+    "words": {
+     "it's": "Она",
+     "so": "такая",
+     "light": "светлая",
+     "it": "(часть фразы)",
+     "barely": "почти",
+     "exists": "видна"
+    },
+    "phrases": [
+     {
+      "text": "barely exists",
+      "ru": "почти не видна"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya worked late on Thursday.",
+    "ru": "В четверг Майя работала допоздна.",
+    "words": {
+     "maya": "Майя",
+     "worked": "работала",
+     "late": "допоздна",
+     "on": "в",
+     "thursday": "четверг"
+    },
+    "phrases": [
+     {
+      "text": "worked late",
+      "ru": "работала допоздна"
+     }
+    ]
+   },
+   {
+    "text": "The old design leaned heavily on light gray text, so she made the button bright green.",
+    "ru": "В старом дизайне текст был в основном светло-серым, поэтому она сделала кнопку яркой, зелёной.",
+    "words": {
+     "old": "старом",
+     "design": "дизайне",
+     "leaned": "был",
+     "heavily": "в основном",
+     "on": "(часть фразы)",
+     "light": "светло-",
+     "gray": "серым",
+     "text": "текст",
+     "so": "поэтому",
+     "she": "она",
+     "made": "сделала",
+     "button": "кнопку",
+     "bright": "яркой",
+     "green": "зелёной"
+    },
+    "phrases": [
+     {
+      "text": "leaned heavily on",
+      "ru": "в основном"
+     }
+    ]
+   },
+   {
+    "text": "She cut the form from eight fields to four.",
+    "ru": "Она сократила форму с восьми полей до четырёх.",
+    "words": {
+     "she": "Она",
+     "cut": "сократила",
+     "form": "форму",
+     "from": "с",
+     "eight": "восьми",
+     "fields": "полей",
+     "to": "до",
+     "four": "четырёх"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She changed \"garden preference\" to \"Do you want a plot or a pot?\"",
+    "ru": "Она поменяла «Укажите предпочтения по саду» на «Вам нужна грядка или горшок?»",
+    "words": {
+     "she": "Она",
+     "changed": "поменяла",
+     "garden": "по саду",
+     "preference": "предпочтения",
+     "to": "на",
+     "do": "(вспом. глагол)",
+     "you": "Вам",
+     "want": "нужна",
+     "plot": "грядка",
+     "or": "или",
+     "pot": "горшок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Similarly, she rewrote all the other fancy labels in plain English.",
+    "ru": "Точно так же она переписала все остальные вычурные подписи простым английским языком.",
+    "words": {
+     "similarly": "Точно так же",
+     "she": "она",
+     "rewrote": "переписала",
+     "all": "все",
+     "other": "остальные",
+     "fancy": "вычурные",
+     "labels": "подписи",
+     "in": "(предлог)",
+     "plain": "простым",
+     "english": "английским языком"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya stopped by her desk.",
+    "ru": "Прия заглянула к её столу.",
+    "words": {
+     "priya": "Прия",
+     "stopped": "заглянула",
+     "by": "к",
+     "her": "её",
+     "desk": "столу"
+    },
+    "phrases": [
+     {
+      "text": "stopped by",
+      "ru": "заглянула"
+     }
+    ]
+   },
+   {
+    "text": "\"You're still here?\"",
+    "ru": "«Ты всё ещё здесь?»",
+    "words": {
+     "you're": "Ты",
+     "still": "всё ещё",
+     "here": "здесь"
+    },
+    "phrases": [
+     {
+      "text": "still here",
+      "ru": "всё ещё здесь"
+     }
+    ]
+   },
+   {
+    "text": "\"I want to get this right.",
+    "ru": "«Я хочу, чтобы всё получилось правильно.",
+    "words": {
+     "i": "Я",
+     "want": "хочу",
+     "to": "(частица)",
+     "get": "получилось",
+     "this": "всё",
+     "right": "правильно"
+    },
+    "phrases": [
+     {
+      "text": "get this right",
+      "ru": "получилось правильно"
+     }
+    ]
+   },
+   {
+    "text": "The rest of the page can remain the same, but the form has to be a proper form.\"",
+    "ru": "Остальная часть страницы может остаться прежней, но форма должна быть нормальной формой».",
+    "words": {
+     "rest": "Остальная часть",
+     "of": "(часть фразы)",
+     "page": "страницы",
+     "can": "может",
+     "remain": "остаться",
+     "same": "прежней",
+     "but": "но",
+     "form": "форма",
+     "has": "должна",
+     "to": "(частица)",
+     "be": "быть",
+     "proper": "нормальной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Want me to ask the development team to help?\"",
+    "ru": "«Хочешь, я попрошу команду разработки помочь?»",
+    "words": {
+     "want": "Хочешь",
+     "me": "я",
+     "to": "(частица)",
+     "ask": "попрошу",
+     "development": "разработки",
+     "team": "команду",
+     "help": "помочь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yes, please!\"",
+    "ru": "«Да, пожалуйста!»",
+    "words": {
+     "yes": "Да",
+     "please": "пожалуйста"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Friday, Ms. Ortiz, the club president, clicked through the new site.",
+    "ru": "В пятницу госпожа Ортис, президент клуба, пролистала новый сайт.",
+    "words": {
+     "on": "в",
+     "friday": "пятницу",
+     "ms": "госпожа",
+     "ortiz": "Ортис",
+     "club": "клуба",
+     "president": "президент",
+     "clicked": "пролистала",
+     "through": "(часть фразы)",
+     "new": "новый",
+     "site": "сайт"
+    },
+    "phrases": [
+     {
+      "text": "clicked through",
+      "ru": "пролистала"
+     }
+    ]
+   },
+   {
+    "text": "\"This is so much easier,\" she said.",
+    "ru": "«Это намного проще», — сказала она.",
+    "words": {
+     "this": "Это",
+     "is": "(связка)",
+     "so": "намного",
+     "much": "намного",
+     "easier": "проще",
+     "she": "сказала",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We really want to promote our spring classes, and now people can actually sign up and participate.\"",
+    "ru": "«Мы очень хотим продвигать наши весенние занятия, и теперь люди могут реально записаться и участвовать.",
+    "words": {
+     "we": "Мы",
+     "really": "очень",
+     "want": "хотим",
+     "to": "(частица)",
+     "promote": "продвигать",
+     "our": "наши",
+     "spring": "весенние",
+     "classes": "занятия",
+     "and": "и",
+     "now": "теперь",
+     "people": "люди",
+     "can": "могут",
+     "actually": "реально",
+     "sign": "записаться",
+     "up": "(часть фразы)",
+     "participate": "участвовать"
+    },
+    "phrases": [
+     {
+      "text": "sign up",
+      "ru": "записаться"
+     }
+    ]
+   },
+   {
+    "text": "She smiled at the photos.",
+    "ru": "Она улыбнулась фотографиям.",
+    "words": {
+     "she": "Она",
+     "smiled": "улыбнулась",
+     "at": "(предлог)",
+     "photos": "фотографиям"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Look at all the vegetables our gardens produce!\"",
+    "ru": "«Посмотрите, сколько овощей дают наши огороды!»",
+    "words": {
+     "look": "Посмотрите",
+     "at": "на",
+     "all": "сколько",
+     "vegetables": "овощей",
+     "our": "наши",
+     "gardens": "огороды",
+     "produce": "дают"
+    },
+    "phrases": [
+     {
+      "text": "look at",
+      "ru": "посмотрите на"
+     }
+    ]
+   },
+   {
+    "text": "\"Thanks,\" Maya said.",
+    "ru": "«Спасибо», — сказала Майя.",
+    "words": {
+     "thanks": "Спасибо",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, a neighbor helped a lot.\"",
+    "ru": "«Честно говоря, соседка очень помогла».",
+    "words": {
+     "honestly": "Честно говоря",
+     "neighbor": "соседка",
+     "helped": "помогла",
+     "lot": "очень"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "очень"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Within a week, forty people had signed up.",
+    "ru": "За неделю записалось сорок человек.",
+    "words": {
+     "within": "За",
+     "week": "неделю",
+     "forty": "сорок",
+     "people": "человек",
+     "had": "(вспом. глагол)",
+     "signed": "записалось",
+     "up": "(часть фразы)"
+    },
+    "phrases": [
+     {
+      "text": "signed up",
+      "ru": "записалось"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels was number one.",
+    "ru": "Мистер Дэниелс был номером первым.",
+    "words": {
+     "mr": "Мистер",
+     "daniels": "Дэниелс",
+     "was": "был",
+     "number": "номером",
+     "one": "первым"
+    },
+    "phrases": [
+     {
+      "text": "number one",
+      "ru": "первым"
+     }
+    ]
+   },
+   {
+    "text": "He picked a small plot, and he's already planning his tomatoes.",
+    "ru": "Он выбрал небольшую грядку и уже планирует свои помидоры.",
+    "words": {
+     "he": "Он",
+     "picked": "выбрал",
+     "small": "небольшую",
+     "plot": "грядку",
+     "and": "и",
+     "he's": "(часть фразы)",
+     "already": "уже",
+     "planning": "планирует",
+     "his": "свои",
+     "tomatoes": "помидоры"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Meanwhile, Biscuit has been digging in the soil like he owns the place.",
+    "ru": "Тем временем Бисквит роет землю так, будто владеет всем участком.",
+    "words": {
+     "meanwhile": "Тем временем",
+     "biscuit": "Бисквит",
+     "has": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "digging": "роет",
+     "in": "(часть фразы)",
+     "soil": "землю",
+     "like": "так, будто",
+     "he": "он",
+     "owns": "владеет",
+     "place": "участком"
+    },
+    "phrases": [
+     {
+      "text": "like he owns the place",
+      "ru": "так, будто владеет всем участком"
+     }
+    ]
+   },
+   {
+    "text": "\"Don't forget my first tomato,\" Maya told him.",
+    "ru": "«Не забудьте про мой первый помидор», — сказала Майя ему.",
+    "words": {
+     "don't": "Не",
+     "forget": "забудьте",
+     "my": "мой",
+     "first": "первый",
+     "tomato": "помидор",
+     "maya": "Майя",
+     "told": "сказала",
+     "him": "ему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I won't,\" Mr. Daniels said.",
+    "ru": "«Не забуду», — ответил мистер Дэниелс.",
+    "words": {
+     "i": "Не",
+     "won't": "забуду",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "ответил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But next time, make the button green on the first try.\"",
+    "ru": "«Но в следующий раз сделайте кнопку зелёной с первой попытки».",
+    "words": {
+     "but": "Но",
+     "next": "в следующий",
+     "time": "раз",
+     "make": "сделайте",
+     "button": "кнопку",
+     "green": "зелёной",
+     "on": "с",
+     "first": "первой",
+     "try": "попытки"
+    },
+    "phrases": [
+     {
+      "text": "on the first try",
+      "ru": "с первой попытки"
+     }
+    ]
+   }
+  ]
+ ]
+}

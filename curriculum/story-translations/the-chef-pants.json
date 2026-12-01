@@ -1,0 +1,957 @@
+{
+ "id": "the-chef-pants",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya and Priya drove eight hours from Austin to Carlsbad Caverns in New Mexico.",
+    "ru": "Мая и Прия проехали восемь часов из Остина до Карлсбадских пещер в Нью-Мексико.",
+    "words": {
+     "maya": "Мая",
+     "and": "и",
+     "priya": "Прия",
+     "drove": "проехали",
+     "eight": "восемь",
+     "hours": "часов",
+     "from": "из",
+     "austin": "Остина",
+     "to": "до",
+     "carlsbad": "Карлсбадских",
+     "caverns": "пещер",
+     "in": "в",
+     "new": "Нью",
+     "mexico": "Мексико"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya had planned the trip for months, and she even had the tickets saved on her tablet.",
+    "ru": "Прия планировала поездку несколько месяцев и даже сохранила билеты на планшете.",
+    "words": {
+     "priya": "Прия",
+     "had": "(вспом. глагол)",
+     "planned": "планировала",
+     "trip": "поездку",
+     "for": "в течение",
+     "months": "месяцев",
+     "and": "и",
+     "she": "она",
+     "even": "даже",
+     "tickets": "билеты",
+     "saved": "сохранила",
+     "on": "на",
+     "her": "свой",
+     "tablet": "планшет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya packed ten minutes before they left.",
+    "ru": "Мая собрала вещи за десять минут до выезда.",
+    "words": {
+     "maya": "Мая",
+     "packed": "собрала вещи",
+     "ten": "десять",
+     "minutes": "минут",
+     "before": "до",
+     "they": "они",
+     "left": "уехали"
+    },
+    "phrases": [
+     {
+      "text": "packed ten minutes before they left",
+      "ru": "собралась в последнюю минуту"
+     }
+    ]
+   },
+   {
+    "text": "\"Did you bring warm clothes?\" Priya asked.",
+    "ru": "— Ты взяла тёплую одежду? — спросила Прия.",
+    "words": {
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "bring": "взяла",
+     "warm": "тёплую",
+     "clothes": "одежду",
+     "priya": "Прия",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's only fifty-six degrees down there.\"",
+    "ru": "Там внизу всего пятьдесят шесть градусов.",
+    "words": {
+     "it's": "там (сейчас) — it is",
+     "only": "всего",
+     "fifty-six": "пятьдесят шесть",
+     "degrees": "градусов",
+     "down": "внизу",
+     "there": "там"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yep, I'm all set,\" Maya said.",
+    "ru": "— Да, у меня всё готово, — сказала Мая.",
+    "words": {
+     "yep": "да",
+     "i'm": "у меня",
+     "all": "всё",
+     "set": "готово",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "all set",
+      "ru": "всё готово"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They got to the hotel around midnight.",
+    "ru": "Они добрались до отеля примерно к полуночи.",
+    "words": {
+     "they": "они",
+     "got": "добрались",
+     "to": "до",
+     "hotel": "отеля",
+     "around": "примерно",
+     "midnight": "полуночи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya opened her bag and froze.",
+    "ru": "Мая открыла сумку и застыла.",
+    "words": {
+     "maya": "Мая",
+     "opened": "открыла",
+     "her": "свою",
+     "bag": "сумку",
+     "and": "и",
+     "froze": "застыла"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Inside was a pair of black-and-white checkered pants.",
+    "ru": "Внутри лежали чёрно-белые клетчатые штаны.",
+    "words": {
+     "inside": "внутри",
+     "was": "лежали",
+     "pair": "пара",
+     "of": "(частица)",
+     "black-and-white": "чёрно-белые",
+     "checkered": "клетчатые",
+     "pants": "штаны"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"These aren't mine,\" she said.",
+    "ru": "— Это не мои, — сказала она.",
+    "words": {
+     "these": "это",
+     "aren't": "не",
+     "mine": "мои",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"These are Leo's chef pants!\"",
+    "ru": "— Это же поварские штаны Лео!",
+    "words": {
+     "these": "это",
+     "are": "же",
+     "leo's": "Лео",
+     "chef": "поварские",
+     "pants": "штаны"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Priya laughed so hard she had to sit down.",
+    "ru": "Прия так смеялась, что ей пришлось сесть.",
+    "words": {
+     "priya": "Прия",
+     "laughed": "смеялась",
+     "so": "так",
+     "hard": "сильно",
+     "she": "ей",
+     "had": "пришлось",
+     "to": "(частица)",
+     "sit": "сесть",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "laughed so hard",
+      "ru": "смеялась до слёз"
+     }
+    ]
+   },
+   {
+    "text": "\"How did that happen?\"",
+    "ru": "— Как такое вообще могло случиться?",
+    "words": {
+     "how": "как",
+     "did": "(вспом. глагол)",
+     "that": "такое",
+     "happen": "случиться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We share the dryer.",
+    "ru": "— Мы делим одну сушилку.",
+    "words": {
+     "we": "мы",
+     "share": "делим",
+     "dryer": "сушилку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I grabbed the wrong pile.\"",
+    "ru": "Я схватила не ту стопку.",
+    "words": {
+     "i": "я",
+     "grabbed": "схватила",
+     "wrong": "не ту",
+     "pile": "стопку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya checked the bag again.",
+    "ru": "Мая ещё раз проверила сумку.",
+    "words": {
+     "maya": "Мая",
+     "checked": "проверила",
+     "bag": "сумку",
+     "again": "ещё раз"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I only have shorts.\"",
+    "ru": "— У меня только шорты.",
+    "words": {
+     "i": "у меня",
+     "only": "только",
+     "have": "есть",
+     "shorts": "шорты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Everything's closed, so we can't replace anything tonight,\" Priya said.",
+    "ru": "— Всё уже закрыто, так что сегодня ничего не купить, — сказала Прия.",
+    "words": {
+     "everything's": "всё",
+     "closed": "закрыто",
+     "so": "так что",
+     "we": "мы",
+     "can't": "не",
+     "replace": "купить замену",
+     "anything": "ничего",
+     "tonight": "сегодня",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Well, at least they're clean.\"",
+    "ru": "— Ну, хотя бы они чистые.",
+    "words": {
+     "well": "ну",
+     "at": "(частица)",
+     "least": "хотя бы",
+     "they're": "они",
+     "clean": "чистые"
+    },
+    "phrases": [
+     {
+      "text": "at least",
+      "ru": "хотя бы"
+     }
+    ]
+   },
+   {
+    "text": "\"This is an awful plan,\" Maya said.",
+    "ru": "— Ужасный план, — сказала Мая.",
+    "words": {
+     "this": "это",
+     "is": "(глагол-связка)",
+     "awful": "ужасный",
+     "plan": "план",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's the only plan.\"",
+    "ru": "— Другого плана нет.",
+    "words": {
+     "it's": "другого",
+     "only": "только",
+     "plan": "плана"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "In the morning, Maya found a little pin on the pocket.",
+    "ru": "Утром Мая нашла на кармане маленький значок.",
+    "words": {
+     "in": "утром",
+     "morning": "утром",
+     "maya": "Мая",
+     "found": "нашла",
+     "little": "маленький",
+     "pin": "значок",
+     "on": "на",
+     "pocket": "кармане"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It said \"Kiss the Cook.\" She groaned, but Priya just shrugged.",
+    "ru": "На нём было написано «Поцелуй повара». Она застонала, но Прия только пожала плечами.",
+    "words": {
+     "it": "на нём",
+     "said": "было написано",
+     "kiss": "поцелуй",
+     "cook": "повара",
+     "she": "она",
+     "groaned": "застонала",
+     "but": "но",
+     "priya": "Прия",
+     "just": "только",
+     "shrugged": "пожала плечами"
+    },
+    "phrases": [
+     {
+      "text": "just shrugged",
+      "ru": "только пожала плечами"
+     }
+    ]
+   },
+   {
+    "text": "\"Hey, they're practical.",
+    "ru": "— Эй, зато они практичные.",
+    "words": {
+     "hey": "эй",
+     "they're": "они",
+     "practical": "практичные"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They're warm, and they have a lot of pockets.\"",
+    "ru": "Тёплые, и карманов в них много.",
+    "words": {
+     "they're": "они",
+     "warm": "тёплые",
+     "and": "и",
+     "they": "в них",
+     "have": "есть",
+     "lot": "много",
+     "of": "(частица)",
+     "pockets": "карманов"
+    },
+    "phrases": [
+     {
+      "text": "a lot of",
+      "ru": "много"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The tour started at nine.",
+    "ru": "Экскурсия начиналась в девять.",
+    "words": {
+     "tour": "экскурсия",
+     "started": "начиналась",
+     "at": "в",
+     "nine": "девять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The guide, Ranger Dana, was a New Mexico native and a real professional.",
+    "ru": "Гид, рейнджер Дана, была уроженкой Нью-Мексико и настоящим профессионалом.",
+    "words": {
+     "guide": "гид",
+     "ranger": "рейнджер",
+     "dana": "Дана",
+     "was": "была",
+     "new": "Нью",
+     "mexico": "Мексико",
+     "native": "уроженкой",
+     "and": "и",
+     "real": "настоящим",
+     "professional": "профессионалом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Watch your step,\" she told the group.",
+    "ru": "— Смотрите под ноги, — сказала она группе.",
+    "words": {
+     "watch": "смотрите",
+     "your": "под",
+     "step": "ноги",
+     "she": "она",
+     "told": "сказала",
+     "group": "группе"
+    },
+    "phrases": [
+     {
+      "text": "watch your step",
+      "ru": "смотрите под ноги"
+     }
+    ]
+   },
+   {
+    "text": "\"The floor's wet, and some of the rocks are sharp.\"",
+    "ru": "Пол мокрый, а некоторые камни острые.",
+    "words": {
+     "floor's": "пол",
+     "wet": "мокрый",
+     "and": "а",
+     "some": "некоторые",
+     "of": "(частица)",
+     "rocks": "камни",
+     "are": "(глагол-связка)",
+     "sharp": "острые"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They walked down into the underground cave.",
+    "ru": "Они спустились в подземную пещеру.",
+    "words": {
+     "they": "они",
+     "walked": "спустились",
+     "down": "вниз",
+     "into": "в",
+     "underground": "подземную",
+     "cave": "пещеру"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was huge, cold and quiet, and the lights reflected in little pools of water.",
+    "ru": "Она была огромной, холодной и тихой, а огни отражались в маленьких лужицах воды.",
+    "words": {
+     "it": "она",
+     "was": "была",
+     "huge": "огромной",
+     "cold": "холодной",
+     "and": "и",
+     "quiet": "тихой",
+     "lights": "огни",
+     "reflected": "отражались",
+     "in": "в",
+     "little": "маленьких",
+     "pools": "лужицах",
+     "of": "(частица)",
+     "water": "воды"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya forgot about her pants for a minute.",
+    "ru": "Мая на минуту забыла о своих штанах.",
+    "words": {
+     "maya": "Мая",
+     "forgot": "забыла",
+     "about": "о",
+     "her": "своих",
+     "pants": "штанах",
+     "for": "на",
+     "minute": "минуту"
+    },
+    "phrases": [
+     {
+      "text": "forgot about",
+      "ru": "забыла о"
+     }
+    ]
+   },
+   {
+    "text": "\"Wow,\" she whispered.",
+    "ru": "— Вау, — прошептала она.",
+    "words": {
+     "wow": "вау",
+     "she": "она",
+     "whispered": "прошептала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"This place is ancient.\"",
+    "ru": "— Это место древнее.",
+    "words": {
+     "this": "это",
+     "place": "место",
+     "is": "(глагол-связка)",
+     "ancient": "древнее"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Millions of years old,\" Priya said.",
+    "ru": "— Миллионы лет, — сказала Прия.",
+    "words": {
+     "millions": "миллионы",
+     "of": "(частица)",
+     "years": "лет",
+     "old": "(частица)",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I wonder who found it first.\"",
+    "ru": "— Интересно, кто её нашёл первым.",
+    "words": {
+     "i": "я",
+     "wonder": "интересно",
+     "who": "кто",
+     "found": "нашёл",
+     "it": "её",
+     "first": "первым"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then a man behind them tapped Maya's shoulder.",
+    "ru": "Тут мужчина за их спинами тронул Маю за плечо.",
+    "words": {
+     "then": "тут",
+     "man": "мужчина",
+     "behind": "за",
+     "them": "их",
+     "tapped": "тронул",
+     "maya's": "Маю",
+     "shoulder": "плечо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sorry, are you the chef?",
+    "ru": "— Простите, вы повар?",
+    "words": {
+     "sorry": "простите",
+     "are": "(вспом. глагол)",
+     "you": "вы",
+     "chef": "повар"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Is the lunchroom down here open?\"",
+    "ru": "Столовая здесь внизу открыта?",
+    "words": {
+     "is": "(вспом. глагол)",
+     "lunchroom": "столовая",
+     "down": "внизу",
+     "here": "здесь",
+     "open": "открыта"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"There's a lunchroom?\" Maya asked.",
+    "ru": "— Здесь есть столовая? — спросила Мая.",
+    "words": {
+     "there's": "есть",
+     "lunchroom": "столовая",
+     "maya": "Мая",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yeah, it's pretty convenient.",
+    "ru": "— Да, очень удобно.",
+    "words": {
+     "yeah": "да",
+     "it's": "это",
+     "pretty": "очень",
+     "convenient": "удобно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's right by the elevator.\"",
+    "ru": "Она прямо у лифта.",
+    "words": {
+     "it's": "она",
+     "right": "прямо",
+     "by": "у",
+     "elevator": "лифта"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh.",
+    "ru": "— Ох.",
+    "words": {
+     "oh": "ох"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm only the chef on weekends,\" Maya said.",
+    "ru": "— Я повар только по выходным, — сказала Мая.",
+    "words": {
+     "i'm": "я",
+     "only": "только",
+     "chef": "повар",
+     "on": "по",
+     "weekends": "выходным",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm not really qualified for caves.\"",
+    "ru": "— Я не очень подхожу для пещер.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "really": "очень",
+     "qualified": "подхожу",
+     "for": "для",
+     "caves": "пещер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya had to look at the wall so she wouldn't laugh.",
+    "ru": "Прия отвернулась к стене, чтобы не рассмеяться.",
+    "words": {
+     "priya": "Прия",
+     "had": "(вспом. глагол)",
+     "to": "(частица)",
+     "look": "отвернулась",
+     "at": "к",
+     "wall": "стене",
+     "so": "чтобы",
+     "she": "она",
+     "wouldn't": "не",
+     "laugh": "рассмеяться"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "At the end of the tour, a woman with a big camera came over.",
+    "ru": "В конце экскурсии к ним подошла женщина с большой камерой.",
+    "words": {
+     "at": "в",
+     "end": "конце",
+     "of": "(частица)",
+     "tour": "экскурсии",
+     "woman": "женщина",
+     "with": "с",
+     "big": "большой",
+     "camera": "камерой",
+     "came": "подошла",
+     "over": "к ним"
+    },
+    "phrases": [
+     {
+      "text": "came over",
+      "ru": "подошла"
+     }
+    ]
+   },
+   {
+    "text": "\"Hi!",
+    "ru": "— Привет!",
+    "words": {
+     "hi": "привет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm a photographer for a travel magazine.",
+    "ru": "Я фотограф туристического журнала.",
+    "words": {
+     "i'm": "я",
+     "photographer": "фотограф",
+     "for": "для",
+     "travel": "туристического",
+     "magazine": "журнала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The contrast between your pants and the dark rock is amazing.",
+    "ru": "Контраст между вашими штанами и тёмной скалой потрясающий.",
+    "words": {
+     "contrast": "контраст",
+     "between": "между",
+     "your": "вашими",
+     "pants": "штанами",
+     "and": "и",
+     "dark": "тёмной",
+     "rock": "скалой",
+     "is": "(глагол-связка)",
+     "amazing": "потрясающий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Can I take your picture?\"",
+    "ru": "Можно вас сфотографировать?",
+    "words": {
+     "can": "можно",
+     "i": "я",
+     "take": "сфотографировать",
+     "your": "вас",
+     "picture": "снимок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sure, my pleasure,\" Maya said.",
+    "ru": "— Конечно, с удовольствием, — сказала Мая.",
+    "words": {
+     "sure": "конечно",
+     "my": "с",
+     "pleasure": "удовольствием",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She put her hands on her hips like a model.",
+    "ru": "Она упёрла руки в бока, как модель.",
+    "words": {
+     "she": "она",
+     "put": "упёрла",
+     "her": "руки",
+     "hands": "руки",
+     "on": "в",
+     "hips": "бока",
+     "like": "как",
+     "model": "модель"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Very fashionable,\" the woman said, and she took about twenty photos.",
+    "ru": "— Очень стильно, — сказала женщина и сделала около двадцати снимков.",
+    "words": {
+     "very": "очень",
+     "fashionable": "стильно",
+     "woman": "женщина",
+     "said": "сказала",
+     "and": "и",
+     "she": "она",
+     "took": "сделала",
+     "about": "около",
+     "twenty": "двадцати",
+     "photos": "снимков"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya felt ridiculous, although honestly, she kind of loved it.",
+    "ru": "Мая чувствовала себя нелепо, хотя честно говоря, ей это даже понравилось.",
+    "words": {
+     "maya": "Мая",
+     "felt": "чувствовала себя",
+     "ridiculous": "нелепо",
+     "although": "хотя",
+     "honestly": "честно говоря",
+     "she": "ей",
+     "kind": "даже",
+     "of": "(частица)",
+     "loved": "понравилось",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "даже немного"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "In the car, Maya texted a picture to Leo.",
+    "ru": "В машине Мая отправила Лео фотографию.",
+    "words": {
+     "in": "в",
+     "car": "машине",
+     "maya": "Мая",
+     "texted": "отправила",
+     "picture": "фотографию",
+     "to": "Лео",
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Your pants are famous.\"",
+    "ru": "— Твои штаны стали знаменитыми.",
+    "words": {
+     "your": "твои",
+     "pants": "штаны",
+     "are": "стали",
+     "famous": "знаменитыми"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Those are my work pants!\" he wrote back.",
+    "ru": "— Это мои рабочие штаны! — ответил он.",
+    "words": {
+     "those": "это",
+     "are": "(глагол-связка)",
+     "my": "мои",
+     "work": "рабочие",
+     "pants": "штаны",
+     "he": "он",
+     "wrote": "ответил",
+     "back": "(частица)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Please tell me there's no cave dust on them.\"",
+    "ru": "— Скажи, пожалуйста, что на них нет пещерной пыли.",
+    "words": {
+     "please": "пожалуйста",
+     "tell": "скажи",
+     "me": "мне",
+     "there's": "нет",
+     "no": "нет",
+     "cave": "пещерной",
+     "dust": "пыли",
+     "on": "на",
+     "them": "них"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maybe a little.\"",
+    "ru": "— Может, немного.",
+    "words": {
+     "maybe": "может",
+     "little": "немного"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"If they end up in a headline, I want credit,\" he wrote.",
+    "ru": "— Если они попадут в заголовок, я хочу упоминания, — написал он.",
+    "words": {
+     "if": "если",
+     "they": "они",
+     "end": "попадут",
+     "up": "(частица)",
+     "in": "в",
+     "headline": "заголовок",
+     "i": "я",
+     "want": "хочу",
+     "credit": "упоминания",
+     "he": "он",
+     "wrote": "написал"
+    },
+    "phrases": [
+     {
+      "text": "end up",
+      "ru": "оказаться"
+     },
+     {
+      "text": "want credit",
+      "ru": "хочу, чтобы меня упомянули"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya laughed.",
+    "ru": "Мая рассмеялась.",
+    "words": {
+     "maya": "Мая",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, best trip ever.\"",
+    "ru": "— Честно, лучшая поездка за всё время.",
+    "words": {
+     "honestly": "честно",
+     "best": "лучшая",
+     "trip": "поездка",
+     "ever": "за всё время"
+    },
+    "phrases": [
+     {
+      "text": "best trip ever",
+      "ru": "лучшая поездка за всё время"
+     }
+    ]
+   },
+   {
+    "text": "\"That's the spirit,\" Priya said.",
+    "ru": "— Вот это настрой, — сказала Прия.",
+    "words": {
+     "that's": "вот",
+     "spirit": "настрой",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "that's the spirit",
+      "ru": "вот это настрой"
+     }
+    ]
+   },
+   {
+    "text": "\"But next time, I'm checking your bag.\"",
+    "ru": "— Но в следующий раз я проверю твою сумку.",
+    "words": {
+     "but": "но",
+     "next": "следующий",
+     "time": "раз",
+     "i'm": "я",
+     "checking": "проверю",
+     "your": "твою",
+     "bag": "сумку"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

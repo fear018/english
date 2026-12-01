@@ -1,0 +1,1088 @@
+{
+ "id": "the-so-called-like-new-bike",
+ "paragraphs": [
+  [
+   {
+    "text": "Sam called Maya at nine on Saturday morning.",
+    "ru": "Сэм позвонил Maя в девять утра в субботу.",
+    "words": {
+     "sam": "Сэм",
+     "called": "позвонил",
+     "maya": "Мая",
+     "at": "в",
+     "nine": "девять",
+     "on": "в",
+     "saturday": "субботу",
+     "morning": "утра"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I got the job!\" he said.",
+    "ru": "«Я получил работу!» — сказал он.",
+    "words": {
+     "i": "я",
+     "got": "получил",
+     "job": "работу",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's full-time, all summer.",
+    "ru": "«Это полный рабочий день, всё лето.",
+    "words": {
+     "it's": "это",
+     "full-time": "полный рабочий день",
+     "all": "всё",
+     "summer": "лето"
+    },
+    "phrases": [
+     {
+      "text": "all summer",
+      "ru": "всё лето"
+     }
+    ]
+   },
+   {
+    "text": "But it's across town, and I don't have a car.\"",
+    "ru": "Но работа на другом конце города, а у меня нет машины».",
+    "words": {
+     "but": "но",
+     "it's": "это",
+     "across": "на другом",
+     "town": "конце города",
+     "and": "а",
+     "i": "у меня",
+     "don't": "нет",
+     "have": "(вспом. глагол)",
+     "car": "машины"
+    },
+    "phrases": [
+     {
+      "text": "across town",
+      "ru": "на другом конце города"
+     }
+    ]
+   },
+   {
+    "text": "\"Nice!",
+    "ru": "«Здорово!",
+    "words": {
+     "nice": "здорово"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So you need a bike?\"",
+    "ru": "Значит, тебе нужен велосипед?»",
+    "words": {
+     "so": "значит",
+     "you": "тебе",
+     "need": "нужен",
+     "bike": "велосипед"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yep.",
+    "ru": "«Ага.",
+    "words": {
+     "yep": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I found one online for eighty bucks.",
+    "ru": "Я нашёл один в интернете за восемьдесят баксов.",
+    "words": {
+     "i": "я",
+     "found": "нашёл",
+     "one": "один",
+     "online": "в интернете",
+     "for": "за",
+     "eighty": "восемьдесят",
+     "bucks": "баксов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Can you come with me?",
+    "ru": "Пойдёшь со мной?",
+    "words": {
+     "can": "(вспом. глагол)",
+     "you": "ты",
+     "come": "пойдёшь",
+     "with": "со",
+     "me": "мной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You're better at this stuff.\"",
+    "ru": "Ты в таких вещах лучше разбираешься».",
+    "words": {
+     "you're": "ты",
+     "better": "лучше",
+     "at": "в",
+     "this": "таких",
+     "stuff": "вещах"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya grabbed her keys.",
+    "ru": "Мая схватила ключи.",
+    "words": {
+     "maya": "Мая",
+     "grabbed": "схватила",
+     "her": "свои",
+     "keys": "ключи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was running late, as usual, and she hadn't even put on any makeup, but she drove over anyway.",
+    "ru": "Она, как обычно, опаздывала, даже макияж не успела сделать, но всё равно поехала.",
+    "words": {
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "running": "опаздывала",
+     "late": "опаздывала",
+     "as": "как",
+     "usual": "обычно",
+     "and": "а",
+     "hadn't": "не",
+     "even": "даже",
+     "put": "сделать",
+     "on": "(частица)",
+     "any": "никакого",
+     "makeup": "макияж",
+     "but": "но",
+     "drove": "поехала",
+     "over": "туда",
+     "anyway": "всё равно"
+    },
+    "phrases": [
+     {
+      "text": "running late",
+      "ru": "опаздывать"
+     },
+     {
+      "text": "put on",
+      "ru": "наносить"
+     },
+     {
+      "text": "drove over",
+      "ru": "доехала"
+     }
+    ]
+   },
+   {
+    "text": "The seller was a guy named Rick who called himself a bike dealer.",
+    "ru": "Продавцом был парень по имени Рик, который называл себя торговцем велосипедами.",
+    "words": {
+     "seller": "продавцом",
+     "was": "был",
+     "guy": "парень",
+     "named": "по имени",
+     "rick": "Рик",
+     "who": "который",
+     "called": "называл",
+     "himself": "себя",
+     "bike": "велосипедами",
+     "dealer": "торговцем"
+    },
+    "phrases": [
+     {
+      "text": "called himself",
+      "ru": "называл себя"
+     }
+    ]
+   },
+   {
+    "text": "Honestly, it was just a garage in a quiet neighborhood with about twenty bikes inside.",
+    "ru": "Честно говоря, это был просто гараж в тихом районе, а внутри стояло около двадцати велосипедов.",
+    "words": {
+     "honestly": "честно говоря",
+     "it": "это",
+     "was": "был",
+     "just": "просто",
+     "garage": "гараж",
+     "in": "в",
+     "quiet": "тихом",
+     "neighborhood": "районе",
+     "with": "с",
+     "about": "около",
+     "twenty": "двадцати",
+     "bikes": "велосипедов",
+     "inside": "внутри"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The bike was bright orange.",
+    "ru": "Велосипед был ярко-оранжевым.",
+    "words": {
+     "bike": "велосипед",
+     "was": "был",
+     "bright": "ярко-",
+     "orange": "оранжевым"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Look at that,\" Sam said.",
+    "ru": "«Ты только посмотри», — сказал Сэм.",
+    "words": {
+     "look": "посмотри",
+     "at": "(частица)",
+     "that": "на",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "Look at that",
+      "ru": "Ты только посмотри"
+     }
+    ]
+   },
+   {
+    "text": "\"So colorful!\"",
+    "ru": "«Какой яркий!»",
+    "words": {
+     "so": "какой",
+     "colorful": "яркий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's kind of loud,\" Maya said.",
+    "ru": "«Он немного шумный», — сказала Мая.",
+    "words": {
+     "it's": "он",
+     "kind": "немного",
+     "of": "(частица)",
+     "loud": "шумный",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "немного"
+     }
+    ]
+   },
+   {
+    "text": "\"Like new,\" Rick said.",
+    "ru": "«Как новый», — сказал Рик.",
+    "words": {
+     "like": "как",
+     "new": "новый",
+     "rick": "Рик",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "Like new",
+      "ru": "как новый"
+     }
+    ]
+   },
+   {
+    "text": "\"Barely ridden.\"",
+    "ru": "«Почти не ездили».",
+    "words": {
+     "barely": "почти не",
+     "ridden": "ездили"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya crouched down next to the back wheel.",
+    "ru": "Мая присела рядом с задним колесом.",
+    "words": {
+     "maya": "Мая",
+     "crouched": "присела",
+     "down": "(частица)",
+     "next": "рядом",
+     "to": "с",
+     "back": "задним",
+     "wheel": "колесом"
+    },
+    "phrases": [
+     {
+      "text": "crouched down",
+      "ru": "присела"
+     },
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   },
+   {
+    "text": "\"Sam, come here.",
+    "ru": "«Сэм, иди сюда.",
+    "words": {
+     "sam": "Сэм",
+     "come": "иди",
+     "here": "сюда"
+    },
+    "phrases": [
+     {
+      "text": "come here",
+      "ru": "иди сюда"
+     }
+    ]
+   },
+   {
+    "text": "This tire is cracked.",
+    "ru": "Эта покрышка треснула.",
+    "words": {
+     "this": "эта",
+     "tire": "покрышка",
+     "is": "(связка)",
+     "cracked": "треснула"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And the chain is really rusty.\"",
+    "ru": "А цепь совсем ржавая».",
+    "words": {
+     "and": "а",
+     "chain": "цепь",
+     "is": "(связка)",
+     "really": "совсем",
+     "rusty": "ржавая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh no,\" Sam whispered.",
+    "ru": "«Ой, нет», — прошептал Сэм.",
+    "words": {
+     "oh": "ой",
+     "no": "нет",
+     "sam": "Сэм",
+     "whispered": "прошептал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So that's his so-called 'like new' bike.\"",
+    "ru": "«Вот тебе и его так называемый «как новый» велосипед».",
+    "words": {
+     "so": "вот",
+     "that's": "тебе",
+     "his": "его",
+     "so-called": "так называемый",
+     "like": "как",
+     "new": "новый",
+     "bike": "велосипед"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Eighty is a great price,\" Rick said.",
+    "ru": "«Восемьдесят — отличная цена», — сказал Рик.",
+    "words": {
+     "eighty": "восемьдесят",
+     "is": "(связка)",
+     "great": "отличная",
+     "price": "цена",
+     "rick": "Рик",
+     "said": "сказал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam openly told Rick he only had a hundred bucks total.",
+    "ru": "Сэм прямо сказал Рику, что у него всего сто баксов.",
+    "words": {
+     "sam": "Сэм",
+     "openly": "прямо",
+     "told": "сказал",
+     "rick": "Рику",
+     "he": "что у него",
+     "only": "всего",
+     "had": "(вспом. глагол)",
+     "hundred": "сто",
+     "bucks": "баксов",
+     "total": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "openly told",
+      "ru": "прямо сказал"
+     }
+    ]
+   },
+   {
+    "text": "\"And I still need a lock,\" he said.",
+    "ru": "«И мне всё ещё нужен замок», — сказал он.",
+    "words": {
+     "and": "и",
+     "i": "мне",
+     "still": "всё ещё",
+     "need": "нужен",
+     "lock": "замок",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "still need",
+      "ru": "всё ещё нужен"
+     }
+    ]
+   },
+   {
+    "text": "Rick shrugged.",
+    "ru": "Рик пожал плечами.",
+    "words": {
+     "rick": "Рик",
+     "shrugged": "пожал плечами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, seventy.",
+    "ru": "«Ладно, семьдесят.",
+    "words": {
+     "okay": "ладно",
+     "seventy": "семьдесят"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Final offer.\"",
+    "ru": "Окончательное предложение».",
+    "words": {
+     "final": "окончательное",
+     "offer": "предложение"
+    },
+    "phrases": [
+     {
+      "text": "Final offer",
+      "ru": "окончательное предложение"
+     }
+    ]
+   },
+   {
+    "text": "Sam looked at Maya.",
+    "ru": "Сэм посмотрел на Маю.",
+    "words": {
+     "sam": "Сэм",
+     "looked": "посмотрел",
+     "at": "на",
+     "maya": "Маю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Let's think about it,\" she said, and they walked outside.",
+    "ru": "«Давай подумаем», — сказала она, и они вышли на улицу.",
+    "words": {
+     "let's": "давай",
+     "think": "подумаем",
+     "about": "(частица)",
+     "it": "(частица)",
+     "she": "она",
+     "said": "сказала",
+     "and": "и",
+     "they": "они",
+     "walked": "вышли",
+     "outside": "на улицу"
+    },
+    "phrases": [
+     {
+      "text": "Let's think about it",
+      "ru": "Давай подумаем"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Right there on the sidewalk was Mr. Daniels, walking Biscuit.",
+    "ru": "Прямо на тротуаре стоял мистер Дэниелс, выгуливая Бисквита.",
+    "words": {
+     "right": "прямо",
+     "there": "там",
+     "on": "на",
+     "sidewalk": "тротуаре",
+     "was": "стоял",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "walking": "выгуливая",
+     "biscuit": "Бисквита"
+    },
+    "phrases": [
+     {
+      "text": "right there",
+      "ru": "прямо там"
+     }
+    ]
+   },
+   {
+    "text": "\"Morning, you two!",
+    "ru": "«Доброе утро, вы двое!",
+    "words": {
+     "morning": "доброе утро",
+     "you": "вы",
+     "two": "двое"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Buying a bike?\"",
+    "ru": "Покупаете велосипед?»",
+    "words": {
+     "buying": "покупаете",
+     "bike": "велосипед"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Trying to,\" Sam said.",
+    "ru": "«Пытаемся», — сказал Сэм.",
+    "words": {
+     "trying": "пытаемся",
+     "to": "(частица)",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's not going great.\"",
+    "ru": "«Идёт не очень хорошо».",
+    "words": {
+     "it's": "идёт",
+     "not": "не",
+     "going": "идёт",
+     "great": "очень хорошо"
+    },
+    "phrases": [
+     {
+      "text": "not going great",
+      "ru": "идёт не очень хорошо"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels listened and shook his head.",
+    "ru": "Мистер Дэниелс выслушал и покачал головой.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "listened": "выслушал",
+     "and": "и",
+     "shook": "покачал",
+     "his": "своей",
+     "head": "головой"
+    },
+    "phrases": [
+     {
+      "text": "shook his head",
+      "ru": "покачал головой"
+     }
+    ]
+   },
+   {
+    "text": "\"Don't buy that one.",
+    "ru": "«Не покупайте этот.",
+    "words": {
+     "don't": "не",
+     "buy": "покупайте",
+     "that": "этот",
+     "one": "(частица)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Do me a favor and go see Hank on Elm Street.",
+    "ru": "Сделайте одолжение, сходите к Хэнку на Элм-стрит.",
+    "words": {
+     "do": "(вспом. глагол)",
+     "me": "мне",
+     "favor": "одолжение",
+     "and": "и",
+     "go": "сходите",
+     "see": "к",
+     "hank": "Хэнку",
+     "on": "на",
+     "elm": "Элм-",
+     "street": "стрит"
+    },
+    "phrases": [
+     {
+      "text": "Do me a favor",
+      "ru": "Сделайте одолжение"
+     }
+    ]
+   },
+   {
+    "text": "He fixes up used bikes.",
+    "ru": "Он чинит подержанные велосипеды.",
+    "words": {
+     "he": "он",
+     "fixes": "чинит",
+     "up": "(частица)",
+     "used": "подержанные",
+     "bikes": "велосипеды"
+    },
+    "phrases": [
+     {
+      "text": "fixes up",
+      "ru": "чинит"
+     }
+    ]
+   },
+   {
+    "text": "I bought mine there thirty years ago, and it still works.\"",
+    "ru": "Я купил свой там тридцать лет назад, и он до сих пор работает».",
+    "words": {
+     "i": "я",
+     "bought": "купил",
+     "mine": "свой",
+     "there": "там",
+     "thirty": "тридцать",
+     "years": "лет",
+     "ago": "назад",
+     "and": "и",
+     "it": "он",
+     "still": "до сих пор",
+     "works": "работает"
+    },
+    "phrases": [
+     {
+      "text": "still works",
+      "ru": "до сих пор работает"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels came with them to Hank's shop.",
+    "ru": "Мистер Дэниелс пошёл вместе с ними в мастерскую Хэнка.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "came": "пошёл",
+     "with": "вместе с",
+     "them": "ними",
+     "to": "в",
+     "hank's": "Хэнка",
+     "shop": "мастерскую"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It smelled like oil and coffee.",
+    "ru": "Там пахло маслом и кофе.",
+    "words": {
+     "it": "там",
+     "smelled": "пахло",
+     "like": "(частица)",
+     "oil": "маслом",
+     "and": "и",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The only bike in Sam's budget was dark green and a little old-fashioned, with a metal basket on the front.",
+    "ru": "Единственный велосипед, который Сэм мог себе позволить, был тёмно-зелёным и немного старомодным, с металлической корзиной спереди.",
+    "words": {
+     "only": "единственный",
+     "bike": "велосипед",
+     "in": "(частица)",
+     "sam's": "Сэма",
+     "budget": "мог себе позволить",
+     "was": "был",
+     "dark": "тёмно-",
+     "green": "зелёным",
+     "and": "и",
+     "little": "немного",
+     "old-fashioned": "старомодным",
+     "with": "с",
+     "metal": "металлической",
+     "basket": "корзиной",
+     "on": "(частица)",
+     "front": "спереди"
+    },
+    "phrases": [
+     {
+      "text": "in Sam's budget",
+      "ru": "мог себе позволить"
+     }
+    ]
+   },
+   {
+    "text": "It cost ninety-five dollars, with new tires and a free tune-up.",
+    "ru": "Он стоил девяносто пять долларов, с новыми покрышками и бесплатной настройкой.",
+    "words": {
+     "it": "он",
+     "cost": "стоил",
+     "ninety-five": "девяносто пять",
+     "dollars": "долларов",
+     "with": "с",
+     "new": "новыми",
+     "tires": "покрышками",
+     "and": "и",
+     "free": "бесплатной",
+     "tune-up": "настройкой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's not exactly cool,\" Sam said.",
+    "ru": "«Он не то чтобы крутой», — сказал Сэм.",
+    "words": {
+     "it's": "он",
+     "not": "не",
+     "exactly": "то чтобы",
+     "cool": "крутой",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "not exactly",
+      "ru": "не то чтобы"
+     }
+    ]
+   },
+   {
+    "text": "\"Cool doesn't get you to work every day,\" Mr. Daniels said.",
+    "ru": "«Крутизна не довезёт тебя до работы каждый день», — сказал мистер Дэниелс.",
+    "words": {
+     "cool": "крутизна",
+     "doesn't": "не",
+     "get": "довезёт",
+     "you": "тебя",
+     "to": "до",
+     "work": "работы",
+     "every": "каждый",
+     "day": "день",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya pulled out her phone.",
+    "ru": "Мая достала телефон.",
+    "words": {
+     "maya": "Мая",
+     "pulled": "достала",
+     "out": "(частица)",
+     "her": "свой",
+     "phone": "телефон"
+    },
+    "phrases": [
+     {
+      "text": "pulled out",
+      "ru": "достала"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, think long-term.",
+    "ru": "«Ладно, думай на перспективу.",
+    "words": {
+     "okay": "ладно",
+     "think": "думай",
+     "long-term": "на перспективу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The orange one is seventy, plus about forty for a new tire, plus another thirty for the chain.",
+    "ru": "Оранжевый стоит семьдесят, плюс около сорока за новую покрышку, плюс ещё тридцать за цепь.",
+    "words": {
+     "orange": "оранжевый",
+     "one": "(частица)",
+     "is": "стоит",
+     "seventy": "семьдесят",
+     "plus": "плюс",
+     "about": "около",
+     "forty": "сорока",
+     "for": "за",
+     "new": "новую",
+     "tire": "покрышку",
+     "another": "ещё",
+     "thirty": "тридцать",
+     "chain": "цепь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's a hundred and forty.\"",
+    "ru": "Выходит сто сорок».",
+    "words": {
+     "that's": "выходит",
+     "hundred": "сто",
+     "and": "(частица)",
+     "forty": "сорок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wow,\" Sam said.",
+    "ru": "«Ого», — сказал Сэм.",
+    "words": {
+     "wow": "ого",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So the cheap bike is actually the expensive one.\"",
+    "ru": "«Выходит, дешёвый велосипед на самом деле самый дорогой».",
+    "words": {
+     "so": "выходит",
+     "cheap": "дешёвый",
+     "bike": "велосипед",
+     "is": "(связка)",
+     "actually": "на самом деле",
+     "expensive": "дорогой",
+     "one": "(частица)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Pretty much.\" Sam laughed.",
+    "ru": "«Примерно так». Сэм рассмеялся.",
+    "words": {
+     "pretty": "примерно",
+     "much": "так",
+     "sam": "Сэм",
+     "laughed": "рассмеялся"
+    },
+    "phrases": [
+     {
+      "text": "Pretty much",
+      "ru": "примерно так"
+     }
+    ]
+   },
+   {
+    "text": "\"Fine.",
+    "ru": "«Ладно.",
+    "words": {
+     "fine": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'll take the basket.\"",
+    "ru": "Беру корзину».",
+    "words": {
+     "i'll": "беру",
+     "take": "(частица)",
+     "basket": "корзину"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Hank was so happy that he threw in a one-liter water bottle for free.",
+    "ru": "Хэнк так обрадовался, что добавил в придачу бесплатную бутылку воды на литр.",
+    "words": {
+     "hank": "Хэнк",
+     "was": "(частица)",
+     "so": "так",
+     "happy": "обрадовался",
+     "that": "что",
+     "he": "он",
+     "threw": "добавил",
+     "in": "в придачу",
+     "one-liter": "на литр",
+     "water": "воды",
+     "bottle": "бутылку",
+     "for": "(частица)",
+     "free": "бесплатную"
+    },
+    "phrases": [
+     {
+      "text": "threw in",
+      "ru": "добавил в придачу"
+     }
+    ]
+   },
+   {
+    "text": "Then he gave Biscuit a bacon-flavor treat, and Biscuit practically fell in love with him.",
+    "ru": "Потом он угостил Бисквита лакомством со вкусом бекона, и тот буквально влюбился в него.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "gave": "угостил",
+     "biscuit": "Бисквита",
+     "bacon-flavor": "со вкусом бекона",
+     "treat": "лакомством",
+     "and": "и",
+     "practically": "буквально",
+     "fell": "влюбился",
+     "in": "(частица)",
+     "love": "(частица)",
+     "with": "в",
+     "him": "него"
+    },
+    "phrases": [
+     {
+      "text": "fell in love with",
+      "ru": "влюбился в"
+     }
+    ]
+   },
+   {
+    "text": "\"Even the dog got a deal,\" Sam said.",
+    "ru": "«Даже собака получила скидку», — сказал Сэм.",
+    "words": {
+     "even": "даже",
+     "dog": "собака",
+     "got": "получила",
+     "deal": "скидку",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "got a deal",
+      "ru": "получила скидку"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels laughed.",
+    "ru": "Мистер Дэниелс рассмеялся.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He loved Sam's sense of humor.",
+    "ru": "Ему понравилось чувство юмора Сэма.",
+    "words": {
+     "he": "ему",
+     "loved": "понравилось",
+     "sam's": "Сэма",
+     "sense": "чувство",
+     "of": "(частица)",
+     "humor": "юмора"
+    },
+    "phrases": [
+     {
+      "text": "sense of humor",
+      "ru": "чувство юмора"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Monday morning, Maya got a text with a photo of the green bike and a basket full of lunch.",
+    "ru": "В понедельник утром Мая получила сообщение с фото зелёного велосипеда и корзиной, полной обеда.",
+    "words": {
+     "on": "в",
+     "monday": "понедельник",
+     "morning": "утром",
+     "maya": "Мая",
+     "got": "получила",
+     "text": "сообщение",
+     "with": "с",
+     "photo": "фото",
+     "of": "(частица)",
+     "green": "зелёного",
+     "bike": "велосипеда",
+     "and": "и",
+     "basket": "корзиной",
+     "full": "полной",
+     "lunch": "обеда"
+    },
+    "phrases": [
+     {
+      "text": "full of",
+      "ru": "полной"
+     }
+    ]
+   },
+   {
+    "text": "\"Best ninety-five bucks ever,\" Sam wrote.",
+    "ru": "«Лучшие девяносто пять баксов в моей жизни», — написал Сэм.",
+    "words": {
+     "best": "лучшие",
+     "ninety-five": "девяносто пять",
+     "bucks": "баксов",
+     "ever": "в моей жизни",
+     "sam": "Сэм",
+     "wrote": "написал"
+    },
+    "phrases": [
+     {
+      "text": "Best ninety-five bucks ever",
+      "ru": "Лучшие девяносто пять баксов в моей жизни"
+     }
+    ]
+   },
+   {
+    "text": "\"Also, I owe you a favor.\"",
+    "ru": "«Кстати, я у тебя в долгу».",
+    "words": {
+     "also": "кстати",
+     "i": "я",
+     "owe": "в долгу",
+     "you": "у тебя",
+     "favor": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "I owe you a favor",
+      "ru": "я у тебя в долгу"
+     }
+    ]
+   },
+   {
+    "text": "Maya typed back: \"Pay me back with tacos.\"",
+    "ru": "Мая ответила: «Отдашь тacos».",
+    "words": {
+     "maya": "Мая",
+     "typed": "ответила",
+     "back": "(частица)",
+     "pay": "отдашь",
+     "me": "мне",
+     "with": "тaco",
+     "tacos": "тако"
+    },
+    "phrases": [
+     {
+      "text": "Pay me back",
+      "ru": "отдашь мне"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,998 @@
+{
+ "id": "marcos-spaghetti",
+ "paragraphs": [
+  [
+   {
+    "text": "Mr. Daniels knocked on the door on Tuesday afternoon with Biscuit on a leash and a stained index card in his hand.",
+    "ru": "Мистер Дэниелс постучал в дверь во вторник днём, держа Бисквита на поводке и потрёпанную карточку в руке.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "knocked": "постучал",
+     "on": "в",
+     "door": "дверь",
+     "tuesday": "вторник",
+     "afternoon": "днём",
+     "with": "с",
+     "biscuit": "Бисквит",
+     "leash": "поводок",
+     "and": "и",
+     "stained": "потрёпанную",
+     "index": "карточку",
+     "card": "карточку",
+     "in": "в",
+     "his": "его",
+     "hand": "руке"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Leo, I need a specialist,\" he said.",
+    "ru": "«Лео, мне нужен специалист», — сказал он.",
+    "words": {
+     "leo": "Лео",
+     "i": "мне",
+     "need": "нужен",
+     "specialist": "специалист",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Our anniversary is Saturday.",
+    "ru": "«Наша годовщина в субботу.",
+    "words": {
+     "our": "наша",
+     "anniversary": "годовщина",
+     "is": "в",
+     "saturday": "субботу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Forty years.\"",
+    "ru": "Сорок лет».",
+    "words": {
+     "forty": "сорок",
+     "years": "лет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"No way!",
+    "ru": "«Да ладно!",
+    "words": {
+     "no": "да",
+     "way": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "No way",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "Congratulations!\"",
+    "ru": "Поздравляю!»",
+    "words": {
+     "congratulations": "поздравляю"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Thanks.",
+    "ru": "«Спасибо.",
+    "words": {
+     "thanks": "спасибо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Here's the problem.",
+    "ru": "Вот в чём проблема.",
+    "words": {
+     "here's": "вот",
+     "problem": "проблема"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On our first date, Linda and I went to a tiny Italian place on South Congress.",
+    "ru": "На нашем первом свидании мы с Линдой пошли в крошечное итальянское место на Саут-Конгресс.",
+    "words": {
+     "on": "на",
+     "our": "нашем",
+     "first": "первом",
+     "date": "свидании",
+     "linda": "Линдой",
+     "and": "с",
+     "i": "мы",
+     "went": "пошли",
+     "to": "в",
+     "tiny": "крошечное",
+     "italian": "итальянское",
+     "place": "место",
+     "south": "Саут",
+     "congress": "Конгресс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She still talks about their spaghetti.",
+    "ru": "Она до сих пор вспоминает их спагетти.",
+    "words": {
+     "she": "она",
+     "still": "до сих пор",
+     "talks": "вспоминает",
+     "about": "о",
+     "their": "их",
+     "spaghetti": "спагетти"
+    },
+    "phrases": [
+     {
+      "text": "still talks about",
+      "ru": "до сих пор вспоминает"
+     }
+    ]
+   },
+   {
+    "text": "The place closed years ago, but the owner wrote his recipe on a napkin for me once, and I copied it onto this card.",
+    "ru": "Заведение закрылось много лет назад, но однажды владелец написал мне рецепт на салфетке, и я переписал его на эту карточку.",
+    "words": {
+     "place": "заведение",
+     "closed": "закрылось",
+     "years": "лет",
+     "ago": "назад",
+     "but": "но",
+     "owner": "владелец",
+     "wrote": "написал",
+     "his": "его",
+     "recipe": "рецепт",
+     "on": "на",
+     "napkin": "салфетке",
+     "for": "мне",
+     "me": "мне",
+     "once": "однажды",
+     "and": "и",
+     "i": "я",
+     "copied": "переписал",
+     "it": "его",
+     "onto": "на",
+     "this": "эту",
+     "card": "карточку"
+    },
+    "phrases": [
+     {
+      "text": "years ago",
+      "ru": "много лет назад"
+     }
+    ]
+   },
+   {
+    "text": "Look at the measurements.\"",
+    "ru": "Посмотри на мерки».",
+    "words": {
+     "look": "посмотри",
+     "at": "на",
+     "measurements": "мерки"
+    },
+    "phrases": [
+     {
+      "text": "Look at",
+      "ru": "посмотри на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Leo read it out loud.",
+    "ru": "Лео прочитал вслух.",
+    "words": {
+     "leo": "Лео",
+     "read": "прочитал",
+     "it": "—",
+     "out": "вслух",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "read it out loud",
+      "ru": "прочитал вслух"
+     }
+    ]
+   },
+   {
+    "text": "\"'A big handful of this.",
+    "ru": "«Большая горсть этого.",
+    "words": {
+     "big": "большая",
+     "handful": "горсть",
+     "of": "этого",
+     "this": "этого"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Some of that.",
+    "ru": "Немного того.",
+    "words": {
+     "some": "немного",
+     "of": "того",
+     "that": "того"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Cook until it smells right.'",
+    "ru": "Готовить, пока не будет пахнуть как надо».",
+    "words": {
+     "cook": "готовить",
+     "until": "пока",
+     "it": "—",
+     "smells": "пахнуть",
+     "right": "как надо"
+    },
+    "phrases": [
+     {
+      "text": "smells right",
+      "ru": "пахнуть как надо"
+     }
+    ]
+   },
+   {
+    "text": "Mr. D, this isn't a recipe.",
+    "ru": "Мистер Ди, это не рецепт.",
+    "words": {
+     "mr": "мистер",
+     "d": "Ди",
+     "this": "это",
+     "isn't": "не",
+     "recipe": "рецепт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's a legend.\"",
+    "ru": "Это легенда».",
+    "words": {
+     "it's": "это",
+     "legend": "легенда"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya came running in, late as usual, with her laptop bag half open.",
+    "ru": "Мэйя влетела, как обычно опоздав, с полуоткрытой сумкой для ноутбука.",
+    "words": {
+     "maya": "Мэйя",
+     "came": "влетела",
+     "running": "—",
+     "in": "—",
+     "late": "опоздав",
+     "as": "как",
+     "usual": "обычно",
+     "with": "с",
+     "her": "—",
+     "laptop": "ноутбука",
+     "bag": "сумкой",
+     "half": "полуоткрытой",
+     "open": "полуоткрытой"
+    },
+    "phrases": [
+     {
+      "text": "came running in",
+      "ru": "влетела"
+     },
+     {
+      "text": "as usual",
+      "ru": "как обычно"
+     }
+    ]
+   },
+   {
+    "text": "She picked up the card.",
+    "ru": "Она взяла карточку.",
+    "words": {
+     "she": "она",
+     "picked": "взяла",
+     "up": "—",
+     "card": "карточку"
+    },
+    "phrases": [
+     {
+      "text": "picked up",
+      "ru": "взяла"
+     }
+    ]
+   },
+   {
+    "text": "In the corner there was a tiny illustration of a tomato with a mustache.",
+    "ru": "В углу был крошечный рисунок помидора с усами.",
+    "words": {
+     "in": "в",
+     "corner": "углу",
+     "there": "был",
+     "was": "был",
+     "tiny": "крошечный",
+     "illustration": "рисунок",
+     "of": "—",
+     "tomato": "помидора",
+     "with": "с",
+     "mustache": "усами"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Aw, who drew this?\"",
+    "ru": "«Ой, кто это нарисовал?»",
+    "words": {
+     "aw": "ой",
+     "who": "кто",
+     "drew": "нарисовал",
+     "this": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Linda did, that night.",
+    "ru": "«Линда, в ту ночь.",
+    "words": {
+     "linda": "Линда",
+     "did": "(вспом. глагол)",
+     "that": "ту",
+     "night": "ночь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's Marco, the owner.\"",
+    "ru": "Это Марко, владелец».",
+    "words": {
+     "that's": "это",
+     "marco": "Марко",
+     "owner": "владелец"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, we're doing this,\" Maya said.",
+    "ru": "«Ладно, беремся за дело», — сказала Мэйя.",
+    "words": {
+     "okay": "ладно",
+     "we're": "беремся",
+     "doing": "за",
+     "this": "дело",
+     "maya": "Мэйя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "we're doing this",
+      "ru": "беремся за дело"
+     }
+    ]
+   },
+   {
+    "text": "\"Our mission is to rebuild that spaghetti.\"",
+    "ru": "«Наша задача — воссоздать те спагетти».",
+    "words": {
+     "our": "наша",
+     "mission": "задача",
+     "is": "—",
+     "to": "(частица)",
+     "rebuild": "воссоздать",
+     "that": "те",
+     "spaghetti": "спагетти"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The first try, on Wednesday, was way too sweet.",
+    "ru": "Первая попытка, в среду, была слишком сладкой.",
+    "words": {
+     "first": "первая",
+     "try": "попытка",
+     "on": "в",
+     "wednesday": "среду",
+     "was": "была",
+     "way": "слишком",
+     "too": "слишком",
+     "sweet": "сладкой"
+    },
+    "phrases": [
+     {
+      "text": "way too",
+      "ru": "слишком"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels took a bite and shook his head.",
+    "ru": "Мистер Дэниелс откусил и покачал головой.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "took": "откусил",
+     "bite": "откусил",
+     "and": "и",
+     "shook": "покачал",
+     "his": "своей",
+     "head": "головой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's considerably better than anything I could make.",
+    "ru": "«Это заметно лучше всего, что я мог бы приготовить.",
+    "words": {
+     "it's": "это",
+     "considerably": "заметно",
+     "better": "лучше",
+     "than": "всего,",
+     "anything": "что",
+     "i": "я",
+     "could": "мог бы",
+     "make": "приготовить"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But something's missing.\"",
+    "ru": "Но чего-то не хватает».",
+    "words": {
+     "but": "но",
+     "something's": "чего-то",
+     "missing": "не хватает"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Can you describe it?\" Leo asked.",
+    "ru": "«Можешь описать?» — спросил Лео.",
+    "words": {
+     "can": "можешь",
+     "you": "—",
+     "describe": "описать",
+     "it": "—",
+     "leo": "Лео",
+     "asked": "спросил"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I don't know.",
+    "ru": "«Не знаю.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Something small that you bite into.",
+    "ru": "Что-то маленькое, на что надкусываешь.",
+    "words": {
+     "something": "что-то",
+     "small": "маленькое",
+     "that": "что",
+     "you": "—",
+     "bite": "надкусываешь",
+     "into": "на"
+    },
+    "phrases": [
+     {
+      "text": "bite into",
+      "ru": "надкусываешь"
+     }
+    ]
+   },
+   {
+    "text": "A slight crunch, maybe?",
+    "ru": "Может, лёгкий хруст?",
+    "words": {
+     "slight": "лёгкий",
+     "crunch": "хруст",
+     "maybe": "может"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And it smelled kind of like licorice.\"",
+    "ru": "И пахло это чем-то вроде лакрицы».",
+    "words": {
+     "and": "И",
+     "it": "это",
+     "smelled": "пахло",
+     "kind": "вроде",
+     "of": "чем-то",
+     "like": "вроде",
+     "licorice": "лакрицы"
+    },
+    "phrases": [
+     {
+      "text": "kind of like",
+      "ru": "чем-то вроде"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya was already typing.",
+    "ru": "Мэйя уже печатала.",
+    "words": {
+     "maya": "Мэйя",
+     "was": "—",
+     "already": "уже",
+     "typing": "печатала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hold on.",
+    "ru": "«Секунду.",
+    "words": {
+     "hold": "секунду",
+     "on": "—"
+    },
+    "phrases": [
+     {
+      "text": "Hold on",
+      "ru": "секунду"
+     }
+    ]
+   },
+   {
+    "text": "There are old reviews from 2008.\"",
+    "ru": "Есть старые отзывы из 2008 года».",
+    "words": {
+     "there": "есть",
+     "are": "—",
+     "old": "старые",
+     "reviews": "отзывы",
+     "from": "из"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She scrolled for a minute.",
+    "ru": "Она пролистала минуту.",
+    "words": {
+     "she": "она",
+     "scrolled": "пролистала",
+     "for": "—",
+     "minute": "минуту"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Here!",
+    "ru": "«Вот!",
+    "words": {
+     "here": "вот"
+    },
+    "phrases": []
+   },
+   {
+    "text": "'Best sauce in Austin.",
+    "ru": "«Лучший соус в Остине.",
+    "words": {
+     "best": "лучший",
+     "sauce": "соус",
+     "in": "в",
+     "austin": "Остине"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can taste the fennel seeds.'",
+    "ru": "Чувствуется вкус семян фенхеля».",
+    "words": {
+     "you": "—",
+     "can": "—",
+     "taste": "чувствуется вкус",
+     "fennel": "фенхеля",
+     "seeds": "семян"
+    },
+    "phrases": [
+     {
+      "text": "can taste",
+      "ru": "чувствуется вкус"
+     }
+    ]
+   },
+   {
+    "text": "Fennel!",
+    "ru": "Фенхель!",
+    "words": {
+     "fennel": "фенхель"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Licorice!",
+    "ru": "Лакрица!",
+    "words": {
+     "licorice": "лакрица"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. D, that's it!\"",
+    "ru": "Мистер Ди, вот оно!»",
+    "words": {
+     "mr": "мистер",
+     "d": "Ди",
+     "that's": "вот",
+     "it": "оно"
+    },
+    "phrases": [
+     {
+      "text": "that's it",
+      "ru": "вот оно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Toast them in a dry pan first,\" Leo said.",
+    "ru": "«Сначала обжарьте их на сухой сковороде», — сказал Лео.",
+    "words": {
+     "toast": "обжарьте",
+     "them": "их",
+     "in": "на",
+     "dry": "сухой",
+     "pan": "сковороде",
+     "first": "сначала",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It brings out the flavor.",
+    "ru": "«Так раскрывается вкус.",
+    "words": {
+     "it": "так",
+     "brings": "раскрывается",
+     "out": "—",
+     "flavor": "вкус"
+    },
+    "phrases": [
+     {
+      "text": "brings out",
+      "ru": "раскрывается"
+     }
+    ]
+   },
+   {
+    "text": "Honestly, they're vital.\"",
+    "ru": "Честно говоря, они очень важны».",
+    "words": {
+     "honestly": "честно говоря",
+     "they're": "они",
+     "vital": "важны"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Thursday, the third batch was ready.",
+    "ru": "В четверг была готова третья партия.",
+    "words": {
+     "on": "в",
+     "thursday": "четверг",
+     "third": "третья",
+     "batch": "партия",
+     "was": "была",
+     "ready": "готова"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels took one bite and went completely quiet.",
+    "ru": "Мистер Дэниелс откусил и совершенно замолчал.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "took": "откусил",
+     "one": "—",
+     "bite": "откусил",
+     "and": "и",
+     "went": "замолчал",
+     "completely": "совершенно",
+     "quiet": "замолчал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His eyes got a little watery.",
+    "ru": "Глаза у него немного увлажнились.",
+    "words": {
+     "his": "у него",
+     "eyes": "глаза",
+     "got": "увлажнились",
+     "little": "немного",
+     "watery": "увлажнились"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's Marco's,\" he said.",
+    "ru": "«Это Марко», — сказал он.",
+    "words": {
+     "that's": "это",
+     "marco's": "Марко",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's exactly it.\"",
+    "ru": "«Именно это».",
+    "words": {
+     "that's": "это",
+     "exactly": "именно",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya erupted into cheers, and Biscuit barked so loudly that Leo had to cover his ears.",
+    "ru": "Мэйя взорвалась криками радости, а Бисквит залаял так громко, что Лео пришлось закрыть уши.",
+    "words": {
+     "maya": "Мэйя",
+     "erupted": "взорвалась",
+     "into": "—",
+     "cheers": "криками радости",
+     "and": "а",
+     "biscuit": "Бисквит",
+     "barked": "залаял",
+     "so": "так",
+     "loudly": "громко",
+     "that": "что",
+     "leo": "Лео",
+     "had": "пришлось",
+     "to": "(частица)",
+     "cover": "закрыть",
+     "his": "—",
+     "ears": "уши"
+    },
+    "phrases": [
+     {
+      "text": "erupted into cheers",
+      "ru": "взорвалась криками радости"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Saturday night, Mr. Daniels cooked it himself.",
+    "ru": "В субботу вечером мистер Дэниелс приготовил это сам.",
+    "words": {
+     "on": "в",
+     "saturday": "субботу",
+     "night": "вечером",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "cooked": "приготовил",
+     "it": "это",
+     "himself": "сам"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He's old-fashioned like that.",
+    "ru": "Он человек старой закалки.",
+    "words": {
+     "he's": "он",
+     "old-fashioned": "старой закалки",
+     "like": "—",
+     "that": "—"
+    },
+    "phrases": [
+     {
+      "text": "old-fashioned like that",
+      "ru": "старой закалки"
+     }
+    ]
+   },
+   {
+    "text": "Around nine, he texted Leo a photo of two plates, two candles, and Linda laughing.",
+    "ru": "Около девяти он отправил Лео фото двух тарелок, двух свечей и смеющейся Линды.",
+    "words": {
+     "around": "около",
+     "nine": "девяти",
+     "he": "он",
+     "texted": "отправил",
+     "leo": "Лео",
+     "photo": "фото",
+     "of": "—",
+     "two": "двух",
+     "plates": "тарелок",
+     "candles": "свечей",
+     "and": "и",
+     "linda": "Линды",
+     "laughing": "смеющейся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"She took one bite and said 'Marco's!' before I said a word,\" he wrote.",
+    "ru": "«Она откусила и сказала: „Марко!“, прежде чем я успел что-то сказать», — написал он.",
+    "words": {
+     "she": "она",
+     "took": "откусила",
+     "one": "—",
+     "bite": "откусила",
+     "and": "и",
+     "said": "сказала",
+     "marco's": "Марко",
+     "before": "прежде чем",
+     "i": "я",
+     "word": "слово",
+     "he": "он",
+     "wrote": "написал"
+    },
+    "phrases": [
+     {
+      "text": "before i said a word",
+      "ru": "прежде чем я успел что-то сказать"
+     }
+    ]
+   },
+   {
+    "text": "\"Then she told me she knew I was up to something, because the whole house smelled like garlic all week.",
+    "ru": "«Потом она сказала, что знала, что я что-то затеял, потому что весь дом всю неделю пах чесноком.",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "told": "сказала",
+     "me": "мне",
+     "knew": "знала",
+     "i": "что я",
+     "was": "—",
+     "up": "—",
+     "to": "—",
+     "something": "что-то",
+     "because": "потому что",
+     "whole": "весь",
+     "house": "дом",
+     "smelled": "пах",
+     "like": "—",
+     "garlic": "чесноком",
+     "all": "всю",
+     "week": "неделю"
+    },
+    "phrases": [
+     {
+      "text": "up to something",
+      "ru": "что-то затеял"
+     }
+    ]
+   },
+   {
+    "text": "Guilty!",
+    "ru": "Виноват!",
+    "words": {
+     "guilty": "виноват"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Best anniversary ever.\"",
+    "ru": "Лучшая годовщина за всю жизнь».",
+    "words": {
+     "best": "лучшая",
+     "anniversary": "годовщина",
+     "ever": "за всю жизнь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya read the message over Leo's shoulder.",
+    "ru": "Мэйя прочитала сообщение через плечо Лео.",
+    "words": {
+     "maya": "Мэйя",
+     "read": "прочитала",
+     "message": "сообщение",
+     "over": "через",
+     "leo's": "Лео",
+     "shoulder": "плечо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honestly, that's the best review I've ever gotten.\"",
+    "ru": "«Честно говоря, это лучший отзыв, какой мне когда-либо давали».",
+    "words": {
+     "honestly": "честно говоря",
+     "that's": "это",
+     "best": "лучший",
+     "review": "отзыв",
+     "i've": "мне",
+     "ever": "когда-либо",
+     "gotten": "давали"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"We're not even in the restaurant business,\" Leo said, smiling.",
+    "ru": "«Мы ведь даже не в ресторанном бизнесе», — сказал Лео, улыбаясь.",
+    "words": {
+     "we're": "мы",
+     "not": "не",
+     "even": "даже",
+     "in": "в",
+     "restaurant": "ресторанном",
+     "business": "бизнесе",
+     "leo": "Лео",
+     "said": "сказал",
+     "smiling": "улыбаясь"
+    },
+    "phrases": [
+     {
+      "text": "not even",
+      "ru": "даже не"
+     }
+    ]
+   },
+   {
+    "text": "\"But I'd take the joy in that photo over a five-star rating any day.\"",
+    "ru": "«Но я бы предпочёл радость на этом фото любой пятизвёздочной оценке».",
+    "words": {
+     "but": "но",
+     "i'd": "я бы",
+     "take": "предпочёл",
+     "joy": "радость",
+     "in": "на",
+     "that": "этом",
+     "photo": "фото",
+     "over": "любой",
+     "five-star": "пятизвёздочной",
+     "rating": "оценке",
+     "any": "любой",
+     "day": "—"
+    },
+    "phrases": [
+     {
+      "text": "any day",
+      "ru": "в любом случае"
+     }
+    ]
+   }
+  ]
+ ]
+}

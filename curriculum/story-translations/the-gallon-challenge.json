@@ -1,0 +1,1068 @@
+{
+ "id": "the-gallon-challenge",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya's new water bottle showed up on Monday.",
+    "ru": "Новая бутылка для воды Маи появилась в понедельник.",
+    "words": {
+     "maya's": "Маи",
+     "new": "новая",
+     "water": "для воды",
+     "bottle": "бутылка",
+     "showed": "появилась",
+     "up": "(частица)",
+     "on": "в",
+     "monday": "понедельник"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "появиться"
+     }
+    ]
+   },
+   {
+    "text": "It held a full gallon, and it had little times printed down the side: \"8 AM: Let's go!\"",
+    "ru": "В ней помещался целый галлон, а по боку шли мелкие надписи с временем: «8 утра: Вперёд!»",
+    "words": {
+     "it": "в ней",
+     "held": "помещался",
+     "full": "целый",
+     "gallon": "галлон",
+     "and": "а",
+     "had": "(было)",
+     "little": "мелкие",
+     "times": "с временем",
+     "printed": "напечатанные",
+     "down": "по",
+     "side": "боку",
+     "am": "утра",
+     "let's": "(давай)",
+     "go": "вперёд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"12 PM: Keep going!\"",
+    "ru": "«12 дня: Не останавливайся!»",
+    "words": {
+     "pm": "дня",
+     "keep": "не",
+     "going": "останавливайся"
+    },
+    "phrases": [
+     {
+      "text": "Keep going",
+      "ru": "не останавливайся"
+     }
+    ]
+   },
+   {
+    "text": "\"5 PM: You did it!\"",
+    "ru": "«5 вечера: Ты справилась!»",
+    "words": {
+     "pm": "вечера",
+     "you": "ты",
+     "did": "(вспом. глагол)",
+     "it": "справилась"
+    },
+    "phrases": [
+     {
+      "text": "You did it",
+      "ru": "ты справилась"
+     }
+    ]
+   },
+   {
+    "text": "She'd been getting headaches lately, and the internet said she wasn't drinking enough.",
+    "ru": "В последнее время у неё болела голова, и в интернете писали, что она пьёт слишком мало воды.",
+    "words": {
+     "she'd": "у неё",
+     "been": "(вспом. глагол)",
+     "getting": "болела",
+     "headaches": "головные боли",
+     "lately": "в последнее время",
+     "and": "и",
+     "internet": "интернете",
+     "said": "писали",
+     "she": "она",
+     "wasn't": "не",
+     "drinking": "пьёт",
+     "enough": "достаточно"
+    },
+    "phrases": [
+     {
+      "text": "getting headaches",
+      "ru": "мучили головные боли"
+     }
+    ]
+   },
+   {
+    "text": "She held the bottle up and looked at it with a lot of affection.",
+    "ru": "Она подняла бутылку и с большой нежностью посмотрела на неё.",
+    "words": {
+     "she": "она",
+     "held": "подняла",
+     "bottle": "бутылку",
+     "up": "(частица)",
+     "and": "и",
+     "looked": "посмотрела",
+     "at": "на",
+     "it": "неё",
+     "with": "с",
+     "lot": "большой",
+     "of": "(частица)",
+     "affection": "нежностью"
+    },
+    "phrases": [
+     {
+      "text": "held the bottle up",
+      "ru": "подняла бутылку"
+     }
+    ]
+   },
+   {
+    "text": "\"Today's its big debut,\" she told Leo.",
+    "ru": "«Сегодня её большой дебют», — сказала она Лео.",
+    "words": {
+     "today's": "Сегодня",
+     "its": "её",
+     "big": "большой",
+     "debut": "дебют",
+     "she": "сказала",
+     "told": "(сказала)",
+     "leo": "Лео"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo was making eggs after his night shift.",
+    "ru": "Лео готовил яичницу после ночной смены.",
+    "words": {
+     "leo": "Лео",
+     "was": "(вспом. глагол)",
+     "making": "готовил",
+     "eggs": "яичницу",
+     "after": "после",
+     "his": "его",
+     "night": "ночной",
+     "shift": "смены"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked at the bottle and raised an eyebrow.",
+    "ru": "Он посмотрел на бутылку и приподнял бровь.",
+    "words": {
+     "he": "он",
+     "looked": "посмотрел",
+     "at": "на",
+     "bottle": "бутылку",
+     "and": "и",
+     "raised": "приподнял",
+     "eyebrow": "бровь"
+    },
+    "phrases": [
+     {
+      "text": "raised an eyebrow",
+      "ru": "приподнял бровь"
+     }
+    ]
+   },
+   {
+    "text": "\"That's a gallon.\"",
+    "ru": "«Это целый галлон».",
+    "words": {
+     "that's": "Это",
+     "gallon": "галлон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yep.",
+    "ru": "«Ага.",
+    "words": {
+     "yep": "ага"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I have to finish it by five.\"",
+    "ru": "Мне нужно выпить его до пяти».",
+    "words": {
+     "i": "мне",
+     "have": "нужно",
+     "to": "(частица)",
+     "finish": "выпить",
+     "it": "его",
+     "by": "до",
+     "five": "пяти"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Why?\"",
+    "ru": "«Зачем?»",
+    "words": {
+     "why": "зачем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's simple logic.",
+    "ru": "«Тут простая логика.",
+    "words": {
+     "it's": "Тут",
+     "simple": "простая",
+     "logic": "логика"
+    },
+    "phrases": []
+   },
+   {
+    "text": "More water, more energy.\"",
+    "ru": "Больше воды — больше энергии».",
+    "words": {
+     "more": "Больше",
+     "water": "воды",
+     "energy": "энергии"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's pretty theoretical, Maya.",
+    "ru": "«Это довольно теоретически, Мая.",
+    "words": {
+     "that's": "Это",
+     "pretty": "довольно",
+     "theoretical": "теоретически",
+     "maya": "Мая"
+    },
+    "phrases": [
+     {
+      "text": "pretty theoretical",
+      "ru": "довольно теоретически"
+     }
+    ]
+   },
+   {
+    "text": "Your body isn't a spreadsheet.",
+    "ru": "Твоё тело — не таблица в Excel.",
+    "words": {
+     "your": "Твоё",
+     "body": "тело",
+     "isn't": "не",
+     "spreadsheet": "таблица"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Want some guidance?\"",
+    "ru": "Хочешь совет?»",
+    "words": {
+     "want": "Хочешь",
+     "some": "(частица)",
+     "guidance": "совет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm good!\" she said.",
+    "ru": "«Я в порядке!» — сказала она.",
+    "words": {
+     "i'm": "Я",
+     "good": "в порядке",
+     "she": "сказала",
+     "said": "(сказала)"
+    },
+    "phrases": [
+     {
+      "text": "I'm good",
+      "ru": "я в порядке"
+     }
+    ]
+   },
+   {
+    "text": "She wasn't.",
+    "ru": "Это было не так.",
+    "words": {
+     "she": "(это)",
+     "wasn't": "было не так"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "By 10:30, she'd walked out of a meeting with a high-profile client twice.",
+    "ru": "К половине одиннадцатого она дважды вышла из встречи с важным клиентом.",
+    "words": {
+     "by": "к",
+     "she'd": "она",
+     "walked": "вышла",
+     "out": "из",
+     "of": "(частица)",
+     "meeting": "встречи",
+     "with": "с",
+     "high-profile": "важным",
+     "client": "клиентом",
+     "twice": "дважды"
+    },
+    "phrases": [
+     {
+      "text": "high-profile client",
+      "ru": "важный клиент"
+     }
+    ]
+   },
+   {
+    "text": "The first casualty of the plan was her dignity.",
+    "ru": "Первой жертвой плана стало её достоинство.",
+    "words": {
+     "first": "Первой",
+     "casualty": "жертвой",
+     "of": "(частица)",
+     "plan": "плана",
+     "was": "стало",
+     "her": "её",
+     "dignity": "достоинство"
+    },
+    "phrases": [
+     {
+      "text": "first casualty",
+      "ru": "первая жертва"
+     }
+    ]
+   },
+   {
+    "text": "\"Are you okay?\" her boss whispered.",
+    "ru": "«Ты в порядке?» — шёпотом спросил её начальник.",
+    "words": {
+     "are": "Ты",
+     "you": "(в порядке)",
+     "okay": "в порядке",
+     "her": "её",
+     "boss": "начальник",
+     "whispered": "шёпотом спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Totally,\" Maya whispered back, and ran out again.",
+    "ru": "«Вполне», — шёпотом ответила Мая и снова выбежала.",
+    "words": {
+     "totally": "Вполне",
+     "maya": "Мая",
+     "whispered": "шёпотом ответила",
+     "back": "(ответила)",
+     "and": "и",
+     "ran": "выбежала",
+     "out": "(наружу)",
+     "again": "снова"
+    },
+    "phrases": [
+     {
+      "text": "ran out",
+      "ru": "выбежала"
+     }
+    ]
+   },
+   {
+    "text": "The frustration was real, but she kept drinking.",
+    "ru": "Досада была настоящей, но она продолжала пить.",
+    "words": {
+     "frustration": "Досада",
+     "was": "была",
+     "real": "настоящей",
+     "but": "но",
+     "she": "она",
+     "kept": "продолжала",
+     "drinking": "пить"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Saturday, she and Priya went hiking.",
+    "ru": "В субботу они с Прией пошли в поход.",
+    "words": {
+     "on": "В",
+     "saturday": "субботу",
+     "she": "они",
+     "and": "с",
+     "priya": "Прией",
+     "went": "пошли",
+     "hiking": "в поход"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Priya had allocated four hours for the trail, and she'd printed a map, of course.",
+    "ru": "Прия рассчитала на тропу четыре часа и, конечно, распечатала карту.",
+    "words": {
+     "priya": "Прия",
+     "had": "рассчитала",
+     "allocated": "(рассчитала)",
+     "four": "четыре",
+     "hours": "часа",
+     "for": "на",
+     "trail": "тропу",
+     "and": "и",
+     "she'd": "она",
+     "printed": "распечатала",
+     "map": "карту",
+     "of": "(частица)",
+     "course": "конечно"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "The terrain was rocky and steep, and Priya was a robust hiker who barely breathed hard.",
+    "ru": "Местность была каменистой и крутой, а Прия оказалась крепкой туристкой, которая почти не запыхалась.",
+    "words": {
+     "terrain": "Местность",
+     "was": "была",
+     "rocky": "каменистой",
+     "and": "и",
+     "steep": "крутой",
+     "priya": "Прия",
+     "robust": "крепкой",
+     "hiker": "туристкой",
+     "who": "которая",
+     "barely": "почти не",
+     "breathed": "запыхалась",
+     "hard": "(запыхалась)"
+    },
+    "phrases": [
+     {
+      "text": "barely breathed hard",
+      "ru": "почти не запыхалась"
+     }
+    ]
+   },
+   {
+    "text": "\"Maya, you're carrying that whole gallon?\" she said.",
+    "ru": "«Мая, ты тащишь весь этот галлон?» — спросила она.",
+    "words": {
+     "maya": "Мая",
+     "you're": "ты",
+     "carrying": "тащишь",
+     "that": "этот",
+     "whole": "весь",
+     "gallon": "галлон",
+     "she": "спросила",
+     "said": "(спросила)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It weighs like eight pounds.",
+    "ru": "«Он весит килограмма четыре.",
+    "words": {
+     "it": "Он",
+     "weighs": "весит",
+     "like": "примерно",
+     "eight": "восемь",
+     "pounds": "фунтов"
+    },
+    "phrases": [
+     {
+      "text": "weighs like",
+      "ru": "весит примерно"
+     }
+    ]
+   },
+   {
+    "text": "You should conserve your energy.\"",
+    "ru": "Лучше беречь силы».",
+    "words": {
+     "you": "(лучше)",
+     "should": "стоит",
+     "conserve": "беречь",
+     "your": "свои",
+     "energy": "силы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's fine.",
+    "ru": "«Всё нормально.",
+    "words": {
+     "it's": "Всё",
+     "fine": "нормально"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm staying hydrated!\"",
+    "ru": "Я же поддерживаю водный баланс!»",
+    "words": {
+     "i'm": "Я",
+     "staying": "поддерживаю",
+     "hydrated": "водный баланс"
+    },
+    "phrases": [
+     {
+      "text": "staying hydrated",
+      "ru": "поддерживаю водный баланс"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Twenty minutes later, Maya had to stop.",
+    "ru": "Через двадцать минут Мае пришлось остановиться.",
+    "words": {
+     "twenty": "Через двадцать",
+     "minutes": "минут",
+     "later": "(через)",
+     "maya": "Мае",
+     "had": "пришлось",
+     "to": "(частица)",
+     "stop": "остановиться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she had to stop again fifteen minutes after that.",
+    "ru": "Потом ей снова пришлось остановиться через пятнадцать минут.",
+    "words": {
+     "then": "Потом",
+     "she": "ей",
+     "had": "пришлось",
+     "to": "(частица)",
+     "stop": "остановиться",
+     "again": "снова",
+     "fifteen": "пятнадцать",
+     "minutes": "минут",
+     "after": "через",
+     "that": "(через)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "By the third stop, Priya's jokes had started to escalate.",
+    "ru": "К третьей остановке шутки Прии начали нарастать.",
+    "words": {
+     "by": "К",
+     "third": "третьей",
+     "stop": "остановке",
+     "priya's": "Прии",
+     "jokes": "шутки",
+     "had": "(начали)",
+     "started": "начали",
+     "to": "(частица)",
+     "escalate": "нарастать"
+    },
+    "phrases": [
+     {
+      "text": "started to escalate",
+      "ru": "начали нарастать"
+     }
+    ]
+   },
+   {
+    "text": "\"There's no bathroom out here, you know.\"",
+    "ru": "«Здесь, знаешь ли, нигде нет туалета».",
+    "words": {
+     "there's": "Здесь",
+     "no": "нигде нет",
+     "bathroom": "туалета",
+     "out": "(вне)",
+     "here": "здесь",
+     "you": "знаешь",
+     "know": "ли"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I know!",
+    "ru": "«Я знаю!",
+    "words": {
+     "i": "Я",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I know!\"",
+    "ru": "Я знаю!»",
+    "words": {
+     "i": "Я",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We've stopped five times.",
+    "ru": "«Мы уже пять раз останавливались.",
+    "words": {
+     "we've": "Мы уже",
+     "stopped": "останавливались",
+     "five": "пять",
+     "times": "раз"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At this rate, we'll finish in the dark.\" Maya laughed so hard she almost fell off a rock.",
+    "ru": "Так мы и в темноте придём. Мая так расхохоталась, что чуть не свалилась с камня.",
+    "words": {
+     "at": "Так",
+     "this": "(так)",
+     "rate": "темпе",
+     "we'll": "мы",
+     "finish": "придём",
+     "in": "в",
+     "dark": "темноте",
+     "maya": "Мая",
+     "laughed": "расхохоталась",
+     "so": "так",
+     "hard": "(сильно)",
+     "she": "что",
+     "almost": "чуть не",
+     "fell": "свалилась",
+     "off": "с",
+     "rock": "камня"
+    },
+    "phrases": [
+     {
+      "text": "at this rate",
+      "ru": "таким темпом"
+     },
+     {
+      "text": "laughed so hard",
+      "ru": "расхохоталась так сильно"
+     },
+     {
+      "text": "fell off",
+      "ru": "свалилась с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "When they finally got to the top, her legs were shaking, but she'd endured the whole thing.",
+    "ru": "Когда они наконец добрались до вершины, ноги у неё дрожали, но она выдержала весь путь.",
+    "words": {
+     "when": "Когда",
+     "they": "они",
+     "finally": "наконец",
+     "got": "добрались",
+     "to": "до",
+     "top": "вершины",
+     "her": "ноги у неё",
+     "legs": "ноги",
+     "were": "(были)",
+     "shaking": "дрожали",
+     "but": "но",
+     "she'd": "она",
+     "endured": "выдержала",
+     "whole": "весь",
+     "thing": "путь"
+    },
+    "phrases": [
+     {
+      "text": "got to the top",
+      "ru": "добрались до вершины"
+     }
+    ]
+   },
+   {
+    "text": "The valley was beneath them, green and huge.",
+    "ru": "Внизу под ними лежала долина, зелёная и огромная.",
+    "words": {
+     "valley": "долина",
+     "was": "лежала",
+     "beneath": "внизу под",
+     "them": "ними",
+     "green": "зелёная",
+     "and": "и",
+     "huge": "огромная"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya turned her bottle upside down, and nothing came out.",
+    "ru": "Мая перевернула бутылку вверх дном, и ничего не вылилось.",
+    "words": {
+     "maya": "Мая",
+     "turned": "перевернула",
+     "her": "(её)",
+     "bottle": "бутылку",
+     "upside": "вверх",
+     "down": "дном",
+     "and": "и",
+     "nothing": "ничего",
+     "came": "вылилось",
+     "out": "(наружу)"
+    },
+    "phrases": [
+     {
+      "text": "came out",
+      "ru": "вылилось"
+     }
+    ]
+   },
+   {
+    "text": "\"Priya.",
+    "ru": "«Прия.",
+    "words": {
+     "priya": "Прия"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Look.",
+    "ru": "Смотри.",
+    "words": {
+     "look": "Смотри"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's empty.\"",
+    "ru": "Она пустая».",
+    "words": {
+     "it's": "Она",
+     "empty": "пустая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, that's kind of symbolic,\" Priya said.",
+    "ru": "«Ладно, это как-то символично», — сказала Прия.",
+    "words": {
+     "okay": "Ладно",
+     "that's": "это",
+     "kind": "как-то",
+     "of": "(частица)",
+     "symbolic": "символично",
+     "priya": "Прия",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "как-то"
+     }
+    ]
+   },
+   {
+    "text": "\"A real triumph.\"",
+    "ru": "«Настоящий триумф».",
+    "words": {
+     "real": "Настоящий",
+     "triumph": "триумф"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Does that entitle me to a nap?\"",
+    "ru": "«Значит, мне положен отдых?»",
+    "words": {
+     "does": "(вспом. глагол)",
+     "that": "Значит",
+     "entitle": "положен",
+     "me": "мне",
+     "to": "(частица)",
+     "nap": "отдых"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No.",
+    "ru": "«Нет.",
+    "words": {
+     "no": "Нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It entitles you to carry it back down.\"",
+    "ru": "Тебе положено нести его обратно вниз».",
+    "words": {
+     "it": "Тебе",
+     "entitles": "положено",
+     "you": "(тебе)",
+     "to": "(частица)",
+     "carry": "нести",
+     "back": "обратно",
+     "down": "вниз"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sunday morning, Maya told Leo the whole story.",
+    "ru": "В воскресное утро Мая рассказала Лео всю историю.",
+    "words": {
+     "sunday": "воскресное",
+     "morning": "утро",
+     "maya": "Мая",
+     "told": "рассказала",
+     "leo": "Лео",
+     "whole": "всю",
+     "story": "историю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He laughed until he had to put his coffee down.",
+    "ru": "Он смеялся так, что пришлось поставить кофе на стол.",
+    "words": {
+     "he": "Он",
+     "laughed": "смеялся",
+     "until": "так, что",
+     "had": "пришлось",
+     "to": "(частица)",
+     "put": "поставить",
+     "his": "(его)",
+     "coffee": "кофе",
+     "down": "на стол"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, here's my guidance, for free.",
+    "ru": "«Ладно, вот мой совет, бесплатно.",
+    "words": {
+     "okay": "Ладно",
+     "here's": "вот",
+     "my": "мой",
+     "guidance": "совет",
+     "for": "(бесплатно)",
+     "free": "бесплатно"
+    },
+    "phrases": [
+     {
+      "text": "for free",
+      "ru": "бесплатно"
+     }
+    ]
+   },
+   {
+    "text": "Drink when you're thirsty, and check the color of your pee.",
+    "ru": "Пей, когда хочется пить, и смотри на цвет мочи.",
+    "words": {
+     "drink": "Пей",
+     "when": "когда",
+     "you're": "хочется",
+     "thirsty": "пить",
+     "and": "и",
+     "check": "смотри",
+     "color": "на цвет",
+     "of": "(частица)",
+     "your": "(твоей)",
+     "pee": "мочи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Pale yellow means you're good.",
+    "ru": "Бледно-жёлтый — значит, всё в порядке.",
+    "words": {
+     "pale": "Бледно-",
+     "yellow": "жёлтый",
+     "means": "значит",
+     "you're": "всё в порядке",
+     "good": "(в порядке)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And don't deprive yourself of coffee either.",
+    "ru": "И не отказывай себе в кофе, кстати.",
+    "words": {
+     "and": "И",
+     "don't": "не",
+     "deprive": "отказывай",
+     "yourself": "себе",
+     "of": "(в)",
+     "coffee": "кофе",
+     "either": "кстати"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can minimize the bathroom trips by sipping all day instead of chugging.\"",
+    "ru": "Можно сократить походы в туалет, если пить понемногу весь день, а не залпом».",
+    "words": {
+     "you": "Можно",
+     "can": "(можно)",
+     "minimize": "сократить",
+     "bathroom": "походы в туалет",
+     "trips": "(походы)",
+     "by": "если",
+     "sipping": "пить понемногу",
+     "all": "весь",
+     "day": "день",
+     "instead": "а не",
+     "of": "(не)",
+     "chugging": "залпом"
+    },
+    "phrases": [
+     {
+      "text": "instead of",
+      "ru": "а не"
+     }
+    ]
+   },
+   {
+    "text": "\"So the gallon was a bad idea.\"",
+    "ru": "«Так галлон был плохой идеей».",
+    "words": {
+     "so": "Так",
+     "gallon": "галлон",
+     "was": "был",
+     "bad": "плохой",
+     "idea": "идеей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's a short-term trick, but a long-term habit has to be something you can actually stick with.",
+    "ru": "«Это краткосрочный трюк, а долгосрочная привычка должна быть такой, чтобы её реально можно было придерживаться.",
+    "words": {
+     "it's": "Это",
+     "short-term": "краткосрочный",
+     "trick": "трюк",
+     "but": "а",
+     "long-term": "долгосрочная",
+     "habit": "привычка",
+     "has": "должна",
+     "to": "(частица)",
+     "be": "быть",
+     "something": "такой",
+     "you": "(можно)",
+     "can": "можно",
+     "actually": "реально",
+     "stick": "придерживаться",
+     "with": "(с)"
+    },
+    "phrases": [
+     {
+      "text": "stick with",
+      "ru": "придерживаться"
+     }
+    ]
+   },
+   {
+    "text": "Half a gallon is sufficient for most people.\"",
+    "ru": "Полгаллона достаточно большинству людей».",
+    "words": {
+     "half": "Полгаллона",
+     "gallon": "(галлона)",
+     "is": "достаточно",
+     "sufficient": "достаточно",
+     "for": "для",
+     "most": "большинства",
+     "people": "людей"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So Maya bought a normal bottle and put it on her desk.",
+    "ru": "Так что Мая купила обычную бутылку и поставила её на стол.",
+    "words": {
+     "so": "Так что",
+     "maya": "Мая",
+     "bought": "купила",
+     "normal": "обычную",
+     "bottle": "бутылку",
+     "and": "и",
+     "put": "поставила",
+     "it": "её",
+     "on": "на",
+     "her": "(свой)",
+     "desk": "стол"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The gallon went on her bookshelf, right next to her plants.",
+    "ru": "Галлон отправился на книжную полку, прямо рядом с её растениями.",
+    "words": {
+     "gallon": "Галлон",
+     "went": "отправился",
+     "on": "на",
+     "her": "её",
+     "bookshelf": "книжную полку",
+     "right": "прямо",
+     "next": "рядом",
+     "to": "с",
+     "plants": "растениями"
+    },
+    "phrases": [
+     {
+      "text": "right next to",
+      "ru": "прямо рядом с"
+     }
+    ]
+   },
+   {
+    "text": "\"It's my trophy,\" she told Leo.",
+    "ru": "«Это мой трофей», — сказала она Лео.",
+    "words": {
+     "it's": "Это",
+     "my": "мой",
+     "trophy": "трофей",
+     "she": "сказала",
+     "told": "(сказала)",
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And the headaches?",
+    "ru": "А головные боли?",
+    "words": {
+     "and": "А",
+     "headaches": "головные боли"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They mostly went away, which was kind of annoying, because she had to admit he was right.",
+    "ru": "В основном они прошли, что было немного досадно, ведь пришлось признать, что он прав.",
+    "words": {
+     "they": "они",
+     "mostly": "В основном",
+     "went": "прошли",
+     "away": "(прошли)",
+     "which": "что",
+     "was": "было",
+     "kind": "немного",
+     "of": "(частица)",
+     "annoying": "досадно",
+     "because": "ведь",
+     "she": "пришлось",
+     "had": "(пришлось)",
+     "to": "(частица)",
+     "admit": "признать",
+     "he": "что он",
+     "right": "прав"
+    },
+    "phrases": [
+     {
+      "text": "kind of annoying",
+      "ru": "немного досадно"
+     }
+    ]
+   }
+  ]
+ ]
+}

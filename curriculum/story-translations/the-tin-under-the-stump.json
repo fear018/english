@@ -1,0 +1,1323 @@
+{
+ "id": "the-tin-under-the-stump",
+ "paragraphs": [
+  [
+   {
+    "text": "Last Saturday, Maya's mom called with some news.",
+    "ru": "В прошлую субботу мама Майи позвонила с новостями.",
+    "words": {
+     "last": "в прошлую",
+     "saturday": "субботу",
+     "maya's": "Майи",
+     "mom": "мама",
+     "called": "позвонила",
+     "with": "с",
+     "some": "некоторыми",
+     "news": "новостями"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The buyers want to put in a pool, honey.",
+    "ru": "«Покупатели хотят поставить бассейн, милая.",
+    "words": {
+     "buyers": "покупатели",
+     "want": "хотят",
+     "to": "(частица)",
+     "put": "поставить",
+     "in": "(часть глагола)",
+     "pool": "бассейн",
+     "honey": "милая"
+    },
+    "phrases": [
+     {
+      "text": "put in",
+      "ru": "установить"
+     }
+    ]
+   },
+   {
+    "text": "They're going to dig up the whole backyard.",
+    "ru": "Они собираются перекопать весь задний двор.",
+    "words": {
+     "they're": "они",
+     "going": "собираются",
+     "to": "(частица)",
+     "dig": "перекопать",
+     "up": "(часть глагола)",
+     "whole": "весь",
+     "backyard": "задний двор"
+    },
+    "phrases": [
+     {
+      "text": "dig up",
+      "ru": "перекопать"
+     }
+    ]
+   },
+   {
+    "text": "Didn't you and Sam bury something back there once?\"",
+    "ru": "Ты с Сэмом ведь что-то там однажды закапывал?»",
+    "words": {
+     "didn't": "(вспом. глагол)",
+     "you": "ты",
+     "and": "и",
+     "sam": "Сэм",
+     "bury": "закапывать",
+     "something": "что-то",
+     "back": "там",
+     "there": "(наречие)",
+     "once": "однажды"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya almost dropped her coffee.",
+    "ru": "Майя чуть не уронила кофе.",
+    "words": {
+     "maya": "Майя",
+     "almost": "чуть не",
+     "dropped": "уронила",
+     "her": "свой",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The time capsule!",
+    "ru": "«Капсула времени!",
+    "words": {
+     "time": "времени",
+     "capsule": "капсула"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Oh my gosh, I totally forgot about that.\"",
+    "ru": "Боже мой, я совсем про неё забыла».",
+    "words": {
+     "oh": "ох",
+     "my": "(междометие)",
+     "gosh": "боже",
+     "i": "я",
+     "totally": "совсем",
+     "forgot": "забыла",
+     "about": "про",
+     "that": "это"
+    },
+    "phrases": [
+     {
+      "text": "totally forgot",
+      "ru": "совсем забыла"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "She called her brother right away.",
+    "ru": "Она сразу же позвонила брату.",
+    "words": {
+     "she": "она",
+     "called": "позвонила",
+     "her": "своему",
+     "brother": "брату",
+     "right": "сразу",
+     "away": "же"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу же"
+     }
+    ]
+   },
+   {
+    "text": "Sam is 21 and always broke, so his first question was, \"Is there any money in it?\"",
+    "ru": "Сэму 21, и он вечно сидит без денег, поэтому его первым вопросом было: «Там есть хоть какие-нибудь деньги?»",
+    "words": {
+     "sam": "Сэму",
+     "is": "(глагол)",
+     "and": "и",
+     "always": "вечно",
+     "broke": "без денег",
+     "so": "поэтому",
+     "his": "его",
+     "first": "первым",
+     "question": "вопросом",
+     "was": "было",
+     "there": "там",
+     "any": "какие-нибудь",
+     "money": "деньги",
+     "in": "в",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "any money",
+      "ru": "хоть какие-нибудь деньги"
+     }
+    ]
+   },
+   {
+    "text": "\"Kind of.",
+    "ru": "«Вроде того.",
+    "words": {
+     "kind": "вроде",
+     "of": "того"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "вроде того"
+     }
+    ]
+   },
+   {
+    "text": "I made our own currency, remember?\"",
+    "ru": "Я же делала свою валюту, помнишь?»",
+    "words": {
+     "i": "я",
+     "made": "делала",
+     "our": "нашу",
+     "own": "собственную",
+     "currency": "валюту",
+     "remember": "помнишь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sam Dollars!",
+    "ru": "«Сэмовские доллары!",
+    "words": {
+     "sam": "Сэмовские",
+     "dollars": "доллары"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Obviously.",
+    "ru": "Конечно.",
+    "words": {
+     "obviously": "конечно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was the richest kid in the neighborhood.\"",
+    "ru": "Я была самой богатой девчонкой в округе».",
+    "words": {
+     "i": "я",
+     "was": "была",
+     "richest": "самой богатой",
+     "kid": "девчонкой",
+     "in": "в",
+     "neighborhood": "округе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You were the only one who used them,\" Maya said.",
+    "ru": "«Ты была единственной, кто ими пользовался», — сказала Майя.",
+    "words": {
+     "you": "ты",
+     "were": "была",
+     "only": "единственной",
+     "one": "(местоим.)",
+     "who": "кто",
+     "used": "пользовался",
+     "them": "ими",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Come on, I'll drive.\"",
+    "ru": "«Ну же, я поведу машину».",
+    "words": {
+     "come": "ну",
+     "on": "же",
+     "i'll": "я",
+     "drive": "поведу машину"
+    },
+    "phrases": [
+     {
+      "text": "come on",
+      "ru": "ну же"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Two hours later, they were standing in their old backyard.",
+    "ru": "Через два часа они стояли на своем старом заднем дворе.",
+    "words": {
+     "two": "два",
+     "hours": "часа",
+     "later": "спустя",
+     "they": "они",
+     "were": "(вспом. глагол)",
+     "standing": "стояли",
+     "in": "на",
+     "their": "своем",
+     "old": "старом",
+     "backyard": "заднем дворе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Everything looked so much smaller.",
+    "ru": "Всё казалось намного меньше.",
+    "words": {
+     "everything": "всё",
+     "looked": "казалось",
+     "so": "(усилит.)",
+     "much": "намного",
+     "smaller": "меньше"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mom waved from the porch with a pitcher of old-fashioned lemonade.",
+    "ru": "Мама помахала им с крыльца, держа кувшин старомодного лимонада.",
+    "words": {
+     "mom": "мама",
+     "waved": "помахала",
+     "from": "с",
+     "porch": "крыльца",
+     "with": "держа",
+     "pitcher": "кувшин",
+     "of": "(предлог)",
+     "old-fashioned": "старомодного",
+     "lemonade": "лимонада"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, it was under the big oak tree,\" Maya said.",
+    "ru": "«Ладно, оно было под большим дубом», — сказала Майя.",
+    "words": {
+     "okay": "ладно",
+     "it": "оно",
+     "was": "было",
+     "under": "под",
+     "big": "большим",
+     "oak": "дубом",
+     "tree": "(дерево)",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"There's no tree.\"",
+    "ru": "«Никакого дерева нет».",
+    "words": {
+     "there's": "нет",
+     "no": "никакого",
+     "tree": "дерева"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's the stump, Sam.\"",
+    "ru": "«Это пень, Сэм».",
+    "words": {
+     "that's": "это",
+     "stump": "пень",
+     "sam": "Сэм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh.",
+    "ru": "«Ах.",
+    "words": {
+     "oh": "ах"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Right.\"",
+    "ru": "Точно».",
+    "words": {
+     "right": "точно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked around.",
+    "ru": "Он огляделся.",
+    "words": {
+     "he": "он",
+     "looked": "огляделся",
+     "around": "(наречие)"
+    },
+    "phrases": [
+     {
+      "text": "looked around",
+      "ru": "огляделся"
+     }
+    ]
+   },
+   {
+    "text": "\"We measured from the swing.",
+    "ru": "«Мы отмеряли от качелей.",
+    "words": {
+     "we": "мы",
+     "measured": "отмеряли",
+     "from": "от",
+     "swing": "качелей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Ten big steps.\"",
+    "ru": "Десять больших шагов».",
+    "words": {
+     "ten": "десять",
+     "big": "больших",
+     "steps": "шагов"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"The swing's gone too.\" Maya laughed.",
+    "ru": "«Качелей тоже нет». Майя рассмеялась.",
+    "words": {
+     "swing's": "качелей",
+     "gone": "нет",
+     "too": "тоже",
+     "maya": "Майя",
+     "laughed": "рассмеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We called it the Great Treasure Expedition.",
+    "ru": "«Мы называли это Великой экспедицией за сокровищами.",
+    "words": {
+     "we": "мы",
+     "called": "называли",
+     "it": "это",
+     "great": "Великой",
+     "treasure": "сокровищами",
+     "expedition": "экспедицией"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You drew a map, remember?\"",
+    "ru": "Ты рисовал карту, помнишь?»",
+    "words": {
+     "you": "ты",
+     "drew": "рисовал",
+     "map": "карту",
+     "remember": "помнишь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I was six!",
+    "ru": "«Мне было шесть!",
+    "words": {
+     "i": "мне",
+     "was": "было",
+     "six": "шесть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My map was a big X and a dog.\"",
+    "ru": "На моей карте был большой крестик и собака».",
+    "words": {
+     "my": "на моей",
+     "map": "карте",
+     "was": "был",
+     "big": "большой",
+     "x": "крестик",
+     "and": "и",
+     "dog": "собака"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They tried to locate the spot for almost an hour.",
+    "ru": "Они почти час пытались найти нужное место.",
+    "words": {
+     "they": "они",
+     "tried": "пытались",
+     "to": "(частица)",
+     "locate": "найти",
+     "spot": "место",
+     "for": "(предлог)",
+     "almost": "почти",
+     "hour": "час"
+    },
+    "phrases": [
+     {
+      "text": "tried to locate",
+      "ru": "пытались найти"
+     }
+    ]
+   },
+   {
+    "text": "Sam dug three holes, and Maya dug two.",
+    "ru": "Сэм выкопал три ямы, а Майя — две.",
+    "words": {
+     "sam": "Сэм",
+     "dug": "выкопал",
+     "three": "три",
+     "holes": "ямы",
+     "and": "а",
+     "maya": "Майя",
+     "two": "две"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They found a rock, a bottle cap, and one very confused worm.",
+    "ru": "Они нашли камень, пробку от бутылки и одного очень озадаченного червяка.",
+    "words": {
+     "they": "они",
+     "found": "нашли",
+     "rock": "камень",
+     "bottle": "бутылки",
+     "cap": "пробку",
+     "and": "и",
+     "one": "одного",
+     "very": "очень",
+     "confused": "озадаченного",
+     "worm": "червяка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I doubt we're ever going to find it,\" Sam said, wiping his face.",
+    "ru": "«Сомневаюсь, что мы вообще это найдем», — сказал Сэм, вытирая лицо.",
+    "words": {
+     "i": "я",
+     "doubt": "сомневаюсь",
+     "we're": "мы",
+     "ever": "вообще",
+     "going": "(вспом. глагол)",
+     "to": "(частица)",
+     "find": "найдем",
+     "it": "это",
+     "sam": "Сэм",
+     "said": "сказал",
+     "wiping": "вытирая",
+     "his": "свое",
+     "face": "лицо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And this heat is killing me.\"",
+    "ru": "«А эта жара меня просто убивает».",
+    "words": {
+     "and": "а",
+     "this": "эта",
+     "heat": "жара",
+     "is": "(вспом. глагол)",
+     "killing": "убивает",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "killing me",
+      "ru": "просто убивает"
+     }
+    ]
+   },
+   {
+    "text": "Then Maya's shovel hit something hard.",
+    "ru": "Тут лопата Майи во что-то твердое ударилась.",
+    "words": {
+     "then": "тут",
+     "maya's": "Майи",
+     "shovel": "лопата",
+     "hit": "ударилась",
+     "something": "во что-то",
+     "hard": "твердое"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It was a cookie tin about the size of a shoebox, fastened with a hundred rubber bands and a ton of tape.",
+    "ru": "Это была жестяная коробка из-под печенья размером с коробку из-под обуви, перетянутая сотней резинок и кучей скотча.",
+    "words": {
+     "it": "это",
+     "was": "была",
+     "cookie": "печенья",
+     "tin": "жестяная коробка",
+     "about": "примерно",
+     "size": "размером",
+     "of": "с",
+     "shoebox": "коробку из-под обуви",
+     "fastened": "перетянутая",
+     "with": "(предлог)",
+     "hundred": "сотней",
+     "rubber": "резинок",
+     "bands": "резинок",
+     "and": "и",
+     "ton": "куча",
+     "tape": "скотча"
+    },
+    "phrases": [
+     {
+      "text": "a ton of",
+      "ru": "куча"
+     }
+    ]
+   },
+   {
+    "text": "They sat on the grass and opened it.",
+    "ru": "Они сели на траву и открыли её.",
+    "words": {
+     "they": "они",
+     "sat": "сели",
+     "on": "на",
+     "grass": "траву",
+     "and": "и",
+     "opened": "открыли",
+     "it": "её"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Ah, look at this!\"",
+    "ru": "«Ах, смотри!»",
+    "words": {
+     "ah": "ах",
+     "look": "смотри",
+     "at": "(часть глагола)",
+     "this": "это"
+    },
+    "phrases": [
+     {
+      "text": "look at this",
+      "ru": "смотри"
+     }
+    ]
+   },
+   {
+    "text": "Sam held up a drawing of a kid in a crown.",
+    "ru": "Сэм поднял рисунок, на котором был мальчик в короне.",
+    "words": {
+     "sam": "Сэм",
+     "held": "поднял",
+     "up": "(часть глагола)",
+     "drawing": "рисунок",
+     "of": "(предлог)",
+     "kid": "мальчик",
+     "in": "в",
+     "crown": "короне"
+    },
+    "phrases": [
+     {
+      "text": "held up",
+      "ru": "поднял"
+     }
+    ]
+   },
+   {
+    "text": "\"Prince Samuel the Brave?\"",
+    "ru": "«Принц Сэмюэль Храбрый?»",
+    "words": {
+     "prince": "принц",
+     "samuel": "Сэмюэль",
+     "brave": "Храбрый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You made me draw that.",
+    "ru": "«Ты заставил меня это нарисовать.",
+    "words": {
+     "you": "ты",
+     "made": "заставил",
+     "me": "меня",
+     "draw": "нарисовать",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You said a prince needed a horse.\"",
+    "ru": "Ты сказал, что принцу нужна лошадь».",
+    "words": {
+     "you": "ты",
+     "said": "сказал",
+     "prince": "принцу",
+     "needed": "нужна",
+     "horse": "лошадь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Under the drawing was a poem.",
+    "ru": "Под рисунком было стихотворение.",
+    "words": {
+     "under": "под",
+     "drawing": "рисунком",
+     "was": "было",
+     "poem": "стихотворение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I wanted to be a poet back then,\" Maya said.",
+    "ru": "«Тогда я хотела стать поэтессой», — сказала Майя.",
+    "words": {
+     "i": "я",
+     "wanted": "хотела",
+     "to": "(частица)",
+     "be": "стать",
+     "poet": "поэтессой",
+     "back": "(наречие)",
+     "then": "тогда",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "back then",
+      "ru": "тогда"
+     }
+    ]
+   },
+   {
+    "text": "\"I thought I had so much talent.\"",
+    "ru": "«Я думала, что у меня столько таланта».",
+    "words": {
+     "i": "я",
+     "thought": "думала",
+     "had": "(глагол)",
+     "so": "столько",
+     "much": "(усилит.)",
+     "talent": "таланта"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam read it out loud.",
+    "ru": "Сэм прочитал вслух.",
+    "words": {
+     "sam": "Сэм",
+     "read": "прочитал",
+     "it": "(стих)",
+     "out": "(часть)",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "\"'Oh Fluffy, your fur is soft, your breath is bad.'\"",
+    "ru": "«“О Флаффи, твоя шерсть мягкая, а дыхание ужасное”».",
+    "words": {
+     "oh": "о",
+     "fluffy": "Флаффи",
+     "your": "твоя",
+     "fur": "шерсть",
+     "is": "(глагол)",
+     "soft": "мягкая",
+     "breath": "дыхание",
+     "bad": "ужасное"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, give me that.",
+    "ru": "«Ладно, дай мне это.",
+    "words": {
+     "okay": "ладно",
+     "give": "дай",
+     "me": "мне",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Do me a favor and don't tell anyone.\"",
+    "ru": "Сделай одолжение и никому не говори».",
+    "words": {
+     "do": "сделай",
+     "me": "мне",
+     "favor": "одолжение",
+     "and": "и",
+     "don't": "не",
+     "tell": "говори",
+     "anyone": "никому"
+    },
+    "phrases": [
+     {
+      "text": "do me a favor",
+      "ru": "сделай одолжение"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "At the bottom of the tin was a little jar of gray powder.",
+    "ru": "На дне коробки стояла маленькая баночка серого порошка.",
+    "words": {
+     "at": "на",
+     "bottom": "дне",
+     "of": "(предлог)",
+     "tin": "коробки",
+     "was": "стояла",
+     "little": "маленькая",
+     "jar": "баночка",
+     "gray": "серого",
+     "powder": "порошка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The label said, \"WARNING!",
+    "ru": "На этикетке было написано: «ВНИМАНИЕ!",
+    "words": {
+     "label": "этикетке",
+     "said": "было написано",
+     "warning": "внимание"
+    },
+    "phrases": []
+   },
+   {
+    "text": "POISONOUS!",
+    "ru": "ЯДОВИТО!",
+    "words": {
+     "poisonous": "ядовито"
+    },
+    "phrases": []
+   },
+   {
+    "text": "DO NOT TOUCH!\"",
+    "ru": "НЕ ТРОГАТЬ!»",
+    "words": {
+     "do": "(вспом. глагол)",
+     "not": "не",
+     "touch": "трогать"
+    },
+    "phrases": [
+     {
+      "text": "do not touch",
+      "ru": "не трогать"
+     }
+    ]
+   },
+   {
+    "text": "\"What is that?\" Sam asked.",
+    "ru": "«Что это?» — спросил Сэм.",
+    "words": {
+     "what": "что",
+     "is": "(глагол)",
+     "that": "это",
+     "sam": "Сэм",
+     "asked": "спросил"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Oh no.\"",
+    "ru": "«Ой, нет».",
+    "words": {
+     "oh": "ой",
+     "no": "нет"
+    },
+    "phrases": [
+     {
+      "text": "oh no",
+      "ru": "ой, нет"
+     }
+    ]
+   },
+   {
+    "text": "Maya started laughing.",
+    "ru": "Майя засмеялась.",
+    "words": {
+     "maya": "Майя",
+     "started": "начала",
+     "laughing": "смеяться"
+    },
+    "phrases": [
+     {
+      "text": "started laughing",
+      "ru": "засмеялась"
+     }
+    ]
+   },
+   {
+    "text": "\"That's from the kitchen explosion the previous summer.",
+    "ru": "«Это от взрыва на кухне прошлым летом.",
+    "words": {
+     "that's": "это",
+     "from": "от",
+     "kitchen": "кухне",
+     "explosion": "взрыва",
+     "previous": "прошлым",
+     "summer": "летом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I mixed baking soda, vinegar, and everything else I could find.",
+    "ru": "Я смешала пищевую соду, уксус и всё, что смогла найти.",
+    "words": {
+     "i": "я",
+     "mixed": "смешала",
+     "baking": "пищевую",
+     "soda": "соду",
+     "vinegar": "уксус",
+     "and": "и",
+     "everything": "всё",
+     "else": "(наречие)",
+     "could": "смогла",
+     "find": "найти"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mom wanted an explanation for weeks.\"",
+    "ru": "Мама несколько недель требовала объяснений».",
+    "words": {
+     "mom": "мама",
+     "wanted": "требовала",
+     "explanation": "объяснений",
+     "for": "(предлог)",
+     "weeks": "недель"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So it's not poison?\"",
+    "ru": "«То есть это не яд?»",
+    "words": {
+     "so": "то есть",
+     "it's": "это",
+     "not": "не",
+     "poison": "яд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's just old baking soda, Sam.\"",
+    "ru": "«Это просто старая пищевая сода, Сэм».",
+    "words": {
+     "it's": "это",
+     "just": "просто",
+     "old": "старая",
+     "baking": "пищевая",
+     "soda": "сода",
+     "sam": "Сэм"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam found something else, a folded envelope.",
+    "ru": "Сэм нашел ещё кое-что: сложенный конверт.",
+    "words": {
+     "sam": "Сэм",
+     "found": "нашел",
+     "something": "кое-что",
+     "else": "ещё",
+     "folded": "сложенный",
+     "envelope": "конверт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On the front it said, \"Open when Sam is rich.\"",
+    "ru": "На лицевой стороне было написано: «Открыть, когда Сэм разбогатеет».",
+    "words": {
+     "on": "на",
+     "front": "лицевой стороне",
+     "it": "было",
+     "said": "написано",
+     "open": "открыть",
+     "when": "когда",
+     "sam": "Сэм",
+     "is": "(глагол)",
+     "rich": "разбогатеет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Inside was a five-dollar bill and a note.",
+    "ru": "Внутри лежала пятидолларовая купюра и записка.",
+    "words": {
+     "inside": "внутри",
+     "was": "лежала",
+     "five-dollar": "пятидолларовая",
+     "bill": "купюра",
+     "and": "и",
+     "note": "записка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Dear Sam, here's some money for when you're rich.",
+    "ru": "«Дорогой Сэм, вот немного денег на тот случай, когда ты разбогатеешь.",
+    "words": {
+     "dear": "дорогой",
+     "sam": "Сэм",
+     "here's": "вот",
+     "some": "немного",
+     "money": "денег",
+     "for": "на",
+     "when": "когда",
+     "you're": "ты",
+     "rich": "разбогатеешь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't spend it all in one place.",
+    "ru": "Не трать всё сразу в одном месте.",
+    "words": {
+     "don't": "не",
+     "spend": "трать",
+     "it": "всё",
+     "all": "(часть)",
+     "in": "в",
+     "one": "одном",
+     "place": "месте"
+    },
+    "phrases": [
+     {
+      "text": "spend it all",
+      "ru": "трать всё"
+     }
+    ]
+   },
+   {
+    "text": "Love, Maya, age 13.\"",
+    "ru": "Любящая тебя Майя, 13 лет».",
+    "words": {
+     "love": "любящая",
+     "maya": "Майя",
+     "age": "лет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Sam stared at her.",
+    "ru": "Сэм уставился на неё.",
+    "words": {
+     "sam": "Сэм",
+     "stared": "уставился",
+     "at": "на",
+     "her": "неё"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You gave me five dollars?\"",
+    "ru": "«Ты дала мне пять долларов?»",
+    "words": {
+     "you": "ты",
+     "gave": "дала",
+     "me": "мне",
+     "five": "пять",
+     "dollars": "долларов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I guess I was nice back then.\"",
+    "ru": "«Наверное, тогда я была доброй».",
+    "words": {
+     "i": "я",
+     "guess": "наверное",
+     "was": "была",
+     "nice": "доброй",
+     "back": "(наречие)",
+     "then": "тогда"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"This is the best profit I've made all year.\"",
+    "ru": "«Это самая выгодная сделка, что у меня была за весь год».",
+    "words": {
+     "this": "это",
+     "is": "(глагол)",
+     "best": "самая",
+     "profit": "выгодная сделка",
+     "i've": "у меня",
+     "made": "была",
+     "all": "за",
+     "year": "год"
+    },
+    "phrases": [
+     {
+      "text": "all year",
+      "ru": "за весь год"
+     }
+    ]
+   },
+   {
+    "text": "He took a photo of the note.",
+    "ru": "Он сфотографировал записку.",
+    "words": {
+     "he": "он",
+     "took": "сфотографировал",
+     "photo": "(фото)",
+     "of": "(предлог)",
+     "note": "записку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Evidence.",
+    "ru": "«Улика.",
+    "words": {
+     "evidence": "улика"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You owe me interest.\"",
+    "ru": "И ты мне должна проценты».",
+    "words": {
+     "you": "ты",
+     "owe": "должна",
+     "me": "мне",
+     "interest": "проценты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Here's my offer: dinner instead,\" Maya said.",
+    "ru": "«Вот моё предложение: вместо этого ужин», — сказала Майя.",
+    "words": {
+     "here's": "вот",
+     "my": "моё",
+     "offer": "предложение",
+     "dinner": "ужин",
+     "instead": "вместо этого",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Deal.\"",
+    "ru": "«Договорились».",
+    "words": {
+     "deal": "договорились"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Her phone buzzed.",
+    "ru": "Её телефон завибрировал.",
+    "words": {
+     "her": "её",
+     "phone": "телефон",
+     "buzzed": "завибрировал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was Mom: \"Are you two coming?",
+    "ru": "Это была мама: «Вы идёте?",
+    "words": {
+     "it": "это",
+     "was": "была",
+     "mom": "мама",
+     "are": "(вспом. глагол)",
+     "you": "вы",
+     "two": "(вдвоём)",
+     "coming": "идёте"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's plenty of lemonade, and the pool guys come at four!\"",
+    "ru": "Лимонада много, а ребята из бассейна придут в четыре!»",
+    "words": {
+     "there's": "много",
+     "plenty": "много",
+     "of": "(предлог)",
+     "lemonade": "лимонада",
+     "and": "а",
+     "pool": "бассейна",
+     "guys": "ребята",
+     "come": "придут",
+     "at": "в",
+     "four": "четыре"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya found one more note stuck to the inside of the lid, in her own messy handwriting.",
+    "ru": "Майя нашла ещё одну записку, приклеенную к внутренней стороне крышки, её собственным корявым почерком.",
+    "words": {
+     "maya": "Майя",
+     "found": "нашла",
+     "one": "одну",
+     "more": "ещё",
+     "note": "записку",
+     "stuck": "приклеенную",
+     "to": "к",
+     "inside": "внутренней стороне",
+     "of": "(предлог)",
+     "lid": "крышки",
+     "in": "(предлог)",
+     "her": "её",
+     "own": "собственным",
+     "messy": "корявым",
+     "handwriting": "почерком"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Dear future Maya, I hope you're not late for everything.\"",
+    "ru": "«Дорогая будущая Майя, надеюсь, ты не опаздываешь на всё подряд».",
+    "words": {
+     "dear": "дорогая",
+     "future": "будущая",
+     "maya": "Майя",
+     "i": "надеюсь",
+     "hope": "надеюсь",
+     "you're": "ты",
+     "not": "не",
+     "late": "опаздываешь",
+     "for": "на",
+     "everything": "всё"
+    },
+    "phrases": [
+     {
+      "text": "late for everything",
+      "ru": "опаздываешь на всё подряд"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Ha!\" Sam said.",
+    "ru": "«Ха!» — сказал Сэм.",
+    "words": {
+     "ha": "ха",
+     "sam": "Сэм",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's a long distance to drive for a jar of dust and a bad poem.\"",
+    "ru": "«Ехать так далеко ради банки пыли и плохого стихотворения!»",
+    "words": {
+     "that's": "(ехать)",
+     "long": "далеко",
+     "distance": "расстояние",
+     "to": "(частица)",
+     "drive": "ехать",
+     "for": "ради",
+     "jar": "банки",
+     "of": "(предлог)",
+     "dust": "пыли",
+     "and": "и",
+     "bad": "плохого",
+     "poem": "стихотворения"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It was worth it,\" Maya said, and she meant it.",
+    "ru": "«Оно того стоило», — сказала Майя и не шутила.",
+    "words": {
+     "it": "оно",
+     "was": "(было)",
+     "worth": "стоило",
+     "maya": "Майя",
+     "said": "сказала",
+     "and": "и",
+     "she": "она",
+     "meant": "не шутила"
+    },
+    "phrases": [
+     {
+      "text": "meant it",
+      "ru": "не шутила"
+     }
+    ]
+   },
+   {
+    "text": "She put the lid back on the tin.",
+    "ru": "Она закрыла коробку крышкой.",
+    "words": {
+     "she": "она",
+     "put": "закрыла",
+     "lid": "крышку",
+     "back": "(обратно)",
+     "on": "на",
+     "tin": "коробку"
+    },
+    "phrases": [
+     {
+      "text": "put the lid back on",
+      "ru": "закрыла коробку крышкой"
+     }
+    ]
+   },
+   {
+    "text": "\"Come on, we're late.\"",
+    "ru": "«Ну же, мы опаздываем».",
+    "words": {
+     "come": "ну",
+     "on": "же",
+     "we're": "мы",
+     "late": "опаздываем"
+    },
+    "phrases": [
+     {
+      "text": "come on",
+      "ru": "ну же"
+     }
+    ]
+   }
+  ]
+ ]
+}

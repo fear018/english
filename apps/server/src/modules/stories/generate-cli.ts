@@ -20,6 +20,7 @@ import {
   type OxfordWord,
 } from './coverage.js';
 import { DEFAULT_STORIES_DIR, loadStories } from './loader.js';
+import { translateStory, writeTranslation } from './translator.js';
 
 loadEnvFile([fileURLToPath(new URL('../../../../../.env', import.meta.url))]);
 
@@ -54,7 +55,7 @@ function parseArgs(argv: string[]): { count: number; levels: StoryLevel[]; reedi
  * Generates graded reading stories (author pass + editor pass) into curriculum/stories.
  * Usage: pnpm stories:generate -- --count 10 --levels B1,B2
  *        pnpm stories:generate -- --reedit   (one more editor pass over existing stories)
- * Then run pnpm curriculum:sync to load them.
+ * Each new story is also translated for the reader. Then run pnpm curriculum:sync to load them.
  */
 async function main(): Promise<void> {
   const { count, levels, reedit } = parseArgs(process.argv.slice(2));
@@ -160,6 +161,14 @@ async function main(): Promise<void> {
         `[stories] ${name}: ${level}, ${storyWordCount(file.paragraphs)} words, ` +
           `${file.glossary.length} glossary, ${fresh} new Oxford words, ${edit.changes.length} edits`,
       );
+      try {
+        await writeTranslation(file.id, await translateStory(llm, file));
+      } catch (error) {
+        console.error(
+          `[stories] ${file.id}: translation failed (run pnpm stories:translate later): ` +
+            (error instanceof Error ? error.message : String(error)),
+        );
+      }
     }
     const covered = oxford.filter((w) => (appearances.get(w.word) ?? 0) > 0).length;
     console.log(`[stories] Oxford words covered by all stories: ${covered} / ${oxford.length}`);

@@ -1,0 +1,991 @@
+{
+ "id": "the-shuttle-with-no-driver",
+ "paragraphs": [
+  [
+   {
+    "text": "Last month, the city started a temporary trial in our neighborhood: a little electric shuttle with no driver.",
+    "ru": "В прошлом месяце в нашем районе начали временный эксперимент: маленький электрический шаттл без водителя.",
+    "words": {
+     "last": "в прошлом",
+     "month": "месяц",
+     "city": "город",
+     "started": "начал",
+     "temporary": "временный",
+     "trial": "эксперимент",
+     "in": "в",
+     "our": "наш",
+     "neighborhood": "район",
+     "little": "маленький",
+     "electric": "электрический",
+     "shuttle": "шаттл",
+     "with": "без",
+     "no": "без",
+     "driver": "водитель"
+    },
+    "phrases": [
+     {
+      "text": "last month",
+      "ru": "в прошлом месяце"
+     }
+    ]
+   },
+   {
+    "text": "It runs from the old highway overpass to the farmers market, and the fare is free during the trial.",
+    "ru": "Он ходит от старого эстакады над шоссе до фермерского рынка, и во время эксперимента проезд бесплатный.",
+    "words": {
+     "it": "он",
+     "runs": "ходит",
+     "from": "от",
+     "old": "старый",
+     "highway": "шоссе",
+     "overpass": "эстакада",
+     "to": "до",
+     "farmers": "фермерского",
+     "market": "рынка",
+     "and": "и",
+     "fare": "проезд",
+     "is": "бесплатный",
+     "free": "бесплатный",
+     "during": "во время",
+     "trial": "эксперимента"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya loved the idea.",
+    "ru": "Майе идея понравилась.",
+    "words": {
+     "maya": "Мая",
+     "loved": "понравилась",
+     "idea": "идея"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels did not.",
+    "ru": "Мистер Дэниелс — нет.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "did": "(вспом. глагол)",
+     "not": "не"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Cars shouldn't drive themselves,\" he told her on the sidewalk, while Biscuit sniffed her shoe.",
+    "ru": "«Машины не должны ездить сами по себе», — сказал он ей на тротуаре, пока Бисквит обнюхивал её ботинок.",
+    "words": {
+     "cars": "машины",
+     "shouldn't": "не должны",
+     "drive": "ездить",
+     "themselves": "сами",
+     "he": "он",
+     "told": "сказал",
+     "her": "ей",
+     "on": "на",
+     "sidewalk": "тротуаре",
+     "while": "пока",
+     "biscuit": "Бисквит",
+     "sniffed": "обнюхивал",
+     "shoe": "ботинок"
+    },
+    "phrases": [
+     {
+      "text": "drive themselves",
+      "ru": "ездить сами по себе"
+     }
+    ]
+   },
+   {
+    "text": "\"I know, I'm old-fashioned.",
+    "ru": "«Знаю, я старомодный.",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "i'm": "я",
+     "old-fashioned": "старомодный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I'm not putting my life in the hands of a robot.\"",
+    "ru": "Но я не собираюсь вверять свою жизнь роботу».",
+    "words": {
+     "but": "но",
+     "i'm": "я",
+     "not": "не",
+     "putting": "вверять",
+     "my": "свою",
+     "life": "жизнь",
+     "in": "в",
+     "hands": "руки",
+     "of": "(предлог)",
+     "robot": "роботу"
+    },
+    "phrases": [
+     {
+      "text": "in the hands of",
+      "ru": "в руки"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"It has zero emissions, and it's probably safer than most people,\" Maya said.",
+    "ru": "«У него нулевые выбросы, и он, наверное, безопаснее большинства людей», — сказала Мая.",
+    "words": {
+     "it": "он",
+     "has": "(вспом. глагол)",
+     "zero": "нулевые",
+     "emissions": "выбросы",
+     "and": "и",
+     "it's": "он",
+     "probably": "наверное",
+     "safer": "безопаснее",
+     "than": "чем",
+     "most": "большинства",
+     "people": "людей",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Come on, ride it with us.",
+    "ru": "«Ну давай, поедем с нами.",
+    "words": {
+     "come": "давай",
+     "on": "(частица)",
+     "ride": "поедем",
+     "it": "на нём",
+     "with": "с",
+     "us": "нами"
+    },
+    "phrases": [
+     {
+      "text": "Come on",
+      "ru": "ну давай"
+     }
+    ]
+   },
+   {
+    "text": "Leo's off tonight.\"",
+    "ru": "Лео сегодня вечером свободен».",
+    "words": {
+     "leo's": "Лео",
+     "off": "свободен",
+     "tonight": "сегодня вечером"
+    },
+    "phrases": [
+     {
+      "text": "off tonight",
+      "ru": "свободен сегодня вечером"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Leo, who works full-time nights in the ER, nodded.",
+    "ru": "Лео, который работает ночами на полный день в приёмном покое, кивнул.",
+    "words": {
+     "leo": "Лео",
+     "who": "который",
+     "works": "работает",
+     "full-time": "на полный день",
+     "nights": "ночами",
+     "in": "в",
+     "er": "приёмном покое",
+     "nodded": "кивнул"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I've seen what human drivers do.",
+    "ru": "«Я видел, что делают люди-водители.",
+    "words": {
+     "i've": "я",
+     "seen": "видел",
+     "what": "что",
+     "human": "люди",
+     "drivers": "водители",
+     "do": "делают"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Trust me, the shuttle is not the threat.\"",
+    "ru": "Поверь мне, шаттл — не угроза».",
+    "words": {
+     "trust": "поверь",
+     "me": "мне",
+     "shuttle": "шаттл",
+     "is": "—",
+     "not": "не",
+     "threat": "угроза"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels sighed.",
+    "ru": "Мистер Дэниелс вздохнул.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "sighed": "вздохнул"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Fine.",
+    "ru": "«Ладно.",
+    "words": {
+     "fine": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I'm bringing Biscuit for protection.\"",
+    "ru": "Но я беру Бисквита для безопасности».",
+    "words": {
+     "but": "но",
+     "i'm": "я",
+     "bringing": "беру",
+     "biscuit": "Бисквита",
+     "for": "для",
+     "protection": "безопасности"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "At the stop, a woman in a green vest was holding a tablet.",
+    "ru": "На остановке женщина в зелёном жилете держала планшет.",
+    "words": {
+     "at": "на",
+     "stop": "остановке",
+     "woman": "женщина",
+     "in": "в",
+     "green": "зелёном",
+     "vest": "жилете",
+     "was": "(вспом. глагол)",
+     "holding": "держала",
+     "tablet": "планшет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hi, I'm Dana, a representative from the transit company.",
+    "ru": "«Привет, я Дана, представитель транспортной компании.",
+    "words": {
+     "hi": "привет",
+     "i'm": "я",
+     "dana": "Дана",
+     "representative": "представитель",
+     "from": "из",
+     "transit": "транспортной",
+     "company": "компании"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Want to try it?\"",
+    "ru": "Хотите попробовать?»",
+    "words": {
+     "want": "хотите",
+     "to": "(частица)",
+     "try": "попробовать",
+     "it": "—"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels squinted at her.",
+    "ru": "Мистер Дэниелс прищурился на неё.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "squinted": "прищурился",
+     "at": "на",
+     "her": "неё"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Dana Ruiz?",
+    "ru": "«Дана Руис?",
+    "words": {
+     "dana": "Дана",
+     "ruiz": "Руис"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Third row, always late with your homework?\"",
+    "ru": "Третий ряд, вечно опаздывала с домашкой?»",
+    "words": {
+     "third": "третий",
+     "row": "ряд",
+     "always": "вечно",
+     "late": "опаздывала",
+     "with": "с",
+     "your": "твоей",
+     "homework": "домашкой"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Her face lit up.",
+    "ru": "Её лицо просияло.",
+    "words": {
+     "her": "её",
+     "face": "лицо",
+     "lit": "просияло",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "lit up",
+      "ru": "просияло"
+     }
+    ]
+   },
+   {
+    "text": "\"Mr. Daniels!",
+    "ru": "«Мистер Дэниелс!",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "No way!",
+    "ru": "Да ладно!",
+    "words": {
+     "no": "да",
+     "way": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "No way",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "You were my favorite teacher!\"",
+    "ru": "Вы были моим любимым учителем!»",
+    "words": {
+     "you": "вы",
+     "were": "были",
+     "my": "моим",
+     "favorite": "любимым",
+     "teacher": "учителем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was obvious she meant it.",
+    "ru": "Было очевидно, что она говорит всерьёз.",
+    "words": {
+     "it": "—",
+     "was": "было",
+     "obvious": "очевидно",
+     "she": "она",
+     "meant": "говорит всерьёз"
+    },
+    "phrases": [
+     {
+      "text": "meant it",
+      "ru": "говорит всерьёз"
+     }
+    ]
+   },
+   {
+    "text": "Maya and Leo looked at each other.",
+    "ru": "Мая и Лео переглянулись.",
+    "words": {
+     "maya": "Мая",
+     "and": "и",
+     "leo": "Лео",
+     "looked": "переглянулись",
+     "at": "—",
+     "each": "—",
+     "other": "—"
+    },
+    "phrases": [
+     {
+      "text": "looked at each other",
+      "ru": "переглянулись"
+     }
+    ]
+   },
+   {
+    "text": "A former pupil, right on cue.",
+    "ru": "Бывший ученик, точно по сценарию.",
+    "words": {
+     "former": "бывший",
+     "pupil": "ученик",
+     "right": "точно",
+     "on": "по",
+     "cue": "сценарию"
+    },
+    "phrases": [
+     {
+      "text": "right on cue",
+      "ru": "точно по сценарию"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They got on.",
+    "ru": "Они подружились.",
+    "words": {
+     "they": "они",
+     "got": "подружились",
+     "on": "—"
+    },
+    "phrases": [
+     {
+      "text": "got on",
+      "ru": "поладили"
+     }
+    ]
+   },
+   {
+    "text": "The shuttle was quiet and smooth, and the whole landscape of the neighborhood slid by the windows.",
+    "ru": "Шаттл ехал тихо и плавно, а за окнами медленно проплывал весь пейзаж района.",
+    "words": {
+     "shuttle": "шаттл",
+     "was": "ехал",
+     "quiet": "тихо",
+     "and": "и",
+     "smooth": "плавно",
+     "whole": "весь",
+     "landscape": "пейзаж",
+     "of": "—",
+     "neighborhood": "района",
+     "slid": "проплывал",
+     "by": "мимо",
+     "windows": "окон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, this is kind of gorgeous at night,\" Leo said.",
+    "ru": "«Ого, ночью это просто потрясающе», — сказал Лео.",
+    "words": {
+     "okay": "ого",
+     "this": "это",
+     "is": "—",
+     "kind": "просто",
+     "of": "—",
+     "gorgeous": "потрясающе",
+     "at": "—",
+     "night": "ночью",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "как бы"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels held on to his seat anyway.",
+    "ru": "Мистер Дэниелс всё равно крепко держался за сиденье.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "held": "держался",
+     "on": "за",
+     "to": "—",
+     "his": "—",
+     "seat": "сиденье",
+     "anyway": "всё равно"
+    },
+    "phrases": [
+     {
+      "text": "held on to",
+      "ru": "держался за"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then Biscuit jumped off at the first stop, trotted into the street, and sat down right in front of the shuttle.",
+    "ru": "Потом Бисквит спрыгнул на первой остановке, выбежал на дорогу и уселся прямо перед шаттлом.",
+    "words": {
+     "then": "потом",
+     "biscuit": "Бисквит",
+     "jumped": "спрыгнул",
+     "off": "—",
+     "at": "на",
+     "first": "первой",
+     "stop": "остановке",
+     "trotted": "выбежал",
+     "into": "на",
+     "street": "дорогу",
+     "and": "и",
+     "sat": "уселся",
+     "down": "—",
+     "right": "прямо",
+     "in": "—",
+     "front": "перед",
+     "of": "—",
+     "shuttle": "шаттлом"
+    },
+    "phrases": [
+     {
+      "text": "sat down",
+      "ru": "уселся"
+     },
+     {
+      "text": "right in front of",
+      "ru": "прямо перед"
+     }
+    ]
+   },
+   {
+    "text": "Everybody froze.",
+    "ru": "Все замерли.",
+    "words": {
+     "everybody": "все",
+     "froze": "замерли"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The shuttle stopped about ten feet away, then waited.",
+    "ru": "Шаттл остановился примерно в трёх метрах и стал ждать.",
+    "words": {
+     "shuttle": "шаттл",
+     "stopped": "остановился",
+     "about": "примерно",
+     "ten": "в",
+     "feet": "метрах",
+     "away": "—",
+     "then": "и",
+     "waited": "стал ждать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It didn't honk or freak out.",
+    "ru": "Он не стал сигналить или паниковать.",
+    "words": {
+     "it": "он",
+     "didn't": "не",
+     "honk": "сигналить",
+     "or": "или",
+     "freak": "паниковать",
+     "out": "—"
+    },
+    "phrases": [
+     {
+      "text": "freak out",
+      "ru": "паниковать"
+     }
+    ]
+   },
+   {
+    "text": "It just waited.",
+    "ru": "Он просто ждал.",
+    "words": {
+     "it": "он",
+     "just": "просто",
+     "waited": "ждал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Huh,\" said Mr. Daniels.",
+    "ru": "«Ага», — сказал мистер Дэниелс.",
+    "words": {
+     "huh": "ага",
+     "said": "сказал",
+     "mr": "мистер",
+     "daniels": "Дэниелс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A person might have swerved.\"",
+    "ru": "«Человек, наверное, успел бы увернуться».",
+    "words": {
+     "person": "человек",
+     "might": "наверное",
+     "have": "(вспом. глагол)",
+     "swerved": "увернуться"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Dana grinned.",
+    "ru": "Дана усмехнулась.",
+    "words": {
+     "dana": "Дана",
+     "grinned": "усмехнулась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's designed to stop for anything that's in the road.",
+    "ru": "«Его запрограммировали останавливаться перед любым предметом на дороге.",
+    "words": {
+     "it's": "его",
+     "designed": "запрограммировали",
+     "to": "(частица)",
+     "stop": "останавливаться",
+     "for": "перед",
+     "anything": "любым предметом",
+     "that's": "—",
+     "in": "на",
+     "road": "дороге"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Even a stubborn beagle.\"",
+    "ru": "Даже перед упрямым бигелем».",
+    "words": {
+     "even": "даже",
+     "stubborn": "упрямым",
+     "beagle": "бигелем"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Across the street, a protester was holding a sign that said KEEP THE DRIVERS.",
+    "ru": "Через дорогу протестующий держал плакат с надписью «ВЕРНИТЕ ВОДИТЕЛЕЙ».",
+    "words": {
+     "across": "через",
+     "street": "дорогу",
+     "protester": "протестующий",
+     "was": "(вспом. глагол)",
+     "holding": "держал",
+     "sign": "плакат",
+     "that": "с",
+     "said": "надписью",
+     "keep": "верните",
+     "drivers": "водителей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I get it,\" Dana said quietly.",
+    "ru": "«Я понимаю», — тихо сказала Дана.",
+    "words": {
+     "i": "я",
+     "get": "понимаю",
+     "it": "—",
+     "dana": "Дана",
+     "said": "сказала",
+     "quietly": "тихо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We hear that a lot.",
+    "ru": "«Мы это часто слышим.",
+    "words": {
+     "we": "мы",
+     "hear": "слышим",
+     "that": "это",
+     "lot": "часто"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "часто"
+     }
+    ]
+   },
+   {
+    "text": "Long-term, we'll need people to monitor the shuttles, so the jobs will change dramatically, but they won't just disappear.\"",
+    "ru": "В долгосрочной перспективе понадобятся люди, которые будут следить за шаттлами, так что работа сильно изменится, но она не исчезнет.",
+    "words": {
+     "long-term": "в долгосрочной перспективе",
+     "we'll": "понадобятся",
+     "need": "понадобятся",
+     "people": "люди",
+     "to": "—",
+     "monitor": "следить",
+     "shuttles": "за шаттлами",
+     "so": "так что",
+     "jobs": "работа",
+     "will": "(вспом. глагол)",
+     "change": "изменится",
+     "dramatically": "сильно",
+     "but": "но",
+     "they": "она",
+     "won't": "не",
+     "just": "—",
+     "disappear": "исчезнет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"That's fair,\" Mr. Daniels said.",
+    "ru": "«Справедливо», — сказал мистер Дэниелс.",
+    "words": {
+     "that's": "—",
+     "fair": "справедливо",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I have a request.",
+    "ru": "«Но у меня есть просьба.",
+    "words": {
+     "but": "но",
+     "i": "у меня",
+     "have": "есть",
+     "request": "просьба"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Can you restrict the speed near the senior center?",
+    "ru": "Можно ограничить скорость возле дома престарелых?",
+    "words": {
+     "can": "можно",
+     "you": "—",
+     "restrict": "ограничить",
+     "speed": "скорость",
+     "near": "возле",
+     "senior": "дома престарелых",
+     "center": "дома престарелых"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Some of my friends walk slowly.",
+    "ru": "Некоторые мои друзья ходят медленно.",
+    "words": {
+     "some": "некоторые",
+     "of": "—",
+     "my": "мои",
+     "friends": "друзья",
+     "walk": "ходят",
+     "slowly": "медленно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Very slowly.\"",
+    "ru": "Очень медленно».",
+    "words": {
+     "very": "очень",
+     "slowly": "медленно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Done,\" Dana said, typing it into her tablet.",
+    "ru": "«Договорились», — сказала Дана, печатая это в планшете.",
+    "words": {
+     "done": "договорились",
+     "dana": "Дана",
+     "said": "сказала",
+     "typing": "печатая",
+     "it": "это",
+     "into": "в",
+     "her": "—",
+     "tablet": "планшете"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Before the trial ends, I'll make sure it's in the report.\"",
+    "ru": "«До окончания эксперимента я обязательно внесу это в отчёт».",
+    "words": {
+     "before": "до",
+     "trial": "эксперимента",
+     "ends": "окончания",
+     "i'll": "я обязательно",
+     "make": "—",
+     "sure": "обязательно",
+     "it's": "это",
+     "in": "в",
+     "report": "отчёт"
+    },
+    "phrases": [
+     {
+      "text": "make sure",
+      "ru": "обязательно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels nodded, looking really satisfied.",
+    "ru": "Мистер Дэниелс кивнул, явно довольный.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "nodded": "кивнул",
+     "looking": "явно",
+     "really": "—",
+     "satisfied": "довольный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Still, I'm not going to trust it entirely.\"",
+    "ru": "«И всё же я не собираюсь ему полностью доверять».",
+    "words": {
+     "still": "и всё же",
+     "i'm": "я",
+     "not": "не",
+     "going": "собираюсь",
+     "to": "—",
+     "trust": "доверять",
+     "it": "ему",
+     "entirely": "полностью"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The next afternoon, Maya saw him at the stop again, with Biscuit on a leash.",
+    "ru": "На следующий день после обеда Мая снова увидела его на остановке с Бисквитом на поводке.",
+    "words": {
+     "next": "следующий",
+     "afternoon": "после обеда",
+     "maya": "Мая",
+     "saw": "увидела",
+     "him": "его",
+     "at": "на",
+     "stop": "остановке",
+     "again": "снова",
+     "with": "с",
+     "biscuit": "Бисквитом",
+     "on": "на",
+     "leash": "поводке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I thought you didn't trust it,\" she said.",
+    "ru": "«Я думала, ты ему не доверяешь», — сказала она.",
+    "words": {
+     "i": "я",
+     "thought": "думала",
+     "you": "ты",
+     "didn't": "не",
+     "trust": "доверяешь",
+     "it": "ему",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I don't,\" he said.",
+    "ru": "«Не доверяю», — ответил он.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "he": "он",
+     "said": "ответил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm just keeping an eye on it.",
+    "ru": "«Я просто присматриваю за ним.",
+    "words": {
+     "i'm": "я",
+     "just": "просто",
+     "keeping": "присматриваю",
+     "eye": "за",
+     "on": "—",
+     "it": "ним"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every day.\"",
+    "ru": "Каждый день».",
+    "words": {
+     "every": "каждый",
+     "day": "день"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"And the dog?\"",
+    "ru": "«А собака?»",
+    "words": {
+     "and": "а",
+     "dog": "собака"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"The dog is the official inspector now,\" Mr. Daniels said, and he stepped on board.",
+    "ru": "«Собака теперь официальный инспектор», — сказал мистер Дэниелс и поднялся в шаттл.",
+    "words": {
+     "dog": "собака",
+     "is": "—",
+     "official": "официальный",
+     "inspector": "инспектор",
+     "now": "теперь",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "and": "и",
+     "he": "он",
+     "stepped": "поднялся",
+     "on": "в",
+     "board": "шаттл"
+    },
+    "phrases": [
+     {
+      "text": "stepped on board",
+      "ru": "поднялся в шаттл"
+     }
+    ]
+   }
+  ]
+ ]
+}

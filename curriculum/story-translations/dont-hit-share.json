@@ -1,0 +1,1002 @@
+{
+ "id": "dont-hit-share",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya was curled up on the couch with a thick sci-fi novel about a colony on Mars when Leo got home from his night shift.",
+    "ru": "Мая свернулась калачиком на диване с толстым фантастическим романом о колонии на Марсе, когда Лео вернулся домой с ночной смены.",
+    "words": {
+     "maya": "Мая",
+     "was": "(вспом. глагол)",
+     "curled": "свернулась",
+     "up": "калачиком",
+     "on": "на",
+     "couch": "диване",
+     "with": "с",
+     "thick": "толстым",
+     "sci-fi": "фантастическим",
+     "novel": "романом",
+     "about": "о",
+     "colony": "колонии",
+     "mars": "на Марсе",
+     "when": "когда",
+     "leo": "Лео",
+     "got": "вернулся",
+     "home": "домой",
+     "from": "с",
+     "his": "своей",
+     "night": "ночной",
+     "shift": "смены"
+    },
+    "phrases": [
+     {
+      "text": "curled up",
+      "ru": "свернулась калачиком"
+     }
+    ]
+   },
+   {
+    "text": "Her book club meets on Thursday, and she was only halfway through.",
+    "ru": "Её книжный клуб собирается в четверг, а она дочитала только до середины.",
+    "words": {
+     "her": "Её",
+     "book": "книжный",
+     "club": "клуб",
+     "meets": "собирается",
+     "on": "в",
+     "thursday": "четверг",
+     "and": "а",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "only": "только",
+     "halfway": "до середины",
+     "through": "дочитала"
+    },
+    "phrases": [
+     {
+      "text": "halfway through",
+      "ru": "на середине"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Why don't we just watch the movie?\" Leo asked.",
+    "ru": "— Может, просто посмотрим фильм? — спросил Лео.",
+    "words": {
+     "why": "Может",
+     "don't": "(вспом. глагол)",
+     "we": "мы",
+     "just": "просто",
+     "watch": "посмотрим",
+     "movie": "фильм",
+     "leo": "Лео",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The new TV has a crazy good display, and the resolution is unreal.\"",
+    "ru": "— У нового телевизора крутой дисплей, а разрешение просто нереальное.",
+    "words": {
+     "new": "новом",
+     "tv": "телевизора",
+     "has": "(вспом. глагол)",
+     "crazy": "крутой",
+     "good": "хороший",
+     "display": "дисплей",
+     "and": "а",
+     "resolution": "разрешение",
+     "is": "(связка)",
+     "unreal": "нереальное"
+    },
+    "phrases": [
+     {
+      "text": "crazy good",
+      "ru": "офигенно хороший"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"That's cheating,\" Maya said.",
+    "ru": "— Это жульничество, — сказала Мая.",
+    "words": {
+     "that's": "Это",
+     "cheating": "жульничество",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The book is a psychological story about people going crazy in an isolated place.",
+    "ru": "«Книга — психологическая история о людях, которые сходят с ума в изолированном месте.",
+    "words": {
+     "book": "Книга",
+     "is": "(связка)",
+     "psychological": "психологическая",
+     "story": "история",
+     "about": "о",
+     "people": "людях",
+     "going": "(вспом. глагол)",
+     "crazy": "сходят с ума",
+     "in": "в",
+     "isolated": "изолированном",
+     "place": "месте"
+    },
+    "phrases": [
+     {
+      "text": "going crazy",
+      "ru": "сходить с ума"
+     }
+    ]
+   },
+   {
+    "text": "The movie's probably just explosions.\"",
+    "ru": "В фильме, наверное, одни взрывы».",
+    "words": {
+     "movie's": "В фильме",
+     "probably": "наверное",
+     "just": "одни",
+     "explosions": "взрывы"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Her phone buzzed.",
+    "ru": "Телефон у неё завибрировал.",
+    "words": {
+     "her": "у неё",
+     "phone": "Телефон",
+     "buzzed": "завибрировал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was Sam.",
+    "ru": "Это был Сэм.",
+    "words": {
+     "it": "Это",
+     "was": "был",
+     "sam": "Сэм"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"DUDE.",
+    "ru": "«Чувак.",
+    "words": {
+     "dude": "Чувак"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They changed the ending!\"",
+    "ru": "Они поменяли концовку!»",
+    "words": {
+     "they": "Они",
+     "changed": "поменяли",
+     "ending": "концовку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He'd sent a screenshot: \"SHOCKING: Studio cuts the ending of The Last Colony.",
+    "ru": "Он прислал скриншот: «ШОК: студия вырезала концовку «Последней колонии».",
+    "words": {
+     "he'd": "Он",
+     "sent": "прислал",
+     "screenshot": "скриншот",
+     "shocking": "ШОК",
+     "studio": "студия",
+     "cuts": "вырезала",
+     "ending": "концовку",
+     "of": "(предлог)",
+     "last": "Последней",
+     "colony": "колонии"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Fans furious!\"",
+    "ru": "Фанаты в бешенстве!»",
+    "words": {
+     "fans": "Фанаты",
+     "furious": "в бешенстве"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Under it, someone had written, \"Huge controversy, boycott this movie!\"",
+    "ru": "Под этим кто-то написал: «Огромный скандал, бойкотируйте этот фильм!»",
+    "words": {
+     "under": "Под",
+     "it": "этим",
+     "someone": "кто-то",
+     "had": "(вспом. глагол)",
+     "written": "написал",
+     "huge": "Огромный",
+     "controversy": "скандал",
+     "boycott": "бойкотируйте",
+     "this": "этот",
+     "movie": "фильм"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"No way,\" Maya said.",
+    "ru": "— Да ни за что, — сказала Мая.",
+    "words": {
+     "no": "Да",
+     "way": "ни за что",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "No way",
+      "ru": "Да ни за что"
+     }
+    ]
+   },
+   {
+    "text": "\"The ending is the whole point!",
+    "ru": "«Концовка — это же вся суть!",
+    "words": {
+     "ending": "Концовка",
+     "is": "(связка)",
+     "whole": "вся",
+     "point": "суть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm reposting this right now.\"",
+    "ru": "Я сейчас же это репощу».",
+    "words": {
+     "i'm": "Я",
+     "reposting": "репощу",
+     "this": "это",
+     "right": "сейчас же",
+     "now": "сейчас"
+    },
+    "phrases": [
+     {
+      "text": "right now",
+      "ru": "прямо сейчас"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Wait,\" Leo said.",
+    "ru": "— Подожди, — сказал Лео.",
+    "words": {
+     "wait": "Подожди",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Who posted it?\"",
+    "ru": "— Кто это опубликовал?",
+    "words": {
+     "who": "Кто",
+     "posted": "опубликовал",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"A page called Movie Daily Buzz.\"",
+    "ru": "— Страница под названием «Movie Daily Buzz».",
+    "words": {
+     "page": "Страница",
+     "called": "под названием",
+     "movie": "Movie",
+     "daily": "Daily",
+     "buzz": "Buzz"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Never heard of it.",
+    "ru": "— Никогда о такой не слышал.",
+    "words": {
+     "never": "Никогда",
+     "heard": "слышал",
+     "of": "о",
+     "it": "такой"
+    },
+    "phrases": [
+     {
+      "text": "heard of",
+      "ru": "слышал о"
+     }
+    ]
+   },
+   {
+    "text": "I'd check first.\"",
+    "ru": "Я бы сначала проверил».",
+    "words": {
+     "i'd": "Я бы",
+     "check": "проверил",
+     "first": "сначала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya took her phone out to the porch, where Mr. Daniels was sitting with Biscuit, as usual.",
+    "ru": "Мая вышла с телефоном на крыльцо, где, как обычно, сидели мистер Дэниелс и Бисквит.",
+    "words": {
+     "maya": "Мая",
+     "took": "вышла",
+     "her": "с",
+     "phone": "телефоном",
+     "out": "(частица)",
+     "to": "на",
+     "porch": "крыльцо",
+     "where": "где",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "сидел",
+     "sitting": "сидел",
+     "with": "с",
+     "biscuit": "Бисквит",
+     "as": "как",
+     "usual": "обычно"
+    },
+    "phrases": [
+     {
+      "text": "as usual",
+      "ru": "как обычно"
+     }
+    ]
+   },
+   {
+    "text": "When she told him the story, he laughed.",
+    "ru": "Когда она рассказала ему эту историю, он рассмеялся.",
+    "words": {
+     "when": "Когда",
+     "she": "она",
+     "told": "рассказала",
+     "him": "ему",
+     "story": "историю",
+     "he": "он",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Thirty-five years of teaching teenagers,\" he said, \"and my best lesson was this: learn to distinguish a headline from a fact.",
+    "ru": "«Тридцать пять лет я учил подростков, — сказал он, — и мой главный урок такой: научитесь отличать заголовок от факта.",
+    "words": {
+     "thirty-five": "Тридцать пять",
+     "years": "лет",
+     "of": "(предлог)",
+     "teaching": "я учил",
+     "teenagers": "подростков",
+     "he": "он",
+     "said": "сказал",
+     "and": "и",
+     "my": "мой",
+     "best": "главный",
+     "lesson": "урок",
+     "was": "такой",
+     "this": "такой",
+     "learn": "научитесь",
+     "to": "(частица)",
+     "distinguish": "отличать",
+     "headline": "заголовок",
+     "from": "от",
+     "fact": "факта"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Honestly, it should be in the curriculum.",
+    "ru": "Честно говоря, это должны проходить в школе.",
+    "words": {
+     "honestly": "Честно говоря",
+     "it": "это",
+     "should": "должны",
+     "be": "(вспом. глагол)",
+     "in": "в",
+     "curriculum": "школе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Does the post have an author?",
+    "ru": "У поста есть автор?",
+    "words": {
+     "does": "(вспом. глагол)",
+     "post": "поста",
+     "have": "есть",
+     "author": "автор"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Is any real news site reporting it?\"",
+    "ru": "Хоть одно настоящее новостное издание об этом пишет?»",
+    "words": {
+     "is": "(вспом. глагол)",
+     "any": "Хоть одно",
+     "real": "настоящее",
+     "news": "новостное",
+     "site": "издание",
+     "reporting": "пишет",
+     "it": "об этом"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya searched.",
+    "ru": "Мая стала искать.",
+    "words": {
+     "maya": "Мая",
+     "searched": "стала искать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nothing.",
+    "ru": "Ничего.",
+    "words": {
+     "nothing": "Ничего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The page wasn't associated with any actual news outlet.",
+    "ru": "Эта страница ни с одним реальным новостным изданием не была связана.",
+    "words": {
+     "page": "страница",
+     "wasn't": "не была",
+     "associated": "связана",
+     "with": "с",
+     "any": "ни с одним",
+     "actual": "реальным",
+     "news": "новостным",
+     "outlet": "изданием"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she found the \"About\" section.",
+    "ru": "Потом она нашла раздел «О нас».",
+    "words": {
+     "then": "Потом",
+     "she": "она",
+     "found": "нашла",
+     "about": "О нас",
+     "section": "раздел"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In tiny letters, it said, \"Entertainment and satire.\"",
+    "ru": "Мелким шрифтом там было написано: «Развлечения и сатира».",
+    "words": {
+     "in": "Мелким",
+     "tiny": "мелким",
+     "letters": "шрифтом",
+     "it": "там",
+     "said": "было написано",
+     "entertainment": "Развлечения",
+     "and": "и",
+     "satire": "сатира"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Oh, come on,\" she said.",
+    "ru": "— Ну ладно тебе, — сказала она.",
+    "words": {
+     "oh": "Ну",
+     "come": "ладно",
+     "on": "(частица)",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "Oh, come on",
+      "ru": "Ну ладно тебе"
+     }
+    ]
+   },
+   {
+    "text": "\"It's basically an urban legend with a logo.\"",
+    "ru": "«Это по сути городская легенда с логотипом.",
+    "words": {
+     "it's": "Это",
+     "basically": "по сути",
+     "urban": "городская",
+     "legend": "легенда",
+     "with": "с",
+     "logo": "логотипом"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Good observation,\" Mr. Daniels said.",
+    "ru": "— Верное наблюдение, — сказал мистер Дэниелс.",
+    "words": {
+     "good": "Верное",
+     "observation": "наблюдение",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Fake stories like that are fundamentally built to make you angry fast.",
+    "ru": "— Такие фейковые истории изначально устроены так, чтобы быстро вывести тебя из себя.",
+    "words": {
+     "fake": "фейковые",
+     "stories": "истории",
+     "like": "Такие",
+     "that": "Такие",
+     "are": "(вспом. глагол)",
+     "fundamentally": "изначально",
+     "built": "устроены",
+     "to": "(частица)",
+     "make": "вывести",
+     "you": "тебя",
+     "angry": "из себя",
+     "fast": "быстро"
+    },
+    "phrases": [
+     {
+      "text": "make you angry",
+      "ru": "вывести из себя"
+     }
+    ]
+   },
+   {
+    "text": "Then you share before you think.\"",
+    "ru": "А потом делишься, не подумав.»",
+    "words": {
+     "then": "А потом",
+     "you": "делишься",
+     "share": "делишься",
+     "before": "не",
+     "think": "подумав"
+    },
+    "phrases": [
+     {
+      "text": "share before you think",
+      "ru": "делиться, не подумав"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "She texted Sam: \"Where did you get this?\" He wrote back, \"Everybody in my group chat sent it.",
+    "ru": "Она написала Сэму: «Откуда это у тебя?» Он ответил: «Все в моём групповом чате это скинули.",
+    "words": {
+     "she": "Она",
+     "texted": "написала",
+     "sam": "Сэму",
+     "where": "Откуда",
+     "did": "(вспом. глагол)",
+     "you": "у тебя",
+     "get": "(вспом. глагол)",
+     "this": "это",
+     "he": "Он",
+     "wrote": "ответил",
+     "back": "(частица)",
+     "everybody": "Все",
+     "in": "в",
+     "my": "моём",
+     "group": "групповом",
+     "chat": "чате",
+     "sent": "скинули",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I thought it was real!\"",
+    "ru": "Я думал, это правда!»",
+    "words": {
+     "i": "Я",
+     "thought": "думал",
+     "it": "это",
+     "was": "(связка)",
+     "real": "правда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya typed, \"Nobody checked, huh?",
+    "ru": "Мая напечатала: «Никто не проверил, да?",
+    "words": {
+     "maya": "Мая",
+     "typed": "напечатала",
+     "nobody": "Никто",
+     "checked": "проверил",
+     "huh": "да"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Delete it.",
+    "ru": "Удали.",
+    "words": {
+     "delete": "Удали",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Love you.\"",
+    "ru": "Люблю тебя».",
+    "words": {
+     "love": "Люблю",
+     "you": "тебя"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Back inside, Leo already had the movie on, and Mr. Daniels and Biscuit came in too.",
+    "ru": "Вернувшись в дом, Лео уже включил фильм, и мистер Дэниелс с Бисквитом тоже зашли.",
+    "words": {
+     "back": "Вернувшись",
+     "inside": "в дом",
+     "leo": "Лео",
+     "already": "уже",
+     "had": "(вспом. глагол)",
+     "movie": "фильм",
+     "on": "включил",
+     "and": "и",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "biscuit": "Бисквитом",
+     "came": "зашли",
+     "in": "(частица)",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "came in",
+      "ru": "зашли"
+     }
+    ]
+   },
+   {
+    "text": "Halfway through, Maya whispered, \"Okay, the script is actually pretty close to the book.",
+    "ru": "Примерно на середине Мая шепнула: «Ладно, сценарий на самом деле довольно близок к книге.",
+    "words": {
+     "halfway": "Примерно на середине",
+     "through": "(частица)",
+     "maya": "Мая",
+     "whispered": "шепнула",
+     "okay": "Ладно",
+     "script": "сценарий",
+     "is": "(связка)",
+     "actually": "на самом деле",
+     "pretty": "довольно",
+     "close": "близок",
+     "to": "к",
+     "book": "книге"
+    },
+    "phrases": [
+     {
+      "text": "actually pretty close",
+      "ru": "на самом деле довольно близок"
+     }
+    ]
+   },
+   {
+    "text": "And the lead is even more sympathetic here.\"",
+    "ru": "А главный герой здесь вызывает ещё больше сочувствия».",
+    "words": {
+     "and": "А",
+     "lead": "главный герой",
+     "is": "(связка)",
+     "even": "ещё",
+     "more": "больше",
+     "sympathetic": "сочувствия",
+     "here": "здесь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"It's significantly shorter, though,\" Leo said.",
+    "ru": "— Хотя он заметно короче, — сказал Лео.",
+    "words": {
+     "it's": "(вспом. глагол)",
+     "significantly": "заметно",
+     "shorter": "короче",
+     "though": "Хотя",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"They skipped the whole revolution part.\"",
+    "ru": "— Они выкинули всю часть про революцию.",
+    "words": {
+     "they": "Они",
+     "skipped": "выкинули",
+     "whole": "всю",
+     "revolution": "революцию",
+     "part": "часть"
+    },
+    "phrases": [
+     {
+      "text": "skipped the whole",
+      "ru": "выкинули всю"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"That was my favorite part!",
+    "ru": "Это была моя любимая часть!",
+    "words": {
+     "that": "Это",
+     "was": "была",
+     "my": "моя",
+     "favorite": "любимая",
+     "part": "часть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But the scene with the skull in the sand is pretty creepy.\"",
+    "ru": "Но сцена с черепом в песке всё равно жутковатая».",
+    "words": {
+     "but": "Но",
+     "scene": "сцена",
+     "with": "с",
+     "skull": "черепом",
+     "in": "в",
+     "sand": "песке",
+     "is": "(связка)",
+     "pretty": "довольно",
+     "creepy": "жутковатая"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then a bullet whizzed past the camera with a loud crack, and Biscuit barked so loud that everybody jumped.",
+    "ru": "Тут мимо камеры с громким щелчком просвистела пуля, и Бисквит так громко залаял, что все подпрыгнули.",
+    "words": {
+     "then": "Тут",
+     "bullet": "пуля",
+     "whizzed": "просвистела",
+     "past": "мимо",
+     "camera": "камеры",
+     "with": "с",
+     "loud": "громко",
+     "crack": "щелчком",
+     "and": "и",
+     "biscuit": "Бисквит",
+     "barked": "залаял",
+     "so": "так",
+     "that": "что",
+     "everybody": "все",
+     "jumped": "подпрыгнули"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Daniels covered his eyes.",
+    "ru": "Мистер Дэниелс закрыл глаза ладонями.",
+    "words": {
+     "mr": "Мистер",
+     "daniels": "Дэниелс",
+     "covered": "закрыл",
+     "his": "глаза",
+     "eyes": "ладонями"
+    },
+    "phrases": [
+     {
+      "text": "covered his eyes",
+      "ru": "закрыл глаза ладонями"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm too old-fashioned for this much violence,\" he said.",
+    "ru": "— Я слишком старомоден для такого количества насилия, — сказал он.",
+    "words": {
+     "i'm": "Я",
+     "too": "слишком",
+     "old-fashioned": "старомоден",
+     "for": "для",
+     "this": "такого",
+     "much": "количества",
+     "violence": "насилия",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "At the end, Maya sat there quietly.",
+    "ru": "В конце Мая молча сидела.",
+    "words": {
+     "at": "В",
+     "end": "конце",
+     "maya": "Мая",
+     "sat": "сидела",
+     "there": "(частица)",
+     "quietly": "молча"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The ending was exactly the same.",
+    "ru": "Концовка оказалась точно такой же.",
+    "words": {
+     "ending": "Концовка",
+     "was": "оказалась",
+     "exactly": "точно",
+     "same": "такой же"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Even so, her interpretation was different from Leo's, and they argued about it until almost midnight.",
+    "ru": "Тем не менее её трактовка отличалась от трактовки Лео, и они спорили об этом почти до полуночи.",
+    "words": {
+     "even": "Тем не менее",
+     "so": "(частица)",
+     "her": "её",
+     "interpretation": "трактовка",
+     "was": "отличалась",
+     "different": "отличалась",
+     "from": "от",
+     "leo's": "Лео",
+     "and": "и",
+     "they": "они",
+     "argued": "спорили",
+     "about": "об",
+     "it": "этом",
+     "until": "до",
+     "almost": "почти",
+     "midnight": "полуночи"
+    },
+    "phrases": [
+     {
+      "text": "even so",
+      "ru": "тем не менее"
+     }
+    ]
+   },
+   {
+    "text": "\"The moral is still the same, though,\" she said.",
+    "ru": "— Но мораль всё равно та же, — сказала она.",
+    "words": {
+     "moral": "мораль",
+     "is": "(связка)",
+     "still": "всё равно",
+     "same": "та же",
+     "though": "Но",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "still the same",
+      "ru": "всё равно та же"
+     }
+    ]
+   },
+   {
+    "text": "\"Don't trust everything you see right away.\"",
+    "ru": "— Не верь сразу всему, что видишь.",
+    "words": {
+     "don't": "Не",
+     "trust": "верь",
+     "everything": "всему",
+     "you": "что",
+     "see": "видишь",
+     "right": "сразу",
+     "away": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"See?\" Leo said.",
+    "ru": "— Видишь? — сказал Лео.",
+    "words": {
+     "see": "Видишь",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Now you can say you've seen both.\"",
+    "ru": "— Теперь ты можешь сказать, что видел обе версии».",
+    "words": {
+     "now": "Теперь",
+     "you": "ты",
+     "can": "можешь",
+     "say": "сказать",
+     "you've": "что",
+     "seen": "видел",
+     "both": "обе версии"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"And I didn't repost anything,\" Maya said.",
+    "ru": "— А я ничего не репостила, — сказала Мая.",
+    "words": {
+     "and": "А",
+     "i": "я",
+     "didn't": "не",
+     "repost": "репостила",
+     "anything": "ничего",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's the real win.\"",
+    "ru": "— Вот это настоящая победа.",
+    "words": {
+     "that's": "Вот это",
+     "real": "настоящая",
+     "win": "победа"
+    },
+    "phrases": [
+     {
+      "text": "real win",
+      "ru": "настоящая победа"
+     }
+    ]
+   }
+  ]
+ ]
+}

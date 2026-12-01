@@ -12,6 +12,8 @@ export interface PromptDefinition<Input, Output = string> {
   version: number;
   tier: LlmTier;
   maxTokens?: number;
+  /** Request timeout override (ms) for long outputs. */
+  timeoutMs?: number;
   render: (input: Input) => RenderedPrompt;
   /** Present for JSON prompts; the output is validated against it. */
   outputSchema?: z.ZodType<Output>;
@@ -35,6 +37,7 @@ export function toRequest<Input, Output>(
     system: rendered.system,
     messages: rendered.messages,
     ...(prompt.maxTokens !== undefined ? { maxTokens: prompt.maxTokens } : {}),
+    ...(prompt.timeoutMs !== undefined ? { timeoutMs: prompt.timeoutMs } : {}),
     ...(options.sessionId ? { sessionId: options.sessionId } : {}),
   };
 }

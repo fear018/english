@@ -154,6 +154,14 @@ export interface StoryGlossJson {
   ru: string;
 }
 
+/** One translated sentence of a story (see `sentenceTranslationSchema` in shared). */
+export interface StorySentenceJson {
+  text: string;
+  ru: string;
+  words: Record<string, string>;
+  phrases: { text: string; ru: string }[];
+}
+
 /** Reading stories (curriculum/stories/*.json, loaded by curriculum:sync). */
 export const stories = pgTable(
   'stories',
@@ -170,6 +178,8 @@ export const stories = pgTable(
     glossary: jsonb('glossary').$type<StoryGlossJson[]>().notNull(),
     retellPoints: jsonb('retell_points').$type<string[]>().notNull(),
     questions: jsonb('questions').$type<string[]>().notNull(),
+    /** Precomputed reader translation (sentences per paragraph); null when not translated. */
+    translation: jsonb('translation').$type<StorySentenceJson[][]>(),
     deletedAt: timestamp('deleted_at', { withTimezone: true }),
     createdAt: createdAt(),
     updatedAt: updatedAt(),

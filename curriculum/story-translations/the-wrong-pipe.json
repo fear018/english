@@ -1,0 +1,986 @@
+{
+ "id": "the-wrong-pipe",
+ "paragraphs": [
+  [
+   {
+    "text": "Last Saturday, the kitchen sink started leaking.",
+    "ru": "В прошлую субботу на кухне начала течь раковина.",
+    "words": {
+     "last": "прошлую",
+     "saturday": "суббота",
+     "kitchen": "кухня",
+     "sink": "раковина",
+     "started": "начала",
+     "leaking": "течь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo opened the cabinet and found a puddle under the pipe.",
+    "ru": "Лео открыл шкафчик и обнаружил лужу под трубой.",
+    "words": {
+     "leo": "Лео",
+     "opened": "открыл",
+     "cabinet": "шкафчик",
+     "and": "и",
+     "found": "обнаружил",
+     "puddle": "лужа",
+     "under": "под",
+     "pipe": "труба"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's cracked,\" he said.",
+    "ru": "«Она треснула», — сказал он.",
+    "words": {
+     "it's": "она (это)",
+     "cracked": "треснула",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And I have to work tonight.",
+    "ru": "«А мне сегодня вечером на работу.",
+    "words": {
+     "and": "а",
+     "i": "мне",
+     "have": "(вспом. глагол)",
+     "to": "(частица)",
+     "work": "работать",
+     "tonight": "сегодня вечером"
+    },
+    "phrases": [
+     {
+      "text": "have to",
+      "ru": "должен"
+     }
+    ]
+   },
+   {
+    "text": "Can you handle it, Maya?\"",
+    "ru": "Справишься, Мая?»",
+    "words": {
+     "can": "сможешь",
+     "you": "ты",
+     "handle": "справиться",
+     "it": "с этим",
+     "maya": "Мая"
+    },
+    "phrases": [
+     {
+      "text": "Can you handle it",
+      "ru": "Справишься с этим"
+     }
+    ]
+   },
+   {
+    "text": "\"Me?",
+    "ru": "«Я?",
+    "words": {
+     "me": "я"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I design apps.\"",
+    "ru": "Я же дизайнер приложений».",
+    "words": {
+     "i": "я",
+     "design": "проектирую",
+     "apps": "приложения"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Watch a video.",
+    "ru": "«Посмотри видео.",
+    "words": {
+     "watch": "посмотри",
+     "video": "видео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You'll figure it out.\"",
+    "ru": "Разберёшься».",
+    "words": {
+     "you'll": "ты",
+     "figure": "разберёшься",
+     "it": "(частица)",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "figure it out",
+      "ru": "разберёшься"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya's biggest fear was a flood, so she grabbed her laptop.",
+    "ru": "Больше всего Мая боялась потопа, поэтому схватила ноутбук.",
+    "words": {
+     "maya's": "Маи",
+     "biggest": "самым большим",
+     "fear": "страхом",
+     "was": "был",
+     "flood": "потоп",
+     "so": "поэтому",
+     "she": "она",
+     "grabbed": "схватила",
+     "her": "свой",
+     "laptop": "ноутбук"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She had a few reservations about the size, but the website had an advanced search tool, and one pipe looked right.",
+    "ru": "Размер её немного смущал, но на сайте был расширенный поиск, и одна труба подходила.",
+    "words": {
+     "she": "её",
+     "had": "(вспом. глагол)",
+     "few": "несколько",
+     "reservations": "сомнения",
+     "about": "насчёт",
+     "size": "размера",
+     "but": "но",
+     "website": "сайт",
+     "advanced": "расширенный",
+     "search": "поиск",
+     "tool": "инструмент",
+     "and": "и",
+     "one": "одна",
+     "pipe": "труба",
+     "looked": "подходила",
+     "right": "подходящей"
+    },
+    "phrases": [
+     {
+      "text": "had a few reservations",
+      "ru": "немного сомневалась"
+     }
+    ]
+   },
+   {
+    "text": "\"Delivery in five days,\" she read.",
+    "ru": "«Доставка через пять дней», — прочитала она.",
+    "words": {
+     "delivery": "доставка",
+     "in": "через",
+     "five": "пять",
+     "days": "дней",
+     "she": "она",
+     "read": "прочитала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Five days?\" Leo said.",
+    "ru": "«Пять дней?» — сказал Лео.",
+    "words": {
+     "five": "пять",
+     "days": "дней",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So we're using a bucket until Thursday?\"",
+    "ru": "«Значит, до четверга будем пользоваться ведром?»",
+    "words": {
+     "so": "значит",
+     "we're": "мы будем",
+     "using": "пользоваться",
+     "bucket": "ведром",
+     "until": "до",
+     "thursday": "четверга"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"A bucket isn't exactly an effective plan,\" Maya said.",
+    "ru": "«Ведро — не особо эффективный план», — сказала Мая.",
+    "words": {
+     "bucket": "ведро",
+     "isn't": "не",
+     "exactly": "особо",
+     "effective": "эффективный",
+     "plan": "план",
+     "maya": "Мая",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "isn't exactly",
+      "ru": "не совсем"
+     }
+    ]
+   },
+   {
+    "text": "\"But yeah.\"",
+    "ru": "«Но да.»",
+    "words": {
+     "but": "ну",
+     "yeah": "да"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Right then, Mr. Daniels knocked on the door with Biscuit.",
+    "ru": "Как раз в этот момент мистер Дэниелс постучал в дверь, держа Бискита.",
+    "words": {
+     "right": "как раз",
+     "then": "в этот момент",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "knocked": "постучал",
+     "on": "в",
+     "door": "дверь",
+     "with": "с",
+     "biscuit": "Бискитом"
+    },
+    "phrases": [
+     {
+      "text": "Right then",
+      "ru": "как раз в этот момент"
+     }
+    ]
+   },
+   {
+    "text": "He looked at the bucket, then at Maya's laptop.",
+    "ru": "Он посмотрел на ведро, потом на ноутбук Маи.",
+    "words": {
+     "he": "он",
+     "looked": "посмотрел",
+     "at": "на",
+     "bucket": "ведро",
+     "then": "потом",
+     "maya's": "Маи",
+     "laptop": "ноутбук"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You're ordering a pipe online?",
+    "ru": "«Ты заказываешь трубу через интернет?",
+    "words": {
+     "you're": "ты",
+     "ordering": "заказываешь",
+     "pipe": "трубу",
+     "online": "через интернет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Oh, no.",
+    "ru": "Ну вот.",
+    "words": {
+     "oh": "ох",
+     "no": "нет"
+    },
+    "phrases": [
+     {
+      "text": "Oh, no",
+      "ru": "ну вот"
+     }
+    ]
+   },
+   {
+    "text": "Put your shoes on.\"",
+    "ru": "Обувайся».",
+    "words": {
+     "put": "обувайся",
+     "your": "свои",
+     "shoes": "ботинки",
+     "on": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "Put your shoes on",
+      "ru": "обувайся"
+     }
+    ]
+   },
+   {
+    "text": "\"Where are we going?\"",
+    "ru": "«Куда мы идём?»",
+    "words": {
+     "where": "куда",
+     "are": "(вспом. глагол)",
+     "we": "мы",
+     "going": "идём"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hank's Hardware.",
+    "ru": "«В «Хэнкс Хардвэр».",
+    "words": {
+     "hank's": "Хэнка",
+     "hardware": "хозтовары"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's old-fashioned, but it's the best store in the neighborhood.\"",
+    "ru": "Старомодный, но лучший магазин в округе».",
+    "words": {
+     "it's": "он",
+     "old-fashioned": "старомодный",
+     "but": "но",
+     "best": "лучший",
+     "store": "магазин",
+     "in": "в",
+     "neighborhood": "районе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The store smelled like oil and wood.",
+    "ru": "В магазине пахло маслом и деревом.",
+    "words": {
+     "store": "магазин",
+     "smelled": "пахло",
+     "like": "как",
+     "oil": "маслом",
+     "and": "и",
+     "wood": "деревом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Hank, the man in the green apron, looked at the photo on Maya's phone and burst out laughing.",
+    "ru": "Хэнк, мужчина в зелёном фартуке, посмотрел на фото в телефоне Маи и расхохотался.",
+    "words": {
+     "hank": "Хэнк",
+     "man": "мужчина",
+     "in": "в",
+     "green": "зелёном",
+     "apron": "фартуке",
+     "looked": "посмотрел",
+     "at": "на",
+     "photo": "фото",
+     "on": "в",
+     "maya's": "Маи",
+     "phone": "телефоне",
+     "and": "и",
+     "burst": "расхохотался",
+     "out": "(частица)",
+     "laughing": "смеяться"
+    },
+    "phrases": [
+     {
+      "text": "burst out laughing",
+      "ru": "расхохотался"
+     }
+    ]
+   },
+   {
+    "text": "His laughter filled the whole store.",
+    "ru": "Его смех наполнил весь магазин.",
+    "words": {
+     "his": "его",
+     "laughter": "смех",
+     "filled": "наполнил",
+     "whole": "весь",
+     "store": "магазин"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's the wrong size,\" he said.",
+    "ru": "«Это не тот размер», — сказал он.",
+    "words": {
+     "that's": "это",
+     "wrong": "не тот",
+     "size": "размер",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Your building's old.",
+    "ru": "«Твой дом старый.",
+    "words": {
+     "your": "твой",
+     "building's": "дом",
+     "old": "старый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That would never fit.\"",
+    "ru": "Она бы никогда не подошла».",
+    "words": {
+     "that": "она",
+     "would": "бы",
+     "never": "никогда",
+     "fit": "подошла"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But the website said it would!\"",
+    "ru": "«Но на сайте написано, что подойдёт!»",
+    "words": {
+     "but": "но",
+     "website": "на сайте",
+     "said": "написано",
+     "it": "она",
+     "would": "подойдёт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Websites say a lot of things,\" Hank told her.",
+    "ru": "«Сайты много чего говорят», — сказал ей Хэнк.",
+    "words": {
+     "websites": "сайты",
+     "say": "говорят",
+     "lot": "много",
+     "of": "(частица)",
+     "things": "чего",
+     "hank": "Хэнк",
+     "told": "сказал",
+     "her": "ей"
+    },
+    "phrases": [
+     {
+      "text": "say a lot of things",
+      "ru": "много чего говорят"
+     }
+    ]
+   },
+   {
+    "text": "\"Welcome to the real world, Maya,\" Mr. Daniels said.",
+    "ru": "«Добро пожаловать в реальный мир, Мая», — сказал мистер Дэниелс.",
+    "words": {
+     "welcome": "добро пожаловать",
+     "to": "в",
+     "real": "реальный",
+     "world": "мир",
+     "maya": "Мая",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Hank took a piece of the broken pipe and disappeared down an aisle.",
+    "ru": "Хэнк взял кусок сломанной трубы и скрылся в проходе.",
+    "words": {
+     "hank": "Хэнк",
+     "took": "взял",
+     "piece": "кусок",
+     "of": "(частица)",
+     "broken": "сломанной",
+     "pipe": "трубы",
+     "and": "и",
+     "disappeared": "скрылся",
+     "down": "в",
+     "aisle": "проходе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A minute later, he came back with a new one.",
+    "ru": "Через минуту он вернулся с новой.",
+    "words": {
+     "minute": "минуту",
+     "later": "через",
+     "he": "он",
+     "came": "вернулся",
+     "back": "назад",
+     "with": "с",
+     "new": "новой",
+     "one": "(труба)"
+    },
+    "phrases": [
+     {
+      "text": "A minute later",
+      "ru": "через минуту"
+     }
+    ]
+   },
+   {
+    "text": "\"Six dollars.\"",
+    "ru": "«Шесть долларов».",
+    "words": {
+     "six": "шесть",
+     "dollars": "долларов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Six?",
+    "ru": "«Шесть?",
+    "words": {
+     "six": "шесть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Online it was fourteen, plus shipping.\"",
+    "ru": "В интернете было четырнадцать, плюс доставка».",
+    "words": {
+     "online": "в интернете",
+     "it": "(частица)",
+     "was": "было",
+     "fourteen": "четырнадцать",
+     "plus": "плюс",
+     "shipping": "доставка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Look at that,\" Mr. Daniels said.",
+    "ru": "«Вот это да», — сказал мистер Дэниелс.",
+    "words": {
+     "look": "вот",
+     "at": "(частица)",
+     "that": "это",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "Look at that",
+      "ru": "вот это да"
+     }
+    ]
+   },
+   {
+    "text": "\"You just beat your biggest competitor, Hank.\"",
+    "ru": "«Ты только что обошёл своего главного конкурента, Хэнк».",
+    "words": {
+     "you": "ты",
+     "just": "только что",
+     "beat": "обошёл",
+     "your": "своего",
+     "biggest": "главного",
+     "competitor": "конкурента",
+     "hank": "Хэнк"
+    },
+    "phrases": [
+     {
+      "text": "You just beat",
+      "ru": "ты только что обошёл"
+     }
+    ]
+   },
+   {
+    "text": "Hank also grabbed a small nut.",
+    "ru": "Хэнк также взял маленькую гайку.",
+    "words": {
+     "hank": "Хэнк",
+     "also": "также",
+     "grabbed": "взял",
+     "small": "маленькую",
+     "nut": "гайку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Your old one's rusty.",
+    "ru": "«Твоя старая ржавая.",
+    "words": {
+     "your": "твоя",
+     "old": "старая",
+     "one's": "(гайка)",
+     "rusty": "ржавая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's fifty cents.",
+    "ru": "Это пятьдесят центов.",
+    "words": {
+     "that's": "это",
+     "fifty": "пятьдесят",
+     "cents": "центов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I'll provide the tape for free.\"",
+    "ru": "А изоленту я дам бесплатно».",
+    "words": {
+     "and": "а",
+     "i'll": "я",
+     "provide": "дам",
+     "tape": "изоленту",
+     "for": "за",
+     "free": "бесплатно"
+    },
+    "phrases": [
+     {
+      "text": "for free",
+      "ru": "бесплатно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Back at the apartment, Mr. Daniels sat at the table like a teacher, with Biscuit at his feet.",
+    "ru": "Вернувшись в квартиру, мистер Дэниелс сел за стол, как учитель, а Бискит устроился у его ног.",
+    "words": {
+     "back": "вернувшись",
+     "at": "в",
+     "apartment": "квартиру",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "sat": "сел",
+     "table": "стол",
+     "like": "как",
+     "teacher": "учитель",
+     "with": "(частица)",
+     "biscuit": "Бискит",
+     "his": "его",
+     "feet": "ног"
+    },
+    "phrases": [
+     {
+      "text": "at his feet",
+      "ru": "у его ног"
+     }
+    ]
+   },
+   {
+    "text": "\"Righty tight, lefty loose,\" he said, again and again.",
+    "ru": "«Righty tight, lefty loose», — повторял он снова и снова.",
+    "words": {
+     "righty": "правое",
+     "tight": "туго",
+     "lefty": "левое",
+     "loose": "свободно",
+     "he": "он",
+     "said": "повторял",
+     "again": "снова",
+     "and": "и"
+    },
+    "phrases": [
+     {
+      "text": "again and again",
+      "ru": "снова и снова"
+     }
+    ]
+   },
+   {
+    "text": "Maya twisted the nut, then turned on the water.",
+    "ru": "Мая закрутила гайку, а затем открыла воду.",
+    "words": {
+     "maya": "Мая",
+     "twisted": "закрутила",
+     "nut": "гайку",
+     "then": "а затем",
+     "turned": "открыла",
+     "on": "(частица)",
+     "water": "воду"
+    },
+    "phrases": [
+     {
+      "text": "turned on the water",
+      "ru": "открыла воду"
+     }
+    ]
+   },
+   {
+    "text": "They all stared at the pipe.",
+    "ru": "Все уставились на трубу.",
+    "words": {
+     "they": "они",
+     "all": "все",
+     "stared": "уставились",
+     "at": "на",
+     "pipe": "трубу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nothing.",
+    "ru": "Ничего.",
+    "words": {
+     "nothing": "ничего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "No leak, just a nice, steady flow.",
+    "ru": "Ни утечки, только ровный приятный поток.",
+    "words": {
+     "no": "ни",
+     "leak": "утечки",
+     "just": "только",
+     "nice": "приятный",
+     "steady": "ровный",
+     "flow": "поток"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yes!\" Maya yelled.",
+    "ru": "«Да!» — выкрикнула Мая.",
+    "words": {
+     "yes": "да",
+     "maya": "Мая",
+     "yelled": "выкрикнула"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Biscuit barked.",
+    "ru": "Бискит залаял.",
+    "words": {
+     "biscuit": "Бискит",
+     "barked": "залаял"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She sent Leo a photo.",
+    "ru": "Она отправила Лео фото.",
+    "words": {
+     "she": "она",
+     "sent": "отправила",
+     "leo": "Лео",
+     "photo": "фото"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Successful repair!\" He wrote back right away.",
+    "ru": "«Ремонт успешен!» — он сразу ответил.",
+    "words": {
+     "successful": "успешный",
+     "repair": "ремонт",
+     "he": "он",
+     "wrote": "ответил",
+     "back": "(частица)",
+     "right": "сразу",
+     "away": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "wrote back",
+      "ru": "ответил"
+     },
+     {
+      "text": "right away",
+      "ru": "сразу"
+     }
+    ]
+   },
+   {
+    "text": "\"Before lunch?",
+    "ru": "«До обеда?",
+    "words": {
+     "before": "до",
+     "lunch": "обеда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's unusual for you.",
+    "ru": "Для тебя это необычно.",
+    "words": {
+     "that's": "это",
+     "unusual": "необычно",
+     "for": "для",
+     "you": "тебя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Who are you, and what did you do with my roommate?\"",
+    "ru": "Кто ты такой и что ты сделала с моим соседом по квартире?»",
+    "words": {
+     "who": "кто",
+     "are": "ты",
+     "you": "(частица)",
+     "and": "и",
+     "what": "что",
+     "did": "(вспом. глагол)",
+     "do": "сделала",
+     "with": "с",
+     "my": "моим",
+     "roommate": "соседом по квартире"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Five days later, the online pipe showed up.",
+    "ru": "Пять дней спустя интернет-труба наконец пришла.",
+    "words": {
+     "five": "пять",
+     "days": "дней",
+     "later": "спустя",
+     "online": "интернет-",
+     "pipe": "труба",
+     "showed": "пришла",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "пришла"
+     }
+    ]
+   },
+   {
+    "text": "It was the wrong size, just like Hank said.",
+    "ru": "Размер был не тот, как и говорил Хэнк.",
+    "words": {
+     "it": "она",
+     "was": "был",
+     "wrong": "не тот",
+     "size": "размер",
+     "just": "как и",
+     "like": "(частица)",
+     "hank": "Хэнк",
+     "said": "говорил"
+    },
+    "phrases": [
+     {
+      "text": "just like",
+      "ru": "как и"
+     }
+    ]
+   },
+   {
+    "text": "Maya scrolled through her recent orders, shook her head, and sent it back.",
+    "ru": "Мая пролистала свои недавние заказы, покачала головой и отправила трубу обратно.",
+    "words": {
+     "maya": "Мая",
+     "scrolled": "пролистала",
+     "through": "(частица)",
+     "her": "свои",
+     "recent": "недавние",
+     "orders": "заказы",
+     "shook": "покачала",
+     "head": "головой",
+     "and": "и",
+     "sent": "отправила",
+     "it": "её",
+     "back": "обратно"
+    },
+    "phrases": [
+     {
+      "text": "scrolled through",
+      "ru": "пролистала"
+     },
+     {
+      "text": "shook her head",
+      "ru": "покачала головой"
+     }
+    ]
+   },
+   {
+    "text": "Then she made a decision: if she can touch it, she's going to Hank first.",
+    "ru": "Потом она приняла решение: если можно потрогать, то сначала пойдёт к Хэнку.",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "made": "приняла",
+     "decision": "решение",
+     "if": "если",
+     "can": "можно",
+     "touch": "потрогать",
+     "it": "(частица)",
+     "she's": "она",
+     "going": "пойдёт",
+     "to": "(частица)",
+     "hank": "к Хэнку",
+     "first": "сначала"
+    },
+    "phrases": [
+     {
+      "text": "made a decision",
+      "ru": "приняла решение"
+     }
+    ]
+   },
+   {
+    "text": "\"Best decision of the month,\" she told Leo.",
+    "ru": "«Лучшее решение месяца», — сказала она Лео.",
+    "words": {
+     "best": "лучшее",
+     "decision": "решение",
+     "of": "(частица)",
+     "month": "месяца",
+     "she": "сказала",
+     "told": "сказала",
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Perhaps,\" he said.",
+    "ru": "«Возможно», — сказал он.",
+    "words": {
+     "perhaps": "возможно",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But you still owe Mr. Daniels dinner.",
+    "ru": "«Но ты всё ещё должна мистеру Дэниелсу ужин.",
+    "words": {
+     "but": "но",
+     "you": "ты",
+     "still": "всё ещё",
+     "owe": "должна",
+     "mr": "мистеру",
+     "daniels": "Дэниелсу",
+     "dinner": "ужин"
+    },
+    "phrases": [
+     {
+      "text": "still owe",
+      "ru": "всё ещё должна"
+     }
+    ]
+   },
+   {
+    "text": "I'll cook.",
+    "ru": "Я приготовлю.",
+    "words": {
+     "i'll": "я",
+     "cook": "приготовлю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You buy the groceries.\"",
+    "ru": "А ты купишь продукты».",
+    "words": {
+     "you": "ты",
+     "buy": "купишь",
+     "groceries": "продукты"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1116 @@
+{
+ "id": "the-bell-at-6-30",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya had a snooze problem.",
+    "ru": "У Майи была проблема с кнопкой «отложить».",
+    "words": {
+     "maya": "Майя",
+     "had": "была",
+     "snooze": "отложить будильник",
+     "problem": "проблема"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every morning, her alarm went off at 6:30, and she hit snooze five times.",
+    "ru": "Каждое утро будильник звонил в 6:30, и она пять раз нажимала «отложить».",
+    "words": {
+     "every": "каждое",
+     "morning": "утро",
+     "her": "её",
+     "alarm": "будильник",
+     "went": "звонил",
+     "off": "(часть глагола go off, звонить)",
+     "at": "в",
+     "and": "и",
+     "she": "она",
+     "hit": "нажимала",
+     "snooze": "отложить будильник",
+     "five": "пять",
+     "times": "раз"
+    },
+    "phrases": [
+     {
+      "text": "went off",
+      "ru": "зазвонил"
+     }
+    ]
+   },
+   {
+    "text": "Then she woke up in a panic, ran around the apartment, and left late.",
+    "ru": "Потом она в панике просыпалась, металась по квартире и выходила поздно.",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "woke": "просыпалась",
+     "up": "(часть глагола wake up)",
+     "in": "в",
+     "panic": "панике",
+     "ran": "металась",
+     "around": "по",
+     "apartment": "квартире",
+     "and": "и",
+     "left": "выходила",
+     "late": "поздно"
+    },
+    "phrases": [
+     {
+      "text": "woke up",
+      "ru": "просыпалась"
+     }
+    ]
+   },
+   {
+    "text": "Again.",
+    "ru": "И так снова.",
+    "words": {
+     "again": "снова"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"It's a cycle,\" she told Leo.",
+    "ru": "«Это замкнутый круг», — сказала она Лео.",
+    "words": {
+     "it's": "это",
+     "cycle": "круг",
+     "she": "она",
+     "told": "сказала",
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He had just gotten home from a night shift at the ER and was making eggs with his eyes half closed.",
+    "ru": "Он только что вернулся с ночной смены в отделении неотложки и готовил яичницу, почти не открывая глаз.",
+    "words": {
+     "he": "он",
+     "had": "(вспом. глагол)",
+     "just": "только что",
+     "gotten": "вернулся",
+     "home": "домой",
+     "from": "с",
+     "night": "ночной",
+     "shift": "смены",
+     "at": "в",
+     "er": "неотложке",
+     "and": "и",
+     "was": "(вспом. глагол)",
+     "making": "готовил",
+     "eggs": "яичницу",
+     "with": "(с)",
+     "his": "его",
+     "eyes": "глаза",
+     "half": "наполовину",
+     "closed": "закрытыми"
+    },
+    "phrases": [
+     {
+      "text": "half closed",
+      "ru": "полузакрытыми"
+     }
+    ]
+   },
+   {
+    "text": "\"I read a column online.",
+    "ru": "«Я читала статью в интернете.",
+    "words": {
+     "i": "я",
+     "read": "читала",
+     "column": "статью",
+     "online": "в интернете"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It said a short morning walk really helps you wake up.",
+    "ru": "Там говорилось, что короткая утренняя прогулка реально помогает проснуться.",
+    "words": {
+     "it": "там",
+     "said": "говорилось",
+     "short": "короткая",
+     "morning": "утренняя",
+     "walk": "прогулка",
+     "really": "реально",
+     "helps": "помогает",
+     "you": "тебе",
+     "wake": "проснуться",
+     "up": "(часть глагола wake up)"
+    },
+    "phrases": [
+     {
+      "text": "wake up",
+      "ru": "проснуться"
+     }
+    ]
+   },
+   {
+    "text": "There's a scientific study and everything.",
+    "ru": "Там даже есть научное исследование.",
+    "words": {
+     "there's": "есть",
+     "scientific": "научное",
+     "study": "исследование",
+     "and": "и",
+     "everything": "всё такое"
+    },
+    "phrases": [
+     {
+      "text": "and everything",
+      "ru": "и всё такое"
+     }
+    ]
+   },
+   {
+    "text": "Daylight has a big impact on your sleep.\"",
+    "ru": "Дневной свет очень сильно влияет на сон».",
+    "words": {
+     "daylight": "дневной свет",
+     "has": "(вспом. глагол)",
+     "big": "сильно",
+     "impact": "влияет",
+     "on": "на",
+     "your": "твой",
+     "sleep": "сон"
+    },
+    "phrases": [
+     {
+      "text": "big impact",
+      "ru": "сильное влияние"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"So do it,\" Leo said.",
+    "ru": "«Так и сделай», — сказал Лео.",
+    "words": {
+     "so": "так",
+     "do": "сделай",
+     "it": "это",
+     "leo": "Лео",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And stop analyzing it.",
+    "ru": "«И хватит это анализировать.",
+    "words": {
+     "and": "и",
+     "stop": "хватит",
+     "analyzing": "анализировать",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "stop analyzing it",
+      "ru": "хватит это анализировать"
+     }
+    ]
+   },
+   {
+    "text": "My policy is no snoozing.",
+    "ru": "Моё правило: никаких отсрочек будильника.",
+    "words": {
+     "my": "моё",
+     "policy": "правило",
+     "is": "(глагол-связка)",
+     "no": "никаких",
+     "snoozing": "отсрочек будильника"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Period.\"",
+    "ru": "Точка».",
+    "words": {
+     "period": "точка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, a snooze ban.",
+    "ru": "«Ладно, запрет на откладывание.",
+    "words": {
+     "okay": "ладно",
+     "snooze": "откладывание будильника",
+     "ban": "запрет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I like it.\"",
+    "ru": "Мне нравится».",
+    "words": {
+     "i": "мне",
+     "like": "нравится",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Next door, Mr. Daniels was on his porch with Biscuit, like always.",
+    "ru": "По соседству мистер Дэниелс, как всегда, сидел на крыльце с Бисквитом.",
+    "words": {
+     "next": "по соседству",
+     "door": "соседству",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "сидел",
+     "on": "на",
+     "his": "своём",
+     "porch": "крыльце",
+     "with": "с",
+     "biscuit": "Бисквитом",
+     "like": "как",
+     "always": "всегда"
+    },
+    "phrases": [
+     {
+      "text": "next door",
+      "ru": "по соседству"
+     },
+     {
+      "text": "like always",
+      "ru": "как всегда"
+     }
+    ]
+   },
+   {
+    "text": "\"Walk with us,\" he said when she asked.",
+    "ru": "«Пойдём с нами», — сказал он, когда она спросила.",
+    "words": {
+     "walk": "пойдём",
+     "with": "с",
+     "us": "нами",
+     "he": "он",
+     "said": "сказал",
+     "when": "когда",
+     "she": "она",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We leave at 6:45, rain or shine.",
+    "ru": "«Выходим в 6:45, в любую погоду.",
+    "words": {
+     "we": "мы",
+     "leave": "выходим",
+     "at": "в",
+     "rain": "дождь",
+     "or": "или",
+     "shine": "солнце"
+    },
+    "phrases": [
+     {
+      "text": "rain or shine",
+      "ru": "в любую погоду"
+     }
+    ]
+   },
+   {
+    "text": "Forty years of teaching, and I was never late once.\"",
+    "ru": "Сорок лет я преподавал, и ни разу не опоздал».",
+    "words": {
+     "forty": "сорок",
+     "years": "лет",
+     "of": "(в значении стажа)",
+     "teaching": "преподавал",
+     "and": "и",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "never": "ни разу",
+     "late": "не опоздал",
+     "once": "ни разу"
+    },
+    "phrases": [
+     {
+      "text": "never late once",
+      "ru": "ни разу не опоздал"
+     }
+    ]
+   },
+   {
+    "text": "He gave her a look.",
+    "ru": "Он бросил на неё взгляд.",
+    "words": {
+     "he": "он",
+     "gave": "бросил",
+     "her": "ей",
+     "look": "взгляд"
+    },
+    "phrases": [
+     {
+      "text": "gave her a look",
+      "ru": "бросил на неё взгляд"
+     }
+    ]
+   },
+   {
+    "text": "\"I have a simple belief: mornings belong to people who show up.\"",
+    "ru": "«У меня простое убеждение: утро принадлежит тем, кто приходит.»",
+    "words": {
+     "i": "у меня",
+     "have": "(глагол «иметь»)",
+     "simple": "простое",
+     "belief": "убеждение",
+     "mornings": "утра",
+     "belong": "принадлежат",
+     "to": "(предлог)",
+     "people": "людям",
+     "who": "которые",
+     "show": "приходят",
+     "up": "(часть глагола show up)"
+    },
+    "phrases": [
+     {
+      "text": "show up",
+      "ru": "прийти"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I'll be there,\" Maya said.",
+    "ru": "«Я буду», — сказала Майя.",
+    "words": {
+     "i'll": "буду",
+     "be": "(глагол «быть»)",
+     "there": "там",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll just combine it with coffee.",
+    "ru": "«Просто совмещу это с кофе.",
+    "words": {
+     "i'll": "(вспом. глагол)",
+     "just": "просто",
+     "combine": "совмещу",
+     "it": "это",
+     "with": "с",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Coffee is essential.\"",
+    "ru": "Кофе — это обязательно».",
+    "words": {
+     "coffee": "кофе",
+     "is": "(глагол-связка)",
+     "essential": "обязательно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On day one, she showed up at 6:58 with one shoe untied.",
+    "ru": "В первый день она пришла в 6:58, с одним незавязанным ботинком.",
+    "words": {
+     "on": "в",
+     "day": "день",
+     "one": "первый",
+     "she": "она",
+     "showed": "пришла",
+     "up": "(часть глагола show up)",
+     "at": "в",
+     "with": "с",
+     "shoe": "ботинком",
+     "untied": "незавязанным"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "пришла"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels was already coming back up the street.",
+    "ru": "Мистер Дэниелс уже возвращался по улице.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "(вспом. глагол)",
+     "already": "уже",
+     "coming": "возвращался",
+     "back": "назад",
+     "up": "(по)",
+     "street": "улице"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Ah, here comes the athlete!\" he said.",
+    "ru": "«Ага, вот и спортсменка!» — сказал он.",
+    "words": {
+     "ah": "ага",
+     "here": "вот",
+     "comes": "идёт",
+     "athlete": "спортсменка",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "here comes",
+      "ru": "вот и идёт"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit was on his best behavior and just wagged his tail.",
+    "ru": "Бисквит вёл себя образцово и только махал хвостом.",
+    "words": {
+     "biscuit": "Бисквит",
+     "was": "(вспом. глагол)",
+     "on": "(в)",
+     "his": "своём",
+     "best": "лучшем",
+     "behavior": "поведении",
+     "and": "и",
+     "just": "только",
+     "wagged": "махал",
+     "tail": "хвостом"
+    },
+    "phrases": [
+     {
+      "text": "on his best behavior",
+      "ru": "вёл себя образцово"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On day two, she was late again.",
+    "ru": "На второй день она снова опоздала.",
+    "words": {
+     "on": "на",
+     "day": "день",
+     "two": "второй",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "late": "опоздала",
+     "again": "снова"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Tomorrow,\" Mr. Daniels said, \"I'll wake you up myself.\"",
+    "ru": "«Завтра, — сказал мистер Дэниелс, — я сам тебя разбужу».",
+    "words": {
+     "tomorrow": "завтра",
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "said": "сказал",
+     "i'll": "(вспом. глагол)",
+     "wake": "разбужу",
+     "you": "тебя",
+     "up": "(часть глагола wake up)",
+     "myself": "сам"
+    },
+    "phrases": [
+     {
+      "text": "wake you up",
+      "ru": "разбужу тебя"
+     }
+    ]
+   },
+   {
+    "text": "He held up a brass bell.",
+    "ru": "Он поднял медный колокольчик.",
+    "words": {
+     "he": "он",
+     "held": "поднял",
+     "up": "(вверх)",
+     "brass": "медный",
+     "bell": "колокольчик"
+    },
+    "phrases": [
+     {
+      "text": "held up",
+      "ru": "поднял"
+     }
+    ]
+   },
+   {
+    "text": "It was old-fashioned and kind of heavy.",
+    "ru": "Он был старомодный и довольно тяжёлый.",
+    "words": {
+     "it": "он",
+     "was": "был",
+     "old-fashioned": "старомодный",
+     "and": "и",
+     "kind": "довольно",
+     "of": "(довольно)",
+     "heavy": "тяжёлый"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "довольно"
+     }
+    ]
+   },
+   {
+    "text": "\"It originally belonged to my classroom.\"",
+    "ru": "«Раньше он принадлежал моему классу».",
+    "words": {
+     "it": "он",
+     "originally": "раньше",
+     "belonged": "принадлежал",
+     "to": "(к)",
+     "my": "моему",
+     "classroom": "классу"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Please don't,\" Maya said.",
+    "ru": "«Пожалуйста, не надо», — сказала Майя.",
+    "words": {
+     "please": "пожалуйста",
+     "don't": "не надо",
+     "maya": "Майя",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But at 6:30 the next morning, there it was.",
+    "ru": "Но на следующее утро в 6:30 он был на месте.",
+    "words": {
+     "but": "но",
+     "at": "в",
+     "next": "следующее",
+     "morning": "утро",
+     "there": "там",
+     "it": "он",
+     "was": "был"
+    },
+    "phrases": []
+   },
+   {
+    "text": "DING!",
+    "ru": "ДИНЬ!",
+    "words": {
+     "ding": "дзынь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "DING!",
+    "ru": "ДИНЬ!",
+    "words": {
+     "ding": "дзынь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "DING!",
+    "ru": "ДИНЬ!",
+    "words": {
+     "ding": "дзынь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He was standing outside her window, ringing the bell like it was the last day of school.",
+    "ru": "Он стоял под её окном и звонил в колокольчик так, будто был последний день школы.",
+    "words": {
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "standing": "стоял",
+     "outside": "снаружи",
+     "her": "её",
+     "window": "окном",
+     "ringing": "звонил в",
+     "bell": "колокольчик",
+     "like": "будто",
+     "it": "(это)",
+     "last": "последний",
+     "day": "день",
+     "of": "(в значении «из»)",
+     "school": "школы"
+    },
+    "phrases": [
+     {
+      "text": "like it was",
+      "ru": "будто"
+     }
+    ]
+   },
+   {
+    "text": "Biscuit howled in protest.",
+    "ru": "Бисквит возмущённо завыл.",
+    "words": {
+     "biscuit": "Бисквит",
+     "howled": "завыл",
+     "in": "в",
+     "protest": "знак протеста"
+    },
+    "phrases": [
+     {
+      "text": "in protest",
+      "ru": "в знак протеста"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya jumped out of bed and stubbed her toe on the dresser.",
+    "ru": "Майя вскочила с кровати и ударилась пальцем ноги о комод.",
+    "words": {
+     "maya": "Майя",
+     "jumped": "вскочила",
+     "out": "из",
+     "of": "(из)",
+     "bed": "кровати",
+     "and": "и",
+     "stubbed": "ударилась",
+     "her": "(её)",
+     "toe": "пальцем",
+     "on": "о",
+     "dresser": "комод"
+    },
+    "phrases": [
+     {
+      "text": "jumped out of",
+      "ru": "вскочила с"
+     },
+     {
+      "text": "stubbed her toe",
+      "ru": "ударилась пальцем ноги"
+     }
+    ]
+   },
+   {
+    "text": "\"Ow!",
+    "ru": "«Ой!",
+    "words": {
+     "ow": "ой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm up!",
+    "ru": "Я встаю!",
+    "words": {
+     "i'm": "я",
+     "up": "встаю"
+    },
+    "phrases": [
+     {
+      "text": "i'm up",
+      "ru": "я встаю"
+     }
+    ]
+   },
+   {
+    "text": "I'm up!\"",
+    "ru": "Я встаю!»",
+    "words": {
+     "i'm": "я",
+     "up": "встаю"
+    },
+    "phrases": [
+     {
+      "text": "i'm up",
+      "ru": "я встаю"
+     }
+    ]
+   },
+   {
+    "text": "Lights came on all over the neighborhood.",
+    "ru": "По всему кварталу зажглись окна.",
+    "words": {
+     "lights": "огни",
+     "came": "зажглись",
+     "on": "(включились)",
+     "all": "по всему",
+     "over": "(по)",
+     "neighborhood": "кварталу"
+    },
+    "phrases": [
+     {
+      "text": "came on",
+      "ru": "зажглись"
+     }
+    ]
+   },
+   {
+    "text": "Leo walked up to the building, back from work, laughing so hard he could barely talk.",
+    "ru": "Лео подошёл к дому после работы и так смеялся, что едва мог говорить.",
+    "words": {
+     "leo": "Лео",
+     "walked": "подошёл",
+     "up": "(к)",
+     "to": "к",
+     "building": "дому",
+     "back": "вернувшийся",
+     "from": "с",
+     "work": "работы",
+     "laughing": "смеялся",
+     "so": "так",
+     "hard": "сильно",
+     "he": "он",
+     "could": "мог",
+     "barely": "едва",
+     "talk": "говорить"
+    },
+    "phrases": [
+     {
+      "text": "so hard",
+      "ru": "так сильно"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm the one suffering here when you two do this,\" he said.",
+    "ru": "«Вот когда вы вдвоём такое устраиваете, страдаю тут я», — сказал он.",
+    "words": {
+     "i'm": "(я)",
+     "one": "тот, кто",
+     "suffering": "страдает",
+     "here": "здесь",
+     "when": "когда",
+     "you": "вы",
+     "two": "вдвоём",
+     "do": "устраиваете",
+     "this": "такое",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I just want to sleep!\"",
+    "ru": "«Я просто хочу спать!»",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "want": "хочу",
+     "to": "(частица)",
+     "sleep": "спать"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The next morning, Maya woke up at 6:20, before any bell.",
+    "ru": "На следующее утро Майя проснулась в 6:20, ещё до всякого колокольчика.",
+    "words": {
+     "next": "следующее",
+     "morning": "утро",
+     "maya": "Майя",
+     "woke": "проснулась",
+     "up": "(часть глагола wake up)",
+     "at": "в",
+     "before": "до",
+     "any": "всякого",
+     "bell": "колокольчика"
+    },
+    "phrases": [
+     {
+      "text": "woke up",
+      "ru": "проснулась"
+     }
+    ]
+   },
+   {
+    "text": "She had to force herself out of bed, but she did it.",
+    "ru": "Ей пришлось заставить себя встать с кровати, но она справилась.",
+    "words": {
+     "she": "ей",
+     "had": "пришлось",
+     "to": "(частица)",
+     "force": "заставить",
+     "herself": "себя",
+     "out": "встать",
+     "of": "с",
+     "bed": "кровати",
+     "but": "но",
+     "did": "(вспом. глагол)",
+     "it": "справилась"
+    },
+    "phrases": [
+     {
+      "text": "force herself out of bed",
+      "ru": "заставить себя встать с кровати"
+     }
+    ]
+   },
+   {
+    "text": "She got dressed and walked outside.",
+    "ru": "Она оделась и вышла на улицу.",
+    "words": {
+     "she": "она",
+     "got": "оделась",
+     "dressed": "(одета)",
+     "and": "и",
+     "walked": "вышла",
+     "outside": "на улицу"
+    },
+    "phrases": [
+     {
+      "text": "got dressed",
+      "ru": "оделась"
+     }
+    ]
+   },
+   {
+    "text": "It was a pleasant morning, cool and quiet.",
+    "ru": "Утро было приятное, прохладное и тихое.",
+    "words": {
+     "it": "утро",
+     "was": "было",
+     "pleasant": "приятное",
+     "morning": "утро",
+     "cool": "прохладное",
+     "and": "и",
+     "quiet": "тихое"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But nobody was on the porch.",
+    "ru": "Но на крыльце никого не было.",
+    "words": {
+     "but": "но",
+     "nobody": "никого",
+     "was": "не было",
+     "on": "на",
+     "porch": "крыльце"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She knocked on Mr. Daniels's door.",
+    "ru": "Она постучала в дверь мистера Дэниелса.",
+    "words": {
+     "she": "она",
+     "knocked": "постучала",
+     "on": "в",
+     "mr": "мистера",
+     "daniels's": "Дэниелса",
+     "door": "дверь"
+    },
+    "phrases": [
+     {
+      "text": "knocked on",
+      "ru": "постучала в"
+     }
+    ]
+   },
+   {
+    "text": "After a minute, he opened it in his pajamas, with his hair going in every direction.",
+    "ru": "Через минуту он открыл в пижаме, с волосами, торчавшими во все стороны.",
+    "words": {
+     "after": "через",
+     "minute": "минуту",
+     "he": "он",
+     "opened": "открыл",
+     "it": "дверь",
+     "in": "в",
+     "his": "своей",
+     "pajamas": "пижаме",
+     "with": "с",
+     "hair": "волосами",
+     "going": "торчавшими",
+     "every": "во все",
+     "direction": "стороны"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I overslept,\" he said.",
+    "ru": "«Я проспал», — сказал он.",
+    "words": {
+     "i": "я",
+     "overslept": "проспал",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"No way!\"",
+    "ru": "«Да ладно!»",
+    "words": {
+     "no": "да",
+     "way": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "no way",
+      "ru": "да ладно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Don't tell the neighborhood.\"",
+    "ru": "«Только не говорите соседям».",
+    "words": {
+     "don't": "не",
+     "tell": "говорите",
+     "neighborhood": "соседям"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Behind him, Biscuit looked totally content on the couch.",
+    "ru": "За его спиной Бисквит совершенно довольный лежал на диване.",
+    "words": {
+     "behind": "за",
+     "him": "его",
+     "biscuit": "Бисквит",
+     "looked": "выглядел",
+     "totally": "совершенно",
+     "content": "довольным",
+     "on": "на",
+     "couch": "диване"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He had no plans to move.",
+    "ru": "Вставать он явно не собирался.",
+    "words": {
+     "he": "он",
+     "had": "(вспом. глагол)",
+     "no": "никаких",
+     "plans": "планов",
+     "to": "(частица)",
+     "move": "двигаться"
+    },
+    "phrases": [
+     {
+      "text": "no plans",
+      "ru": "не собирался"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Maya grinned.",
+    "ru": "Майя усмехнулась.",
+    "words": {
+     "maya": "Майя",
+     "grinned": "усмехнулась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Give me the bell.\"",
+    "ru": "«Отдайте колокольчик».",
+    "words": {
+     "give": "отдайте",
+     "me": "мне",
+     "bell": "колокольчик"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Why?\"",
+    "ru": "«Зачем?»",
+    "words": {
+     "why": "зачем"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Because tomorrow, I'm waking you up.",
+    "ru": "«Потому что завтра я разбужу вас.",
+    "words": {
+     "because": "потому что",
+     "tomorrow": "завтра",
+     "i'm": "я",
+     "waking": "разбужу",
+     "you": "вас",
+     "up": "(часть глагола wake up)"
+    },
+    "phrases": [
+     {
+      "text": "waking you up",
+      "ru": "разбужу вас"
+     }
+    ]
+   },
+   {
+    "text": "You're a good listener, right?\"",
+    "ru": "Вы ведь хороший слушатель, да?»",
+    "words": {
+     "you're": "вы",
+     "good": "хороший",
+     "listener": "слушатель",
+     "right": "да"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Mr. Daniels laughed and handed it over.",
+    "ru": "Мистер Дэниелс рассмеялся и отдал колокольчик.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "laughed": "рассмеялся",
+     "and": "и",
+     "handed": "отдал",
+     "it": "колокольчик",
+     "over": "(передал)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Fair enough.\"",
+    "ru": "«Справедливо».",
+    "words": {
+     "fair": "справедливо",
+     "enough": "ладно"
+    },
+    "phrases": [
+     {
+      "text": "fair enough",
+      "ru": "справедливо"
+     }
+    ]
+   }
+  ]
+ ]
+}

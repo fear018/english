@@ -1,0 +1,963 @@
+{
+ "id": "the-trash-box-on-the-balcony",
+ "paragraphs": [
+  [
+   {
+    "text": "Maya was reading an article on her phone and almost dropped her coffee.",
+    "ru": "Майя читала статью в телефоне и чуть не уронила кофе.",
+    "words": {
+     "maya": "Майя",
+     "was": "(вспом. глагол)",
+     "reading": "читала",
+     "article": "статью",
+     "on": "в",
+     "her": "свой",
+     "phone": "телефоне",
+     "and": "и",
+     "almost": "чуть не",
+     "dropped": "уронила",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Leo!",
+    "ru": "«Лео!",
+    "words": {
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The average American makes almost five pounds of trash a day!\"",
+    "ru": "Среднестатистический американец выбрасывает почти пять фунтов мусора в день!»",
+    "words": {
+     "average": "среднестатистический",
+     "american": "американец",
+     "makes": "производит",
+     "almost": "почти",
+     "five": "пять",
+     "pounds": "фунтов",
+     "of": "(предлог)",
+     "trash": "мусора",
+     "day": "в день"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo was still in his scrubs after a night shift, frying eggs.",
+    "ru": "Лео всё ещё был в медицинской форме после ночной смены и жарил яичницу.",
+    "words": {
+     "leo": "Лео",
+     "was": "был",
+     "still": "всё ещё",
+     "in": "в",
+     "his": "своей",
+     "scrubs": "медицинской форме",
+     "after": "после",
+     "night": "ночной",
+     "shift": "смены",
+     "frying": "жарил",
+     "eggs": "яичницу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Five pounds?",
+    "ru": "«Пять фунтов?",
+    "words": {
+     "five": "пять",
+     "pounds": "фунтов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "No way.",
+    "ru": "Да ладно.",
+    "words": {
+     "no": "нет",
+     "way": "ни за что"
+    },
+    "phrases": [
+     {
+      "text": "No way",
+      "ru": "да ладно"
+     }
+    ]
+   },
+   {
+    "text": "We don't make that much.\"",
+    "ru": "Мы столько не выбрасываем».",
+    "words": {
+     "we": "мы",
+     "don't": "не",
+     "make": "производим",
+     "that": "столько",
+     "much": "много"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Do we?",
+    "ru": "«А мы?",
+    "words": {
+     "do": "(вспом. глагол)",
+     "we": "мы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Let's find out.",
+    "ru": "Давай выясним.",
+    "words": {
+     "let's": "давай",
+     "find": "выясним",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "find out",
+      "ru": "выяснить"
+     }
+    ]
+   },
+   {
+    "text": "For one week, we keep all our trash in a box.",
+    "ru": "Неделю мы будем складывать весь мусор в коробку.",
+    "words": {
+     "for": "в течение",
+     "one": "одной",
+     "week": "недели",
+     "we": "мы",
+     "keep": "будем складывать",
+     "all": "весь",
+     "our": "наш",
+     "trash": "мусор",
+     "in": "в",
+     "box": "коробку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I want to analyze it.\"",
+    "ru": "Я хочу его проанализировать».",
+    "words": {
+     "i": "я",
+     "want": "хочу",
+     "to": "(частица)",
+     "analyze": "проанализировать",
+     "it": "его"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"You're kidding.\"",
+    "ru": "«Ты шутишь.»",
+    "words": {
+     "you're": "ты",
+     "kidding": "шутишь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I'm a pretty average consumer, Leo.",
+    "ru": "«Я вполне обычный потребитель, Лео.",
+    "words": {
+     "i'm": "я",
+     "pretty": "вполне",
+     "average": "обычный",
+     "consumer": "потребитель",
+     "leo": "Лео"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I need to know how bad it is.\"",
+    "ru": "Мне нужно знать, насколько всё плохо».",
+    "words": {
+     "i": "мне",
+     "need": "нужно",
+     "to": "(частица)",
+     "know": "знать",
+     "how": "насколько",
+     "bad": "плохо",
+     "it": "всё",
+     "is": "(глагол-связка)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "By Wednesday, the box on the balcony was full of coffee cups, snack wrappers, and plastic containers.",
+    "ru": "К среде коробка на балконе была полна кофейных стаканчиков, оберток от снеков и пластиковых контейнеров.",
+    "words": {
+     "by": "к",
+     "wednesday": "среде",
+     "box": "коробка",
+     "on": "на",
+     "balcony": "балконе",
+     "was": "была",
+     "full": "полна",
+     "of": "(предлог)",
+     "coffee": "кофейных",
+     "cups": "стаканчиков",
+     "snack": "снеков",
+     "wrappers": "оберток",
+     "and": "и",
+     "plastic": "пластиковых",
+     "containers": "контейнеров"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo stood in the doorway holding his nose.",
+    "ru": "Лео стоял в дверях, зажимая нос.",
+    "words": {
+     "leo": "Лео",
+     "stood": "стоял",
+     "in": "в",
+     "doorway": "дверях",
+     "holding": "зажимая",
+     "his": "свой",
+     "nose": "нос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Are you trying to punish me?",
+    "ru": "«Ты что, пытаешься меня наказать?",
+    "words": {
+     "are": "(вспом. глагол)",
+     "you": "ты",
+     "trying": "пытаешься",
+     "to": "(частица)",
+     "punish": "наказать",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I think the whole neighborhood can smell this.",
+    "ru": "Мне кажется, весь район это чувствует.",
+    "words": {
+     "i": "мне",
+     "think": "кажется",
+     "whole": "весь",
+     "neighborhood": "район",
+     "can": "может",
+     "smell": "чувствовать запах",
+     "this": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And what's this green substance in the fridge?\"",
+    "ru": "А что это за зелёная гадость в холодильнике?»",
+    "words": {
+     "and": "а",
+     "what's": "что",
+     "this": "это",
+     "green": "зелёная",
+     "substance": "субстанция",
+     "in": "в",
+     "fridge": "холодильнике"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maya looked.",
+    "ru": "Майя посмотрела.",
+    "words": {
+     "maya": "Майя",
+     "looked": "посмотрела"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Ew.",
+    "ru": "«Фу.",
+    "words": {
+     "ew": "фу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I think that was soup.\"",
+    "ru": "Кажется, это был суп».",
+    "words": {
+     "i": "кажется",
+     "think": "(вводное)",
+     "that": "это",
+     "was": "был",
+     "soup": "суп"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That was my soup, from Sunday.",
+    "ru": "«Это был мой суп, с воскресенья.",
+    "words": {
+     "that": "это",
+     "was": "был",
+     "my": "мой",
+     "soup": "суп",
+     "from": "с",
+     "sunday": "воскресенья"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We buy too much food and then we throw it out.",
+    "ru": "Мы покупаем слишком много еды, а потом выбрасываем её.",
+    "words": {
+     "we": "мы",
+     "buy": "покупаем",
+     "too": "слишком",
+     "much": "много",
+     "food": "еды",
+     "and": "а",
+     "then": "потом",
+     "throw": "выбрасываем",
+     "it": "её",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "throw it out",
+      "ru": "выбросить"
+     }
+    ]
+   },
+   {
+    "text": "That's the consequence, Maya.\"",
+    "ru": "Вот и последствия, Майя».",
+    "words": {
+     "that's": "вот",
+     "consequence": "последствия",
+     "maya": "Майя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, okay.",
+    "ru": "«Ладно, ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I need help.\"",
+    "ru": "Мне нужна помощь».",
+    "words": {
+     "i": "мне",
+     "need": "нужна",
+     "help": "помощь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She grabbed the box and went next door.",
+    "ru": "Она схватила коробку и пошла к соседу.",
+    "words": {
+     "she": "она",
+     "grabbed": "схватила",
+     "box": "коробку",
+     "and": "и",
+     "went": "пошла",
+     "next": "к",
+     "door": "соседу"
+    },
+    "phrases": [
+     {
+      "text": "next door",
+      "ru": "по соседству"
+     }
+    ]
+   },
+   {
+    "text": "Mr. Daniels was watering his tomatoes with water from an old rain barrel, and his dog, Biscuit, was lying in the shade.",
+    "ru": "Мистер Дэниелс поливал помидоры водой из старой бочки для дождевой воды, а его собака Бисквит лежала в тени.",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "was": "(вспом. глагол)",
+     "watering": "поливал",
+     "his": "свои",
+     "tomatoes": "помидоры",
+     "with": "водой",
+     "water": "водой",
+     "from": "из",
+     "old": "старой",
+     "rain": "дождевой",
+     "barrel": "бочки",
+     "and": "а",
+     "dog": "собака",
+     "biscuit": "Бисквит",
+     "lying": "лежала",
+     "in": "в",
+     "shade": "тени"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His trash can at the curb was almost empty.",
+    "ru": "Его мусорный бак у бордюра был почти пуст.",
+    "words": {
+     "his": "его",
+     "trash": "мусорный",
+     "can": "бак",
+     "at": "у",
+     "curb": "бордюра",
+     "was": "был",
+     "almost": "почти",
+     "empty": "пуст"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Mr. Daniels, can I ask you a favor?",
+    "ru": "«Мистер Дэниелс, можно попросить вас об одолжении?",
+    "words": {
+     "mr": "мистер",
+     "daniels": "Дэниелс",
+     "can": "можно",
+     "i": "я",
+     "ask": "попросить",
+     "you": "вас",
+     "favor": "одолжении"
+    },
+    "phrases": [
+     {
+      "text": "ask you a favor",
+      "ru": "попросить об одолжении"
+     }
+    ]
+   },
+   {
+    "text": "Can you look at my box and tell me what I'm doing wrong?\" He looked inside and laughed.",
+    "ru": "Не посмотрите на мою коробку и не скажете, что я делаю не так?» Он заглянул внутрь и рассмеялся.",
+    "words": {
+     "can": "(вежл. просьба)",
+     "you": "вы",
+     "look": "посмотрите",
+     "at": "на",
+     "my": "мою",
+     "box": "коробку",
+     "and": "и",
+     "tell": "скажете",
+     "me": "мне",
+     "what": "что",
+     "i'm": "я",
+     "doing": "делаю",
+     "wrong": "не так",
+     "he": "он",
+     "looked": "заглянул",
+     "inside": "внутрь",
+     "laughed": "рассмеялся"
+    },
+    "phrases": [
+     {
+      "text": "tell me what I'm doing wrong",
+      "ru": "сказать, что я делаю не так"
+     }
+    ]
+   },
+   {
+    "text": "\"Ah, I see.",
+    "ru": "«Ах, вот оно что.",
+    "words": {
+     "ah": "ах",
+     "i": "я",
+     "see": "вижу"
+    },
+    "phrases": [
+     {
+      "text": "I see",
+      "ru": "вот оно что"
+     }
+    ]
+   },
+   {
+    "text": "Everything in here got used once, for ten minutes.\"",
+    "ru": "Всё здесь использовано один раз, на десять минут».",
+    "words": {
+     "everything": "всё",
+     "in": "здесь",
+     "here": "здесь",
+     "got": "(вспом. глагол)",
+     "used": "использовано",
+     "once": "один раз",
+     "for": "на",
+     "ten": "десять",
+     "minutes": "минут"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I know!",
+    "ru": "«Знаю!",
+    "words": {
+     "i": "знаю",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's bad for the environment, and it's an economic problem too.\"",
+    "ru": "Это вредно для окружающей среды, и это ещё и экономическая проблема».",
+    "words": {
+     "it's": "это",
+     "bad": "вредно",
+     "for": "для",
+     "environment": "окружающей среды",
+     "and": "и",
+     "economic": "экономическая",
+     "problem": "проблема",
+     "too": "тоже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We didn't call it economic when I was young.",
+    "ru": "«Когда я был молодым, мы не называли это экономикой.",
+    "words": {
+     "we": "мы",
+     "didn't": "не",
+     "call": "называли",
+     "it": "это",
+     "economic": "экономикой",
+     "when": "когда",
+     "i": "я",
+     "was": "был",
+     "young": "молодым"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We called it being broke.\"",
+    "ru": "Мы говорили: «живём без денег».",
+    "words": {
+     "we": "мы",
+     "called": "говорили",
+     "it": "это",
+     "being": "живём",
+     "broke": "без денег"
+    },
+    "phrases": [
+     {
+      "text": "being broke",
+      "ru": "жить без денег"
+     }
+    ]
+   },
+   {
+    "text": "He waved her into his garage.",
+    "ru": "Он махнул ей, приглашая в свой гараж.",
+    "words": {
+     "he": "он",
+     "waved": "махнул",
+     "her": "ей",
+     "into": "в",
+     "his": "свой",
+     "garage": "гараж"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was full of jars, cloth bags, and a clothesline.",
+    "ru": "Там было полно банок, тканевых сумок и бельевая верёвка.",
+    "words": {
+     "it": "там",
+     "was": "было",
+     "full": "полно",
+     "of": "(предлог)",
+     "jars": "банок",
+     "cloth": "тканевых",
+     "bags": "сумок",
+     "and": "и",
+     "clothesline": "бельевая верёвка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm old-fashioned.",
+    "ru": "«Я старомоден.",
+    "words": {
+     "i'm": "я",
+     "old-fashioned": "старомодный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I fix my bike tire instead of buying a new bike.",
+    "ru": "Я чиню покрышку у велосипеда, вместо того чтобы покупать новый.",
+    "words": {
+     "i": "я",
+     "fix": "чиню",
+     "my": "у",
+     "bike": "велосипеда",
+     "tire": "покрышку",
+     "instead": "вместо",
+     "of": "(предлог)",
+     "buying": "покупать",
+     "new": "новый"
+    },
+    "phrases": [
+     {
+      "text": "instead of",
+      "ru": "вместо"
+     }
+    ]
+   },
+   {
+    "text": "My truck's the only vehicle I have, and it only goes out once a week.",
+    "ru": "У меня только один грузовик, и он выезжает раз в неделю.",
+    "words": {
+     "my": "у меня",
+     "truck's": "грузовик",
+     "only": "только",
+     "vehicle": "транспортное средство",
+     "i": "(у) меня",
+     "have": "есть",
+     "and": "и",
+     "it": "он",
+     "goes": "выезжает",
+     "out": "(частица)",
+     "once": "раз",
+     "week": "в неделю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In addition to the jars, I've got a compost bin.",
+    "ru": "Помимо банок, у меня есть компостер.",
+    "words": {
+     "in": "помимо",
+     "addition": "помимо",
+     "to": "(предлог)",
+     "jars": "банок",
+     "i've": "у меня",
+     "got": "есть",
+     "compost": "компост",
+     "bin": "контейнер"
+    },
+    "phrases": [
+     {
+      "text": "in addition to",
+      "ru": "помимо"
+     }
+    ]
+   },
+   {
+    "text": "Politicians give speeches about this stuff.",
+    "ru": "Политики выступают с речами об этом.",
+    "words": {
+     "politicians": "политики",
+     "give": "выступают",
+     "speeches": "с речами",
+     "about": "об",
+     "this": "этом",
+     "stuff": "этом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I just wash my jars.\"",
+    "ru": "А я просто мою свои банки».",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "wash": "мою",
+     "my": "свои",
+     "jars": "банки"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So Maya tried it Mr. Daniels's way.",
+    "ru": "Так Майя попробовала действовать по-новому, как мистер Дэниелс.",
+    "words": {
+     "so": "так",
+     "maya": "Майя",
+     "tried": "попробовала",
+     "it": "(это)",
+     "mr": "мистер",
+     "daniels's": "Дэниелса",
+     "way": "по-новому"
+    },
+    "phrases": [
+     {
+      "text": "Mr. Daniels's way",
+      "ru": "как мистер Дэниелс"
+     }
+    ]
+   },
+   {
+    "text": "She bought a travel mug and took a jar to the farmers market.",
+    "ru": "Она купила дорожную кружку и взяла банку на фермерский рынок.",
+    "words": {
+     "she": "она",
+     "bought": "купила",
+     "travel": "дорожную",
+     "mug": "кружку",
+     "and": "и",
+     "took": "взяла",
+     "jar": "банку",
+     "to": "на",
+     "farmers": "фермерский",
+     "market": "рынок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo made soup from vegetable scraps and said it was the best soup of his life.",
+    "ru": "Лео сварил суп из овощных обрезков и сказал, что это лучший суп в его жизни.",
+    "words": {
+     "leo": "Лео",
+     "made": "сварил",
+     "soup": "суп",
+     "from": "из",
+     "vegetable": "овощных",
+     "scraps": "обрезков",
+     "and": "и",
+     "said": "сказал",
+     "it": "это",
+     "was": "был",
+     "best": "лучший",
+     "of": "(предлог)",
+     "his": "его",
+     "life": "жизни"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At the store, he held up a bag of grapes.",
+    "ru": "В магазине он поднял пакет с виноградом.",
+    "words": {
+     "at": "в",
+     "store": "магазине",
+     "he": "он",
+     "held": "поднял",
+     "up": "(частица)",
+     "bag": "пакет",
+     "of": "(предлог)",
+     "grapes": "виноградом"
+    },
+    "phrases": [
+     {
+      "text": "held up",
+      "ru": "поднял"
+     }
+    ]
+   },
+   {
+    "text": "\"These came from another continent.",
+    "ru": "«Этот виноград приехал с другого континента.",
+    "words": {
+     "these": "этот",
+     "came": "приехал",
+     "from": "с",
+     "another": "другого",
+     "continent": "континента"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They've traveled more than I have this year.",
+    "ru": "В этом году он проехал больше, чем я.",
+    "words": {
+     "they've": "он",
+     "traveled": "проехал",
+     "more": "больше",
+     "than": "чем",
+     "i": "я",
+     "have": "(вспом. глагол)",
+     "this": "в этом",
+     "year": "году"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Let's get local peaches instead.\"",
+    "ru": "Давай лучше купим местные персики».",
+    "words": {
+     "let's": "давай",
+     "get": "купим",
+     "local": "местные",
+     "peaches": "персики",
+     "instead": "лучше"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The next Sunday, they looked at the trash from their second week.",
+    "ru": "В следующее воскресенье они посмотрели на мусор за вторую неделю.",
+    "words": {
+     "next": "следующее",
+     "sunday": "воскресенье",
+     "they": "они",
+     "looked": "посмотрели",
+     "at": "на",
+     "trash": "мусор",
+     "from": "за",
+     "their": "их",
+     "second": "вторую",
+     "week": "неделю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It fit in a shoe box!",
+    "ru": "Он поместился в обувную коробку!",
+    "words": {
+     "it": "он",
+     "fit": "поместился",
+     "in": "в",
+     "shoe": "обувную",
+     "box": "коробку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay,\" Leo said, \"that's a pleasant surprise.\"",
+    "ru": "«Ну вот, — сказал Лео, — это приятный сюрприз».",
+    "words": {
+     "okay": "ну вот",
+     "leo": "Лео",
+     "said": "сказал",
+     "that's": "это",
+     "pleasant": "приятный",
+     "surprise": "сюрприз"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Maya found Mr. Daniels on his porch and showed him.",
+    "ru": "Майя нашла мистера Дэниелса на крыльце и показала ему.",
+    "words": {
+     "maya": "Майя",
+     "found": "нашла",
+     "mr": "мистера",
+     "daniels": "Дэниелса",
+     "on": "на",
+     "his": "его",
+     "porch": "крыльце",
+     "and": "и",
+     "showed": "показала",
+     "him": "ему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"How's your trash can?\"",
+    "ru": "«Как там ваш мусорный бак?»",
+    "words": {
+     "how's": "как",
+     "your": "ваш",
+     "trash": "мусорный",
+     "can": "бак"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Empty, except for one thing.\"",
+    "ru": "«Пустой, если не считать одного».",
+    "words": {
+     "empty": "пустой",
+     "except": "если не считать",
+     "for": "(предлог)",
+     "one": "одного",
+     "thing": "предмета"
+    },
+    "phrases": [
+     {
+      "text": "except for",
+      "ru": "если не считать"
+     }
+    ]
+   },
+   {
+    "text": "He pointed at Biscuit, who was wagging his tail.",
+    "ru": "Он указал на Бисквита, который виляв хвостом.",
+    "words": {
+     "he": "он",
+     "pointed": "указал",
+     "at": "на",
+     "biscuit": "Бисквита",
+     "who": "который",
+     "was": "(вспом. глагол)",
+     "wagging": "виляв",
+     "his": "своим",
+     "tail": "хвостом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Dog bags.\"",
+    "ru": "«Собачьи пакеты».",
+    "words": {
+     "dog": "собачьи",
+     "bags": "пакеты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll look for compostable ones.\"",
+    "ru": "«Поищу компостируемые».",
+    "words": {
+     "i'll": "поищу",
+     "look": "поищу",
+     "for": "(предлог)",
+     "compostable": "компостируемые",
+     "ones": "(пакеты)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Now that's a good idea,\" he said.",
+    "ru": "«Вот это хорошая идея, — сказал он.",
+    "words": {
+     "now": "вот",
+     "that's": "это",
+     "good": "хорошая",
+     "idea": "идея",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Maybe you should come work for me.\"",
+    "ru": "— Может, придёшь ко мне работать?»",
+    "words": {
+     "maybe": "может",
+     "you": "ты",
+     "should": "стоит",
+     "come": "придёшь",
+     "work": "работать",
+     "for": "на",
+     "me": "меня"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}
