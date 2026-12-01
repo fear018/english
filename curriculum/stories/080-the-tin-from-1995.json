@@ -1,0 +1,136 @@
+{
+  "id": "the-tin-from-1995",
+  "order": 80,
+  "title": "The Tin from 1995",
+  "level": "B1",
+  "unit_id": "future-changing-world",
+  "summary": "Sam has to write a paper about Austin in 2035, and he's stuck. Mr. Daniels pulls out an old tin full of predictions from his students, and it shows Sam what to write about.",
+  "paragraphs": [
+    "Sam showed up at Maya's apartment on Sunday with his laptop and a long face. \"I have an academic paper due Friday,\" he said. \"It's called 'Austin in 2035.' I've got nothing. I've spent two days mainly staring at the ceiling.\"\n\"Just ask an AI,\" Maya said. \"Everybody's doing that.\"\n\"No way. My teacher's gonna know. And I'm currently at a C minus, so I can't take the risk.\"",
+    "\"Okay, then go ask Mr. Daniels. He taught for forty years. He's seen a lot of changes, so he'll have ideas.\" They walked next door and knocked.",
+    "Mr. Daniels opened the door with Biscuit barking behind him. \"Ah, the future!\" he said. \"Come in. I've got something for you.\" He took an old cookie tin off a shelf. \"In 1995, my students wrote predictions for the year 2025. I kept every single one.\"",
+    "Sam pulled out the first paper and read it out loud. \"'In 2025, everybody drives a nuclear car.'\" Maya cracked up. \"Totally safe.\" \"Here's another one,\" Sam said. \"'We'll live in cottages on the moon.' And this one says, 'Underwear that cleans itself.'\" \"Honestly, I'd buy that,\" Maya said.",
+    "Mr. Daniels held up a paper. \"Look at this one. 'Phones will translate any language.'\" \"That's real!\" Maya said. \"I use it regularly at work.\" \"I know. A kid guessed that in 1995, and he was right.\" Mr. Daniels sat down. \"Here's the funny part. They guessed a lot of the inventions right. But nobody guessed how people would feel. Nobody wrote, 'We'll communicate all day, and a lot of us will still feel lonely.'\"",
+    "Sam stopped reading. \"Wait. That's kind of my paper.\" \"What do you mean?\" Maya asked. \"Cities in 2035 won't be about flying cars. They'll be about how the city affects people. Like, sure, electric buses, but also a small park on every block, and places where neighbors can eat together.\" He was already typing. \"A good city should encourage people to talk to each other.\"",
+    "\"Now you're talking,\" Maya said. \"Draw a little diagram of it. Teachers love that.\" An hour later, Sam closed his laptop. \"Thanks, Mr. D. I'm really grateful.\" \"Don't thank me yet. Your teacher might hate it.\" Mr. Daniels handed him a pen and a blank piece of paper. \"But first, write your own prediction. We'll open the tin again in 2035.\"",
+    "Sam thought for a second, then wrote fast. Maya read it over his shoulder. \"'In 2035, I won't be broke.' Okay, that's pure science fiction.\" \"Fine, you write one,\" Sam said.",
+    "Maya grabbed the pen. \"'In 2035, Maya will be on time.'\"",
+    "Mr. Daniels laughed so hard that Biscuit started barking again. \"Now that's the boldest one in the whole tin,\" he said."
+  ],
+  "glossary": [
+    {
+      "text": "academic",
+      "lemma": "academic",
+      "meaning": "related to school or university work",
+      "ru": "учебный"
+    },
+    {
+      "text": "ceiling",
+      "lemma": "ceiling",
+      "meaning": "the flat surface at the top of a room",
+      "ru": "потолок"
+    },
+    {
+      "text": "mainly",
+      "lemma": "mainly",
+      "meaning": "most of the time, for the most part",
+      "ru": "в основном"
+    },
+    {
+      "text": "currently",
+      "lemma": "currently",
+      "meaning": "right now, at this time",
+      "ru": "сейчас"
+    },
+    {
+      "text": "tin",
+      "lemma": "tin",
+      "meaning": "a metal box or container",
+      "ru": "жестяная коробка"
+    },
+    {
+      "text": "nuclear",
+      "lemma": "nuclear",
+      "meaning": "using the energy from atoms",
+      "ru": "ядерный"
+    },
+    {
+      "text": "cottages",
+      "lemma": "cottage",
+      "meaning": "small, simple houses",
+      "ru": "домики"
+    },
+    {
+      "text": "Underwear",
+      "lemma": "underwear",
+      "meaning": "clothes you wear under your other clothes",
+      "ru": "нижнее белье"
+    },
+    {
+      "text": "translate",
+      "lemma": "translate",
+      "meaning": "change words from one language into another",
+      "ru": "переводить"
+    },
+    {
+      "text": "regularly",
+      "lemma": "regularly",
+      "meaning": "often, in a repeated pattern",
+      "ru": "регулярно"
+    },
+    {
+      "text": "inventions",
+      "lemma": "invention",
+      "meaning": "new things that someone creates for the first time",
+      "ru": "изобретения"
+    },
+    {
+      "text": "communicate",
+      "lemma": "communicate",
+      "meaning": "share information or talk with other people",
+      "ru": "общаться"
+    },
+    {
+      "text": "lonely",
+      "lemma": "lonely",
+      "meaning": "sad because you're alone or have no friends nearby",
+      "ru": "одинокий"
+    },
+    {
+      "text": "affects",
+      "lemma": "affect",
+      "meaning": "changes or has an effect on something",
+      "ru": "влияет на"
+    },
+    {
+      "text": "encourage",
+      "lemma": "encourage",
+      "meaning": "make someone more likely to do something",
+      "ru": "поощрять"
+    },
+    {
+      "text": "diagram",
+      "lemma": "diagram",
+      "meaning": "a simple drawing that explains how something works",
+      "ru": "схема"
+    },
+    {
+      "text": "grateful",
+      "lemma": "grateful",
+      "meaning": "thankful for something someone did",
+      "ru": "благодарный"
+    }
+  ],
+  "retell_points": [
+    "Sam is stuck on his paper about Austin in 2035",
+    "Mr. Daniels shows them a tin with old student predictions from 1995",
+    "They laugh at the silly ones and notice a real one about translation",
+    "Mr. Daniels says nobody predicted how lonely people would feel, and Sam gets his idea",
+    "Sam and Maya write their own funny predictions for the tin"
+  ],
+  "questions": [
+    "Have you ever made a prediction about the future that turned out to be wrong, or right?",
+    "What would you put in a tin to open in ten years?",
+    "How do you hope your city will change in the next ten years?"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "check-the-pockets",
+  "order": 73,
+  "title": "Check the Pockets",
+  "level": "B2",
+  "unit_id": "objects-and-gifts",
+  "summary": "Sam buys a cheap tweed jacket at a thrift store for a job interview and finds a retirement card in the pocket. It belongs to Mr. Daniels, who gave the jacket away by mistake.",
+  "paragraphs": [
+    "Sam called Maya from a thrift store on Tuesday, and he sounded way too excited.\n\"Okay, don't laugh. I found a jacket. Tweed, my size, fourteen dollars.\"\n\"What do you need a tweed jacket for?\"\n\"My interview! The part-time job at the finance office downtown. My wage at the coffee shop is pretty sad, so I really need this.\"\n\"Sam, you have a tendency to show up to things in a hoodie.\"\n\"That's exactly why I'm buying the jacket.\"",
+    "That night, Sam put it on in the living room. Maya sat on the couch to assess the outfit, and Leo watched from the kitchen while he ate before his shift.\n\"It's pure wool,\" Leo said. \"Honestly, that's totally appropriate for an interview.\"\n\"It smells a little like a library,\" Maya said.\n\"That's called character,\" Sam said. \"Come on, take a picture. Capture the moment.\" He struck a pose, and Leo laughed so hard he almost dropped his fork.",
+    "Then Sam reached into the pocket and pulled out a folded card. On the front was a detailed drawing of a school building. Inside, there were dozens of signatures. Maya read it out loud.\n\"'Happy retirement, Mr. Daniels! Thirty-four years of economics, and you never once let us leave early.' Wait. Mr. Daniels? Our Mr. Daniels?\"\n\"No way,\" Sam said. \"The principal signed it first.\"",
+    "They walked next door right away. Mr. Daniels opened the door, and his dog, Biscuit, was instantly engaged in a battle with Sam's shoelace.\n\"Hey, Mr. Daniels. I think this is yours,\" Sam said. \"It was in the pocket of a jacket at the thrift store.\"\nMr. Daniels went quiet. Then he laughed. \"My daughter made me do a thorough closet cleanout last month. We filled four bags for donation. I kept that card for years, and then I gave it away with the jacket.\" He held it against his chest. \"I thought it was gone for good.\"",
+    "\"I wore that jacket on my first day of teaching,\" he said. \"And my last. My daughter said it was falling apart.\"\n\"It's not falling apart,\" Sam said. \"I feel like I have an obligation to give it back.\"\n\"Absolutely not. Keep it.\"\n\"Are you sure?\"\n\"Let me clarify something. It's not a loan. A jacket like that should get worn, not sit in a closet. And you look nervous, kid. I taught teenagers for thirty-four years. I know a nervous kid when I see one.\"",
+    "Sam laughed. \"I have an interview Friday.\"\n\"Then you need it more than I do. No harm done.\" Mr. Daniels tapped the pocket. \"Just one rule. Check the pockets before you ever give it away.\"",
+    "On Friday afternoon, Sam knocked on Mr. Daniels's door, grinning like crazy.\n\"I got the job!\"\n\"Of course you did,\" Mr. Daniels said.\n\"The regional manager said, 'Nice jacket.' She even said there's room for a promotion next year.\"\n\"See? Tweed never lies.\"\nBehind him, on the shelf over the fireplace, Sam could see the retirement card, standing open right where it should've been all along. Biscuit just wanted the rest of Sam's shoelace."
+  ],
+  "glossary": [
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working fewer hours than a full job",
+      "ru": "на полставки"
+    },
+    {
+      "text": "finance",
+      "lemma": "finance",
+      "meaning": "the business of managing money",
+      "ru": "финансы"
+    },
+    {
+      "text": "wage",
+      "lemma": "wage",
+      "meaning": "money you get paid for your work, often by the hour",
+      "ru": "зарплата"
+    },
+    {
+      "text": "tendency",
+      "lemma": "tendency",
+      "meaning": "something you often do without thinking",
+      "ru": "склонность"
+    },
+    {
+      "text": "assess",
+      "lemma": "assess",
+      "meaning": "look at something carefully and decide what you think",
+      "ru": "оценить"
+    },
+    {
+      "text": "pure",
+      "lemma": "pure",
+      "meaning": "100 percent, not mixed with anything else",
+      "ru": "чистый"
+    },
+    {
+      "text": "appropriate",
+      "lemma": "appropriate",
+      "meaning": "right or suitable for a situation",
+      "ru": "подходящий"
+    },
+    {
+      "text": "capture",
+      "lemma": "capture",
+      "meaning": "record with a photo or video",
+      "ru": "запечатлеть"
+    },
+    {
+      "text": "pose",
+      "lemma": "pose",
+      "meaning": "stand in a special way for a photo",
+      "ru": "позировать"
+    },
+    {
+      "text": "detailed",
+      "lemma": "detailed",
+      "meaning": "with lots of small parts and information",
+      "ru": "подробный"
+    },
+    {
+      "text": "retirement",
+      "lemma": "retirement",
+      "meaning": "the time when you stop working because of age",
+      "ru": "выход на пенсию"
+    },
+    {
+      "text": "economics",
+      "lemma": "economics",
+      "meaning": "the subject about money, business and trade",
+      "ru": "экономика"
+    },
+    {
+      "text": "principal",
+      "lemma": "principal",
+      "meaning": "the head of a school",
+      "ru": "директор школы"
+    },
+    {
+      "text": "engaged",
+      "lemma": "engaged",
+      "meaning": "busy with something and interested in it",
+      "ru": "увлечённый"
+    },
+    {
+      "text": "thorough",
+      "lemma": "thorough",
+      "meaning": "careful and complete, missing nothing",
+      "ru": "тщательный"
+    },
+    {
+      "text": "absolutely",
+      "lemma": "absolute",
+      "meaning": "completely, with no doubt",
+      "ru": "абсолютно"
+    },
+    {
+      "text": "obligation",
+      "lemma": "obligation",
+      "meaning": "something you feel you have to do",
+      "ru": "обязанность"
+    },
+    {
+      "text": "clarify",
+      "lemma": "clarify",
+      "meaning": "explain something so it's clear",
+      "ru": "уточнить"
+    },
+    {
+      "text": "harm",
+      "lemma": "harm",
+      "meaning": "damage or a bad result",
+      "ru": "вред"
+    },
+    {
+      "text": "regional",
+      "lemma": "regional",
+      "meaning": "in charge of one area of a company",
+      "ru": "региональный"
+    },
+    {
+      "text": "promotion",
+      "lemma": "promotion",
+      "meaning": "a move to a better job at work",
+      "ru": "повышение"
+    }
+  ],
+  "retell_points": [
+    "Sam buys a cheap tweed jacket for a job interview",
+    "He finds a retirement card in the pocket",
+    "The card belongs to Mr. Daniels, who gave the jacket away by mistake",
+    "Mr. Daniels takes the card back and tells Sam to keep the jacket",
+    "Sam gets the job, and the card goes on Mr. Daniels's shelf"
+  ],
+  "questions": [
+    "Have you ever bought something second-hand? What was it, and would you do it again?",
+    "Have you ever found something personal in a used item, like a note or a photo? What did you do?",
+    "What's one old thing you could never throw away? Why does it matter to you?"
+  ]
+}

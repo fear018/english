@@ -1,0 +1,140 @@
+{
+  "id": "the-heart-that-wasnt-a-donate-button",
+  "order": 63,
+  "title": "The Heart That Wasn't a Donate Button",
+  "level": "B2",
+  "unit_id": "work",
+  "summary": "Maya designs a donation page for a local animal shelter, but her cute heart icon confuses everyone she tests it on. A retired teacher's honest feedback helps her fix it before launch.",
+  "paragraphs": [
+    "Maya had been working on a new donation page for the Eastside Animal Shelter for three weeks. It was her biggest project of the year, and the launch was on Friday. On Monday morning, she felt pretty good about it.",
+    "\"Did you read the guidelines they sent us?\" Priya asked from the next desk.\n\"Yeah. Kind of. Okay, I skimmed them.\"\n\"Maya.\"\n\"I know, I know.\"\nPriya turned her screen around. \"They want the photos in a specific format, and the logo has to be in the top corner. Your design is great, but it doesn't follow their framework.\"\nMaya groaned. Another revision. She was already running behind on everything.",
+    "She fixed the photos by lunch. But something else was still bugging her. She'd used a little heart icon for the donate button. It looked cute, but was it clear?\n\"I need someone to test it,\" she said. \"Somebody who isn't a designer.\"\n\"Good idea,\" Priya said. \"Just conduct a quick test. Five minutes, no hints.\"\n\"I know exactly who to ask.\"",
+    "That evening, Maya knocked on Mr. Daniels's door. Biscuit barked twice and then jumped on her like she'd been gone for a year. Mr. Daniels put the laptop on his knees and pulled his glasses down.\n\"Okay,\" Maya said. \"Pretend you want to give twenty dollars to the shelter. What would you click?\"\nHe stared at the screen for a long time and hesitated. \"This heart? I guess that's, you know, to say you like the page?\"\n\"That's the donate button.\"\n\"Huh.\" He frowned. \"Then it's a bad button. I taught for thirty years. When a student doesn't get something, it's usually on the teacher.\"\n\"Ouch. But thanks.\"",
+    "She called Sam next and shared her screen. \"Is it a like button?\" he asked.\n\"Two for two,\" Maya said with a sigh.\n\"Wait, did I fail?\"\n\"No, I did. My so-called clear design isn't clear at all.\"",
+    "She spent half the night fixing it. She got rid of the heart and added a big green button that said, \"Give $20 and feed a dog for a month.\" The next morning, she showed it to Priya.\n\"Okay, now I get it,\" Priya said. \"Why didn't you do that in the first place?\"\n\"I guess I had too much confidence in that heart. I really liked it.\"\n\"I can tell.\"",
+    "The page went live on Friday. The shelter only has one full-time employee, and it's pretty dependent on online donations, so everyone was nervous. By noon, the page had generated more money than the shelter usually gets in a whole month. Priya analyzed the numbers during a virtual meeting, and the director couldn't stop smiling on camera.\n\"Honestly,\" Maya said afterward, \"I'm really satisfied with this one.\"\n\"And you read the guidelines,\" Priya said.\n\"To some extent.\"",
+    "On the way home, Maya stopped at the pet store and bought the biggest dog treat she could find. When she knocked on Mr. Daniels's door, Biscuit already knew.\n\"I owe you a big favor,\" she told Mr. Daniels.\n\"Just keep the buttons clear,\" he said. \"And bring more of those treats.\""
+  ],
+  "glossary": [
+    {
+      "text": "shelter",
+      "lemma": "shelter",
+      "meaning": "a place that takes care of homeless animals",
+      "ru": "приют"
+    },
+    {
+      "text": "guidelines",
+      "lemma": "guideline",
+      "meaning": "official instructions about how something should be done",
+      "ru": "правила, рекомендации"
+    },
+    {
+      "text": "format",
+      "lemma": "format",
+      "meaning": "the way something is set up, like size or file type",
+      "ru": "формат"
+    },
+    {
+      "text": "framework",
+      "lemma": "framework",
+      "meaning": "a basic set of rules or structure to follow",
+      "ru": "структура, рамки"
+    },
+    {
+      "text": "revision",
+      "lemma": "revision",
+      "meaning": "a change made to improve a piece of work",
+      "ru": "правка, доработка"
+    },
+    {
+      "text": "icon",
+      "lemma": "icon",
+      "meaning": "a small picture on a screen that stands for something",
+      "ru": "значок"
+    },
+    {
+      "text": "conduct",
+      "lemma": "conduct",
+      "meaning": "to organize and do a test or study",
+      "ru": "провести"
+    },
+    {
+      "text": "hesitated",
+      "lemma": "hesitate",
+      "meaning": "paused because he wasn't sure what to do",
+      "ru": "заколебался"
+    },
+    {
+      "text": "so-called",
+      "lemma": "so-called",
+      "meaning": "called that, but not really true (said with irony)",
+      "ru": "так называемый"
+    },
+    {
+      "text": "confidence",
+      "lemma": "confidence",
+      "meaning": "strong belief that you are right",
+      "ru": "уверенность"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the whole normal work week",
+      "ru": "на полной ставке"
+    },
+    {
+      "text": "dependent",
+      "lemma": "dependent",
+      "meaning": "needing something to survive or work",
+      "ru": "зависимый"
+    },
+    {
+      "text": "generated",
+      "lemma": "generate",
+      "meaning": "produced or created",
+      "ru": "принесла, создала"
+    },
+    {
+      "text": "analyzed",
+      "lemma": "analyse",
+      "meaning": "looked at carefully to understand",
+      "ru": "проанализировала"
+    },
+    {
+      "text": "virtual",
+      "lemma": "virtual",
+      "meaning": "happening online, not in person",
+      "ru": "виртуальный, онлайн"
+    },
+    {
+      "text": "satisfied",
+      "lemma": "satisfied",
+      "meaning": "happy because you got what you wanted",
+      "ru": "довольна"
+    },
+    {
+      "text": "extent",
+      "lemma": "extent",
+      "meaning": "how much or how far something is true",
+      "ru": "степень"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something kind you do for someone",
+      "ru": "услуга"
+    }
+  ],
+  "retell_points": [
+    "Maya forgets to read the guidelines and has to make a revision",
+    "She worries her heart icon isn't clear and tests it",
+    "Mr. Daniels and Sam both think it's a like button",
+    "She changes it to a big green donate button",
+    "The page launches and raises a lot of money for the shelter"
+  ],
+  "questions": [
+    "Have you ever skipped instructions at work or school and had to redo something? What happened?",
+    "Who do you ask for honest feedback on your work, and why?",
+    "What would you do if you realized your project had a problem a few days before a deadline?"
+  ]
+}

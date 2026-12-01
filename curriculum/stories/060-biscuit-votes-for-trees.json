@@ -1,0 +1,182 @@
+{
+  "id": "biscuit-votes-for-trees",
+  "order": 60,
+  "title": "Biscuit Votes for Trees",
+  "level": "B1",
+  "unit_id": "future-changing-world",
+  "summary": "Mr. Daniels decides to run for president of the neighborhood association, and Maya and Leo help him ask people what they really want. The answers surprise him, and so does the result.",
+  "paragraphs": [
+    "Mr. Daniels showed up at our door on Saturday morning with Biscuit and a stack of paper. \"Maya, I need a favor,\" he said. \"I'm running for president of the neighborhood association.\"\n\"No way! You're a candidate?\"\n\"Don't look so surprised. I taught high school for thirty years. Politics can't be worse than a room full of sophomores.\"",
+    "He handed me a flyer. It was handwritten, with a drawing of a stop sign on it. \"It's a little old-fashioned,\" I said. \"It looks like an advertisement for a garage sale.\"\n\"It's got a plan on it,\" he said. \"I'm going to fix the parking signs on Elm Street. Then I'm going to knock on every door.\"",
+    "Leo came out of the kitchen in his scrubs. He'd just gotten home from the ER, and he was holding a spatula. \"Why don't you ask people what they want first? We could use AI. Artificial intelligence can analyze the answers in like five minutes.\"\nMr. Daniels frowned. \"A robot is going to tell me what my neighbors think?\"\n\"It just does the math,\" I said. \"You still do the listening.\"\n\"Biscuit has plenty of intelligence, and he doesn't need a computer.\" But he sat down at our table anyway. \"Fine. I'm keen to try it. Once.\"",
+    "We wrote a short survey with five questions and posted it in the neighborhood group chat. Two days later, 212 people had answered. Mr. Daniels read the statistics out loud, slowly, like they were a test.\n\"Sixty-eight percent want more trees. Fifty-four percent are worried about fast cars. And only nine percent care about the parking signs.\"\n\"Nine?\" He put the paper down. \"I was going to spend my whole campaign on those signs.\"\n\"Honestly, that's a good discovery,\" Leo said. \"Better now than after you lose.\"",
+    "The primary thing people wrote about was shade. Summers in Austin keep getting hotter. One person wrote, \"With all this growth, we keep losing trees. Save the historical oak by the pub!\" Another wanted a community garden on the empty lot.\n\"Those are sensible ideas,\" Mr. Daniels said quietly. \"And it's an environmental plan, too. I've never heard any of this at the grocery store.\"",
+    "That night I redesigned his flyer. I put a big photo of Biscuit in the middle with the line, \"Biscuit votes for trees.\" By Monday, half the block was talking about it. Mr. Daniels still walked door to door. \"Communication is mostly walking,\" he told me.",
+    "On election night, the owner of the pub arranged a few tables for the vote. The waiting was unpleasant. Mr. Daniels kept fixing his tie and checking on Biscuit. Then they counted the votes. He won, 143 to 61.\nHe stood up and said, \"I'd like to express my thanks to my neighbors. And to Biscuit.\" Everybody laughed. It was a lovely night.",
+    "Walking home, he said, \"I need you two to confirm something. Nobody's going to find out a robot helped me.\"\n\"Your secret's safe,\" Leo said.\n\"Good. My aim is to get a tree on every block.\" He smiled. \"Next week, can you teach me how to make a survey myself?\"\n\"Sure,\" I said.\n\"Great. But I'm writing my speech by hand.\""
+  ],
+  "glossary": [
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a kind thing you ask someone to do for you",
+      "ru": "услуга"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area where you live and the people in it",
+      "ru": "район"
+    },
+    {
+      "text": "president",
+      "lemma": "president",
+      "meaning": "the person who leads a group or club",
+      "ru": "председатель"
+    },
+    {
+      "text": "candidate",
+      "lemma": "candidate",
+      "meaning": "a person who is trying to win an election",
+      "ru": "кандидат"
+    },
+    {
+      "text": "Politics",
+      "lemma": "politics",
+      "meaning": "the work of running for office and leading a group",
+      "ru": "политика"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern; like things were done long ago",
+      "ru": "старомодный"
+    },
+    {
+      "text": "advertisement",
+      "lemma": "advertisement",
+      "meaning": "a notice that tells people about something to buy or do",
+      "ru": "объявление"
+    },
+    {
+      "text": "intelligence",
+      "lemma": "intelligence",
+      "meaning": "the ability to learn and think; smart computer systems",
+      "ru": "интеллект"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look closely at information to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "keen",
+      "lemma": "keen",
+      "meaning": "interested and excited to do something",
+      "ru": "охотно готов"
+    },
+    {
+      "text": "statistics",
+      "lemma": "statistic",
+      "meaning": "numbers that show facts about a group of people",
+      "ru": "статистика"
+    },
+    {
+      "text": "discovery",
+      "lemma": "discovery",
+      "meaning": "something useful you find out",
+      "ru": "открытие"
+    },
+    {
+      "text": "primary",
+      "lemma": "primary",
+      "meaning": "most important; main",
+      "ru": "главный"
+    },
+    {
+      "text": "growth",
+      "lemma": "growth",
+      "meaning": "when a city or number gets bigger",
+      "ru": "рост"
+    },
+    {
+      "text": "historical",
+      "lemma": "historical",
+      "meaning": "important because it is from the past",
+      "ru": "историческое"
+    },
+    {
+      "text": "pub",
+      "lemma": "pub",
+      "meaning": "a bar where people drink and talk",
+      "ru": "паб"
+    },
+    {
+      "text": "sensible",
+      "lemma": "sensible",
+      "meaning": "smart and practical",
+      "ru": "разумный"
+    },
+    {
+      "text": "environmental",
+      "lemma": "environmental",
+      "meaning": "about taking care of nature and the air, water, and land",
+      "ru": "экологический"
+    },
+    {
+      "text": "communication",
+      "lemma": "communication",
+      "meaning": "talking and sharing information with people",
+      "ru": "общение"
+    },
+    {
+      "text": "arranged",
+      "lemma": "arrange",
+      "meaning": "put things in order or set them up",
+      "ru": "расставил"
+    },
+    {
+      "text": "unpleasant",
+      "lemma": "unpleasant",
+      "meaning": "not nice; making you feel uncomfortable",
+      "ru": "неприятный"
+    },
+    {
+      "text": "express",
+      "lemma": "express",
+      "meaning": "say what you feel or think",
+      "ru": "выразить"
+    },
+    {
+      "text": "lovely",
+      "lemma": "lovely",
+      "meaning": "very nice and warm",
+      "ru": "чудесный"
+    },
+    {
+      "text": "confirm",
+      "lemma": "confirm",
+      "meaning": "say that something is true or agreed",
+      "ru": "подтвердить"
+    },
+    {
+      "text": "aim",
+      "lemma": "aim",
+      "meaning": "the goal you want to reach",
+      "ru": "цель"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels asks Maya for a favor: he's running for neighborhood president",
+    "Leo suggests using AI to analyze a survey, and Mr. Daniels agrees to try it",
+    "The statistics show people want trees, not parking signs",
+    "Maya makes a new flyer with Biscuit, and Mr. Daniels still knocks on doors",
+    "He wins the vote and asks Maya to keep the AI a secret"
+  ],
+  "questions": [
+    "Have you ever used a survey or asked people what they want before making a decision?",
+    "What is one change you'd like to see in your neighborhood in the next ten years?",
+    "Would you use AI to help with something important, like a speech or a plan? Why or why not?"
+  ]
+}

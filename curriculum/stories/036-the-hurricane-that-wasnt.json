@@ -1,0 +1,110 @@
+{
+  "id": "the-hurricane-that-wasnt",
+  "order": 36,
+  "title": "The Hurricane That Wasn't",
+  "level": "B1",
+  "unit_id": "movies-books-news",
+  "summary": "Maya sees a scary hurricane post and panics, and Sam spends his last money on water. Mr. Daniels shows them how to check where a post really came from.",
+  "paragraphs": [
+    "On Thursday morning, Maya was eating cereal when she saw the post. \"Hurricane heading straight for Austin! Leaders say stay home Friday!\" There was a scary satellite photo with it. She almost dropped her spoon.",
+    "\"Leo! Leo, wake up!\" she yelled. Leo had just gotten home from his night shift. He walked into the kitchen with his eyes half closed. \"What? Is somebody hurt?\" \"A hurricane's coming!\" \"In Austin? That's kind of strange.\" \"It's right here. Look!\"",
+    "Maya texted Priya and her brother Sam right away. Priya wrote back, \"Where did you see that?\" Sam wrote, \"Dude, I'm buying water right now.\" He was always broke, and he ended up spending his last forty dollars on water. Maya felt bad about that.",
+    "Then she ran into Mr. Daniels in the hallway. He was walking Biscuit. \"Why the long face?\" he asked. Maya showed him her phone. He squinted at it. \"Who posted this?\" \"A page called Storm Alert Global. It says the mayor told everybody to stay home.\" \"It says. It claims,\" he said with a smile. \"Come on, let's do some homework. I was a teacher for thirty years, remember?\"",
+    "They sat on the stairs and looked up the real weather service website. A storm was hitting the coast, hundreds of miles away. Austin was only getting some rain. \"And this photo,\" Mr. Daniels said, \"looks old. It's from a different storm. Somebody probably changed it with photo software.\" Maya checked, and he was right. The page was just trying to get more viewers, because more clicks meant more money.",
+    "\"I can't believe it,\" Maya said. \"I'm a designer. I see this kind of thing at work all the time. I know how people use scary pictures.\" \"That's the trick,\" Mr. Daniels said. \"When a post scares you, slow down. Check the source first. And if a politician really said something, you'll find it on a real news site, too.\" \"Okay, I'm going to report this page,\" Maya said. \"Good idea. Maybe they'll remove it.\"",
+    "That afternoon, Sam showed up at the door with six big bags. \"So, no hurricane?\" \"Nope.\" He looked at the bags. \"I have forty-eight bottles of water and none of my money.\" Leo laughed. \"Then you're staying for dinner. I'm making spicy chili.\" \"Oh, nice!\" Sam said. \"Finally, a good thing about this whole mess.\"",
+    "On Friday, it rained all day. The thunder was really noisy, and Biscuit hid under Mr. Daniels's chair. They all squeezed onto the couch and watched a disaster movie, with chili in big bowls. \"You know,\" Sam said, \"this script is more believable than that page.\" Maya laughed. \"Next time, I'll check first. I promise.\""
+  ],
+  "glossary": [
+    {
+      "text": "hurricane",
+      "lemma": "hurricane",
+      "meaning": "a very strong storm with wind and heavy rain",
+      "ru": "ураган"
+    },
+    {
+      "text": "leaders",
+      "lemma": "leader",
+      "meaning": "people who are in charge of a city or country",
+      "ru": "лидеры"
+    },
+    {
+      "text": "strange",
+      "lemma": "strange",
+      "meaning": "unusual and a little surprising",
+      "ru": "странный"
+    },
+    {
+      "text": "claims",
+      "lemma": "claim",
+      "meaning": "says something is true, but without proof",
+      "ru": "утверждает"
+    },
+    {
+      "text": "software",
+      "lemma": "software",
+      "meaning": "computer programs, like photo editing apps",
+      "ru": "программа"
+    },
+    {
+      "text": "viewers",
+      "lemma": "viewer",
+      "meaning": "people who look at or watch something",
+      "ru": "зрители"
+    },
+    {
+      "text": "politician",
+      "lemma": "politician",
+      "meaning": "a person who works in government",
+      "ru": "политик"
+    },
+    {
+      "text": "remove",
+      "lemma": "remove",
+      "meaning": "take something away, like a post online",
+      "ru": "удалить"
+    },
+    {
+      "text": "none",
+      "lemma": "none",
+      "meaning": "not any, zero",
+      "ru": "ни одного"
+    },
+    {
+      "text": "spicy",
+      "lemma": "spicy",
+      "meaning": "with a hot taste from peppers",
+      "ru": "острый"
+    },
+    {
+      "text": "noisy",
+      "lemma": "noisy",
+      "meaning": "making a lot of loud sound",
+      "ru": "шумный"
+    },
+    {
+      "text": "script",
+      "lemma": "script",
+      "meaning": "the written story and words of a movie",
+      "ru": "сценарий"
+    },
+    {
+      "text": "global",
+      "lemma": "global",
+      "meaning": "about the whole world",
+      "ru": "глобальный"
+    }
+  ],
+  "retell_points": [
+    "Maya sees a scary hurricane post and panics",
+    "Sam spends his last money on water",
+    "Mr. Daniels helps her check the real weather website",
+    "They find out the post is fake and the photo is old",
+    "They have chili and watch a movie while it rains"
+  ],
+  "questions": [
+    "Have you ever believed something online that turned out to be fake?",
+    "How do you check if a news story is true?",
+    "What would you do if a friend sent you a scary post like Maya's?"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "shift-change-breakfast",
+  "order": 61,
+  "title": "Shift-Change Breakfast",
+  "level": "B2",
+  "unit_id": "daily-routine",
+  "summary": "Maya tries to build a new morning routine and keeps failing. Then her roommate Leo gets home from his night shift and gives her a reason to get up.",
+  "paragraphs": [
+    "On Sunday night, Maya made a plan. She was going to adopt a new morning routine: up at six, stretch, make coffee, and sketch for ten minutes before work. \"Ten minutes,\" she told herself. \"How hard can it be?\"",
+    "On Monday, she got up at 6:50. \"Partly because I hit snooze, like, six times,\" she told Priya at work. \"I set a whole parade of alarms, and they just turned into one big noise.\" Priya laughed. \"You need a sequence. Same steps, same order, every day. Alarm, water, stretch, coffee, sketch.\" \"What if I'm permanently tired?\" \"Honestly, I don't think you're sleeping adequately.\" Maya pulled out her phone and calculated it. \"If I go to bed at one, that's... five hours. Okay, that's a problem.\" \"And your phone usage at night doesn't help,\" Priya said.",
+    "On Tuesday, Maya put her phone on the bookshelf, all the way across the room. She walked over, half blind with sleep, shut it off, and went right back to bed. On Wednesday, she did the exact same thing. At lunch, Priya sent her a checklist via text. \"Insert one more step,\" she wrote. \"After you turn off the alarm, drink a glass of water. Standing up.\"",
+    "On Thursday, it worked. Maya was up at 6:05, desperately looking for the coffee filters. She sat at the kitchen table and drew the coffee maker. Ten minutes turned into an hour. She was still drawing when the front door opened.",
+    "It was Leo, back from the ER. His arrival was usually the loudest part of her morning. \"Whoa,\" he said. \"You're up? Is everything okay?\" \"I'm building a habit.\" \"Nice.\" He looked over her shoulder at the artwork. \"Is that our coffee maker?\" \"Yeah. It's the only other thing awake at this hour.\" \"It's got personality.\" He dropped his bag and opened the fridge. \"I'm making pancakes. For me it's dinner, but for you it's breakfast.\"",
+    "Maya watched him cook. He sang along to the radio and got half the lyrics wrong, so she drew that too. \"I'm even using real vanilla extract,\" he said, like it was a big deal. When the pancakes were ready, they ate at the counter like it was totally normal.",
+    "\"Our schedules differ so much,\" Maya said, \"but we're finally eating at the same time.\" \"Yeah. Let's call it shift-change breakfast,\" Leo said. \"You eat before work, and I eat before bed.\" Maya counted on her fingers. \"So if I wake up at six and draw until you get home, I get my ten minutes and pancakes.\" \"That's a good deal.\"",
+    "On Friday, Priya looked through Maya's sketchbook. There was a coffee maker, a guy flipping a pancake, and a speech bubble that said \"I don't know the words.\" \"So the routine works?\" \"Honestly? I get up at six for the drawing,\" Maya said. \"But I'm a part-time morning person. I stick around for the pancakes.\""
+  ],
+  "glossary": [
+    {
+      "text": "adopt",
+      "lemma": "adopt",
+      "meaning": "start using a new way of doing something",
+      "ru": "перенять"
+    },
+    {
+      "text": "Partly",
+      "lemma": "partly",
+      "meaning": "not completely, but in some way",
+      "ru": "отчасти"
+    },
+    {
+      "text": "parade",
+      "lemma": "parade",
+      "meaning": "a long line of things, one after another",
+      "ru": "целая вереница"
+    },
+    {
+      "text": "sequence",
+      "lemma": "sequence",
+      "meaning": "a set of steps in a fixed order",
+      "ru": "последовательность"
+    },
+    {
+      "text": "permanently",
+      "lemma": "permanently",
+      "meaning": "all the time, without ever changing",
+      "ru": "постоянно"
+    },
+    {
+      "text": "adequately",
+      "lemma": "adequately",
+      "meaning": "well enough for what you need",
+      "ru": "достаточно"
+    },
+    {
+      "text": "calculated",
+      "lemma": "calculate",
+      "meaning": "figured out a number by doing math",
+      "ru": "подсчитала"
+    },
+    {
+      "text": "usage",
+      "lemma": "usage",
+      "meaning": "the amount or way you use something",
+      "ru": "использование"
+    },
+    {
+      "text": "blind",
+      "lemma": "blind",
+      "meaning": "unable to see well, here because of sleepiness",
+      "ru": "почти слепой"
+    },
+    {
+      "text": "via",
+      "lemma": "via",
+      "meaning": "by using a certain way or app",
+      "ru": "через"
+    },
+    {
+      "text": "Insert",
+      "lemma": "insert",
+      "meaning": "add something into a list or plan",
+      "ru": "добавить"
+    },
+    {
+      "text": "desperately",
+      "lemma": "desperately",
+      "meaning": "in a way that shows you really need something",
+      "ru": "отчаянно"
+    },
+    {
+      "text": "arrival",
+      "lemma": "arrival",
+      "meaning": "the act of getting to a place",
+      "ru": "приход"
+    },
+    {
+      "text": "artwork",
+      "lemma": "artwork",
+      "meaning": "a drawing or painting",
+      "ru": "рисунок"
+    },
+    {
+      "text": "lyrics",
+      "lemma": "lyric",
+      "meaning": "the words of a song",
+      "ru": "слова песни"
+    },
+    {
+      "text": "extract",
+      "lemma": "extract",
+      "meaning": "a strong flavor liquid used in cooking",
+      "ru": "экстракт"
+    },
+    {
+      "text": "differ",
+      "lemma": "differ",
+      "meaning": "be different from something",
+      "ru": "отличаться"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "only some of the time, not always",
+      "ru": "частично"
+    }
+  ],
+  "retell_points": [
+    "Maya plans a new morning routine but oversleeps",
+    "Priya tells her to follow the same steps every day",
+    "Maya finally wakes up early and draws the coffee maker",
+    "Leo gets home and makes pancakes",
+    "They start a shift-change breakfast and Maya stays up for the pancakes"
+  ],
+  "questions": [
+    "Have you ever tried to build a new morning habit? How did it go?",
+    "What would you do if your schedule was totally different from your roommate's?",
+    "Do you prefer eating breakfast foods in the morning, or do you like breakfast for dinner?"
+  ]
+}

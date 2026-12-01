@@ -1,0 +1,182 @@
+{
+  "id": "exhibit-a-my-inside-out-shirt",
+  "order": 81,
+  "title": "Exhibit A: My Inside-Out Shirt",
+  "level": "B2",
+  "unit_id": "daily-routine",
+  "summary": "Maya signs up for a Saturday workshop on better mornings and shows up late. Then she tries the tips at home, with a little help from Leo and Priya.",
+  "paragraphs": [
+    "Last month, Maya decided to register for a workshop called \"Better Mornings.\" Her full-time job as a UX designer was great, but every day started like a race she was already losing. The class was at a fitness facility in her neighborhood, at 7:30 on a Saturday. Priya reserved the seat next to hers and texted, \"Don't be late. I'm serious.\"",
+    "Maya showed up twenty minutes late. Priya waved from the back row.\n\"Really?\" Priya whispered. \"It's a workshop about mornings.\"\n\"Unfortunate timing,\" Maya whispered back. \"My bus never came. Public transportation hates me.\"\n\"So leave earlier.\"\n\"That's exactly why I'm here!\"",
+    "The instructor, a calm woman named Dana, asked everybody to share their biggest problem. When it was Maya's turn, she stood up. \"Exhibit A: my shirt's inside out. And I'm not immune to the snooze button. It's a certainty that I'll hit it.\"\nEveryone laughed. Dana thought it was amusing, too. \"Don't worry,\" she said. \"That's a universal problem.\"",
+    "Then Dana got serious. \"The hardest aspect isn't waking up. It's the chaos after. So build in some margin, like ten extra minutes, and do small things the night before. Small habits have a compound effect, but you have to reinforce them every day.\"\nMaya wrote everything down in an old-fashioned paper notebook. \"I can't retain anything unless I write it,\" she whispered. Priya just sat there like an observer at a science experiment, grinning.",
+    "That night, Maya found Leo in the kitchen, cooking before his shift.\n\"I need your input,\" she said. \"You live backwards and you're still never late. How?\"\n\"Routine,\" Leo said, stirring a pan. \"I get home at eight in the morning, have the same snack, take the same shower, and close the blackout curtains. My internal clock is a mess, but the routine saves me.\"\n\"So you're basically a zombie?\"\n\"Pretty probable, yeah. A well-organized zombie.\"",
+    "So Maya made a plan. Clothes on the chair, bag by the door, and her phone charging in the kitchen so she'd have to get out of bed. Priya texted, \"And go to sleep earlier. Six hours isn't adequate.\" Maya sent back a thumbs-up, then watched one more episode anyway.",
+    "On Monday, the alarm went off at 6:45. She groaned, stumbled into the kitchen, turned it off, and made coffee. She actually left the apartment at 8:05 and caught the bus. At the door, she ran into Leo, who was just getting home.\n\"Wait, you're leaving already? On purpose?\"\n\"Don't make it weird,\" Maya said.\nShe got to the office ten minutes early. Priya stared at her. \"Who are you, and what did you do with Maya?\"",
+    "By Friday, she'd been on time four days out of five. The one miss was Thursday, when she turned off the alarm and went right back to bed.\n\"Four out of five,\" Priya said, handing her a sticker. \"I have to acknowledge that. It's impressive.\"\nMaya stuck it on her notebook. \"Next week, five out of five.\"\n\"Sure,\" Priya said. \"Let's see.\""
+  ],
+  "glossary": [
+    {
+      "text": "register",
+      "lemma": "register",
+      "meaning": "sign up officially for something",
+      "ru": "записаться"
+    },
+    {
+      "text": "workshop",
+      "lemma": "workshop",
+      "meaning": "a short class where people learn by doing",
+      "ru": "мастер-класс"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the normal number of hours each week",
+      "ru": "на полную ставку"
+    },
+    {
+      "text": "facility",
+      "lemma": "facility",
+      "meaning": "a building or place used for a purpose",
+      "ru": "помещение, центр"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "reserved",
+      "lemma": "reserve",
+      "meaning": "kept a place for someone",
+      "ru": "забронировала"
+    },
+    {
+      "text": "Unfortunate",
+      "lemma": "unfortunate",
+      "meaning": "bad or unlucky",
+      "ru": "неудачный"
+    },
+    {
+      "text": "transportation",
+      "lemma": "transportation",
+      "meaning": "buses, trains and other ways to get around",
+      "ru": "транспорт"
+    },
+    {
+      "text": "Exhibit A",
+      "lemma": "exhibit",
+      "meaning": "the first piece of proof, said jokingly",
+      "ru": "доказательство №1"
+    },
+    {
+      "text": "immune",
+      "lemma": "immune",
+      "meaning": "not affected by something",
+      "ru": "неподвластный"
+    },
+    {
+      "text": "certainty",
+      "lemma": "certainty",
+      "meaning": "something that will definitely happen",
+      "ru": "стопроцентный факт"
+    },
+    {
+      "text": "amusing",
+      "lemma": "amusing",
+      "meaning": "funny in a light way",
+      "ru": "забавный"
+    },
+    {
+      "text": "universal",
+      "lemma": "universal",
+      "meaning": "true for everyone",
+      "ru": "общий для всех"
+    },
+    {
+      "text": "aspect",
+      "lemma": "aspect",
+      "meaning": "one part of a situation",
+      "ru": "аспект, сторона"
+    },
+    {
+      "text": "margin",
+      "lemma": "margin",
+      "meaning": "extra time or space for safety",
+      "ru": "запас (времени)"
+    },
+    {
+      "text": "compound",
+      "lemma": "compound",
+      "meaning": "growing bigger as it adds up over time",
+      "ru": "накопительный"
+    },
+    {
+      "text": "reinforce",
+      "lemma": "reinforce",
+      "meaning": "make something stronger by repeating it",
+      "ru": "закреплять"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "using old methods, not modern ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "retain",
+      "lemma": "retain",
+      "meaning": "keep information in your memory",
+      "ru": "запоминать"
+    },
+    {
+      "text": "observer",
+      "lemma": "observer",
+      "meaning": "a person who watches without joining in",
+      "ru": "наблюдатель"
+    },
+    {
+      "text": "input",
+      "lemma": "input",
+      "meaning": "your ideas or advice about something",
+      "ru": "совет, мнение"
+    },
+    {
+      "text": "internal",
+      "lemma": "internal",
+      "meaning": "inside your body or mind",
+      "ru": "внутренний"
+    },
+    {
+      "text": "probable",
+      "lemma": "probable",
+      "meaning": "likely to be true",
+      "ru": "вероятно"
+    },
+    {
+      "text": "adequate",
+      "lemma": "adequate",
+      "meaning": "enough for what you need",
+      "ru": "достаточный"
+    },
+    {
+      "text": "acknowledge",
+      "lemma": "acknowledge",
+      "meaning": "admit that something is true",
+      "ru": "признать"
+    }
+  ],
+  "retell_points": [
+    "Maya registers for a morning workshop and shows up late",
+    "She shares her snooze-button problem and learns the tips",
+    "Leo tells her about his routine",
+    "Maya prepares at night and makes it to work early on Monday",
+    "By Friday she's on time four days out of five"
+  ],
+  "questions": [
+    "Do you hit the snooze button in the morning? What do you do to get out of bed?",
+    "What's one small thing you do the night before to make your morning easier?",
+    "Have you ever tried to build a new habit? How did it go?"
+  ]
+}

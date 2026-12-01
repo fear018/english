@@ -1,0 +1,172 @@
+{
+  "id": "the-great-tomato-robbery",
+  "order": 79,
+  "title": "The Great Tomato Robbery",
+  "level": "B2",
+  "unit_id": "nature-environment",
+  "summary": "Maya's deck garden gets raided by a raccoon right when her tomatoes are ready. She learns why he's so hungry, and she and Leo find a way to share.",
+  "paragraphs": [
+    "In April, Maya decided to go greener. She bought some big pots and a bag of dirt and turned the deck behind their apartment into a tiny garden. Tomatoes, peppers, basil. \"Think about it,\" she told Leo. \"Less food shipped in on trucks burning fossil fuel. That's a real reduction.\" \"Maya, you killed a cactus,\" Leo said. \"That cactus was already dying when I got it.\"",
+    "By July, she had a real crop. Twelve tomatoes were almost ripe, and she checked them every morning with her coffee. Then one Saturday she walked outside and froze. The pots were knocked over, there was dirt everywhere, and half-eaten tomatoes were lying on the deck. Little muddy palm prints covered the railing.",
+    "\"Leo! Wake up! It's a robbery!\" Leo came out in his scrubs. He'd just gotten home from a night shift. \"I can't cope with this before coffee,\" he said. \"Did they take the basil?\" \"No. Just the tomatoes.\" \"Honestly? Respect. Basil's kind of boring.\"",
+    "Mr. Daniels was in his yard with Biscuit, and he looked over the fence. \"Raccoon,\" he said. \"He's gotten into my trash twice this week. Big guy, pretty aggressive too. He hissed at Biscuit.\" Biscuit hid behind his legs. \"But why is he here now?\" Maya asked. \"They're building those new apartments down the street. They tore out everything by the creek. That was his habitat. All that destruction pushed him into our yards.\"",
+    "\"So he's invading my deck,\" Maya said. Mr. Daniels smiled. \"From his viewpoint, you invaded his home.\"",
+    "Maya was quiet for a second. Then her face changed. \"Okay. New objective. I'm going to catch him.\" \"We're not putting a raccoon in jail,\" Leo said. \"I meant a trap!\" \"That's just a short-term fix,\" Mr. Daniels said. \"Another one will show up next week. Ultimately, you need to protect the plants.\"",
+    "So that afternoon they went to the hardware store and came back fully equipped with wood, chicken wire, and a few tools. Leo built a frame over the pots, like a mini greenhouse, and added extra boards to strengthen it. It took three hours and one smashed thumb. Maya also put up a little light that turns on when something triggers the motion sensor. \"Do you think it'll work?\" she asked. \"Against a raccoon? Yeah. Against a bear, no.\"",
+    "That night they sat inside with the lights off. Around midnight, the raccoon showed up. The light flashed on, and he froze on the railing. Then he walked all the way around the frame, and his rapid little hands checked every inch of the wire. When he couldn't get in, he sat down and stared at them through the glass door. \"He looks so offended,\" Maya whispered. \"He's a thief,\" Leo said. \"He's a hungry thief,\" Maya said. \"And he's acquired a taste for my tomatoes.\"",
+    "The next morning, she put a bowl of bruised tomatoes at the far end of the yard, near the trees. \"Not the good ones,\" she told Leo. \"He gets the ugly ones.\"",
+    "It worked. The raccoon left the deck alone after that. At the end of August, Leo turned the good tomatoes into a big pot of sauce. \"This is the absolute best sauce I've ever made,\" he said. \"Don't tell the raccoon,\" Maya said."
+  ],
+  "glossary": [
+    {
+      "text": "deck",
+      "lemma": "deck",
+      "meaning": "a wooden outdoor platform attached to a house",
+      "ru": "терраса"
+    },
+    {
+      "text": "fossil fuel",
+      "lemma": "fossil",
+      "meaning": "fuel like oil or gas made from ancient plants and animals",
+      "ru": "ископаемое топливо"
+    },
+    {
+      "text": "reduction",
+      "lemma": "reduction",
+      "meaning": "a decrease in the amount of something",
+      "ru": "сокращение"
+    },
+    {
+      "text": "crop",
+      "lemma": "crop",
+      "meaning": "plants grown for food, and the amount you harvest",
+      "ru": "урожай"
+    },
+    {
+      "text": "palm prints",
+      "lemma": "palm",
+      "meaning": "marks left by the flat inner part of a hand",
+      "ru": "отпечатки ладоней"
+    },
+    {
+      "text": "robbery",
+      "lemma": "robbery",
+      "meaning": "the crime of stealing something",
+      "ru": "ограбление"
+    },
+    {
+      "text": "cope",
+      "lemma": "cope",
+      "meaning": "to deal with a difficult situation",
+      "ru": "справиться"
+    },
+    {
+      "text": "aggressive",
+      "lemma": "aggressive",
+      "meaning": "ready to attack or fight",
+      "ru": "агрессивный"
+    },
+    {
+      "text": "habitat",
+      "lemma": "habitat",
+      "meaning": "the natural place where an animal lives",
+      "ru": "среда обитания"
+    },
+    {
+      "text": "destruction",
+      "lemma": "destruction",
+      "meaning": "damage so bad that something no longer exists",
+      "ru": "разрушение"
+    },
+    {
+      "text": "invading",
+      "lemma": "invade",
+      "meaning": "entering a place that isn't yours, often to take over",
+      "ru": "вторгаться"
+    },
+    {
+      "text": "viewpoint",
+      "lemma": "viewpoint",
+      "meaning": "a way of looking at or thinking about something",
+      "ru": "точка зрения"
+    },
+    {
+      "text": "objective",
+      "lemma": "objective",
+      "meaning": "a goal you're trying to reach",
+      "ru": "цель"
+    },
+    {
+      "text": "jail",
+      "lemma": "jail",
+      "meaning": "a place where criminals are kept",
+      "ru": "тюрьма"
+    },
+    {
+      "text": "short-term",
+      "lemma": "short-term",
+      "meaning": "lasting or working only for a short time",
+      "ru": "краткосрочный"
+    },
+    {
+      "text": "Ultimately",
+      "lemma": "ultimately",
+      "meaning": "in the end, when you think about everything",
+      "ru": "в конечном счёте"
+    },
+    {
+      "text": "equipped",
+      "lemma": "equip",
+      "meaning": "given the tools or supplies you need",
+      "ru": "оснащённый"
+    },
+    {
+      "text": "strengthen",
+      "lemma": "strengthen",
+      "meaning": "to make something stronger",
+      "ru": "укрепить"
+    },
+    {
+      "text": "greenhouse",
+      "lemma": "greenhouse",
+      "meaning": "a glass or covered structure for growing plants",
+      "ru": "теплица"
+    },
+    {
+      "text": "triggers",
+      "lemma": "trigger",
+      "meaning": "makes something start or turn on",
+      "ru": "запускать"
+    },
+    {
+      "text": "rapid",
+      "lemma": "rapid",
+      "meaning": "very fast",
+      "ru": "быстрый"
+    },
+    {
+      "text": "acquired a taste",
+      "lemma": "acquire",
+      "meaning": "started to like something over time",
+      "ru": "приобрёл вкус"
+    },
+    {
+      "text": "absolute",
+      "lemma": "absolute",
+      "meaning": "complete, total (used to stress something)",
+      "ru": "абсолютный"
+    }
+  ],
+  "retell_points": [
+    "Maya starts a deck garden and grows tomatoes",
+    "A raccoon raids the tomatoes, and Maya calls it a robbery",
+    "Mr. Daniels explains the raccoon lost his habitat",
+    "Maya and Leo build a protective frame",
+    "They leave the raccoon the ugly tomatoes, and Leo makes sauce"
+  ],
+  "questions": [
+    "Have you ever grown your own food or taken care of plants? How did it go?",
+    "What would you do if an animal kept getting into your yard or trash?",
+    "Do you think people should share space with wildlife when cities grow? Why or why not?"
+  ]
+}

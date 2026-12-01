@@ -1,0 +1,146 @@
+{
+  "id": "the-phone-in-the-kitchen",
+  "order": 41,
+  "title": "The Phone in the Kitchen",
+  "level": "B2",
+  "unit_id": "daily-routine",
+  "summary": "Maya tries to become a morning person after a work seminar, but she keeps hitting snooze. A simple trick from Leo and a walk with Mr. Daniels and Biscuit finally get her out of bed.",
+  "paragraphs": [
+    "Last week, Maya went to a seminar at work called \"Own Your Mornings.\" The speaker said a predictable morning makes for a better day. Maya wrote that down in her notebook. Then she walked into the next meeting ten minutes late, again.",
+    "At lunch, she told Priya the plan. Priya is passionate about sunrise hikes and pretty much lives for mornings. \"Okay, so I'm getting up at six, going for a walk, and eating a real breakfast.\" Priya raised an eyebrow. \"That's a big commitment for someone who's late every single day.\" \"Best-case scenario, I'm on time by Friday. I can't guarantee anything.\" \"Start small, and find something to motivate you besides a notebook.\"",
+    "The first two days went badly. The alarm rang at six, and Maya hit snooze about five times. On the second day, Leo came home from his night shift and found her at the kitchen table in her pajamas. \"Weren't you getting up at six?\" he asked. \"I was awake at six. Technically. My alarm kept going off and I kept negotiating with it.\"",
+    "Leo laughed. \"I know that struggle. Put your phone in the kitchen tonight. Then you have to get out of bed to shut it off.\" \"Wait, that's actually smart.\" \"I do it before every shift. Otherwise I'd sleep through everything.\"",
+    "The next morning, the alarm buzzed on the counter at six. Maya stumbled through the darkness, shut it off, and decided she might as well make coffee. She put on her sneakers and went outside. Mr. Daniels was on the sidewalk with Biscuit, like always. \"Maya? Up before eight? Do you need assistance?\" \"Very funny. I'm building a habit.\" \"Good for you. Walk with us. Biscuit's primarily interested in squirrels, but he's a fair judge.\"",
+    "They walked around the block. It was a mild morning, and Biscuit pulled the whole way. \"Can I give you some feedback?\" Mr. Daniels asked. \"You walk like you're late.\" \"I'm always late.\" \"I taught high school for thirty-five years. The kids who showed up early weren't smarter. They just had a calmer start.\" \"Okay, that's going in the notebook.\"",
+    "By Friday, Maya was at her desk at 8:50. Her frequent lateness had kind of become a team joke, so nobody had high expectations. Priya just stared at her. \"You're early. Who are you, and what did you do with Maya?\" \"Phone in the kitchen, a walk, coffee. That's the whole secret. Turns out I'm capable of this.\" \"Honestly, I'm proud of you. You really took the initiative. Now you just have to keep it up long-term.\" \"Don't push it. Let's see how Saturday goes.\"",
+    "On Saturday, Maya turned off every alarm and slept until nine. Then she heard a distinct bark outside her window, followed by a knock. Mr. Daniels stood at the door with Biscuit, who was wagging his whole body. \"We missed you,\" Mr. Daniels said. \"It's Saturday!\" \"Biscuit doesn't know that.\" Maya laughed, grabbed her sneakers, and went."
+  ],
+  "glossary": [
+    {
+      "text": "seminar",
+      "lemma": "seminar",
+      "meaning": "a short class or training session on one topic",
+      "ru": "семинар"
+    },
+    {
+      "text": "predictable",
+      "lemma": "predictable",
+      "meaning": "easy to know ahead of time because it's always the same",
+      "ru": "предсказуемый"
+    },
+    {
+      "text": "passionate",
+      "lemma": "passionate",
+      "meaning": "having a very strong interest in something",
+      "ru": "увлечённый"
+    },
+    {
+      "text": "commitment",
+      "lemma": "commitment",
+      "meaning": "a serious promise to do something regularly",
+      "ru": "обязательство"
+    },
+    {
+      "text": "scenario",
+      "lemma": "scenario",
+      "meaning": "a possible way things could happen",
+      "ru": "сценарий"
+    },
+    {
+      "text": "guarantee",
+      "lemma": "guarantee",
+      "meaning": "promise that something will definitely happen",
+      "ru": "гарантировать"
+    },
+    {
+      "text": "motivate",
+      "lemma": "motivate",
+      "meaning": "give someone a reason to want to do something",
+      "ru": "мотивировать"
+    },
+    {
+      "text": "struggle",
+      "lemma": "struggle",
+      "meaning": "something that is hard to do and takes effort",
+      "ru": "трудность"
+    },
+    {
+      "text": "darkness",
+      "lemma": "darkness",
+      "meaning": "the lack of light",
+      "ru": "темнота"
+    },
+    {
+      "text": "assistance",
+      "lemma": "assistance",
+      "meaning": "help",
+      "ru": "помощь"
+    },
+    {
+      "text": "primarily",
+      "lemma": "primarily",
+      "meaning": "mostly; mainly",
+      "ru": "в основном"
+    },
+    {
+      "text": "mild",
+      "lemma": "mild",
+      "meaning": "pleasantly warm, not too cold or hot",
+      "ru": "мягкий, тёплый"
+    },
+    {
+      "text": "feedback",
+      "lemma": "feedback",
+      "meaning": "comments about how someone is doing something",
+      "ru": "отзыв, обратная связь"
+    },
+    {
+      "text": "expectation",
+      "lemma": "expectation",
+      "meaning": "belief that something will happen",
+      "ru": "ожидание"
+    },
+    {
+      "text": "frequent",
+      "lemma": "frequent",
+      "meaning": "happening often",
+      "ru": "частый"
+    },
+    {
+      "text": "capable",
+      "lemma": "capable",
+      "meaning": "able to do something",
+      "ru": "способный"
+    },
+    {
+      "text": "initiative",
+      "lemma": "initiative",
+      "meaning": "taking action on your own, without being told",
+      "ru": "инициатива"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "lasting for a long time into the future",
+      "ru": "в долгосрочной перспективе"
+    },
+    {
+      "text": "distinct",
+      "lemma": "distinct",
+      "meaning": "clearly different and easy to recognize",
+      "ru": "характерный, отчётливый"
+    }
+  ],
+  "retell_points": [
+    "Maya goes to a seminar and decides to wake up at six",
+    "She hits snooze for two days",
+    "Leo tells her to keep her phone in the kitchen",
+    "She walks with Mr. Daniels and Biscuit and gets his advice",
+    "She's on time by Friday, and on Saturday Biscuit comes to get her"
+  ],
+  "questions": [
+    "Have you ever tried to build a new morning habit? How did it go?",
+    "What would you do to get out of bed if you kept hitting snooze?",
+    "Do you like weekends with no alarm, or do you keep the same routine every day?"
+  ]
+}

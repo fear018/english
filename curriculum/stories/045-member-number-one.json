@@ -1,0 +1,141 @@
+{
+  "id": "member-number-one",
+  "order": 45,
+  "title": "Member Number One",
+  "level": "B2",
+  "unit_id": "places-i-love",
+  "summary": "When a rent increase threatens Maya's favorite café, her friends and neighbors come up with a plan to save it. Maya, of course, ends up late to her own rescue mission.",
+  "paragraphs": [
+    "Maya's favorite place in Austin is a little café called Casa Luna, three blocks from her apartment. Rosa, the owner, moved here from Oaxaca as an immigrant twenty years ago, and she still makes everything herself. Every morning Maya ran in late, and every morning Rosa had a protein muffin and an artistic little heart in the foam, ready to go.",
+    "One Tuesday, though, Rosa wasn't smiling. \"What's wrong?\" Maya asked. \"The landlord's raising my rent by forty percent. There's a big new development going up next door, and he wants to cash in.\" Rosa wiped the counter and sighed. \"Honestly, I don't know if I can handle it.\"",
+    "Maya was so upset she forgot to be late for work. That night she told Leo, who was making eggs for dinner. \"They can't close Casa Luna. It's the best part of our neighborhood!\" \"Call Priya,\" Leo said. \"She loves a project.\" Priya picked up on the first ring. \"Okay. We need a committee, a plan, and a spreadsheet. Don't argue.\"",
+    "The next morning, Mr. Daniels was at his usual table with his dog, Biscuit, asleep on his shoes. When he heard the news, he put down his coffee. \"I taught civics for thirty-five years. Don't hold a protest. People just walk past those. Give them something they actually want to join.\" \"Like what?\" Maya asked. \"A membership,\" he said. \"Fifteen dollars a month, and you get a badge and a free refill.\"",
+    "Rosa shook her head. \"I'm not good at asking people for money.\" \"It's not asking,\" Priya said. \"It's giving them a way to keep their coffee.\" Rosa took a breath and swallowed her pride. \"Okay. Let's try.\"",
+    "They got to work. Leo baked two hundred cinnamon rolls for launch day. Maya's muscles were sore from carrying chairs, and her friend Sam made the badges at his college print lab. He was broke, as always, so Rosa was flexible and gave students a five-dollar rate. \"That's the best deal I've ever seen,\" Sam said. \"I'm in.\"",
+    "In two weeks, they had ninety members. A local bike shop even offered a small sponsorship and put the Casa Luna badge in its window. Rosa took the numbers to her landlord, and he was firm at first. \"It's complicated,\" he said. \"I have a mortgage too.\" But then Mr. Daniels walked in with Biscuit and a printed list of every name. The landlord read it for a long minute. In the end, he agreed to a much smaller increase if Rosa signed a three-year lease.",
+    "\"Three years!\" Rosa told them that afternoon. \"I can plan for that. It's not forever, but it's long-term.\" Everybody cheered. Then Priya checked her spreadsheet and frowned. \"Wait. Maya, you're member number forty-one.\" \"What? I started this whole thing!\" \"You never paid,\" Priya said. \"You were late.\"",
+    "Maya laughed and handed Rosa fifteen dollars. Rosa pinned the badge on her jacket and slid over the last muffin. \"Number forty-one gets the last muffin,\" she said. \"Number one gets it too, if they show up on time.\" \"Then I'm gonna have to start getting here earlier,\" Maya said."
+  ],
+  "glossary": [
+    {
+      "text": "immigrant",
+      "lemma": "immigrant",
+      "meaning": "a person who moves to a new country to live",
+      "ru": "иммигрант"
+    },
+    {
+      "text": "protein",
+      "lemma": "protein",
+      "meaning": "a nutrient in food that helps build the body",
+      "ru": "белок"
+    },
+    {
+      "text": "artistic",
+      "lemma": "artistic",
+      "meaning": "made in a creative, pretty way",
+      "ru": "художественный"
+    },
+    {
+      "text": "rent",
+      "lemma": "rent",
+      "meaning": "money you pay regularly to use a place you don't own",
+      "ru": "аренда"
+    },
+    {
+      "text": "development",
+      "lemma": "development",
+      "meaning": "a new group of buildings being built",
+      "ru": "застройка"
+    },
+    {
+      "text": "handle",
+      "lemma": "handle",
+      "meaning": "deal with something difficult",
+      "ru": "справиться"
+    },
+    {
+      "text": "committee",
+      "lemma": "committee",
+      "meaning": "a small group that plans or decides something",
+      "ru": "комитет"
+    },
+    {
+      "text": "protest",
+      "lemma": "protest",
+      "meaning": "a public event to show you disagree with something",
+      "ru": "протест"
+    },
+    {
+      "text": "membership",
+      "lemma": "membership",
+      "meaning": "paying to belong to a group and get benefits",
+      "ru": "членство"
+    },
+    {
+      "text": "badge",
+      "lemma": "badge",
+      "meaning": "a small pin that shows you belong to a group",
+      "ru": "значок"
+    },
+    {
+      "text": "swallowed her pride",
+      "lemma": "swallow",
+      "meaning": "accepted something even though it felt embarrassing",
+      "ru": "поступиться гордостью"
+    },
+    {
+      "text": "muscles",
+      "lemma": "muscle",
+      "meaning": "body parts that let you move and lift",
+      "ru": "мышцы"
+    },
+    {
+      "text": "flexible",
+      "lemma": "flexible",
+      "meaning": "willing to change rules to fit a situation",
+      "ru": "гибкий"
+    },
+    {
+      "text": "sponsorship",
+      "lemma": "sponsorship",
+      "meaning": "money or support a business gives to a cause",
+      "ru": "спонсорство"
+    },
+    {
+      "text": "firm",
+      "lemma": "firm",
+      "meaning": "not willing to change his mind",
+      "ru": "непреклонный"
+    },
+    {
+      "text": "complicated",
+      "lemma": "complicated",
+      "meaning": "not simple; hard to explain or solve",
+      "ru": "сложный"
+    },
+    {
+      "text": "mortgage",
+      "lemma": "mortgage",
+      "meaning": "a loan you pay back to buy a building",
+      "ru": "ипотека"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "lasting for a long time",
+      "ru": "долгосрочный"
+    }
+  ],
+  "retell_points": [
+    "Rosa tells Maya the rent at Casa Luna is going up a lot",
+    "Maya, Priya and Leo make a plan, and Mr. Daniels suggests a membership",
+    "Everyone helps: cinnamon rolls, badges and a student rate",
+    "Ninety members convince the landlord to offer a smaller increase",
+    "Maya turns out to be member number forty-one because she forgot to pay"
+  ],
+  "questions": [
+    "Do you have a favorite café or small shop in your neighborhood? What makes it special?",
+    "Would you pay a monthly membership to keep a place you love open? Why or why not?",
+    "What would you do if a place you love was about to close?"
+  ]
+}

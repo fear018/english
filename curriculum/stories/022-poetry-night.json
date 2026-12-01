@@ -1,0 +1,176 @@
+{
+  "id": "poetry-night",
+  "order": 22,
+  "title": "Poetry Night",
+  "level": "B1",
+  "unit_id": "what-happened-today",
+  "summary": "Maya gets tricked into reading at a poetry night with nothing to read. She ends up reading her to-do list, and the crowd loves it.",
+  "paragraphs": [
+    "Maya got to the cafe in central Austin twenty minutes late, like always. Priya had already saved two seats near the back and ordered two bubble teas. It was poetry night, and the place was packed.\n\"Finally,\" Priya said. \"You're up fourth.\"\n\"Up for what?\"\n\"You said you'd read something if I paid for your coffee last week. Payment received, remember?\"\n\"I was joking!\"\n\"Well, I wasn't. I already put your name on the list.\"",
+    "Maya felt her stomach drop. She hadn't written anything. Up on the little stage, a guy in a shiny gray suit was reading a long poem about the moon. The room was so quiet you could hear the espresso machine.\n\"Everybody's so serious,\" Maya whispered. \"I'm gonna die.\"\n\"Nobody's forcing you,\" Priya said. \"But you did say you'd do it.\"\n\"That's basically blackmail.\"\n\"Effectively, yes.\"",
+    "Maya grabbed her phone and scanned her notes app for anything that sounded like a poem. All she found was her to-do list. She checked the program on the chalkboard. She was next.\nA cheerful woman in a red apron stepped up to the microphone. She was the manager, and her name tag said Dana. \"Okay, everybody, please welcome Maya!\"",
+    "Maya walked up with her phone shaking in her hand. She cleared her throat and used her most serious voice.\n\"Oat milk. Dish soap. Call the landlord about the flood under the sink. Text Sam back. He still owes me forty bucks in cash. Don't forget to breathe.\"\nShe looked up. Nobody moved. Then the whole room started clapping, and a woman in the front row said, \"Wow.\"",
+    "Priya was laughing so hard she had to put her head down on the table.\nAfter the show, a man with a notebook came over. \"That was so raw,\" he said. \"I'd love to analyze it. The line about breathing really had an impact on me.\"\n\"Thanks,\" Maya said. \"That's just item number six.\"\n\"Even better.\"",
+    "Then Dana came over. \"We'd love to have you back next month. Can I put you down?\"\n\"It was a to-do list,\" Maya said. \"And it was private!\"\n\"It was the best performance of the night,\" Dana said. \"Honestly, the staff loved it too. One small request: do the flood part again next time.\"",
+    "On the walk to the parking lot, Priya was still laughing. \"Okay, that's a big achievement. Your first night as a poet!\"\n\"You tricked me.\"\n\"I'm your biggest supporter. I want credit.\"\n\"Is this what friendship means to you?\"\n\"Pretty much, yeah.\"",
+    "At home, Leo was cooking pasta, and the whole kitchen smelled like garlic. \"So, how was poetry night?\"\n\"I'm kind of famous now.\" Maya told him the whole story.\nLeo cracked up. \"Nothing about my cooking? I'm a little disappointed.\"\n\"Next time. Anyway, any complaints about the apartment while I was out?\"\n\"Just one. There's water under the sink again.\"\nMaya grabbed a towel. Then her phone buzzed. It was Sam: \"Priya sent me the video. Sorry about the forty bucks. Can I pay you back next week?\"\nMaya smiled and typed back, \"Only if I can read your text at the next one.\""
+  ],
+  "glossary": [
+    {
+      "text": "central",
+      "lemma": "central",
+      "meaning": "in the middle part of a city",
+      "ru": "центральный"
+    },
+    {
+      "text": "bubble",
+      "lemma": "bubble",
+      "meaning": "as in bubble tea, a sweet drink with tapioca balls",
+      "ru": "баббл (чай)"
+    },
+    {
+      "text": "poetry",
+      "lemma": "poetry",
+      "meaning": "poems, or the art of writing them",
+      "ru": "поэзия"
+    },
+    {
+      "text": "payment",
+      "lemma": "payment",
+      "meaning": "money you give for something",
+      "ru": "оплата"
+    },
+    {
+      "text": "shiny",
+      "lemma": "shiny",
+      "meaning": "bright and smooth, reflecting light",
+      "ru": "блестящий"
+    },
+    {
+      "text": "suit",
+      "lemma": "suit",
+      "meaning": "a jacket and pants made from the same cloth",
+      "ru": "костюм"
+    },
+    {
+      "text": "forcing",
+      "lemma": "force",
+      "meaning": "making someone do something they don't want to do",
+      "ru": "заставлять"
+    },
+    {
+      "text": "effectively",
+      "lemma": "effectively",
+      "meaning": "in practice; basically",
+      "ru": "по сути"
+    },
+    {
+      "text": "scanned",
+      "lemma": "scan",
+      "meaning": "looked quickly through something to find something",
+      "ru": "просмотрела"
+    },
+    {
+      "text": "program",
+      "lemma": "program",
+      "meaning": "a list of what will happen at an event",
+      "ru": "программа"
+    },
+    {
+      "text": "cheerful",
+      "lemma": "cheerful",
+      "meaning": "happy and friendly",
+      "ru": "веселый"
+    },
+    {
+      "text": "manager",
+      "lemma": "manager",
+      "meaning": "the person in charge of a place or team",
+      "ru": "менеджер"
+    },
+    {
+      "text": "flood",
+      "lemma": "flood",
+      "meaning": "a lot of water where it shouldn't be",
+      "ru": "потоп"
+    },
+    {
+      "text": "cash",
+      "lemma": "cash",
+      "meaning": "money in bills and coins",
+      "ru": "наличные"
+    },
+    {
+      "text": "impact",
+      "lemma": "impact",
+      "meaning": "a strong effect on someone",
+      "ru": "впечатление"
+    },
+    {
+      "text": "private",
+      "lemma": "private",
+      "meaning": "meant only for you, not for others",
+      "ru": "личный"
+    },
+    {
+      "text": "performance",
+      "lemma": "performance",
+      "meaning": "a show or act in front of people",
+      "ru": "выступление"
+    },
+    {
+      "text": "staff",
+      "lemma": "staff",
+      "meaning": "the people who work at a place",
+      "ru": "персонал"
+    },
+    {
+      "text": "request",
+      "lemma": "request",
+      "meaning": "something you politely ask for",
+      "ru": "просьба"
+    },
+    {
+      "text": "achievement",
+      "lemma": "achievement",
+      "meaning": "something good you did with effort",
+      "ru": "достижение"
+    },
+    {
+      "text": "supporter",
+      "lemma": "supporter",
+      "meaning": "a person who helps and believes in you",
+      "ru": "сторонник"
+    },
+    {
+      "text": "friendship",
+      "lemma": "friendship",
+      "meaning": "the relationship between friends",
+      "ru": "дружба"
+    },
+    {
+      "text": "disappointed",
+      "lemma": "disappointed",
+      "meaning": "a little sad because you expected something better",
+      "ru": "разочарован"
+    },
+    {
+      "text": "complaints",
+      "lemma": "complaint",
+      "meaning": "things you say when you're not happy",
+      "ru": "жалобы"
+    }
+  ],
+  "retell_points": [
+    "Maya is late and learns Priya signed her up for poetry night",
+    "Maya panics and finds only her to-do list on her phone",
+    "She reads the list in a serious voice and the crowd loves it",
+    "The cafe manager asks her to come back next month",
+    "At home, Leo and Sam's text make a funny ending"
+  ],
+  "questions": [
+    "Have you ever had to speak or perform in front of people without being ready? What happened?",
+    "What would you do if a friend signed you up for something without asking?",
+    "Do you ever write to-do lists? What's usually on yours?"
+  ]
+}

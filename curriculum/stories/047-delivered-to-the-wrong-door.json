@@ -1,0 +1,108 @@
+{
+  "id": "delivered-to-the-wrong-door",
+  "order": 47,
+  "title": "Delivered to the Wrong Door",
+  "level": "B2",
+  "unit_id": "tech-daily-life",
+  "summary": "Maya's grocery delivery for Leo's birthday dinner shows up in the app, but not at her door. She and Leo investigate and find it with Mr. Daniels and his dog Biscuit.",
+  "paragraphs": [
+    "Maya had a plan. Leo's birthday was on Saturday, and she wanted to make his favorite mushroom dish for once. She ordered everything on her phone while he was at work: organic mushrooms, a bag of farro, some kind of ancient grain she couldn't pronounce, and a bottle of vitamin water for herself. She wanted to keep it a secret so she wouldn't spoil the surprise.",
+    "At 4:12, her phone buzzed. \"Your order has been delivered!\" There was even a photo. Maya opened it and frowned. It showed a green door, a doormat with a little ceramic frog on it, and her grocery bag.",
+    "\"That's not our door,\" she said out loud. She checked the hallway anyway. Nothing. She checked it again, like the bag might show up if she just had a little more patience.",
+    "Right then, Leo emerged from his room in a wrinkled T-shirt, with his hair sticking up. He'd been napping since he got home from work. \"Why are you pacing?\" he asked. \"Is everything okay?\"",
+    "\"Okay, so I just ruined a surprise,\" Maya said. \"I ordered stuff for your birthday dinner, and the app says it's delivered, but it's not here.\"",
+    "Leo laughed. \"That's so sweet. Let me see the photo.\" He looked at it for a second. \"Hold on. I know that frog. That's Mr. Daniels's door.\"",
+    "\"No way! The driver left it on the wrong side of the landing?\"",
+    "\"Looks like it. Come on, let's go knock.\"",
+    "They crossed the hall, and Maya knocked. After a minute, Mr. Daniels opened the door in his slippers. Biscuit was right at his heel, wagging his tail like crazy.",
+    "\"Oh, good, you two,\" Mr. Daniels said. \"I was hoping somebody would come looking. A bag showed up at 4:00, and I didn't know whose it was. I didn't touch it. Biscuit's been guarding it ever since.\"",
+    "\"You didn't open it?\" Maya asked.",
+    "\"Of course not. It's not mine.\" He smiled. \"I taught high school for thirty years. I know a mystery when I see one.\" He handed her the bag. Everything was still inside, even the mushrooms, and not one of them looked bad.",
+    "\"We're really fortunate you're so honest,\" Leo said.",
+    "\"Honestly, I'm just old-fashioned. I still write thank-you notes. I don't trust half of these apps.\" Mr. Daniels scratched Biscuit's head. \"But I'll admit, that photo thing is pretty useful. How did you know where it went?\"",
+    "Maya showed him the picture on her phone. \"The driver takes it when he drops the bag off. It's proof, kind of.\"",
+    "\"Huh. So the app didn't fail. It just showed us the mistake.\" He laughed. \"Could you show me how to use it? Biscuit's treats are getting expensive at the corner store, and my knees aren't what they used to be.\"",
+    "\"Sure,\" said Maya. \"I'll show you real quick.\" She briefly walked him through it right there in the doorway: how to search, how to add something to the cart, and where to type in his apartment number. This time she made sure to tell him to double-check it.",
+    "On Saturday, Leo cooked his own birthday dinner anyway, because he said he couldn't help it. Maya sat at the counter and watched. Mr. Daniels came over with a card in his careful handwriting, and Biscuit got a brand-new bag of treats that arrived at the right door."
+  ],
+  "glossary": [
+    {
+      "text": "organic",
+      "lemma": "organic",
+      "meaning": "grown without chemicals, usually healthier food",
+      "ru": "органический"
+    },
+    {
+      "text": "grain",
+      "lemma": "grain",
+      "meaning": "a small seed from a plant like wheat or rice",
+      "ru": "злак, зерно"
+    },
+    {
+      "text": "vitamin",
+      "lemma": "vitamin",
+      "meaning": "a natural thing in food that keeps your body healthy",
+      "ru": "витамин"
+    },
+    {
+      "text": "spoil",
+      "lemma": "spoil",
+      "meaning": "ruin a surprise by telling the secret too early",
+      "ru": "испортить"
+    },
+    {
+      "text": "patient",
+      "lemma": "patience",
+      "meaning": "able to wait calmly without getting upset",
+      "ru": "терпеливый"
+    },
+    {
+      "text": "emerged",
+      "lemma": "emerge",
+      "meaning": "came out from somewhere, appeared",
+      "ru": "появился"
+    },
+    {
+      "text": "landing",
+      "lemma": "landing",
+      "meaning": "the flat area at the top of a set of stairs",
+      "ru": "лестничная площадка"
+    },
+    {
+      "text": "heel",
+      "lemma": "heel",
+      "meaning": "the back part of your foot; 'at his heel' means right behind him",
+      "ru": "по пятам"
+    },
+    {
+      "text": "fortunate",
+      "lemma": "fortunate",
+      "meaning": "lucky",
+      "ru": "везучий"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways, not new technology",
+      "ru": "старомодный"
+    },
+    {
+      "text": "briefly",
+      "lemma": "briefly",
+      "meaning": "for a short time, quickly",
+      "ru": "коротко"
+    }
+  ],
+  "retell_points": [
+    "Maya orders ingredients online for Leo's birthday dinner",
+    "The app says delivered, but the bag isn't at her door",
+    "Maya and Leo check the photo and recognize Mr. Daniels's door",
+    "Mr. Daniels and Biscuit were guarding the bag and give it back",
+    "Maya shows him the app, and he orders dog treats"
+  ],
+  "questions": [
+    "Have you ever had a delivery go to the wrong place? What did you do?",
+    "What apps do you use for shopping, and do you trust them?",
+    "Do you know someone who is old-fashioned about technology? How do they feel about it?"
+  ]
+}

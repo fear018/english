@@ -1,0 +1,176 @@
+{
+  "id": "your-future-here",
+  "order": 69,
+  "title": "Your Future Here",
+  "level": "B2",
+  "unit_id": "work-study-goals",
+  "summary": "Maya gets a confusing email from the founder of the startup where she freelances. After some advice from her friends and her neighbor, she decides to just ask, and it leads to a better deal than she expected.",
+  "paragraphs": [
+    "Maya had been staring at her laptop for ten minutes, and Leo noticed. She's never that quiet. He was chopping onions at the counter, getting dinner ready before his night shift.",
+    "\"Okay, I need a second opinion,\" she said. \"Tom, the founder of the startup, just emailed me.\" \"The garden app people?\" \"Yeah. I've been a contractor there for six months. Listen: 'Can we talk Thursday about your future here?' I was hoping for a permanent job, but the tone is so weird. It could imply they want to keep me, or it could mean they're letting me go.\"",
+    "\"You're overthinking it,\" Leo said. \"I'm not overthinking. I'm interpreting.\" \"That's the same thing.\"",
+    "Just then, Priya came over to drop off some hiking maps. She read the email twice. \"Honestly, I'd infer it's good news. Nobody says 'your future' when they're firing you.\"",
+    "\"But what if it is good news? That's the problem.\" Maya closed the laptop. \"My goal this year was to move to a bigger company in the health sector. Something with real innovation. If I take a permanent job, I'll stop looking elsewhere, and I'll never find out what my potential is.\" \"Is that realistic, though? Those jobs are really hard to get.\" \"Thanks, Priya.\" \"I'm not dismissing it! I just think you'd need a stronger portfolio.\"",
+    "There was a knock at the open door. Mr. Daniels was standing there with Biscuit and an empty casserole dish. \"Sorry, I couldn't help overhearing. Can I say something? I taught high school for forty years. Every time I wrote 'See me' on a paper, the kid panicked. Half the time I just wanted to say good job. So I stopped writing it.\" He made a little gesture like he was handing back a test. \"Everybody makes assumptions. Don't guess. Ask.\" Biscuit sat down on Maya's foot, like he agreed.",
+    "\"Just ask?\" Maya said. \"Like, a normal person?\" \"Try it,\" Leo said.",
+    "So she wrote back: \"Before Thursday, can you tell me what this is about? I hate the uncertainty.\" Two minutes later, Tom answered: \"Sorry!! I wrote that at midnight. We want to offer you a full-time job leading design. I was nervous.\"",
+    "\"He was nervous,\" Maya said, laughing. \"My initial reaction was that I was getting fired!\"",
+    "On Thursday, Tom was almost shy about it. \"Our biggest rival just hired three designers, so I really need you. I just wanted to convey that we value you.\"",
+    "\"Thank you. I'd love to,\" Maya said. \"But I want a clause in my contract so I can take a health tech UX course one evening a week.\" Tom didn't even blink. \"I think we can reasonably accommodate that. Honestly, it sounds good for us too.\"",
+    "That night, Leo made pasta before work. \"So you're staying?\"",
+    "\"For now. It's broadly the same plan, just with a safety net. And if something better arises, I can still leave.\"",
+    "Her phone buzzed. It was Priya: \"Told you it was good news.\" Maya smiled. \"Next time I get a weird email, I'm just calling.\""
+  ],
+  "glossary": [
+    {
+      "text": "founder",
+      "lemma": "founder",
+      "meaning": "the person who starts a company",
+      "ru": "основатель"
+    },
+    {
+      "text": "permanent",
+      "lemma": "permanent",
+      "meaning": "lasting; not temporary, like a regular full-time job",
+      "ru": "постоянный"
+    },
+    {
+      "text": "tone",
+      "lemma": "tone",
+      "meaning": "the feeling or attitude you get from how something is written",
+      "ru": "тон"
+    },
+    {
+      "text": "imply",
+      "lemma": "imply",
+      "meaning": "suggest something without saying it directly",
+      "ru": "намекать"
+    },
+    {
+      "text": "interpreting",
+      "lemma": "interpret",
+      "meaning": "trying to understand what something means",
+      "ru": "толковать"
+    },
+    {
+      "text": "infer",
+      "lemma": "infer",
+      "meaning": "guess something from the information you have",
+      "ru": "делать вывод"
+    },
+    {
+      "text": "sector",
+      "lemma": "sector",
+      "meaning": "one area of business or the economy",
+      "ru": "сфера"
+    },
+    {
+      "text": "innovation",
+      "lemma": "innovation",
+      "meaning": "new ideas or new ways of doing things",
+      "ru": "инновации"
+    },
+    {
+      "text": "elsewhere",
+      "lemma": "elsewhere",
+      "meaning": "in or to another place",
+      "ru": "в другом месте"
+    },
+    {
+      "text": "potential",
+      "lemma": "potential",
+      "meaning": "what someone could become or achieve",
+      "ru": "потенциал"
+    },
+    {
+      "text": "realistic",
+      "lemma": "realistic",
+      "meaning": "sensible and possible to achieve",
+      "ru": "реалистичный"
+    },
+    {
+      "text": "dismissing",
+      "lemma": "dismiss",
+      "meaning": "treating an idea as not worth considering",
+      "ru": "отмахиваться"
+    },
+    {
+      "text": "gesture",
+      "lemma": "gesture",
+      "meaning": "a hand movement that shows a meaning",
+      "ru": "жест"
+    },
+    {
+      "text": "assumptions",
+      "lemma": "assumption",
+      "meaning": "things you believe are true without checking",
+      "ru": "предположения"
+    },
+    {
+      "text": "uncertainty",
+      "lemma": "uncertainty",
+      "meaning": "the feeling of not knowing what will happen",
+      "ru": "неопределённость"
+    },
+    {
+      "text": "initial",
+      "lemma": "initial",
+      "meaning": "first; at the beginning",
+      "ru": "первоначальный"
+    },
+    {
+      "text": "rival",
+      "lemma": "rival",
+      "meaning": "a competitor, a person or company you compete with",
+      "ru": "конкурент"
+    },
+    {
+      "text": "convey",
+      "lemma": "convey",
+      "meaning": "communicate a message or feeling",
+      "ru": "передать"
+    },
+    {
+      "text": "clause",
+      "lemma": "clause",
+      "meaning": "a specific rule or condition in a contract",
+      "ru": "пункт договора"
+    },
+    {
+      "text": "accommodate",
+      "lemma": "accommodate",
+      "meaning": "make changes to fit someone's needs",
+      "ru": "пойти навстречу"
+    },
+    {
+      "text": "reasonably",
+      "lemma": "reasonably",
+      "meaning": "in a fair and sensible way",
+      "ru": "в разумных пределах"
+    },
+    {
+      "text": "broadly",
+      "lemma": "broadly",
+      "meaning": "in general; mostly",
+      "ru": "в целом"
+    },
+    {
+      "text": "arises",
+      "lemma": "arise",
+      "meaning": "appears or happens",
+      "ru": "появляется"
+    }
+  ],
+  "retell_points": [
+    "Maya gets a confusing email from the startup founder and can't tell what the tone means",
+    "Priya and Maya talk about her goal of moving to a bigger company",
+    "Mr. Daniels tells her not to guess, but to ask",
+    "The founder explains he was just nervous and offers her a permanent job",
+    "Maya asks for a clause to take a course and accepts the job"
+  ],
+  "questions": [
+    "Have you ever misread a message at work or school? What happened?",
+    "What's your biggest goal this year, and what's one thing you're doing to get there?",
+    "If you got a permanent job offer but wanted to try something else, what would you do?"
+  ]
+}

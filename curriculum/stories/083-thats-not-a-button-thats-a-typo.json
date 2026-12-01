@@ -1,0 +1,167 @@
+{
+  "id": "thats-not-a-button-thats-a-typo",
+  "order": 83,
+  "title": "That's Not a Button, That's a Typo",
+  "level": "B2",
+  "unit_id": "work",
+  "summary": "Maya's app test falls apart when most of her testers cancel, so she asks her retired neighbor, Mr. Daniels, to help. He ends up saving the project.",
+  "paragraphs": [
+    "This week, Maya was working on an app for a solar company called Sunbright. The core idea was simple: people can check how much power their panels make. By Wednesday she had a clean visual design, and she felt pretty good about it. For about an hour.",
+    "Then Priya leaned over her desk. \"So, who's testing it tomorrow?\" \"Eight people,\" Maya said. She checked her email. \"Okay, two. Two had a conflict, and the rest just stopped answering.\" \"Maya! Without participation, the test is pointless.\" \"I know. My anxiety is through the roof right now.\"",
+    "\"Okay, let's get this resolved. Ask anybody who's never seen the app. Even one fresh person helps.\"",
+    "Maya went home and found Mr. Daniels on the porch with Biscuit. \"Are you free tomorrow morning? I need someone to test an app.\" \"Me? I'm pretty old-fashioned. I still have a flip phone.\" \"Honestly, that's perfect. Real users aren't all tech people. There's coffee and a muffin in it for you.\" \"Well, I can't decline a free muffin.\" Biscuit, always loyal, wagged his tail like he'd signed up too.",
+    "The next morning, Mr. Daniels sat in the conference room with the test sheet, and Biscuit lay under the table. The sheet had one task: download your monthly report. Priya whispered to Maya, \"Remember, don't help him.\" Two minutes went by. Biscuit sighed.",
+    "\"Okay,\" Mr. Daniels said. \"Where is it?\" Maya pointed at a tiny gray arrow in the corner. \"That's the export button.\" He looked at her over his glasses. \"That's not a button. That's a typo.\"",
+    "Priya tried not to laugh. Maya looked at the screen and saw it right away. The icon was light gray on a slightly lighter gray, and that combination was almost invisible. Now that somebody else was looking at it, it was pretty evident.",
+    "That afternoon, Priya said, \"The chief product officer loves the minimal look. You know how corporate clients are. He's not gonna want a big button.\" \"Then I'll show him the video.\"",
+    "At the meeting, Maya played the clip. Mr. Daniels squinted at the screen and said, \"That's not a button, that's a typo,\" and the chief laughed so hard he had to put his coffee down. \"Okay, okay. I get it. Make it bigger and write the word Export on it.\"",
+    "\"A fresh perspective can really help,\" Priya said afterward. \"It's a basic design principle: test with fresh eyes. And we forgot it. It doesn't take much imagination to see how you'd miss something after staring at it all week.\" \"Thanks for pushing me,\" Maya said. \"You're the one who took ownership of the fix,\" Priya said. \"Honestly, Mr. Daniels deserves the recognition.\"",
+    "So Maya showed up on the porch with a muffin for him and a dog biscuit for Biscuit. \"Does this mean I'm on the team now?\" he asked. \"Short-term contract,\" she said. \"It pays in muffins.\" \"Comprehensive benefits, then,\" he said, and took a big bite."
+  ],
+  "glossary": [
+    {
+      "text": "solar",
+      "lemma": "solar",
+      "meaning": "using power from the sun",
+      "ru": "солнечный"
+    },
+    {
+      "text": "core",
+      "lemma": "core",
+      "meaning": "the most important central part",
+      "ru": "суть"
+    },
+    {
+      "text": "visual",
+      "lemma": "visual",
+      "meaning": "about how something looks",
+      "ru": "визуальный"
+    },
+    {
+      "text": "conflict",
+      "lemma": "conflict",
+      "meaning": "a problem when two things happen at the same time",
+      "ru": "накладка"
+    },
+    {
+      "text": "participation",
+      "lemma": "participation",
+      "meaning": "taking part in something",
+      "ru": "участие"
+    },
+    {
+      "text": "anxiety",
+      "lemma": "anxiety",
+      "meaning": "a nervous, worried feeling",
+      "ru": "тревога"
+    },
+    {
+      "text": "resolve",
+      "lemma": "resolve",
+      "meaning": "fix a problem",
+      "ru": "решить"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "decline",
+      "lemma": "decline",
+      "meaning": "say no to an offer",
+      "ru": "отказаться"
+    },
+    {
+      "text": "loyal",
+      "lemma": "loyal",
+      "meaning": "always staying faithful to someone",
+      "ru": "верный"
+    },
+    {
+      "text": "export",
+      "lemma": "export",
+      "meaning": "save data out of an app as a file",
+      "ru": "экспорт"
+    },
+    {
+      "text": "combination",
+      "lemma": "combination",
+      "meaning": "two or more things together",
+      "ru": "сочетание"
+    },
+    {
+      "text": "evident",
+      "lemma": "evident",
+      "meaning": "easy to see or understand",
+      "ru": "очевидный"
+    },
+    {
+      "text": "chief",
+      "lemma": "chief",
+      "meaning": "highest in rank, the head",
+      "ru": "главный"
+    },
+    {
+      "text": "corporate",
+      "lemma": "corporate",
+      "meaning": "related to big companies",
+      "ru": "корпоративный"
+    },
+    {
+      "text": "perspective",
+      "lemma": "perspective",
+      "meaning": "a way of seeing something",
+      "ru": "взгляд"
+    },
+    {
+      "text": "principle",
+      "lemma": "principle",
+      "meaning": "a basic rule or idea",
+      "ru": "принцип"
+    },
+    {
+      "text": "imagination",
+      "lemma": "imagination",
+      "meaning": "the ability to picture things in your mind",
+      "ru": "воображение"
+    },
+    {
+      "text": "ownership",
+      "lemma": "ownership",
+      "meaning": "taking responsibility for something as yours",
+      "ru": "ответственность"
+    },
+    {
+      "text": "recognition",
+      "lemma": "recognition",
+      "meaning": "credit and praise for good work",
+      "ru": "признание"
+    },
+    {
+      "text": "Short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only a short time",
+      "ru": "краткосрочный"
+    },
+    {
+      "text": "Comprehensive",
+      "lemma": "comprehensive",
+      "meaning": "including everything",
+      "ru": "полный"
+    }
+  ],
+  "retell_points": [
+    "Maya's app test falls apart when most testers cancel",
+    "She asks her neighbor Mr. Daniels to be a tester",
+    "He can't find the tiny export button",
+    "Maya shows the video and the chief agrees to change it",
+    "Maya thanks Mr. Daniels with a muffin"
+  ],
+  "questions": [
+    "Have you ever had a plan fall apart at the last minute? What did you do?",
+    "Would you rather test a product yourself or hear feedback from someone who's never seen it? Why?",
+    "What would you do if your boss didn't want to change something that clearly didn't work?"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "cash-only-at-casa-lupe",
+  "order": 85,
+  "title": "Cash Only at Casa Lupe",
+  "level": "B2",
+  "unit_id": "places-i-love",
+  "summary": "Maya takes her broke little brother to her favorite café, but she forgets her wallet and the card reader is down. They end up paying in a way nobody expected.",
+  "paragraphs": [
+    "Maya's favorite place in the whole neighborhood was Casa Lupe, a tiny, old-fashioned café three blocks from her apartment. It had wobbly tables, a jukebox that had been out of tune since 2009, and the best cinnamon coffee in Austin. On Saturday, she took her little brother Sam there. He was a junior in college, visiting for the weekend, and, as usual, totally broke.",
+    "\"Okay, I get it,\" Sam said, looking around. \"It's like a hug in a building.\"\n\n\"Right? It's pure comfort. Nothing's changed in fifteen years.\"\n\n\"Is that a good thing?\"\n\n\"Here? Yes.\"",
+    "They ordered two cinnamon coffees and a pan dulce to share. At the register, Lupe sighed. \"Sorry, guys. The card reader's down again. Cash only today.\" Maya patted her pockets. Nothing. \"I left my wallet on the kitchen counter.\" \"Of course you did,\" Sam said. He dug out some crumpled bills. \"I've got four dollars.\" The total was eleven fifty.",
+    "Lupe laughed. \"Don't worry, you're good for it.\" But she looked tired. \"Honestly, it's been a slow month. The city's doing infrastructure work out front, so nobody can park. And half the people who do come in look at my menu and walk right out.\"",
+    "Maya turned around and finally read the menu. It was handwritten, covered in coffee stains, with three prices crossed out and a clip-art cactus in the corner. \"Okay,\" she said slowly. \"I think I see the problem. Let me redo it. I'm a designer. I'll fix the layout and illustrate the drinks. It'll be free, as a favor.\" Lupe stared at her. \"You'd do that?\" \"Only if I get a refill.\"",
+    "While Maya sketched on napkins with colored pencils from her bag, Sam kept staring at the card reader. \"Is this thing on Wi-Fi?\" \"The what?\" Lupe said. Sam crawled under the counter, found the router, and unplugged it. Ten seconds later, he plugged it back in. The card reader beeped and lit up. \"Sam!\" Maya said. \"Three years of computer science,\" he said, dusting off his knees. \"And a lot of determination.\" \"You turned a box off and on.\" \"Yeah, and I'd like my coffee now.\"",
+    "Maya spent two hours at the corner table with her laptop. Lupe kept bringing over notes about which drinks people loved. The new menu came out clean and simple, with bright graphics and a little cinnamon-colored cup at the top. She even kept the cactus, because Lupe said it was basically a monument. It had been there since day one.",
+    "The next Saturday, Maya showed up on time for once, which shocked everybody. The line was out the door. Lupe waved them over to the counter. \"Coffee's on me,\" she said. \"For the rest of the month.\" \"Do siblings get free pan dulce too?\" Sam asked. \"Fine. One piece.\"",
+    "Maya reached for her back pocket and froze. \"Sam, don't say anything.\" \"You forgot your wallet again, didn't you?\" \"It's a free month,\" she said. \"It's fine.\""
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an older style, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "out of tune",
+      "lemma": "tune",
+      "meaning": "not playing the right musical notes",
+      "ru": "расстроенный"
+    },
+    {
+      "text": "junior",
+      "lemma": "junior",
+      "meaning": "a student in the third year of college",
+      "ru": "третьекурсник"
+    },
+    {
+      "text": "comfort",
+      "lemma": "comfort",
+      "meaning": "a relaxed, cozy, safe feeling",
+      "ru": "уют"
+    },
+    {
+      "text": "infrastructure",
+      "lemma": "infrastructure",
+      "meaning": "roads, pipes and other basic city systems",
+      "ru": "инфраструктура"
+    },
+    {
+      "text": "illustrate",
+      "lemma": "illustrate",
+      "meaning": "draw pictures for something",
+      "ru": "иллюстрировать"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do for free to help",
+      "ru": "одолжение"
+    },
+    {
+      "text": "colored",
+      "lemma": "coloured",
+      "meaning": "having color, not black and white",
+      "ru": "цветные"
+    },
+    {
+      "text": "determination",
+      "lemma": "determination",
+      "meaning": "strong will to keep trying",
+      "ru": "упорство"
+    },
+    {
+      "text": "graphics",
+      "lemma": "graphics",
+      "meaning": "pictures and designs used in a layout",
+      "ru": "графика"
+    },
+    {
+      "text": "monument",
+      "lemma": "monument",
+      "meaning": "something old that stands as a landmark",
+      "ru": "памятник"
+    },
+    {
+      "text": "siblings",
+      "lemma": "sibling",
+      "meaning": "brothers and sisters",
+      "ru": "братья и сёстры"
+    }
+  ],
+  "retell_points": [
+    "Maya takes Sam to her favorite café, Casa Lupe",
+    "Card reader is down and Maya forgot her wallet",
+    "Lupe says business is slow and the menu is a mess",
+    "Maya redesigns the menu and Sam fixes the card reader",
+    "A week later the café is busy and they get free coffee"
+  ],
+  "questions": [
+    "Do you have a favorite café or small place in your neighborhood? What makes it special?",
+    "Have you ever done a favor for a small business or a friend? What happened?",
+    "If you could change one thing about your neighborhood, what would it be?"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "read-the-whole-leaflet",
+  "order": 65,
+  "title": "Read the Whole Leaflet",
+  "level": "B2",
+  "unit_id": "places-i-love",
+  "summary": "Maya panics when she sees a leaflet on her favorite café's door, but she only read the first line. With help from Mr. Daniels and her brother Sam, she finds a way to save the day.",
+  "paragraphs": [
+    "Maya's favorite place in Austin is a tiny, old-fashioned café called the Early Bird. It has exposed brick, mismatched chairs, punk music playing low, and the best root beer floats in town. She goes twice a week, and Rosa, the owner, usually has her order ready before she even sits down.",
+    "One Saturday, she dragged her brother Sam along. \"Please tell me you're paying,\" he said. \"My scholarship covers school, not expenses. And I'm definitely not wealthy.\"\n\"Fine, my treat. You're only coming for the floats anyway.\"\n\"Honestly? Yeah.\"",
+    "But when they got to the café, there was a leaflet taped to the door. Maya peeled it off and read the first line out loud. \"'Massive construction starts Monday.' Oh no. Sam, they're closing it!\" Her stomach dropped. The prospect of no more floats made her anxious and a little sick. Inside, a man with a clipboard and a city agency badge was talking to Rosa. \"That's an inspector,\" Maya whispered. \"It's over.\"",
+    "\"Or he's just checking the kitchen,\" Sam said. \"You're spiraling.\"\n\"I'm not spiraling!\" She sat down at the nearest table, but she couldn't settle down. Mr. Daniels, a regular, was at the corner table with his dog, Biscuit, reading the editorial page of the Saturday edition. He looked up. \"You look like somebody ate your sandwich.\"\n\"They're shutting down the Early Bird,\" Maya said, and she held up the leaflet.",
+    "He read it slowly and smiled. \"Maya, did you read the second line?\"\n\"What second line?\"\n\"'The Early Bird will stay open during construction. Please use the back passage.'\"\nMaya read it twice. Her confusion turned into an awkward laugh.",
+    "Rosa came over, laughing too. \"Oh, honey, that's why I put the leaflet up! And the inspector? Total coincidence. It's my yearly check, and I passed. I'm just worried business could decrease while the street is loud and blocked.\"\n\"Why didn't you say something?\" Maya asked.\n\"You walked in with a face like you'd seen a ghost! I couldn't get a word in.\"",
+    "Sam was already looking at the menu. \"Okay, great, everybody's fine. Can we order now? I'm starving.\"\nMaya wiped her eyes. \"Wait, we should help. What if we make a sign for the front door? Something like 'Still open, come around back'?\"\n\"I'll do it,\" Sam said. \"I've got a marker in my backpack.\"\n\"Do me a favor and make it big,\" Rosa said. \"And draw a float on it.\"",
+    "They made it on the back of a pizza box. Sam drew a root beer float with a little face, and Mr. Daniels held the box steady while Biscuit sniffed around for crumbs.",
+    "On Monday, the construction crew showed up, and the street got so loud you couldn't hear the music. But the line at the back door went all the way down the alley. Rosa said she'd never seen so many people at the Early Bird, and she gave Sam a free float for the sign.\n\"Next time,\" Maya said, \"I'm reading the whole leaflet.\"\n\"Sure you are,\" Sam said, and he took a big sip."
+  ],
+  "glossary": [
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "like it's from the past, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "exposed",
+      "lemma": "expose",
+      "meaning": "not covered, so you can see it",
+      "ru": "открытый, голый"
+    },
+    {
+      "text": "punk",
+      "lemma": "punk",
+      "meaning": "fast, loud rock music style",
+      "ru": "панк"
+    },
+    {
+      "text": "floats",
+      "lemma": "float",
+      "meaning": "a drink with ice cream floating in soda",
+      "ru": "газировка с мороженым"
+    },
+    {
+      "text": "scholarship",
+      "lemma": "scholarship",
+      "meaning": "money given to a student to pay for school",
+      "ru": "стипендия"
+    },
+    {
+      "text": "expenses",
+      "lemma": "expense",
+      "meaning": "money you spend on daily things",
+      "ru": "расходы"
+    },
+    {
+      "text": "wealthy",
+      "lemma": "wealthy",
+      "meaning": "having a lot of money",
+      "ru": "богатый"
+    },
+    {
+      "text": "leaflet",
+      "lemma": "leaflet",
+      "meaning": "a small printed paper with information",
+      "ru": "листовка"
+    },
+    {
+      "text": "Massive",
+      "lemma": "massive",
+      "meaning": "very big",
+      "ru": "огромный"
+    },
+    {
+      "text": "construction",
+      "lemma": "construction",
+      "meaning": "building or road work",
+      "ru": "стройка"
+    },
+    {
+      "text": "prospect",
+      "lemma": "prospect",
+      "meaning": "the idea of something that might happen",
+      "ru": "перспектива"
+    },
+    {
+      "text": "anxious",
+      "lemma": "anxious",
+      "meaning": "worried and nervous",
+      "ru": "встревоженный"
+    },
+    {
+      "text": "agency",
+      "lemma": "agency",
+      "meaning": "a government office or organization",
+      "ru": "ведомство"
+    },
+    {
+      "text": "inspector",
+      "lemma": "inspector",
+      "meaning": "an official who checks that things follow the rules",
+      "ru": "инспектор"
+    },
+    {
+      "text": "settle",
+      "lemma": "settle",
+      "meaning": "relax and get comfortable",
+      "ru": "успокоиться, устроиться"
+    },
+    {
+      "text": "editorial",
+      "lemma": "editorial",
+      "meaning": "a newspaper article giving the paper's opinion",
+      "ru": "редакционная статья"
+    },
+    {
+      "text": "edition",
+      "lemma": "edition",
+      "meaning": "one version of a newspaper for a certain day",
+      "ru": "выпуск"
+    },
+    {
+      "text": "passage",
+      "lemma": "passage",
+      "meaning": "a narrow way between buildings",
+      "ru": "проход"
+    },
+    {
+      "text": "confusion",
+      "lemma": "confusion",
+      "meaning": "not understanding what's going on",
+      "ru": "растерянность"
+    },
+    {
+      "text": "coincidence",
+      "lemma": "coincidence",
+      "meaning": "two things happening at the same time by chance",
+      "ru": "совпадение"
+    },
+    {
+      "text": "decrease",
+      "lemma": "decrease",
+      "meaning": "go down, become less",
+      "ru": "снизиться"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a kind thing you do for someone",
+      "ru": "одолжение"
+    }
+  ],
+  "retell_points": [
+    "Maya takes Sam to her favorite café and finds a leaflet on the door",
+    "She reads only the first line and panics, then sees an inspector inside",
+    "Mr. Daniels tells her to read the second line: the café is staying open",
+    "Rosa explains the inspector was a coincidence, and they make a sign",
+    "On Monday, the line at the back door is huge and Sam gets a free float"
+  ],
+  "questions": [
+    "Have you ever panicked because you didn't read the whole message or sign?",
+    "What's a café or restaurant you love so much that you'd help it stay open?",
+    "If a place you love had a problem, what would you do to help?"
+  ]
+}

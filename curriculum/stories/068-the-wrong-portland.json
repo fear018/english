@@ -1,0 +1,189 @@
+{
+  "id": "the-wrong-portland",
+  "order": 68,
+  "title": "The Wrong Portland",
+  "level": "B1",
+  "unit_id": "travel-and-trips",
+  "summary": "Maya is proud that she booked a whole trip by herself, until she lands and sees a lighthouse instead of mountains. She booked Portland, Maine, not Portland, Oregon. One accidental day alone turns out better than she expected.",
+  "paragraphs": [
+    "Maya got to the Austin airport with ten minutes to spare. For once, she wasn't running late! She was really proud of herself. She'd booked the whole trip on her own, and she hadn't even used a travel agent. Her friend Priya had flown out the previous day, and the two of them were going to hike together all weekend.",
+    "After two flights and one very long snack break, Maya landed. She jumped in a taxi and showed the driver her hotel reservation. \"Old Port, huh?\" he said. \"Nice neighborhood. You're gonna love it.\" Maya looked out the window. There were boats everywhere. \"That's a lot of water for a mountain trip,\" she thought.",
+    "Then her phone buzzed. It was Priya. \"Hey! I'm sending you an update from the trail. Mount Hood is unreal. Where are you?\" \"In a taxi. I think I see a port.\" \"A port?\" Priya went quiet. \"Maya, what's your destination?\" \"Portland!\" \"Portland, where?\" \"What do you mean, where? Oh no. Oh no.\" Maya looked up. A big white lighthouse was sitting on the hill. \"Is there a lighthouse in Oregon?\" Priya was laughing so hard she could barely talk. \"You booked Portland, Maine!\"",
+    "Maya felt really uncomfortable. It had never occurred to her to check the state. \"I'm so sorry!\" she said. \"Don't be,\" said Priya. \"Let's be practical. Book a flight for tomorrow morning, and tonight, eat a lobster roll for me.\"",
+    "So Maya did. She dropped her heavy backpack at the hotel. She'd packed for hiking: boots, a rain jacket, seven pairs of underwear, and no phone charger. She bought a charger at a corner store, then wandered into a little gallery. A man named Frank was hanging photos on the wall. He was a retired architect, about seventy, and he'd come in on a motorcycle.",
+    "\"You flew here by accident?\" he said. \"That's the best kind of trip.\" He told her he'd traveled alone to forty countries. \"That's impressive,\" said Maya. \"Not really,\" he said. \"I got lost all the time. Same as you.\" Then he gave her a recommendation. \"Go to the lighthouse at sunset. Then eat at Dot's. It's old-fashioned, but the pie is amazing.\"",
+    "Maya took his advice. The sunset was beautiful, and the teenage waiter at Dot's gave her a free sample of blueberry pie. She ate it slowly, alone at the counter, and she was surprisingly happy.",
+    "The next morning she caught her flight. At the Oregon airport, Priya was waiting with a sign: \"Welcome to the RIGHT Portland.\" \"So how was Maine?\" Priya asked. \"Honestly? Amazing. Don't tell anyone. I effectively expanded my trip from one Portland to two.\" \"All that drama for a lobster roll?\" \"And pie. I wish you'd been there, though. Pie's better with a friend.\"",
+    "\"That's the nicest thing you've said all week,\" Priya said. \"Do me a favor, okay? Next time, I'll book.\" \"Deal,\" said Maya. \"But no more jokes about how easily I get lost.\" \"Maya. You flew to the wrong coast.\""
+  ],
+  "glossary": [
+    {
+      "text": "travel agent",
+      "lemma": "agent",
+      "meaning": "a person whose job is to book trips for you",
+      "ru": "турагент"
+    },
+    {
+      "text": "previous",
+      "lemma": "previous",
+      "meaning": "coming before this one",
+      "ru": "предыдущий"
+    },
+    {
+      "text": "reservation",
+      "lemma": "reservation",
+      "meaning": "a booking for a hotel room or table",
+      "ru": "бронь"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "a part of a town where people live",
+      "ru": "район"
+    },
+    {
+      "text": "Port",
+      "lemma": "port",
+      "meaning": "a place by the sea where boats come in",
+      "ru": "порт"
+    },
+    {
+      "text": "update",
+      "lemma": "update",
+      "meaning": "new information or a recent photo or message",
+      "ru": "новости"
+    },
+    {
+      "text": "destination",
+      "lemma": "destination",
+      "meaning": "the place you are traveling to",
+      "ru": "пункт назначения"
+    },
+    {
+      "text": "uncomfortable",
+      "lemma": "uncomfortable",
+      "meaning": "feeling embarrassed or awkward",
+      "ru": "неловко"
+    },
+    {
+      "text": "occurred",
+      "lemma": "occur",
+      "meaning": "came into your mind",
+      "ru": "приходить в голову"
+    },
+    {
+      "text": "practical",
+      "lemma": "practical",
+      "meaning": "sensible and focused on what works",
+      "ru": "практичный"
+    },
+    {
+      "text": "heavy",
+      "lemma": "heavy",
+      "meaning": "weighing a lot",
+      "ru": "тяжелый"
+    },
+    {
+      "text": "underwear",
+      "lemma": "underwear",
+      "meaning": "clothes you wear under your other clothes",
+      "ru": "нижнее белье"
+    },
+    {
+      "text": "gallery",
+      "lemma": "gallery",
+      "meaning": "a place where art or photos are shown",
+      "ru": "галерея"
+    },
+    {
+      "text": "architect",
+      "lemma": "architect",
+      "meaning": "a person who designs buildings",
+      "ru": "архитектор"
+    },
+    {
+      "text": "motorcycle",
+      "lemma": "motorcycle",
+      "meaning": "a vehicle with two wheels and an engine",
+      "ru": "мотоцикл"
+    },
+    {
+      "text": "traveled",
+      "lemma": "travel",
+      "meaning": "went to different places",
+      "ru": "путешествовать"
+    },
+    {
+      "text": "impressive",
+      "lemma": "impressive",
+      "meaning": "making you feel admiration",
+      "ru": "впечатляющий"
+    },
+    {
+      "text": "recommendation",
+      "lemma": "recommendation",
+      "meaning": "advice about something good to do or try",
+      "ru": "рекомендация"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in an old style, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "teenage",
+      "lemma": "teenage",
+      "meaning": "between 13 and 19 years old",
+      "ru": "подростковый"
+    },
+    {
+      "text": "sample",
+      "lemma": "sample",
+      "meaning": "a small piece of food to try",
+      "ru": "пробный кусочек"
+    },
+    {
+      "text": "effectively",
+      "lemma": "effectively",
+      "meaning": "in fact, in practice",
+      "ru": "по сути"
+    },
+    {
+      "text": "expanded",
+      "lemma": "expand",
+      "meaning": "grew bigger",
+      "ru": "расшириться"
+    },
+    {
+      "text": "drama",
+      "lemma": "drama",
+      "meaning": "a lot of excitement or fuss about something",
+      "ru": "драма"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "something nice you do for someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "easily",
+      "lemma": "easily",
+      "meaning": "without much effort or trouble",
+      "ru": "легко"
+    }
+  ],
+  "retell_points": [
+    "Maya books a whole trip herself and feels proud",
+    "She lands and sees boats and a lighthouse instead of mountains",
+    "Priya laughs: Maya booked Portland, Maine",
+    "Maya meets Frank and follows his recommendations",
+    "She flies to Oregon and Priya teases her"
+  ],
+  "questions": [
+    "Have you ever made a mistake while booking a trip? What happened?",
+    "Do you like traveling alone, or do you prefer going with friends? Why?",
+    "What would you do if you landed in the wrong city?"
+  ]
+}

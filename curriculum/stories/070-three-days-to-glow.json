@@ -1,0 +1,176 @@
+{
+  "id": "three-days-to-glow",
+  "order": 70,
+  "title": "Three Days to Glow",
+  "level": "B1",
+  "unit_id": "health-and-habits",
+  "summary": "Maya buys a detox powder after seeing an ad online. Leo, her nurse roommate, explains why it's not magic, and a walk with Mr. Daniels and Biscuit turns out to be a much better plan.",
+  "paragraphs": [
+    "One Monday morning, Maya was eating toast and scrolling on her phone when an ad appeared. The headline said, \"Flush Out Toxins in Just Three Days!\" Under it was a woman on a mountain, smiling like she'd won the lottery. \"Okay, I'm sold,\" Maya said to nobody. Forty dollars later, a bag of green powder was on its way to her apartment.",
+    "Three days later, she stood at the kitchen counter, mixing the powder into a glass of water. Leo walked in from his night shift, still in his scrubs. \"What is that?\" he asked. \"Detox powder. It's gonna change my life.\" She took a sip and made a face. \"Oh no. It tastes like a lawn. It's stuck to my tongue.\"",
+    "Leo picked up the bag and read the label. \"Fiber, some herbs, and a lot of sugar. And this one substance in here will keep you in the bathroom all day.\" \"But the ad says it removes chemicals from my body!\" \"Maya, everything's a chemical. Even water.\" He laughed. \"Look, it's probably not poison, but your liver already does this for free. I've seen people end up in the ER after crazy cleanses.\"",
+    "Maya read the tiny words at the bottom of the page. \"Results may vary.\" \"Of course they do,\" Leo said. She checked the reviews again. Every single one was five stars, and they all sounded the same. \"Somebody invented these reviews, didn't they?\" \"Possibly. Honestly, if something promises everything in three days, you should generally just reject it.\" Maya dropped onto the couch. \"I feel so dumb.\" \"Don't. Advertising is made to attract tired people.\"",
+    "\"So what should I do instead?\" she asked. \"Boring stuff. Sleep, water, real food, and moving around. It's pretty standard advice, but it works.\" Leo opened the fridge. \"It's the continuous small habits that beat a three-day trick. Sleep is a big factor, too. You were up until two again.\" \"Ugh. Boring.\" \"I'll make you a grain bowl. Then you can be bored and full.\"",
+    "The next morning, Maya ran into Mr. Daniels and his dog, Biscuit, outside. \"Walking again?\" she asked. \"Every day for thirty years,\" he said. \"It's old-fashioned, but my knees used to be really painful, and walking fixed them. Come with us.\" So she did. Biscuit pulled her towards a huge puddle, jumped in, and came out covered in mud. He ran around like a monkey, and Mr. Daniels laughed so hard he had to stop walking. \"He always entertains me,\" he said.",
+    "A week later, Maya was walking outdoors for thirty minutes every morning. She was sleeping better, and she had more energy. Even an insect landing on her arm didn't bother her. Priya noticed at work. \"You look great. What's your secret?\" \"A walk, a grain bowl, and a dog covered in mud.\"",
+    "That night, Leo threw the powder in the trash. Biscuit sniffed the bag once and walked away. \"See?\" Leo said. \"Even the dog isn't buying it.\""
+  ],
+  "glossary": [
+    {
+      "text": "headline",
+      "lemma": "headline",
+      "meaning": "the big title of an article or ad",
+      "ru": "заголовок"
+    },
+    {
+      "text": "appeared",
+      "lemma": "appear",
+      "meaning": "suddenly showed up on the screen",
+      "ru": "появилась"
+    },
+    {
+      "text": "attracting",
+      "lemma": "attract",
+      "meaning": "making someone interested",
+      "ru": "привлекать"
+    },
+    {
+      "text": "advertising",
+      "lemma": "advertising",
+      "meaning": "ads that try to make you buy things",
+      "ru": "реклама"
+    },
+    {
+      "text": "tongue",
+      "lemma": "tongue",
+      "meaning": "the soft part inside your mouth that tastes",
+      "ru": "язык"
+    },
+    {
+      "text": "substance",
+      "lemma": "substance",
+      "meaning": "a type of material or ingredient",
+      "ru": "вещество"
+    },
+    {
+      "text": "chemicals",
+      "lemma": "chemical",
+      "meaning": "a substance made by or used in chemistry",
+      "ru": "химикаты"
+    },
+    {
+      "text": "poison",
+      "lemma": "poison",
+      "meaning": "something that can seriously hurt or kill you",
+      "ru": "яд"
+    },
+    {
+      "text": "invented",
+      "lemma": "invent",
+      "meaning": "made up something that isn't true",
+      "ru": "выдумал"
+    },
+    {
+      "text": "Possibly",
+      "lemma": "possibly",
+      "meaning": "maybe",
+      "ru": "возможно"
+    },
+    {
+      "text": "generally",
+      "lemma": "generally",
+      "meaning": "in most cases",
+      "ru": "как правило"
+    },
+    {
+      "text": "reject",
+      "lemma": "reject",
+      "meaning": "say no to, not accept",
+      "ru": "отвергать"
+    },
+    {
+      "text": "standard",
+      "lemma": "standard",
+      "meaning": "normal and common",
+      "ru": "стандартный"
+    },
+    {
+      "text": "Continuous",
+      "lemma": "continuous",
+      "meaning": "happening again and again without stopping",
+      "ru": "постоянный"
+    },
+    {
+      "text": "factor",
+      "lemma": "factor",
+      "meaning": "one thing that affects a result",
+      "ru": "фактор"
+    },
+    {
+      "text": "grain",
+      "lemma": "grain",
+      "meaning": "seeds like rice or wheat used as food",
+      "ru": "злаки"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from the past, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "painful",
+      "lemma": "painful",
+      "meaning": "hurting a lot",
+      "ru": "болезненный"
+    },
+    {
+      "text": "towards",
+      "lemma": "towards",
+      "meaning": "in the direction of",
+      "ru": "к, в сторону"
+    },
+    {
+      "text": "mud",
+      "lemma": "mud",
+      "meaning": "wet, soft dirt",
+      "ru": "грязь"
+    },
+    {
+      "text": "monkey",
+      "lemma": "monkey",
+      "meaning": "an animal that jumps and climbs a lot",
+      "ru": "обезьяна"
+    },
+    {
+      "text": "entertains",
+      "lemma": "entertain",
+      "meaning": "makes someone laugh and have fun",
+      "ru": "развлекает"
+    },
+    {
+      "text": "outdoors",
+      "lemma": "outdoors",
+      "meaning": "outside, not inside a building",
+      "ru": "на улице"
+    },
+    {
+      "text": "insect",
+      "lemma": "insect",
+      "meaning": "a small animal like a fly or ant",
+      "ru": "насекомое"
+    }
+  ],
+  "retell_points": [
+    "Maya sees an ad for a detox powder and buys it",
+    "The powder tastes awful, and Leo reads the label",
+    "Leo explains the ad is fake and gives simple advice",
+    "Maya walks with Mr. Daniels and Biscuit, who jumps in the mud",
+    "A week later she feels better and Leo throws the powder away"
+  ],
+  "questions": [
+    "Have you ever bought something because of an ad and then regretted it?",
+    "What simple habit helps you feel better during the day?",
+    "What would you do if a friend wanted to try a crazy health trend?"
+  ]
+}

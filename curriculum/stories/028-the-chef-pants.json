@@ -1,0 +1,183 @@
+{
+  "id": "the-chef-pants",
+  "order": 28,
+  "title": "The Chef Pants",
+  "level": "B1",
+  "unit_id": "travel-and-trips",
+  "summary": "Maya packs in a hurry for a cave trip with Priya and finds Leo's chef pants in her bag. She ends up wearing them underground, and they get her more attention than she expected.",
+  "paragraphs": [
+    "Maya and Priya drove eight hours from Austin to Carlsbad Caverns in New Mexico. Priya had planned the trip for months, and she even had the tickets saved on her tablet. Maya packed ten minutes before they left. \"Did you bring warm clothes?\" Priya asked. \"It's only fifty-six degrees down there.\" \"Yep, I'm all set,\" Maya said.",
+    "They got to the hotel around midnight. Maya opened her bag and froze. Inside was a pair of black-and-white checkered pants. \"These aren't mine,\" she said. \"These are Leo's chef pants!\"",
+    "Priya laughed so hard she had to sit down. \"How did that happen?\" \"We share the dryer. I grabbed the wrong pile.\" Maya checked the bag again. \"I only have shorts.\" \"Everything's closed, so we can't replace anything tonight,\" Priya said. \"Well, at least they're clean.\" \"This is an awful plan,\" Maya said. \"It's the only plan.\"",
+    "In the morning, Maya found a little pin on the pocket. It said \"Kiss the Cook.\" She groaned, but Priya just shrugged. \"Hey, they're practical. They're warm, and they have a lot of pockets.\"",
+    "The tour started at nine. The guide, Ranger Dana, was a New Mexico native and a real professional. \"Watch your step,\" she told the group. \"The floor's wet, and some of the rocks are sharp.\" They walked down into the underground cave. It was huge, cold and quiet, and the lights reflected in little pools of water. Maya forgot about her pants for a minute. \"Wow,\" she whispered. \"This place is ancient.\" \"Millions of years old,\" Priya said. \"I wonder who found it first.\"",
+    "Then a man behind them tapped Maya's shoulder. \"Sorry, are you the chef? Is the lunchroom down here open?\" \"There's a lunchroom?\" Maya asked. \"Yeah, it's pretty convenient. It's right by the elevator.\" \"Oh. I'm only the chef on weekends,\" Maya said. \"I'm not really qualified for caves.\" Priya had to look at the wall so she wouldn't laugh.",
+    "At the end of the tour, a woman with a big camera came over. \"Hi! I'm a photographer for a travel magazine. The contrast between your pants and the dark rock is amazing. Can I take your picture?\" \"Sure, my pleasure,\" Maya said. She put her hands on her hips like a model. \"Very fashionable,\" the woman said, and she took about twenty photos. Maya felt ridiculous, although honestly, she kind of loved it.",
+    "In the car, Maya texted a picture to Leo. \"Your pants are famous.\" \"Those are my work pants!\" he wrote back. \"Please tell me there's no cave dust on them.\" \"Maybe a little.\" \"If they end up in a headline, I want credit,\" he wrote.",
+    "Maya laughed. \"Honestly, best trip ever.\" \"That's the spirit,\" Priya said. \"But next time, I'm checking your bag.\""
+  ],
+  "glossary": [
+    {
+      "text": "tablet",
+      "lemma": "tablet",
+      "meaning": "a flat touch-screen computer, bigger than a phone",
+      "ru": "планшет"
+    },
+    {
+      "text": "pants",
+      "lemma": "pants",
+      "meaning": "clothing for your legs, trousers",
+      "ru": "штаны"
+    },
+    {
+      "text": "chef",
+      "lemma": "chef",
+      "meaning": "a person who cooks professionally in a restaurant",
+      "ru": "шеф-повар"
+    },
+    {
+      "text": "replace",
+      "lemma": "replace",
+      "meaning": "get a new one to use instead of the old one",
+      "ru": "заменить"
+    },
+    {
+      "text": "least",
+      "lemma": "least",
+      "meaning": "used in 'at least' to say one good thing in a bad situation",
+      "ru": "по крайней мере"
+    },
+    {
+      "text": "awful",
+      "lemma": "awful",
+      "meaning": "very bad",
+      "ru": "ужасный"
+    },
+    {
+      "text": "pin",
+      "lemma": "pin",
+      "meaning": "a small badge you attach to clothes",
+      "ru": "значок"
+    },
+    {
+      "text": "practical",
+      "lemma": "practical",
+      "meaning": "useful and good for real life",
+      "ru": "практичный"
+    },
+    {
+      "text": "tour",
+      "lemma": "tour",
+      "meaning": "a trip where a guide shows you a place",
+      "ru": "экскурсия"
+    },
+    {
+      "text": "native",
+      "lemma": "native",
+      "meaning": "born in a place, from that place",
+      "ru": "уроженец"
+    },
+    {
+      "text": "professional",
+      "lemma": "professional",
+      "meaning": "doing a job with real skill, as a career",
+      "ru": "профессионал"
+    },
+    {
+      "text": "sharp",
+      "lemma": "sharp",
+      "meaning": "with a thin edge or point that can cut",
+      "ru": "острый"
+    },
+    {
+      "text": "underground",
+      "lemma": "underground",
+      "meaning": "below the surface of the earth",
+      "ru": "подземный"
+    },
+    {
+      "text": "reflected",
+      "lemma": "reflect",
+      "meaning": "sent light back so you can see an image",
+      "ru": "отражались"
+    },
+    {
+      "text": "ancient",
+      "lemma": "ancient",
+      "meaning": "extremely old, from a very long time ago",
+      "ru": "древний"
+    },
+    {
+      "text": "wonder",
+      "lemma": "wonder",
+      "meaning": "to ask yourself a question, to be curious",
+      "ru": "интересно, гадать"
+    },
+    {
+      "text": "convenient",
+      "lemma": "convenient",
+      "meaning": "easy to use or close by",
+      "ru": "удобный"
+    },
+    {
+      "text": "qualified",
+      "lemma": "qualified",
+      "meaning": "having the training or skills for a job",
+      "ru": "квалифицированный"
+    },
+    {
+      "text": "photographer",
+      "lemma": "photographer",
+      "meaning": "a person who takes pictures, often as a job",
+      "ru": "фотограф"
+    },
+    {
+      "text": "contrast",
+      "lemma": "contrast",
+      "meaning": "a clear difference between two things next to each other",
+      "ru": "контраст"
+    },
+    {
+      "text": "pleasure",
+      "lemma": "pleasure",
+      "meaning": "'my pleasure' means 'happy to do it'",
+      "ru": "с удовольствием"
+    },
+    {
+      "text": "fashionable",
+      "lemma": "fashionable",
+      "meaning": "popular and stylish right now",
+      "ru": "модный"
+    },
+    {
+      "text": "although",
+      "lemma": "although",
+      "meaning": "but, even though",
+      "ru": "хотя"
+    },
+    {
+      "text": "headline",
+      "lemma": "headline",
+      "meaning": "the big title of a news story",
+      "ru": "заголовок"
+    },
+    {
+      "text": "spirit",
+      "lemma": "spirit",
+      "meaning": "'That's the spirit' means a good, positive attitude",
+      "ru": "настрой, дух"
+    }
+  ],
+  "retell_points": [
+    "Maya packs in a hurry and drives to Carlsbad Caverns with Priya",
+    "At the hotel, she finds Leo's chef pants in her bag instead of her own",
+    "She wears them on the underground tour and a man thinks she's the chef",
+    "A photographer asks to take her picture",
+    "Maya texts Leo and Priya says she'll check Maya's bag next time"
+  ],
+  "questions": [
+    "Have you ever forgotten something important when you packed for a trip? What happened?",
+    "What would you do if you found someone else's clothes in your bag on vacation?",
+    "Do you like to plan a trip carefully like Priya, or pack at the last minute like Maya?"
+  ]
+}

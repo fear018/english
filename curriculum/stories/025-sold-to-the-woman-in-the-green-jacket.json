@@ -1,0 +1,141 @@
+{
+  "id": "sold-to-the-woman-in-the-green-jacket",
+  "order": 25,
+  "title": "Sold to the Woman in the Green Jacket",
+  "level": "B2",
+  "unit_id": "places-i-love",
+  "summary": "Maya goes to her favorite Saturday market just for coffee, but a wave across the room turns into a forty-dollar bid on a box of junk. With help from Mr. Daniels, the junk turns out to be worth a lot more than that.",
+  "paragraphs": [
+    "Maya's favorite place in her neighborhood is the Saturday market. You walk through a short tunnel under the old rail line, and then you're in a huge industrial building that used to be a bakery. Now it's full of food stalls, plants, and vintage stuff, and on weekends it's kind of a destination for the whole city. Honestly, it's the one place where she never feels like she's running late.",
+    "This Saturday, Mr. Daniels was standing near the coffee stand with Biscuit. \"Maya! Perfect timing. They're having an auction in the back. We're raising money for a new fence around the community garden.\" \"I'm just here for coffee,\" Maya said. \"Everybody says that.\" He grinned. \"Come on. The mayor's running it.\"",
+    "She followed him, mostly because Biscuit was already pulling her that way. The mayor was up front holding a wooden hammer like she'd been doing this her whole life. Maya had one rule: don't touch anything, don't move, don't bid. Money had been pretty tight lately. Then she saw her old college friend across the room and waved at her. Big wave. Both arms.",
+    "\"SOLD!\" the mayor shouted. \"Forty dollars to the woman in the green jacket!\" Maya looked down at her jacket. It was green. \"No. No, no, no.\" \"Congratulations,\" Mr. Daniels said, trying not to laugh. \"You just bought a pile of old electronics.\"",
+    "It was a cardboard box full of cables, a broken lamp, and something that looked like a hollow metal brick. \"Forty dollars for this?\" Maya said. \"I came for a latte!\" \"Hold on.\" Mr. Daniels pulled the brick out and turned it over, and his whole face changed. \"This is a 1950s tube radio. Look at the dial. What a beauty.\" \"It looks like trash.\" \"Give me one afternoon. I ran the science club for thirty years, and we used to fix these. It's pretty much my only area of expertise.\"",
+    "So that afternoon, Maya's kitchen table turned into a repair shop. Mr. Daniels had a tiny screwdriver and his reading glasses on. Maya held the flashlight. Biscuit slept on her foot. Leo came home from his night shift and stopped in the doorway. \"Why is there a pile of junk on my table?\" \"It's not junk,\" Maya said. \"It's a radio. I think. I bought it by accident.\" \"Of course you did.\" He put the kettle on. \"Is it safe to plug in?\"",
+    "\"Give me two minutes,\" Mr. Daniels said. He changed one little part, plugged it in, and waited. First there was a crackle. Then a voice came out, warm and a little old-fashioned, calling a baseball game. Nobody said anything for a second. Mr. Daniels just smiled and shook his head. \"My dad had one just like it,\" he said quietly.",
+    "\"Keep it,\" Maya said right away. \"Seriously. You did all the work.\" \"No, no. You paid for it.\" He thought about it. \"Tell you what. Let's give it back to the auction next month. A fixed radio is worth a lot more than a box of cables. That's a lot of fence.\" \"Deal,\" Maya said. \"But I'm keeping my hands in my pockets next time.\"",
+    "The next Saturday, she walked through the tunnel again, bought her coffee, and didn't wave at anybody."
+  ],
+  "glossary": [
+    {
+      "text": "rail",
+      "lemma": "rail",
+      "meaning": "the train tracks; a train line",
+      "ru": "железная дорога"
+    },
+    {
+      "text": "tunnel",
+      "lemma": "tunnel",
+      "meaning": "a long passage under something, like a road or tracks",
+      "ru": "туннель"
+    },
+    {
+      "text": "industrial",
+      "lemma": "industrial",
+      "meaning": "related to factories and big buildings for making things",
+      "ru": "промышленный"
+    },
+    {
+      "text": "stalls",
+      "lemma": "stall",
+      "meaning": "small tables or booths where people sell things",
+      "ru": "прилавки"
+    },
+    {
+      "text": "destination",
+      "lemma": "destination",
+      "meaning": "a place people choose to go to",
+      "ru": "популярное место"
+    },
+    {
+      "text": "auction",
+      "lemma": "auction",
+      "meaning": "a public sale where people bid and the highest price wins",
+      "ru": "аукцион"
+    },
+    {
+      "text": "fence",
+      "lemma": "fence",
+      "meaning": "a wall-like barrier around a yard or garden",
+      "ru": "забор"
+    },
+    {
+      "text": "mayor",
+      "lemma": "mayor",
+      "meaning": "the elected leader of a city",
+      "ru": "мэр"
+    },
+    {
+      "text": "lately",
+      "lemma": "lately",
+      "meaning": "in the last few weeks or months",
+      "ru": "в последнее время"
+    },
+    {
+      "text": "pile",
+      "lemma": "pile",
+      "meaning": "a messy heap of things",
+      "ru": "куча"
+    },
+    {
+      "text": "electronics",
+      "lemma": "electronics",
+      "meaning": "devices like radios, phones, and computers",
+      "ru": "электроника"
+    },
+    {
+      "text": "hollow",
+      "lemma": "hollow",
+      "meaning": "empty inside",
+      "ru": "пустотелый"
+    },
+    {
+      "text": "expertise",
+      "lemma": "expertise",
+      "meaning": "special skill or knowledge in a subject",
+      "ru": "опыт, знания"
+    },
+    {
+      "text": "tight",
+      "lemma": "tight",
+      "meaning": "with very little money to spare",
+      "ru": "туго (с деньгами)"
+    },
+    {
+      "text": "bid",
+      "lemma": "bid",
+      "meaning": "offer an amount of money at an auction",
+      "ru": "делать ставку"
+    },
+    {
+      "text": "beauty",
+      "lemma": "beauty",
+      "meaning": "something really nice or impressive (informal)",
+      "ru": "красавец, прелесть"
+    },
+    {
+      "text": "crackle",
+      "lemma": "crackle",
+      "meaning": "a short, dry noise like static",
+      "ru": "треск"
+    },
+    {
+      "text": "vintage",
+      "lemma": "vintage",
+      "meaning": "old and valued for its style or quality",
+      "ru": "винтажный"
+    }
+  ],
+  "retell_points": [
+    "Maya goes to her favorite Saturday market and runs into Mr. Daniels, who tells her about the auction",
+    "She waves at a friend and accidentally wins a box of old electronics for forty dollars",
+    "Mr. Daniels recognizes a 1950s radio inside and offers to fix it",
+    "They repair it in Maya's kitchen, and the radio plays a baseball game",
+    "They decide to give the radio back to the auction to raise money for the garden fence"
+  ],
+  "questions": [
+    "Have you ever bought something by accident? What happened?",
+    "What's your favorite market or shop to just walk around in, and why do you like it?",
+    "If you could fix up one old thing from your family, what would it be?"
+  ]
+}

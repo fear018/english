@@ -1,0 +1,187 @@
+{
+  "id": "ten-years-from-now",
+  "order": 20,
+  "title": "Ten Years From Now",
+  "level": "B1",
+  "unit_id": "future-changing-world",
+  "summary": "Sam has to interview three people about life in ten years for his last class. Maya and Mr. Daniels give him big ideas and a few tips, and then Sam's own answer gets him in trouble.",
+  "paragraphs": [
+    "Sam came by Maya's apartment on Sunday with his laptop. \"I need your help,\" he said. \"It's for my last class on campus before I graduate. I have to ask three people what life will be like in ten years.\"\n\"Okay, but I only have twenty minutes. I'm already late.\"\n\"You're always late.\" He put his smartphone on the table and hit record. \"Question one: What's going to change?\"",
+    "Maya thought about it. \"Work, for sure. Half my team is remote already. In ten years I could live in the mountains and design apps from my kitchen. Location won't matter much.\"\n\"What about AI?\"\n\"It's going to be everywhere. I'd strongly advise you to learn how to use it. It won't take every job, but people who can use it will get the good ones. The reality is, nobody really knows. I'd recommend starting a small project this summer, so you have something to show.\"\nSam made an uncomfortable face. \"That's kind of scary.\"\n\"A little. It's kind of exciting, too.\"",
+    "They took the phone next door to Mr. Daniels, who was sitting on his porch with Biscuit. \"Ten years?\" he said. \"I'll be eighty! When I was your age, everybody said we'd have flying cars by now. I'm still waiting. Now billions of people carry a computer in their pocket, and I still use a flip phone.\"\n\"So what do you hope changes?\"\n\"Cities. Fewer cars, more trains and bikes, cleaner fuel. Everybody complains about gas prices.\" Biscuit sneezed. \"See? Biscuit agrees.\"",
+    "\"My generation is supposed to have it hard,\" Sam said. \"Among my friends, nobody knows what job they'll have.\"\n\"Every generation hears that,\" Mr. Daniels said. \"I taught high school for thirty-five years, and I always encouraged my kids to ask questions. The curious ones did fine. Stay active, keep learning, and you'll be prepared for almost anything. And stay in contact with people who teach you things.\"\nSam wrote that down. \"Can I ask about money? Right now I have eleven dollars.\"\n\"Eleven?\" Maya said. \"Last week you had four.\"\n\"I got a tip at work.\"",
+    "\"Here's another tip,\" Mr. Daniels said. \"Don't invest everything in the next big trend. Save a little every month, even when your salary is small.\"",
+    "\"Okay, who's the third person?\" Maya asked.\n\"Me,\" Sam said. \"I have to answer my own questions.\" He looked at the phone. \"In ten years, I want a job I'm keen on, an apartment with a real couch, and...\"\n\"And?\"\n\"I want to be the guy who lends money, not the guy who asks for it.\"\nMaya laughed. \"Then start by paying back the forty dollars you owe me.\"\n\"Forty? I thought it was twenty.\"\n\"Forty.\"\nMr. Daniels's reaction was a huge laugh, and Biscuit started barking.",
+    "On Friday, Sam texted them both. \"Got an A! The professor said my interviews were honest and funny. Her favorite part was the couch.\"\nMaya's reply came fast: \"Great. Now pay me.\"\n\"I set a reminder on my phone,\" Sam wrote. \"Ten years from now: lend Maya forty bucks.\"\n\"Try next Friday,\" she wrote back."
+  ],
+  "glossary": [
+    {
+      "text": "campus",
+      "lemma": "campus",
+      "meaning": "the land and buildings of a college",
+      "ru": "кампус"
+    },
+    {
+      "text": "graduate",
+      "lemma": "graduate",
+      "meaning": "finish college and get a degree",
+      "ru": "окончить университет"
+    },
+    {
+      "text": "smartphone",
+      "lemma": "smartphone",
+      "meaning": "a cell phone that works like a small computer",
+      "ru": "смартфон"
+    },
+    {
+      "text": "remote",
+      "lemma": "remote",
+      "meaning": "working from home, not in an office",
+      "ru": "удалённый"
+    },
+    {
+      "text": "Location",
+      "lemma": "location",
+      "meaning": "the place where something or someone is",
+      "ru": "местоположение"
+    },
+    {
+      "text": "strongly",
+      "lemma": "strongly",
+      "meaning": "in a very serious, firm way",
+      "ru": "настоятельно"
+    },
+    {
+      "text": "advise",
+      "lemma": "advise",
+      "meaning": "tell someone what you think they should do",
+      "ru": "советовать"
+    },
+    {
+      "text": "reality",
+      "lemma": "reality",
+      "meaning": "the way things really are",
+      "ru": "реальность"
+    },
+    {
+      "text": "recommend",
+      "lemma": "recommend",
+      "meaning": "suggest something as a good idea",
+      "ru": "рекомендовать"
+    },
+    {
+      "text": "uncomfortable",
+      "lemma": "uncomfortable",
+      "meaning": "worried or not relaxed",
+      "ru": "неловкий"
+    },
+    {
+      "text": "billions",
+      "lemma": "billion",
+      "meaning": "a very large number, a thousand million",
+      "ru": "миллиарды"
+    },
+    {
+      "text": "fuel",
+      "lemma": "fuel",
+      "meaning": "gas or other energy that makes cars go",
+      "ru": "топливо"
+    },
+    {
+      "text": "generation",
+      "lemma": "generation",
+      "meaning": "people born around the same time",
+      "ru": "поколение"
+    },
+    {
+      "text": "Among",
+      "lemma": "among",
+      "meaning": "in a group of people",
+      "ru": "среди"
+    },
+    {
+      "text": "encouraged",
+      "lemma": "encourage",
+      "meaning": "gave someone confidence to do something",
+      "ru": "поощрять"
+    },
+    {
+      "text": "active",
+      "lemma": "active",
+      "meaning": "busy and full of energy",
+      "ru": "активный"
+    },
+    {
+      "text": "prepared",
+      "lemma": "prepared",
+      "meaning": "ready for what might happen",
+      "ru": "готовый"
+    },
+    {
+      "text": "contact",
+      "lemma": "contact",
+      "meaning": "communication with someone",
+      "ru": "связь"
+    },
+    {
+      "text": "tip",
+      "lemma": "tip",
+      "meaning": "extra money customers give for good service",
+      "ru": "чаевые"
+    },
+    {
+      "text": "invest",
+      "lemma": "invest",
+      "meaning": "put money into something to make more money",
+      "ru": "вкладывать деньги"
+    },
+    {
+      "text": "trend",
+      "lemma": "trend",
+      "meaning": "something that many people are doing right now",
+      "ru": "тренд"
+    },
+    {
+      "text": "salary",
+      "lemma": "salary",
+      "meaning": "fixed pay for a job",
+      "ru": "зарплата"
+    },
+    {
+      "text": "keen",
+      "lemma": "keen",
+      "meaning": "very interested and excited about something",
+      "ru": "увлечённый"
+    },
+    {
+      "text": "lends",
+      "lemma": "lend",
+      "meaning": "gives money to someone for a short time",
+      "ru": "одалживать"
+    },
+    {
+      "text": "reaction",
+      "lemma": "reaction",
+      "meaning": "what someone says or does after something happens",
+      "ru": "реакция"
+    },
+    {
+      "text": "reply",
+      "lemma": "reply",
+      "meaning": "an answer to a message",
+      "ru": "ответ"
+    }
+  ],
+  "retell_points": [
+    "Sam has to interview three people about life in ten years for his last class",
+    "Maya talks about remote work and AI, and Mr. Daniels hopes for better cities",
+    "Mr. Daniels tells Sam to keep learning and save money",
+    "Sam answers his own questions and says he wants to lend money, not ask for it",
+    "Maya reminds him that he owes her forty dollars"
+  ],
+  "questions": [
+    "What do you think will change the most in your life in the next ten years?",
+    "Have you ever used AI or a new technology for work or study? How was it?",
+    "What advice would you give to someone who's just about to graduate?"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "the-storm-and-the-sailing-lesson",
+  "order": 24,
+  "title": "The Storm and the Sailing Lesson",
+  "level": "B1",
+  "unit_id": "weekend-plans",
+  "summary": "Maya books a sailing lesson as a birthday gift for her broke little brother, but a storm cancels it. They spend the rainy day cooking and planning a vacation, and the rescheduled lesson ends with a splash.",
+  "paragraphs": [
+    "Maya had booked a sailing lesson for Saturday morning. It was a birthday treat for her brother, Sam. He's 21, he's in college, and he's always broke, so a free gift was the best kind. Maya had been excited about it all week.",
+    "On Friday morning, her roommate Leo walked into the kitchen, still in his scrubs after a night shift at the ER.\n\"Did you see the weather?\" he asked. \"We've got a string of storms coming. Strong wind all day tomorrow.\"\n\"No way. It said sunny on Monday.\"\n\"Yeah, well, it changed. And please don't get sick, okay? Half the ER has the flu.\"",
+    "Maya's phone buzzed. The sailing school had just announced on their website that all Saturday lessons were canceled. You could move to Sunday if you wanted.\n\"Ugh. I'm in such a bad mood now.\"\n\"Take Sunday,\" Leo said. \"It's supposed to be sunny.\"\n\"Fine. But what are we gonna do tomorrow?\"",
+    "Sam showed up that afternoon with a bag of dirty laundry. When Maya told him the news, he looked really bummed.\n\"So I'm not a sailor yet?\"\n\"Sunday,\" she said.\n\"Okay. I've been practicing knots all week, you know.\"\n\"Sure you have.\"\n\"I'm serious! I watched, like, two videos.\"",
+    "Saturday morning, the rain came down hard. Leo had the day off, so he put on an apron.\n\"I'm making chili. You two are on chopping duty.\"\n\"Is that really necessary?\" Sam asked.\n\"If you want to eat, yes.\"\nSo they made it a competition. Whoever chopped their onions faster won, and Leo was the judge. Sam won, but he cried the whole time.\n\"My secret addition is a little chocolate,\" Leo said.\n\"That sounds like a weird experiment.\"\n\"Just trust me.\"\nHe served three bowls. Sam had two.",
+    "Later, they sat on the couch with Maya's laptop while the thunder rumbled outside.\n\"Okay, so what about your next vacation?\" Sam asked.\n\"I want to see a castle in Scotland,\" Maya said. \"A real one.\"\n\"I want to ski in Colorado.\"\n\"Skiing is extremely expensive, Sam.\"\n\"Then you're paying.\"\nMaya found a flight to Scotland with a good discount. The departure was in April. Then Sam grabbed the laptop.\n\"Wait. Scotland has ski resorts. Look!\"\n\"No way.\"\n\"Way.\"\n\"Okay, you've convinced me,\" Maya said.\nLeo laughed from the kitchen. \"Meanwhile, I'll be here, working.\"",
+    "On Sunday, the sky was blue. Maya and Sam got to the lake early. The only issue was a lack of wind, so the boat moved really slowly. Their instructor showed Sam how to hold the rope.\n\"Now don't let go,\" she said.\nSam let go. The boat turned, and a second later he was in the water.\n\"I'm innocent!\" he yelled. \"The rope did it!\"\n\"Congratulations,\" the instructor said. \"Now you're a real sailor. Everybody falls in once.\"\nMaya was laughing so hard she couldn't talk.\n\"Worth it,\" Sam said, dripping. \"It was free.\""
+  ],
+  "glossary": [
+    {
+      "text": "treat",
+      "lemma": "treat",
+      "meaning": "a special thing you give someone to make them happy",
+      "ru": "угощение, подарок"
+    },
+    {
+      "text": "sailing",
+      "lemma": "sail",
+      "meaning": "moving on water in a boat with a sail",
+      "ru": "парусный спорт"
+    },
+    {
+      "text": "string of storms",
+      "lemma": "string",
+      "meaning": "a number of similar things, one after another",
+      "ru": "череда"
+    },
+    {
+      "text": "flu",
+      "lemma": "flu",
+      "meaning": "a common illness with fever, cough, and body aches",
+      "ru": "грипп"
+    },
+    {
+      "text": "announced",
+      "lemma": "announce",
+      "meaning": "told people something officially",
+      "ru": "объявили"
+    },
+    {
+      "text": "mood",
+      "lemma": "mood",
+      "meaning": "the way you feel at a certain time",
+      "ru": "настроение"
+    },
+    {
+      "text": "sailor",
+      "lemma": "sailor",
+      "meaning": "a person who sails boats",
+      "ru": "моряк, яхтсмен"
+    },
+    {
+      "text": "necessary",
+      "lemma": "necessary",
+      "meaning": "something you really need to do",
+      "ru": "необходимый"
+    },
+    {
+      "text": "competition",
+      "lemma": "competition",
+      "meaning": "a game where people try to win",
+      "ru": "соревнование"
+    },
+    {
+      "text": "judge",
+      "lemma": "judge",
+      "meaning": "the person who decides who wins",
+      "ru": "судья"
+    },
+    {
+      "text": "addition",
+      "lemma": "addition",
+      "meaning": "something extra that you put in",
+      "ru": "добавка"
+    },
+    {
+      "text": "experiment",
+      "lemma": "experiment",
+      "meaning": "a new thing you try to see what happens",
+      "ru": "эксперимент"
+    },
+    {
+      "text": "served",
+      "lemma": "serve",
+      "meaning": "put food on plates or in bowls for people",
+      "ru": "подал (на стол)"
+    },
+    {
+      "text": "castle",
+      "lemma": "castle",
+      "meaning": "a big old stone building where kings or nobles lived",
+      "ru": "замок"
+    },
+    {
+      "text": "ski",
+      "lemma": "ski",
+      "meaning": "to slide over snow on long thin boards",
+      "ru": "кататься на лыжах"
+    },
+    {
+      "text": "extremely",
+      "lemma": "extremely",
+      "meaning": "very, very much",
+      "ru": "крайне"
+    },
+    {
+      "text": "discount",
+      "lemma": "discount",
+      "meaning": "a lower price than usual",
+      "ru": "скидка"
+    },
+    {
+      "text": "departure",
+      "lemma": "departure",
+      "meaning": "the time when a plane or trip leaves",
+      "ru": "вылет, отъезд"
+    },
+    {
+      "text": "convinced",
+      "lemma": "convince",
+      "meaning": "made someone agree or believe something",
+      "ru": "убедил"
+    },
+    {
+      "text": "Meanwhile",
+      "lemma": "meanwhile",
+      "meaning": "at the same time as something else",
+      "ru": "а пока"
+    },
+    {
+      "text": "issue",
+      "lemma": "issue",
+      "meaning": "a problem",
+      "ru": "проблема"
+    },
+    {
+      "text": "lack",
+      "lemma": "lack",
+      "meaning": "not having enough of something",
+      "ru": "нехватка"
+    },
+    {
+      "text": "innocent",
+      "lemma": "innocent",
+      "meaning": "not guilty, didn't do anything wrong",
+      "ru": "невиновный"
+    }
+  ],
+  "retell_points": [
+    "Maya books a sailing lesson as a birthday treat for Sam",
+    "A storm forecast cancels the Saturday lesson, so they move it to Sunday",
+    "Leo, Maya, and Sam cook chili in a chopping competition",
+    "They plan their next vacation: a castle in Scotland and skiing",
+    "On Sunday Sam falls into the lake and calls himself innocent"
+  ],
+  "questions": [
+    "Have you ever had a weekend plan canceled because of the weather? What did you do instead?",
+    "What would you do on a rainy Saturday at home with friends or family?",
+    "If you could take a vacation next month, would you pick a castle, a ski trip, or something else? Why?"
+  ]
+}

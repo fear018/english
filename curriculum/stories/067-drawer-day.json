@@ -1,0 +1,151 @@
+{
+  "id": "drawer-day",
+  "order": 67,
+  "title": "Drawer Day",
+  "level": "B2",
+  "unit_id": "tech-daily-life",
+  "summary": "Maya's screen time report shocks her, so Leo bets her she can't leave her phone in a drawer all day. When she thinks something urgent is waiting, she has to ask Mr. Daniels for help.",
+  "paragraphs": [
+    "Maya stared at her phone and groaned. \"Nine hours and twelve minutes,\" she said. \"That's my daily average this week. It's been creeping upwards for a month.\"",
+    "Leo was at the counter, still in his scrubs after a night shift, making coffee. \"Nine hours? That's like a full-time job plus a part-time one.\"",
+    "\"A lot of it's work!\" \"Is it, though? What's the top app?\"",
+    "She tapped the screen and winced. \"Okay, a shopping app. And then a video app. It's retail therapy, all right? I had a rough week.\"",
+    "\"I'll make you a deal,\" Leo said. \"Your phone goes in the kitchen drawer until six tonight. If you make it, I'll cook my famous lasagna. If you don't, you do the dishes for a week.\"",
+    "\"Easy. Day one of my recovery.\" She hesitated. \"Wait, what if something urgent comes up?\" \"On a Sunday?\" Leo said. \"Nobody needs you that badly.\"",
+    "She took a sip of coffee and made a face. \"Ugh, this is so bitter.\" \"Same beans as always,\" Leo said. \"You just never taste it because you're scrolling.\"",
+    "Maya rolled her eyes, but she dropped the phone in the drawer. \"Fine. Temporarily, I'm a new person.\"",
+    "By ten, her hand kept going to her pocket on its own. It was totally automatic. To distract herself, she cleaned her room and found numerous boxes she'd never even opened. \"Wow,\" she muttered. \"Past Maya has a problem.\"",
+    "Then, around noon, she froze with a sock in her hand. Priya was supposed to send the final slides for Monday's big presentation. As an attachment. On her phone.",
+    "\"Oh no.\" She looked at the kitchen. Leo was asleep on the couch, and the drawer was right there. It would be so easy to cheat. But after thinking it over, she grabbed her keys and went next door. Mr. Daniels was on his porch with Biscuit, humming something.",
+    "\"Mr. Daniels, can I borrow your computer? I can't use my phone today. It's a long story.\" \"A bet?\" He grinned. \"Come on in. Just don't judge the computer. My nephew swapped out a component last year, and it works fine.\"",
+    "The computer was huge and old-fashioned, and it took forever to start. Maya looked around while she waited. On the table sat a tiny flip phone. \"You really still use that?\" \"Calls and texts, that's it. You'd think that would drive me crazy, but honestly, it's the opposite. For instance, I actually finish my crossword now.\" He laughed. \"And I never miss choir. We do a spring concert annually, and my fellow singers would kill me.\"",
+    "Finally she logged in. Priya's email was right at the top, sent Friday night. *Slides attached! No rush, look at them Monday morning. And go outside this weekend, seriously.*",
+    "Maya burst out laughing. \"It wasn't urgent at all.\" \"Most things aren't,\" said Mr. Daniels. \"Under the circumstances, you want to take Biscuit for a walk?\"",
+    "They walked for almost two hours. Without her phone in her hand, Maya noticed things. The trees on the corner were turning orange. A little kid was learning to ride a bike. Biscuit sniffed every single mailbox.",
+    "At six, she opened the drawer. Sixty-three notifications. \"Sixty-three,\" she said, \"and none of them mattered.\"",
+    "The whole kitchen smelled like garlic. Leo was pulling a lasagna out of the oven. \"Told you.\" \"Okay, okay. You win. Well, I win. Whatever.\" She sat down. \"Honestly, this was a big improvement over my usual Sunday.\"",
+    "\"So we do this every week?\" \"Deal,\" Maya said. \"But only until six.\""
+  ],
+  "glossary": [
+    {
+      "text": "upwards",
+      "lemma": "upwards",
+      "meaning": "going higher over time",
+      "ru": "вверх, растёт"
+    },
+    {
+      "text": "part-time job",
+      "lemma": "part-time",
+      "meaning": "a job with fewer hours than a full job",
+      "ru": "подработка"
+    },
+    {
+      "text": "therapy",
+      "lemma": "therapy",
+      "meaning": "something that helps you feel better, like shopping when you're sad",
+      "ru": "терапия"
+    },
+    {
+      "text": "urgent",
+      "lemma": "urgent",
+      "meaning": "needing attention right away",
+      "ru": "срочный"
+    },
+    {
+      "text": "bitter",
+      "lemma": "bitter",
+      "meaning": "having a strong, sharp, not sweet taste",
+      "ru": "горький"
+    },
+    {
+      "text": "Temporarily",
+      "lemma": "temporarily",
+      "meaning": "for a short time only",
+      "ru": "временно"
+    },
+    {
+      "text": "automatic",
+      "lemma": "automatic",
+      "meaning": "done without thinking",
+      "ru": "автоматический"
+    },
+    {
+      "text": "distract",
+      "lemma": "distract",
+      "meaning": "take your attention away from something",
+      "ru": "отвлечь"
+    },
+    {
+      "text": "numerous",
+      "lemma": "numerous",
+      "meaning": "many",
+      "ru": "множество"
+    },
+    {
+      "text": "attachment",
+      "lemma": "attachment",
+      "meaning": "a file sent with an email",
+      "ru": "вложение"
+    },
+    {
+      "text": "component",
+      "lemma": "component",
+      "meaning": "a part inside a machine",
+      "ru": "деталь"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an earlier time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "instance",
+      "lemma": "instance",
+      "meaning": "an example (used in 'for instance')",
+      "ru": "пример"
+    },
+    {
+      "text": "choir",
+      "lemma": "choir",
+      "meaning": "a group of people who sing together",
+      "ru": "хор"
+    },
+    {
+      "text": "annually",
+      "lemma": "annually",
+      "meaning": "once every year",
+      "ru": "ежегодно"
+    },
+    {
+      "text": "fellow",
+      "lemma": "fellow",
+      "meaning": "sharing the same group or activity with you",
+      "ru": "коллега, товарищ"
+    },
+    {
+      "text": "circumstances",
+      "lemma": "circumstance",
+      "meaning": "the facts and conditions of a situation",
+      "ru": "обстоятельства"
+    },
+    {
+      "text": "recovery",
+      "lemma": "recovery",
+      "meaning": "getting better after a problem or bad habit",
+      "ru": "выздоровление"
+    }
+  ],
+  "retell_points": [
+    "Maya sees her huge screen time number",
+    "Leo bets her she can't leave her phone in a drawer until six",
+    "She thinks Priya's slides are urgent and goes to Mr. Daniels",
+    "She uses his old computer and finds Priya's email wasn't urgent",
+    "She walks Biscuit and wins the bet"
+  ],
+  "questions": [
+    "Have you ever checked your screen time? Was the number a surprise?",
+    "What would you do if you had to leave your phone at home for a whole day?",
+    "Do you think old-fashioned phones like Mr. Daniels's flip phone are better in some ways? Why or why not?"
+  ]
+}

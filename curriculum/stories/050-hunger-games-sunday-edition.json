@@ -1,0 +1,171 @@
+{
+  "id": "hunger-games-sunday-edition",
+  "order": 50,
+  "title": "Hunger Games, Sunday Edition",
+  "level": "B1",
+  "unit_id": "health-and-habits",
+  "summary": "Sam tries a trendy fasting plan he found online, and it goes badly. Leo, an ER nurse, steps in with pancakes and some common sense.",
+  "paragraphs": [
+    "Sam showed up at the apartment around noon on Sunday. He looked pale, and he was holding a giant water bottle like it was a baby. Maya was hunting for her keys, as usual.",
+    "\"Whoa, you look terrible,\" she said.\n\"Thanks. I'm doing intermittent fasting,\" Sam said. \"I haven't eaten since last night.\"\n\"Why?\"\n\"This guy online says you should only eat during a six-hour window. His video is really educational. Plus, food's expensive.\"\nMaya laughed. \"Of course it is.\"",
+    "Sam dropped onto the couch. He even had a document on his phone with a fasting schedule. \"Today my diet consists of water and hope,\" he said. \"I'm fighting a headache, and I have a mathematics test tomorrow. But I feel fine, except for the shaky hands.\"",
+    "The front door opened. Leo walked in, still in his scrubs after a long night shift in the ER.\n\"Who's shaky?\" he asked.\n\"Sam,\" Maya said. \"He's fasting.\"\nLeo looked at him. \"Okay. What symptoms do you have?\"\n\"Headache. Dizzy. Kind of shaky.\"\n\"Those are symptoms of 'you need to eat.'\"",
+    "\"The guy has a million followers,\" Sam said. \"He's an authority.\"\n\"He's a guy with a ring light.\" Leo put his bag down. \"Last month a guy fainted at my gym and ended up with a head injury. He hadn't eaten all day. You have to protect your brain, man. It burns a lot of energy.\"\nSam sighed. \"I have to attend a review session at two. And my stomach is punishing me.\"\n\"That's the natural consequence of skipping breakfast,\" Maya said.",
+    "\"Do you mind if I cook?\" Leo asked. \"I'd rather make food than watch you faint.\"\n\"I'm not gonna say no,\" Sam said. He was never shy about free food.\nTwenty minutes later, there was a tower of pancakes on the table, plus eggs and fruit. The kitchen smelled pleasant, like butter and coffee. Sam ate four pancakes without saying a word. Maya stole one.",
+    "Leo pointed at the energy drink sticking out of Sam's backpack. \"That's a sugar bomb, by the way. Your blood sugar rises, then it crashes.\"\n\"Okay, okay,\" Sam said.\n\"Look, I'm not saying fasting is evil. Some people do it with a doctor. But you have to separate the facts from the internet stuff. Honestly, the old-fashioned way works: three meals and some sleep.\"",
+    "\"Therefore, the experiment is over,\" Maya said in a fake lawyer voice.\n\"Experiment over,\" Sam said. \"I feel human again.\"\n\"Eggs, rice, beans,\" Leo said. \"Cheap, and it works.\" He wrote it on a sticky note and stuck it on Sam's forehead.",
+    "On Monday night, Sam texted them: \"Got an A on the test. Ate breakfast. Thank you, Leo.\"\nMaya typed back, \"I told you so.\" Then she realized she'd lost her keys again."
+  ],
+  "glossary": [
+    {
+      "text": "educational",
+      "lemma": "educational",
+      "meaning": "teaching you something useful",
+      "ru": "познавательный"
+    },
+    {
+      "text": "document",
+      "lemma": "document",
+      "meaning": "a file with written information",
+      "ru": "документ"
+    },
+    {
+      "text": "consists of",
+      "lemma": "consist",
+      "meaning": "is made up of",
+      "ru": "состоит из"
+    },
+    {
+      "text": "fighting",
+      "lemma": "fighting",
+      "meaning": "trying hard to get rid of something",
+      "ru": "бороться с"
+    },
+    {
+      "text": "mathematics",
+      "lemma": "mathematics",
+      "meaning": "math, the school subject with numbers",
+      "ru": "математика"
+    },
+    {
+      "text": "except",
+      "lemma": "except",
+      "meaning": "but not including",
+      "ru": "кроме"
+    },
+    {
+      "text": "symptoms",
+      "lemma": "symptom",
+      "meaning": "a sign that your body has a problem",
+      "ru": "симптомы"
+    },
+    {
+      "text": "authority",
+      "lemma": "authority",
+      "meaning": "an expert people trust",
+      "ru": "авторитет"
+    },
+    {
+      "text": "injury",
+      "lemma": "injury",
+      "meaning": "physical damage to your body",
+      "ru": "травма"
+    },
+    {
+      "text": "protect",
+      "lemma": "protect",
+      "meaning": "keep safe from harm",
+      "ru": "защищать"
+    },
+    {
+      "text": "burns",
+      "lemma": "burn",
+      "meaning": "uses up energy",
+      "ru": "сжигает"
+    },
+    {
+      "text": "attend",
+      "lemma": "attend",
+      "meaning": "go to an event or class",
+      "ru": "посещать"
+    },
+    {
+      "text": "punishing",
+      "lemma": "punish",
+      "meaning": "making you suffer for something you did",
+      "ru": "наказывать"
+    },
+    {
+      "text": "consequence",
+      "lemma": "consequence",
+      "meaning": "a result of something you did",
+      "ru": "последствие"
+    },
+    {
+      "text": "mind",
+      "lemma": "mind",
+      "meaning": "feel bothered by something",
+      "ru": "возражать"
+    },
+    {
+      "text": "shy",
+      "lemma": "shy",
+      "meaning": "nervous or embarrassed with other people",
+      "ru": "стесняться"
+    },
+    {
+      "text": "tower",
+      "lemma": "tower",
+      "meaning": "a tall pile of things",
+      "ru": "башня"
+    },
+    {
+      "text": "pleasant",
+      "lemma": "pleasant",
+      "meaning": "nice and enjoyable",
+      "ru": "приятный"
+    },
+    {
+      "text": "bomb",
+      "lemma": "bomb",
+      "meaning": "something with a huge, bad effect (slang)",
+      "ru": "бомба"
+    },
+    {
+      "text": "rises",
+      "lemma": "rise",
+      "meaning": "goes up",
+      "ru": "растёт"
+    },
+    {
+      "text": "separate",
+      "lemma": "separate",
+      "meaning": "figure out the difference between two things",
+      "ru": "отделять"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "traditional, from the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "Therefore",
+      "lemma": "therefore",
+      "meaning": "so, as a result",
+      "ru": "следовательно"
+    }
+  ],
+  "retell_points": [
+    "Sam shows up pale and says he's doing intermittent fasting",
+    "Leo comes home from his shift and hears Sam's symptoms",
+    "Leo explains the risks and cooks a big breakfast",
+    "Sam admits the experiment is over and feels better",
+    "Sam gets an A on his test after eating breakfast"
+  ],
+  "questions": [
+    "Have you ever tried a health trend you found online? How did it go?",
+    "What do you usually eat in a day, and would you change anything?",
+    "If a friend was skipping meals to save money, what would you say to them?"
+  ]
+}

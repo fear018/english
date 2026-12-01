@@ -1,0 +1,136 @@
+{
+  "id": "dont-toss-that-lamp",
+  "order": 33,
+  "title": "Don't Toss That Lamp",
+  "level": "B2",
+  "unit_id": "objects-and-gifts",
+  "summary": "Maya is about to throw away her flickering old desk lamp when Mr. Daniels stops her and fixes it. Then her brother Sam shows up and reminds her where the lamp came from.",
+  "paragraphs": [
+    "Maya was standing next to the dumpster behind their building on Saturday morning, holding her old desk lamp. The light had been flickering for weeks, and the base wobbled every time she touched it. \"Okay, buddy,\" she said. \"It's been real.\"",
+    "\"Hold on, don't toss that!\" Mr. Daniels was coming up the sidewalk with his dog, Biscuit. \"What's wrong with it?\"",
+    "\"It's dead,\" Maya said. \"It flickers, it wobbles, it's not stable at all. I lose my concentration every time it blinks. I'll just get a new one. There's an affordable one at Target for fifteen bucks.\"",
+    "\"Fifteen bucks for something that'll quit on you in a year.\" He took the lamp and turned it over. \"Brass base. They don't make these anymore. I bet it's just a loose wire in the circuit. Come on, I'll take a look.\"",
+    "On his porch, he laid out a few tiny screwdrivers on a towel, and Biscuit lay down on Maya's foot. \"I taught physics for thirty-four years,\" Mr. Daniels said. \"Honestly, half the job was telling kids that stuff isn't broken, it's just disconnected.\"",
+    "\"That's pretty wise for a guy holding a screwdriver,\" Maya said. \"It's not rocket science,\" he said. \"It works on toasters, too.\"",
+    "Right then, Sam came up the street with a laundry bag over his shoulder. He does his laundry at Maya's every Saturday because the machines in his dorm cost money. He stopped and stared at the porch. \"Wait. Is that my lamp?\"",
+    "\"It's my lamp. You gave it to me.\" \"For your graduation! I mowed lawns for three entire weekends to buy that!\" \"You paid twelve dollars for it at a garage sale.\" \"Twelve dollars was a fortune to me! I was fourteen! Were you seriously throwing it away?\"",
+    "\"My roommate Leo has this new policy,\" Maya said. \"If you haven't used something in a year, it goes. Everything has to go in one of two categories: keep or toss.\"",
+    "\"And you put my lamp in toss?\" \"It was flickering!\" Sam laughed. \"Okay, that's fair.\" Maya sighed. \"It's still the most memorable gift I got that year. I did my whole portfolio under that light. It's kind of a whole chapter of my life.\"",
+    "\"Found it,\" Mr. Daniels said. \"A wire came loose inside the switch. Two minutes with the soldering iron.\" He plugged it in, and the light came on, warm and steady, with no flicker at all. \"No damage to the base, either, just a scratch. I guess it depends on how you define broken.\"",
+    "\"That's it?\" Maya said. \"That's the whole problem?\" \"Sometimes the fix is a lot smaller than the problem.\"",
+    "Maya felt kind of bad. \"Okay, I'm sorry, Sam. I'm keeping it. For real.\" \"Good, because I can't afford to buy you another one.\" Sam grinned. \"My phone battery's at two percent, and my phone's the most valuable thing I own.\"",
+    "\"If you need a lamp for your dorm,\" Mr. Daniels said, \"there's a thrift store on South Congress. They had three lamps for five bucks each last month, and I get a senior discount. I'll go with you and test them.\"",
+    "\"Deal. Do you take payment in pizza?\" \"Sure. And I forbid you both to throw anything else away without asking me first.\"",
+    "That night, Maya put the lamp back on her newly cleaned desk and stuck a note on the base: \"Do NOT throw away. Sam gave it to me.\" Then she sent him a photo. He answered in about ten seconds: \"Told you it was a great gift.\""
+  ],
+  "glossary": [
+    {
+      "text": "stable",
+      "lemma": "stable",
+      "meaning": "steady and not likely to move or fall",
+      "ru": "устойчивый"
+    },
+    {
+      "text": "concentration",
+      "lemma": "concentration",
+      "meaning": "the ability to focus your attention on something",
+      "ru": "концентрация"
+    },
+    {
+      "text": "affordable",
+      "lemma": "affordable",
+      "meaning": "cheap enough for most people to buy",
+      "ru": "недорогой"
+    },
+    {
+      "text": "circuit",
+      "lemma": "circuit",
+      "meaning": "the path that electricity travels through in a device",
+      "ru": "электрическая цепь"
+    },
+    {
+      "text": "rocket science",
+      "lemma": "rocket",
+      "meaning": "used in 'not rocket science': not hard to understand",
+      "ru": "ничего сложного"
+    },
+    {
+      "text": "entire",
+      "lemma": "entire",
+      "meaning": "whole, complete",
+      "ru": "целый"
+    },
+    {
+      "text": "policy",
+      "lemma": "policy",
+      "meaning": "a rule that someone decides to follow",
+      "ru": "правило"
+    },
+    {
+      "text": "categories",
+      "lemma": "category",
+      "meaning": "groups that things are put into",
+      "ru": "категории"
+    },
+    {
+      "text": "memorable",
+      "lemma": "memorable",
+      "meaning": "easy to remember because it is special",
+      "ru": "запоминающийся"
+    },
+    {
+      "text": "chapter",
+      "lemma": "chapter",
+      "meaning": "a period of your life, like a part of a book",
+      "ru": "глава"
+    },
+    {
+      "text": "damage",
+      "lemma": "damage",
+      "meaning": "harm that makes something worse or broken",
+      "ru": "повреждение"
+    },
+    {
+      "text": "define",
+      "lemma": "define",
+      "meaning": "to say exactly what a word or idea means",
+      "ru": "определять"
+    },
+    {
+      "text": "battery",
+      "lemma": "battery",
+      "meaning": "the part that stores power in a phone",
+      "ru": "батарея"
+    },
+    {
+      "text": "senior discount",
+      "lemma": "senior",
+      "meaning": "a cheaper price for older people",
+      "ru": "скидка для пенсионеров"
+    },
+    {
+      "text": "forbid",
+      "lemma": "forbid",
+      "meaning": "to say that someone must not do something",
+      "ru": "запрещать"
+    },
+    {
+      "text": "newly",
+      "lemma": "newly",
+      "meaning": "very recently",
+      "ru": "недавно"
+    }
+  ],
+  "retell_points": [
+    "Maya tries to throw her flickering lamp away",
+    "Mr. Daniels stops her and fixes it on his porch",
+    "Sam shows up and says he gave her that lamp",
+    "The fix is easy, and Maya promises to keep it",
+    "Maya puts a note on the lamp and texts Sam"
+  ],
+  "questions": [
+    "Have you ever almost thrown away something that turned out to be worth keeping?",
+    "Do you prefer buying new things or second-hand ones? Why?",
+    "What's a gift you got that matters a lot to you, and why?"
+  ]
+}

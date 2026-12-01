@@ -1,0 +1,154 @@
+{
+  "id": "gray-on-gray",
+  "order": 23,
+  "title": "Gray on Gray",
+  "level": "B2",
+  "unit_id": "work",
+  "summary": "Maya is sure her food bank app is ready for Friday's demo. Then her tired roommate Leo can't find the main button, and she has to fix it fast.",
+  "paragraphs": [
+    "Maya had a big demonstration coming up on Friday. Her team was building an app for Austin Table, a local food bank, and her assignment was the sign-up screen. Families could pick a weekly pickup time and see the nutrition info for each box.",
+    "\"It's pretty much done,\" she told Priya on Tuesday. \"I just have to show it to somebody.\" Priya looked up from her color-coded planner. \"Have you tested it thoroughly with real people?\" \"I've tested it with multiple people.\" \"Who?\" \"...Me. Multiple times.\" \"Maya.\"",
+    "On Wednesday morning, Leo got home at 7:45, still in his scrubs. He was reaching for the eggs when Maya jumped in front of the fridge. \"Two minutes. Please. Pretend you're signing up for a food box.\" \"I just worked twelve hours.\" \"I'll make the coffee. And I'll wash the pan.\"",
+    "\"Fine.\" He took her phone and tapped around for almost a minute. \"Okay, I picked Thursday at five. Now what? Is it broken?\"",
+    "\"No, you just have to hit Activate.\" \"Where?\" Leo squinted. \"That tiny gray thing? It's not exactly visible. I thought the app froze.\" Maya stared at the screen. \"It's gray on gray.\" \"Yep. And I read tiny labels all day for a living. People expect an app to be obvious nowadays.\"",
+    "At work, Maya had to confess everything to Priya. \"Good,\" Priya said. \"Better now than in front of the director.\" \"Please don't say 'I told you so.'\" \"I'm not. I'm just thinking it really loudly.\"",
+    "They spent all of Thursday fixing it. Maya made the button big and bright green, which matched the food bank's brand colors. Priya typed rapidly and added a Spanish option that translates every screen. She even had a spare charger in her bag, because of course she did.",
+    "On Friday, Ms. Alvarez, the director, sat down in the conference room with her arms crossed. Halfway through, Maya's laptop froze for a second. She kept talking, and it came back. Then Ms. Alvarez picked up the test phone and hit the green button on the first try. \"Oh, that's easy,\" she said. \"Quick question, though. A lot of our clients are homeless, so a phone isn't always an option.\"",
+    "Maya didn't panic this time. \"We could integrate a text-message option and let volunteers sign people up at the door.\" \"That would be a huge boost.\" Ms. Alvarez smiled. \"Honestly, this exceeds what we asked for. I'll send the contract over today.\"",
+    "In the hallway, Maya let out a long breath. Priya just held up her hand for a high five. That night, Maya texted Leo: \"We got the approval!!\" He sent back a photo of a plate of eggs. \"Cool. You owe me breakfast.\" On Saturday she tried making pancakes. The first batch was black. Leo walked into the kitchen, looked at the smoke, and took the spatula out of her hand. \"Stick to apps,\" he said. \"Fair. But I'm testing the next batch on you.\""
+  ],
+  "glossary": [
+    {
+      "text": "demonstration",
+      "lemma": "demonstration",
+      "meaning": "a presentation that shows how something works",
+      "ru": "демонстрация"
+    },
+    {
+      "text": "assignment",
+      "lemma": "assignment",
+      "meaning": "a piece of work you are given to do",
+      "ru": "задание"
+    },
+    {
+      "text": "weekly",
+      "lemma": "weekly",
+      "meaning": "happening once a week",
+      "ru": "еженедельный"
+    },
+    {
+      "text": "nutrition",
+      "lemma": "nutrition",
+      "meaning": "information about the healthy value of food",
+      "ru": "питательность"
+    },
+    {
+      "text": "thoroughly",
+      "lemma": "thoroughly",
+      "meaning": "very carefully and completely",
+      "ru": "тщательно"
+    },
+    {
+      "text": "multiple",
+      "lemma": "multiple",
+      "meaning": "more than one, many",
+      "ru": "несколько"
+    },
+    {
+      "text": "activate",
+      "lemma": "activate",
+      "meaning": "turn on or start something",
+      "ru": "активировать"
+    },
+    {
+      "text": "visible",
+      "lemma": "visible",
+      "meaning": "easy to see",
+      "ru": "заметный"
+    },
+    {
+      "text": "Nowadays",
+      "lemma": "nowadays",
+      "meaning": "in these times, at the present",
+      "ru": "в наше время"
+    },
+    {
+      "text": "confess",
+      "lemma": "confess",
+      "meaning": "admit something you feel bad about",
+      "ru": "признаться"
+    },
+    {
+      "text": "brand",
+      "lemma": "brand",
+      "meaning": "the name and look of a company",
+      "ru": "бренд"
+    },
+    {
+      "text": "rapidly",
+      "lemma": "rapidly",
+      "meaning": "very fast",
+      "ru": "быстро"
+    },
+    {
+      "text": "translate",
+      "lemma": "translate",
+      "meaning": "change words into another language",
+      "ru": "переводить"
+    },
+    {
+      "text": "spare",
+      "lemma": "spare",
+      "meaning": "extra, kept in case you need it",
+      "ru": "запасной"
+    },
+    {
+      "text": "homeless",
+      "lemma": "homeless",
+      "meaning": "having no home to live in",
+      "ru": "бездомный"
+    },
+    {
+      "text": "integrate",
+      "lemma": "integrate",
+      "meaning": "add something so it works as part of a system",
+      "ru": "встроить"
+    },
+    {
+      "text": "boost",
+      "lemma": "boost",
+      "meaning": "something that helps increase or improve things",
+      "ru": "толчок, подспорье"
+    },
+    {
+      "text": "exceeds",
+      "lemma": "exceed",
+      "meaning": "is better or more than expected",
+      "ru": "превосходит"
+    },
+    {
+      "text": "contract",
+      "lemma": "contract",
+      "meaning": "a written agreement for work",
+      "ru": "контракт"
+    },
+    {
+      "text": "approval",
+      "lemma": "approval",
+      "meaning": "official permission or a yes",
+      "ru": "одобрение"
+    }
+  ],
+  "retell_points": [
+    "Maya says her app is done but has only tested it on herself",
+    "Tired Leo can't find the tiny gray activate button",
+    "Maya and Priya fix the design and add new features",
+    "Ms. Alvarez likes the demo and asks about people without phones",
+    "Maya gets approval and tries to thank Leo with pancakes"
+  ],
+  "questions": [
+    "Have you ever shown your work to someone and they found a problem you didn't see?",
+    "What do you do when something goes wrong in the middle of a presentation?",
+    "Who do you ask for honest feedback at work or school, and why?"
+  ]
+}

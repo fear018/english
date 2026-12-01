@@ -1,0 +1,154 @@
+{
+  "id": "three-dollars-and-a-fake-text",
+  "order": 27,
+  "title": "Three Dollars and a Fake Text",
+  "level": "B2",
+  "unit_id": "tech-daily-life",
+  "summary": "Sam gets a text saying his sneakers are stuck and he needs to pay a small fee. Mr. Daniels stops him just in time and teaches everyone a simple trick for spotting a fake delivery message.",
+  "paragraphs": [
+    "Sam stood in the kitchen, staring at his cell phone like it had just insulted him. \"Maya, I think I have a financial crisis,\" he said. \"You're always broke,\" Maya said. She was running late, as usual, and hopping around looking for her other shoe. \"No, this is different. My sneakers are stuck.\"",
+    "He had ordered them online, forty bucks on sale, and he'd been saving for weeks. Now a text said: \"Our delivery agent couldn't drop off your package. Pay a $2.99 fee to reschedule.\" There was a link. \"Just pay it,\" Maya said. \"It's three dollars.\" \"That's what I was thinking.\"",
+    "Right then, somebody knocked. Maya opened the door, and there was Mr. Daniels with Biscuit, holding Leo's casserole dish. \"Shh, Leo's asleep,\" Maya whispered. \"He just got off a night shift.\" \"Understood,\" Mr. Daniels whispered back, which was still pretty loud. Then he saw Sam's phone. \"Is that a delivery text? Don't tap that link.\"",
+    "\"Why not?\" Sam asked. \"Because it's fraud. I got the same text last month. I paid the fee, and for three weeks after that there were weird charges on my card. I spent a whole afternoon with a clerk at the bank nearby.\" He shook his head. \"Thirty-five years of teaching teenagers, and a text message got me.\"",
+    "\"No way,\" Maya said. \"It's remarkably common,\" Mr. Daniels said. \"There was even coverage on the news. A spokesman for the post office said they'd never ask for a fee by text. It's a whole campaign, and it's really widespread. Here, I'll demonstrate.\"",
+    "He put on his glasses and held the phone at arm's length. \"First, look at the number. It's totally random. Second, the link. Does that look like a real company to you?\" Sam squinted. \"It says 'delivery-help-now dot co.'\" \"Exactly. A real company wouldn't require you to pay over text. Open the store's app instead.\" Sam did. The app said: \"Out for delivery. Arriving tomorrow.\"",
+    "\"Oh, wow,\" Sam said. \"So nothing's wrong.\" \"Nothing's wrong. They consistently use the same trick. They want you to panic, because the rush is the whole point. Never,\" Mr. Daniels said, tapping the screen to emphasize it, \"pay anything through a link in a text.\" Biscuit sneezed, like he agreed.",
+    "Maya laughed. \"Forgive me for laughing, but I would've paid it too.\" \"Don't feel bad. I can assure you, these people are good at it. Delete the text, block the number, and forward it to 7726. That reports it.\" Sam did all of it, then thanked Mr. Daniels with so much enthusiasm that Biscuit barked. \"You just saved me three dollars!\" \"And your whole card, I bet,\" Mr. Daniels said.",
+    "The next afternoon, the sneakers showed up on the porch. Biscuit was sitting on the box like he was guarding it. Under the door, Mr. Daniels had left an index card. In blue ink, it said: \"Stop. Breathe. Open the app.\"",
+    "Sam stuck it on the fridge with a magnet. Maya read it on her way out, late again. \"I think I need one of these for my own phone,\" she said."
+  ],
+  "glossary": [
+    {
+      "text": "financial",
+      "lemma": "financial",
+      "meaning": "related to money",
+      "ru": "финансовый"
+    },
+    {
+      "text": "crisis",
+      "lemma": "crisis",
+      "meaning": "a very serious problem (said jokingly here)",
+      "ru": "кризис"
+    },
+    {
+      "text": "agent",
+      "lemma": "agent",
+      "meaning": "a person who does a job for a company",
+      "ru": "агент, сотрудник"
+    },
+    {
+      "text": "fraud",
+      "lemma": "fraud",
+      "meaning": "a trick to steal money from people",
+      "ru": "мошенничество"
+    },
+    {
+      "text": "clerk",
+      "lemma": "clerk",
+      "meaning": "an employee who helps customers at a desk or counter",
+      "ru": "сотрудник, клерк"
+    },
+    {
+      "text": "nearby",
+      "lemma": "nearby",
+      "meaning": "close to where you are",
+      "ru": "ближайший"
+    },
+    {
+      "text": "remarkably",
+      "lemma": "remarkably",
+      "meaning": "in a surprising or very noticeable way",
+      "ru": "удивительно"
+    },
+    {
+      "text": "coverage",
+      "lemma": "coverage",
+      "meaning": "news reports about an event or topic",
+      "ru": "освещение в СМИ"
+    },
+    {
+      "text": "spokesman",
+      "lemma": "spokesman",
+      "meaning": "a person who speaks officially for a group or company",
+      "ru": "представитель"
+    },
+    {
+      "text": "campaign",
+      "lemma": "campaign",
+      "meaning": "a planned set of actions to reach a goal",
+      "ru": "кампания"
+    },
+    {
+      "text": "widespread",
+      "lemma": "widespread",
+      "meaning": "happening in many places or to many people",
+      "ru": "широко распространённый"
+    },
+    {
+      "text": "demonstrate",
+      "lemma": "demonstrate",
+      "meaning": "to show how something works",
+      "ru": "показать, продемонстрировать"
+    },
+    {
+      "text": "require",
+      "lemma": "require",
+      "meaning": "to make something necessary; to demand",
+      "ru": "требовать"
+    },
+    {
+      "text": "consistently",
+      "lemma": "consistently",
+      "meaning": "always, in the same way every time",
+      "ru": "постоянно, неизменно"
+    },
+    {
+      "text": "emphasize",
+      "lemma": "emphasize",
+      "meaning": "to show that something is very important",
+      "ru": "подчеркнуть"
+    },
+    {
+      "text": "forgive",
+      "lemma": "forgive",
+      "meaning": "to excuse someone for a small mistake",
+      "ru": "простить"
+    },
+    {
+      "text": "assure",
+      "lemma": "assure",
+      "meaning": "to tell someone firmly that something is true",
+      "ru": "уверять"
+    },
+    {
+      "text": "enthusiasm",
+      "lemma": "enthusiasm",
+      "meaning": "strong, happy excitement",
+      "ru": "энтузиазм"
+    },
+    {
+      "text": "bet",
+      "lemma": "bet",
+      "meaning": "to say you're pretty sure about something",
+      "ru": "держать пари, уверен"
+    },
+    {
+      "text": "ink",
+      "lemma": "ink",
+      "meaning": "colored liquid used in pens",
+      "ru": "чернила"
+    }
+  ],
+  "retell_points": [
+    "Sam gets a text saying his sneakers are stuck and he must pay a fee",
+    "Mr. Daniels stops by and tells him not to tap the link",
+    "He explains he fell for the same fraud last month",
+    "He shows Sam how to check the real app and report the text",
+    "The sneakers arrive the next day and Mr. Daniels leaves a helpful note"
+  ],
+  "questions": [
+    "Have you ever gotten a fake text or email? What did you do?",
+    "What do you do to check if a delivery message is real?",
+    "Do you think older people or younger people fall for online scams more often? Why?"
+  ]
+}

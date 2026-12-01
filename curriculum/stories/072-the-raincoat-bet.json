@@ -1,0 +1,144 @@
+{
+  "id": "the-raincoat-bet",
+  "order": 72,
+  "title": "The Raincoat Bet",
+  "level": "B1",
+  "unit_id": "shopping-and-money",
+  "summary": "Mr. Daniels wants a raincoat for Biscuit, and Maya bets that online shopping will beat the pet store. The two coats show who really got the better deal.",
+  "paragraphs": [
+    "It was a Saturday morning with gray clouds, and Mr. Daniels was standing on his porch with Biscuit. Biscuit looked miserable.\n\"He hates the rain,\" Mr. Daniels told Maya. \"I'm going to get him a raincoat.\"\n\"Easy,\" Maya said. \"I'll order one online right now.\"\n\"Online?\" He shook his head. \"I'm old-fashioned. I like to see things in person.\"",
+    "\"Okay, let's make it a bet,\" Maya said. \"You go to a store, and I'll order online. Whoever gets the better deal wins.\"\nSam was sitting on the steps with a bowl of cereal. \"Can I bet too?\"\n\"With what money?\" Maya asked.\n\"Good point.\" He checked his phone. \"I thought I had eleven dollars. My balance says nine. Forget it.\"",
+    "Maya scrolled for a minute. \"Found one. Bright yellow, highly rated, twenty-four dollars. It ships from abroad, but it'll get here within ten days.\"\n\"Ten days?\" Mr. Daniels said. \"Biscuit could grow a beard by then.\"\n\"It's got free shipping!\"\n\"Free is nice. Dry is nicer.\"",
+    "Mr. Daniels walked to Carla's Pet Shop in the neighborhood, with Biscuit trotting next to him. Carla pulled out three coats.\n\"Let's try them on him properly,\" she said.\nBiscuit stood very still, like he understood the plan. The third coat was dark green and decorated with tiny white bones. It fit perfectly.\n\"Twenty-eight dollars,\" Carla said.\nMr. Daniels dug a sandwich bag out of his pocket. \"I only have coins.\"\nShe laughed. \"Honestly? Make it twenty-five and I'll take the coins.\"",
+    "Ten days later, Maya's package finally showed up. She opened it on the porch and froze. The coat was so big that Biscuit disappeared inside it. And it wasn't yellow. It was neon.\n\"No way,\" Sam said. \"He looks like a banana.\"\n\"The picture was totally different!\" Maya said.\nThe sight of his dog in that coat made Mr. Daniels sit down. He was laughing too hard to talk.\n\"Okay, okay,\" he said. \"That would destroy his dignity. I'm particular about what Biscuit wears. He cares about his appearance.\"",
+    "Maya held up a bag of dog treats. \"Peace offering. You win.\"\n\"That's totally unnecessary,\" Sam said, \"but I'll eat one.\"\n\"Says the guy with nine dollars,\" Maya said.\n\"Nine fifty, actually. Somebody paid me back.\"\nMr. Daniels smiled and scratched Biscuit's ears. \"This is the highlight of my week. Hey, can you do me a favor, Maya? Help me send that banana coat back? The return form is all digital, and I can't find the button.\"\n\"Sure,\" Maya said. \"But I'm paying for the shipping.\"\n\"Deal.\"\nThe first drops of rain started to fall. Biscuit walked down the steps in his green coat like he owned the street."
+  ],
+  "glossary": [
+    {
+      "text": "clouds",
+      "lemma": "cloud",
+      "meaning": "gray shapes in the sky that bring rain",
+      "ru": "облака"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking the old ways, not new technology",
+      "ru": "старомодный"
+    },
+    {
+      "text": "balance",
+      "lemma": "balance",
+      "meaning": "the amount of money in your bank account",
+      "ru": "баланс на счёте"
+    },
+    {
+      "text": "highly",
+      "lemma": "highly",
+      "meaning": "very, to a high level",
+      "ru": "высоко"
+    },
+    {
+      "text": "abroad",
+      "lemma": "abroad",
+      "meaning": "in or to another country",
+      "ru": "из-за границы"
+    },
+    {
+      "text": "within",
+      "lemma": "within",
+      "meaning": "in no more than a certain time",
+      "ru": "в течение"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area near where you live",
+      "ru": "район"
+    },
+    {
+      "text": "properly",
+      "lemma": "properly",
+      "meaning": "in the right way",
+      "ru": "как следует"
+    },
+    {
+      "text": "decorated",
+      "lemma": "decorate",
+      "meaning": "made nicer by adding small pictures or things",
+      "ru": "украшенный"
+    },
+    {
+      "text": "coins",
+      "lemma": "coin",
+      "meaning": "small round pieces of metal money",
+      "ru": "монеты"
+    },
+    {
+      "text": "sight",
+      "lemma": "sight",
+      "meaning": "something you see",
+      "ru": "зрелище"
+    },
+    {
+      "text": "destroy",
+      "lemma": "destroy",
+      "meaning": "ruin completely",
+      "ru": "уничтожить"
+    },
+    {
+      "text": "particular",
+      "lemma": "particular",
+      "meaning": "careful about choices, hard to please",
+      "ru": "разборчивый"
+    },
+    {
+      "text": "Appearance",
+      "lemma": "appearance",
+      "meaning": "how someone or something looks",
+      "ru": "внешний вид"
+    },
+    {
+      "text": "peace",
+      "lemma": "peace",
+      "meaning": "a calm end to an argument (here, a friendly gift)",
+      "ru": "мир"
+    },
+    {
+      "text": "Unnecessary",
+      "lemma": "unnecessary",
+      "meaning": "not needed",
+      "ru": "лишнее"
+    },
+    {
+      "text": "highlight",
+      "lemma": "highlight",
+      "meaning": "the best part",
+      "ru": "главное событие"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a small thing you do to help someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "digital",
+      "lemma": "digital",
+      "meaning": "done on a computer or phone",
+      "ru": "цифровой"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels wants a raincoat for Biscuit, and Maya bets online is better",
+    "Maya orders a yellow coat online, and Mr. Daniels goes to Carla's shop",
+    "Biscuit tries on a green coat that fits, and Mr. Daniels pays with coins",
+    "Maya's coat arrives huge and neon, and everybody laughs",
+    "Maya admits he won and agrees to help with the return"
+  ],
+  "questions": [
+    "Do you like to shop online or in a store? Why?",
+    "Have you ever bought something online that looked different in real life?",
+    "Do you pay with cash, a card, or your phone, and why?"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "friday-quotations",
+  "order": 26,
+  "title": "Friday Quotations",
+  "level": "B1",
+  "unit_id": "people-in-my-life",
+  "summary": "Maya has to make a portrait of someone she admires for a library wall, so she picks her neighbor, Mr. Daniels. At the opening, a surprise visitor tells a story about him.",
+  "paragraphs": [
+    "Maya had a problem. The historic library on Pine Street was putting up a wall called \"People We Admire,\" and everybody had to turn in a portrait and a short summary by Friday. It was Wednesday night, and she had nothing. This time she was determined to finish on time.",
+    "\"Just pick your mom,\" Leo said. He was stirring a big pot of beef stew. \"Everybody picks their mom.\"\n\n\"Sam already did,\" Maya said. \"I want someone different.\"\n\nOutside, Biscuit started barking. Maya looked out the window and saw Mr. Daniels walking by in his old flat cap. \"Oh! Hold on. That's it!\"",
+    "The next morning, she sat on his porch with her sketchbook. Biscuit had mud all over his paws, and he sat down right on her shoe. \"Why would anybody want a picture of me?\" Mr. Daniels asked. \"I'm just an old man with a dog.\" \"You taught history for thirty-eight years. People speak highly of you. Some of your students might still remember you.\" He laughed. \"I'm pretty old-fashioned. I still dislike cell phones, and I used to make everybody write by hand.\"",
+    "\"What are you proudest of?\" Maya asked. He thought about it. \"Every Friday, I wrote a quotation on the board. It became a custom. The kids hated it at first, but by May they were arguing about it. Honestly, every Friday was kind of an adventure. I always kept a supply of chalk in my pocket.\"",
+    "\"Do you remember your favorite one?\" \"'History doesn't care if you're ready.' I told them it was from a Roman emperor. Years later, I found out my book had a bad translation, and the real quote said something totally different. So I guess that one was originally mine.\"",
+    "\"No way!\" Maya said.",
+    "\"Thirty-eight years of Fridays, and I made it up by accident,\" he said. \"Don't put that in the summary.\"",
+    "Maya drew him with chalk dust on his sleeve and Biscuit at his feet. She revised the summary three times. On Friday, she turned everything in with less than two minutes to spare.",
+    "On Saturday, the library was full. Mr. Daniels wore a tie, and Leo brought cookies. A woman with curly hair stopped in front of the portrait and stared. \"Mr. Daniels? Room 214?\" He squinted. \"Angela? Angela Ruiz?\"",
+    "\"I'm a musician now,\" she said. \"I write pop songs. I'm no expert on history, but I still think about your Friday quotations. 'History doesn't care if you're ready.' That was the biggest influence on my first album. I put it in a song.\" Mr. Daniels grinned. \"Even though it came from a bad translation?\" \"Wait, what?\" She stared at him, then burst out laughing. \"Honestly, I like it more now. Anybody can say something that matters.\"",
+    "Leo leaned over to Maya. \"Good pick,\" he whispered. Later, Mr. Daniels borrowed a marker and wrote under the portrait: \"Friday quotation: Be on time. Ask Maya.\" \"Hey!\" Maya said, and everybody laughed."
+  ],
+  "glossary": [
+    {
+      "text": "historic",
+      "lemma": "historic",
+      "meaning": "old and important in history",
+      "ru": "историческая"
+    },
+    {
+      "text": "portrait",
+      "lemma": "portrait",
+      "meaning": "a drawing or painting of a person",
+      "ru": "портрет"
+    },
+    {
+      "text": "admire",
+      "lemma": "admire",
+      "meaning": "to respect and like someone a lot",
+      "ru": "восхищаться"
+    },
+    {
+      "text": "summary",
+      "lemma": "summary",
+      "meaning": "a short text with the main points",
+      "ru": "краткое описание"
+    },
+    {
+      "text": "determined",
+      "lemma": "determined",
+      "meaning": "very serious about doing something",
+      "ru": "полна решимости"
+    },
+    {
+      "text": "beef",
+      "lemma": "beef",
+      "meaning": "meat from a cow",
+      "ru": "говядина"
+    },
+    {
+      "text": "mud",
+      "lemma": "mud",
+      "meaning": "wet, soft dirt",
+      "ru": "грязь"
+    },
+    {
+      "text": "highly",
+      "lemma": "highly",
+      "meaning": "very much, with a lot of respect",
+      "ru": "очень хорошо"
+    },
+    {
+      "text": "might",
+      "lemma": "might",
+      "meaning": "used for something that is possible",
+      "ru": "возможно"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "dislike",
+      "lemma": "dislike",
+      "meaning": "to not like something",
+      "ru": "недолюбливать"
+    },
+    {
+      "text": "quotation",
+      "lemma": "quotation",
+      "meaning": "words that someone said or wrote, repeated by others",
+      "ru": "цитата"
+    },
+    {
+      "text": "custom",
+      "lemma": "custom",
+      "meaning": "something people do regularly, a habit",
+      "ru": "традиция"
+    },
+    {
+      "text": "adventure",
+      "lemma": "adventure",
+      "meaning": "an exciting or unusual experience",
+      "ru": "приключение"
+    },
+    {
+      "text": "supply",
+      "lemma": "supply",
+      "meaning": "an amount of something you keep to use",
+      "ru": "запас"
+    },
+    {
+      "text": "translation",
+      "lemma": "translation",
+      "meaning": "words changed from one language into another",
+      "ru": "перевод"
+    },
+    {
+      "text": "originally",
+      "lemma": "originally",
+      "meaning": "at the start, in the beginning",
+      "ru": "изначально"
+    },
+    {
+      "text": "revised",
+      "lemma": "revise",
+      "meaning": "changed and improved a piece of writing",
+      "ru": "переписала"
+    },
+    {
+      "text": "less",
+      "lemma": "less",
+      "meaning": "a smaller amount of",
+      "ru": "меньше"
+    },
+    {
+      "text": "musician",
+      "lemma": "musician",
+      "meaning": "a person who plays or writes music",
+      "ru": "музыкант"
+    },
+    {
+      "text": "pop",
+      "lemma": "pop",
+      "meaning": "popular music with catchy songs",
+      "ru": "поп-музыка"
+    },
+    {
+      "text": "expert",
+      "lemma": "expert",
+      "meaning": "a person who knows a lot about something",
+      "ru": "эксперт"
+    },
+    {
+      "text": "influence",
+      "lemma": "influence",
+      "meaning": "an effect on how someone thinks or acts",
+      "ru": "влияние"
+    }
+  ],
+  "retell_points": [
+    "Maya needs a portrait of someone she admires and picks Mr. Daniels",
+    "Mr. Daniels tells her about his Friday quotations and the bad translation",
+    "Maya finishes the portrait and turns it in just in time",
+    "A former student, now a musician, says the quotation inspired her",
+    "Mr. Daniels writes a joke under the portrait"
+  ],
+  "questions": [
+    "Who do you admire in your life, and why?",
+    "Did a teacher ever influence you? What did they say or do?",
+    "Have you ever turned something in at the last minute? What happened?"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "the-purple-powder",
+  "order": 30,
+  "title": "The Purple Powder",
+  "level": "B1",
+  "unit_id": "health-and-habits",
+  "summary": "Sam spends sixty dollars he doesn't have on a \"superfood\" powder. Leo reads the label, and Mr. Daniels and Biscuit offer a much cheaper way to get fit.",
+  "paragraphs": [
+    "Sam came over on Saturday with a big purple bag. \"Don't laugh,\" he said. \"It's a superfood powder. It's imported from Peru.\"",
+    "\"How much was it?\" Maya asked.\n\"Sixty dollars.\"\n\"Sam! You're always broke!\"\n\"I know, but I really want to get fit. This stuff is supposed to give me crazy energy.\"",
+    "Leo walked in, still in his scrubs after a night shift. He picked up the bag and read the back. \"'Scientific formula. Used worldwide.' Used by who?\"\n\"By... people?\" Sam said.",
+    "Leo turned the bag around. \"The first ingredient is sugar. Then cocoa, then some leaf powder. It's a mixture of hot chocolate and grass.\"\n\"No way.\"\n\"Two scoops is more sugar than I'd want to consume before breakfast. Ads like this attract broke college students. They know you want a shortcut.\"",
+    "Sam dropped onto the couch. \"Okay, so what's the shortcut, Nurse Leo?\"\n\"There isn't one. Sleep, water, and walking on a daily basis. That's pretty much it.\"\n\"That's so boring. Where's the ambition in that?\"\nMaya laughed. \"Says the guy who just paid sixty dollars for grass.\"",
+    "Then Sam's phone buzzed. \"Wait. My school has a wellness challenge. If you participate for thirty days and walk 8,000 steps a day, you win a hundred-dollar gift card.\"\n\"Now that's a better deal,\" Leo said.\n\"I can't predict if I'll last a week, though.\"",
+    "Outside, Mr. Daniels was sitting on his porch with Biscuit. He had heard the whole thing. \"I'll walk with you every morning,\" he said. \"Biscuit needs it, too. You know, I smoked a pack of cigarettes a day when I was young. Walking was the first habit that actually helped me quit.\"",
+    "The next morning, Sam showed up at seven, yawning. \"This isn't my ideal time to be awake.\"\n\"You'll live,\" Mr. Daniels said. Biscuit made a sudden stop at the first tree and sniffed it for a full minute. \"Be careful, he pulls hard when he sees a squirrel.\"\nSam checked his phone. \"We've been out for twenty minutes and I only have 900 steps.\"\n\"Sniffing is part of the exercise,\" Mr. Daniels said.",
+    "Word spread. By week two, two guys from Sam's dorm had joined the challenge. \"Your attitude is different,\" Maya told him. \"You actually get up early now.\"\n\"I know, it's weird. My current record is 11,000 steps.\"\n\"You're an intelligent guy,\" Leo said. \"You just needed the right plan.\"",
+    "Thirty days later, a gift card came in the mail. Sam waved it around the kitchen. \"A hundred dollars! I can finally buy groceries.\"\n\"Sadly, the purple powder is still in the cupboard,\" Maya said.\n\"Okay, okay, I accept it. No more magic powder.\" Sam grinned. \"But I'm buying Biscuit a treat. It's unfair that he walked just as far as me and got nothing.\"",
+    "\"I respect that,\" Leo said, and he started making Sam a banana smoothie. Outside, Biscuit barked like he understood every word."
+  ],
+  "glossary": [
+    {
+      "text": "imported",
+      "lemma": "import",
+      "meaning": "brought into a country from another country",
+      "ru": "импортный, привезённый"
+    },
+    {
+      "text": "fit",
+      "lemma": "fit",
+      "meaning": "healthy and strong from exercise",
+      "ru": "в форме"
+    },
+    {
+      "text": "Scientific",
+      "lemma": "scientific",
+      "meaning": "based on science",
+      "ru": "научный"
+    },
+    {
+      "text": "worldwide",
+      "lemma": "worldwide",
+      "meaning": "in every part of the world",
+      "ru": "по всему миру"
+    },
+    {
+      "text": "mixture",
+      "lemma": "mixture",
+      "meaning": "two or more things mixed together",
+      "ru": "смесь"
+    },
+    {
+      "text": "consume",
+      "lemma": "consume",
+      "meaning": "eat or drink something",
+      "ru": "употреблять"
+    },
+    {
+      "text": "attract",
+      "lemma": "attract",
+      "meaning": "make people interested or bring them in",
+      "ru": "привлекать"
+    },
+    {
+      "text": "ambition",
+      "lemma": "ambition",
+      "meaning": "a strong wish to do or achieve something",
+      "ru": "амбиция"
+    },
+    {
+      "text": "basis",
+      "lemma": "basis",
+      "meaning": "the way or schedule something is done",
+      "ru": "основа, режим"
+    },
+    {
+      "text": "participate",
+      "lemma": "participate",
+      "meaning": "take part in an activity",
+      "ru": "участвовать"
+    },
+    {
+      "text": "predict",
+      "lemma": "predict",
+      "meaning": "say what will happen in the future",
+      "ru": "предсказать"
+    },
+    {
+      "text": "cigarettes",
+      "lemma": "cigarette",
+      "meaning": "small paper tubes of tobacco that people smoke",
+      "ru": "сигареты"
+    },
+    {
+      "text": "ideal",
+      "lemma": "ideal",
+      "meaning": "perfect or best for you",
+      "ru": "идеальный"
+    },
+    {
+      "text": "sudden",
+      "lemma": "sudden",
+      "meaning": "quick and not expected",
+      "ru": "внезапный"
+    },
+    {
+      "text": "careful",
+      "lemma": "careful",
+      "meaning": "paying attention to avoid problems",
+      "ru": "осторожный"
+    },
+    {
+      "text": "spread",
+      "lemma": "spread",
+      "meaning": "went from person to person",
+      "ru": "распространиться"
+    },
+    {
+      "text": "attitude",
+      "lemma": "attitude",
+      "meaning": "the way you think and feel about things",
+      "ru": "отношение, настрой"
+    },
+    {
+      "text": "current",
+      "lemma": "current",
+      "meaning": "happening or true now",
+      "ru": "нынешний"
+    },
+    {
+      "text": "intelligent",
+      "lemma": "intelligent",
+      "meaning": "smart and good at understanding things",
+      "ru": "умный"
+    },
+    {
+      "text": "mail",
+      "lemma": "mail",
+      "meaning": "letters and packages delivered to your home",
+      "ru": "почта"
+    },
+    {
+      "text": "Sadly",
+      "lemma": "sadly",
+      "meaning": "unfortunately",
+      "ru": "к сожалению"
+    },
+    {
+      "text": "accept",
+      "lemma": "accept",
+      "meaning": "agree that something is true or must happen",
+      "ru": "признать, принять"
+    },
+    {
+      "text": "unfair",
+      "lemma": "unfair",
+      "meaning": "not right or not equal to everyone",
+      "ru": "несправедливый"
+    },
+    {
+      "text": "respect",
+      "lemma": "respect",
+      "meaning": "admire and think well of something",
+      "ru": "уважать"
+    }
+  ],
+  "retell_points": [
+    "Sam buys an expensive superfood powder",
+    "Leo reads the label and says it's mostly sugar",
+    "Sam finds a school walking challenge and Mr. Daniels offers to walk with him",
+    "Sam and Biscuit walk every morning and Sam changes",
+    "Sam wins the gift card and buys Biscuit a treat"
+  ],
+  "questions": [
+    "Have you ever bought something for your health that didn't work?",
+    "What do you do to stay active during the week?",
+    "What would you do if a friend wanted to buy a \"magic\" health product?"
+  ]
+}

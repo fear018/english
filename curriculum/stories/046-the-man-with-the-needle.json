@@ -1,0 +1,188 @@
+{
+  "id": "the-man-with-the-needle",
+  "order": 46,
+  "title": "The Man With the Needle",
+  "level": "B1",
+  "unit_id": "people-in-my-life",
+  "summary": "Sam needs to interview someone he looks up to for a class paper, so he asks his neighbor, Mr. Daniels. He gets a great story, a repaired jacket, and a surprise after the paper comes out.",
+  "paragraphs": [
+    "It was a lazy Saturday morning, but Sam wasn't relaxing. He knocked on Mr. Daniels's door with his phone in one hand and a torn jacket in the other. Biscuit barked twice, then wagged his tail.",
+    "\"Hey, Mr. Daniels. I need a favor,\" Sam said. \"I have a paper due for my literature class. The theme is 'someone you look up to.' Can I interview you?\"\n\"Me?\" Mr. Daniels laughed. \"Certainly! Come in.\"",
+    "The living room had enormous piles of books on every table. Sam sat down and held up his phone. \"I don't need any other equipment, right? Just this?\"\n\"Just that. And no lectures, I promise. I'm retired.\"\n\"Good. This is just an informal chat.\"",
+    "\"So, why did you become a teacher?\" Sam asked.\nMr. Daniels thought for a second. \"My dad worked in a coal mine in West Virginia. When it closed, he was unemployed for almost two years. The town's population dropped by half. It was a huge loss for everybody. We lived in real poverty, Sam. My mom would recycle everything. She made my shirts out of old flour sacks.\"\n\"No way,\" Sam said.\n\"Way. But I had a teacher, Mrs. Hall. She gave me one book a month. That's how I fell in love with literature. I wanted to do that for other kids.\"",
+    "Then he looked at Sam's jacket. \"What happened to that?\"\n\"It caught on a fence. I can't afford a new one right now.\"\n\"Hand it over.\" Mr. Daniels pulled a needle and thread out of a drawer.\n\"You sew?\"\n\"My mom taught me. It's old-fashioned, I know. But it works.\" Biscuit grabbed the sleeve and pulled. \"Biscuit, drop it! Sorry, he thinks it's a game.\"",
+    "While he sewed, Mr. Daniels talked about his thirty-five years in the classroom. \"My first teaching position paid almost nothing. But I wouldn't trade the happiness I got from that job for anything. People always ask about my best memory. It's not a prize or anything. I had a ninth grader who couldn't read. Years later, he sent me a card. It said, 'You were the first person who believed I could.' That's the importance of belief, I think. Kids don't need a perfect teacher. They need one person on their side.\"\nSam stopped typing. \"Can you say that again? My brain's too slow. I want to get it exactly right.\"",
+    "Two weeks later, Sam got an A. Then Maya, a girl from his class and the editor of the campus newspaper, asked to print his paper. The title was \"The Man With the Needle.\" Everyone in the building read it.",
+    "Maya stopped Mr. Daniels in the hallway. \"You're a celebrity! My friend Priya read it at work, and she cried.\"\n\"I'm just an old gentleman with a dog,\" he said. Biscuit barked like he disagreed. \"But honestly, it made me feel like I was back in my youth, standing in front of a class.\"\nSam held up his jacket. \"And it's still holding together.\"\n\"Good,\" Mr. Daniels said. \"Next time, stay away from fences.\""
+  ],
+  "glossary": [
+    {
+      "text": "lazy",
+      "lemma": "lazy",
+      "meaning": "slow and relaxed, without much energy or work",
+      "ru": "ленивый"
+    },
+    {
+      "text": "literature",
+      "lemma": "literature",
+      "meaning": "books, stories and poems, especially as a school subject",
+      "ru": "литература"
+    },
+    {
+      "text": "theme",
+      "lemma": "theme",
+      "meaning": "the main subject or idea of something",
+      "ru": "тема"
+    },
+    {
+      "text": "certainly",
+      "lemma": "certainly",
+      "meaning": "yes, of course (a friendly, strong yes)",
+      "ru": "конечно"
+    },
+    {
+      "text": "enormous",
+      "lemma": "enormous",
+      "meaning": "very, very big",
+      "ru": "огромный"
+    },
+    {
+      "text": "equipment",
+      "lemma": "equipment",
+      "meaning": "the things or tools you need for a job",
+      "ru": "оборудование"
+    },
+    {
+      "text": "lectures",
+      "lemma": "lecture",
+      "meaning": "long talks that tell people what to do or know",
+      "ru": "нотации"
+    },
+    {
+      "text": "informal",
+      "lemma": "informal",
+      "meaning": "relaxed and casual, not official",
+      "ru": "неформальный"
+    },
+    {
+      "text": "coal",
+      "lemma": "coal",
+      "meaning": "black rock that people dig up and burn for energy",
+      "ru": "уголь"
+    },
+    {
+      "text": "unemployed",
+      "lemma": "unemployed",
+      "meaning": "without a job",
+      "ru": "безработный"
+    },
+    {
+      "text": "population",
+      "lemma": "population",
+      "meaning": "the number of people who live in a place",
+      "ru": "население"
+    },
+    {
+      "text": "loss",
+      "lemma": "loss",
+      "meaning": "the sad feeling or damage when you lose something",
+      "ru": "потеря"
+    },
+    {
+      "text": "poverty",
+      "lemma": "poverty",
+      "meaning": "the state of being very poor",
+      "ru": "бедность"
+    },
+    {
+      "text": "recycle",
+      "lemma": "recycle",
+      "meaning": "use something again instead of throwing it away",
+      "ru": "использовать повторно"
+    },
+    {
+      "text": "needle",
+      "lemma": "needle",
+      "meaning": "a thin, sharp tool used with thread for sewing",
+      "ru": "игла"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "belonging to the past, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "position",
+      "lemma": "position",
+      "meaning": "a job at a company or school",
+      "ru": "должность"
+    },
+    {
+      "text": "happiness",
+      "lemma": "happiness",
+      "meaning": "the feeling of being happy",
+      "ru": "счастье"
+    },
+    {
+      "text": "memory",
+      "lemma": "memory",
+      "meaning": "something you remember from the past",
+      "ru": "воспоминание"
+    },
+    {
+      "text": "importance",
+      "lemma": "importance",
+      "meaning": "how much something matters",
+      "ru": "важность"
+    },
+    {
+      "text": "belief",
+      "lemma": "belief",
+      "meaning": "a feeling that something or someone is true or good",
+      "ru": "вера"
+    },
+    {
+      "text": "brain",
+      "lemma": "brain",
+      "meaning": "the part of your head you think with",
+      "ru": "мозг"
+    },
+    {
+      "text": "editor",
+      "lemma": "editor",
+      "meaning": "a person who chooses and fixes articles for a newspaper",
+      "ru": "редактор"
+    },
+    {
+      "text": "celebrity",
+      "lemma": "celebrity",
+      "meaning": "a famous person",
+      "ru": "знаменитость"
+    },
+    {
+      "text": "gentleman",
+      "lemma": "gentleman",
+      "meaning": "a polite, kind man",
+      "ru": "джентльмен"
+    },
+    {
+      "text": "youth",
+      "lemma": "youth",
+      "meaning": "the time when you are young",
+      "ru": "молодость"
+    }
+  ],
+  "retell_points": [
+    "Sam asks Mr. Daniels for an interview for his literature paper",
+    "Mr. Daniels tells about growing up in poverty with a coal miner dad and about Mrs. Hall",
+    "He fixes Sam's torn jacket with a needle while Biscuit plays with the sleeve",
+    "He shares his best memory: a student who finally believed he could read",
+    "Sam's paper gets printed, and Mr. Daniels becomes a small celebrity in the building"
+  ],
+  "questions": [
+    "Who do you look up to, and why?",
+    "Have you ever had a teacher who believed in you? What did they do?",
+    "What's one old-fashioned skill, like sewing or cooking, that you'd like to learn from someone?"
+  ]
+}

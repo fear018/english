@@ -1,0 +1,146 @@
+{
+  "id": "rain-check-on-the-hike",
+  "order": 64,
+  "title": "Rain Check on the Hike",
+  "level": "B1",
+  "unit_id": "weekend-plans",
+  "summary": "Maya and Priya's hiking weekend gets rained out, so they switch plans: pizza on Saturday and an old western at Mr. Daniels' place on Sunday. Then they start planning a real vacation and find a surprise in Maya's drawer.",
+  "paragraphs": [
+    "On Friday at lunch, Priya looked at her phone and frowned. \"Maya, I hate to say it, but the weather's not looking good.\"",
+    "\"For our hike?\" Maya asked.",
+    "\"Yep. If I'm reading this correctly, it's going to rain all day Saturday. Thunder is likely after noon.\"",
+    "\"Seriously? That's so cruel. We've had this planned for a month!\" Maya said.",
+    "\"I know. I even packed a bag already,\" Priya said. \"I have sunflower seeds and everything.\"",
+    "Maya thought for a second. \"Okay, I do have one idea. There's a new pizza place in central Austin with a coal oven. I've wanted to try it forever, but I never booked anything.\"",
+    "Priya laughed. \"I'm all in favor of pizza. Let's do it.\"",
+    "So on Saturday, they sat inside by the window and watched the rain come down. The pizza was incredible. The crust was crispy and a little smoky. \"Okay, personally, I'm not even sad about the hike anymore,\" Maya said with her mouth full.",
+    "\"Don't tell the mountain,\" Priya said.",
+    "When they got home, Mr. Daniels was on his porch with his dog, Biscuit, looking at the sky. \"Hey, you two! Not hiking today?\"",
+    "\"Rain,\" Maya said. \"What about you? Any big plans?\"",
+    "\"I'm hosting a movie afternoon tomorrow,\" he said. \"Old-fashioned western, popcorn, the whole thing. You should come. Biscuit's going to be there, so you can't say no.\"",
+    "Maya looked at Priya. Neither of them was really into westerns, but it sounded kind of peaceful, so they said yes.",
+    "On Sunday, the rain was still coming down. They sat on Mr. Daniels' couch with a huge bowl of popcorn, and Biscuit fell asleep on Maya's feet. \"Honestly, this isn't bad,\" Priya whispered. \"The horses are great.\"",
+    "After the movie, Maya got out her phone. \"Okay, while we're here, let's talk about our next vacation. I'm thinking Lisbon. I found some cheap flights. We'd fly economy, but I don't care.\"",
+    "\"Lisbon would be amazing,\" Priya said. \"I've never been to a foreign country where I couldn't read the signs.\"",
+    "Mr. Daniels looked up. \"Do you guys have passports? Don't get careless about that. Check the date first.\"",
+    "\"Mine's fine,\" Maya said. But when she got home, she opened her desk drawer and checked. It had expired in March.",
+    "She sent Priya a text right away: \"Good news and bad news. Good news: we have a vacation idea. Bad news: my passport expired, so I'm unable to go anywhere until I renew it.\"",
+    "\"Classic Maya,\" Priya wrote back. \"I'll bring the sunflower seeds to the passport office.\""
+  ],
+  "glossary": [
+    {
+      "text": "correctly",
+      "lemma": "correctly",
+      "meaning": "in the right way, without a mistake",
+      "ru": "правильно"
+    },
+    {
+      "text": "likely",
+      "lemma": "likely",
+      "meaning": "probably going to happen",
+      "ru": "вероятно"
+    },
+    {
+      "text": "cruel",
+      "lemma": "cruel",
+      "meaning": "unfair and unkind, causing someone to feel bad",
+      "ru": "жестоко"
+    },
+    {
+      "text": "seeds",
+      "lemma": "seed",
+      "meaning": "small hard thing from a plant that people can eat",
+      "ru": "семечки"
+    },
+    {
+      "text": "central",
+      "lemma": "central",
+      "meaning": "in the middle part of a city",
+      "ru": "центральный"
+    },
+    {
+      "text": "coal",
+      "lemma": "coal",
+      "meaning": "black rock burned for heat; used here for a hot pizza oven",
+      "ru": "угольный"
+    },
+    {
+      "text": "in favor of",
+      "lemma": "favour",
+      "meaning": "supporting an idea and liking it",
+      "ru": "за, не против"
+    },
+    {
+      "text": "incredible",
+      "lemma": "incredible",
+      "meaning": "really, really good",
+      "ru": "невероятный"
+    },
+    {
+      "text": "personally",
+      "lemma": "personally",
+      "meaning": "speaking for myself, in my own view",
+      "ru": "лично я"
+    },
+    {
+      "text": "hosting",
+      "lemma": "host",
+      "meaning": "organizing an event and inviting people to it",
+      "ru": "принимать гостей"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in a style from the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "western",
+      "lemma": "western",
+      "meaning": "a movie about cowboys in the American West",
+      "ru": "вестерн"
+    },
+    {
+      "text": "peaceful",
+      "lemma": "peaceful",
+      "meaning": "quiet and relaxing",
+      "ru": "спокойный"
+    },
+    {
+      "text": "foreign",
+      "lemma": "foreign",
+      "meaning": "from or in another country",
+      "ru": "иностранный"
+    },
+    {
+      "text": "economy",
+      "lemma": "economy",
+      "meaning": "the cheapest type of airplane seat",
+      "ru": "эконом-класс"
+    },
+    {
+      "text": "careless",
+      "lemma": "careless",
+      "meaning": "not paying enough attention",
+      "ru": "небрежный"
+    },
+    {
+      "text": "unable",
+      "lemma": "unable",
+      "meaning": "not able to do something",
+      "ru": "не в состоянии"
+    }
+  ],
+  "retell_points": [
+    "Priya sees rain in the forecast and the hike is canceled",
+    "Maya suggests the new pizza place and they go on Saturday",
+    "Mr. Daniels invites them to his old western movie afternoon on Sunday",
+    "They plan a vacation to Lisbon",
+    "Maya finds out her passport expired"
+  ],
+  "questions": [
+    "What do you usually do when the weather ruins your weekend plans?",
+    "Have you ever found out something was expired right before a trip, like a passport or a ticket?",
+    "Where would you go on your next vacation, and who would you take with you?"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "twenty-bucks-and-a-rubber-belt",
+  "order": 53,
+  "title": "Twenty Bucks and a Rubber Belt",
+  "level": "B2",
+  "unit_id": "objects-and-gifts",
+  "summary": "Sam buys an old turntable from Mr. Daniels for twenty dollars, but it plays way too slow. Fixing it turns into a lesson about what's worth keeping.",
+  "paragraphs": [
+    "On Saturday morning, Maya was already late for brunch with Priya when she saw Mr. Daniels setting up a table on the sidewalk. His dog, Biscuit, was lying next to it, half asleep. Her brother Sam was standing there, holding an old turntable like it was a baby. \"Maya, look at this! Twenty bucks!\"",
+    "\"Does it even work?\" she asked.",
+    "\"Of course it works,\" Mr. Daniels said. \"It was my dad's. I inherited it about thirty years ago. He was a mechanic, so he fixed that thing himself more times than I can count.\"",
+    "\"So why are you selling it?\"",
+    "\"I'm moving to a smaller place next month, and I live on a teacher's pension. My daughter says I have to eliminate half my stuff.\" He sighed. \"She's right, but it's hard.\"",
+    "Sam only had fifteen dollars, so Maya lent him five. \"You owe me,\" she said. \"I know, I know.\" Back at the apartment, Leo was eating cereal after a night shift, his eyes half closed. Sam plugged in the turntable and put on a disc. The motor hummed, but the record turned so slowly that the singer sounded like a sleepy cow.",
+    "\"Okay, that's miserable,\" Leo said. \"Short-term, I'd stop touching it. Then I'd take it back.\" Sam's face dropped. \"He said it works.\" \"Let's just go ask him,\" Maya said. \"Brunch can wait. Priya's used to it.\"",
+    "Mr. Daniels turned the turntable over, looked at it from a different angle, and popped open the bottom. \"Ah. The belt's worn out.\" He went inside and came back with a tiny envelope. \"My dad kept a spare in the upper drawer of his workbench. I think it's been sitting there since 1985.\"",
+    "Five minutes later, he had the belt on. He swept the dust off the cover with his sleeve and set down a record. \"Dvořák. My favorite composer.\" \"Can I turn up the volume?\" Sam asked. The music filled the whole street. An elderly woman walking by stopped to listen, and even Biscuit lifted his head. Leo, who had followed them over in his socks, said, \"Okay, that's magnificent.\" Mr. Daniels closed his eyes. \"Oh, that's heaven.\"",
+    "After a brief pause, he opened them and pointed at a crate under the table. \"Take the records too.\" \"Seriously? These are worth way more than twenty bucks,\" Maya said. \"They're not worth anything sitting in a box,\" he said. \"Stuff is supposed to be used. That's the whole point.\"",
+    "Walking home, Maya thought about the box of comic books under her bed and the feather she'd kept from her first hike. She hadn't looked at either one in years. Her phone buzzed. It was Priya: \"Are you actually coming to brunch?\" \"Yes!\" Maya typed. \"Long story. Save me a coffee.\""
+  ],
+  "glossary": [
+    {
+      "text": "inherited",
+      "lemma": "inherit",
+      "meaning": "got something from a family member after they pass away",
+      "ru": "унаследовал"
+    },
+    {
+      "text": "mechanic",
+      "lemma": "mechanic",
+      "meaning": "a person whose job is fixing machines or cars",
+      "ru": "механик"
+    },
+    {
+      "text": "pension",
+      "lemma": "pension",
+      "meaning": "regular money a person gets after they stop working",
+      "ru": "пенсия"
+    },
+    {
+      "text": "eliminate",
+      "lemma": "eliminate",
+      "meaning": "get rid of completely",
+      "ru": "избавиться от"
+    },
+    {
+      "text": "disc",
+      "lemma": "disc",
+      "meaning": "a round record that plays music",
+      "ru": "пластинка"
+    },
+    {
+      "text": "motor",
+      "lemma": "motor",
+      "meaning": "the part that makes a machine move",
+      "ru": "мотор"
+    },
+    {
+      "text": "miserable",
+      "lemma": "miserable",
+      "meaning": "very bad or unpleasant",
+      "ru": "ужасный"
+    },
+    {
+      "text": "Short-term",
+      "lemma": "short-term",
+      "meaning": "for the near future, not forever",
+      "ru": "на первое время"
+    },
+    {
+      "text": "angle",
+      "lemma": "angle",
+      "meaning": "the direction you look at something from",
+      "ru": "ракурс"
+    },
+    {
+      "text": "upper",
+      "lemma": "upper",
+      "meaning": "higher, at the top",
+      "ru": "верхний"
+    },
+    {
+      "text": "swept",
+      "lemma": "sweep",
+      "meaning": "cleaned by pushing dust away",
+      "ru": "смахнул"
+    },
+    {
+      "text": "composer",
+      "lemma": "composer",
+      "meaning": "a person who writes music",
+      "ru": "композитор"
+    },
+    {
+      "text": "volume",
+      "lemma": "volume",
+      "meaning": "how loud a sound is",
+      "ru": "громкость"
+    },
+    {
+      "text": "elderly",
+      "lemma": "elderly",
+      "meaning": "old, an older person",
+      "ru": "пожилой"
+    },
+    {
+      "text": "magnificent",
+      "lemma": "magnificent",
+      "meaning": "extremely beautiful or impressive",
+      "ru": "великолепный"
+    },
+    {
+      "text": "heaven",
+      "lemma": "heaven",
+      "meaning": "a perfect, wonderful experience",
+      "ru": "рай"
+    },
+    {
+      "text": "brief",
+      "lemma": "brief",
+      "meaning": "short in time",
+      "ru": "короткий"
+    },
+    {
+      "text": "comic",
+      "lemma": "comic",
+      "meaning": "a comic book with pictures and a story",
+      "ru": "комикс"
+    },
+    {
+      "text": "feather",
+      "lemma": "feather",
+      "meaning": "a light soft part of a bird's body",
+      "ru": "перо"
+    },
+    {
+      "text": "actually",
+      "lemma": "actual",
+      "meaning": "really, in fact",
+      "ru": "на самом деле"
+    }
+  ],
+  "retell_points": [
+    "Sam buys an old turntable from Mr. Daniels for twenty dollars",
+    "At home, the record plays way too slowly",
+    "Maya and Sam take it back and Mr. Daniels finds a spare belt",
+    "Mr. Daniels fixes it and plays his favorite composer",
+    "Mr. Daniels gives them the records and says things should be used, not kept"
+  ],
+  "questions": [
+    "Have you ever bought something second-hand? What was it, and was it a good deal?",
+    "Do you keep a lot of old things, or do you throw stuff away easily? Why?",
+    "What's something you own that has a story behind it?"
+  ]
+}

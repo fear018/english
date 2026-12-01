@@ -1,0 +1,200 @@
+{
+  "id": "wrong-field-right-team",
+  "order": 35,
+  "title": "Wrong Field, Right Team",
+  "level": "B2",
+  "unit_id": "sport-and-fitness",
+  "summary": "Maya watches a rugby documentary and signs up for a beginner league, then goes to the wrong field on day one. Her broke little brother Sam comes along to watch and ends up playing.",
+  "paragraphs": [
+    "Maya watched a documentary about rugby on some sports channel Sunday night, and by Monday morning she was genuinely inspired. \"I'm going to play rugby,\" she told Priya at work. \"There's a beginner league for adults.\"",
+    "\"You? You're late to everything,\" Priya said. \"Registration closes at six tonight.\"",
+    "\"Are you accusing me of being late?\"",
+    "\"Yes. Every day.\"",
+    "\"Well, I'm feeling optimistic. I'll do it at lunch.\"",
+    "\"Hopefully before lunch ends,\" Priya said. She frequently had to rescue Maya from deadlines, so she was already sending her the link.",
+    "Maya signed up with ten minutes to spare. When she asked her brother Sam to join too, he groaned.",
+    "\"Sixty bucks? I'd love to, but I'm broke.\"",
+    "\"Then just come watch Saturday. It's free.\"",
+    "\"Free? Okay, what's the trap?\"",
+    "\"There's no trap. Just come.\"",
+    "On Saturday, Maya left late, of course. The email said the venue was Pecan Field, but she typed in the wrong address and ended up at an old park by the creek. There was litter everywhere and a rusty steel goalpost. A bunch of teens were kicking a soccer ball around. \"Is this where the rugby thing is?\" she asked. \"Nope,\" one of them said. \"Never seen it here.\"",
+    "Her phone estimated a twenty-minute walk to Pecan Field. She ran it in twelve. Sam was already there, sitting on the grass with a bag of chips, and the coach was just blowing her whistle. Maya was so relieved. \"You're late, but you're here,\" Coach Dana said. \"I'm going to assign you to wing. Catch the ball, run, don't drop it. Today the emphasis is on passing, and we'll go for approximately two hours. Then there's pizza.\"",
+    "On her very first play, Maya got careless. She held the ball out like a sandwich, and a woman named Rosa took her down in about two seconds. Maya lay there looking at the sky. She hadn't gained an inch. \"You okay?\" Rosa asked. \"I'm great,\" Maya said. \"I'm bound to feel this tomorrow, though.\"",
+    "Shortly after that, Coach Dana looked over at the sideline. \"We're one player short. Sam, want to jump in?\" \"Does it cost anything?\" \"First practice is free.\" Sam dropped his chips and ran onto the field in jeans and a cotton T-shirt. Someone passed him the ball, and he just ran. Nobody could catch him, and he scored. He grinned like he'd won the lottery.",
+    "On Sunday morning, Maya was so stiff she couldn't lift the coffee pot. Sam was lying on the couch, suffering.",
+    "\"I can't turn my head,\" he said.",
+    "\"Same,\" Maya said. \"Same time next Saturday?\"",
+    "\"Obviously,\" Sam said. \"But we're leaving earlier.\"",
+    "\"Sure,\" Maya said. They both knew she wouldn't."
+  ],
+  "glossary": [
+    {
+      "text": "documentary",
+      "lemma": "documentary",
+      "meaning": "a movie that shows real events or real people",
+      "ru": "документальный фильм"
+    },
+    {
+      "text": "channel",
+      "lemma": "channel",
+      "meaning": "a TV station",
+      "ru": "канал"
+    },
+    {
+      "text": "genuinely",
+      "lemma": "genuinely",
+      "meaning": "really, in a true way",
+      "ru": "по-настоящему"
+    },
+    {
+      "text": "inspired",
+      "lemma": "inspire",
+      "meaning": "made you feel excited and want to do something",
+      "ru": "вдохновлённый"
+    },
+    {
+      "text": "rugby",
+      "lemma": "rugby",
+      "meaning": "a team sport played with an oval ball",
+      "ru": "регби"
+    },
+    {
+      "text": "Registration",
+      "lemma": "registration",
+      "meaning": "the act of signing up officially",
+      "ru": "регистрация"
+    },
+    {
+      "text": "accusing",
+      "lemma": "accuse",
+      "meaning": "saying someone did something wrong",
+      "ru": "обвинять"
+    },
+    {
+      "text": "optimistic",
+      "lemma": "optimistic",
+      "meaning": "believing things will go well",
+      "ru": "оптимистичный"
+    },
+    {
+      "text": "Hopefully",
+      "lemma": "hopefully",
+      "meaning": "I hope that",
+      "ru": "будем надеяться"
+    },
+    {
+      "text": "frequently",
+      "lemma": "frequently",
+      "meaning": "often",
+      "ru": "часто"
+    },
+    {
+      "text": "trap",
+      "lemma": "trap",
+      "meaning": "a trick to catch you in a bad situation",
+      "ru": "подвох"
+    },
+    {
+      "text": "venue",
+      "lemma": "venue",
+      "meaning": "the place where an event happens",
+      "ru": "место проведения"
+    },
+    {
+      "text": "litter",
+      "lemma": "litter",
+      "meaning": "trash left on the ground",
+      "ru": "мусор"
+    },
+    {
+      "text": "steel",
+      "lemma": "steel",
+      "meaning": "a strong metal made from iron",
+      "ru": "стальной"
+    },
+    {
+      "text": "teens",
+      "lemma": "teen",
+      "meaning": "teenagers",
+      "ru": "подростки"
+    },
+    {
+      "text": "estimated",
+      "lemma": "estimate",
+      "meaning": "guessed an amount or time",
+      "ru": "оценил"
+    },
+    {
+      "text": "assign",
+      "lemma": "assign",
+      "meaning": "give someone a job or position",
+      "ru": "назначить"
+    },
+    {
+      "text": "emphasis",
+      "lemma": "emphasis",
+      "meaning": "the main focus or special importance",
+      "ru": "упор"
+    },
+    {
+      "text": "approximately",
+      "lemma": "approximately",
+      "meaning": "about, not exactly",
+      "ru": "примерно"
+    },
+    {
+      "text": "careless",
+      "lemma": "careless",
+      "meaning": "not paying enough attention",
+      "ru": "неосторожный"
+    },
+    {
+      "text": "inch",
+      "lemma": "inch",
+      "meaning": "a very small distance",
+      "ru": "дюйм"
+    },
+    {
+      "text": "bound",
+      "lemma": "bound",
+      "meaning": "very likely to happen",
+      "ru": "обязательно"
+    },
+    {
+      "text": "Shortly",
+      "lemma": "shortly",
+      "meaning": "soon",
+      "ru": "вскоре"
+    },
+    {
+      "text": "cotton",
+      "lemma": "cotton",
+      "meaning": "soft cloth made from a plant",
+      "ru": "хлопковый"
+    },
+    {
+      "text": "stiff",
+      "lemma": "stiff",
+      "meaning": "sore and hard to move",
+      "ru": "затёкший"
+    },
+    {
+      "text": "suffering",
+      "lemma": "suffer",
+      "meaning": "feeling pain or discomfort",
+      "ru": "страдать"
+    }
+  ],
+  "retell_points": [
+    "Maya watches a rugby documentary and signs up at the last minute",
+    "Sam says he's broke, so he'll just come watch",
+    "Maya goes to the wrong park, then runs to the right field",
+    "Maya gets tackled, and Sam joins the team and scores",
+    "Both of them are sore the next day but want to go back"
+  ],
+  "questions": [
+    "Have you ever tried a new sport as an adult? How did it go?",
+    "Do you like team sports or individual sports more? Why?",
+    "What would you do if you showed up at the wrong place on the first day of something new?"
+  ]
+}

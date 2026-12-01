@@ -1,0 +1,181 @@
+{
+  "id": "the-dog-alarm",
+  "order": 21,
+  "title": "The Dog Alarm",
+  "level": "B2",
+  "unit_id": "daily-routine",
+  "summary": "Maya is always late, so she starts using Mr. Daniels and his dog Biscuit as her morning clock. It works great until the day Biscuit doesn't show up.",
+  "paragraphs": [
+    "Being late was an ongoing problem for Maya. Her alarm went off at 6:30, and she hit snooze at ten-minute intervals until it was almost 7:30. By the time she finally got up, her heart was racing and she was already behind. She'd been getting steadily later all month.",
+    "One morning Leo got home from his night shift and found her running around the kitchen with one shoe on. He looked pale and tired, but he still had advice.\n\"You need a system,\" he said. \"Your mornings are different every single day.\"\n\"I know. I filled out a questionnaire in a habit app last night. It says my fundamental problem is 'poor time awareness.'\"\n\"Wow. How much did that cost?\"\n\"Nine dollars.\"\n\"Bad investment.\"",
+    "But Maya had a scheme. Mr. Daniels walked Biscuit past their window at 7:40 every morning, and his timing barely varied.\n\"When I see Biscuit, I leave,\" she said. \"No excuses. My prediction? I'll be on time all week.\"\n\"A whole week? That's ambitious.\"\n\"And it's free. He never alters his route.\"\n\"So you're using our neighbor as a clock. Isn't that kind of cheating?\"\n\"It's not cheating. It's old-fashioned teamwork.\"",
+    "And it worked! Biscuit's tail would go by the window, Maya would grab her keys, and she'd be out the door. By Thursday she was at work before Priya.\n\"Who are you, and what did you do with Maya?\" Priya asked. \"Keep this up and they'll promote you.\"",
+    "Then came Friday. 7:40 came and went. Silence. No Biscuit. Maya made her coffee really slowly. \"He's just running late,\" she told herself. \"Same as me.\" At 8:10 she looked at her phone and froze. She'd been waiting for a dog.\nShe ran out with wet hair and got to work thirty minutes late. Priya raised an eyebrow.\n\"Don't look at me like that,\" Maya said. \"Blame the dog.\"",
+    "That evening Mr. Daniels was sitting on his porch with Biscuit. Maya walked right over.\n\"Where were you this morning?\"\n\"Oh, Biscuit spotted a squirrel and chased it halfway across the park. He loves being outdoors. We took the long way home. Why?\"\nMaya explained the whole thing. Mr. Daniels laughed so hard that Biscuit looked up at him.\n\"Forty years as a teacher, and now I'm a clock!\" he said. He made a funny little bow, like a waiter. \"Do I get a commission?\"\n\"I'll buy you a coffee.\"\n\"Nah, I'm just doing my duty as a citizen. And on Monday, we'll knock on your door at 7:40.\"\nHe sounded way too enthusiastic about it.",
+    "Monday morning, at 7:40 exactly, there was a scratch, scratch, scratch at the door, and then one loud bark. Maya was already wearing both shoes.\nLeo opened one eye from the couch. He'd just gotten home. \"Is that the dog?\"\n\"That's my alarm.\"\n\"It's a pity he can't make coffee.\"\n\"Give him time,\" Maya said, grabbing her keys. \"Don't wait up. I'll be early.\""
+  ],
+  "glossary": [
+    {
+      "text": "ongoing",
+      "lemma": "ongoing",
+      "meaning": "continuing and not solved yet",
+      "ru": "постоянный"
+    },
+    {
+      "text": "steadily",
+      "lemma": "steadily",
+      "meaning": "slowly and continuously, without stopping",
+      "ru": "неуклонно"
+    },
+    {
+      "text": "intervals",
+      "lemma": "interval",
+      "meaning": "the time between two events",
+      "ru": "интервалы"
+    },
+    {
+      "text": "racing",
+      "lemma": "racing",
+      "meaning": "beating very fast",
+      "ru": "колотится"
+    },
+    {
+      "text": "pale",
+      "lemma": "pale",
+      "meaning": "having a light, not healthy skin color",
+      "ru": "бледный"
+    },
+    {
+      "text": "questionnaire",
+      "lemma": "questionnaire",
+      "meaning": "a list of questions you answer to give information",
+      "ru": "анкета"
+    },
+    {
+      "text": "fundamental",
+      "lemma": "fundamental",
+      "meaning": "basic and most important",
+      "ru": "основной"
+    },
+    {
+      "text": "investment",
+      "lemma": "investment",
+      "meaning": "money spent hoping to get something useful back",
+      "ru": "вложение"
+    },
+    {
+      "text": "scheme",
+      "lemma": "scheme",
+      "meaning": "a clever plan to get something done",
+      "ru": "хитрый план"
+    },
+    {
+      "text": "varied",
+      "lemma": "vary",
+      "meaning": "changed or was different from time to time",
+      "ru": "менялся"
+    },
+    {
+      "text": "prediction",
+      "lemma": "prediction",
+      "meaning": "a guess about what will happen",
+      "ru": "прогноз"
+    },
+    {
+      "text": "ambitious",
+      "lemma": "ambitious",
+      "meaning": "hard to do and needing a lot of effort",
+      "ru": "амбициозный"
+    },
+    {
+      "text": "alters",
+      "lemma": "alter",
+      "meaning": "changes",
+      "ru": "меняет"
+    },
+    {
+      "text": "cheating",
+      "lemma": "cheat",
+      "meaning": "not following the rules to get an advantage",
+      "ru": "жульничество"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from the past, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "promote",
+      "lemma": "promote",
+      "meaning": "give someone a higher job position",
+      "ru": "повысить"
+    },
+    {
+      "text": "Silence",
+      "lemma": "silence",
+      "meaning": "no sound at all",
+      "ru": "тишина"
+    },
+    {
+      "text": "Blame",
+      "lemma": "blame",
+      "meaning": "say that someone caused a problem",
+      "ru": "вини"
+    },
+    {
+      "text": "chased",
+      "lemma": "chase",
+      "meaning": "ran after something to catch it",
+      "ru": "гнался"
+    },
+    {
+      "text": "outdoors",
+      "lemma": "outdoors",
+      "meaning": "outside, not inside a building",
+      "ru": "на улице"
+    },
+    {
+      "text": "bow",
+      "lemma": "gesture",
+      "meaning": "a small body movement that shows a feeling",
+      "ru": "жест"
+    },
+    {
+      "text": "commission",
+      "lemma": "commission",
+      "meaning": "extra money paid for helping make a deal",
+      "ru": "комиссия"
+    },
+    {
+      "text": "citizen",
+      "lemma": "citizen",
+      "meaning": "a person who lives in a town or country",
+      "ru": "гражданин"
+    },
+    {
+      "text": "enthusiastic",
+      "lemma": "enthusiastic",
+      "meaning": "very excited and interested",
+      "ru": "воодушевлённый"
+    },
+    {
+      "text": "Pity",
+      "lemma": "pity",
+      "meaning": "a shame; too bad",
+      "ru": "жаль"
+    }
+  ],
+  "retell_points": [
+    "Maya is always late, so Leo says she needs a system",
+    "She uses Mr. Daniels and Biscuit passing at 7:40 as her clock",
+    "It works all week, even getting her to work early",
+    "On Friday Biscuit doesn't come and Maya is 30 minutes late",
+    "Mr. Daniels agrees to have Biscuit scratch at her door at 7:40"
+  ],
+  "questions": [
+    "What does your morning routine look like, and is it the same every day?",
+    "Have you ever used something unusual, like a person or a pet, to help you stay on schedule?",
+    "What habit are you trying to build or break right now, and what would help you?"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "the-poem-in-the-trash",
+  "order": 74,
+  "title": "The Poem in the Trash",
+  "level": "B1",
+  "unit_id": "hobbies-music-art",
+  "summary": "Mr. Daniels talks Maya and Leo into reading at his neighborhood poetry night. Maya throws her poem in the bin by accident and has to make it up on the spot.",
+  "paragraphs": [
+    "Mr. Daniels, a native Austinite, had been running a poetry night at the neighborhood library for ten years. One Saturday afternoon, he knocked on Maya and Leo's door. His dog, Biscuit, was standing next to him in a tiny cape.\n\"It's his costume,\" Mr. Daniels said. \"He's the host.\"",
+    "\"I need a favor,\" he said. \"Poetry night is tonight, and only three people signed up. It's kind of sad.\"\n\"Poetry?\" Maya said. \"I haven't read a poem since high school.\"\n\"The theme is 'home.' You two know a lot about that. I'll bring a huge quantity of lemon cookies.\"\nLeo laughed. \"I'm off tonight. Fine, I'm in.\"\n\"Okay, me too,\" Maya said. \"But I'm not writing anything.\"\n\"One condition,\" said Mr. Daniels. \"You both read something. Anything.\"",
+    "Of course, Maya was late. At a red light, she wrote a few lines on a napkin. Then she grabbed her coffee, ran up to the library, and threw all her trash in the bin by the door. Including the napkin. She figured out what she'd done when she touched the door handle.\n\"No, no, no.\"\nThe library was located at the end of a short path behind the old church, so nobody was around, except a guy walking his dog. He gave her a weird look while she dug through coffee cups. She found nothing and went inside smelling like a latte.",
+    "Around twenty people sat on folding chairs. Mr. Daniels rang an old-fashioned brass bell to start the night, and Biscuit howled. Everybody laughed.\nLeo went first. He read a romantic poem about his grandma's soup. It was basically a love song to onions. He read it like an actor, and when he finished, the whole room clapped. It was a great performance, honestly.",
+    "Then Mr. Daniels said, \"Maya?\"\nHer stomach dropped. Standing up in front of twenty people was frightening.\n\"So, um, I wrote a poem,\" she said. \"It's in the trash.\" People laughed. \"So I'll just tell you what it said.\"\nShe took a breath. \"Our roof leaks when it rains. There's a bucket in the kitchen. Leo makes pancakes at seven a.m. after working all night, and I run around looking for my keys with my shoes on backwards. Every single day, he says, 'They're in the fridge.' And they are.\"\nPeople were laughing and nodding now.\n\"He's the most reliable person I know,\" she said. \"I guess that's what home is. Somebody who knows where your keys are.\"",
+    "The room went quiet for a second, and then everybody clapped. Leo had a funny expression on his face, like he might cry.\n\"Best poem tonight,\" Mr. Daniels said, \"and you didn't even write it down.\"\n\"I did write it down!\" Maya said. \"I just lost it.\"\n\"No, you didn't.\" Leo pulled something out of his jacket pocket. It was a wet, coffee-stained napkin. \"It was stuck to the lid of the bin. I saw it when I got here.\"\nMr. Daniels examined it for a long time. \"I can read exactly one word,\" he said. \"'Keys.'\"\n\"Honestly, the version in my head was better,\" Maya said.",
+    "Various people came up afterward to say they loved the keys poem. A woman asked if Maya had a book. Maya said, \"I have a napkin.\"\nMr. Daniels, who's very generous with cookies, gave them the whole box. Then he asked if they'd come back next month, and he didn't have to try hard to convince them. They walked home along the path with Biscuit, his cape flying behind him, and Maya checked her pocket for her keys twice."
+  ],
+  "glossary": [
+    {
+      "text": "native",
+      "lemma": "native",
+      "meaning": "born and raised in a certain place",
+      "ru": "коренной"
+    },
+    {
+      "text": "poetry",
+      "lemma": "poetry",
+      "meaning": "poems, written as an art form",
+      "ru": "поэзия"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "costume",
+      "lemma": "costume",
+      "meaning": "special clothes you wear to look like someone or something",
+      "ru": "костюм"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a kind thing you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "theme",
+      "lemma": "theme",
+      "meaning": "the main subject or idea of something",
+      "ru": "тема"
+    },
+    {
+      "text": "quantity",
+      "lemma": "quantity",
+      "meaning": "an amount of something",
+      "ru": "количество"
+    },
+    {
+      "text": "condition",
+      "lemma": "condition",
+      "meaning": "something you must agree to first",
+      "ru": "условие"
+    },
+    {
+      "text": "bin",
+      "lemma": "bin",
+      "meaning": "a container for trash",
+      "ru": "мусорный бак"
+    },
+    {
+      "text": "located",
+      "lemma": "located",
+      "meaning": "in a certain place",
+      "ru": "расположен"
+    },
+    {
+      "text": "path",
+      "lemma": "path",
+      "meaning": "a narrow way for walking",
+      "ru": "тропинка"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an earlier time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "bell",
+      "lemma": "bell",
+      "meaning": "a metal object that rings when you hit or shake it",
+      "ru": "колокольчик"
+    },
+    {
+      "text": "romantic",
+      "lemma": "romantic",
+      "meaning": "about love",
+      "ru": "романтичный"
+    },
+    {
+      "text": "performance",
+      "lemma": "performance",
+      "meaning": "the act of showing something to an audience",
+      "ru": "выступление"
+    },
+    {
+      "text": "frightening",
+      "lemma": "frightening",
+      "meaning": "making you feel scared",
+      "ru": "пугающий"
+    },
+    {
+      "text": "roof",
+      "lemma": "roof",
+      "meaning": "the top outside part of a building",
+      "ru": "крыша"
+    },
+    {
+      "text": "backwards",
+      "lemma": "backwards",
+      "meaning": "with the back part in front",
+      "ru": "задом наперёд"
+    },
+    {
+      "text": "reliable",
+      "lemma": "reliable",
+      "meaning": "someone you can always count on",
+      "ru": "надёжный"
+    },
+    {
+      "text": "expression",
+      "lemma": "expression",
+      "meaning": "the look on someone's face",
+      "ru": "выражение лица"
+    },
+    {
+      "text": "examined",
+      "lemma": "examine",
+      "meaning": "looked at something very carefully",
+      "ru": "изучил"
+    },
+    {
+      "text": "various",
+      "lemma": "various",
+      "meaning": "several different",
+      "ru": "разные"
+    },
+    {
+      "text": "generous",
+      "lemma": "generous",
+      "meaning": "happy to give a lot to others",
+      "ru": "щедрый"
+    },
+    {
+      "text": "convince",
+      "lemma": "convince",
+      "meaning": "make someone agree to do something",
+      "ru": "убедить"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels asks Maya and Leo to read at poetry night",
+    "Maya writes a poem on a napkin and throws it in the bin by mistake",
+    "Leo reads a funny romantic poem about his grandma's soup",
+    "Maya makes up a poem about home and keys",
+    "Leo finds the coffee-stained napkin, and they agree to come back"
+  ],
+  "questions": [
+    "Have you ever had to speak or perform in front of people? How did it feel?",
+    "What would you do if you lost your notes right before a speech?",
+    "Do you like poetry or writing? What hobby would you like to try at your local library or community center?"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "the-3-oclock-earthquake",
+  "order": 76,
+  "title": "The 3 O'Clock Earthquake",
+  "level": "B1",
+  "unit_id": "movies-books-news",
+  "summary": "Maya sees a scary post about an earthquake hitting Austin and panics. Her neighbor Mr. Daniels shows her how to check if news is real.",
+  "paragraphs": [
+    "On Saturday morning, Maya was scrolling on her phone in bed when she saw a post. \"BREAKING: Experts indicate a huge earthquake will hit Austin today at 3 p.m.\" Under it was a photo of a cracked stadium. Her little brother Sam had shared it with the comment, \"Is this real??\"",
+    "Maya jumped up and ran into the kitchen. Her older brother Leo was just getting home from his night shift.",
+    "\"Leo! There's gonna be an earthquake at three!\"",
+    "He rubbed his eyes. \"Says who?\"",
+    "\"The internet! It's got forty thousand shares. I'm getting the camping stuff. We can sleep in the yard.\"",
+    "\"Maya, I've been awake for twelve hours. Can we please not do this right now?\"",
+    "Just then, someone knocked on the door. It was Mr. Daniels with his dog, Biscuit. \"I heard yelling,\" he said. \"Is everything okay?\"",
+    "Maya showed him the post. He put on his glasses and looked at it for a long time. \"I taught history for thirty years,\" he said. \"Let's analyze this. Who posted it?\"",
+    "\"Something called Real Truth Network.\"",
+    "\"That's an odd name. Is there a link to a real authority, like the weather service or a university?\"",
+    "\"No,\" Maya said. \"Nothing.\"",
+    "\"I'm old-fashioned, but I always look for the original source. This is just a secondary post, somebody copying somebody else. Try a reverse image search on that photo.\"",
+    "Maya did. Two seconds later, her face fell. \"The stadium's in another country. The picture's from 2011. It's from an international news story.\"",
+    "\"And Austin barely gets earthquakes,\" Leo said, yawning.",
+    "\"Honestly, a big percentage of posts like this are made to scare you,\" Mr. Daniels said. \"Scared people click and share. That's how they influence you before you can think.\"",
+    "Maya felt horrible. \"I already texted Priya.\" Her phone buzzed right then. Priya had written, \"Thanks for the warning! I made a checklist and canceled my dentist appointment. I know, it's extreme. There are forty-two things on it. Even a whistle.\"",
+    "Maya laughed. Then she fixed her mistake. She revised her message, sent everyone a correction, and deleted the post. Then she called Sam. \"Do me a favor,\" she said. \"Next time, check first.\" He promised he would, and said he was sorry.",
+    "Leo, now awake and a little less grumpy, made pancakes. \"Okay, this is a celebration breakfast,\" he said. \"We survived an earthquake that never happened.\" He gave Biscuit a gentle pat on the head, and Biscuit pretty much attacked a pancake on the floor.",
+    "At exactly 3 p.m., they all sat on the porch. Nobody said a word. Then, after a long, quiet gap, a garbage truck turned the corner. The ground rumbled, and they all jumped. Biscuit barked like crazy.",
+    "Mr. Daniels laughed so hard he almost dropped his coffee. \"Best entertainment all day,\" he said. \"Ten out of ten.\""
+  ],
+  "glossary": [
+    {
+      "text": "indicate",
+      "lemma": "indicate",
+      "meaning": "show or say that something is true",
+      "ru": "указывать"
+    },
+    {
+      "text": "earthquake",
+      "lemma": "earthquake",
+      "meaning": "a sudden strong shaking of the ground",
+      "ru": "землетрясение"
+    },
+    {
+      "text": "stadium",
+      "lemma": "stadium",
+      "meaning": "a big building where people watch sports",
+      "ru": "стадион"
+    },
+    {
+      "text": "camping",
+      "lemma": "camping",
+      "meaning": "sleeping outside in a tent",
+      "ru": "кемпинг"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look at something carefully to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "network",
+      "lemma": "network",
+      "meaning": "a group or company, like a media channel",
+      "ru": "сеть, канал"
+    },
+    {
+      "text": "odd",
+      "lemma": "odd",
+      "meaning": "strange or unusual",
+      "ru": "странный"
+    },
+    {
+      "text": "authority",
+      "lemma": "authority",
+      "meaning": "an official group that people trust for information",
+      "ru": "авторитетный источник"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "using ideas or ways from the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "secondary",
+      "lemma": "secondary",
+      "meaning": "not the original; coming from another source",
+      "ru": "вторичный"
+    },
+    {
+      "text": "international",
+      "lemma": "international",
+      "meaning": "between or involving many countries",
+      "ru": "международный"
+    },
+    {
+      "text": "percentage",
+      "lemma": "percentage",
+      "meaning": "a part of a whole, out of 100",
+      "ru": "процент, доля"
+    },
+    {
+      "text": "influence",
+      "lemma": "influence",
+      "meaning": "change how someone thinks or acts",
+      "ru": "влиять на"
+    },
+    {
+      "text": "horrible",
+      "lemma": "horrible",
+      "meaning": "very bad",
+      "ru": "ужасно"
+    },
+    {
+      "text": "appointment",
+      "lemma": "appointment",
+      "meaning": "a planned time to see someone, like a doctor",
+      "ru": "запись, приём"
+    },
+    {
+      "text": "extreme",
+      "lemma": "extreme",
+      "meaning": "much more than normal",
+      "ru": "чрезмерный"
+    },
+    {
+      "text": "revised",
+      "lemma": "revise",
+      "meaning": "changed something to fix mistakes",
+      "ru": "исправила"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something kind you do for someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "celebration",
+      "lemma": "celebration",
+      "meaning": "a happy event for something good",
+      "ru": "праздник"
+    },
+    {
+      "text": "gentle",
+      "lemma": "gentle",
+      "meaning": "soft and careful, not rough",
+      "ru": "нежный"
+    },
+    {
+      "text": "attacked",
+      "lemma": "attack",
+      "meaning": "went at something fast and hungrily",
+      "ru": "набросился на"
+    },
+    {
+      "text": "gap",
+      "lemma": "gap",
+      "meaning": "a space or break in time",
+      "ru": "пауза"
+    },
+    {
+      "text": "entertainment",
+      "lemma": "entertainment",
+      "meaning": "something fun to watch or enjoy",
+      "ru": "развлечение"
+    }
+  ],
+  "retell_points": [
+    "Maya sees a scary earthquake post and panics",
+    "Leo is too tired to care, and Mr. Daniels comes over",
+    "They check the source and find the photo is old and from another country",
+    "Maya posts a correction, and Priya had already made a huge checklist",
+    "At 3 p.m. a garbage truck shakes the ground and everyone jumps"
+  ],
+  "questions": [
+    "Have you ever believed something online that turned out to be fake?",
+    "How do you check if a piece of news is real before you share it?",
+    "What would you do if a friend sent you a scary post like Maya's?"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "the-gray-button-test",
+  "order": 43,
+  "title": "The Gray Button Test",
+  "level": "B2",
+  "unit_id": "work",
+  "summary": "Maya's team is building a ride-booking app for seniors, but they've only tested it on young coworkers. Mr. Daniels and Biscuit show up to test it and find the problems nobody else saw.",
+  "paragraphs": [
+    "Maya was deep into phase two of the biggest project she'd ever had: an app that helps seniors book rides to the doctor. The goal was to help them keep their independence. A local bank was the sponsor, and the big demo was on Friday. Priya, of course, had a checklist.",
+    "\"Okay, here's our main criterion,\" Priya said, tapping her screen. \"A new user has to book a ride in under two minutes.\"",
+    "\"We already tested that,\" Maya said. \"Twelve people did it. The average was ninety seconds.\"",
+    "\"Twelve coworkers, all under thirty-five.\" Priya raised an eyebrow. \"Those are nice statistics, but they're not our real users.\"",
+    "Maya groaned, because she knew Priya was right. Then she got an idea. \"I know exactly who we need.\"",
+    "The next morning, Mr. Daniels walked into the conference room with Biscuit on a leash. \"I was told there'd be coffee,\" he said. \"I demand coffee.\" Maya handed him a cup and her laptop. \"Just try to book a ride. Say everything you're thinking out loud.\"",
+    "\"Okay. The page is loading. And loading. Is it supposed to take this long?\" He squinted. \"Where's the button? I just see a gray word on a gray box.\"",
+    "\"That's the button,\" Maya said, a little embarrassed.",
+    "\"Maya, that's not a button. That's an illusion.\" Priya covered her mouth to hide a laugh. Mr. Daniels kept going. He typed his address, then tapped the tiny arrow at the top to go back and check his zip code. The whole form went blank.",
+    "\"Well, that's gone,\" he said. Priya was writing fast. \"We never caught that,\" she whispered. \"Nobody on our team ever goes back.\"",
+    "\"You know, there's a myth that people my age hate technology,\" Mr. Daniels said. \"I don't hate it. I just hate guessing. Make the buttons big, tell me what happens next in plain words, and don't erase my stuff.\"",
+    "\"Honestly, that's the best feedback we've gotten,\" Maya said. \"Can I hire you?\" \"I work for cookies,\" he said, and Biscuit barked like he agreed.",
+    "Maya and Priya spent two days fixing everything. They made the buttons bigger, added a save-as-you-go feature, and rewrote the messages in plain English. The login was just as secure as before. It was just easier to find.",
+    "On Thursday, Mr. Daniels came back to test it again. This time he booked a ride in ninety-five seconds, with no help and no gray surprises. \"I feel like I just won a prize,\" he said.",
+    "On Friday, the bank's rep loved the demo. \"Could this scale up to other cities?\" he asked. \"Definitely,\" Maya said. Then she pointed at the credits on the last slide. It said, \"Special thanks to Mr. Daniels and Biscuit.\"",
+    "Later, Priya added a new line to her checklist: \"Test with real people. Early.\" Maya just smiled and ate the last cookie."
+  ],
+  "glossary": [
+    {
+      "text": "phase",
+      "lemma": "phase",
+      "meaning": "one stage of a longer project",
+      "ru": "этап"
+    },
+    {
+      "text": "independence",
+      "lemma": "independence",
+      "meaning": "being able to do things on your own",
+      "ru": "независимость"
+    },
+    {
+      "text": "sponsor",
+      "lemma": "sponsor",
+      "meaning": "a company that pays for a project",
+      "ru": "спонсор"
+    },
+    {
+      "text": "criterion",
+      "lemma": "criterion",
+      "meaning": "a standard used to judge something",
+      "ru": "критерий"
+    },
+    {
+      "text": "statistics",
+      "lemma": "statistic",
+      "meaning": "numbers that show facts about something",
+      "ru": "статистика"
+    },
+    {
+      "text": "demand",
+      "lemma": "demand",
+      "meaning": "to ask for something in a strong way",
+      "ru": "требовать"
+    },
+    {
+      "text": "loading",
+      "lemma": "load",
+      "meaning": "a page slowly getting ready to appear on screen",
+      "ru": "загружаться"
+    },
+    {
+      "text": "illusion",
+      "lemma": "illusion",
+      "meaning": "something that looks real but isn't",
+      "ru": "иллюзия"
+    },
+    {
+      "text": "arrow",
+      "lemma": "arrow",
+      "meaning": "a symbol that points in a direction",
+      "ru": "стрелка"
+    },
+    {
+      "text": "myth",
+      "lemma": "myth",
+      "meaning": "a common belief that isn't true",
+      "ru": "миф"
+    },
+    {
+      "text": "technology",
+      "lemma": "technological",
+      "meaning": "machines, apps and digital tools",
+      "ru": "технологии"
+    },
+    {
+      "text": "secure",
+      "lemma": "secure",
+      "meaning": "safe from hackers or danger",
+      "ru": "безопасный"
+    },
+    {
+      "text": "scale up",
+      "lemma": "scale",
+      "meaning": "to grow bigger so more people can use it",
+      "ru": "масштабироваться"
+    }
+  ],
+  "retell_points": [
+    "Maya and Priya realize they've only tested the app on young coworkers.",
+    "Mr. Daniels and Biscuit come to test it and can't find the gray button.",
+    "He loses his form when he taps the tiny arrow, and gives honest feedback.",
+    "Maya and Priya fix the app, and he books a ride easily on the second test.",
+    "The demo goes well and Mr. Daniels gets a thank-you in the credits."
+  ],
+  "questions": [
+    "Have you ever tested something, like an app or a recipe, with a person who was totally different from you? What happened?",
+    "What's one thing in an app or on a website that always drives you crazy?",
+    "What would you do if a friend gave you honest feedback that was hard to hear?"
+  ]
+}

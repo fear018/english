@@ -1,0 +1,147 @@
+{
+  "id": "the-wrong-ending",
+  "order": 56,
+  "title": "The Wrong Ending",
+  "level": "B1",
+  "unit_id": "movies-books-news",
+  "summary": "Maya hates how a movie changes the ending of her favorite book. Then a fake post makes her even angrier, until Mr. Daniels teaches her to check who's talking.",
+  "paragraphs": [
+    "On Sunday night, Maya and Leo sat on the couch and watched the movie of her favorite book, The Pine Forest. It's a murder mystery, and she'd read it three times. She even collects old paperback copies of it, and the movie poster was already hanging in her room.",
+    "Halfway through, Maya sat up. \"Wait. That's not the killer.\" \"Shh,\" Leo said. \"The cops just arrested him.\" \"They arrested the wrong guy! In the book, it's the sister!\" \"Maybe the movie just does it differently. I like the helicopter scene.\" \"There's no helicopter in the book! The whole relationship between the sisters is the point. And that actor is way too attractive to play a small-town cop.\" \"Okay, now you're just being picky,\" Leo said. They had a little argument about it until he turned up the volume.",
+    "Then her phone buzzed. Sam had sent a screenshot with the message, \"Dude, did you see this?\" The post said: \"BREAKING: The author says the movie is illegal and she's going to stop it. The production team lied to her.\" \"I knew it!\" Maya said. She shared the post with a long, angry comment, and the likes started coming in.",
+    "The next morning, Maya was still mad when she went outside with her coffee. Mr. Daniels was standing there with his dog, Biscuit. He's retired, a little old-fashioned, and he still gets a paper newspaper every day. \"You look upset,\" he said. \"What happened?\" She told him the whole story. He listened and nodded. \"Who said the author's going to stop it?\" \"A page called Book Talk Daily.\" \"Do you know who runs it?\" \"Well... no.\"",
+    "She checked her phone. The page was only a week old. There was no name and no contact info, so nobody knew who the owner was. \"Did it link to a source?\" Mr. Daniels asked. \"There isn't one,\" Maya said. \"And it posts a lot of political stuff too. That's weird for a book page.\" \"I taught for thirty years, and I always said the same thing,\" he said. \"Before you believe something, ask who's talking.\"",
+    "So Maya went to the author's real website. At the top, there was a new interview. The author said she'd picked the new ending herself, because she wanted to surprise people who'd already read the book. There was no formal complaint, no lawsuit, nothing. \"Oh no,\" Maya said. \"I shared a fake post. Four hundred people liked it.\" Mr. Daniels smiled. \"So what can we conclude?\" \"That I should check first,\" she said, \"and get mad later.\"",
+    "She deleted her comment and called Sam. \"Sorry!\" he said. \"I just saw it and sent it.\" \"You can't just send things, Sam. Check where they come from.\" \"Okay, okay. Am I in trouble?\" \"Your punishment is buying the popcorn tonight. We're watching the movie again.\" \"I'm broke!\" \"Then it'll be a very small popcorn,\" Maya said.",
+    "That night, they watched it again. This time, Maya paid attention to the ending, and she had to admit it worked. The female detective was stronger in the movie, and the big twist really had an effect on her.",
+    "\"So?\" Leo asked. \"Verdict?\" \"The book's still better,\" Maya said. Sam grabbed a handful of popcorn from the tiny bowl. \"But the helicopter was kind of cool.\""
+  ],
+  "glossary": [
+    {
+      "text": "murder",
+      "lemma": "murder",
+      "meaning": "the crime of killing a person on purpose",
+      "ru": "убийство"
+    },
+    {
+      "text": "collects",
+      "lemma": "collect",
+      "meaning": "gets and keeps many things of one kind as a hobby",
+      "ru": "коллекционирует"
+    },
+    {
+      "text": "poster",
+      "lemma": "poster",
+      "meaning": "a large printed picture you put on a wall",
+      "ru": "постер"
+    },
+    {
+      "text": "arrested",
+      "lemma": "arrest",
+      "meaning": "when the police take someone because of a crime",
+      "ru": "арестовали"
+    },
+    {
+      "text": "differently",
+      "lemma": "differently",
+      "meaning": "in a way that is not the same",
+      "ru": "по-другому"
+    },
+    {
+      "text": "helicopter",
+      "lemma": "helicopter",
+      "meaning": "an aircraft with big blades on top that spin",
+      "ru": "вертолёт"
+    },
+    {
+      "text": "relationship",
+      "lemma": "relationship",
+      "meaning": "the way two people are connected and feel about each other",
+      "ru": "отношения"
+    },
+    {
+      "text": "attractive",
+      "lemma": "attractive",
+      "meaning": "good-looking",
+      "ru": "привлекательный"
+    },
+    {
+      "text": "argument",
+      "lemma": "argument",
+      "meaning": "a talk where people disagree, often a bit angrily",
+      "ru": "спор"
+    },
+    {
+      "text": "illegal",
+      "lemma": "illegal",
+      "meaning": "against the law",
+      "ru": "незаконный"
+    },
+    {
+      "text": "production",
+      "lemma": "production",
+      "meaning": "the team that makes a movie or show",
+      "ru": "съёмочная группа"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "using ways from the past instead of new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "source",
+      "lemma": "source",
+      "meaning": "the place where information comes from",
+      "ru": "источник"
+    },
+    {
+      "text": "political",
+      "lemma": "political",
+      "meaning": "about government and the people who run it",
+      "ru": "политический"
+    },
+    {
+      "text": "formal",
+      "lemma": "formal",
+      "meaning": "official, done in the proper way",
+      "ru": "официальный"
+    },
+    {
+      "text": "conclude",
+      "lemma": "conclude",
+      "meaning": "decide something is true after thinking about the facts",
+      "ru": "сделать вывод"
+    },
+    {
+      "text": "punishment",
+      "lemma": "punishment",
+      "meaning": "something unpleasant you must do because you did something wrong",
+      "ru": "наказание"
+    },
+    {
+      "text": "female",
+      "lemma": "female",
+      "meaning": "a woman or girl",
+      "ru": "женский"
+    },
+    {
+      "text": "effect",
+      "lemma": "effect",
+      "meaning": "the change or feeling that something causes",
+      "ru": "эффект"
+    }
+  ],
+  "retell_points": [
+    "Maya watches the movie of her favorite book and hates the new ending.",
+    "Sam sends a post saying the author wants to stop the movie, and Maya shares it.",
+    "Mr. Daniels asks who runs the page, and Maya finds no source.",
+    "The author's real interview shows she chose the ending herself.",
+    "Maya deletes her post and makes Sam buy the popcorn."
+  ],
+  "questions": [
+    "Have you ever seen a movie that changed a book you loved? What did you think?",
+    "How do you check if a story online is real or fake?",
+    "What would you do if you shared something online and then found out it was false?"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "the-red-pen-next-door",
+  "order": 66,
+  "title": "The Red Pen Next Door",
+  "level": "B1",
+  "unit_id": "people-in-my-life",
+  "summary": "Sam has to interview someone about the neighborhood for his writing class, and it's due tomorrow. Retired teacher Mr. Daniels ends up teaching him how to write like a real person.",
+  "paragraphs": [
+    "Sam showed up at the apartment on Sunday with his laptop and a long face. \"I have a problem,\" he told Maya. \"I'm taking a news writing class, and I have to interview someone about how our neighborhood has changed. It's due tomorrow.\" \"Tomorrow? Sam!\" \"I know, I know. I need someone with a good story. Someone free.\"",
+    "Maya was already late for lunch with Priya, but she stopped at the door. \"Ask Mr. Daniels.\" \"He'll talk for three hours.\" \"Yeah. That's the point. Go.\"",
+    "Mr. Daniels opened his door with Biscuit at his feet. He taught literature at the high school for thirty-five years, and he's still pretty old-fashioned. He doesn't text. He writes everything on a yellow notepad. \"A journalist, huh?\" he said. \"Come in. Biscuit, move.\" Sam opened his laptop on the kitchen table. The keyboard was so old that the E key kept sticking. \"Sorry,\" he said. \"I can't afford a new one.\" \"Then we'll do it the slow way. Ask me something.\"",
+    "Sam started with a basic question. \"What's your background? How long have you lived here?\" \"Since 1985. Back then, this street had one grocery store and a hardware store. Everybody knew everybody. Then the plant closed, and unemployment was bad for several years. Now it's coffee shops and new apartments. I barely recognize some blocks.\"",
+    "\"Do you miss the old days?\" \"Some of it. But my immediate neighbors are great. Particularly the loud girl and the roommate who cooks at midnight.\" Sam laughed. \"That's my sister.\" \"I know. I'm her biggest supporter.\"",
+    "Mr. Daniels pulled an old photo off the fridge. It showed the street in 1986, with the hardware store and a much younger Mr. Daniels with a lot more hair. \"That's Frank,\" he said, pointing at a man in the doorway. \"He gave me a discount on every screw I ever bought.\" Sam leaned in. \"He looks familiar.\" \"He should. His grandson owns the coffee shop now.\" \"Can I use that?\" \"Sure. Just leave out the private stuff about my knees.\"",
+    "Sam typed fast and missed keys. He read his first line out loud: \"The neighborhood has experienced major changes.\" Mr. Daniels made a face. \"Nobody talks like that. Tell me what you actually saw.\" Sam thought about it. \"I saw the hardware store turn into a coffee shop with seven-dollar lattes.\" \"Better! Now you sound like a real writer.\"",
+    "They worked for two hours. It started as an interview, but it turned into a long discussion about everything. Whenever Sam couldn't concentrate, Mr. Daniels asked, \"What's the purpose of this paragraph?\" Biscuit snored under the table. At the end, Sam said, \"Thanks. Seriously. Why are you helping me so much?\" \"Because a teacher never really retires. And I value people who ask good questions.\"",
+    "A week later, Sam got an A-minus. His professor wrote, \"I felt like I was sitting on his porch.\" Sam printed the article and brought it next door. Mr. Daniels put it on the fridge with a pickle-shaped magnet. Then he picked up a red pen and circled one comma. \"Some habits never go away,\" he said."
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live and the people in it",
+      "ru": "район"
+    },
+    {
+      "text": "literature",
+      "lemma": "literature",
+      "meaning": "books, stories and poems, especially as a school subject",
+      "ru": "литература"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "journalist",
+      "lemma": "journalist",
+      "meaning": "a person who writes news stories",
+      "ru": "журналист"
+    },
+    {
+      "text": "keyboard",
+      "lemma": "keyboard",
+      "meaning": "the set of keys you type on",
+      "ru": "клавиатура"
+    },
+    {
+      "text": "basic",
+      "lemma": "basic",
+      "meaning": "simple and very general",
+      "ru": "простой"
+    },
+    {
+      "text": "background",
+      "lemma": "background",
+      "meaning": "your life story, where you come from",
+      "ru": "прошлое, биография"
+    },
+    {
+      "text": "unemployment",
+      "lemma": "unemployment",
+      "meaning": "when many people don't have jobs",
+      "ru": "безработица"
+    },
+    {
+      "text": "several",
+      "lemma": "several",
+      "meaning": "more than two or three, but not many",
+      "ru": "несколько"
+    },
+    {
+      "text": "recognize",
+      "lemma": "recognize",
+      "meaning": "know something because you've seen it before",
+      "ru": "узнавать"
+    },
+    {
+      "text": "immediate",
+      "lemma": "immediate",
+      "meaning": "closest, right next to you",
+      "ru": "ближайший"
+    },
+    {
+      "text": "Particularly",
+      "lemma": "particularly",
+      "meaning": "especially",
+      "ru": "особенно"
+    },
+    {
+      "text": "supporter",
+      "lemma": "supporter",
+      "meaning": "someone who likes you and backs you up",
+      "ru": "болельщик, сторонник"
+    },
+    {
+      "text": "familiar",
+      "lemma": "familiar",
+      "meaning": "something you feel you have seen before",
+      "ru": "знакомый"
+    },
+    {
+      "text": "private",
+      "lemma": "private",
+      "meaning": "personal, not for other people to know",
+      "ru": "личный"
+    },
+    {
+      "text": "discussion",
+      "lemma": "discussion",
+      "meaning": "a long talk about a topic",
+      "ru": "обсуждение"
+    },
+    {
+      "text": "Whenever",
+      "lemma": "whenever",
+      "meaning": "every time that",
+      "ru": "всякий раз, когда"
+    },
+    {
+      "text": "concentrate",
+      "lemma": "concentrate",
+      "meaning": "focus your mind on one thing",
+      "ru": "сосредоточиться"
+    },
+    {
+      "text": "purpose",
+      "lemma": "purpose",
+      "meaning": "the reason for something",
+      "ru": "цель"
+    },
+    {
+      "text": "value",
+      "lemma": "value",
+      "meaning": "think something is important",
+      "ru": "ценить"
+    }
+  ],
+  "retell_points": [
+    "Sam needs to interview someone about the neighborhood by tomorrow",
+    "Maya sends him to Mr. Daniels",
+    "Mr. Daniels tells how the street has changed and shows an old photo",
+    "He tells Sam to write the way people really talk",
+    "Sam gets an A-minus and Mr. Daniels puts it on the fridge"
+  ],
+  "questions": [
+    "Is there someone older you look up to? What have you learned from them?",
+    "Has your neighborhood changed since you were a kid? How?",
+    "Have you ever asked someone for help at the last minute? What happened?"
+  ]
+}

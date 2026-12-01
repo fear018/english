@@ -1,0 +1,171 @@
+{
+  "id": "the-living-room-campout",
+  "order": 84,
+  "title": "The Living Room Campout",
+  "level": "B1",
+  "unit_id": "weekend-plans",
+  "summary": "Sam's broke, so he wants to take a cheap \"vacation\" and borrow Maya's tent. Then the forecast turns cold and rainy, and Mr. Daniels comes up with a better idea.",
+  "paragraphs": [
+    "Sam called on Thursday night. \"Hey, what are you doing this weekend? Also, I need a favor.\" \"Naturally,\" Maya said with a laugh. \"What is it?\" \"Can I borrow your tent? I'm broke, so one night at the state park is going to be my vacation.\"",
+    "\"I've only got one plan,\" Maya said. \"A comedy show with Priya on Saturday night. That's it. I want to book a real vacation, but I keep looking at flights and closing the tab. The airline site changes the price every time I refresh, and every departure is at 5 a.m. or midnight.\" \"Sounds rough. So, about the tent?\"",
+    "On Friday, Maya checked the weather. \"Sam, did you look at the forecast?\" \"No. Why?\" \"It's supposed to rain, and the temperature's going down to thirty-eight on Saturday night.\"",
+    "\"Surely it's not that bad?\" \"Reality check: it's cold and wet. What are you gonna wear?\" \"Um, my cotton sweatshirt.\" \"Cotton's the worst when it's wet, Sam. That's pretty obvious. Everybody knows that.\" \"I didn't know that,\" Sam said.",
+    "Mr. Daniels was watering his plants next door while they were talking in the driveway. His dog, Biscuit, was lying next to him.",
+    "\"Did I hear the word camping?\" he asked. \"I took my students out every spring for a couple of decades. Tell you what, put the tent up in my backyard. Biscuit can handle security.\"",
+    "Biscuit yawned. \"He's frequently asleep on the job,\" Mr. Daniels said, \"but he means well.\"",
+    "On Saturday, Maya and Priya laughed through the whole comedy show. When Maya got home around ten, Sam had already set up the tent in Mr. Daniels' backyard with string lights all around it. It looked great. Then the first drop of rain landed on her head.",
+    "\"Nope,\" Mr. Daniels said from his back door in his bathrobe. \"Both of you, inside. Bring the tent.\" \"Inside?\" Sam said. \"Can you even do that?\" \"I have a technique,\" Mr. Daniels said.",
+    "His technique was books. They put the tent in the middle of his living room and held down the corners with his heaviest ones. \"Use the thick novel,\" he said. \"I've been trying to finish that one for ten years.\"",
+    "Then he made hot chocolate on his old-fashioned stove, and they all crawled into the tent. Biscuit squeezed in too, of course.",
+    "Mr. Daniels brought out a journal from his old camping trips and read some pages out loud. Then he sang a few folk songs, badly. Sam lit an imaginary campfire in the middle of the tent, and everybody held out their hands to it.",
+    "\"Honestly,\" Sam said, \"this is better than the state park.\" \"It's warmer, too,\" Maya said. \"And I didn't intend to stay up this late, but here we are.\"",
+    "On Sunday morning, Maya woke up with Biscuit's head on her foot. At lunch she finally booked her vacation, a Tuesday flight to Mexico City at a normal time of day.",
+    "\"Can I come?\" Sam asked. \"Can you pay?\" \"No. But I'll bring the tent.\" \"Absolutely not,\" Maya said, and she laughed."
+  ],
+  "glossary": [
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you ask someone to do for you",
+      "ru": "услуга"
+    },
+    {
+      "text": "Naturally",
+      "lemma": "naturally",
+      "meaning": "of course; as you would expect",
+      "ru": "конечно"
+    },
+    {
+      "text": "tent",
+      "lemma": "tent",
+      "meaning": "a portable shelter made of cloth for sleeping outside",
+      "ru": "палатка"
+    },
+    {
+      "text": "comedy show",
+      "lemma": "comedy",
+      "meaning": "a show with jokes that makes people laugh",
+      "ru": "комедийное шоу"
+    },
+    {
+      "text": "airline",
+      "lemma": "airline",
+      "meaning": "a company that flies passengers in planes",
+      "ru": "авиакомпания"
+    },
+    {
+      "text": "departure",
+      "lemma": "departure",
+      "meaning": "the time when a plane or train leaves",
+      "ru": "вылет"
+    },
+    {
+      "text": "temperature",
+      "lemma": "temperature",
+      "meaning": "how hot or cold the air is",
+      "ru": "температура"
+    },
+    {
+      "text": "Surely",
+      "lemma": "surely",
+      "meaning": "used when you hope or think something must be true",
+      "ru": "наверняка же"
+    },
+    {
+      "text": "Reality check",
+      "lemma": "reality",
+      "meaning": "a reminder of how things really are",
+      "ru": "трезвый взгляд на вещи"
+    },
+    {
+      "text": "cotton",
+      "lemma": "cotton",
+      "meaning": "soft cloth made from a plant",
+      "ru": "хлопок"
+    },
+    {
+      "text": "obvious",
+      "lemma": "obvious",
+      "meaning": "easy to see or understand",
+      "ru": "очевидно"
+    },
+    {
+      "text": "decades",
+      "lemma": "decade",
+      "meaning": "periods of ten years",
+      "ru": "десятилетия"
+    },
+    {
+      "text": "security",
+      "lemma": "security",
+      "meaning": "protection; keeping a place safe",
+      "ru": "охрана"
+    },
+    {
+      "text": "frequently",
+      "lemma": "frequently",
+      "meaning": "often",
+      "ru": "часто"
+    },
+    {
+      "text": "string lights",
+      "lemma": "string",
+      "meaning": "a line of small lights connected on a wire",
+      "ru": "гирлянда"
+    },
+    {
+      "text": "technique",
+      "lemma": "technique",
+      "meaning": "a special way of doing something",
+      "ru": "приём"
+    },
+    {
+      "text": "novel",
+      "lemma": "novel",
+      "meaning": "a long book that tells a made-up story",
+      "ru": "роман"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an older style; not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "journal",
+      "lemma": "journal",
+      "meaning": "a notebook where you write about your days",
+      "ru": "дневник"
+    },
+    {
+      "text": "folk songs",
+      "lemma": "folk",
+      "meaning": "traditional songs from a country or region",
+      "ru": "народные песни"
+    },
+    {
+      "text": "imaginary",
+      "lemma": "imaginary",
+      "meaning": "not real; only in your mind",
+      "ru": "воображаемый"
+    },
+    {
+      "text": "intend",
+      "lemma": "intend",
+      "meaning": "to plan to do something",
+      "ru": "собираться"
+    }
+  ],
+  "retell_points": [
+    "Sam asks to borrow Maya's tent for a cheap camping trip",
+    "Maya checks the forecast: cold and rainy on Saturday night",
+    "Mr. Daniels offers his backyard, then rain starts",
+    "They set up the tent in his living room with books on the corners",
+    "Maya books her real vacation and Sam asks to come"
+  ],
+  "questions": [
+    "Have you ever had to change your weekend plans because of the weather? What did you do?",
+    "What would you do if a friend asked to borrow something you really needed?",
+    "Where do you want to go on your next vacation, and have you booked anything yet?"
+  ]
+}

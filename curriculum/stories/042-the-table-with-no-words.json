@@ -1,0 +1,158 @@
+{
+  "id": "the-table-with-no-words",
+  "order": 42,
+  "title": "The Table With No Words",
+  "level": "B1",
+  "unit_id": "what-happened-today",
+  "summary": "Maya's new entry table comes with instructions that have no words. With help from Sam, Mr. Daniels and Biscuit, she finally builds it, but there's one small problem.",
+  "paragraphs": [
+    "On Saturday morning, Maya's new entry table showed up in a flat box. She'd ordered it online for sixty dollars. \"It's gonna look so good by the front door,\" she told Leo. He'd just gotten home from a night shift and could barely keep his eyes open. \"Cool. Just no drilling, okay?\" \"It's nine a.m.\" \"Still.\"",
+    "Inside the box she found about forty pieces, a bag of screws, and instructions with no words at all. Just pictures of a little cartoon guy who looked confused. \"Even the cartoon guy doesn't get it,\" Maya said. She used the pictures as a reference, and an hour later the frame finally looked like a table. Then she noticed the legs were on upside down. \"Putting together furniture isn't my idea of a leisure activity,\" she told the empty living room.",
+    "She fixed the legs, but the tiny metal tool from the box kept slipping. It slipped one more time, and she hit her thumb. She wasn't badly injured, but it turned purple fast. \"Ow! Okay, that's it. I need help.\"",
+    "Right then, Sam walked in. She was happy to see him, until he opened the fridge. \"Is there any food?\" \"Hello to you too.\" \"I'm broke, Maya. Payday's on Friday.\" He found some leftover pizza and ate a slice standing up. Then he looked at the table. \"Why don't you ask Mr. Daniels? He has, like, every tool ever.\"",
+    "Five minutes later, Mr. Daniels was at the door with his dog, Biscuit. He was wearing a leather belt full of tools. \"Proper tools,\" he said. \"I don't trust anything with a battery. Call me old-fashioned.\" He read a lot of detective fiction, and he looked at the pieces like he was solving a case. \"So somebody put the legs on upside down.\" \"That was me,\" Maya said. \"Case closed,\" he said. \"Let's go.\"",
+    "Biscuit had a different plan. He went wild, running in circles around the cardboard, and knocked over the bag of screws. They went everywhere. \"Biscuit, no!\" Sam yelled, and he got down on the carpet to look for them. \"This is a three-person operation now,\" Mr. Daniels said. \"Four, with the dog.\"",
+    "By noon, the table was done. It was straight, it didn't wobble, and it looked great. There was one screw left over. \"That's normal,\" Mr. Daniels said. \"There's always one.\" Maya wanted to feed everybody as a thank-you, but Sam had eaten all the pizza, so she made eggs and coffee. \"My dream was to finish before lunch,\" she said. \"It's lunch,\" Sam said. \"Close enough.\" He grinned. \"Also, free food is the best benefit of helping you.\"",
+    "Then Leo woke up and came out in his socks. \"Nice table,\" he said. \"Where's the drawer?\" Maya looked. The drawer was there, but it was facing the wall. Nobody could open it. \"It's a security feature,\" she said. Leo laughed. \"Nobody can steal what's inside.\" Mr. Daniels shook his head. \"That's the definition of a team project,\" he said, and he picked up his tools."
+  ],
+  "glossary": [
+    {
+      "text": "entry table",
+      "lemma": "entry",
+      "meaning": "a small table you put near the front door",
+      "ru": "прихожая (столик)"
+    },
+    {
+      "text": "leisure",
+      "lemma": "leisure",
+      "meaning": "free time, or something fun you do in it",
+      "ru": "досуг"
+    },
+    {
+      "text": "furniture",
+      "lemma": "furniture",
+      "meaning": "things like tables, chairs and beds in a home",
+      "ru": "мебель"
+    },
+    {
+      "text": "frame",
+      "lemma": "frame",
+      "meaning": "the main structure that holds something together",
+      "ru": "каркас"
+    },
+    {
+      "text": "reference",
+      "lemma": "reference",
+      "meaning": "something you look at to help you do a job",
+      "ru": "образец"
+    },
+    {
+      "text": "tool",
+      "lemma": "tool",
+      "meaning": "an object you use to fix or build things",
+      "ru": "инструмент"
+    },
+    {
+      "text": "injured",
+      "lemma": "injured",
+      "meaning": "hurt in your body",
+      "ru": "травмированный"
+    },
+    {
+      "text": "slice",
+      "lemma": "slice",
+      "meaning": "one piece cut from a pizza or cake",
+      "ru": "кусок"
+    },
+    {
+      "text": "belt",
+      "lemma": "belt",
+      "meaning": "a strap worn around the waist",
+      "ru": "пояс"
+    },
+    {
+      "text": "proper",
+      "lemma": "proper",
+      "meaning": "correct and right for the job",
+      "ru": "настоящий"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "using old ways, not new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "detective",
+      "lemma": "detective",
+      "meaning": "a person who solves crimes or mysteries",
+      "ru": "детектив"
+    },
+    {
+      "text": "fiction",
+      "lemma": "fiction",
+      "meaning": "made-up stories, like novels",
+      "ru": "художественная литература"
+    },
+    {
+      "text": "wild",
+      "lemma": "wild",
+      "meaning": "crazy and full of energy",
+      "ru": "неистовый"
+    },
+    {
+      "text": "circles",
+      "lemma": "circle",
+      "meaning": "round paths, going around and around",
+      "ru": "круги"
+    },
+    {
+      "text": "operation",
+      "lemma": "operation",
+      "meaning": "an organized job with several people",
+      "ru": "операция"
+    },
+    {
+      "text": "feed",
+      "lemma": "feed",
+      "meaning": "give food to someone",
+      "ru": "накормить"
+    },
+    {
+      "text": "dream",
+      "lemma": "dream",
+      "meaning": "something you really hope for",
+      "ru": "мечта"
+    },
+    {
+      "text": "benefit",
+      "lemma": "benefit",
+      "meaning": "a good thing you get from something",
+      "ru": "плюс"
+    },
+    {
+      "text": "security",
+      "lemma": "security",
+      "meaning": "protection from being stolen or hurt",
+      "ru": "безопасность"
+    },
+    {
+      "text": "definition",
+      "lemma": "definition",
+      "meaning": "the perfect example of something",
+      "ru": "определение"
+    }
+  ],
+  "retell_points": [
+    "Maya's table arrives and the instructions have no words",
+    "She puts the legs on wrong and hurts her thumb",
+    "Sam shows up hungry and suggests Mr. Daniels",
+    "Mr. Daniels and Biscuit help, and the screws go everywhere",
+    "The table is finished, but the drawer faces the wall"
+  ],
+  "questions": [
+    "Have you ever put together furniture? How did it go?",
+    "What would you do if the instructions had no words?",
+    "Who do you ask for help when something at home breaks?"
+  ]
+}

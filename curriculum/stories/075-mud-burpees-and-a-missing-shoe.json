@@ -1,0 +1,176 @@
+{
+  "id": "mud-burpees-and-a-missing-shoe",
+  "order": 75,
+  "title": "Mud, Burpees, and a Missing Shoe",
+  "level": "B2",
+  "unit_id": "sport-and-fitness",
+  "summary": "Maya signs her friends up for a mud run without reading the fine print. Between the matching shirts, the rope wall, and Sam's sore ankle, they learn that finishing last can still be a win.",
+  "paragraphs": [
+    "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details. Priya did, the next morning, at work.",
+    "\"Okay, so there's a requirement,\" Priya said. \"Teams of four, matching shirts, and a forty-dollar deposit each.\"\n\"Matching shirts are compulsory?\"\n\"Yep. It's in the email you didn't read.\"",
+    "Sam almost choked on his cereal when Maya told him. \"Forty bucks? My income this month is basically zero.\"\n\"I'll cover you,\" Maya said. \"You can pay me back in pizza.\"\nLeo said he was in, too, even though he'd be coming straight off a night shift. \"I'll be half dead, but I'm in.\"",
+    "Priya made a color-coded training plan, because being organized is her best trait. Maya missed the first two runs.\n\"Honestly, I've done a fraction of the training you have,\" Maya admitted.\n\"You'll probably be late to the actual race, too,\" Priya said.\n\"Rude. But fair.\"",
+    "On race day, Maya showed up ten minutes early. There wasn't a soul in the parking lot except Priya.\n\"Who are you, and what did you do with Maya?\"\n\"Look, I'm early, and I dressed appropriately. I'm wearing my oldest shoes!\"",
+    "There were twelve obstacles. The first few were easy: crawl under a net, jump over some hay bales. Then they got to the rope wall, and Maya froze.\n\"You can skip it,\" a volunteer said, \"but there's a penalty. Twenty burpees.\"\nMaya looked up, then down at the mud. \"Burpees it is.\"\nSam barked commands like a drill sergeant. \"Down and give me twenty!\"\n\"That's the equivalent of my whole training week,\" Maya gasped.",
+    "At the mud pit, Maya slid downwards on her stomach and came up with only one shoe. \"Some unknown creature just ate my shoe!\"\n\"It's mud, Maya,\" Priya said.\nThen Sam jumped off the last wall and landed wrong. He yelled and grabbed his ankle. Leo knelt down right away.\n\"I can't detect anything broken, and it doesn't look severely swollen,\" Leo said. \"But it's probably a bad sprain.\"\nA medic by the ambulance wrapped it up. \"If it's still swollen tomorrow, go to a clinic,\" the medic told him.\n\"I'm finishing this,\" Sam said.",
+    "They crossed the finish line last, with Sam between Maya and Leo, all of them wearing broad, muddy smiles. Maya's neighbor, Mr. Daniels, was waiting with his dog, Biscuit.\n\"I reckon that's the muddiest team I've seen in forty years,\" he said. Biscuit jumped up on Maya, and now she was even muddier.\n\"This photo is our ticket to fame,\" Sam said.\n\"Zero regret,\" Maya said, holding up her one shoe.\n\"Is there an age restriction on this thing?\" Mr. Daniels asked.\nPriya was already typing on her phone. \"Next year, I'm making a spreadsheet for him, too.\""
+  ],
+  "glossary": [
+    {
+      "text": "district",
+      "lemma": "district",
+      "meaning": "an area or part of a city",
+      "ru": "район"
+    },
+    {
+      "text": "requirement",
+      "lemma": "requirement",
+      "meaning": "something you must have or do",
+      "ru": "требование"
+    },
+    {
+      "text": "deposit",
+      "lemma": "deposit",
+      "meaning": "money you pay first to hold your place",
+      "ru": "залог, предоплата"
+    },
+    {
+      "text": "compulsory",
+      "lemma": "compulsory",
+      "meaning": "something you have to do; not optional",
+      "ru": "обязательный"
+    },
+    {
+      "text": "income",
+      "lemma": "income",
+      "meaning": "the money you earn",
+      "ru": "доход"
+    },
+    {
+      "text": "trait",
+      "lemma": "trait",
+      "meaning": "a quality that is part of someone's personality",
+      "ru": "черта характера"
+    },
+    {
+      "text": "fraction",
+      "lemma": "fraction",
+      "meaning": "a very small part of something",
+      "ru": "малая доля"
+    },
+    {
+      "text": "soul",
+      "lemma": "soul",
+      "meaning": "a person (in 'not a soul' = nobody)",
+      "ru": "ни души"
+    },
+    {
+      "text": "appropriately",
+      "lemma": "appropriately",
+      "meaning": "in a way that fits the situation",
+      "ru": "подобающе"
+    },
+    {
+      "text": "obstacles",
+      "lemma": "obstacle",
+      "meaning": "something in the way that you have to get past",
+      "ru": "препятствие"
+    },
+    {
+      "text": "penalty",
+      "lemma": "penalty",
+      "meaning": "a punishment for breaking a rule",
+      "ru": "штраф"
+    },
+    {
+      "text": "equivalent",
+      "lemma": "equivalent",
+      "meaning": "equal in amount or value",
+      "ru": "эквивалент"
+    },
+    {
+      "text": "commands",
+      "lemma": "command",
+      "meaning": "orders given in a firm voice",
+      "ru": "команды"
+    },
+    {
+      "text": "downwards",
+      "lemma": "downwards",
+      "meaning": "toward a lower place",
+      "ru": "вниз"
+    },
+    {
+      "text": "unknown",
+      "lemma": "unknown",
+      "meaning": "not known or not seen before",
+      "ru": "неизвестный"
+    },
+    {
+      "text": "detect",
+      "lemma": "detect",
+      "meaning": "notice or find something that's hard to see",
+      "ru": "обнаружить"
+    },
+    {
+      "text": "severely",
+      "lemma": "severely",
+      "meaning": "very badly",
+      "ru": "серьёзно"
+    },
+    {
+      "text": "ambulance",
+      "lemma": "ambulance",
+      "meaning": "a vehicle that takes hurt people to the hospital",
+      "ru": "скорая помощь"
+    },
+    {
+      "text": "clinic",
+      "lemma": "clinic",
+      "meaning": "a place where you see a doctor for small problems",
+      "ru": "поликлиника"
+    },
+    {
+      "text": "broad",
+      "lemma": "broad",
+      "meaning": "wide (a broad smile = a big smile)",
+      "ru": "широкий"
+    },
+    {
+      "text": "reckon",
+      "lemma": "reckon",
+      "meaning": "think or guess something is true",
+      "ru": "полагаю"
+    },
+    {
+      "text": "fame",
+      "lemma": "fame",
+      "meaning": "being known by lots of people",
+      "ru": "слава"
+    },
+    {
+      "text": "regret",
+      "lemma": "regret",
+      "meaning": "a feeling of sadness about something you did",
+      "ru": "сожаление"
+    },
+    {
+      "text": "restriction",
+      "lemma": "restriction",
+      "meaning": "a rule that limits what you can do",
+      "ru": "ограничение"
+    }
+  ],
+  "retell_points": [
+    "Maya signs up for the mud run without reading the details",
+    "Priya finds the requirements: matching shirts and a deposit",
+    "The team trains, and Maya shows up early on race day",
+    "Maya does burpees at the rope wall, and Sam hurts his ankle",
+    "They finish last, and Mr. Daniels asks about joining next year"
+  ],
+  "questions": [
+    "Have you ever signed up for something without reading the details? What happened?",
+    "Would you rather do a team event like this or an individual race? Why?",
+    "What would you do if a friend got hurt in the middle of a race?"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "forty-eight-granola-bars",
+  "order": 32,
+  "title": "Forty-Eight Granola Bars",
+  "level": "B1",
+  "unit_id": "shopping-and-money",
+  "summary": "Sam is broke, so he follows Maya to a warehouse store to eat free samples. He ends up buying a giant box of granola bars, and the whole building gets involved.",
+  "paragraphs": [
+    "On Saturday morning, Sam texted Maya. \"You're going to the warehouse store today, right? Can I come?\"\n\"Sure,\" Maya wrote back. \"But you can't just eat samples the whole time.\"\n\"Of course not,\" Sam wrote. He totally could. He had twenty dollars to last until Friday.",
+    "At the store, a woman at the first stand handed him a tiny cup of mac and cheese. Sam tried it. \"Wow. That's excellent,\" he said. \"Can I have another one?\"\n\"One per customer,\" she said with a smile.\n\"That's your third sample, and we've been here five minutes,\" Maya said.\n\"I'm doing consumer research,\" Sam said. \"It's basically an analysis of the whole store.\"\n\"It's lunch, Sam.\"",
+    "They kept walking. A man at the cheese stand was talking to a small audience. \"This cheddar is made the traditional way,\" he said. \"Old-fashioned, no shortcuts. Best value in the store.\"\nSam ate a piece. \"Okay, that's actually really good.\"\n\"Eight bucks,\" the man said.\n\"I'm broke,\" Sam said. \"But I'll think about it.\"",
+    "Then Sam stopped in front of a huge stack of granola bars. The sign said, \"48 bars, only $14!\" He did the math in his head. \"That's about thirty cents a bar. That's a great deal.\"\n\"You'd have to eat two a day for almost a month,\" Maya said. \"Where would you even put them?\"\n\"I'm being responsible. I'm saving money.\"\n\"You're buying forty-eight granola bars. That's not the same thing.\" But she let him put the box in the cart. Sam could barely lift it.\n\"Focus, Sam,\" Maya said. \"You're gonna drop it.\"",
+    "Back at the apartment, Leo was making coffee before his night shift. He looked at the giant box. \"No way. Can I have some? I never have time to eat at work.\"\n\"Sure,\" Sam said. \"They're only thirty cents each.\"\n\"Don't tell me the price. Just give me the bars.\"",
+    "Mr. Daniels was walking Biscuit outside, so Sam held up a bar through the window. \"Want one?\"\n\"Throughout my whole teaching career, I lived on granola bars and bad coffee,\" Mr. Daniels said. \"I'll take a few.\" Biscuit stared at the bar. \"No, Biscuit. These are not for dogs.\"\n\"You're such a character, Sam,\" Maya said. \"Honestly, you entertain this whole building.\"",
+    "Maya taped a sheet of paper to the fridge and wrote, \"Who took what.\" They decided to divide the box equally, twelve bars each for Sam, Maya, Leo and Mr. Daniels. Maya, Leo and Mr. Daniels each paid Sam three fifty.\n\"Wait,\" Sam said. \"So I got twelve bars for three-fifty?\"\n\"Yep,\" Maya said. \"Is that even legal?\"\n\"I'm not getting involved,\" Leo said. \"But if anyone touches my bars, I'm calling the police. That's my property now.\" Later, he took six of his twelve to donate to the hospital break room.",
+    "That night, Sam texted Maya again. \"Warehouse store next Saturday?\"\nMaya didn't respond for a minute. Then she wrote, \"Only if you eat breakfast first.\"\n\"Deal,\" Sam wrote. \"Unless they have samples.\""
+  ],
+  "glossary": [
+    {
+      "text": "samples",
+      "lemma": "sample",
+      "meaning": "a small free piece of food to try before you buy",
+      "ru": "пробники"
+    },
+    {
+      "text": "Excellent",
+      "lemma": "excellent",
+      "meaning": "very, very good",
+      "ru": "отлично"
+    },
+    {
+      "text": "consumer",
+      "lemma": "consumer",
+      "meaning": "a person who buys and uses products",
+      "ru": "потребитель"
+    },
+    {
+      "text": "analysis",
+      "lemma": "analysis",
+      "meaning": "a careful study of something",
+      "ru": "анализ"
+    },
+    {
+      "text": "audience",
+      "lemma": "audience",
+      "meaning": "a group of people who listen or watch",
+      "ru": "слушатели"
+    },
+    {
+      "text": "traditional",
+      "lemma": "traditional",
+      "meaning": "made in the old, usual way",
+      "ru": "традиционный"
+    },
+    {
+      "text": "Old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in a style from the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "value",
+      "lemma": "value",
+      "meaning": "how good something is for the price",
+      "ru": "выгода"
+    },
+    {
+      "text": "responsible",
+      "lemma": "responsible",
+      "meaning": "careful and sensible, especially with money",
+      "ru": "ответственный"
+    },
+    {
+      "text": "lift",
+      "lemma": "lift",
+      "meaning": "pick up something heavy",
+      "ru": "поднять"
+    },
+    {
+      "text": "Focus",
+      "lemma": "focus",
+      "meaning": "pay attention to one thing",
+      "ru": "сосредоточиться"
+    },
+    {
+      "text": "throughout",
+      "lemma": "throughout",
+      "meaning": "during the whole time of something",
+      "ru": "на протяжении"
+    },
+    {
+      "text": "character",
+      "lemma": "character",
+      "meaning": "a funny, interesting person",
+      "ru": "персонаж, чудак"
+    },
+    {
+      "text": "entertain",
+      "lemma": "entertain",
+      "meaning": "make people enjoy themselves or laugh",
+      "ru": "развлекать"
+    },
+    {
+      "text": "sheet",
+      "lemma": "sheet",
+      "meaning": "a single flat piece of paper",
+      "ru": "лист"
+    },
+    {
+      "text": "divide",
+      "lemma": "divide",
+      "meaning": "split into parts to share",
+      "ru": "разделить"
+    },
+    {
+      "text": "equally",
+      "lemma": "equally",
+      "meaning": "in the same amount for each person",
+      "ru": "поровну"
+    },
+    {
+      "text": "legal",
+      "lemma": "legal",
+      "meaning": "allowed by the law",
+      "ru": "законно"
+    },
+    {
+      "text": "involved",
+      "lemma": "involved",
+      "meaning": "part of a situation or problem",
+      "ru": "вовлечённый"
+    },
+    {
+      "text": "property",
+      "lemma": "property",
+      "meaning": "things that belong to someone",
+      "ru": "собственность"
+    },
+    {
+      "text": "donate",
+      "lemma": "donate",
+      "meaning": "give something to help others",
+      "ru": "пожертвовать"
+    },
+    {
+      "text": "respond",
+      "lemma": "respond",
+      "meaning": "answer a message",
+      "ru": "ответить"
+    }
+  ],
+  "retell_points": [
+    "Sam is broke and goes to the warehouse store with Maya to eat samples",
+    "Sam falls for a giant box of 48 granola bars",
+    "Leo and Mr. Daniels want some, so they divide the box equally",
+    "Everyone pays Sam, and Leo donates some to the hospital",
+    "Sam asks to go again next Saturday"
+  ],
+  "questions": [
+    "Do you ever try free samples at the store? Have you ever bought something because of one?",
+    "Do you like buying big packs to save money, or do you prefer buying small amounts?",
+    "What would you do if you bought too much of something? Who would you share it with?"
+  ]
+}

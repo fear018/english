@@ -1,0 +1,187 @@
+{
+  "id": "good-morning-robot",
+  "order": 40,
+  "title": "Good Morning, Robot",
+  "level": "B1",
+  "unit_id": "future-changing-world",
+  "summary": "A delivery robot shows up on Maya's street, and Biscuit hates it. Mr. Daniels, a retired teacher, ends up with a surprising new job.",
+  "paragraphs": [
+    "Maya was on the porch with her coffee when a small white robot rolled down the street. It had six wheels and a tiny orange flag. It stopped right at Mr. Daniels's gate.",
+    "\"Okay, that's odd,\" Maya said. \"Is that a robot?\" Mr. Daniels came out with Biscuit. \"It's got my groceries,\" he said. \"Don't look at me like that.\"",
+    "Biscuit didn't like it. He barked, and the robot backed up slightly. A woman in a bright vest hurried over with a tablet.",
+    "\"Sorry, sorry! I'm Dana. I'm a researcher at the university. We're testing these in the neighborhood.\"",
+    "\"Is it a commercial thing?\" Maya asked. \"Eventually. Right now we just want to see how people react.\" \"Honestly, I think it's fascinating,\" Maya said.",
+    "Mr. Daniels crossed his arms. \"I taught for thirty-five years. I don't trust anything that doesn't say hello.\"",
+    "\"That's kind of our problem,\" Dana said. \"People get nervous when they can't read a robot's emotions.\" \"It's a box with wheels. It doesn't have emotions.\" \"Right. But Biscuit thinks it does.\"",
+    "Dana looked at her tablet. \"Here's something funny. A big percentage of people talk to it, and then feel silly. You said 'Thank you' when you took your bag out, Mr. Daniels. The camera caught it.\"",
+    "\"I was being polite.\" \"To a robot?\" \"I was raised right.\"",
+    "Maya laughed. \"Will robots take everybody's jobs, though? That kind of scares me.\"",
+    "\"Not everybody's,\" Dana said. \"Our conclusion so far is that it changes employment more than it ends it. Somebody has to fix these things, map the streets, and test them. Ten years ago, nobody had my profession.\"",
+    "\"Then somebody has to educate this thing about dogs,\" Mr. Daniels said.",
+    "Dana stared at him. \"You know what? That's not a bad idea. There's a funny similarity, actually. Training a robot is a lot like training a dog. Previously, we only used engineers. But every time the robot enters a new street, some dog loses it. We'd love someone patient with real passion for explaining things. You'd walk Biscuit past it every morning, and we'd write down what occurs. The pay is okay. Mostly gift cards.\"",
+    "\"For dog treats?\" \"Sure. We'll need to run further tests across the whole region, but we have to start somewhere.\"",
+    "Mr. Daniels tried to hide his excitement. He didn't do a great job. \"Fine. I'm in.\"",
+    "Two weeks later, Maya saw them on the sidewalk. Mr. Daniels was wearing a bright vest, too. It said \"Neighborhood Host\" on the back. He walked Biscuit up to the robot, stopped, and waited. Biscuit sat down. The robot waited, too.",
+    "\"Look at that,\" Maya said. \"You three have a connection.\" \"Don't say a word,\" Mr. Daniels said. Then he looked at the robot. \"Good morning.\"",
+    "The robot beeped, and its little flag wiggled. \"No way,\" Maya said.",
+    "Mr. Daniels smiled. \"I'm putting that in my diary.\""
+  ],
+  "glossary": [
+    {
+      "text": "robot",
+      "lemma": "robot",
+      "meaning": "a machine that can move and do jobs by itself",
+      "ru": "робот"
+    },
+    {
+      "text": "odd",
+      "lemma": "odd",
+      "meaning": "strange or unusual",
+      "ru": "странный"
+    },
+    {
+      "text": "slightly",
+      "lemma": "slightly",
+      "meaning": "a little bit",
+      "ru": "слегка"
+    },
+    {
+      "text": "researcher",
+      "lemma": "researcher",
+      "meaning": "a person whose job is to study something and find new facts",
+      "ru": "исследователь"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "commercial",
+      "lemma": "commercial",
+      "meaning": "made to be sold and make money",
+      "ru": "коммерческий"
+    },
+    {
+      "text": "fascinating",
+      "lemma": "fascinating",
+      "meaning": "very interesting",
+      "ru": "увлекательный"
+    },
+    {
+      "text": "emotions",
+      "lemma": "emotion",
+      "meaning": "feelings like happiness, fear or anger",
+      "ru": "эмоции"
+    },
+    {
+      "text": "percentage",
+      "lemma": "percentage",
+      "meaning": "a part of a whole, shown out of 100",
+      "ru": "процент"
+    },
+    {
+      "text": "conclusion",
+      "lemma": "conclusion",
+      "meaning": "what you decide after thinking about the facts",
+      "ru": "вывод"
+    },
+    {
+      "text": "employment",
+      "lemma": "employment",
+      "meaning": "having a job; work",
+      "ru": "занятость"
+    },
+    {
+      "text": "profession",
+      "lemma": "profession",
+      "meaning": "a job that needs special training",
+      "ru": "профессия"
+    },
+    {
+      "text": "educate",
+      "lemma": "educate",
+      "meaning": "teach someone and help them learn",
+      "ru": "обучать"
+    },
+    {
+      "text": "similarity",
+      "lemma": "similarity",
+      "meaning": "a way that two things are alike",
+      "ru": "сходство"
+    },
+    {
+      "text": "previously",
+      "lemma": "previously",
+      "meaning": "before now",
+      "ru": "раньше"
+    },
+    {
+      "text": "enters",
+      "lemma": "enter",
+      "meaning": "goes into a place",
+      "ru": "заходит"
+    },
+    {
+      "text": "passion",
+      "lemma": "passion",
+      "meaning": "a very strong love for something",
+      "ru": "страсть"
+    },
+    {
+      "text": "occurs",
+      "lemma": "occur",
+      "meaning": "happens",
+      "ru": "происходит"
+    },
+    {
+      "text": "further",
+      "lemma": "further",
+      "meaning": "more; additional",
+      "ru": "дополнительные"
+    },
+    {
+      "text": "region",
+      "lemma": "region",
+      "meaning": "a large area of a country",
+      "ru": "регион"
+    },
+    {
+      "text": "excitement",
+      "lemma": "excitement",
+      "meaning": "a happy, energetic feeling about something",
+      "ru": "волнение"
+    },
+    {
+      "text": "host",
+      "lemma": "host",
+      "meaning": "a person who welcomes and looks after others",
+      "ru": "хозяин, встречающий"
+    },
+    {
+      "text": "connection",
+      "lemma": "connection",
+      "meaning": "a close link or bond between two things",
+      "ru": "связь"
+    },
+    {
+      "text": "diary",
+      "lemma": "diary",
+      "meaning": "a book where you write about your days",
+      "ru": "дневник"
+    }
+  ],
+  "retell_points": [
+    "A delivery robot stops at Mr. Daniels's gate and Biscuit barks at it",
+    "Dana, a researcher, explains they're testing robots in the neighborhood",
+    "Mr. Daniels says someone should educate the robot about dogs",
+    "Dana offers him a job as a neighborhood host",
+    "Two weeks later, Biscuit sits, the robot waits, and Mr. Daniels says good morning"
+  ],
+  "questions": [
+    "Would you use a delivery robot in your neighborhood? Why or why not?",
+    "Have you ever said \"thank you\" or \"sorry\" to a machine?",
+    "What job do you think will exist in ten years that doesn't exist today?"
+  ]
+}

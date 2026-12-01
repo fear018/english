@@ -1,0 +1,165 @@
+{
+  "id": "seventy-one-and-nobody-needs-a-party",
+  "order": 38,
+  "title": "Seventy-One and Nobody Needs a Party",
+  "level": "B1",
+  "unit_id": "celebrations-traditions",
+  "summary": "Maya's retired neighbor Mr. Daniels says he doesn't do birthdays anymore. So Maya, Leo, and Sam throw him a surprise party with a lemon cake and a very special gift from his old students.",
+  "paragraphs": [
+    "On Monday, Maya found out that Mr. Daniels was turning seventy-one on Saturday. She walked over to his porch with two coffees. \"So, any big birthday plans?\" she asked. \"Nope. I don't do birthdays anymore,\" he said. \"At my age, it's just a regular day with a cake nobody needs.\" Biscuit looked up at her like he disagreed.",
+    "That night, Maya told Leo and Sam about it. \"We can't let him sit alone on his birthday. He's the nicest guy on earth.\" \"I'll make a lemon cake,\" Leo said. \"He loves lemon. I'll use my grandma's recipe.\" \"I'm broke, so I can't buy a present,\" Sam said. \"But I can do him a favor. He taught at Westlake High for thirty years. I bet I can find his old students online. Time's the only resource I have.\"",
+    "Sam worked on it all week. He sent out a short survey with just one question: \"What do you remember about Mr. Daniels?\" Answers started coming in almost immediately. By Friday, he'd successfully tracked down forty-one students. \"Forty-one? No way!\" Maya said. \"Any progress on the printing?\" \"Done,\" Sam said. \"It's a whole collection. I put it in a binder.\"",
+    "Some of the messages were really good. An author wrote that Mr. Daniels was the first person who told him he could write. A painter sent a drawing of him and Biscuit, made from an old photo. A producer in Los Angeles even sent a video. \"He was strict,\" she said, \"but he had a great personality, and he made every kid feel smart. He always said improvement matters more than grades.\"",
+    "Maya was late on Saturday, of course. \"I tend to run late,\" she told Leo on the phone, \"but I swear I'm two minutes away.\" She'd gone back home for the binder, and she'd forgotten the candles. \"We have one candle,\" Leo said when she walked in. \"It's from the bathroom. It smells like ocean breeze.\" \"Is that okay?\" \"The label says 'romantic.' It's fine.\" They exchanged a look and started laughing.",
+    "Leo's guest list kept expanding, and now six neighbors were squeezed into the living room. Nobody had asked Mr. Daniels for permission, so Maya was kind of nervous when she went to get him. \"Mr. Daniels, I need a favor. My laptop won't connect, and it's a technical thing.\" \"I'm a history teacher, Maya.\" \"You're still smarter than my router.\" He sighed, grabbed Biscuit's leash, and followed her. When he walked in, everybody yelled, \"Surprise!\"",
+    "Biscuit didn't behave. He ran straight for the cake, and Leo caught the plate just in time. \"Biscuit, no! That's for the birthday boy!\" Mr. Daniels laughed so hard he had to sit down.",
+    "Then Sam handed him the binder. He read the first message, then the second. He took off his glasses and wiped them. For a minute, he just couldn't say anything. \"I thought everybody forgot about me,\" he finally said. \"Nobody forgot,\" Sam said. \"Make a wish.\"",
+    "Mr. Daniels looked at the ocean breeze candle and smiled. \"Same time next year?\" he said. \"And this time, can somebody buy real candles?\""
+  ],
+  "glossary": [
+    {
+      "text": "earth",
+      "lemma": "earth",
+      "meaning": "the world; 'on earth' here means 'anywhere'",
+      "ru": "на свете"
+    },
+    {
+      "text": "lemon",
+      "lemma": "lemon",
+      "meaning": "a sour yellow fruit, used here as a cake flavor",
+      "ru": "лимонный"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "something nice you do to help someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "resource",
+      "lemma": "resource",
+      "meaning": "something useful you have that helps you do a job",
+      "ru": "ресурс"
+    },
+    {
+      "text": "survey",
+      "lemma": "survey",
+      "meaning": "a short list of questions you ask many people",
+      "ru": "опрос"
+    },
+    {
+      "text": "successfully",
+      "lemma": "successfully",
+      "meaning": "in a way that works and reaches the goal",
+      "ru": "успешно"
+    },
+    {
+      "text": "progress",
+      "lemma": "progress",
+      "meaning": "how far you've gotten with a task",
+      "ru": "продвижение"
+    },
+    {
+      "text": "collection",
+      "lemma": "collection",
+      "meaning": "a group of things gathered together",
+      "ru": "подборка"
+    },
+    {
+      "text": "author",
+      "lemma": "author",
+      "meaning": "a person who writes books",
+      "ru": "автор"
+    },
+    {
+      "text": "painter",
+      "lemma": "painter",
+      "meaning": "a person who makes pictures with paint",
+      "ru": "художник"
+    },
+    {
+      "text": "producer",
+      "lemma": "producer",
+      "meaning": "a person who makes movies, shows, or music",
+      "ru": "продюсер"
+    },
+    {
+      "text": "personality",
+      "lemma": "personality",
+      "meaning": "the way a person is, how they act and feel",
+      "ru": "характер"
+    },
+    {
+      "text": "improvement",
+      "lemma": "improvement",
+      "meaning": "getting better at something",
+      "ru": "прогресс"
+    },
+    {
+      "text": "tend",
+      "lemma": "tend",
+      "meaning": "usually do something, often without planning to",
+      "ru": "иметь привычку"
+    },
+    {
+      "text": "romantic",
+      "lemma": "romantic",
+      "meaning": "connected with love, soft lights, and special moments",
+      "ru": "романтичный"
+    },
+    {
+      "text": "exchanged",
+      "lemma": "exchange",
+      "meaning": "gave and got at the same time (a look)",
+      "ru": "обменялись"
+    },
+    {
+      "text": "expanding",
+      "lemma": "expand",
+      "meaning": "getting bigger",
+      "ru": "расти"
+    },
+    {
+      "text": "neighbors",
+      "lemma": "neighbor",
+      "meaning": "people who live near you",
+      "ru": "соседи"
+    },
+    {
+      "text": "permission",
+      "lemma": "permission",
+      "meaning": "when someone says you're allowed to do something",
+      "ru": "разрешение"
+    },
+    {
+      "text": "technical",
+      "lemma": "technical",
+      "meaning": "about machines, computers, or how they work",
+      "ru": "технический"
+    },
+    {
+      "text": "behave",
+      "lemma": "behave",
+      "meaning": "act in a good or polite way",
+      "ru": "вести себя"
+    },
+    {
+      "text": "wish",
+      "lemma": "wish",
+      "meaning": "something you hope for when you blow out a candle",
+      "ru": "желание"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels says he doesn't do birthdays anymore",
+    "Maya, Leo, and Sam plan a surprise: Leo bakes, Sam finds old students",
+    "Forty-one students send messages, a drawing, and a video",
+    "Maya gets him over with a fake laptop problem, and Biscuit goes for the cake",
+    "Mr. Daniels reads the messages, gets emotional, and asks for a party next year"
+  ],
+  "questions": [
+    "Have you ever surprised someone with a party or a gift? What happened?",
+    "What would you do if a friend said, \"I don't do birthdays\"?",
+    "Is there a birthday tradition in your family that you really like?"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "opera-night",
+  "order": 77,
+  "title": "Opera Night",
+  "level": "B2",
+  "unit_id": "childhood-memories",
+  "summary": "Sam wants to sell his dad's old record player to make some cash. Then Maya finds a cassette from their childhood Christmas Eve tradition, and everything changes.",
+  "paragraphs": [
+    "Sam showed up at Maya's apartment with a dusty box and a big smile. \"I need rent money,\" he said. \"Dad gave me his old record player, so I'm gonna sell it online.\"",
+    "Maya looked inside. The record player was old-fashioned, with a wooden lid and a cracked cord. Next to it was a small basket of random stuff from the garage. \"Wait, what's all this?\" She pulled out a snow globe, a paper star with an excessive amount of glitter on it, and a cassette. The label said, in Dad's handwriting, \"OPERA NIGHT 2005. Do not lose!\"",
+    "\"Oh no,\" Sam said. \"Put it back.\"\n\n\"No way. Is this what I think it is?\"",
+    "It was. Every Christmas Eve, their dad made them wear bathrobes and perform a whole opera in the living room. He devoted the whole week to it. He wrote the story, made decorations for the stage, and even came up with a slogan: \"Sing loud, eat more!\" Mom made cookies for the cast. Sam had severe stage fright back then, but he never missed a show.",
+    "Leo walked out of his room, hair a mess, just up from sleeping after a night shift. \"What's that noise?\" he asked. Maya had already pressed play. A tiny Sam hit a high note, and his voice cracked in half. Then ten-year-old Maya yelled the slogan. \"Holy cow,\" Leo said, laughing. \"Sam, you were amazing.\"\n\n\"It's a shame that tape survived,\" Sam said. \"I'm gonna need a therapist.\"",
+    "\"I'd classify this as treasure, not junk,\" Maya said. \"And I won't criticize your high note. Okay, maybe a little. Or I could just send it to Mom.\"\n\n\"Don't you dare! Are you threatening me?\"\n\n\"Fine, I propose a deal. Don't sell the record player, and I'll give you fifty bucks to keep it here.\"\n\nSam sighed. \"You'd pay for a record player that smells like a garage?\"\n\n\"I'd pay for Opera Night.\"\n\n\"Okay, okay. I'm withdrawing the sale.\"",
+    "Somebody knocked. It was Mr. Daniels, their neighbor, with his dog Biscuit, who was pulling hard on the leash. \"Sorry to disturb you, but this guy's been howling at your wall for ten minutes.\" Then he heard the tape and smiled. \"My mother played opera every Saturday in our little canal town in Ohio. She thought it made us sophisticated. We ate bologna sandwiches.\"\n\n\"Did you hate it?\" Sam asked.\n\n\"Back then? Totally. Now it's the thing I miss the most.\"",
+    "Sam got kind of emotional. \"Yeah. Same.\" Mr. Daniels offered to lend them a few records from his vast collection, mostly from estate sales. Then he helped them install a new needle, and Leo fixed the cord with some tape. They put on a real record. Biscuit howled along, and Sam tried the high note again. It cracked, of course.",
+    "\"Sing loud, eat more,\" Maya said, and Leo went to make pancakes. Sam sold his old game console that night instead. Forty-five bucks. Not bad."
+  ],
+  "glossary": [
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an older time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "basket",
+      "lemma": "basket",
+      "meaning": "a container for carrying or keeping things",
+      "ru": "корзина"
+    },
+    {
+      "text": "snow globe",
+      "lemma": "globe",
+      "meaning": "a glass ball with a small scene and fake snow inside",
+      "ru": "снежный шар"
+    },
+    {
+      "text": "excessive",
+      "lemma": "excessive",
+      "meaning": "much more than is needed",
+      "ru": "чрезмерный"
+    },
+    {
+      "text": "opera",
+      "lemma": "opera",
+      "meaning": "a play where the actors sing the whole story",
+      "ru": "опера"
+    },
+    {
+      "text": "devoted",
+      "lemma": "devote",
+      "meaning": "gave a lot of time and effort to something",
+      "ru": "посвятил"
+    },
+    {
+      "text": "decoration",
+      "lemma": "decoration",
+      "meaning": "something that makes a place look nicer or festive",
+      "ru": "украшение"
+    },
+    {
+      "text": "slogan",
+      "lemma": "slogan",
+      "meaning": "a short, catchy phrase that people repeat",
+      "ru": "лозунг"
+    },
+    {
+      "text": "severe",
+      "lemma": "severe",
+      "meaning": "very bad or strong",
+      "ru": "сильный"
+    },
+    {
+      "text": "Holy cow",
+      "lemma": "holy",
+      "meaning": "an expression of surprise",
+      "ru": "ничего себе"
+    },
+    {
+      "text": "shame",
+      "lemma": "shame",
+      "meaning": "something sad or disappointing",
+      "ru": "жаль"
+    },
+    {
+      "text": "therapist",
+      "lemma": "therapist",
+      "meaning": "a professional you talk to about your problems",
+      "ru": "психотерапевт"
+    },
+    {
+      "text": "classify",
+      "lemma": "classify",
+      "meaning": "decide what group or type something belongs to",
+      "ru": "считать, относить"
+    },
+    {
+      "text": "criticize",
+      "lemma": "criticize",
+      "meaning": "say what's wrong with something",
+      "ru": "критиковать"
+    },
+    {
+      "text": "threatening",
+      "lemma": "threaten",
+      "meaning": "saying you might do something bad, often as a joke",
+      "ru": "угрожать"
+    },
+    {
+      "text": "propose",
+      "lemma": "propose",
+      "meaning": "suggest a plan or idea",
+      "ru": "предлагать"
+    },
+    {
+      "text": "withdraw",
+      "lemma": "withdraw",
+      "meaning": "take back something you offered",
+      "ru": "отозвать"
+    },
+    {
+      "text": "disturb",
+      "lemma": "disturb",
+      "meaning": "interrupt someone or bother them",
+      "ru": "беспокоить"
+    },
+    {
+      "text": "canal",
+      "lemma": "canal",
+      "meaning": "a long man-made waterway for boats",
+      "ru": "канал"
+    },
+    {
+      "text": "sophisticated",
+      "lemma": "sophisticated",
+      "meaning": "cultured and showing good taste",
+      "ru": "утонченный"
+    },
+    {
+      "text": "emotional",
+      "lemma": "emotional",
+      "meaning": "having strong feelings, close to crying",
+      "ru": "растроганный"
+    },
+    {
+      "text": "vast",
+      "lemma": "vast",
+      "meaning": "very large",
+      "ru": "огромный"
+    },
+    {
+      "text": "estate sales",
+      "lemma": "estate",
+      "meaning": "sales of a person's belongings after they die or move",
+      "ru": "распродажа имущества"
+    },
+    {
+      "text": "install",
+      "lemma": "install",
+      "meaning": "put something in place so it's ready to use",
+      "ru": "установить"
+    }
+  ],
+  "retell_points": [
+    "Sam brings his dad's old record player to sell it",
+    "Maya finds the Opera Night cassette in the basket",
+    "They listen to the funny tape and remember the family tradition",
+    "Maya makes a deal and Sam cancels the sale",
+    "Mr. Daniels shares a memory and they set up the player"
+  ],
+  "questions": [
+    "Did your family have a tradition when you were a kid? What was it?",
+    "Have you ever found an old object that brought back a lot of memories?",
+    "What music do you associate with your childhood, and do you still listen to it?"
+  ]
+}

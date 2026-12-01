@@ -1,0 +1,177 @@
+{
+  "id": "flat-tire-big-game",
+  "order": 62,
+  "title": "Flat Tire, Big Game",
+  "level": "B1",
+  "unit_id": "what-happened-today",
+  "summary": "Maya is driving Sam to his first hockey game when her tire goes flat. Mr. Daniels and his dog Biscuit show up and teach them how to fix it.",
+  "paragraphs": [
+    "Saturday morning, Maya was driving Sam to his hockey game. It was his first game of the season, and Maya was typically running late. \"We have to be there by nine,\" Sam said. \"Coach said no excuses.\" \"We'll make it. It's fairly close,\" Maya said.",
+    "Then the car started to shake. Maya pulled over on a quiet street in their neighborhood, and Sam got out to look. \"Yep. Your tire is totally flat.\" \"No way! Not today!\" \"Can't we just call a tow truck?\" Sam asked. \"That's like a hundred bucks, Sam. That's a luxury I can't afford right now.\"",
+    "They opened the trunk. A huge plastic container full of old cables was sitting on top of the spare. \"Why do you even have all this stuff?\" Sam asked. \"I might need it,\" Maya said. Sam repeated it back to her in a funny voice. \"Okay, okay,\" she said. \"Please, please let the spare be okay. I'm praying here.\"",
+    "\"I work in a laboratory all day,\" Sam said. \"I'm not a car guy.\" \"Well, you're the only passenger I've got, so you're helping.\" Just then, someone said, \"Good morning! Need a hand?\" It was Mr. Daniels, walking Biscuit and humming an old jazz song. \"Oh, thank goodness,\" Maya said. \"We have a flat, and I'm kind of lost.\" \"I think I can identify the problem from here,\" he said with a smile. \"I worked in a tire factory one summer when I was a kid. Let's do it the old-fashioned way. No phones.\"",
+    "He showed them how to loosen the nuts first. Sam pushed on the wrench as hard as he could. Nothing happened. \"I don't have the strength,\" Sam said. \"They won't turn!\" \"Stand on the wrench,\" Mr. Daniels said. \"How much do you weigh?\" \"I don't know, approximately a hundred and forty pounds.\" \"Perfect. That's all you need.\"",
+    "Sam stood on the wrench and bounced a little. The nut turned! Biscuit barked like he was cheering. Maya did the rest, and Mr. Daniels walked her through every step, just like a teacher. \"People think education is only books,\" he said. \"But you can learn this in ten minutes.\" \"Honestly, it's kind of fun,\" Maya said, wiping her hands on her jeans.",
+    "They got to the rink at 9:40. Sam had already missed the first period, and he looked really disappointed. \"You're here, and that's what matters,\" Coach said. \"Go get changed. You can still compete today.\"",
+    "Sam played the rest of the game. His team lost 3 to 2, but he scored one of the goals, and Maya cheered so loud that people turned around. \"I'm so glad we didn't just give up,\" Sam said afterward. \"Me too. Let's celebrate. Pizza's on me.\"",
+    "On the way home, they stopped at Mr. Daniels's house. \"I owe you a big favor,\" Maya said. \"A coffee will do,\" he said. \"And Maya? Clean out that trunk.\" \"Fine,\" she said. \"But I'm keeping the cables.\""
+  ],
+  "glossary": [
+    {
+      "text": "hockey",
+      "lemma": "hockey",
+      "meaning": "a sport played on ice with sticks and a puck",
+      "ru": "хоккей"
+    },
+    {
+      "text": "typically",
+      "lemma": "typically",
+      "meaning": "in the usual way; as usually happens",
+      "ru": "как обычно"
+    },
+    {
+      "text": "fairly",
+      "lemma": "fairly",
+      "meaning": "pretty; to a medium degree",
+      "ru": "довольно"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "tire",
+      "lemma": "tyre",
+      "meaning": "the rubber ring around a car wheel",
+      "ru": "шина"
+    },
+    {
+      "text": "luxury",
+      "lemma": "luxury",
+      "meaning": "something nice that costs a lot and you don't need",
+      "ru": "роскошь"
+    },
+    {
+      "text": "container",
+      "lemma": "container",
+      "meaning": "a box or bin used to hold things",
+      "ru": "контейнер"
+    },
+    {
+      "text": "repeated",
+      "lemma": "repeated",
+      "meaning": "said the same thing again",
+      "ru": "повторил"
+    },
+    {
+      "text": "praying",
+      "lemma": "pray",
+      "meaning": "hoping very hard for something good",
+      "ru": "молюсь"
+    },
+    {
+      "text": "laboratory",
+      "lemma": "laboratory",
+      "meaning": "a room where people do science experiments",
+      "ru": "лаборатория"
+    },
+    {
+      "text": "passenger",
+      "lemma": "passenger",
+      "meaning": "a person riding in a car but not driving",
+      "ru": "пассажир"
+    },
+    {
+      "text": "jazz",
+      "lemma": "jazz",
+      "meaning": "a kind of music with a lot of improvising",
+      "ru": "джаз"
+    },
+    {
+      "text": "identify",
+      "lemma": "identify",
+      "meaning": "to figure out what something is",
+      "ru": "определить"
+    },
+    {
+      "text": "factory",
+      "lemma": "factory",
+      "meaning": "a big building where things are made",
+      "ru": "завод"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "done in a traditional, older way",
+      "ru": "по-старинке"
+    },
+    {
+      "text": "strength",
+      "lemma": "strength",
+      "meaning": "physical power",
+      "ru": "сила"
+    },
+    {
+      "text": "weigh",
+      "lemma": "weigh",
+      "meaning": "to have a certain weight",
+      "ru": "весить"
+    },
+    {
+      "text": "Approximately",
+      "lemma": "approximately",
+      "meaning": "about; not exactly",
+      "ru": "примерно"
+    },
+    {
+      "text": "education",
+      "lemma": "education",
+      "meaning": "learning and teaching, in school or in life",
+      "ru": "образование"
+    },
+    {
+      "text": "disappointed",
+      "lemma": "disappointed",
+      "meaning": "sad because something didn't go as hoped",
+      "ru": "разочарованный"
+    },
+    {
+      "text": "compete",
+      "lemma": "compete",
+      "meaning": "to try to win a game or contest",
+      "ru": "соревноваться"
+    },
+    {
+      "text": "glad",
+      "lemma": "glad",
+      "meaning": "happy about something",
+      "ru": "рад"
+    },
+    {
+      "text": "celebrate",
+      "lemma": "celebrate",
+      "meaning": "to do something fun for a good moment",
+      "ru": "отпраздновать"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do to help someone",
+      "ru": "услуга"
+    }
+  ],
+  "retell_points": [
+    "Maya is driving Sam to his first hockey game and gets a flat tire",
+    "The spare is buried under a container of old cables",
+    "Mr. Daniels and Biscuit come by and teach them how to change the tire",
+    "Sam stands on the wrench to loosen the nuts, and Maya finishes the job",
+    "They miss the first period, but Sam plays, scores, and they get pizza"
+  ],
+  "questions": [
+    "Have you ever had a flat tire or some other problem on the way somewhere important? What did you do?",
+    "Do you know how to fix things yourself, or do you usually ask someone for help?",
+    "What would you do if a neighbor offered to help you with a problem like Maya's?"
+  ]
+}

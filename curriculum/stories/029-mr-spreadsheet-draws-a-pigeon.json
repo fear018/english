@@ -1,0 +1,146 @@
+{
+  "id": "mr-spreadsheet-draws-a-pigeon",
+  "order": 29,
+  "title": "Mr. Spreadsheet Draws a Pigeon",
+  "level": "B2",
+  "unit_id": "work-study-goals",
+  "summary": "Sam tells Maya and Leo he wants to switch from accounting to animation. Mr. Daniels gives him some smart advice, and Sam gets his first paid job.",
+  "paragraphs": [
+    "Sam showed up at Maya's apartment on Sunday with a bag of dirty laundry and a very serious face. \"I need to tell you something,\" he said. \"Please don't freak out.\"\n\"Is this about money?\" Maya asked.\n\"It's always about money. But no, not this time.\"",
+    "Leo had just gotten home from a night shift and was making pasta, because that's what he does when he's tired. \"Sit down and eat first,\" he said. \"Bad news is easier with garlic bread.\"\nHalfway through dinner, Sam put down his fork. \"I want to switch my major. From accounting to animation.\"\nMaya almost choked. \"Wait, you? Mr. Spreadsheet?\"",
+    "\"I've been drawing since I was twelve,\" Sam said. He opened his laptop and played a short clip. A pigeon was trying to steal a french fry from a very tired cat. The pigeon's face was perfect.\n\"Okay, that's truly good,\" Leo said. \"I'm not just being nice.\"\n\"When did you make this?\" Maya asked.\n\"At night, when I should've been studying. The concept took five minutes. The rest took three weeks.\"",
+    "\"So what's the problem?\" Maya asked.\nSam shrugged. \"Mom and Dad think accounting is the reasonable choice. Every company needs an accountant. I initially picked it because it felt safe. And I'm good at it. I'm just kind of bored. But animation? I wouldn't have any real qualifications, just a portfolio. And I'm already broke.\"",
+    "The next morning, Mr. Daniels walked by with Biscuit while Maya and Sam were taking out the trash. Sam told him everything. Mr. Daniels listened the whole time, which is a teacher thing.\n\"I had a student once who was brilliant at chemistry and loved drumming,\" he said. \"He quit the drums because they seemed useless. Twenty years later, he told me he still thought about it every week.\"\n\"So I should just go for it?\" Sam asked.\n\"I didn't say that. Don't make any big, bold moves overnight. Start with one basic class and keep your accounting going. Call it a trial. You can always modify the plan.\"",
+    "\"Plus,\" he added, \"every animation studio needs someone who can read a budget. You could incorporate both into your plan.\"\nBiscuit barked, as if he agreed. Sam laughed. \"Okay. That actually makes sense.\"",
+    "On Monday, Maya sent Sam a text. \"My team needs a short animation for the help page in our app. We don't have much money, but my boss loved your pigeon clip. She said it has a lot of appeal.\"\nSam wrote back in two seconds. \"How much?\"\n\"Two hundred bucks.\"\n\"Two hundred bucks is precious to a broke student. I'm in!\"",
+    "By Friday, he'd signed up for Intro to Animation and kept his accounting classes. Leo hung the first draft of the pigeon on the fridge.\n\"Look at you,\" Leo said. \"A real consultant.\"\n\"Don't call me that yet,\" Sam said. \"But hey, it's my first revenue.\"\n\"Great. So you're buying dinner.\"\n\"I get paid in two weeks.\"\nMaya grinned. \"Typical.\""
+  ],
+  "glossary": [
+    {
+      "text": "reasonable",
+      "lemma": "reasonable",
+      "meaning": "sensible and practical, the kind of choice most people accept",
+      "ru": "разумный"
+    },
+    {
+      "text": "accountant",
+      "lemma": "accountant",
+      "meaning": "a person whose job is to manage money records and taxes",
+      "ru": "бухгалтер"
+    },
+    {
+      "text": "animation",
+      "lemma": "animation",
+      "meaning": "moving cartoon pictures made by drawing or computer",
+      "ru": "анимация"
+    },
+    {
+      "text": "truly",
+      "lemma": "truly",
+      "meaning": "really, in a very honest way",
+      "ru": "по-настоящему"
+    },
+    {
+      "text": "concept",
+      "lemma": "concept",
+      "meaning": "the main idea for something",
+      "ru": "концепция"
+    },
+    {
+      "text": "initially",
+      "lemma": "initially",
+      "meaning": "at the beginning",
+      "ru": "сначала"
+    },
+    {
+      "text": "qualifications",
+      "lemma": "qualification",
+      "meaning": "degrees or certificates that show you can do a job",
+      "ru": "квалификация"
+    },
+    {
+      "text": "useless",
+      "lemma": "useless",
+      "meaning": "not helpful, with no value",
+      "ru": "бесполезный"
+    },
+    {
+      "text": "bold",
+      "lemma": "bold",
+      "meaning": "brave and risky",
+      "ru": "смелый"
+    },
+    {
+      "text": "overnight",
+      "lemma": "overnight",
+      "meaning": "suddenly, very fast",
+      "ru": "в одночасье"
+    },
+    {
+      "text": "basic",
+      "lemma": "basic",
+      "meaning": "simple, for beginners",
+      "ru": "базовый"
+    },
+    {
+      "text": "trial",
+      "lemma": "trial",
+      "meaning": "a test period to see if something works",
+      "ru": "пробный период"
+    },
+    {
+      "text": "modify",
+      "lemma": "modify",
+      "meaning": "change a little to make better",
+      "ru": "изменить"
+    },
+    {
+      "text": "plus",
+      "lemma": "plus",
+      "meaning": "also, and another good thing is",
+      "ru": "к тому же"
+    },
+    {
+      "text": "incorporate",
+      "lemma": "incorporate",
+      "meaning": "include as part of something",
+      "ru": "объединить"
+    },
+    {
+      "text": "appeal",
+      "lemma": "appeal",
+      "meaning": "the quality that makes people like something",
+      "ru": "привлекательность"
+    },
+    {
+      "text": "precious",
+      "lemma": "precious",
+      "meaning": "very valuable, especially when you don't have much",
+      "ru": "ценный"
+    },
+    {
+      "text": "consultant",
+      "lemma": "consultant",
+      "meaning": "a person who gives paid expert advice or work",
+      "ru": "консультант"
+    },
+    {
+      "text": "revenue",
+      "lemma": "revenue",
+      "meaning": "money you earn from work or sales",
+      "ru": "доход"
+    }
+  ],
+  "retell_points": [
+    "Sam tells Maya and Leo he wants to switch from accounting to animation",
+    "He shows them his pigeon and cat clip, and they love it",
+    "Mr. Daniels advises him to try one class and keep accounting",
+    "Maya offers Sam a paid animation job for her team",
+    "Sam signs up for the class and gets his first revenue"
+  ],
+  "questions": [
+    "Have you ever wanted to change your major or your job? What happened?",
+    "What would you do if your parents didn't like your career choice?",
+    "Do you think it's better to take a big risk or try something slowly first? Why?"
+  ]
+}

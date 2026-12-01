@@ -1,0 +1,165 @@
+{
+  "id": "eleven-zucchinis",
+  "order": 51,
+  "title": "Eleven Zucchinis",
+  "level": "B2",
+  "unit_id": "food-and-cooking",
+  "summary": "Mr. Daniels drops off a giant bag of zucchini, and Maya, Leo, Sam, and Priya spend the whole day trying to use it up. Maya's experiment goes wrong, but dinner still works out.",
+  "paragraphs": [
+    "Mr. Daniels knocked on Maya and Leo's door Saturday morning with Biscuit at his feet and a huge grocery bag in his arms. \"Zucchini,\" he said. \"My garden's gone crazy. It's a constant flood of zucchini. I've been giving them away all week.\"",
+    "Maya peeked inside. \"How many are in here?\"\n\n\"Eleven. And those are the relatively small ones. You should see the monsters I kept.\"",
+    "Leo walked in from his night shift, still in scrubs, and looked into the bag like it was Christmas morning. \"Okay, I'm officially in chef mode.\"\n\n\"You've been up for twenty hours,\" Maya said.\n\n\"Cooking helps me unwind.\" Leo treated cooking like a craft, so he was already pulling out pans.",
+    "Maya decided to bake zucchini bread. \"Just follow the recipe,\" Leo told her. \"Don't improvise.\"",
+    "She improvised. She changed the proportion of sugar to flour, because in her head she had a whole vision of the perfect sweet loaf. Forty minutes later, it came out of the oven and collapsed in the middle like a sad volcano.\n\n\"There was no indication it would do that,\" she said.",
+    "Leo poked it. \"The dominant flavor is sugar. It's not bread, it's zucchini pudding.\"\n\n\"It's dessert. Don't be negative.\"",
+    "Sam showed up around noon, because he could smell free food from three blocks away. His immediate reaction was, \"Is it free?\"\n\n\"Yes.\"\n\n\"Then I'm in. I'll eat pretty much anything. Last week I had convenience store ramen three nights in a row.\"",
+    "Leo heated a cast iron pan over a high flame. \"Don't crowd the pan,\" he told Sam. \"If you pile everything in, it just steams and gets mushy. And go easy on the salt.\"\n\n\"So the secret is patience?\"\n\n\"The secret is not being lazy.\"",
+    "Sam took a bite, and his mood improved a lot. \"Dude. This is amazing. And it cost me nothing.\"",
+    "Priya dropped by after a hike, sweaty and cheerful, holding her phone. \"Apparently you can convert zucchini into noodles. This blog says you need a special tool.\"\n\n\"We don't have a special tool,\" Leo said.\n\n\"We have a peeler,\" Maya said.\n\n\"Okay, that's a valid option.\"",
+    "They made long ribbons and tossed them with garlic and lemon. Priya took one bite. \"This is the best lunch I've had all week. Seriously, praise to the chef.\"\n\n\"Aw, thank you,\" Maya said.\n\n\"I meant Leo.\"",
+    "By dinner, they had fritters, soup, noodles, and the pudding. Mr. Daniels came back with Biscuit. \"I just wanted to see how it would unfold,\" he said. He tried everything. \"Aside from the pudding, this is the best meal I've had in months.\"\n\n\"Hey!\" Maya said.\n\n\"I'm kidding. The pudding's great.\"",
+    "\"To summarize,\" Maya said, \"eleven zucchinis, one volcano, zero waste.\"\n\n\"That's pretty sustainable,\" Priya said. Biscuit tried a piece of zucchini, made a face, and walked away.",
+    "At the door, Mr. Daniels turned around. \"Same time next week? The tomatoes are coming in. A lot of tomatoes.\"",
+    "\"Bring them,\" Leo said. \"I'll save a pan.\"\n\n\"Next time, I'm following the recipe,\" Maya said.\n\nSam laughed. \"Sure you are.\""
+  ],
+  "glossary": [
+    {
+      "text": "constant",
+      "lemma": "constant",
+      "meaning": "always continuing, never stopping",
+      "ru": "постоянный"
+    },
+    {
+      "text": "relatively",
+      "lemma": "relatively",
+      "meaning": "compared to others; fairly",
+      "ru": "относительно"
+    },
+    {
+      "text": "mode",
+      "lemma": "mode",
+      "meaning": "a state or way of acting",
+      "ru": "режим"
+    },
+    {
+      "text": "craft",
+      "lemma": "craft",
+      "meaning": "a skill you do with care and practice",
+      "ru": "ремесло"
+    },
+    {
+      "text": "proportion",
+      "lemma": "proportion",
+      "meaning": "the amount of one thing compared to another",
+      "ru": "пропорция"
+    },
+    {
+      "text": "vision",
+      "lemma": "vision",
+      "meaning": "a clear picture in your mind of how something will be",
+      "ru": "представление"
+    },
+    {
+      "text": "collapsed",
+      "lemma": "collapse",
+      "meaning": "fell down or caved in",
+      "ru": "осел"
+    },
+    {
+      "text": "indication",
+      "lemma": "indication",
+      "meaning": "a sign that something will happen",
+      "ru": "признак"
+    },
+    {
+      "text": "dominant",
+      "lemma": "dominant",
+      "meaning": "strongest or most noticeable",
+      "ru": "преобладающий"
+    },
+    {
+      "text": "immediate",
+      "lemma": "immediate",
+      "meaning": "happening right away",
+      "ru": "первая, мгновенная"
+    },
+    {
+      "text": "convenience",
+      "lemma": "convenience",
+      "meaning": "a small store that is quick and easy to use",
+      "ru": "круглосуточный (магазин)"
+    },
+    {
+      "text": "cast",
+      "lemma": "cast",
+      "meaning": "made of heavy metal poured into a shape",
+      "ru": "чугунный"
+    },
+    {
+      "text": "flame",
+      "lemma": "flame",
+      "meaning": "the hot, glowing fire from a stove",
+      "ru": "огонь"
+    },
+    {
+      "text": "steams",
+      "lemma": "steam",
+      "meaning": "cooks in hot water vapor instead of browning",
+      "ru": "парится"
+    },
+    {
+      "text": "convert",
+      "lemma": "convert",
+      "meaning": "change into something different",
+      "ru": "превращать"
+    },
+    {
+      "text": "valid",
+      "lemma": "valid",
+      "meaning": "reasonable and acceptable",
+      "ru": "подходящий"
+    },
+    {
+      "text": "praise",
+      "lemma": "praise",
+      "meaning": "words that show you admire someone",
+      "ru": "похвала"
+    },
+    {
+      "text": "unfold",
+      "lemma": "unfold",
+      "meaning": "develop or happen step by step",
+      "ru": "развернуться"
+    },
+    {
+      "text": "Aside from",
+      "lemma": "aside",
+      "meaning": "except for; not counting",
+      "ru": "кроме"
+    },
+    {
+      "text": "summarize",
+      "lemma": "summarize",
+      "meaning": "say the main points in a short way",
+      "ru": "подытожить"
+    },
+    {
+      "text": "sustainable",
+      "lemma": "sustainable",
+      "meaning": "good for the environment because nothing is wasted",
+      "ru": "экологичный"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels brings Maya and Leo a bag of eleven zucchinis",
+    "Maya ignores the recipe and her zucchini bread collapses",
+    "Leo teaches Sam to cook zucchini the right way",
+    "Priya shows them how to make zucchini noodles with a peeler",
+    "They share dinner with Mr. Daniels, who promises tomatoes next week"
+  ],
+  "questions": [
+    "Have you ever gotten way too much of one kind of food? What did you do with it?",
+    "Do you follow recipes exactly, or do you like to improvise like Maya?",
+    "What would you cook if someone gave you a bag of eleven zucchinis?"
+  ]
+}

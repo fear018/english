@@ -1,0 +1,122 @@
+{
+  "id": "hero-night",
+  "order": 86,
+  "title": "Hero Night",
+  "level": "B1",
+  "unit_id": "people-in-my-life",
+  "summary": "Maya has to give a short talk about someone she looks up to, and she has no idea who to pick. She ends up interviewing her neighbor Mr. Daniels and learns he looks up to her too.",
+  "paragraphs": [
+    "Maya had a problem. Her team was having a Hero Night, and everybody had to give a two-minute introduction about someone they look up to. It was tomorrow, and she had nothing. \"I'm doing my grandma,\" Priya said at lunch. \"I already made slides.\" \"Of course you did,\" Maya said. \"I was thinking of someone famous. Somebody global, you know? Like a scientist or something.\" \"Maya. Pick someone you actually know.\"",
+    "That night, she came home and saw Mr. Daniels in front of his house. He was fixing a bike tire, and Biscuit was lying next to him like a supervisor. \"Mr. Daniels, can I ask you a favor?\" \"Depends. Do I have to run?\" \"No! I just need to interview you. Five minutes.\" \"Me? I'm just an old-fashioned guy with a dog.\" \"You taught biology for thirty-five years. Everybody in this neighborhood knows you.\"",
+    "He laughed and sat back. \"Okay. Ask away.\" So she asked, and he talked. His favorite students were the ones who thought they hated science, especially the quiet ones. One girl was close to failing, but she had real talent for drawing, so he let her draw every cell in the book. She got an A. \"Now she makes sculptures of tiny organisms for museums,\" he said. \"She still sends me a card every year.\"",
+    "\"That's so cool,\" Maya said. \"Did you ever get tired of teaching?\" \"Rarely. After I got divorced, that classroom kind of kept me going. I just tried to be nice and show up every day.\" He shrugged. \"That's pretty much the whole secret.\" Maya wrote it all down.",
+    "Then Mr. Daniels pulled out his phone. \"Okay, my turn. Can you do me a favor? My daughter in Seattle wants a video call on some application, and I can't figure it out. I'm no good with technical stuff.\" \"Oh, that's easy.\" Maya downloaded the software, made him an account, and showed him which button to press. He pressed the wrong one three times. \"Unlike you, I'm clueless,\" he said. \"You're not clueless. You just need practice.\"",
+    "The next evening, Maya ran into the office ten minutes late. The line for coffee was crazy, so she skipped it and got to the meeting just as it was her turn. \"So,\" she started, \"my hero is seventy years old. He's a retired teacher, and his dog eats my mail.\" Everybody laughed. She told them about the girl with the drawings, and about showing up every day. She could see Priya smiling.",
+    "Right in the middle of her talk, her phone buzzed on the table. It was a photo from Mr. Daniels. He was on a video call with a woman who had his eyes, and Biscuit was sticking his nose into the screen. The message said, \"It worked! Thanks to my hero.\" \"Aww,\" said the whole room.",
+    "Maya held up the phone. \"Okay, that's the end of my talk,\" she said, laughing. \"I guess he looks up to me, too.\" Later, Priya leaned over. \"Fine. Your hero beats my grandma.\" \"Don't tell her that.\""
+  ],
+  "glossary": [
+    {
+      "text": "introduction",
+      "lemma": "introduction",
+      "meaning": "a short talk that presents a person or topic",
+      "ru": "представление"
+    },
+    {
+      "text": "global",
+      "lemma": "global",
+      "meaning": "known or happening all around the world",
+      "ru": "мировой"
+    },
+    {
+      "text": "tire",
+      "lemma": "tyre",
+      "meaning": "the rubber ring around a wheel",
+      "ru": "шина"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a kind thing you ask someone to do for you",
+      "ru": "услуга"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area near your home and the people there",
+      "ru": "район"
+    },
+    {
+      "text": "especially",
+      "lemma": "especially",
+      "meaning": "more than others, in particular",
+      "ru": "особенно"
+    },
+    {
+      "text": "talent",
+      "lemma": "talent",
+      "meaning": "a natural ability to do something well",
+      "ru": "талант"
+    },
+    {
+      "text": "sculptures",
+      "lemma": "sculpture",
+      "meaning": "art made by shaping materials into objects",
+      "ru": "скульптуры"
+    },
+    {
+      "text": "Rarely",
+      "lemma": "rarely",
+      "meaning": "not often",
+      "ru": "редко"
+    },
+    {
+      "text": "divorced",
+      "lemma": "divorced",
+      "meaning": "legally no longer married",
+      "ru": "разведённый"
+    },
+    {
+      "text": "application",
+      "lemma": "application",
+      "meaning": "a program or app on a phone or computer",
+      "ru": "приложение"
+    },
+    {
+      "text": "technical",
+      "lemma": "technical",
+      "meaning": "about machines, computers or how things work",
+      "ru": "технический"
+    },
+    {
+      "text": "software",
+      "lemma": "software",
+      "meaning": "programs that run on a computer or phone",
+      "ru": "программа"
+    },
+    {
+      "text": "Unlike",
+      "lemma": "unlike",
+      "meaning": "different from",
+      "ru": "в отличие от"
+    }
+  ],
+  "retell_points": [
+    "Maya has to give a talk about someone she looks up to and has no idea who",
+    "She interviews her neighbor Mr. Daniels, a retired biology teacher",
+    "He tells her about a student with a talent for drawing",
+    "Maya helps him set up a video call with his daughter",
+    "During her talk, he sends a photo and says she's his hero too"
+  ],
+  "questions": [
+    "Who do you look up to, and why?",
+    "Have you ever helped an older person with technology? How did it go?",
+    "What's one thing a teacher did that you still remember?"
+  ]
+}

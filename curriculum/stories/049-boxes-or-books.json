@@ -1,0 +1,146 @@
+{
+  "id": "boxes-or-books",
+  "order": 49,
+  "title": "Boxes or Books",
+  "level": "B2",
+  "unit_id": "work-study-goals",
+  "summary": "Sam has two summer offers: a well-paid warehouse job and a tiny publishing placement that barely pays. With some help from Maya and Leo, he tries something that works better than he expected.",
+  "paragraphs": [
+    "Sam showed up at Maya's apartment on Sunday night with his phone in his hand and a big, tired smile. \"I got two offers,\" he said. \"And I can't decide between them.\"\n\"Two? Oh nice!\" Maya said. \"Come in. Tell me everything.\"",
+    "He dropped onto the couch. \"The first one's at a warehouse. It pays twenty-two dollars an hour. I'd operate a forklift and wear a helmet, which is not a good look on me.\"\n\"And the second one?\"\n\"It's a summer placement at a small publishing company. I'd help edit books. They can't pay me, but the college gives me a small monthly grant. Like four hundred bucks.\"\nMaya whistled. \"Yeah, that's a big difference.\"",
+    "Leo walked in, still in his scrubs from the night shift, and started cracking eggs into a pan. \"What's going on?\"\n\"Sam's trying to decide between money and books,\" Maya said.\n\"Honestly? Take the money,\" Leo said. \"You've been broke since you were eighteen.\"\n\"I know,\" Sam said. \"But I'm really into books. And on four hundred a month, I can't even pay my phone bill.\"",
+    "\"Okay, let me get this straight,\" Maya said. \"What does the publishing place actually do?\"\nSam scrolled through the email. \"They do innovative science books for kids. They just released one about tropical fish. The editor said I'd sit in on sessions with the writers. There's an assessment at the end of the summer, and if it goes well, they might hire me after I graduate.\"\n\"That's pretty cool,\" Maya said. \"And motivation matters. If you hate your job, it gets old fast.\"\n\"I did a warehouse job one summer,\" Leo said. \"The money was fabulous, but the hours were nasty, and that concrete floor killed my feet.\"",
+    "Maya thought for a second. \"Wait. Is the placement full-time?\"\n\"No, three days a week.\"\n\"So ask the warehouse if you can work nights and weekends. Do both.\"\n\"Both?\" Sam laughed. \"That's actually not a bad idea. Why didn't I think of that?\"\n\"Because you're twenty-one,\" Leo said. \"Just make sure you sleep sometimes.\"",
+    "On Monday, Sam made two calls. The editor, Ms. Brooks, said three days a week was fine, and that the spot would remain open until he got back to her. The warehouse said they'd happily take him on weekends and some nights. So Sam didn't have to reject either one.",
+    "A month later, Leo came home and found Sam asleep on the couch at three in the afternoon, with a manuscript on his chest.\n\"Rough week?\" Leo asked.\nSam opened one eye. \"I'm getting more and more tired. Yesterday I fell asleep in an editing session. Right in front of everybody.\"\n\"No way! What happened?\"\n\"Ms. Brooks woke me up and said, 'Sam, page forty. There's a typo.' And there was.\"\n\"You found a typo in your sleep?\"\n\"Apparently. She said it was astonishing. And she wants me to stay on in the fall.\"",
+    "Maya walked in and heard the end of it. \"So, are you quitting the forklift?\"\n\"Next week,\" Sam said. \"I've saved enough for rent. I'm giving my helmet back and keeping the books.\"\n\"Good,\" Leo said. \"Now go to bed. A real bed.\""
+  ],
+  "glossary": [
+    {
+      "text": "operate",
+      "lemma": "operate",
+      "meaning": "to drive or control a machine",
+      "ru": "управлять"
+    },
+    {
+      "text": "helmet",
+      "lemma": "helmet",
+      "meaning": "a hard hat that protects your head",
+      "ru": "каска"
+    },
+    {
+      "text": "placement",
+      "lemma": "placement",
+      "meaning": "a short work position for students to gain experience",
+      "ru": "стажировка"
+    },
+    {
+      "text": "publishing",
+      "lemma": "publishing",
+      "meaning": "the business of making and selling books",
+      "ru": "издательское дело"
+    },
+    {
+      "text": "edit",
+      "lemma": "edit",
+      "meaning": "to fix and improve a text before it's published",
+      "ru": "редактировать"
+    },
+    {
+      "text": "monthly",
+      "lemma": "monthly",
+      "meaning": "paid or happening once a month",
+      "ru": "ежемесячный"
+    },
+    {
+      "text": "grant",
+      "lemma": "grant",
+      "meaning": "money given for study or a project, not paid back",
+      "ru": "грант"
+    },
+    {
+      "text": "innovative",
+      "lemma": "innovative",
+      "meaning": "using new and creative ideas",
+      "ru": "инновационный"
+    },
+    {
+      "text": "tropical",
+      "lemma": "tropical",
+      "meaning": "from the hot regions near the equator",
+      "ru": "тропический"
+    },
+    {
+      "text": "released",
+      "lemma": "release",
+      "meaning": "made a book or product available to the public",
+      "ru": "выпустил"
+    },
+    {
+      "text": "sessions",
+      "lemma": "session",
+      "meaning": "meetings for a specific activity",
+      "ru": "встречи"
+    },
+    {
+      "text": "assessment",
+      "lemma": "assessment",
+      "meaning": "an evaluation of how well someone is doing",
+      "ru": "оценка"
+    },
+    {
+      "text": "motivation",
+      "lemma": "motivation",
+      "meaning": "the reason or energy you have to do something",
+      "ru": "мотивация"
+    },
+    {
+      "text": "fabulous",
+      "lemma": "fabulous",
+      "meaning": "extremely good",
+      "ru": "потрясающий"
+    },
+    {
+      "text": "nasty",
+      "lemma": "nasty",
+      "meaning": "very unpleasant",
+      "ru": "ужасный"
+    },
+    {
+      "text": "concrete",
+      "lemma": "concrete",
+      "meaning": "a hard gray building material used for floors",
+      "ru": "бетонный"
+    },
+    {
+      "text": "remain",
+      "lemma": "remain",
+      "meaning": "to stay in the same state",
+      "ru": "оставаться"
+    },
+    {
+      "text": "reject",
+      "lemma": "reject",
+      "meaning": "to say no to an offer",
+      "ru": "отказаться"
+    },
+    {
+      "text": "astonishing",
+      "lemma": "astonishing",
+      "meaning": "very surprising and impressive",
+      "ru": "поразительный"
+    }
+  ],
+  "retell_points": [
+    "Sam comes over with two summer offers",
+    "Warehouse pays well, publishing placement teaches more",
+    "Maya and Leo help him think it through",
+    "Maya suggests doing both, and Sam calls both places",
+    "Sam falls asleep in a meeting but catches a typo and gets invited back"
+  ],
+  "questions": [
+    "Have you ever had to choose between a job that pays well and one you really want? What did you pick?",
+    "What would you do if you got two good offers at the same time?",
+    "What's something you're learning right now, and what keeps you motivated?"
+  ]
+}

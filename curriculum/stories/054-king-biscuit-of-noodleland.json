@@ -1,0 +1,190 @@
+{
+  "id": "king-biscuit-of-noodleland",
+  "order": 54,
+  "title": "King Biscuit of Noodleland",
+  "level": "B1",
+  "unit_id": "hobbies-music-art",
+  "summary": "Maya wants a hobby with no screens, so she pulls out her old colored pencils and draws a comic starring Mr. Daniels' dog. When the neighborhood library asks her to share it, the real Biscuit steals the show.",
+  "paragraphs": [
+    "Last month, Maya got tired of screens. She works in the design department all day, and at night she just scrolled on her phone. \"I need a hobby with no device,\" she told Leo.\n\"What about cooking?\" he asked.\n\"Leo. I burned a salad once.\"\n\"Okay, fair.\"",
+    "Then she found a box of old colored pencils in her closet. It had a huge variety of colors, and half of them were still sharp. When she was ten, she used to draw an imaginary nation called Noodleland. It had a royal cat, a castle, and a lot of soup. She sat on the floor and started drawing it again.",
+    "This time, she made the king a dog. She based him on Biscuit, Mr. Daniels' dog. She showed the first page to Mr. Daniels in the hallway.\n\"That's him!\" he said. \"The crown is a nice symbol. It says he's in charge.\"\n\"He's a little round, though,\" Maya said. \"I'm kind of worried about his weight.\"\n\"Don't tell the vet,\" Mr. Daniels whispered. \"He gets the royal treatment around here.\"",
+    "Mr. Daniels taught high school for thirty years, and he couldn't help giving advice. \"A good narrative needs a problem,\" he said. \"Who's the bad guy?\"\n\"An evil cat. She wants the throne.\"\n\"Good. Now consider her side. Why is she so mad?\"\n\"Because nobody ever gives her snacks.\"\n\"Perfect.\"",
+    "So Maya kept drawing. Every night, she'd develop the story a little more. She finished a whole comic, twelve pages. Leo read it after his night shift and laughed so hard he had to sit down. \"This is clever,\" he said. \"Who does the evil cat represent?\"\n\"My old landlord.\"\n\"I knew it.\"",
+    "Her coworker Priya heard about it and had an idea. \"The library branch on Elm Street has an art night for the neighborhood. You should do a public reading.\"\n\"Out loud? In front of people?\"\n\"With voices,\" Priya said. She had already made a schedule. She always does.\nMaya called her brother. Sam was broke, as usual, so she offered him free pizza to perform the voices. He said yes before she finished the sentence.",
+    "On the night of the show, about thirty people came. Sam played the royal servant in a funny voice. The evil cat's secret weapon was a squeaky toy, and Sam squeaked it at the big moment. \"Danger!\" he yelled. \"King Biscuit is in trouble!\"",
+    "That's when the real Biscuit came running down the aisle. Mr. Daniels was holding the leash, but only barely. Biscuit jumped onto the little stage and sat down right next to Maya, like he was waiting for his crown.\n\"No way,\" Maya said. The whole room lost it. Sam was unable to talk for a full minute because he was laughing so hard.",
+    "Then the pizza arrived, and Biscuit forgot about the show. He went straight for the boxes. Mr. Daniels apologized to the librarian about six times. \"He's usually so calm,\" he said. \"I don't know where that behavior came from.\"\n\"Everybody loved it,\" the librarian said. \"He was the best attraction we've ever had.\"",
+    "Maya has a new Sunday habit now. She puts her phone in a drawer, takes out the colored pencils, and works on part two. Biscuit lies on the floor next to her. In this one, the evil cat finally gets her snacks."
+  ],
+  "glossary": [
+    {
+      "text": "device",
+      "lemma": "device",
+      "meaning": "a small electronic machine, like a phone or tablet",
+      "ru": "устройство"
+    },
+    {
+      "text": "colored",
+      "lemma": "colored",
+      "meaning": "having a color, not black or white",
+      "ru": "цветной"
+    },
+    {
+      "text": "variety",
+      "lemma": "variety",
+      "meaning": "many different kinds of something",
+      "ru": "разнообразие"
+    },
+    {
+      "text": "imaginary",
+      "lemma": "imaginary",
+      "meaning": "not real, only in your mind",
+      "ru": "воображаемый"
+    },
+    {
+      "text": "nation",
+      "lemma": "nation",
+      "meaning": "a country",
+      "ru": "страна"
+    },
+    {
+      "text": "royal",
+      "lemma": "royal",
+      "meaning": "connected to a king or queen",
+      "ru": "королевский"
+    },
+    {
+      "text": "symbol",
+      "lemma": "symbol",
+      "meaning": "a thing that stands for an idea",
+      "ru": "символ"
+    },
+    {
+      "text": "weight",
+      "lemma": "weight",
+      "meaning": "how heavy a person or animal is",
+      "ru": "вес"
+    },
+    {
+      "text": "treatment",
+      "lemma": "treatment",
+      "meaning": "the way someone is treated or cared for",
+      "ru": "обращение"
+    },
+    {
+      "text": "narrative",
+      "lemma": "narrative",
+      "meaning": "a story",
+      "ru": "повествование"
+    },
+    {
+      "text": "consider",
+      "lemma": "consider",
+      "meaning": "think carefully about something",
+      "ru": "учесть"
+    },
+    {
+      "text": "develop",
+      "lemma": "develop",
+      "meaning": "make something grow and become bigger or better",
+      "ru": "развивать"
+    },
+    {
+      "text": "clever",
+      "lemma": "clever",
+      "meaning": "smart in a creative way",
+      "ru": "умный, остроумный"
+    },
+    {
+      "text": "represent",
+      "lemma": "represent",
+      "meaning": "be a sign or example of someone or something",
+      "ru": "олицетворять"
+    },
+    {
+      "text": "department",
+      "lemma": "department",
+      "meaning": "a part of a company with its own job",
+      "ru": "отдел"
+    },
+    {
+      "text": "branch",
+      "lemma": "branch",
+      "meaning": "one location of a bigger organization",
+      "ru": "филиал"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "public",
+      "lemma": "public",
+      "meaning": "open to everyone",
+      "ru": "публичный"
+    },
+    {
+      "text": "perform",
+      "lemma": "perform",
+      "meaning": "do something in front of an audience",
+      "ru": "выступать"
+    },
+    {
+      "text": "servant",
+      "lemma": "servant",
+      "meaning": "a person who works in a rich or royal home",
+      "ru": "слуга"
+    },
+    {
+      "text": "weapon",
+      "lemma": "weapon",
+      "meaning": "a tool used to fight or win",
+      "ru": "оружие"
+    },
+    {
+      "text": "danger",
+      "lemma": "danger",
+      "meaning": "a situation where something bad could happen",
+      "ru": "опасность"
+    },
+    {
+      "text": "unable",
+      "lemma": "unable",
+      "meaning": "not able to do something",
+      "ru": "неспособный"
+    },
+    {
+      "text": "arrived",
+      "lemma": "arrival",
+      "meaning": "the moment someone or something comes (arrival)",
+      "ru": "прибытие"
+    },
+    {
+      "text": "behavior",
+      "lemma": "behavior",
+      "meaning": "the way someone acts",
+      "ru": "поведение"
+    },
+    {
+      "text": "attraction",
+      "lemma": "attraction",
+      "meaning": "something interesting that people come to see",
+      "ru": "достопримечательность"
+    }
+  ],
+  "retell_points": [
+    "Maya wants a hobby with no screens and finds her old colored pencils",
+    "She draws a comic about King Biscuit and the evil cat, with advice from Mr. Daniels",
+    "Priya sets up a reading at the library, and Sam does the voices for pizza",
+    "The real Biscuit runs onto the stage and then goes after the pizza",
+    "Maya keeps drawing every Sunday"
+  ],
+  "questions": [
+    "Did you have a hobby as a kid that you stopped doing? Would you try it again?",
+    "Have you ever performed or shared something you made in front of other people? How did it feel?",
+    "What do you do in your free time to take a break from your phone?"
+  ]
+}

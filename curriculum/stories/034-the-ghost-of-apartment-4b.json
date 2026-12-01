@@ -1,0 +1,195 @@
+{
+  "id": "the-ghost-of-apartment-4b",
+  "order": 34,
+  "title": "The Ghost of Apartment 4B",
+  "level": "B1",
+  "unit_id": "hobbies-music-art",
+  "summary": "Maya writes her first mystery game for her brother and their neighbor. Mr. Daniels solves it way too fast, until a surprise suspect shows up.",
+  "paragraphs": [
+    "Maya had never been a party organizer before, but she had a plan. For two weeks she'd been writing her own mystery game, and on Saturday night she was finally ready to try it. She invited her brother Sam and their neighbor, Mr. Daniels.",
+    "\"Is there food?\" Sam asked on the phone.\n\"Pasta and garlic bread,\" Maya said.\n\"I'm in.\"",
+    "Mr. Daniels showed up at seven with his dog, Biscuit. Maya had turned off the big light and put a cardboard treasure chest on the coffee table. \"Okay, here's the plot,\" she said in a spooky voice. \"A princess's necklace disappeared from a haunted house. Mr. Daniels, you're the priest. Sam, you're a prisoner who escaped last night. You took the necklace, but don't tell anyone.\" Sam groaned. \"Maya, I'm a terrible liar. That's a big disadvantage.\" \"That's why it's gonna be funny,\" she said.",
+    "Mr. Daniels took the game very seriously. He pulled a little notebook out of his jacket and started to investigate. First, he found a clue card with backwards writing on it. He held it up to the mirror and read it out loud. \"Very original, Maya,\" he said. \"Thanks!\" she said, smiling.",
+    "Then he turned to Sam. \"Where were you at midnight, young man?\" \"Um... sleeping?\" Sam said. His eyes got wide. \"In my cell?\" \"You're a prisoner. You don't have a bed.\" \"Right. I mean, no. I mean...\"",
+    "It was painful to watch. Maya covered her face. Within ten minutes, Mr. Daniels closed his notebook. \"I'm certain it was you, Sam. And I can prove it. There's a key sticking out of your sock.\" Sam looked down. \"Oh, come on!\" \"It's supposed to take an hour!\" Maya said. She looked pretty unhappy. \"My whole plan is failing!\" \"Don't worry,\" Sam said. \"I'll trade you my prisoner hat for more pasta.\"",
+    "\"Wait,\" Maya said. She grabbed the last card from her pocket. \"Fortunately, I have a double twist. Sam only took the key. The real thief is the ghost.\" Everybody looked around the dark room. Then they heard a small crunching sound. Biscuit was under the couch, chewing on something shiny. It was the plastic necklace. \"No way,\" Sam said.",
+    "\"He must have gotten access to the chest when nobody was looking,\" Mr. Daniels said. \"He simply walked over and helped himself.\" \"Biscuit is the ghost!\" Maya said, laughing. \"I didn't plan that at all.\" \"Personally, I think it's the best ending,\" Mr. Daniels said. He gave Biscuit a treat. \"The hero of the night is a beagle.\"",
+    "They got comfortable on the couch and ate the pasta. Sam was totally into it by then, and he even asked for a second game. \"Can we continue next Saturday?\" Mr. Daniels asked. \"I'd like to write the next one myself.\" \"Deal,\" Maya said. \"But the ghost can't play.\" Under the couch, Biscuit just burped and went to sleep."
+  ],
+  "glossary": [
+    {
+      "text": "organizer",
+      "lemma": "organizer",
+      "meaning": "a person who plans an event and makes it happen",
+      "ru": "организатор"
+    },
+    {
+      "text": "chest",
+      "lemma": "chest",
+      "meaning": "a big strong box, often for treasure",
+      "ru": "сундук"
+    },
+    {
+      "text": "plot",
+      "lemma": "plot",
+      "meaning": "the main events of a story",
+      "ru": "сюжет"
+    },
+    {
+      "text": "princess",
+      "lemma": "princess",
+      "meaning": "the daughter of a king or queen",
+      "ru": "принцесса"
+    },
+    {
+      "text": "priest",
+      "lemma": "priest",
+      "meaning": "a religious leader in a church",
+      "ru": "священник"
+    },
+    {
+      "text": "prisoner",
+      "lemma": "prisoner",
+      "meaning": "a person who is locked up in a jail",
+      "ru": "заключённый"
+    },
+    {
+      "text": "disadvantage",
+      "lemma": "disadvantage",
+      "meaning": "something that makes a situation harder for you",
+      "ru": "недостаток"
+    },
+    {
+      "text": "investigate",
+      "lemma": "investigate",
+      "meaning": "try to find out the facts about something",
+      "ru": "расследовать"
+    },
+    {
+      "text": "backwards",
+      "lemma": "backwards",
+      "meaning": "in the opposite direction, from the end to the start",
+      "ru": "задом наперёд"
+    },
+    {
+      "text": "original",
+      "lemma": "original",
+      "meaning": "new and different, not copied",
+      "ru": "оригинальный"
+    },
+    {
+      "text": "wide",
+      "lemma": "wide",
+      "meaning": "fully open",
+      "ru": "широко раскрытый"
+    },
+    {
+      "text": "painful",
+      "lemma": "painful",
+      "meaning": "so awkward that it is hard to watch",
+      "ru": "мучительный"
+    },
+    {
+      "text": "Within",
+      "lemma": "within",
+      "meaning": "in less than a certain amount of time",
+      "ru": "в течение"
+    },
+    {
+      "text": "certain",
+      "lemma": "certain",
+      "meaning": "completely sure",
+      "ru": "уверенный"
+    },
+    {
+      "text": "prove",
+      "lemma": "prove",
+      "meaning": "show that something is true",
+      "ru": "доказать"
+    },
+    {
+      "text": "unhappy",
+      "lemma": "unhappy",
+      "meaning": "not happy, a little sad or upset",
+      "ru": "расстроенный"
+    },
+    {
+      "text": "failing",
+      "lemma": "fail",
+      "meaning": "not working or not succeeding",
+      "ru": "проваливаться"
+    },
+    {
+      "text": "trade",
+      "lemma": "trade",
+      "meaning": "give something and get something else",
+      "ru": "обменять"
+    },
+    {
+      "text": "Fortunately",
+      "lemma": "fortunately",
+      "meaning": "luckily",
+      "ru": "к счастью"
+    },
+    {
+      "text": "double",
+      "lemma": "double",
+      "meaning": "two parts, twice as much",
+      "ru": "двойной"
+    },
+    {
+      "text": "ghost",
+      "lemma": "ghost",
+      "meaning": "the spirit of a dead person",
+      "ru": "призрак"
+    },
+    {
+      "text": "access",
+      "lemma": "access",
+      "meaning": "a chance to get to or use something",
+      "ru": "доступ"
+    },
+    {
+      "text": "simply",
+      "lemma": "simply",
+      "meaning": "just, without any trouble",
+      "ru": "просто"
+    },
+    {
+      "text": "Personally",
+      "lemma": "personally",
+      "meaning": "as for me, in my own opinion",
+      "ru": "лично я"
+    },
+    {
+      "text": "hero",
+      "lemma": "hero",
+      "meaning": "the main good character in a story",
+      "ru": "герой"
+    },
+    {
+      "text": "comfortable",
+      "lemma": "comfortable",
+      "meaning": "relaxed and feeling good",
+      "ru": "удобно, уютно"
+    },
+    {
+      "text": "continue",
+      "lemma": "continue",
+      "meaning": "keep going, do more of something",
+      "ru": "продолжить"
+    }
+  ],
+  "retell_points": [
+    "Maya organizes her first mystery game night",
+    "Sam plays the prisoner but is a terrible liar",
+    "Mr. Daniels solves the case in ten minutes",
+    "Maya reveals a twist: the ghost is the real thief",
+    "Biscuit has the necklace, and they plan another game"
+  ],
+  "questions": [
+    "Have you ever played a mystery game or a board game with friends? Did you like it?",
+    "Are you a good liar like Sam, or does everybody know right away?",
+    "What would you do if you wanted to organize a game night for your friends?"
+  ]
+}

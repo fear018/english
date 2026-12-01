@@ -1,0 +1,132 @@
+{
+  "id": "marcos-spaghetti",
+  "order": 31,
+  "title": "Marco's Spaghetti",
+  "level": "B2",
+  "unit_id": "food-and-cooking",
+  "summary": "Mr. Daniels wants to cook his wife's favorite spaghetti for their 40th anniversary, but all he has is a messy old recipe card. Maya and Leo help him figure out the missing ingredient.",
+  "paragraphs": [
+    "Mr. Daniels knocked on the door on Tuesday afternoon with Biscuit on a leash and a stained index card in his hand.",
+    "\"Leo, I need a specialist,\" he said. \"Our anniversary is Saturday. Forty years.\"",
+    "\"No way! Congratulations!\"",
+    "\"Thanks. Here's the problem. On our first date, Linda and I went to a tiny Italian place on South Congress. She still talks about their spaghetti. The place closed years ago, but the owner wrote his recipe on a napkin for me once, and I copied it onto this card. Look at the measurements.\"",
+    "Leo read it out loud. \"'A big handful of this. Some of that. Cook until it smells right.' Mr. D, this isn't a recipe. It's a legend.\"",
+    "Maya came running in, late as usual, with her laptop bag half open. She picked up the card. In the corner there was a tiny illustration of a tomato with a mustache.",
+    "\"Aw, who drew this?\"",
+    "\"Linda did, that night. That's Marco, the owner.\"",
+    "\"Okay, we're doing this,\" Maya said. \"Our mission is to rebuild that spaghetti.\"",
+    "The first try, on Wednesday, was way too sweet. Mr. Daniels took a bite and shook his head. \"It's considerably better than anything I could make. But something's missing.\"",
+    "\"Can you describe it?\" Leo asked.",
+    "\"I don't know. Something small that you bite into. A slight crunch, maybe? And it smelled kind of like licorice.\"",
+    "Maya was already typing. \"Hold on. There are old reviews from 2008.\" She scrolled for a minute. \"Here! 'Best sauce in Austin. You can taste the fennel seeds.' Fennel! Licorice! Mr. D, that's it!\"",
+    "\"Toast them in a dry pan first,\" Leo said. \"It brings out the flavor. Honestly, they're vital.\"",
+    "On Thursday, the third batch was ready. Mr. Daniels took one bite and went completely quiet. His eyes got a little watery. \"That's Marco's,\" he said. \"That's exactly it.\" Maya erupted into cheers, and Biscuit barked so loudly that Leo had to cover his ears.",
+    "On Saturday night, Mr. Daniels cooked it himself. He's old-fashioned like that. Around nine, he texted Leo a photo of two plates, two candles, and Linda laughing. \"She took one bite and said 'Marco's!' before I said a word,\" he wrote. \"Then she told me she knew I was up to something, because the whole house smelled like garlic all week. Guilty! Best anniversary ever.\"",
+    "Maya read the message over Leo's shoulder. \"Honestly, that's the best review I've ever gotten.\"",
+    "\"We're not even in the restaurant business,\" Leo said, smiling. \"But I'd take the joy in that photo over a five-star rating any day.\""
+  ],
+  "glossary": [
+    {
+      "text": "specialist",
+      "lemma": "specialist",
+      "meaning": "a person with expert skills in one area",
+      "ru": "специалист"
+    },
+    {
+      "text": "anniversary",
+      "lemma": "anniversary",
+      "meaning": "a day you celebrate something that happened years ago",
+      "ru": "годовщина"
+    },
+    {
+      "text": "measurements",
+      "lemma": "measurement",
+      "meaning": "exact amounts of ingredients, like cups or grams",
+      "ru": "меры, количества"
+    },
+    {
+      "text": "legend",
+      "lemma": "legend",
+      "meaning": "something famous and almost impossible to match; a mystery",
+      "ru": "легенда"
+    },
+    {
+      "text": "illustration",
+      "lemma": "illustration",
+      "meaning": "a small drawing or picture",
+      "ru": "рисунок"
+    },
+    {
+      "text": "mission",
+      "lemma": "mission",
+      "meaning": "an important job or goal you want to complete",
+      "ru": "миссия"
+    },
+    {
+      "text": "rebuild",
+      "lemma": "rebuild",
+      "meaning": "make something again from scratch",
+      "ru": "воссоздать"
+    },
+    {
+      "text": "considerably",
+      "lemma": "considerably",
+      "meaning": "by a large amount",
+      "ru": "значительно"
+    },
+    {
+      "text": "slight",
+      "lemma": "slight",
+      "meaning": "small and not very strong",
+      "ru": "лёгкий"
+    },
+    {
+      "text": "seeds",
+      "lemma": "seed",
+      "meaning": "tiny hard parts of a plant, used as a spice",
+      "ru": "семена"
+    },
+    {
+      "text": "vital",
+      "lemma": "vital",
+      "meaning": "absolutely necessary",
+      "ru": "жизненно важный"
+    },
+    {
+      "text": "erupted",
+      "lemma": "erupt",
+      "meaning": "suddenly burst out with noise or excitement",
+      "ru": "взорваться"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking traditional ways instead of new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "guilty",
+      "lemma": "guilty",
+      "meaning": "having done something wrong (here, joking)",
+      "ru": "виновен"
+    },
+    {
+      "text": "joy",
+      "lemma": "joy",
+      "meaning": "a feeling of great happiness",
+      "ru": "радость"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels asks Leo to help recreate the spaghetti from his first date for their 40th anniversary",
+    "The old recipe card is messy and vague, so they have to figure it out",
+    "The first sauce is too sweet, and Mr. Daniels says something is missing",
+    "Maya finds an old review that mentions fennel seeds",
+    "Mr. Daniels cooks it himself and Linda recognizes the taste right away"
+  ],
+  "questions": [
+    "Is there a dish that brings back a special memory for you? What is it?",
+    "Have you ever tried to recreate a recipe from memory? How did it go?",
+    "What would you cook for someone on a special anniversary?"
+  ]
+}

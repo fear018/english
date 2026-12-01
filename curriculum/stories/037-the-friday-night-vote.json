@@ -1,0 +1,130 @@
+{
+  "id": "the-friday-night-vote",
+  "order": 37,
+  "title": "The Friday Night Vote",
+  "level": "B2",
+  "unit_id": "childhood-memories",
+  "summary": "Maya finds the notebook from the family dinner elections she ran as a kid, and Sam accuses her of rigging them. So the roommates, Sam, and Mr. Daniels hold a new election, and Maya doesn't win.",
+  "paragraphs": [
+    "Last Sunday, Maya was digging through a box in the hall closet when she found a green notebook. On the cover, in big marker, it said: OFFICIAL FAMILY ELECTION RECORDS. SECRETARY: MAYA, AGE 9. The handwriting inside was surprisingly neat.",
+    "\"Sam! Get over here. You have to see this.\" Sam walked in with cereal in a coffee mug, because every bowl in the apartment was dirty. He read the cover and groaned. \"Oh no. The Friday Night Vote.\"",
+    "When they were kids, their dad held an election every Friday to pick dinner. Every participant got one vote, and the winner was elected Dinner Boss for the night. Dad sat at the head of the table like he was holding court, and he charged a \"tax\" of one French fry per plate.",
+    "Maya flipped through the pages. \"Okay, look. Week forty-two, pizza. Week forty-three, pizza. Week forty-four...\" \"Let me guess,\" Sam said. \"Pizza.\" He pointed his spoon at her. \"I always said there was a conspiracy.\" \"There was no conspiracy!\"",
+    "\"You counted the votes, Maya. That's pretty dishonest. How do you justify nine weeks of pizza in a row?\" \"It was eight weeks,\" Maya said, \"so that's incorrect. And I was nine! I just really liked pizza.\" \"And you gave me your dessert every Thursday. That was an incentive, and you know it.\" Maya tried not to laugh. \"Okay, fine. But that was a different era. Nobody had rules.\" \"Dad had rules! He had a tax!\"",
+    "Leo came out of his room, still half asleep. He had a night shift at the ER later. \"Why are you two yelling?\" They explained, and he grinned. \"Wait, a real family election? We have to do one tonight. I'm cooking anyway.\" \"We'll need an agenda,\" Maya said. \"And I'm not counting the votes,\" she added, before Sam could say anything.",
+    "Right then, someone knocked. It was their neighbor, Mr. Daniels, with his dog, Biscuit. \"I heard the word 'election' through the door,\" he said. \"I taught civics for thirty-five years. I'd be happy to count.\" Honestly, nobody could argue with that.",
+    "The speeches started. Maya went first. \"Pizza, and I'll make brownies.\" Sam crossed his arms. \"Same trick!\" Then it was his turn. \"My whole platform is tacos. They're cheap, and I'm broke.\" Leo held up a wooden spoon. \"My grandma's lasagna. Genuine homemade sauce, no jar.\" \"A campaign promise isn't a bribe if you actually deliver,\" Mr. Daniels said. \"Brownies are allowed.\"",
+    "They voted on little pieces of paper. Maya wrote pizza, Sam wrote tacos, and Leo wrote lasagna. Mr. Daniels looked at Biscuit, who was sitting on Leo's foot. \"I'm retired, so I'll eat anything. I vote for the guy holding the food.\" He counted twice. \"Lasagna wins, two to one to one. Biscuit doesn't get a vote, but the overall mood is pretty clear.\" \"Oh, spectacular,\" Maya said. \"I lost an election I organized.\" \"Welcome to democracy,\" Mr. Daniels said.",
+    "Later, over lasagna, Maya opened the notebook and wrote: Week 1 of the new era. Lasagna. No conspiracy. Sam read it over her shoulder. \"Do we still pay the tax?\" Leo reached over and took one piece of garlic bread from each plate. \"Tax.\""
+  ],
+  "glossary": [
+    {
+      "text": "neat",
+      "lemma": "neat",
+      "meaning": "clean and well organized, not messy",
+      "ru": "аккуратный"
+    },
+    {
+      "text": "election",
+      "lemma": "election",
+      "meaning": "a vote to choose someone or something",
+      "ru": "выборы"
+    },
+    {
+      "text": "participant",
+      "lemma": "participant",
+      "meaning": "a person who takes part in something",
+      "ru": "участник"
+    },
+    {
+      "text": "elected",
+      "lemma": "elect",
+      "meaning": "chosen by a vote",
+      "ru": "избранный"
+    },
+    {
+      "text": "holding court",
+      "lemma": "court",
+      "meaning": "sitting like a king, with people listening to you",
+      "ru": "держать двор"
+    },
+    {
+      "text": "tax",
+      "lemma": "tax",
+      "meaning": "a payment you have to give, here a joking fee",
+      "ru": "налог"
+    },
+    {
+      "text": "conspiracy",
+      "lemma": "conspiracy",
+      "meaning": "a secret plan to cheat or do something bad",
+      "ru": "заговор"
+    },
+    {
+      "text": "dishonest",
+      "lemma": "dishonest",
+      "meaning": "not telling the truth, cheating",
+      "ru": "нечестный"
+    },
+    {
+      "text": "justify",
+      "lemma": "justify",
+      "meaning": "give a good reason for something",
+      "ru": "оправдать"
+    },
+    {
+      "text": "incorrect",
+      "lemma": "incorrect",
+      "meaning": "not right, wrong",
+      "ru": "неверный"
+    },
+    {
+      "text": "incentive",
+      "lemma": "incentive",
+      "meaning": "something that makes you want to do something",
+      "ru": "стимул"
+    },
+    {
+      "text": "era",
+      "lemma": "era",
+      "meaning": "a period of time in the past",
+      "ru": "эпоха"
+    },
+    {
+      "text": "agenda",
+      "lemma": "agenda",
+      "meaning": "a list of things to do or talk about",
+      "ru": "повестка"
+    },
+    {
+      "text": "genuine",
+      "lemma": "genuine",
+      "meaning": "real, not fake",
+      "ru": "настоящий"
+    },
+    {
+      "text": "overall",
+      "lemma": "overall",
+      "meaning": "in general, thinking about everything",
+      "ru": "в целом"
+    },
+    {
+      "text": "spectacular",
+      "lemma": "spectacular",
+      "meaning": "very impressive, here said as a joke",
+      "ru": "грандиозный"
+    }
+  ],
+  "retell_points": [
+    "Maya finds her old election notebook from childhood",
+    "Sam accuses her of rigging the Friday votes with pizza and dessert",
+    "Leo suggests a new election, and Mr. Daniels agrees to count the votes",
+    "Everyone gives a speech, and Leo's lasagna wins",
+    "Maya writes the result in the notebook, and Leo collects the tax"
+  ],
+  "questions": [
+    "Did your family have a tradition when you were a kid, like a special dinner or a weekly game?",
+    "Have you ever lost a contest you were sure you'd win? How did you feel?",
+    "What would you have put on your campaign poster as a kid, and what would you promise now?"
+  ]
+}
