@@ -1,0 +1,168 @@
+{
+  "id": "fifty-cents-and-a-go-cart",
+  "order": 97,
+  "title": "Fifty Cents and a Go-Cart",
+  "level": "B1",
+  "unit_id": "childhood-memories",
+  "summary": "Sam has to interview someone from an older generation for a class, so Maya takes him to see Mr. Daniels. They hear about go-carts, letters, and a stamp collection, and Sam hopes it's worth some money.",
+  "paragraphs": [
+    "Sam called Maya on Tuesday night.",
+    "\"I need a favor,\" he said. \"Of course you do,\" Maya said. \"How much money?\"",
+    "\"No! It's a class project. I have to interview someone from an older generation about growing up. Somebody kind of old-fashioned.\" Maya grinned. \"I know exactly who.\"",
+    "On Saturday, Maya was twenty minutes late, like always. Sam was already on Mr. Daniels's porch with his phone out, and Biscuit, Mr. Daniels's dog, was lying on his shoe.",
+    "\"Sorry, sorry!\" Maya said. \"No problem,\" said Mr. Daniels. \"I was just about to educate you on the meaning of 'on time.'\"",
+    "Sam hit record. \"Okay. Where did you grow up?\" \"A tiny town in northern Minnesota, right by the Canadian border. The winters were incredibly cold.\"",
+    "\"Did you really walk to school in the snow?\" Maya asked. \"Every day. I know how that sounds.\" \"What about toys?\" Sam asked.",
+    "\"We didn't have much money, but nobody talked about poverty. Everybody in the neighborhood was in the same boat. My twin brother Walt and I built a go-cart with an old lawn mower engine. It was our only transportation.\"",
+    "\"Wait, you have a twin?\" Maya said. \"You never told me that!\" \"He went into engineering. Now he lives in Arizona and complains about the heat.\"",
+    "\"How did you talk to your friends?\" Sam asked. \"I have 'communication' in my notes.\" \"We knocked on their doors. For my cousin in Chicago, we wrote letters. The arrival of the mailman was the big event of the day.\"",
+    "\"A letter took a week?\" Sam said. \"I get mad if someone takes ten minutes to text me back.\" \"Ha! That's the difference.\"",
+    "Mr. Daniels went inside and came back with a thick stamp album. \"This was my window to the world. Little pictures of places I'd never get to see.\" \"Whoa. Are any of them worth money?\" Sam asked. \"Sam!\" Maya said.",
+    "\"What? My only ambition right now is to eat something besides ramen.\" Mr. Daniels laughed and flipped through the pages. He stopped at one and squinted. \"This one's from 1962.\"",
+    "\"Is it a diamond?\" Sam asked. He leaned in. \"Like, super rare?\" \"It's worth about fifty cents.\" Maya laughed so hard that Biscuit barked.",
+    "\"Honestly,\" Mr. Daniels said, \"you kids have everything now, but you're always inside. We played outside until dark. My mom would yell from the porch when supper was ready. My leg muscles were always sore from running around.\"",
+    "\"We used to go to the mall every Saturday with Mom,\" Sam said. \"And get those giant pretzels!\" Maya said. \"That was a special occasion every week.\" \"See?\" said Mr. Daniels. \"Same thing, different place.\"",
+    "Then he announced, \"Okay, the interview's over. Biscuit needs his walk.\" Before they left, he took the 1962 stamp out of the album and gave it to Sam. \"Put it in your report.\"",
+    "\"I'm not going to sell it,\" Sam said. \"Good,\" Maya said. Sam looked at the stamp. \"Okay, maybe for a dollar.\""
+  ],
+  "glossary": [
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a kind thing you ask someone to do for you",
+      "ru": "услуга"
+    },
+    {
+      "text": "generation",
+      "lemma": "generation",
+      "meaning": "all the people born around the same time",
+      "ru": "поколение"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "educating",
+      "lemma": "educate",
+      "meaning": "teaching someone (here, a joke)",
+      "ru": "просвещать"
+    },
+    {
+      "text": "northern",
+      "lemma": "northern",
+      "meaning": "in the north part of a place",
+      "ru": "северный"
+    },
+    {
+      "text": "border",
+      "lemma": "border",
+      "meaning": "the line between two countries",
+      "ru": "граница"
+    },
+    {
+      "text": "incredibly",
+      "lemma": "incredibly",
+      "meaning": "extremely, very",
+      "ru": "невероятно"
+    },
+    {
+      "text": "money, but nobody talked about poverty",
+      "lemma": "poverty",
+      "meaning": "being very poor, without enough money",
+      "ru": "бедность"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area where you live and the people in it",
+      "ru": "район"
+    },
+    {
+      "text": "twin",
+      "lemma": "twin",
+      "meaning": "one of two children born together",
+      "ru": "близнец"
+    },
+    {
+      "text": "engine",
+      "lemma": "engine",
+      "meaning": "the part of a machine that makes it move",
+      "ru": "двигатель"
+    },
+    {
+      "text": "engineering",
+      "lemma": "engineering",
+      "meaning": "the job of designing and building machines",
+      "ru": "инженерия"
+    },
+    {
+      "text": "communication",
+      "lemma": "communication",
+      "meaning": "ways of talking and sending messages",
+      "ru": "общение"
+    },
+    {
+      "text": "arrival",
+      "lemma": "arrival",
+      "meaning": "the moment when someone or something gets there",
+      "ru": "приход"
+    },
+    {
+      "text": "ambition",
+      "lemma": "ambition",
+      "meaning": "something you really want to do or get",
+      "ru": "цель"
+    },
+    {
+      "text": "diamond",
+      "lemma": "diamond",
+      "meaning": "a very expensive, valuable stone",
+      "ru": "бриллиант"
+    },
+    {
+      "text": "stamp",
+      "lemma": "stamp",
+      "meaning": "a small paper picture you put on a letter",
+      "ru": "марка"
+    },
+    {
+      "text": "muscles",
+      "lemma": "muscle",
+      "meaning": "the parts of the body that make you move",
+      "ru": "мышцы"
+    },
+    {
+      "text": "mall",
+      "lemma": "mall",
+      "meaning": "a big building with many stores",
+      "ru": "торговый центр"
+    },
+    {
+      "text": "occasion",
+      "lemma": "occasion",
+      "meaning": "a special event or time",
+      "ru": "событие"
+    },
+    {
+      "text": "announced",
+      "lemma": "announce",
+      "meaning": "said something clearly so everyone hears",
+      "ru": "объявил"
+    }
+  ],
+  "retell_points": [
+    "Sam needs to interview someone from an older generation, so Maya takes him to Mr. Daniels",
+    "Mr. Daniels talks about growing up in a cold northern town and building a go-cart with his twin",
+    "He explains how letters took a week, and Sam can't believe it",
+    "Sam hopes an old stamp is worth money, but it's worth fifty cents",
+    "Mr. Daniels gives Sam the stamp for his report"
+  ],
+  "questions": [
+    "What toys or games did you love when you were a kid? Do kids still play with them?",
+    "How is your childhood different from childhood today?",
+    "Do you have an old thing from your childhood, like a toy or a photo? Why did you keep it?"
+  ]
+}

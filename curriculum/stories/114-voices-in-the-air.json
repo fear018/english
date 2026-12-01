@@ -1,0 +1,152 @@
+{
+  "id": "voices-in-the-air",
+  "order": 114,
+  "title": "Voices in the Air",
+  "level": "B2",
+  "unit_id": "hobbies-music-art",
+  "summary": "Maya buys a dusty old radio at a garage sale for twelve dollars. With help from Mr. Daniels, she and her broke little brother Sam find out the radio can pick up voices from far away.",
+  "paragraphs": [
+    "Last Saturday, Maya was walking around a garage sale in the neighborhood when she spotted a huge old radio. It had a wooden case, a round dial, and a button that said \"shortwave.\" \"Twelve dollars,\" the lady said. \"But I'm pretty sure it doesn't work.\" Maya bought it anyway.",
+    "Back at the apartment, Sam looked at it like it was a dead animal. \"You paid twelve bucks for that? It's so old-fashioned.\"\n\"It's vintage,\" Maya said. \"Look at the mechanism inside. It's all tubes and tiny wires.\"\n\"Is it giving off radiation or something?\"\n\"Sam. You sleep with your phone under your pillow.\"\n\"...Okay, fair.\"",
+    "They plugged it in. Nothing but static. \"Told you,\" Sam said. \"Your so-called treasure doesn't work.\"\n\"Let's ask Mr. Daniels,\" Maya said. \"He knows everything about old stuff.\"",
+    "Mr. Daniels was on his porch with Biscuit. When he saw the radio, his whole face lit up. \"Where did you find this? This is a great receiver. I used to be a ham radio operator, you know.\"\n\"A what?\" Sam asked.\n\"Ham radio. Regular people talking to other people all over the world. No phones, no internet.\" He turned a knob and listened. \"Your problem is the antenna. You need a long vertical wire, as high as you can get it.\"",
+    "An hour later, Sam was up on a ladder in the backyard, hanging a wire from the maple tree. Mr. Daniels yelled directions from below. \"Higher! No, a little to the left!\" Biscuit barked at everybody. Maya kept running in and out, because she was late for a video call. Of course.",
+    "Then the radio crackled, and a voice came through. It was faint and in Spanish, and then there was music. \"No way,\" Maya said. \"Where is that?\"\n\"Could be Cuba,\" Mr. Daniels said. \"On a good night, you can pick up stations from all over the world.\"\nSam stared at the dial. \"So it's coming from somewhere really distant, and it's just floating in the air?\"\n\"Pretty much.\"",
+    "Mr. Daniels went home and came back with a stack of old magazines. \"This publication was my favorite. Look, here's an issue from 1974.\"\n\"Dude, there are diagrams for everything,\" Sam said.\n\"Once I talked to a guy on a ship near the shore of Chile. That's a whole tale for another day.\"\n\"Could we transmit something with this?\" Sam asked.\n\"Not with this one. You'd need a license and a different radio. There's a test, a whole procedure. The test has some math. Nevertheless, you can do it.\"\n\"How much does it cost?\"\n\"That's the best part. It's a modest hobby. And honestly, it's the best cure for boredom I've ever found. It's like exploration, but from your couch.\" He looked at Maya. \"Do me a favor, though, and don't touch the wire when it's raining.\"",
+    "That night, Leo came home from his shift, tired and hungry. He walked into the kitchen and stopped. \"Why is there Japanese in my kitchen?\"\n\"It's coming from the air,\" Sam said, super proud.\nLeo listened for a minute, then started making eggs. \"Okay, that's actually kind of cool.\"\nMaya called Mr. Daniels to say thanks. \"Thanks for helping us today. I had so much fun.\"\n\"Likewise,\" he said. \"I haven't had this much fun in years.\"\nSam was already reading the old magazine on the couch. \"The license test is super cheap,\" he said.\n\"Of course you found the cheapest hobby ever,\" Maya said."
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "so-called",
+      "lemma": "so-called",
+      "meaning": "called that name, often in a slightly doubtful way",
+      "ru": "так называемый"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "belonging to an older style, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "mechanism",
+      "lemma": "mechanism",
+      "meaning": "the working parts inside a machine",
+      "ru": "механизм"
+    },
+    {
+      "text": "radiation",
+      "lemma": "radiation",
+      "meaning": "invisible energy that some devices give off",
+      "ru": "излучение"
+    },
+    {
+      "text": "receiver",
+      "lemma": "receiver",
+      "meaning": "a device that picks up radio signals",
+      "ru": "приёмник"
+    },
+    {
+      "text": "operator",
+      "lemma": "operator",
+      "meaning": "a person who uses a machine or radio",
+      "ru": "оператор"
+    },
+    {
+      "text": "vertical",
+      "lemma": "vertical",
+      "meaning": "going straight up and down",
+      "ru": "вертикальный"
+    },
+    {
+      "text": "distant",
+      "lemma": "distant",
+      "meaning": "very far away",
+      "ru": "далёкий"
+    },
+    {
+      "text": "publication",
+      "lemma": "publication",
+      "meaning": "a magazine or book that is printed and sold",
+      "ru": "издание"
+    },
+    {
+      "text": "tale",
+      "lemma": "tale",
+      "meaning": "a story, often about something that happened",
+      "ru": "история"
+    },
+    {
+      "text": "shore",
+      "lemma": "shore",
+      "meaning": "the land along the edge of the sea",
+      "ru": "берег"
+    },
+    {
+      "text": "transmit",
+      "lemma": "transmit",
+      "meaning": "send out a signal or message",
+      "ru": "передавать"
+    },
+    {
+      "text": "procedure",
+      "lemma": "procedure",
+      "meaning": "the steps you must follow to do something",
+      "ru": "процедура"
+    },
+    {
+      "text": "nevertheless",
+      "lemma": "nevertheless",
+      "meaning": "even so, despite what was just said",
+      "ru": "тем не менее"
+    },
+    {
+      "text": "modest",
+      "lemma": "modest",
+      "meaning": "small and not expensive",
+      "ru": "скромный"
+    },
+    {
+      "text": "cure",
+      "lemma": "cure",
+      "meaning": "something that fixes a problem",
+      "ru": "лекарство"
+    },
+    {
+      "text": "exploration",
+      "lemma": "exploration",
+      "meaning": "traveling or searching to discover new things",
+      "ru": "исследование"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a small kind thing you do for someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "likewise",
+      "lemma": "likewise",
+      "meaning": "the same to you",
+      "ru": "взаимно"
+    }
+  ],
+  "retell_points": [
+    "Maya buys an old radio at a garage sale",
+    "Sam makes fun of it, but it only makes static",
+    "Mr. Daniels explains the antenna and helps them hang a wire",
+    "They pick up a faint voice from far away",
+    "Leo hears Japanese in the kitchen and Sam gets excited about the hobby"
+  ],
+  "questions": [
+    "Have you ever bought something old or strange that turned out to be fun?",
+    "What hobby do you think is cheap but really interesting?",
+    "If you could talk to someone far away on a radio, who would you want to talk to?"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "lucky-peas-for-mr-daniels",
+  "order": 98,
+  "title": "Lucky Peas for Mr. Daniels",
+  "level": "B2",
+  "unit_id": "celebrations-traditions",
+  "summary": "On New Year's Eve, Maya finds out her neighbor Mr. Daniels is skipping his favorite tradition because his daughter's flight got canceled. She, Leo, and Sam team up to save the dinner.",
+  "paragraphs": [
+    "On New Year's Eve, Maya noticed something weird on her way home. Mr. Daniels' porch light was off, and it's never off. Biscuit was sitting in the window, looking pretty sad. She knocked.",
+    "\"Oh, hi, Maya,\" Mr. Daniels said. \"Sorry, I'm not much fun tonight. Jenny's flight got canceled, so no dinner this year.\"\n\"What dinner?\"\n\"Black-eyed peas and greens, for luck. It's old-fashioned, I know. Carol's family did it every New Year's, and we never skipped a year.\"\n\"Where does that come from?\"\nHe smiled for the first time. \"The origin? Historians still argue about it. It's done widely in the South, and everybody has their own story. Honestly, I just like the tradition.\"",
+    "Maya ran upstairs. Leo was home for once, sitting at the kitchen table with his laptop. \"We have a mission,\" she said. When she finished explaining, he closed the laptop.\n\"Say no more. I've got a recipe in my database.\"\n\"Your what?\"\n\"It's a spreadsheet. Four hundred recipes. Don't judge me.\"\n\"I would never,\" Maya said. She totally would.",
+    "Leo made a plan on a napkin. \"Okay, division of labor. You get the ingredients, I cook, and we call Sam.\" Maya texted her brother. He answered in ten seconds: \"Is there free food?\" She wrote back, \"Yes.\" He added, \"Free food is pretty much my fantasy. I'm in.\"",
+    "The grocery store was packed, and the line was huge. There was one bag of black-eyed peas left, and a man was already reaching for it.\n\"Sorry,\" Maya said, \"but my neighbor's whole year depends on that bag.\"\nThe man laughed and handed it over. \"Take it. I wasn't gonna cook it anyway.\"\nBack in Mr. Daniels' kitchen, Leo checked his watch. \"You were gone an hour. That's not very efficient.\"\n\"I was negotiating for luck,\" Maya said.",
+    "Mr. Daniels watched them with Biscuit at his feet. \"Carol never measured anything accurately,\" he said. \"She just said, 'a handful.' I only remember fragments of her recipe.\"\n\"That's fine,\" Leo said. \"Have some faith.\" He tasted the pot and analyzed it like a judge on a cooking show. \"Needs more salt. And the peas aren't sufficiently soft yet.\"\nSam showed up with wet hair and asked, \"Where's the food?\" Leo handed him a spoon. \"Stir. Don't touch anything else.\"\n\"What are the greens for?\" Sam asked.\n\"Wealth,\" Mr. Daniels said. \"The peas are for luck.\"\n\"Then I'm eating the whole pot.\"",
+    "At 11:30, Leo checked his napkin plan. \"Estimated completion was 11:15. We're a little late.\" Maya said, \"Welcome to my life.\"\nMr. Daniels never lets anyone use phones at the table, but tonight he made an exception. He called Jenny on video, and she cried a little when she saw the table.\n\"Dad, is that Mom's recipe?\"\n\"Close,\" he said. \"I remembered half. Leo filled in the rest.\"",
+    "At midnight, they all ate a spoonful of peas. Mr. Daniels held up his bowl. \"I love the notion that a bowl of peas can fix your whole year. Some traditions are worth preserving, even if it takes three neighbors and a spreadsheet.\"\nSam was already on his second bowl. \"Do I get lucky now?\"\n\"It's a start,\" Mr. Daniels said. \"Next year, you buy the peas.\""
+  ],
+  "glossary": [
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern, from an older time",
+      "ru": "старомодный"
+    },
+    {
+      "text": "origin",
+      "lemma": "origin",
+      "meaning": "the place or time where something started",
+      "ru": "происхождение"
+    },
+    {
+      "text": "Historians",
+      "lemma": "historian",
+      "meaning": "people who study the past",
+      "ru": "историки"
+    },
+    {
+      "text": "widely",
+      "lemma": "widely",
+      "meaning": "in many places, by many people",
+      "ru": "широко"
+    },
+    {
+      "text": "database",
+      "lemma": "database",
+      "meaning": "a big organized collection of information on a computer",
+      "ru": "база данных"
+    },
+    {
+      "text": "division of labor",
+      "lemma": "division",
+      "meaning": "splitting the jobs between different people",
+      "ru": "распределение задач"
+    },
+    {
+      "text": "fantasy",
+      "lemma": "fantasy",
+      "meaning": "something you dream about but rarely get",
+      "ru": "мечта"
+    },
+    {
+      "text": "efficient",
+      "lemma": "efficient",
+      "meaning": "doing something fast without wasting time",
+      "ru": "эффективный"
+    },
+    {
+      "text": "accurately",
+      "lemma": "accurately",
+      "meaning": "exactly, without mistakes",
+      "ru": "точно"
+    },
+    {
+      "text": "fragments",
+      "lemma": "fragment",
+      "meaning": "small pieces of something bigger",
+      "ru": "обрывки"
+    },
+    {
+      "text": "faith",
+      "lemma": "faith",
+      "meaning": "trust that something will work out",
+      "ru": "вера"
+    },
+    {
+      "text": "analyzed",
+      "lemma": "analyse",
+      "meaning": "looked at carefully to understand it",
+      "ru": "разбирал"
+    },
+    {
+      "text": "sufficiently",
+      "lemma": "sufficiently",
+      "meaning": "enough",
+      "ru": "достаточно"
+    },
+    {
+      "text": "Wealth",
+      "lemma": "wealth",
+      "meaning": "having a lot of money",
+      "ru": "богатство"
+    },
+    {
+      "text": "completion",
+      "lemma": "completion",
+      "meaning": "the moment something is finished",
+      "ru": "завершение"
+    },
+    {
+      "text": "notion",
+      "lemma": "notion",
+      "meaning": "an idea or belief",
+      "ru": "идея"
+    },
+    {
+      "text": "preserving",
+      "lemma": "preserve",
+      "meaning": "keeping something alive and unchanged",
+      "ru": "сохранять"
+    }
+  ],
+  "retell_points": [
+    "Maya finds out Mr. Daniels is skipping his New Year's tradition",
+    "Leo and Maya make a plan and call Sam",
+    "Maya has to fight for the last bag of peas at the store",
+    "They cook together and Leo fills in the missing recipe",
+    "At midnight they eat the peas and call Jenny"
+  ],
+  "questions": [
+    "Does your family have a New Year's tradition for luck? What is it?",
+    "Have you ever helped someone who had to spend a holiday alone? What did you do?",
+    "What would you do if you couldn't be with your family on your favorite holiday?"
+  ]
+}

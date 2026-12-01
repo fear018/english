@@ -1,0 +1,134 @@
+{
+  "id": "the-hundred-eighty-dollar-sneakers",
+  "order": 112,
+  "title": "The Hundred-Eighty-Dollar Sneakers",
+  "level": "B2",
+  "unit_id": "shopping-and-money",
+  "summary": "Sam is broke but desperate for hyped-up sneakers he saw in an ad. With help from Maya and Mr. Daniels, he does a little research and finds a smarter way to spend his money.",
+  "paragraphs": [
+    "Sam showed up at Maya's apartment on Saturday morning with his phone in his hand and a huge smile on his face. \"Okay, don't judge me,\" he said. \"Just look at these.\" It was an ad for sneakers. They were bright orange and blue, super colorful, and they cost $180.",
+    "Maya laughed. \"Sam, you ate ramen three nights in a row last week.\" \"I know, I know. But everybody in my class has them. It's a whole phenomenon.\" He scrolled down. \"They're kind of a status thing now.\" \"That's just peer pressure,\" Maya said. \"Ads have evolved, you know. They figure out what you like and then follow you around for a week.\"",
+    "\"Okay, but I really want them.\" He sounded a little sensitive about it, so Maya softened up and took him out to the porch. Mr. Daniels was walking by with Biscuit, and the dog flopped down and occupied the whole top step like he owned the place.",
+    "\"Morning, you two,\" Mr. Daniels said. \"What's the big discussion?\" \"Sam wants to spend $180 on sneakers,\" Maya said. Mr. Daniels squinted at the screen. \"Well, I'm no economist, but that's a lot of money for shoes.\" He lifted one foot. \"See these boots? I bought them in 1998. I'm emotionally attached to them at this point. I've resoled them twice.\" \"Those aren't exactly cool,\" Sam said. \"Nope. I'm old-fashioned.\" He grinned. \"But here's some wisdom from a retired teacher. Wait a week before you buy anything expensive. If you still want it, then go for it.\"",
+    "\"A week?\" Sam groaned. \"I have zero desire to wait a week.\" \"Then do me a favor,\" Maya said. \"Let's analyze them first. Who makes them, what they're made of, and whether anything cheaper looks the same. Like a real investigation.\" She turned to Mr. Daniels. \"Want to help?\" \"I'd be honored.\" Biscuit sighed, like he knew it was going to take a while.",
+    "So they recruited Mr. Daniels, sat on the porch, and went through reviews. Lots of people said the soles wore out in four months. Sam found out that most of the price was just marketing. Then Mr. Daniels looked up shoe stores nearby and found one two blocks away, right in their neighborhood. \"Wait, the place with the sale sign?\" Maya said. \"I walk past it every day.\"",
+    "They went over right then. On the back wall, Sam found a pair in almost the same colors, and they were only $65. He tried them on and walked up and down the aisle. \"Honestly, they feel better than the ones in the ad.\" \"And you just saved $115,\" Maya said. \"That's, what, a month of groceries?\" \"Two months, if I keep eating ramen.\"",
+    "On the way home, Sam ran into the corner store and grabbed a bag of dog treats. \"For the research team,\" he said. Back on the porch, Biscuit finished the first treat before Mr. Daniels could even say thank you. Then he went straight for Sam's new shoebox and sat on it."
+  ],
+  "glossary": [
+    {
+      "text": "colorful",
+      "lemma": "colourful",
+      "meaning": "having many bright colors",
+      "ru": "яркий"
+    },
+    {
+      "text": "phenomenon",
+      "lemma": "phenomenon",
+      "meaning": "something that suddenly becomes popular or noticeable",
+      "ru": "феномен"
+    },
+    {
+      "text": "status",
+      "lemma": "status",
+      "meaning": "your social position or how impressive you look to others",
+      "ru": "статус"
+    },
+    {
+      "text": "peer pressure",
+      "lemma": "peer",
+      "meaning": "pressure from people your age to act like them",
+      "ru": "давление сверстников"
+    },
+    {
+      "text": "evolved",
+      "lemma": "evolve",
+      "meaning": "changed and developed over time",
+      "ru": "эволюционировали"
+    },
+    {
+      "text": "sensitive",
+      "lemma": "sensitive",
+      "meaning": "easily upset or touchy about a subject",
+      "ru": "обидчивый"
+    },
+    {
+      "text": "occupied",
+      "lemma": "occupy",
+      "meaning": "took up a space completely",
+      "ru": "занял"
+    },
+    {
+      "text": "economist",
+      "lemma": "economist",
+      "meaning": "an expert who studies money and how it works",
+      "ru": "экономист"
+    },
+    {
+      "text": "emotionally",
+      "lemma": "emotionally",
+      "meaning": "in a way connected to feelings",
+      "ru": "эмоционально"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking traditional ways, not modern trends",
+      "ru": "старомодный"
+    },
+    {
+      "text": "wisdom",
+      "lemma": "wisdom",
+      "meaning": "smart advice from life experience",
+      "ru": "мудрость"
+    },
+    {
+      "text": "desire",
+      "lemma": "desire",
+      "meaning": "a strong wish to do something",
+      "ru": "желание"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a kind thing you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look at something carefully to understand it",
+      "ru": "разобрать"
+    },
+    {
+      "text": "investigation",
+      "lemma": "investigation",
+      "meaning": "careful research to find out facts",
+      "ru": "расследование"
+    },
+    {
+      "text": "recruited",
+      "lemma": "recruit",
+      "meaning": "got someone to join and help",
+      "ru": "привлекли"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area where you live",
+      "ru": "район"
+    }
+  ],
+  "retell_points": [
+    "Sam wants $180 sneakers he saw in an ad",
+    "Maya and Mr. Daniels talk him into doing some research",
+    "They find out the shoes aren't that good",
+    "Sam finds a similar pair for $65 in the neighborhood",
+    "He saves money and buys treats for Biscuit"
+  ],
+  "questions": [
+    "Have you ever bought something just because everyone around you had it?",
+    "Do you usually wait before buying something expensive, or do you buy it right away?",
+    "What would you do if you found the same product for much less money in a small local store?"
+  ]
+}

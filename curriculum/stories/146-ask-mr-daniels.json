@@ -1,0 +1,125 @@
+{
+  "id": "ask-mr-daniels",
+  "order": 146,
+  "title": "Ask Mr. Daniels",
+  "level": "B2",
+  "unit_id": "people-in-my-life",
+  "summary": "Sam needs to interview someone for a class, and Maya sends him next door to Mr. Daniels. The interview goes way longer than he planned, and he learns more than he expected.",
+  "paragraphs": [
+    "On Sunday, Sam showed up at Maya's apartment looking stressed. He had a paper due for his cultural studies class, and he had to interview a long-term resident of the neighborhood.",
+    "\"I don't know anybody like that,\" he said. \"Everyone I know moves every year.\"",
+    "\"Ask Mr. Daniels,\" Maya said. \"He's lived next door for forty years. Honestly, he's one of my favorite people.\"",
+    "\"The guy with the dog? Isn't he gonna be boring?\"",
+    "\"Just go. And do me a favor, okay? Be nice.\"",
+    "Sam knocked, and Biscuit started barking right away. Mr. Daniels opened the door and grinned. \"A student with homework! Come on in. I've got lemonade.\" Sam set his phone on the table to record and asked, \"So, what was the neighborhood like when you moved here?\"",
+    "\"Totally different,\" Mr. Daniels said. \"Where the taco place is now, there used to be a hardware store. You'd go in for one screw and stay for an hour.\" He laughed. \"Now it's all coffee shops and murals. It's colorful, I'll give it that. And I'm not gonna complain about those tacos. The flavor on that al pastor? Come on.\"",
+    "Sam laughed. \"I work part-time at a coffee shop, and I'm still broke.\"",
+    "\"Welcome to being twenty-one,\" Mr. Daniels said. \"I taught high school full-time for thirty-five years, and I still painted houses every summer to pay the bills. And I had the same rusty truck for fifteen years.\" He had a very dry sense of humor, and Sam couldn't tell when he was joking.",
+    "\"Did the neighborhood change for the better?\" Sam asked.",
+    "\"Depends on the day. It used to be pretty old-fashioned. Everybody knew everybody's business. Now people wave and keep walking. But last winter, when my knee went out, six neighbors showed up with food. So the heart of the place is still here.\"",
+    "An hour later, Maya texted: \"Is he still alive over there?\" Sam didn't answer. Mr. Daniels had pulled out a box of old photos, and they were already on the third one. Biscuit was asleep on Sam's feet.",
+    "Around five o'clock, Maya came over and knocked on the open door. \"Sam! You've been here for three hours.\"",
+    "\"No way,\" Sam said, looking at his phone. \"Oh, wow. Yeah. Sorry.\" He held up the recording. \"But I've got enough to fulfill all the requirements, and then some. Now I just have to analyze it.\"",
+    "\"Take these too,\" Mr. Daniels said, handing him two old Western movies. \"For your cultural research.\"",
+    "Two weeks later, Sam came back with an A-minus on his paper, and he brought a box of tacos. Mr. Daniels read the first page and got a little quiet.",
+    "\"This is really good, Sam. Thank you.\" Then he pulled out his cell phone. \"Now, do me a favor. Can you show me how to send a text without calling my daughter first?\""
+  ],
+  "glossary": [
+    {
+      "text": "cultural",
+      "lemma": "cultural",
+      "meaning": "about the customs, ideas, and way of life of a group",
+      "ru": "культурный"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "favorite",
+      "lemma": "favorite",
+      "meaning": "liked more than all the others",
+      "ru": "любимый"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a small act of help for someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "colorful",
+      "lemma": "colourful",
+      "meaning": "full of bright colors and interesting life",
+      "ru": "яркий"
+    },
+    {
+      "text": "flavor",
+      "lemma": "flavour",
+      "meaning": "the taste of food",
+      "ru": "вкус"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working fewer hours than a normal full job",
+      "ru": "на полставки"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the normal number of hours in a week",
+      "ru": "на полную ставку"
+    },
+    {
+      "text": "humor",
+      "lemma": "humour",
+      "meaning": "the way a person is funny or sees funny things",
+      "ru": "юмор"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "belonging to the past, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "fulfill",
+      "lemma": "fulfil",
+      "meaning": "meet a requirement or do what is needed",
+      "ru": "выполнить"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "study something carefully to understand it",
+      "ru": "проанализировать"
+    },
+    {
+      "text": "Western",
+      "lemma": "western",
+      "meaning": "a movie about cowboys in the old American West",
+      "ru": "вестерн"
+    },
+    {
+      "text": "long time",
+      "lemma": "long-term",
+      "meaning": "lasting or staying for many years",
+      "ru": "долго"
+    }
+  ],
+  "retell_points": [
+    "Sam needs to interview a long-time neighbor for a class, and Maya sends him to Mr. Daniels",
+    "Mr. Daniels tells Sam how the neighborhood has changed since he moved in",
+    "The interview lasts three hours and Maya comes to check on them",
+    "Mr. Daniels lends Sam old movies, and Sam gets a great grade",
+    "Mr. Daniels asks Sam for a favor: help with texting"
+  ],
+  "questions": [
+    "Who is someone older that you look up to, and what have you learned from them?",
+    "How has your neighborhood changed since you were a kid?",
+    "Have you ever started talking with someone and lost track of time? What happened?"
+  ]
+}

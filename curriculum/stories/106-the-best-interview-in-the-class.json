@@ -1,0 +1,176 @@
+{
+  "id": "the-best-interview-in-the-class",
+  "order": 106,
+  "title": "The Best Interview in the Class",
+  "level": "B2",
+  "unit_id": "people-in-my-life",
+  "summary": "Sam has to interview a longtime local for a college paper, so he talks to Mr. Daniels on his porch. His phone dies halfway through, but the old-fashioned way works fine.",
+  "paragraphs": [
+    "Sam got home Tuesday night looking stressed. \"I've got a paper due Friday and I have nothing,\" he told Maya. \"I have to select someone who's lived in the same neighborhood for decades and analyze how it's changed. Some so-called local expert. I don't know anybody like that.\"",
+    "Maya didn't even look up from her laptop. \"Mr. Daniels. He's lived across the street for forty years. He's the logical choice.\"",
+    "\"Bring a notebook,\" Leo called from the kitchen. \"He'll talk for hours.\"",
+    "The next afternoon, Sam sat on Mr. Daniels's porch while Biscuit rested his head on Sam's shoe. \"An interview? Do I get a grade?\" Mr. Daniels asked. \"I taught high school English for thirty-five years, so fair warning, I'm tough.\"",
+    "\"I'll take my chances,\" Sam said, and hit record on his phone. \"My professor wants depth, not just facts. So how has the neighborhood changed?\"",
+    "\"Oh, a lot! When I moved here, we had one grocery store, one barbershop and a gas station. Now there's an Ethiopian restaurant on the corner, a Korean bakery, a Mexican market. They kind of multiplied overnight.\" He smiled. \"The diversity is the best thing that's happened to this street. Immigration brought so much life here. And the food? Come on.\"",
+    "\"What was the hardest time?\" Sam asked.",
+    "Mr. Daniels got quiet. \"The recession, around 2009. Half the street lost their jobs. Mrs. Alvarez's husband got laid off, so she took a full-time job plus night shifts, and she still organized everything. Dinners, rides, homework help. That's real leadership. It took considerable effort, but nobody lost their house on this block. Her son's a surgeon now, you know. I've never seen that kind of unity since. That's how a neighborhood heals.\"",
+    "Sam glanced at his phone. Two percent. Then the screen went black. \"Seriously?\" he said.",
+    "\"Don't tell me you forgot to charge it,\" said Mr. Daniels.",
+    "\"My charger broke last week and I can't afford a new one. A charger isn't a luxury, it's a necessity!\"",
+    "Mr. Daniels laughed, went inside, and came back with a notebook and a pen. \"The old-fashioned way works just fine. And you remember more when you write it down.\"",
+    "Sam wrote for an hour. \"Last question,\" he said. \"How do people perceive this street now, compared to back then?\"",
+    "\"Like it's a place worth moving to, and that's new,\" Mr. Daniels said. \"But some things haven't changed. The barbershop. Luis's dad opened it, and now Luis runs it. He specializes in exactly one haircut, and it's mine.\" He grinned. \"You should go. Best conversations in town.\"",
+    "A week later, Sam got an A-minus. His professor wrote, \"Best interview in the class.\" He brought the paper over to Mr. Daniels, who read it with a red pen in his hand and a look of real satisfaction. He circled one comma.",
+    "\"Sorry,\" he said. \"Old habit.\"",
+    "\"I'd buy you a thank-you gift, but I'm broke,\" Sam said.",
+    "\"Then do me a favor. Walk Biscuit on Saturdays. My knees aren't what they used to be.\"",
+    "Biscuit wagged his tail like he'd understood every word.",
+    "\"Deal,\" Sam said. \"He's a better boss than my professor.\""
+  ],
+  "glossary": [
+    {
+      "text": "select",
+      "lemma": "select",
+      "meaning": "choose carefully from a group",
+      "ru": "выбрать"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "study something closely to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "so-called",
+      "lemma": "so-called",
+      "meaning": "called that, but maybe not really true",
+      "ru": "так называемый"
+    },
+    {
+      "text": "logical",
+      "lemma": "logical",
+      "meaning": "making sense, the obvious choice",
+      "ru": "логичный"
+    },
+    {
+      "text": "depth",
+      "lemma": "depth",
+      "meaning": "deep thinking, not just surface facts",
+      "ru": "глубина"
+    },
+    {
+      "text": "multiplied",
+      "lemma": "multiply",
+      "meaning": "grew quickly in number",
+      "ru": "размножились"
+    },
+    {
+      "text": "diversity",
+      "lemma": "diversity",
+      "meaning": "a mix of different kinds of people and cultures",
+      "ru": "разнообразие"
+    },
+    {
+      "text": "Immigration",
+      "lemma": "immigration",
+      "meaning": "people moving to a new country to live",
+      "ru": "иммиграция"
+    },
+    {
+      "text": "recession",
+      "lemma": "recession",
+      "meaning": "a time when the economy is bad and jobs are lost",
+      "ru": "рецессия"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the normal, complete work week",
+      "ru": "на полную ставку"
+    },
+    {
+      "text": "leadership",
+      "lemma": "leadership",
+      "meaning": "the ability to guide and organize other people",
+      "ru": "лидерство"
+    },
+    {
+      "text": "surgeon",
+      "lemma": "surgeon",
+      "meaning": "a doctor who does operations",
+      "ru": "хирург"
+    },
+    {
+      "text": "considerable",
+      "lemma": "considerable",
+      "meaning": "large in amount or size",
+      "ru": "значительный"
+    },
+    {
+      "text": "unity",
+      "lemma": "unity",
+      "meaning": "people working together as one group",
+      "ru": "единство"
+    },
+    {
+      "text": "heals",
+      "lemma": "heal",
+      "meaning": "becomes healthy and strong again after a hard time",
+      "ru": "исцеляется"
+    },
+    {
+      "text": "necessity",
+      "lemma": "necessity",
+      "meaning": "something you really need",
+      "ru": "необходимость"
+    },
+    {
+      "text": "Old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "done in a traditional way, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "perceive",
+      "lemma": "perceive",
+      "meaning": "see or think about something in a certain way",
+      "ru": "воспринимать"
+    },
+    {
+      "text": "specializes",
+      "lemma": "specialize",
+      "meaning": "focuses on doing one thing very well",
+      "ru": "специализируется"
+    },
+    {
+      "text": "satisfaction",
+      "lemma": "satisfaction",
+      "meaning": "the happy feeling of getting what you wanted",
+      "ru": "удовлетворение"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    }
+  ],
+  "retell_points": [
+    "Sam needs someone to interview for his paper, and Maya says Mr. Daniels",
+    "Mr. Daniels talks about how the street changed and how neighbors got through the recession",
+    "Sam's phone dies, so he writes everything in a notebook",
+    "Sam gets an A-minus and Mr. Daniels circles a comma",
+    "Sam agrees to walk Biscuit on Saturdays"
+  ],
+  "questions": [
+    "Who is someone older that you'd love to interview, and what would you ask?",
+    "Has your neighborhood or hometown changed a lot since you were a kid?",
+    "What would you do if your phone died in the middle of something important?"
+  ]
+}

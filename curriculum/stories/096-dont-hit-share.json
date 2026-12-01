@@ -1,0 +1,176 @@
+{
+  "id": "dont-hit-share",
+  "order": 96,
+  "title": "Don't Hit Share",
+  "level": "B2",
+  "unit_id": "movies-books-news",
+  "summary": "Maya almost reposts a shocking headline about the movie version of her favorite book. Her roommate and their neighbor Mr. Daniels help her check it first, and then they all watch the movie.",
+  "paragraphs": [
+    "Maya was curled up on the couch with a thick sci-fi novel about a colony on Mars when Leo got home from his night shift. Her book club meets on Thursday, and she was only halfway through.",
+    "\"Why don't we just watch the movie?\" Leo asked. \"The new TV has a crazy good display, and the resolution is unreal.\"",
+    "\"That's cheating,\" Maya said. \"The book is a psychological story about people going crazy in an isolated place. The movie's probably just explosions.\"",
+    "Her phone buzzed. It was Sam. \"DUDE. They changed the ending!\" He'd sent a screenshot: \"SHOCKING: Studio cuts the ending of The Last Colony. Fans furious!\" Under it, someone had written, \"Huge controversy, boycott this movie!\"",
+    "\"No way,\" Maya said. \"The ending is the whole point! I'm reposting this right now.\"",
+    "\"Wait,\" Leo said. \"Who posted it?\"",
+    "\"A page called Movie Daily Buzz.\"",
+    "\"Never heard of it. I'd check first.\"",
+    "Maya took her phone out to the porch, where Mr. Daniels was sitting with Biscuit, as usual. When she told him the story, he laughed. \"Thirty-five years of teaching teenagers,\" he said, \"and my best lesson was this: learn to distinguish a headline from a fact. Honestly, it should be in the curriculum. Does the post have an author? Is any real news site reporting it?\"",
+    "Maya searched. Nothing. The page wasn't associated with any actual news outlet. Then she found the \"About\" section. In tiny letters, it said, \"Entertainment and satire.\"",
+    "\"Oh, come on,\" she said. \"It's basically an urban legend with a logo.\"",
+    "\"Good observation,\" Mr. Daniels said. \"Fake stories like that are fundamentally built to make you angry fast. Then you share before you think.\"",
+    "She texted Sam: \"Where did you get this?\" He wrote back, \"Everybody in my group chat sent it. I thought it was real!\" Maya typed, \"Nobody checked, huh? Delete it. Love you.\"",
+    "Back inside, Leo already had the movie on, and Mr. Daniels and Biscuit came in too. Halfway through, Maya whispered, \"Okay, the script is actually pretty close to the book. And the lead is even more sympathetic here.\"",
+    "\"It's significantly shorter, though,\" Leo said. \"They skipped the whole revolution part.\"",
+    "\"That was my favorite part! But the scene with the skull in the sand is pretty creepy.\"",
+    "Then a bullet whizzed past the camera with a loud crack, and Biscuit barked so loud that everybody jumped. Mr. Daniels covered his eyes. \"I'm too old-fashioned for this much violence,\" he said.",
+    "At the end, Maya sat there quietly. The ending was exactly the same. Even so, her interpretation was different from Leo's, and they argued about it until almost midnight. \"The moral is still the same, though,\" she said. \"Don't trust everything you see right away.\"",
+    "\"See?\" Leo said. \"Now you can say you've seen both.\"",
+    "\"And I didn't repost anything,\" Maya said. \"That's the real win.\""
+  ],
+  "glossary": [
+    {
+      "text": "colony",
+      "lemma": "colony",
+      "meaning": "a group of people living in a new faraway place",
+      "ru": "колония"
+    },
+    {
+      "text": "display",
+      "lemma": "display",
+      "meaning": "the screen of a TV or device",
+      "ru": "экран"
+    },
+    {
+      "text": "resolution",
+      "lemma": "resolution",
+      "meaning": "how sharp and detailed a screen picture is",
+      "ru": "разрешение"
+    },
+    {
+      "text": "psychological",
+      "lemma": "psychological",
+      "meaning": "about the mind and how people think and feel",
+      "ru": "психологический"
+    },
+    {
+      "text": "isolated",
+      "lemma": "isolate",
+      "meaning": "far away and alone from other people",
+      "ru": "изолированный"
+    },
+    {
+      "text": "controversy",
+      "lemma": "controversy",
+      "meaning": "a big public argument about something",
+      "ru": "скандал"
+    },
+    {
+      "text": "distinguish",
+      "lemma": "distinguish",
+      "meaning": "see the difference between two things",
+      "ru": "отличать"
+    },
+    {
+      "text": "curriculum",
+      "lemma": "curriculum",
+      "meaning": "the subjects taught in a school",
+      "ru": "учебная программа"
+    },
+    {
+      "text": "associated",
+      "lemma": "associated",
+      "meaning": "connected with something",
+      "ru": "связанный"
+    },
+    {
+      "text": "urban legend",
+      "lemma": "urban",
+      "meaning": "a false story that people keep repeating as true",
+      "ru": "городская легенда"
+    },
+    {
+      "text": "observation",
+      "lemma": "observation",
+      "meaning": "something you notice and say",
+      "ru": "наблюдение"
+    },
+    {
+      "text": "fundamentally",
+      "lemma": "fundamentally",
+      "meaning": "in the most basic way",
+      "ru": "по сути"
+    },
+    {
+      "text": "script",
+      "lemma": "script",
+      "meaning": "the written words and scenes of a movie",
+      "ru": "сценарий"
+    },
+    {
+      "text": "sympathetic",
+      "lemma": "sympathetic",
+      "meaning": "easy to like and feel sorry for",
+      "ru": "вызывающий симпатию"
+    },
+    {
+      "text": "significantly",
+      "lemma": "significantly",
+      "meaning": "by a large amount",
+      "ru": "значительно"
+    },
+    {
+      "text": "revolution",
+      "lemma": "revolution",
+      "meaning": "when people fight to change the government",
+      "ru": "революция"
+    },
+    {
+      "text": "skull",
+      "lemma": "skull",
+      "meaning": "the bones of a head",
+      "ru": "череп"
+    },
+    {
+      "text": "bullet",
+      "lemma": "bullet",
+      "meaning": "a small metal object fired from a gun",
+      "ru": "пуля"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways, not modern things",
+      "ru": "старомодный"
+    },
+    {
+      "text": "violence",
+      "lemma": "violence",
+      "meaning": "fighting and hurting people, as in movies",
+      "ru": "насилие"
+    },
+    {
+      "text": "interpretation",
+      "lemma": "interpretation",
+      "meaning": "your own way of understanding something",
+      "ru": "трактовка"
+    },
+    {
+      "text": "moral",
+      "lemma": "moral",
+      "meaning": "the lesson of a story",
+      "ru": "мораль"
+    }
+  ],
+  "retell_points": [
+    "Maya wants to finish the book before watching the movie",
+    "Sam sends a shocking post about the ending being cut",
+    "Mr. Daniels teaches her how to check the source",
+    "She finds out the page is satire and tells Sam to delete it",
+    "They watch the movie and argue about the ending"
+  ],
+  "questions": [
+    "Have you ever shared or believed something online that turned out to be fake?",
+    "How do you check if a news story is real?",
+    "Do you usually prefer the book or the movie, and why?"
+  ]
+}

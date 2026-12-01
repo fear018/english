@@ -1,0 +1,176 @@
+{
+  "id": "rosas-table",
+  "order": 105,
+  "title": "Rosa's Table",
+  "level": "B1",
+  "unit_id": "places-i-love",
+  "summary": "Mr. Daniels takes Maya to his favorite old bakery, which is struggling next to a fancy new café. Maya uses her design skills to help, and the neighborhood shows up.",
+  "paragraphs": [
+    "Mr. Daniels knocked on our door at nine on Saturday morning, with Biscuit pulling on the leash. \"Maya, you look like you need to escape from that laptop,\" he said. \"Come with me. I'm gonna show you my favorite place.\"\n\"Is it far?\"\n\"Nope. It's in the eastern part of the neighborhood. Grab your shoes.\"",
+    "Ten minutes later, we stopped in front of a small yellow building with a faded sign: Rosa's Bakery. Inside, it smelled like cinnamon and butter. There was an old-fashioned tile floor, six tiny tables, and a little TV playing an old musical with the sound turned down.",
+    "A woman in a flour-covered apron waved at us. \"Daniels! The usual?\"\n\"The usual, Rosa. And this is Maya.\"\nRosa is an immigrant from Mexico. She came here thirty years ago, and she bakes everything herself. On the wall, there was a portrait of her mother, and the tablecloths had the same red flower pattern as her apron. She even had a little southern-style biscuit for Biscuit.\n\"I've been sitting at this table for twenty years,\" Mr. Daniels told me. \"I can't really define why I love it. Honestly, it's the friendship. She knows how I take my coffee.\"",
+    "Through the window, I could see a fashionable new café across the street. It had a line out the door and a sign that said nine-dollar toast. Rosa saw me looking and sighed.\n\"With all the growth around here, commercial rent went way up,\" she said. \"And now people don't come in. There's a real lack of customers, Maya. If I have a bad month, I could lose this place.\"\nMr. Daniels looked down at his coffee. He didn't say anything. It would be a big loss for him, too.",
+    "\"Rosa, do you have a website?\" I asked.\n\"A what? My nephew made a page once. Nobody can find it.\"\nI pulled it up on my phone. Ah, it was a mess! The structure was way too complex, and the menu was a giant file you couldn't even open on a phone. As a UX designer, I felt a little pain.\n\"Give me two hours,\" I said. \"I'll prove it can work.\"",
+    "So I got to work right there. I did some quick photography: the warm conchas, the flower tablecloths, and Mr. Daniels laughing with Biscuit under the table. Rosa told me her story while I typed. Then I built one simple page with a clear menu, a map, and a button that says Come Hungry.\n\"Do me a favor,\" I texted my friend Priya when I sent her the link. \"Share this at work?\"\n\"Already on it!\" she wrote back.",
+    "By the next Saturday, the whole neighborhood knew about Rosa's. The page had hundreds of viewers, and her phone kept ringing. The line went out the door, and I could feel the excitement just standing in it.\n\"Who are all these people?\" Rosa asked, laughing and crying at the same time.\n\"Your bread's the main attraction,\" I said. \"I just built the page.\"",
+    "Mr. Daniels walked in at nine, like always. On his table, there was a small handwritten sign: Reserved for Mr. Daniels and Biscuit. He took off his hat and smiled.\n\"Now this,\" he said, \"is the best place in the whole city.\"\nI sat down next to him. \"Yeah,\" I said. \"I think it's my favorite place now, too.\""
+  ],
+  "glossary": [
+    {
+      "text": "escape",
+      "lemma": "escape",
+      "meaning": "get away from something you don't want to do",
+      "ru": "сбежать"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in a style from the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "musical",
+      "lemma": "musical",
+      "meaning": "a movie or show with a lot of songs",
+      "ru": "мюзикл"
+    },
+    {
+      "text": "immigrant",
+      "lemma": "immigrant",
+      "meaning": "a person who moves to live in a new country",
+      "ru": "иммигрант"
+    },
+    {
+      "text": "portrait",
+      "lemma": "portrait",
+      "meaning": "a picture of a person",
+      "ru": "портрет"
+    },
+    {
+      "text": "pattern",
+      "lemma": "pattern",
+      "meaning": "a design that repeats",
+      "ru": "узор"
+    },
+    {
+      "text": "southern",
+      "lemma": "southern",
+      "meaning": "from the southern part of the U.S.",
+      "ru": "южный"
+    },
+    {
+      "text": "fashionable",
+      "lemma": "fashionable",
+      "meaning": "popular and trendy right now",
+      "ru": "модный"
+    },
+    {
+      "text": "growth",
+      "lemma": "growth",
+      "meaning": "when a place gets bigger and busier",
+      "ru": "рост"
+    },
+    {
+      "text": "commercial",
+      "lemma": "commercial",
+      "meaning": "for businesses, not for homes",
+      "ru": "коммерческий"
+    },
+    {
+      "text": "lack",
+      "lemma": "lack",
+      "meaning": "not have enough of something",
+      "ru": "не хватать"
+    },
+    {
+      "text": "loss",
+      "lemma": "loss",
+      "meaning": "losing something important",
+      "ru": "потеря"
+    },
+    {
+      "text": "complex",
+      "lemma": "complex",
+      "meaning": "complicated, with many parts",
+      "ru": "сложный"
+    },
+    {
+      "text": "structure",
+      "lemma": "structure",
+      "meaning": "the way something is organized",
+      "ru": "структура"
+    },
+    {
+      "text": "file",
+      "lemma": "file",
+      "meaning": "a document saved on a computer",
+      "ru": "файл"
+    },
+    {
+      "text": "prove",
+      "lemma": "prove",
+      "meaning": "show that something is true",
+      "ru": "доказать"
+    },
+    {
+      "text": "photography",
+      "lemma": "photography",
+      "meaning": "taking pictures",
+      "ru": "фотографии"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "viewers",
+      "lemma": "viewer",
+      "meaning": "people who look at something online or on TV",
+      "ru": "зрители"
+    },
+    {
+      "text": "excitement",
+      "lemma": "excitement",
+      "meaning": "a happy, energetic feeling",
+      "ru": "волнение"
+    },
+    {
+      "text": "attraction",
+      "lemma": "attraction",
+      "meaning": "something that makes people want to come",
+      "ru": "достопримечательность"
+    },
+    {
+      "text": "define",
+      "lemma": "define",
+      "meaning": "explain exactly what something is",
+      "ru": "объяснить"
+    },
+    {
+      "text": "friendship",
+      "lemma": "friendship",
+      "meaning": "a close relationship between friends",
+      "ru": "дружба"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels takes Maya to Rosa's Bakery, his favorite place",
+    "Rosa says the fancy café across the street is hurting her business",
+    "Maya sees the bad website and offers to fix it",
+    "Maya takes photos and builds a simple new page",
+    "The next Saturday the bakery is full, and Mr. Daniels has his reserved table"
+  ],
+  "questions": [
+    "Do you have a favorite small café or shop in your neighborhood? What do you like about it?",
+    "Have you ever helped a local business or a friend with a skill you have?",
+    "What would you change about your neighborhood or city if you could?"
+  ]
+}

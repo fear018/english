@@ -1,0 +1,128 @@
+{
+  "id": "goats-ate-my-birthday-map",
+  "order": 128,
+  "title": "Goats Ate My Birthday Map",
+  "level": "B2",
+  "unit_id": "travel-and-trips",
+  "summary": "Maya books a cute farm stay for Priya's birthday without reading the fine print. Instead of a quiet weekend, they get chores, goats, and a surprisingly great day.",
+  "paragraphs": [
+    "Maya booked a farm stay for Priya's birthday weekend. Priya's a real adventure seeker, so Maya wanted to do something different. The photos online were super colorful: a red barn, wildflowers, even a goat wearing a tiny hat. \"It's gonna be so peaceful,\" Maya said. \"Trust me.\"\n\n\"Did you read the whole listing?\" Priya asked.\n\"Mostly.\"",
+    "They left at noon instead of nine, because Maya was running late as usual. The town had maybe two hundred inhabitants and one gas station. \"Not exactly a busy neighborhood,\" Priya said. She spent the whole drive guessing what the place would look like. \"Okay, enough speculation,\" Maya said. \"We'll see when we get there.\"",
+    "The place turned out to be an old-fashioned farmhouse with a phone on the wall, the kind with a cord. A man named Walt met them in muddy boots. \"Welcome! Chores start at 5:30, and breakfast is after that.\"\n\"Chores?\" Maya said.\nPriya pulled up the listing on her phone. \"'Guests get a hands-on look at agriculture.' It's right here, Maya.\"\n\"Honestly? I only looked at the pictures,\" Maya said.\n\"I appreciate the honesty,\" Priya said, laughing. \"Now do me a favor and read the next line. It says bring boots.\"\n\"I don't own boots.\"\n\"I know.\"",
+    "At 5:30 the next morning, a rooster screamed right under their window. Ten minutes later, Walt handed each of them a bucket, and a dozen goats came running. It felt like an invasion. The goats pretty much dominated the yard.\n\"I'm wearing zero make-up, and a goat just licked my face,\" Maya said.\n\"That's a compliment,\" Walt said with a straight face. He had a really dry sense of humor.\n\"So we paid money to do free labor,\" Priya whispered. \"Got it.\"",
+    "Then Priya yelled, \"Hey! That's my trail map!\" A white goat was chewing on it, and half the map was already gone.\n\"That's Pancake,\" Walt said. \"She loves hiking, too.\"\nMaya hid behind her bucket. \"This is my first real encounter with a goat, and I'm not winning.\"",
+    "After breakfast, Priya crossed her arms. \"I'm taking everything into consideration, and I'm not mad. Yet.\"\n\"That's fair,\" Maya said. \"Can I make it up to you?\"\n\"You can start by carrying the water bottles.\"",
+    "Walt showed them a trail behind the barn. The whole way up, Pancake followed them like a tiny, hungry bodyguard, and Maya kept checking her pockets so Pancake wouldn't get anything else. At the top, the valley was green and empty and quiet. Priya sat down on a rock and just looked at it for a while.\n\"Okay,\" she said. \"This is the best birthday I've had in years.\"\n\"Wait, really?\"\n\"Really. But I'm picking the next trip. And I'm reading the listing.\"",
+    "Pancake grabbed the last piece of the map right out of Priya's hand, and they both cracked up."
+  ],
+  "glossary": [
+    {
+      "text": "seeker",
+      "lemma": "seeker",
+      "meaning": "a person who is always looking for something, like thrills",
+      "ru": "искатель"
+    },
+    {
+      "text": "colorful",
+      "lemma": "colorful",
+      "meaning": "full of bright, different colors",
+      "ru": "яркий"
+    },
+    {
+      "text": "inhabitants",
+      "lemma": "inhabitant",
+      "meaning": "people who live in a place",
+      "ru": "жители"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area around where you live or stay",
+      "ru": "район"
+    },
+    {
+      "text": "speculation",
+      "lemma": "speculation",
+      "meaning": "guessing about something without knowing the facts",
+      "ru": "догадки"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "belonging to an older style, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "agriculture",
+      "lemma": "agriculture",
+      "meaning": "farming; growing crops and raising animals",
+      "ru": "сельское хозяйство"
+    },
+    {
+      "text": "honesty",
+      "lemma": "honesty",
+      "meaning": "telling the truth, even when it's embarrassing",
+      "ru": "честность"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a kind thing you do for someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "invasion",
+      "lemma": "invasion",
+      "meaning": "a large group arriving suddenly and taking over a place",
+      "ru": "нашествие"
+    },
+    {
+      "text": "dominated",
+      "lemma": "dominate",
+      "meaning": "was the biggest or most noticeable thing in a place",
+      "ru": "заполонили"
+    },
+    {
+      "text": "make-up",
+      "lemma": "make-up",
+      "meaning": "face products like lipstick and powder",
+      "ru": "макияж"
+    },
+    {
+      "text": "humor",
+      "lemma": "humor",
+      "meaning": "the way someone sees things as funny",
+      "ru": "юмор"
+    },
+    {
+      "text": "labor",
+      "lemma": "labor",
+      "meaning": "hard physical work",
+      "ru": "труд"
+    },
+    {
+      "text": "encounter",
+      "lemma": "encounter",
+      "meaning": "a meeting with someone or something, often unexpected",
+      "ru": "встреча"
+    },
+    {
+      "text": "consideration",
+      "lemma": "consideration",
+      "meaning": "careful thought before deciding something",
+      "ru": "обдумывание"
+    }
+  ],
+  "retell_points": [
+    "Maya books a farm stay for Priya's birthday but only looks at the photos",
+    "They arrive and find out guests have to do chores at 5:30",
+    "Goats take over the yard and one eats Priya's trail map",
+    "They hike with the goat following them",
+    "Priya says it's her best birthday and she'll pick the next trip"
+  ],
+  "questions": [
+    "Have you ever booked a trip without reading all the details? What happened?",
+    "Would you like to stay on a farm for a weekend? Why or why not?",
+    "Do you prefer a relaxing trip or an adventure trip, and what's the best one you've been on?"
+  ]
+}

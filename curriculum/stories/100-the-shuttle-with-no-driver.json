@@ -1,0 +1,152 @@
+{
+  "id": "the-shuttle-with-no-driver",
+  "order": 100,
+  "title": "The Shuttle with No Driver",
+  "level": "B2",
+  "unit_id": "future-changing-world",
+  "summary": "A driverless shuttle starts running in Maya's neighborhood, and Mr. Daniels refuses to ride it. Then his dog, a former pupil, and one very polite robot change his mind.",
+  "paragraphs": [
+    "Last month, the city started a temporary trial in our neighborhood: a little electric shuttle with no driver. It runs from the old highway overpass to the farmers market, and the fare is free during the trial. Maya loved the idea. Mr. Daniels did not.",
+    "\"Cars shouldn't drive themselves,\" he told her on the sidewalk, while Biscuit sniffed her shoe. \"I know, I'm old-fashioned. But I'm not putting my life in the hands of a robot.\"",
+    "\"It has zero emissions, and it's probably safer than most people,\" Maya said. \"Come on, ride it with us. Leo's off tonight.\"",
+    "Leo, who works full-time nights in the ER, nodded. \"I've seen what human drivers do. Trust me, the shuttle is not the threat.\"",
+    "Mr. Daniels sighed. \"Fine. But I'm bringing Biscuit for protection.\"",
+    "At the stop, a woman in a green vest was holding a tablet. \"Hi, I'm Dana, a representative from the transit company. Want to try it?\"",
+    "Mr. Daniels squinted at her. \"Dana Ruiz? Third row, always late with your homework?\"",
+    "Her face lit up. \"Mr. Daniels! No way! You were my favorite teacher!\" It was obvious she meant it. Maya and Leo looked at each other. A former pupil, right on cue.",
+    "They got on. The shuttle was quiet and smooth, and the whole landscape of the neighborhood slid by the windows. \"Okay, this is kind of gorgeous at night,\" Leo said. Mr. Daniels held on to his seat anyway.",
+    "Then Biscuit jumped off at the first stop, trotted into the street, and sat down right in front of the shuttle. Everybody froze. The shuttle stopped about ten feet away, then waited. It didn't honk or freak out. It just waited.",
+    "\"Huh,\" said Mr. Daniels. \"A person might have swerved.\"",
+    "Dana grinned. \"It's designed to stop for anything that's in the road. Even a stubborn beagle.\"",
+    "Across the street, a protester was holding a sign that said KEEP THE DRIVERS. \"I get it,\" Dana said quietly. \"We hear that a lot. Long-term, we'll need people to monitor the shuttles, so the jobs will change dramatically, but they won't just disappear.\"",
+    "\"That's fair,\" Mr. Daniels said. \"But I have a request. Can you restrict the speed near the senior center? Some of my friends walk slowly. Very slowly.\"",
+    "\"Done,\" Dana said, typing it into her tablet. \"Before the trial ends, I'll make sure it's in the report.\"",
+    "Mr. Daniels nodded, looking really satisfied. \"Still, I'm not going to trust it entirely.\"",
+    "The next afternoon, Maya saw him at the stop again, with Biscuit on a leash. \"I thought you didn't trust it,\" she said.",
+    "\"I don't,\" he said. \"I'm just keeping an eye on it. Every day.\"",
+    "\"And the dog?\"",
+    "\"The dog is the official inspector now,\" Mr. Daniels said, and he stepped on board."
+  ],
+  "glossary": [
+    {
+      "text": "temporary",
+      "lemma": "temporary",
+      "meaning": "lasting only for a short time",
+      "ru": "временный"
+    },
+    {
+      "text": "fare",
+      "lemma": "fare",
+      "meaning": "money you pay to ride a bus or train",
+      "ru": "плата за проезд"
+    },
+    {
+      "text": "highway",
+      "lemma": "highway",
+      "meaning": "a large main road for fast traffic",
+      "ru": "шоссе"
+    },
+    {
+      "text": "emissions",
+      "lemma": "emission",
+      "meaning": "gas or pollution released into the air by vehicles",
+      "ru": "выбросы"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "preferring traditional ways, not modern ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the normal number of hours each week",
+      "ru": "на полную ставку"
+    },
+    {
+      "text": "threat",
+      "lemma": "threat",
+      "meaning": "something that could cause danger or harm",
+      "ru": "угроза"
+    },
+    {
+      "text": "protection",
+      "lemma": "protection",
+      "meaning": "something that keeps you safe",
+      "ru": "защита"
+    },
+    {
+      "text": "representative",
+      "lemma": "representative",
+      "meaning": "a person who speaks or works for a company",
+      "ru": "представитель"
+    },
+    {
+      "text": "pupil",
+      "lemma": "pupil",
+      "meaning": "a student in school",
+      "ru": "ученик"
+    },
+    {
+      "text": "former",
+      "lemma": "former",
+      "meaning": "from an earlier time, not current",
+      "ru": "бывший"
+    },
+    {
+      "text": "landscape",
+      "lemma": "landscape",
+      "meaning": "everything you can see in an area",
+      "ru": "пейзаж"
+    },
+    {
+      "text": "gorgeous",
+      "lemma": "gorgeous",
+      "meaning": "very beautiful",
+      "ru": "великолепный"
+    },
+    {
+      "text": "protester",
+      "lemma": "protester",
+      "meaning": "a person who publicly shows they disagree with something",
+      "ru": "протестующий"
+    },
+    {
+      "text": "dramatically",
+      "lemma": "dramatically",
+      "meaning": "in a very big and sudden way",
+      "ru": "резко"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "lasting or looking ahead for a long time",
+      "ru": "в долгосрочной перспективе"
+    },
+    {
+      "text": "restrict",
+      "lemma": "restrict",
+      "meaning": "limit or keep below a certain level",
+      "ru": "ограничить"
+    },
+    {
+      "text": "entirely",
+      "lemma": "entirely",
+      "meaning": "completely",
+      "ru": "полностью"
+    }
+  ],
+  "retell_points": [
+    "The city starts a free driverless shuttle trial, and Mr. Daniels refuses to ride it",
+    "Maya and Leo convince him to try it with Biscuit",
+    "He meets Dana, a former pupil who works for the company",
+    "Biscuit sits in the road and the shuttle stops safely",
+    "Mr. Daniels makes a request and starts riding it every day"
+  ],
+  "questions": [
+    "Would you ride a bus or car with no driver? Why or why not?",
+    "Have you ever changed your mind about a new technology after trying it?",
+    "What's one change you hope to see in your city in the next ten years?"
+  ]
+}

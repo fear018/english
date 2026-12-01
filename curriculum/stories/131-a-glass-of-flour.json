@@ -1,0 +1,115 @@
+{
+  "id": "a-glass-of-flour",
+  "order": 131,
+  "title": "A Glass of Flour",
+  "level": "B1",
+  "unit_id": "food-and-cooking",
+  "summary": "Sam has to cook a family dish for a college assignment, but Grandma's recipe card is in Polish and full of strange directions. Maya and Leo help him figure it out.",
+  "paragraphs": [
+    "Title: A Glass of Flour",
+    "Sam called Maya on Sunday morning. \"Hey, can you do me a favor?\"\n\n\"Depends. Is it going to cost money?\"\n\n\"Kind of. But it's mostly time.\"\n\n\"Okay, what's going on?\"\n\n\"I have an assignment for my culture class. It's called Food and Identity. We have to cook a dish from our family and analyze what it means to us. We bring it to campus on Tuesday.\"\n\n\"So make something.\"\n\n\"I want to make Grandma's pierogi. But her recipe card is in Polish.\"\n\nMaya laughed. \"Okay, come over. I can't read Polish either, but we'll figure it out.\"",
+    "Sam showed up an hour later with the card and a bag of onions. Leo got home right after him, still in his scrubs from a night shift. \"Did somebody say pierogi?\" he asked. He was suddenly wide awake.\n\nMaya took a picture of the card and ran it through a translation app. She read the screen out loud. \"Add a glass of flour. Then add more flour until the dough feels like an ear.\"\n\n\"Like an ear?\" Sam said.\n\n\"That's what it says.\"\n\n\"Honestly, that's kind of perfect,\" Leo said. He grabbed a glass from the cabinet and put it on the kitchen scale. \"Okay, I'll weigh it. A glass of flour is about a hundred and fifty grams. That's how old-fashioned recipes work. Nobody measures anything.\"",
+    "Maya went to the store for potatoes and cheese. She was gone for an hour. She came back with the potatoes, a new shirt, and two tacos, but no cheese.\n\n\"Maya!\"\n\n\"There was a taco truck! What was I supposed to do?\"\n\n\"Ricotta works,\" Leo said. \"Go back.\"\n\nShe went back.",
+    "The first batch of pierogi fell apart in the pot. Sam stared at the water. \"That's a disaster.\"\n\n\"No, it's practice,\" Leo said. \"You didn't pinch the edges hard enough. Look.\" He showed Sam how to press them shut. Maya stood guard over the onions so nobody burned them, and she was actually good at it, for once.\n\nBy dinner they had twenty good pierogi on a shiny plate. Sam tried one and went quiet. \"That tastes like her kitchen,\" he said.",
+    "On Tuesday, Sam took the plate to class. A guy in his group brought fancy sushi, and everyone was kind of competitive about whose dish was best. But the pierogi were gone in ten minutes. The professor asked Sam to read his conclusion out loud.\n\n\"The recipe isn't really about measuring,\" he read. \"It's about people who stand in a kitchen and figure it out together.\"",
+    "That night, Sam took the leftovers over to Grandma's. She was cheerful, and she tried one right away.\n\n\"Too much salt,\" she said.\n\n\"Grandma!\"\n\n\"But good,\" she said, smiling. \"Next time, I'll assist you.\"\n\nSam grinned. \"Deal.\""
+  ],
+  "glossary": [
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "something kind you do to help someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "assignment",
+      "lemma": "assignment",
+      "meaning": "a task or homework you must do for a class",
+      "ru": "задание"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyze",
+      "meaning": "to study something carefully to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "identity",
+      "lemma": "identity",
+      "meaning": "who you are and where you come from",
+      "ru": "идентичность"
+    },
+    {
+      "text": "campus",
+      "lemma": "campus",
+      "meaning": "the land and buildings of a college",
+      "ru": "кампус"
+    },
+    {
+      "text": "translation",
+      "lemma": "translation",
+      "meaning": "changing words from one language into another",
+      "ru": "перевод"
+    },
+    {
+      "text": "weigh",
+      "lemma": "weigh",
+      "meaning": "to measure how heavy something is",
+      "ru": "взвесить"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "done in a traditional way, like in the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "guard",
+      "lemma": "guard",
+      "meaning": "to watch something closely to protect it",
+      "ru": "охранять"
+    },
+    {
+      "text": "shiny",
+      "lemma": "shiny",
+      "meaning": "bright and smooth, reflecting light",
+      "ru": "блестящий"
+    },
+    {
+      "text": "competitive",
+      "lemma": "competitive",
+      "meaning": "wanting very much to win or be the best",
+      "ru": "соревновательный"
+    },
+    {
+      "text": "conclusion",
+      "lemma": "conclusion",
+      "meaning": "the final part of a piece of writing",
+      "ru": "вывод"
+    },
+    {
+      "text": "cheerful",
+      "lemma": "cheerful",
+      "meaning": "happy and in a good mood",
+      "ru": "жизнерадостный"
+    },
+    {
+      "text": "assist",
+      "lemma": "assist",
+      "meaning": "to help someone do something",
+      "ru": "помогать"
+    }
+  ],
+  "retell_points": [
+    "Sam needs to cook a family dish for a class assignment",
+    "Grandma's recipe card is in Polish, and the translation is funny",
+    "Leo weighs the flour and Maya comes back from the store without cheese",
+    "The first pierogi fall apart, then they get better",
+    "Sam shares the dish in class and calls Grandma"
+  ],
+  "questions": [
+    "Do you have a family recipe that is important to you? What is it?",
+    "Have you ever tried to cook something without exact measurements? How did it go?",
+    "If you had to bring a dish from your country to a class, what would you make?"
+  ]
+}

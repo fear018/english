@@ -1,0 +1,142 @@
+{
+  "id": "the-button-nobody-understood",
+  "order": 123,
+  "title": "The Button Nobody Understood",
+  "level": "B1",
+  "unit_id": "work",
+  "summary": "Maya's team is about to release a new feature, but she isn't sure about one button. Her roommate Leo, who's cooking with an oven glove on, tells her what a real person thinks.",
+  "paragraphs": [
+    "On Thursday morning, Maya was in a mild panic. Her team was going to release a new feature in their mobile recipe app the next day, and she still wasn't sure about one button. It said \"Export.\" She'd been staring at it all week.",
+    "\"Priya, look at this,\" she said. \"Does 'Export' make sense to you?\" \"Sure. It sends your shopping list somewhere else.\"",
+    "\"Right, but I've looked at it for two weeks. I can't tell anymore.\" \"Then test it on a real person,\" Priya said. \"Don't you have a roommate who cooks?\" \"Leo! Oh nice, that's perfect.\"",
+    "That night, Maya got home late, as usual. Leo was making soup with an oven glove on one hand. \"Do me a favor,\" she said. \"Tap this button and tell me what you think it does.\"",
+    "Leo took the phone with his other hand. \"Export. Huh. Is it like shipping stuff to another country?\" \"No way. It's for your shopping list!\"",
+    "\"Then why doesn't it say that? I'm buying onions, not running a business.\" He laughed. \"Honestly, I'm kind of old-fashioned. I still write my lists on paper and stick them on the fridge. I only use the app because you made me.\"",
+    "\"Okay, that's good to know,\" Maya said. \"What would you call the button?\" \"I don't know. 'Send to my phone'? Even with no context, I'd get that right away.\"",
+    "The next morning, Maya told the team. Priya, the champion of checklists, had already opened a document. \"We have to watch the length, though,\" she said. \"On a small screen, 'Send to my phone' is way too long.\"",
+    "Jo, the editor, thought about it. \"What about 'Send list'? It's short and it's clear.\"",
+    "\"I like it,\" Maya said. \"Can we make it the main button? Right now it looks like a secondary one.\"",
+    "\"Sure, but we don't have much time,\" said Dana, the producer. \"There are only five of us, and the release is at four. Is the screen done?\"",
+    "Maya looked at it. \"Does a half-finished screen qualify as done?\" \"No,\" everybody said at the same time.",
+    "So they got to work. Priya was super reliable, as always. She ran the continuous tests while Maya fixed the colors. Jo changed the label. Dana checked the legal clause at the bottom of the screen, and Leo even texted Maya a joke to help her relax. At 3:45, Maya pressed the last button herself.",
+    "\"We're live,\" Dana said. \"Great work, everybody.\"",
+    "That evening, Maya's phone buzzed. It was a text from Leo with a long grocery list: onions, carrots, bread, and dog treats for Biscuit. Under it he wrote, \"It worked. Don't tell anyone, but I kind of like it.\"",
+    "Maya smiled and typed back, \"I won't. But I'm putting that on a poster at work.\" On Monday morning, she bought Priya a coffee, because she definitely owed her one."
+  ],
+  "glossary": [
+    {
+      "text": "mild",
+      "lemma": "mild",
+      "meaning": "not very strong or serious",
+      "ru": "лёгкий"
+    },
+    {
+      "text": "release",
+      "lemma": "release",
+      "meaning": "to make something available to the public",
+      "ru": "выпустить"
+    },
+    {
+      "text": "mobile",
+      "lemma": "mobile",
+      "meaning": "made for use on a cell phone",
+      "ru": "мобильный"
+    },
+    {
+      "text": "Export",
+      "lemma": "export",
+      "meaning": "to send data from one place to another",
+      "ru": "экспорт"
+    },
+    {
+      "text": "glove",
+      "lemma": "glove",
+      "meaning": "something you wear on your hand to protect it",
+      "ru": "перчатка"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "using older ways instead of new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "context",
+      "lemma": "context",
+      "meaning": "the situation that helps you understand something",
+      "ru": "контекст"
+    },
+    {
+      "text": "champion",
+      "lemma": "champion",
+      "meaning": "a person who loves and supports something a lot",
+      "ru": "большой фанат"
+    },
+    {
+      "text": "length",
+      "lemma": "length",
+      "meaning": "how long something is",
+      "ru": "длина"
+    },
+    {
+      "text": "editor",
+      "lemma": "editor",
+      "meaning": "a person who checks and fixes written text",
+      "ru": "редактор"
+    },
+    {
+      "text": "secondary",
+      "lemma": "secondary",
+      "meaning": "less important than the main one",
+      "ru": "второстепенный"
+    },
+    {
+      "text": "producer",
+      "lemma": "producer",
+      "meaning": "a person who manages a project and its schedule",
+      "ru": "продюсер"
+    },
+    {
+      "text": "qualify",
+      "lemma": "qualify",
+      "meaning": "to count as something, to meet the standard",
+      "ru": "считаться"
+    },
+    {
+      "text": "reliable",
+      "lemma": "reliable",
+      "meaning": "someone you can always count on",
+      "ru": "надёжный"
+    },
+    {
+      "text": "continuous",
+      "lemma": "continuous",
+      "meaning": "happening all the time without stopping",
+      "ru": "непрерывный"
+    },
+    {
+      "text": "clause",
+      "lemma": "clause",
+      "meaning": "one part of a legal text or contract",
+      "ru": "пункт"
+    }
+  ],
+  "retell_points": [
+    "Maya isn't sure about the \"Export\" button the day before the release",
+    "Leo, with an oven glove on, says the word confuses him",
+    "The team changes it to \"Send list\" and makes it the main button",
+    "They finish the screen and release the feature at four",
+    "Leo sends a grocery list from the app and Maya thanks Priya"
+  ],
+  "questions": [
+    "Have you ever used an app or a website with a confusing button? What happened?",
+    "Who do you ask for help when you aren't sure about your work?",
+    "What makes a workday good for you: finishing a project, working with a good team, or something else?"
+  ]
+}

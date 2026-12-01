@@ -1,0 +1,135 @@
+{
+  "id": "storage-almost-full",
+  "order": 127,
+  "title": "Storage Almost Full",
+  "level": "B1",
+  "unit_id": "tech-daily-life",
+  "summary": "Maya keeps ignoring her phone's storage warnings until they ruin a hike. Priya's old-fashioned paper map saves the day, and Maya finally cleans up her phone.",
+  "paragraphs": [
+    "Maya and Priya were hiking in the greenbelt on Saturday morning. Priya was telling her about the audiobook she was listening to. \"I'm on chapter nine, and the guy still hasn't found the treasure.\" Then Maya's phone buzzed. \"Storage almost full.\" She tapped \"Remind me later,\" the way she had for three weeks. Despite all the warnings, she never did anything about it.",
+    "\"That's the fourth time I've seen that,\" Priya said. \"Just delete some stuff.\"\n\n\"I will. Later. Right now we need to find the trail. I'm pretty confident it's to the left.\" Maya opened her map app. The little blue circle kept spinning. The app couldn't locate her. \"Come on. It's a worldwide app. It's supposed to work everywhere!\"",
+    "\"Not without signal,\" Priya said.\n\n\"Maybe my phone has a virus,\" Maya said.\n\n\"Maya, your phone has eleven thousand photos.\" Priya pulled a paper map out of her backpack. \"Ah, here we are. We need to go right.\"",
+    "\"That's so old-fashioned,\" Maya said. \"But I kind of love it.\"\n\n\"The beauty of a paper map is that it never runs out of battery,\" Priya said.\n\n\"You're the queen of being prepared.\" Maya looked at her screen. \"I'm at four percent, by the way. And my charging port is kind of loose.\"\n\n\"Of course it is,\" Priya said.",
+    "They followed the map, and an hour later they got to a small waterfall. The water was so clear, and they were the only people there. Maya felt a rush of excitement and grabbed her phone. \"Cannot take photo. Storage full.\" Then the screen went black. Priya laughed so hard she had to sit down. Then she took a photo with her own phone. \"I'll send it to you when we get signal. You owe me.\"",
+    "On Sunday, Maya sat in the kitchen while Leo made pancakes after his night shift. She finally went through her photos. \"Okay, this is odd,\" she said. \"I have two hundred pictures of the same parking sign.\" Leo looked over her shoulder. \"And forty pictures of a lemon?\"\n\n\"It was a really nice lemon!\"\n\n\"Videos consume most of your storage, you know. Start there.\"",
+    "She deleted six thousand photos and videos. Then she finally let the phone do its update. \"Honestly, I feel lighter,\" she said. \"Maybe I'm more of an indoor person anyway. At least I don't need a map in here.\"",
+    "Sam walked in just then, looking for free food. His phone screen was cracked in three places. \"Money's tight right now,\" he said, and he grabbed a pancake. \"I can't fix it until next month.\"\n\nMaya looked at him. \"I have my old phone in a drawer. I can donate it to you.\"\n\n\"Donate? I'm a charity now?\"\n\n\"Do you want it or not?\"\n\n\"Yes. Yes, I do.\"",
+    "That night, Maya downloaded an offline map, and Priya sent her the waterfall photo. Maya made it her lock screen."
+  ],
+  "glossary": [
+    {
+      "text": "chapter",
+      "lemma": "chapter",
+      "meaning": "one part of a book or audiobook",
+      "ru": "глава"
+    },
+    {
+      "text": "Despite",
+      "lemma": "despite",
+      "meaning": "even though something is true; not stopped by it",
+      "ru": "несмотря на"
+    },
+    {
+      "text": "confident",
+      "lemma": "confident",
+      "meaning": "sure that something is true or will work",
+      "ru": "уверенный"
+    },
+    {
+      "text": "locate",
+      "lemma": "locate",
+      "meaning": "find the exact position of something",
+      "ru": "определить местоположение"
+    },
+    {
+      "text": "worldwide",
+      "lemma": "worldwide",
+      "meaning": "in every part of the world",
+      "ru": "по всему миру"
+    },
+    {
+      "text": "virus",
+      "lemma": "virus",
+      "meaning": "a harmful program that damages a computer or phone",
+      "ru": "вирус"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "using old ways instead of new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "beauty",
+      "lemma": "beauty",
+      "meaning": "the best or nicest thing about something",
+      "ru": "прелесть"
+    },
+    {
+      "text": "queen",
+      "lemma": "queen",
+      "meaning": "the best at something (a joke)",
+      "ru": "королева"
+    },
+    {
+      "text": "port",
+      "lemma": "port",
+      "meaning": "the small hole on a phone where you plug in the charger",
+      "ru": "порт, разъем"
+    },
+    {
+      "text": "excitement",
+      "lemma": "excitement",
+      "meaning": "a happy, energetic feeling about something",
+      "ru": "восторг"
+    },
+    {
+      "text": "odd",
+      "lemma": "odd",
+      "meaning": "strange or unusual",
+      "ru": "странный"
+    },
+    {
+      "text": "consume",
+      "lemma": "consume",
+      "meaning": "use up, like storage or battery",
+      "ru": "занимать, съедать"
+    },
+    {
+      "text": "update",
+      "lemma": "update",
+      "meaning": "a new version of an app or phone software",
+      "ru": "обновление"
+    },
+    {
+      "text": "indoor",
+      "lemma": "indoor",
+      "meaning": "liking or happening inside, not outside",
+      "ru": "домашний, комнатный"
+    },
+    {
+      "text": "tight",
+      "lemma": "tight",
+      "meaning": "with very little money to spare",
+      "ru": "туго (с деньгами)"
+    },
+    {
+      "text": "donate",
+      "lemma": "donate",
+      "meaning": "give something to someone for free",
+      "ru": "отдать, пожертвовать"
+    }
+  ],
+  "retell_points": [
+    "Maya ignores her phone's storage warnings on a hike",
+    "The map app can't find her, so Priya uses a paper map",
+    "They reach the waterfall, but Maya's phone is full and then dies",
+    "Maya deletes thousands of photos, like the lemon and the parking sign",
+    "Maya gives her old phone to Sam, and Priya sends her the waterfall photo"
+  ],
+  "questions": [
+    "Have you ever run out of storage or battery at a bad moment? What happened?",
+    "What would you do if your phone had no signal and you were lost?",
+    "Do you keep a lot of photos on your phone, or do you delete them often?"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "the-spare-tire",
+  "order": 122,
+  "title": "The Spare Tire",
+  "level": "B2",
+  "unit_id": "what-happened-today",
+  "summary": "Maya wakes up late and finds a flat tire right before a big pitch. Her retired neighbor Mr. Daniels steps in to save the morning, with a little help from his dog.",
+  "paragraphs": [
+    "Maya was already running late on Tuesday when she walked out to her car and saw it. The back tire was totally flat. She had a big pitch at ten o'clock for the Eastside Food Bank, and the whole thing was about their expansion into three new parts of the neighborhood.",
+    "\"Oh, come on,\" she said out loud.",
+    "\"Rough morning?\" Mr. Daniels was coming down the sidewalk with his dog, Biscuit.",
+    "\"Flat tire. And I have a meeting in forty minutes. I've pretty much resigned myself to taking a rideshare and showing up late.\"",
+    "He looked at the tire and shook his head. \"Pop the trunk. Do you have a spare?\"",
+    "\"I think so? I've never looked.\"",
+    "\"Well, let's find out. I taught driver's ed for six years before I switched to history. We'll do it the old-fashioned way.\"",
+    "While he got the jack out, Maya's phone buzzed. It was her brother Sam, who works part-time at the food bank. \"Good luck today!! The director's nervous. Everybody's hoping we can obtain that federal grant.\" Maya groaned and put the phone away. Yeah, no pressure.",
+    "\"Hold this,\" Mr. Daniels said, handing her a wrench. \"Now, you always loosen the nuts before you lift the car. Otherwise the wheel just spins.\"",
+    "\"Okay, that makes sense. I would've done it backwards.\"",
+    "\"Most people do.\" He smiled. \"Do me a favor, though. Check your spare once in a while. This one's pretty soft.\"",
+    "\"Is it going to make it downtown?\"",
+    "\"It'll make it. Just don't take it on any road trips.\"",
+    "Meanwhile, Biscuit had found Maya's bag on the curb. By the time she turned around, he was happily eating her granola bar, wrapper and all. \"Biscuit! No!\" He just wagged his tail. Mr. Daniels laughed so hard he almost dropped the wrench.",
+    "Twenty minutes later, Maya was driving away with greasy hands and a tiny spare tire on her car. She walked into the food bank at 10:04. The director raised an eyebrow, but Maya just said, \"Long story. Let's start.\"",
+    "She showed them how the new app would make food distribution easier. People could sign up on their phones instead of on paper sheets, and the team could analyze pickup data to see which streets needed more help. \"The transition will take a few weeks,\" she said, \"but it should be really beneficial for your volunteers.\"",
+    "\"I love it,\" the director said. \"It's exactly the kind of long-term plan we need. We definitely want to pursue the grant with this.\"",
+    "Maya almost cried from relief. In the parking lot, she texted Mr. Daniels: \"They loved it!! Thank you so much. I owe you big time.\"",
+    "He wrote back a minute later: \"Just bring Biscuit a new granola bar.\" Maya laughed. Then she called a tire shop and made an appointment for that afternoon."
+  ],
+  "glossary": [
+    {
+      "text": "expansion",
+      "lemma": "expansion",
+      "meaning": "the act of growing bigger or reaching more places",
+      "ru": "расширение"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "an area of a town where people live",
+      "ru": "район"
+    },
+    {
+      "text": "resigned myself",
+      "lemma": "resign",
+      "meaning": "accepted something unpleasant because you can't change it",
+      "ru": "смирилась"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "done in a traditional way, not modern",
+      "ru": "по старинке"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working fewer hours than a full job",
+      "ru": "на полставки"
+    },
+    {
+      "text": "obtain",
+      "lemma": "obtain",
+      "meaning": "get something you want or need",
+      "ru": "получить"
+    },
+    {
+      "text": "federal",
+      "lemma": "federal",
+      "meaning": "from the national government, not the state",
+      "ru": "федеральный"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a small kind thing you do for someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "distribution",
+      "lemma": "distribution",
+      "meaning": "giving or delivering things to many people",
+      "ru": "раздача"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look closely at information to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "transition",
+      "lemma": "transition",
+      "meaning": "a change from one way of doing things to another",
+      "ru": "переход"
+    },
+    {
+      "text": "beneficial",
+      "lemma": "beneficial",
+      "meaning": "helpful and good for someone",
+      "ru": "полезный"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "lasting or planned for a long time",
+      "ru": "долгосрочный"
+    },
+    {
+      "text": "pursue",
+      "lemma": "pursue",
+      "meaning": "try to get or achieve something",
+      "ru": "добиваться"
+    }
+  ],
+  "retell_points": [
+    "Maya finds a flat tire before an important pitch",
+    "Mr. Daniels offers to change it the old-fashioned way",
+    "Biscuit eats Maya's granola bar while they work",
+    "Maya arrives just a few minutes late and the pitch goes well",
+    "She thanks Mr. Daniels and books a tire shop appointment"
+  ],
+  "questions": [
+    "Have you ever had a car or bike problem right before something important? What did you do?",
+    "Do you know how to change a tire? Who could you call for help?",
+    "What would you do if you were running late for a big meeting and something went wrong?"
+  ]
+}

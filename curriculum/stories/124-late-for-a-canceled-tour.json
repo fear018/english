@@ -1,0 +1,129 @@
+{
+  "id": "late-for-a-canceled-tour",
+  "order": 124,
+  "title": "Late for a Canceled Tour",
+  "level": "B2",
+  "unit_id": "weekend-plans",
+  "summary": "Maya sets her alarm for a Saturday kayak tour and still runs late, but the storm cancels the trip anyway. The rainy day turns into a dumpling party in the apartment with Leo, Sam, Priya and Mr. Daniels.",
+  "paragraphs": [
+    "On Thursday, Maya and Priya were eating lunch at their desks. \"So, what are you doing this weekend?\" Priya asked. \"Honestly? No idea,\" Maya said. \"You?\" \"I booked that kayak tour for Saturday morning. At the conservation area, remember? You said you'd come.\" \"Oh, right! I'm in. What time?\" \"Eight. And please don't be late. They'll leave without you.\"",
+    "\"I'm never late,\" Maya said. Priya just looked at her. Then she checked her phone. \"Storms on Saturday, though. Eighty percent. They'll probably cancel, and then we'll get a refund.\" \"Do we have a plan B?\" \"I have three. I even packed an external charger.\" Of course she did.",
+    "On Saturday, Maya woke up at 8:10 and jumped out of bed. \"No, no, no!\" She grabbed her phone. There was an email from 6:45: Tour canceled due to weather. She stood there in the middle of her room while the rain hit the window. She was late for a tour that didn't even exist.",
+    "In the kitchen, Leo was rolling out dough. He works full-time at the ER, mostly nights, but this weekend he was off. \"You look like you ran a marathon,\" he said. \"I was late for a canceled tour.\" \"That's the most you thing I've ever heard.\" He pointed at the counter. \"I'm making dumplings. Do me a favor and stir that filling?\"",
+    "Maya stirred. Ten minutes later, somebody knocked. It was Mr. Daniels, with Biscuit and a dripping umbrella. \"I smelled ginger from the hallway,\" he said. \"Best kitchen in the neighborhood, I'll tell you that.\" \"Come on in,\" Leo said. \"Biscuit, you stay on the mat.\" Then Sam walked in without knocking, his hair wet. \"Did somebody say free food?\" \"Nobody said anything,\" Maya said. \"I have a great work ethic when there are dumplings,\" Sam said, and he sat down and started folding.",
+    "Around noon, Priya showed up with a bag of board games. \"Plan B,\" she said. \"Your so-called plan B is Monopoly?\" Maya said. \"Priya, we'll be here until Tuesday.\" \"Plan C is cards.\"",
+    "They ate for an hour. Mr. Daniels tried one and closed his eyes. \"You know what they say. Hunger is the best seasoning. But these have real flavor too.\" \"Okay, let's rank them,\" Sam said. \"Pork, mushroom, or the weird cheese one?\" \"Cheese is a crime,\" Leo said. Everybody laughed, and Sam ate three of the cheese ones anyway.",
+    "Later, Priya pulled up some photos on her phone. \"What about our next vacation? A harbor town in Maine, in October. The houses are so colorful.\" \"How much are the flights?\" Maya asked. \"The cheap ones are indirect. Two layovers.\" \"Of course they are.\"",
+    "Mr. Daniels smiled. \"I took my wife to Maine once. Old-fashioned romance, a ferry and a lobster roll. Best trip we ever took.\" \"Okay, that settles it,\" Priya said, and she opened her laptop. \"Let's do some long-term planning this time. And Maya, you're setting two alarms.\" \"I'll set three,\" Maya said. \"But the tour got canceled anyway, so I win.\""
+  ],
+  "glossary": [
+    {
+      "text": "conservation area",
+      "lemma": "conservation",
+      "meaning": "a protected natural place for animals and plants",
+      "ru": "заповедник"
+    },
+    {
+      "text": "external",
+      "lemma": "external",
+      "meaning": "separate from the device, used outside of it",
+      "ru": "внешний"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the normal number of hours every week",
+      "ru": "на полной ставке"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a small kind thing you do for someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area near where you live",
+      "ru": "район"
+    },
+    {
+      "text": "ethic",
+      "lemma": "ethic",
+      "meaning": "a strong belief about working hard",
+      "ru": "этика"
+    },
+    {
+      "text": "so-called",
+      "lemma": "so-called",
+      "meaning": "called that, but maybe not really deserving the name",
+      "ru": "так называемый"
+    },
+    {
+      "text": "Hunger",
+      "lemma": "hunger",
+      "meaning": "the feeling of needing food",
+      "ru": "голод"
+    },
+    {
+      "text": "flavor",
+      "lemma": "flavour",
+      "meaning": "the taste of food",
+      "ru": "вкус"
+    },
+    {
+      "text": "rank",
+      "lemma": "rank",
+      "meaning": "put things in order from best to worst",
+      "ru": "расставить по местам"
+    },
+    {
+      "text": "harbor",
+      "lemma": "harbour",
+      "meaning": "a place where boats stay near the shore",
+      "ru": "гавань"
+    },
+    {
+      "text": "colorful",
+      "lemma": "colourful",
+      "meaning": "having many bright colors",
+      "ru": "яркий"
+    },
+    {
+      "text": "indirect",
+      "lemma": "indirect",
+      "meaning": "not going straight, with stops on the way",
+      "ru": "с пересадками"
+    },
+    {
+      "text": "Old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in a traditional style from the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "romance",
+      "lemma": "romance",
+      "meaning": "a loving, special feeling or experience between people",
+      "ru": "романтика"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "for a long time into the future",
+      "ru": "надолго"
+    }
+  ],
+  "retell_points": [
+    "Maya and Priya plan a Saturday kayak tour, but the forecast looks bad",
+    "Maya wakes up late and finds out the tour was canceled",
+    "Leo is making dumplings, and Mr. Daniels, Sam and Priya join in",
+    "They rank the dumplings and talk about a trip to Maine",
+    "Priya starts booking the vacation and tells Maya to set alarms"
+  ],
+  "questions": [
+    "Have you ever had to change your weekend plans because of the weather? What did you do instead?",
+    "What would you do on a rainy Saturday with friends or family?",
+    "Where would you like to go on your next vacation, and would you take a cheap flight with layovers?"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "the-trash-box-on-the-balcony",
+  "order": 119,
+  "title": "The Trash Box on the Balcony",
+  "level": "B1",
+  "unit_id": "nature-environment",
+  "summary": "Maya decides to keep a week of trash in a box to see how much she makes. Her neighbor Mr. Daniels shows her he's been doing it the easy way for years.",
+  "paragraphs": [
+    "Maya was reading an article on her phone and almost dropped her coffee. \"Leo! The average American makes almost five pounds of trash a day!\" Leo was still in his scrubs after a night shift, frying eggs. \"Five pounds? No way. We don't make that much.\"",
+    "\"Do we? Let's find out. For one week, we keep all our trash in a box. I want to analyze it.\"",
+    "\"You're kidding.\"",
+    "\"I'm a pretty average consumer, Leo. I need to know how bad it is.\"",
+    "By Wednesday, the box on the balcony was full of coffee cups, snack wrappers, and plastic containers. Leo stood in the doorway holding his nose. \"Are you trying to punish me? I think the whole neighborhood can smell this. And what's this green substance in the fridge?\" Maya looked. \"Ew. I think that was soup.\" \"That was my soup, from Sunday. We buy too much food and then we throw it out. That's the consequence, Maya.\" \"Okay, okay. I need help.\"",
+    "She grabbed the box and went next door. Mr. Daniels was watering his tomatoes with water from an old rain barrel, and his dog, Biscuit, was lying in the shade. His trash can at the curb was almost empty. \"Mr. Daniels, can I ask you a favor? Can you look at my box and tell me what I'm doing wrong?\" He looked inside and laughed. \"Ah, I see. Everything in here got used once, for ten minutes.\"",
+    "\"I know! It's bad for the environment, and it's an economic problem too.\" \"We didn't call it economic when I was young. We called it being broke.\" He waved her into his garage. It was full of jars, cloth bags, and a clothesline. \"I'm old-fashioned. I fix my bike tire instead of buying a new bike. My truck's the only vehicle I have, and it only goes out once a week. In addition to the jars, I've got a compost bin. Politicians give speeches about this stuff. I just wash my jars.\"",
+    "So Maya tried it Mr. Daniels's way. She bought a travel mug and took a jar to the farmers market. Leo made soup from vegetable scraps and said it was the best soup of his life. At the store, he held up a bag of grapes. \"These came from another continent. They've traveled more than I have this year. Let's get local peaches instead.\"",
+    "The next Sunday, they looked at the trash from their second week. It fit in a shoe box! \"Okay,\" Leo said, \"that's a pleasant surprise.\"",
+    "Maya found Mr. Daniels on his porch and showed him. \"How's your trash can?\" \"Empty, except for one thing.\" He pointed at Biscuit, who was wagging his tail. \"Dog bags.\" \"I'll look for compostable ones.\" \"Now that's a good idea,\" he said. \"Maybe you should come work for me.\""
+  ],
+  "glossary": [
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look at something closely to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "consumer",
+      "lemma": "consumer",
+      "meaning": "a person who buys and uses things",
+      "ru": "потребитель"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "punish",
+      "lemma": "punish",
+      "meaning": "make someone suffer because they did something bad",
+      "ru": "наказывать"
+    },
+    {
+      "text": "substance",
+      "lemma": "substance",
+      "meaning": "a material, here something strange you can't name",
+      "ru": "вещество"
+    },
+    {
+      "text": "consequence",
+      "lemma": "consequence",
+      "meaning": "the result of something you did",
+      "ru": "последствие"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a kind thing you ask someone to do for you",
+      "ru": "услуга"
+    },
+    {
+      "text": "environment",
+      "lemma": "environment",
+      "meaning": "the natural world: air, water, land, animals",
+      "ru": "окружающая среда"
+    },
+    {
+      "text": "economic",
+      "lemma": "economic",
+      "meaning": "about money and how people spend it",
+      "ru": "экономический"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "using old ways, not new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "tire",
+      "lemma": "tyre",
+      "meaning": "the rubber wheel part of a bike or car",
+      "ru": "шина"
+    },
+    {
+      "text": "vehicle",
+      "lemma": "vehicle",
+      "meaning": "a car, truck, or other machine for driving",
+      "ru": "транспортное средство"
+    },
+    {
+      "text": "In addition to",
+      "lemma": "addition",
+      "meaning": "as well as, besides",
+      "ru": "в дополнение к"
+    },
+    {
+      "text": "Politicians",
+      "lemma": "politician",
+      "meaning": "people who work in government and make speeches",
+      "ru": "политики"
+    },
+    {
+      "text": "continent",
+      "lemma": "continent",
+      "meaning": "one of the Earth's seven big land areas",
+      "ru": "континент"
+    },
+    {
+      "text": "pleasant",
+      "lemma": "pleasant",
+      "meaning": "nice and enjoyable",
+      "ru": "приятный"
+    }
+  ],
+  "retell_points": [
+    "Maya reads about how much trash people make and starts a one-week trash box",
+    "The box smells and Leo finds old soup in the fridge",
+    "Maya asks Mr. Daniels for help and sees how he reuses things",
+    "Maya and Leo change how they shop and cook",
+    "Their second week of trash fits in a shoe box, but Biscuit's dog bags are still a problem"
+  ],
+  "questions": [
+    "Have you ever tried to make less trash? What did you change?",
+    "What do you do at home to save things, like jars, bags, or food?",
+    "What would you do if you had to keep all your trash for a week?"
+  ]
+}

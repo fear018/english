@@ -1,0 +1,171 @@
+{
+  "id": "the-box-in-the-storage-closet",
+  "order": 117,
+  "title": "The Box in the Storage Closet",
+  "level": "B1",
+  "unit_id": "childhood-memories",
+  "summary": "Maya finds a box of old toys, and Sam can't wait to play their old board game. Mr. Daniels drops by with Biscuit, tells them how he grew up, and ends up winning.",
+  "paragraphs": [
+    "Maya was looking for her winter coat in the storage closet when she found a dusty box. Inside were some colored pencils, a bag of plastic army men, a toy sailor, and a remote-control helicopter with no batteries. At the very bottom was their old board game. \"Sam!\" she yelled. \"Come look at this!\"",
+    "Sam came right over. He picked up a plastic soldier and laughed. \"No way. I used to line these up all over the living room. Mom stepped on them every day.\" \"And she'd punish us by taking the helicopter away,\" Maya said. \"The one you broke in two days.\" \"Yeah, that one,\" Sam said.",
+    "He held up the board game. \"Let's play. I've got nothing else to do. Honestly, I've got no money either.\" \"So that's the real reason,\" Maya said. \"You want fake money.\" \"Finally, a currency I can afford!\"",
+    "They set up the board on the living room floor. Sam bought every property he landed on. Maya went to jail twice in a row. \"Oh, come on. I'm a prisoner again?\" \"That's what happens when you're not a businessman,\" Sam said. He reached into the bank and slid an extra bill into his pile. \"That's illegal, you know,\" said a voice from the door.",
+    "It was Mr. Daniels, with Biscuit next to him. Maya had left the front door open again. \"Oh, I love this game. Can I sit down?\" \"Sure!\" Maya said. \"Did you have games like this when you were a kid?\" \"Not really. In my neighborhood, we had one ball and an old tire swing. We played outside until the streetlights came on. Then our moms yelled at us.\"",
+    "\"Now I mostly play on my phone,\" Sam said. \"That's kind of sad,\" Maya said. \"This game is pretty old-fashioned, huh?\" \"Old-fashioned is fine with me,\" Mr. Daniels said. \"I taught kids about the economy for thirty years, and this game taught them more than my textbook. Can I be the little dog?\"",
+    "He played like a pro. \"Never forget the importance of the orange properties,\" he said, and he bought all three. Maya got nervous and made up a new rule: nobody pays rent on her street. \"Hey! You can't change the rules in the middle of the game,\" Sam said. \"That's just politics!\" \"I'm the government now,\" Maya said. \"And I'm also the bank.\"",
+    "\"I once saw a marriage almost end over this game,\" Mr. Daniels said. An hour later, Sam had lost everything. He sat on the floor, basically unemployed. Mr. Daniels counted his money with a big smile. Then Biscuit grabbed the toy sailor and ran around the couch with it. \"Biscuit, no!\" Maya yelled. Everybody laughed.",
+    "\"Okay,\" Sam said. \"I have a favor to ask. Can you lend me twenty bucks for pizza?\" \"Here's some financial advice,\" Maya said. \"Don't bet your whole life on a board game.\" \"I'll pay you back in game money.\" \"Nice try,\" she said. \"But I'm not taking it.\""
+  ],
+  "glossary": [
+    {
+      "text": "colored",
+      "lemma": "coloured",
+      "meaning": "having a color, not just black or white",
+      "ru": "цветные"
+    },
+    {
+      "text": "army",
+      "lemma": "army",
+      "meaning": "related to soldiers; army men are small toy soldiers",
+      "ru": "военный, армейский"
+    },
+    {
+      "text": "sailor",
+      "lemma": "sailor",
+      "meaning": "a person who works on a ship",
+      "ru": "моряк"
+    },
+    {
+      "text": "remote-control",
+      "lemma": "remote",
+      "meaning": "controlled from far away with a small device",
+      "ru": "на пульте управления"
+    },
+    {
+      "text": "helicopter",
+      "lemma": "helicopter",
+      "meaning": "an aircraft with spinning blades on top",
+      "ru": "вертолёт"
+    },
+    {
+      "text": "soldier",
+      "lemma": "soldier",
+      "meaning": "a person who fights in an army",
+      "ru": "солдатик"
+    },
+    {
+      "text": "punish",
+      "lemma": "punish",
+      "meaning": "do something unpleasant to someone who did wrong",
+      "ru": "наказывать"
+    },
+    {
+      "text": "currency",
+      "lemma": "currency",
+      "meaning": "the money a country or a game uses",
+      "ru": "валюта"
+    },
+    {
+      "text": "property",
+      "lemma": "property",
+      "meaning": "land or buildings that someone owns",
+      "ru": "недвижимость"
+    },
+    {
+      "text": "prisoner",
+      "lemma": "prisoner",
+      "meaning": "a person who is locked in jail",
+      "ru": "заключённый"
+    },
+    {
+      "text": "businessman",
+      "lemma": "businessman",
+      "meaning": "a man who works in business and makes deals",
+      "ru": "бизнесмен"
+    },
+    {
+      "text": "illegal",
+      "lemma": "illegal",
+      "meaning": "against the law",
+      "ru": "незаконно"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area where you live and the people near you",
+      "ru": "район"
+    },
+    {
+      "text": "tire",
+      "lemma": "tyre",
+      "meaning": "the rubber ring around a wheel",
+      "ru": "шина"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern; from an older time",
+      "ru": "старомодный"
+    },
+    {
+      "text": "economy",
+      "lemma": "economy",
+      "meaning": "how money, jobs and business work in a country",
+      "ru": "экономика"
+    },
+    {
+      "text": "importance",
+      "lemma": "importance",
+      "meaning": "how much something matters",
+      "ru": "важность"
+    },
+    {
+      "text": "politics",
+      "lemma": "politics",
+      "meaning": "unfair games of power and who makes the rules",
+      "ru": "политика"
+    },
+    {
+      "text": "government",
+      "lemma": "government",
+      "meaning": "the people who run a country and make rules",
+      "ru": "правительство"
+    },
+    {
+      "text": "marriage",
+      "lemma": "marriage",
+      "meaning": "the relationship between a husband and wife",
+      "ru": "брак"
+    },
+    {
+      "text": "unemployed",
+      "lemma": "unemployed",
+      "meaning": "without a job",
+      "ru": "безработный"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a kind thing you ask someone to do for you",
+      "ru": "услуга"
+    },
+    {
+      "text": "financial",
+      "lemma": "financial",
+      "meaning": "about money",
+      "ru": "финансовый"
+    }
+  ],
+  "retell_points": [
+    "Maya finds a box of old toys and a board game",
+    "Sam wants to play because he's broke and likes the fake money",
+    "Sam cheats with the bank and Mr. Daniels walks in",
+    "Mr. Daniels tells them about his childhood and wins the game",
+    "Sam asks for a favor and Biscuit steals the toy sailor"
+  ],
+  "questions": [
+    "What toys or games did you love when you were a kid?",
+    "Have you ever found something from your childhood that made you smile?",
+    "How is childhood different now from when you were young?"
+  ]
+}

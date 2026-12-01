@@ -1,0 +1,171 @@
+{
+  "id": "mr-daniels-orders-groceries",
+  "order": 107,
+  "title": "Mr. Daniels Orders Groceries",
+  "level": "B1",
+  "unit_id": "tech-daily-life",
+  "summary": "Mr. Daniels is old-fashioned, but his sore knee makes him try a grocery app with Maya's help. One too many taps and one surprise at the door make the day a lot more fun.",
+  "paragraphs": [
+    "Mr. Daniels was the most old-fashioned person Maya knew. He wrote his grocery list on paper, he barely touched the smartphone his daughter gave him, and he walked to the store every Saturday with Biscuit. One morning, though, he knocked on Maya's door, limping.",
+    "\"My knee is acting up,\" he said. \"My daughter lives out in the countryside, and she keeps telling me to try a grocery app. Can you show me how it works?\" \"Of course!\" Maya said. \"First, we need to make a profile. Pick a photo.\" \"Biscuit,\" he said. \"Obviously.\"",
+    "Maya laughed. \"Okay. Now it wants to verify your identity.\" \"I've been me for seventy years,\" he said. \"I think it's me.\" She helped him type in his name and address, and then he started scrolling. \"Eleven kinds of bread? This is a whole expedition. Why is the price different from the chain on Main Street? Let me do a comparison.\" \"You don't have to,\" Maya said. \"Just tap the plus sign to add something. That's the main function.\"",
+    "\"This one,\" he said. \"Chicken wings for Sunday. And dog treats for Biscuit. It says they contain real chicken.\" \"Perfect. Now tap the plus sign once.\" \"Once. Got it.\" He tapped, then his phone buzzed in his hand, and he tapped again, totally startled. And again. Maya looked at the screen. \"Mr. Daniels, you have twelve bags of dog treats in your cart.\"",
+    "\"Twelve?\" He looked at Biscuit. \"Well, that's a year's supply. I never had any intention of buying twelve. Guilty as charged.\" \"It's not a crime,\" Maya said. \"But the store would make a nice profit. Let me take out nine.\" \"Leave three,\" he said. \"Biscuit gets a vote.\"",
+    "An hour later, the doorbell rang. A young guy in a red cap held two bags. \"Delivery for Mr. Daniels?\" Then his eyes got big. \"Wait. Mr. Daniels? Room 214? Chemistry?\" \"Kevin Ortiz!\" Mr. Daniels said. \"You almost burned down my laboratory!\" \"Just a little,\" Kevin said, laughing. \"Honestly, that's why I'm studying nursing now. I'm driving for the app to pay for my medical classes.\"",
+    "\"Nursing? No way! You should talk to Leo,\" Maya said. \"He's my roommate. He works in the ER. He can tell you what qualification you need.\" \"I'll refer you to him myself,\" Mr. Daniels said. \"I still have your old test, you know.\" Kevin groaned, then took a picture of Biscuit with his treats.",
+    "Later, Mr. Daniels's phone buzzed. It was a message from the app: \"How was your delivery?\" Maya watched him type his response with one finger: \"Five stars. The driver was my student.\" Then he hummed a classical song and put his chicken in the oven.",
+    "\"So,\" Maya said, \"are you a believer now?\" \"That's a definite yes,\" he said. \"But I'm keeping my paper list. Twelve bags of dog treats is too much responsibility for me.\""
+  ],
+  "glossary": [
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways and not new things",
+      "ru": "старомодный"
+    },
+    {
+      "text": "countryside",
+      "lemma": "countryside",
+      "meaning": "land outside cities, with fields and small towns",
+      "ru": "сельская местность"
+    },
+    {
+      "text": "profile",
+      "lemma": "profile",
+      "meaning": "your page with a name and photo on an app",
+      "ru": "профиль"
+    },
+    {
+      "text": "identity",
+      "lemma": "identity",
+      "meaning": "who you are, shown by your name and details",
+      "ru": "личность"
+    },
+    {
+      "text": "expedition",
+      "lemma": "expedition",
+      "meaning": "a long, tiring trip with a goal (used as a joke)",
+      "ru": "экспедиция"
+    },
+    {
+      "text": "chain",
+      "lemma": "chain",
+      "meaning": "a group of stores owned by one company",
+      "ru": "сеть магазинов"
+    },
+    {
+      "text": "comparison",
+      "lemma": "comparison",
+      "meaning": "looking at two things to see the difference",
+      "ru": "сравнение"
+    },
+    {
+      "text": "function",
+      "lemma": "function",
+      "meaning": "what a button or tool does",
+      "ru": "функция"
+    },
+    {
+      "text": "wings",
+      "lemma": "wing",
+      "meaning": "a small piece of chicken to eat",
+      "ru": "крылышки"
+    },
+    {
+      "text": "contain",
+      "lemma": "contain",
+      "meaning": "have something inside",
+      "ru": "содержать"
+    },
+    {
+      "text": "supply",
+      "lemma": "supply",
+      "meaning": "an amount of something you have to use",
+      "ru": "запас"
+    },
+    {
+      "text": "intention",
+      "lemma": "intention",
+      "meaning": "what you plan or want to do",
+      "ru": "намерение"
+    },
+    {
+      "text": "guilty",
+      "lemma": "guilty",
+      "meaning": "responsible for doing something wrong",
+      "ru": "виноватый"
+    },
+    {
+      "text": "crime",
+      "lemma": "crime",
+      "meaning": "something serious that breaks the law",
+      "ru": "преступление"
+    },
+    {
+      "text": "profit",
+      "lemma": "profit",
+      "meaning": "money a business makes after costs",
+      "ru": "прибыль"
+    },
+    {
+      "text": "laboratory",
+      "lemma": "laboratory",
+      "meaning": "a room for science experiments",
+      "ru": "лаборатория"
+    },
+    {
+      "text": "medical",
+      "lemma": "medical",
+      "meaning": "about doctors, nurses and health care",
+      "ru": "медицинский"
+    },
+    {
+      "text": "qualification",
+      "lemma": "qualification",
+      "meaning": "a degree or certificate you need for a job",
+      "ru": "квалификация"
+    },
+    {
+      "text": "refer",
+      "lemma": "refer",
+      "meaning": "send someone to a person who can help",
+      "ru": "направить"
+    },
+    {
+      "text": "response",
+      "lemma": "response",
+      "meaning": "an answer to a question",
+      "ru": "ответ"
+    },
+    {
+      "text": "classical",
+      "lemma": "classical",
+      "meaning": "about serious, traditional music like Mozart",
+      "ru": "классический"
+    },
+    {
+      "text": "definite",
+      "lemma": "definite",
+      "meaning": "clear and sure, with no doubt",
+      "ru": "однозначный"
+    },
+    {
+      "text": "responsibility",
+      "lemma": "responsibility",
+      "meaning": "a duty to take care of something",
+      "ru": "ответственность"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels's knee hurts, so Maya helps him set up a grocery app",
+    "He makes a profile with Biscuit's photo and starts shopping",
+    "He taps the plus sign too many times and gets twelve bags of dog treats",
+    "Maya fixes the cart, and the delivery driver turns out to be his old student",
+    "Mr. Daniels likes the app but keeps his paper list"
+  ],
+  "questions": [
+    "Do you use a grocery or delivery app? What do you order the most?",
+    "Have you ever ordered something online by mistake? What happened?",
+    "Do you know someone who is old-fashioned about technology? How do you help them?"
+  ]
+}

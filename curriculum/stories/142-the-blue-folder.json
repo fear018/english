@@ -1,0 +1,128 @@
+{
+  "id": "the-blue-folder",
+  "order": 142,
+  "title": "The Blue Folder",
+  "level": "B2",
+  "unit_id": "what-happened-today",
+  "summary": "Maya's driver's license expires today, and she shows up at the DMV without a paper proof of address. Leo's old-fashioned blue folder and Sam's bus ride save the day.",
+  "paragraphs": [
+    "On Tuesday morning, Maya opened her wallet and froze. Her driver's license expired that day. She'd known about it for a month, of course, but she'd kept saying \"I'll do it later.\" Her neighborhood DMV was closed for construction, so she had to drive all the way across town.",
+    "By eleven, she was standing at a window with a clerk who looked like he'd had a long week. \"I need proof of address,\" he said. \"A bill or a bank statement.\"",
+    "\"I have it on my phone,\" Maya said, and held it up.",
+    "\"It has to be paper. Sorry.\"",
+    "Maya called Leo. He'd just gotten home from a night shift, and he sounded half asleep. \"Ugh. Okay. I'm old-fashioned about bills, so they're all in the blue folder in the kitchen. But I can't drive right now, Maya. I'll fall asleep at the wheel.\"",
+    "\"No, no, go to bed. I'll figure something out.\" She hung up and called her brother. \"Sam, I need a favor.\"",
+    "\"Is it going to cost me money? Because I'm broke.\"",
+    "\"I'll buy you lunch.\"",
+    "\"Done. I have a part-time shift at five, though, so I'll have to hurry.\" Sam grabbed the blue folder, took two buses, and got there at 1:30, out of breath, with a folded electric bill in his hand.",
+    "In the meantime, Maya had been waiting in line for almost two hours. The man in front of her got angrier and angrier. \"This is crazy!\" he kept saying. Then the clerk finally called him up, and he started yelling about his appointment. The clerk just stayed calm and said, \"Sir, I understand. I'm trying to help you.\" Maya felt kind of bad for the clerk.",
+    "When Maya's turn came, she gave the clerk the bill, and he nodded. \"Okay, that works. Look at the camera.\"",
+    "\"Wait, I'm not ready,\" Maya said. Flash.",
+    "The clerk turned the screen around. In the photo, her eyes were half closed and her mouth was open. She looked completely unconscious.",
+    "\"Can we do it again?\"",
+    "\"Nope. That's your photo for the next eight years.\" He grinned. \"Your short-term paper license is ready now. The real card comes in the mail in two weeks.\"",
+    "Outside, Sam looked at the paper. \"Oh no. That's the worst photo I've ever seen.\"",
+    "\"I know. Thanks for coming, though, seriously.\"",
+    "\"Hey, one day I'll have a full-time job and my own blue folder,\" Sam said. \"And I'll never lose a single bill.\"",
+    "\"Yeah, keep dreaming,\" Maya said, laughing. \"Come on, let's go get you that lunch.\"",
+    "On the drive home, she thought about the clerk. He was a civil servant, and he dealt with angry people all day. Maya decided to bring him a coffee next time. Then she remembered that she wouldn't have to go back for eight years, and she laughed even harder."
+  ],
+  "glossary": [
+    {
+      "text": "license",
+      "lemma": "license",
+      "meaning": "an official card that lets you drive",
+      "ru": "права"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area near where you live",
+      "ru": "район"
+    },
+    {
+      "text": "construction",
+      "lemma": "construction",
+      "meaning": "the work of building or fixing roads and buildings",
+      "ru": "стройка"
+    },
+    {
+      "text": "proof of address",
+      "lemma": "proof",
+      "meaning": "a document that shows where you live",
+      "ru": "подтверждение адреса"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways instead of new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a small act of help for someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working only some hours, not the whole day",
+      "ru": "на полставки"
+    },
+    {
+      "text": "in the meantime",
+      "lemma": "meantime",
+      "meaning": "during the time before something else happens",
+      "ru": "тем временем"
+    },
+    {
+      "text": "angry",
+      "lemma": "angry",
+      "meaning": "very annoyed and upset",
+      "ru": "злой"
+    },
+    {
+      "text": "unconscious",
+      "lemma": "unconscious",
+      "meaning": "not awake, not aware of anything",
+      "ru": "без сознания"
+    },
+    {
+      "text": "short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only for a short time",
+      "ru": "временный"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the normal full number of hours",
+      "ru": "на полную ставку"
+    },
+    {
+      "text": "civil servant",
+      "lemma": "civil servant",
+      "meaning": "a person who works for the government",
+      "ru": "госслужащий"
+    },
+    {
+      "text": "figure out",
+      "lemma": "figure out",
+      "meaning": "find a solution",
+      "ru": "придумать"
+    }
+  ],
+  "retell_points": [
+    "Maya remembers her license expires today",
+    "The clerk says she needs a paper proof of address",
+    "Leo has a blue folder, so Sam brings the bill by bus",
+    "Maya waits in line and gets a terrible photo",
+    "Maya gets a temporary license and takes Sam to lunch"
+  ],
+  "questions": [
+    "Have you ever left something important until the last day? What happened?",
+    "What would you do if you needed a paper document and you were far from home?",
+    "Do you keep paper documents like Leo, or do you keep everything on your phone?"
+  ]
+}

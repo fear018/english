@@ -1,0 +1,176 @@
+{
+  "id": "late-for-golf",
+  "order": 95,
+  "title": "Late for Golf",
+  "level": "B1",
+  "unit_id": "sport-and-fitness",
+  "summary": "Mr. Daniels asks Maya to join him at the driving range, and she ends up loving golf. Then comes a surprise on the next Saturday.",
+  "paragraphs": [
+    "On Saturday morning, Mr. Daniels knocked on our door. Biscuit was with him, wagging his tail like crazy.\n\"Maya, I need a favor,\" he said. \"My golf buddy canceled on me. Wanna come along?\"\n\"Golf?\" I said. \"Isn't that for rich old guys?\"\n\"Well, I'm an old guy. I'm not rich, though.\"",
+    "I almost said no. But I'd been looking for a new sport, and I'm pretty competitive. I hadn't done anything active since my childhood soccer days. Priya keeps telling me to go hiking, but hiking doesn't have a score.\n\"Okay,\" I said. \"But I'm not prepared. I don't have any special shoes.\"\n\"Your sneakers are suitable for the driving range,\" he said. \"And please don't be late.\"\n\"I'm never late,\" I said. He just looked at his watch.",
+    "The range was in our neighborhood, about five minutes away. Mr. Daniels pulled out his clubs. \"They're old-fashioned, but they're solid,\" he said. \"I've had this set since 1989.\"\n\"Do we need a reservation?\"\n\"Nope. Just scan this code and pay for a bucket of balls. There's always a spot available on Saturdays.\"",
+    "My first swing missed the ball completely. So did my second. On the third try, the ball rolled off the mat about two feet.\n\"Ah, come on! It isn't even moving!\"\n\"Relax,\" Mr. Daniels said. \"My first day was equally ugly. And that swing was a little violent. Keep your eyes on the ball.\"\nBiscuit grabbed a ball and ran away with it. \"Biscuit, no!\"",
+    "On my sixth try, I heard a loud crack. The ball flew straight out over the grass.\n\"Ah! Did you see that?\"\n\"I did,\" he said. \"That's the spirit.\"\nI felt like I'd won a gold medal. By the end of the bucket, I'd successfully hit twelve balls in a row. I wondered how far the best one went, so I asked.\n\"About a hundred yards,\" he said. \"Not bad for day one.\"",
+    "Then I got ambitious. \"Let's make a bet. Closest to the flag wins.\"\n\"Fine,\" he said. \"But the loser buys tacos. That's the custom.\"\nIn contrast to my wild swings, his were slow and smooth. \"I taught teenagers for thirty-five years,\" he said. \"Patience comes with the profession.\" I think I also made a bad impression on the guy next to us, because one of my balls hit his bucket. I said sorry about five times.",
+    "Mr. Daniels won, of course. My punishment was buying tacos at the little place on the corner. I put the receipt in my pocket and smiled anyway.\n\"So, same time next week?\" I asked.\n\"Sure,\" he said. \"But I strongly suggest you buy real golf shoes first.\"",
+    "The next Saturday, I was standing outside his door at 8:50. For once, I was early! Mr. Daniels came out at 9:05 with Biscuit.\n\"You're late,\" I said.\n\"Don't start,\" he said. \"Biscuit hid my keys.\"\nI laughed all the way to the car."
+  ],
+  "glossary": [
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "golf",
+      "lemma": "golf",
+      "meaning": "a sport where you hit a small ball into holes with clubs",
+      "ru": "гольф"
+    },
+    {
+      "text": "competitive",
+      "lemma": "competitive",
+      "meaning": "someone who really wants to win",
+      "ru": "азартный"
+    },
+    {
+      "text": "childhood",
+      "lemma": "childhood",
+      "meaning": "the time when you were a child",
+      "ru": "детство"
+    },
+    {
+      "text": "prepared",
+      "lemma": "prepared",
+      "meaning": "ready for something",
+      "ru": "готовый"
+    },
+    {
+      "text": "suitable",
+      "lemma": "suitable",
+      "meaning": "right or good enough for a purpose",
+      "ru": "подходящий"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an older time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "solid",
+      "lemma": "solid",
+      "meaning": "strong and well made",
+      "ru": "крепкий"
+    },
+    {
+      "text": "scan",
+      "lemma": "scan",
+      "meaning": "to read a code with your phone camera",
+      "ru": "сканировать"
+    },
+    {
+      "text": "available",
+      "lemma": "available",
+      "meaning": "free to use or get",
+      "ru": "свободный"
+    },
+    {
+      "text": "equally",
+      "lemma": "equally",
+      "meaning": "in the same way or amount",
+      "ru": "так же"
+    },
+    {
+      "text": "violent",
+      "lemma": "violent",
+      "meaning": "very strong and rough",
+      "ru": "резкий"
+    },
+    {
+      "text": "spirit",
+      "lemma": "spirit",
+      "meaning": "a positive, never-give-up attitude",
+      "ru": "боевой дух"
+    },
+    {
+      "text": "successfully",
+      "lemma": "successfully",
+      "meaning": "in a way that works well",
+      "ru": "успешно"
+    },
+    {
+      "text": "wonder",
+      "lemma": "wonder",
+      "meaning": "to think about something and want to know",
+      "ru": "интересно, гадать"
+    },
+    {
+      "text": "contrast",
+      "lemma": "contrast",
+      "meaning": "a big difference between two things",
+      "ru": "контраст"
+    },
+    {
+      "text": "profession",
+      "lemma": "profession",
+      "meaning": "a job that needs training",
+      "ru": "профессия"
+    },
+    {
+      "text": "impression",
+      "lemma": "impression",
+      "meaning": "the feeling people get about you",
+      "ru": "впечатление"
+    },
+    {
+      "text": "custom",
+      "lemma": "custom",
+      "meaning": "a usual way of doing something",
+      "ru": "обычай"
+    },
+    {
+      "text": "punishment",
+      "lemma": "punishment",
+      "meaning": "something unpleasant you must do for losing or doing wrong",
+      "ru": "наказание"
+    },
+    {
+      "text": "receipt",
+      "lemma": "receipt",
+      "meaning": "a paper that shows you paid",
+      "ru": "чек"
+    },
+    {
+      "text": "strongly",
+      "lemma": "strongly",
+      "meaning": "in a very serious or firm way",
+      "ru": "настоятельно"
+    },
+    {
+      "text": "suggest",
+      "lemma": "suggest",
+      "meaning": "to give an idea or advice",
+      "ru": "советовать"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels asks Maya to go play golf with him",
+    "Maya misses the ball and Biscuit steals one",
+    "She finally hits a great shot",
+    "They bet on tacos and Mr. Daniels wins",
+    "Next Saturday, Maya is early and Mr. Daniels is late"
+  ],
+  "questions": [
+    "Have you ever tried a new sport as an adult? How did it go?",
+    "Are you competitive when you play games or sports? Why or why not?",
+    "What would you do if a neighbor asked you to try something new with them?"
+  ]
+}

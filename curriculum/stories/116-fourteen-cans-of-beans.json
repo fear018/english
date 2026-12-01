@@ -1,0 +1,171 @@
+{
+  "id": "fourteen-cans-of-beans",
+  "order": 116,
+  "title": "Fourteen Cans of Beans",
+  "level": "B2",
+  "unit_id": "movies-books-news",
+  "summary": "Maya sees a scary post about a hurricane heading for Austin and goes into full panic mode. Mr. Daniels shows her how to check it, and the neighborhood ends up with a lot of chili.",
+  "paragraphs": [
+    "On Friday morning, Maya's phone lit up with a post from an account called StormWatch Pro. \"BREAKING: Category 4 hurricane heading straight for Austin. Landfall Sunday night!\" There was a video, too, with huge waves, bent trees and a jet landing sideways in the wind. Forty thousand people had already shared it.",
+    "Maya ran into the kitchen. Leo, who works nights full-time at the ER, had just walked in the door. \"Leo! There's a hurricane coming!\" \"Maya, I just worked twelve hours. Where did you hear that?\" \"It's all over the news!\" \"Which news?\" She looked at her phone. \"...This one.\"",
+    "By nine, she'd filled up her gas tank, bought fourteen cans of beans and called her insurance company. With inflation, those beans weren't cheap. She was still on hold when Sam called. \"My dorm's on the ground floor. Do I need short-term accommodation? Like, tonight?\" \"Maybe? I don't know!\" Then Priya texted: \"Who posted it? Is there a real source?\" Maya typed back, \"Everyone's sharing it!\" Priya answered, \"That's not a source.\"",
+    "Outside, Mr. Daniels was walking Biscuit. He'd taught English and journalism for thirty years, so Maya showed him the post. He put on his glasses. \"'Senior weather analyst.' No name, no website. And look at the cars in this video. Those are Florida license plates.\" \"So?\" \"So Florida's pretty far from Austin.\" He searched on his phone for a minute. \"Yep. This video's from a hurricane years ago. A whole gang of accounts keeps reposting it for clicks.\" Then he opened the weather service page. \"Sunday, rain. Maybe two inches.\"",
+    "Maya covered her face. \"I bought fourteen cans of beans.\" \"Posts like that go after people who panic fast,\" he said. \"You're a prime target.\" \"Thanks, that helps.\"",
+    "\"My stance is simple: don't share anything you haven't checked,\" he went on. \"I know it sounds old-fashioned, but find two or three diverse sources first. A good novelist can make you cry with made-up stuff. The difference is, they tell you it's fiction.\" Sam was on speaker by then. \"They should regulate that stuff,\" he said. \"Good luck with that,\" said Mr. Daniels. \"The long-term fix is easier. Slow down, and pay attention to your own news consumption.\"",
+    "Leo came out in his pajamas, yawning. \"My friend's a firefighter. If a hurricane were coming, he'd have texted me by now. Did you at least get your allergy medication?\" \"No,\" Maya said quietly. \"Of course not,\" Leo said. Just then, her phone rang. It was the insurance company, calling back after forty minutes. \"Hi, how can I help you today?\" \"Never mind,\" Maya said. \"Totally fine. Sorry!\"",
+    "That night, Leo turned the beans into the biggest pot of chili Elm Street had ever seen. Maya texted the whole neighborhood: \"Free chili. No hurricane.\" Mr. Daniels showed up with Biscuit and a bowl. Priya came too.",
+    "\"Can you do me a favor?\" Maya asked her. \"Don't ever let me share anything again without asking you first.\" \"Deal,\" Priya said. \"Is there any chili left?\""
+  ],
+  "glossary": [
+    {
+      "text": "hurricane",
+      "lemma": "hurricane",
+      "meaning": "a very strong storm with powerful winds",
+      "ru": "ураган"
+    },
+    {
+      "text": "jet",
+      "lemma": "jet",
+      "meaning": "a fast airplane with strong engines",
+      "ru": "реактивный самолёт"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working all the normal hours, not part of the week",
+      "ru": "на полную ставку"
+    },
+    {
+      "text": "tank",
+      "lemma": "tank",
+      "meaning": "the container that holds gas in a car",
+      "ru": "бак"
+    },
+    {
+      "text": "insurance",
+      "lemma": "insurance",
+      "meaning": "a service you pay for to cover damage or loss",
+      "ru": "страховка"
+    },
+    {
+      "text": "inflation",
+      "lemma": "inflation",
+      "meaning": "the general rise in prices over time",
+      "ru": "инфляция"
+    },
+    {
+      "text": "short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only a short time",
+      "ru": "краткосрочный"
+    },
+    {
+      "text": "accommodation",
+      "lemma": "accommodation",
+      "meaning": "a place to stay or sleep",
+      "ru": "жильё"
+    },
+    {
+      "text": "journalism",
+      "lemma": "journalism",
+      "meaning": "the work of reporting news",
+      "ru": "журналистика"
+    },
+    {
+      "text": "analyst",
+      "lemma": "analyst",
+      "meaning": "a person whose job is to study and explain something",
+      "ru": "аналитик"
+    },
+    {
+      "text": "gang",
+      "lemma": "gang",
+      "meaning": "a group of people who act together, often badly",
+      "ru": "банда"
+    },
+    {
+      "text": "prime",
+      "lemma": "prime",
+      "meaning": "most likely or best-suited; main",
+      "ru": "главный"
+    },
+    {
+      "text": "stance",
+      "lemma": "stance",
+      "meaning": "your firm opinion or position on something",
+      "ru": "позиция"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern; belonging to an earlier time",
+      "ru": "старомодный"
+    },
+    {
+      "text": "diverse",
+      "lemma": "diverse",
+      "meaning": "different from each other; of many kinds",
+      "ru": "разнообразный"
+    },
+    {
+      "text": "novelist",
+      "lemma": "novelist",
+      "meaning": "a person who writes novels",
+      "ru": "писатель-романист"
+    },
+    {
+      "text": "regulate",
+      "lemma": "regulate",
+      "meaning": "control something with rules or laws",
+      "ru": "регулировать"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "lasting a long time",
+      "ru": "долгосрочный"
+    },
+    {
+      "text": "consumption",
+      "lemma": "consumption",
+      "meaning": "the amount or way you use or take in something",
+      "ru": "потребление"
+    },
+    {
+      "text": "firefighter",
+      "lemma": "firefighter",
+      "meaning": "a person whose job is to put out fires",
+      "ru": "пожарный"
+    },
+    {
+      "text": "medication",
+      "lemma": "medication",
+      "meaning": "medicine you take for a health problem",
+      "ru": "лекарство"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the people and homes in your local area",
+      "ru": "район, соседи"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a kind thing you do to help someone",
+      "ru": "одолжение"
+    }
+  ],
+  "retell_points": [
+    "Maya sees a scary hurricane post and panics",
+    "She buys beans, fills her gas tank and calls her insurance company",
+    "Mr. Daniels checks the video and finds it's old and from Florida",
+    "He explains how to check news before sharing",
+    "Leo makes a huge pot of chili for the neighborhood"
+  ],
+  "questions": [
+    "Have you ever believed something online that turned out to be fake? What happened?",
+    "How do you usually check if a piece of news is true?",
+    "What would you do if a friend kept sharing fake news?"
+  ]
+}

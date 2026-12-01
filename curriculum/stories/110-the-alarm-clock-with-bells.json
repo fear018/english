@@ -1,0 +1,171 @@
+{
+  "id": "the-alarm-clock-with-bells",
+  "order": 110,
+  "title": "The Alarm Clock with Bells",
+  "level": "B2",
+  "unit_id": "health-and-habits",
+  "summary": "Maya keeps scrolling on her phone until 2 a.m., and it's wrecking her sleep. With help from Leo and Mr. Daniels, she tries a week without her phone in the bedroom.",
+  "paragraphs": [
+    "Maya had a phone problem. Every night she said \"just one more video,\" and every night she ended up scrolling until two in the morning. Her boss had even mentioned it in her evaluation. \"You seem tired in meetings,\" he wrote. Ouch.",
+    "One morning, Leo got home from his shift and found her at the kitchen table, rubbing her temples. \"You look rough,\" he said.\n\n\"I know,\" she said. \"I only wanted to check one email, and then I proceeded to watch, like, forty videos of people restoring old furniture.\"",
+    "\"Maya, that's not just a bad habit. I read an article from a sleep institute. Those apps exploit your brain. They're made to stimulate you so you can't stop.\"\n\n\"It's not an addiction,\" Maya said, trying to defend herself.",
+    "Leo pointed at her hand. She was holding her phone. She didn't even remember picking it up.\n\n\"Okay, I did that unconsciously,\" she said. \"But that doesn't prove anything.\"\n\n\"I work in healthcare, remember? Bad sleep messes up your biological clock. There's a lot of psychology behind this stuff, too. Even the presence of your phone in the room pulls you in. Honestly, sleep is the best treatment for, like, everything.\"",
+    "\"So what do I do?\"\n\n\"Charge it in the kitchen. Phones are prohibited in the bedroom. Try it for a week.\"\n\n\"Are you imposing rules on me?\"\n\n\"No, I'm asking nicely.\"\n\n\"Fine,\" Maya said. \"But how am I supposed to wake up?\"",
+    "That afternoon, she ran into Mr. Daniels and his dog, Biscuit, in the hallway. When she told him the plan, his face lit up. \"I've got an old-fashioned alarm clock with two metal bells on top,\" he said. \"It's lasted me a lifetime. You'll hear it in Houston.\"\n\n\"Perfect,\" Maya said. \"I'll take it.\"",
+    "That night, she plugged her phone in by the toaster and went to bed. At 1 a.m., she woke up with a huge urge to check it. She walked to the kitchen half asleep. The light was on, and Leo was standing at the stove.\n\n\"What are you doing up?\" she asked.\n\n\"It's my night off, but my body thinks it's noon. Want an omelet?\"\n\n\"Honestly? Yes.\"\n\nThey ate eggs and talked about nothing for half an hour. Maya forgot her phone was even there. When she went back to bed, she fell asleep in five minutes.",
+    "By Friday, the flow of notifications felt far away. Her current record was seven and a half hours of sleep. She even thought she could suspend her account for a whole weekend. Wow.",
+    "On Saturday, Mr. Daniels stopped her outside. \"How's the clock?\"\n\n\"Amazing,\" she said. \"Scrolling used to feel like a full-time job, and now I get my evenings back. Biscuit hates it, though. He howls every morning.\"\n\n\"Oh, he's a big fan,\" Mr. Daniels said. \"He just shows it differently.\""
+  ],
+  "glossary": [
+    {
+      "text": "evaluation",
+      "lemma": "evaluation",
+      "meaning": "a formal review of how well you do your job",
+      "ru": "оценка работы"
+    },
+    {
+      "text": "temples",
+      "lemma": "temple",
+      "meaning": "the sides of your head, next to your eyes",
+      "ru": "виски"
+    },
+    {
+      "text": "proceeded",
+      "lemma": "proceed",
+      "meaning": "went on to do something next",
+      "ru": "перешла к тому, что"
+    },
+    {
+      "text": "restoring",
+      "lemma": "restore",
+      "meaning": "fixing something old so it looks new again",
+      "ru": "реставрировать"
+    },
+    {
+      "text": "institute",
+      "lemma": "institute",
+      "meaning": "an organization that studies a particular subject",
+      "ru": "институт"
+    },
+    {
+      "text": "exploit",
+      "lemma": "exploit",
+      "meaning": "use something unfairly for your own benefit",
+      "ru": "использовать в своих целях"
+    },
+    {
+      "text": "stimulate",
+      "lemma": "stimulate",
+      "meaning": "make something more active or excited",
+      "ru": "стимулировать"
+    },
+    {
+      "text": "addiction",
+      "lemma": "addiction",
+      "meaning": "when you can't stop doing something, even if it's bad",
+      "ru": "зависимость"
+    },
+    {
+      "text": "defend",
+      "lemma": "defend",
+      "meaning": "say things to protect yourself from criticism",
+      "ru": "защищаться"
+    },
+    {
+      "text": "healthcare",
+      "lemma": "healthcare",
+      "meaning": "the work of caring for people's health",
+      "ru": "здравоохранение"
+    },
+    {
+      "text": "biological",
+      "lemma": "biological",
+      "meaning": "related to how the body naturally works",
+      "ru": "биологический"
+    },
+    {
+      "text": "psychology",
+      "lemma": "psychology",
+      "meaning": "the study of how the mind and behavior work",
+      "ru": "психология"
+    },
+    {
+      "text": "presence",
+      "lemma": "presence",
+      "meaning": "the fact that something is in a place",
+      "ru": "присутствие"
+    },
+    {
+      "text": "treatment",
+      "lemma": "treatment",
+      "meaning": "something that helps fix a health problem",
+      "ru": "лечение"
+    },
+    {
+      "text": "prohibited",
+      "lemma": "prohibit",
+      "meaning": "not allowed by a rule",
+      "ru": "запрещены"
+    },
+    {
+      "text": "imposing",
+      "lemma": "impose",
+      "meaning": "forcing a rule on someone",
+      "ru": "навязывать"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an earlier time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "lifetime",
+      "lemma": "lifetime",
+      "meaning": "the whole time someone is alive",
+      "ru": "целая жизнь"
+    },
+    {
+      "text": "urge",
+      "lemma": "urge",
+      "meaning": "a strong feeling that you want to do something",
+      "ru": "сильное желание"
+    },
+    {
+      "text": "flow",
+      "lemma": "flow",
+      "meaning": "a steady stream of something that keeps coming",
+      "ru": "поток"
+    },
+    {
+      "text": "current",
+      "lemma": "current",
+      "meaning": "happening or true right now",
+      "ru": "нынешний"
+    },
+    {
+      "text": "suspend",
+      "lemma": "suspend",
+      "meaning": "stop something for a short time",
+      "ru": "приостановить"
+    },
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "taking up all of the normal working hours",
+      "ru": "на полную ставку"
+    }
+  ],
+  "retell_points": [
+    "Maya scrolls until 2 a.m. and feels tired all the time",
+    "Leo explains how phones hurt sleep and asks her to charge hers in the kitchen",
+    "Mr. Daniels lends her an old-fashioned alarm clock",
+    "At 1 a.m. she walks to the kitchen and ends up eating an omelet with Leo",
+    "A week later she sleeps better and Biscuit howls at the alarm"
+  ],
+  "questions": [
+    "Have you ever stayed up too late on your phone? What were you doing?",
+    "What would you do if you had to keep your phone out of your bedroom for a week?",
+    "What's one habit you'd like to change, and what could help you do it?"
+  ]
+}

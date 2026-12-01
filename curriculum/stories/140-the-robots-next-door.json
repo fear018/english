@@ -1,0 +1,164 @@
+{
+  "id": "the-robots-next-door",
+  "order": 140,
+  "title": "The Robots Next Door",
+  "level": "B2",
+  "unit_id": "future-changing-world",
+  "summary": "Mr. Daniels drags Maya and Sam to a meeting about the old factory in their neighborhood. A company wants to fill it with robots, and everybody has questions about jobs.",
+  "paragraphs": [
+    "Mr. Daniels knocked on Maya's door Saturday morning with Biscuit pulling on the leash. \"Maya, are you free Tuesday night? The city's having a meeting about the old Hartley plant.\"",
+    "Maya was still in her pajamas, holding a coffee. \"The big empty building by the highway?\" \"That's the one. It formerly made car parts. Half the neighborhood used to work there, and now somebody wants to do something new with it. Nobody knows what.\"",
+    "On Tuesday, Maya got to the high school gym twenty minutes late, of course. Mr. Daniels had saved her a seat next to her brother Sam.",
+    "\"Why are you here?\" she whispered. \"Free pizza,\" Sam said, with his mouth full. \"Also, I need a part-time job. Textbooks aren't gonna pay for themselves.\"",
+    "A woman from the mayor's administration put up some slides. A tech company wanted to turn the plant into a giant robot warehouse. \"It's a really dynamic project,\" she said. \"We're talking about two hundred jobs.\"",
+    "Mr. Daniels raised his hand. \"Two hundred? Where are the people in your pictures? I only see robots.\" \"Fair question. Most of the work will be automated, but we'll need people to run the machines and fix them.\"",
+    "\"So-called smart buildings,\" Mr. Daniels muttered. \"In my day, a factory meant a paycheck for the whole street.\"",
+    "\"You sound old-fashioned,\" Maya whispered. \"I am old-fashioned. That doesn't mean I'm wrong.\"",
+    "Maya surprised herself and raised her hand. \"What's the long-term plan? Short-term, sure, you hire people. But in five years, do the robots take those jobs too?\"",
+    "A man from the union stood up. \"That's my worry, too. We already have a lot of unemployment around here. What are the implications for our workers?\"",
+    "The room got loud. Mr. Daniels stood up again. \"Half this town got its paychecks from that plant. Then globalization shut it down, and nobody asked us anything. I'd like to be asked this time.\"",
+    "The company's manager took the microphone. \"Okay, here's what we can do. The governor's office is giving us money for training, so we'll hire locally first. Every new hire will undergo six months of paid training. We'll manufacture parts for electric cars, and the building will be fully accessible for people with a disability.\"",
+    "\"Is that in writing?\" Maya asked. \"It will be by Friday.\"",
+    "\"Good,\" Mr. Daniels said, sitting down. \"One characteristic of a good plan is that it's written down. Also, Biscuit's waiting outside, and he doesn't trust robots either. He has good instincts.\"",
+    "People laughed, even the woman from the mayor's office.",
+    "At the end, they took a vote. It was pretty democratic: everybody just put their hands up. Most people said yes, as long as the training was real.",
+    "Outside, Biscuit was happily eating a pizza crust somebody dropped. Sam grabbed a sign-up sheet. \"Part-time, paid training, close to my apartment. I'm in.\"",
+    "Maya stared at the paper. \"This form is awful. Nobody's gonna finish it. Hey, I could design a better sign-up page for them.\"",
+    "\"Do me a favor,\" Mr. Daniels said. \"Make the buttons big. Some of us can't see so well.\"",
+    "\"Deal,\" Maya said. \"And you're coming to the first class.\" \"Oh, I'll be there,\" he said. \"Somebody has to ask the hard questions.\""
+  ],
+  "glossary": [
+    {
+      "text": "formerly",
+      "lemma": "formerly",
+      "meaning": "in the past, before now",
+      "ru": "раньше"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area near your home and the people who live there",
+      "ru": "район"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working fewer hours than a full job",
+      "ru": "на неполный день"
+    },
+    {
+      "text": "administration",
+      "lemma": "administration",
+      "meaning": "the people who run a city or government",
+      "ru": "администрация"
+    },
+    {
+      "text": "dynamic",
+      "lemma": "dynamic",
+      "meaning": "full of energy and new ideas",
+      "ru": "динамичный"
+    },
+    {
+      "text": "so-called",
+      "lemma": "so-called",
+      "meaning": "called that, but maybe not really deserving the name",
+      "ru": "так называемый"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways instead of new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "lasting or planned for many years",
+      "ru": "долгосрочный"
+    },
+    {
+      "text": "short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only a short time",
+      "ru": "краткосрочный"
+    },
+    {
+      "text": "union",
+      "lemma": "union",
+      "meaning": "a group that protects workers' rights",
+      "ru": "профсоюз"
+    },
+    {
+      "text": "unemployment",
+      "lemma": "unemployment",
+      "meaning": "when many people don't have jobs",
+      "ru": "безработица"
+    },
+    {
+      "text": "implication",
+      "lemma": "implication",
+      "meaning": "a possible effect or result of something",
+      "ru": "последствие"
+    },
+    {
+      "text": "globalization",
+      "lemma": "globalization",
+      "meaning": "companies and trade connecting countries around the world",
+      "ru": "глобализация"
+    },
+    {
+      "text": "governor",
+      "lemma": "governor",
+      "meaning": "the elected leader of a US state",
+      "ru": "губернатор"
+    },
+    {
+      "text": "undergo",
+      "lemma": "undergo",
+      "meaning": "go through a process or experience",
+      "ru": "проходить"
+    },
+    {
+      "text": "manufacture",
+      "lemma": "manufacture",
+      "meaning": "make things in a factory",
+      "ru": "производить"
+    },
+    {
+      "text": "disability",
+      "lemma": "disability",
+      "meaning": "a condition that makes some activities harder",
+      "ru": "инвалидность"
+    },
+    {
+      "text": "characteristic",
+      "lemma": "characteristic",
+      "meaning": "a typical feature or quality",
+      "ru": "черта"
+    },
+    {
+      "text": "democratic",
+      "lemma": "democratic",
+      "meaning": "decided by everyone voting",
+      "ru": "демократичный"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a small thing you do to help someone",
+      "ru": "услуга"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels invites Maya to a meeting about the old factory",
+    "A company wants to turn it into a robot warehouse",
+    "Maya and the union worry about long-term jobs",
+    "The company promises local hiring and paid training in writing",
+    "Maya offers to design a better sign-up page, and Sam signs up"
+  ],
+  "questions": [
+    "Have you ever lived in a neighborhood that changed a lot? What changed?",
+    "Would you want to work in a place with a lot of robots? Why or why not?",
+    "What would you ask a company that wanted to open a big new building near your home?"
+  ]
+}

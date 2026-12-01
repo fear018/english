@@ -1,0 +1,163 @@
+{
+  "id": "not-broke-in-ten-years",
+  "order": 120,
+  "title": "Not Broke in Ten Years",
+  "level": "B2",
+  "unit_id": "future-changing-world",
+  "summary": "Sam has a job interview with an AI and panics when he's asked where he sees himself in ten years. Maya, Leo, and Mr. Daniels help him figure out an honest answer.",
+  "paragraphs": [
+    "On Tuesday morning, Sam showed up at the apartment with his laptop and a look of total panic. \"I have a job interview tomorrow,\" he said. \"It's a part-time thing at a startup downtown. They're seeking someone to help with publicity. But the first round is with an AI.\"",
+    "\"An AI?\" Maya said, still hunting for her other shoe. \"Like a robot?\"",
+    "\"Like a chat window with a camera,\" Sam said. \"Their recruitment is all automated. It's gonna analyze my answers and, I think, my face.\"",
+    "Leo was making eggs after his night shift. \"Your face? That's kind of creepy. What if it excludes you because you look tired?\"",
+    "\"I know! I'm not opposed to technology. I just don't want a computer judging my shirt. I don't even possess a good shirt.\"",
+    "Maya sat down across from him and put on a robot voice. \"Question one. Where do you see yourself in ten years?\"",
+    "Sam didn't even stop to think. \"Honestly? Not broke.\" Leo laughed so hard he almost dropped the pan. \"You can't say that!\"",
+    "\"Why not? It's true. Right now my whole life is short-term. Ramen until Friday. I'm basically cheap labor with a student ID.\"",
+    "Someone knocked on the open door. It was Mr. Daniels, with Biscuit pulling on the leash. \"I could hear you from the hallway,\" he said. \"Sam, I taught for forty years, and I'll tell you something. Everybody hates that question. Even in elementary school, kids freeze when you ask what they want to be.\"",
+    "\"So what do I say?\" Sam asked.",
+    "\"Something true, with a foundation under it,\" Mr. Daniels said. \"Where you are now, and one step forward. Not the whole staircase.\" Biscuit sat down on Sam's foot, like he agreed.",
+    "Sam took a breath and tried again. \"Okay. Right now I want to learn how a real team works. In ten years, I'd like to be an entrepreneur and run my own small business.\"",
+    "\"That's really good,\" Maya said.",
+    "\"And a clean shirt is an asset,\" Leo added. \"Wear my blue one. Consider it a favor.\"",
+    "The next day, Sam texted them from his bedroom: \"The camera is on. The tension is unreal. The AI just asked me what my favorite pizza is. WHY.\" Maya sent back a pizza emoji. Mr. Daniels, who had somehow joined the group chat, wrote, \"Life, liberty, and the pursuit of a good answer.\"",
+    "Two days later, Sam's phone rang. It was a real person, a woman named Dana, one of the executives at the company. \"Sam, I read your transcript myself,\" she said. \"Our software is a little old-fashioned. It mostly looks for keywords. But I loved the part at the end.\"",
+    "\"The part at the end?\" Sam said, and his stomach dropped. He'd forgotten he'd added, \"And, honestly, not being broke would be nice too.\"",
+    "\"Everybody else says they want to be a leader in the industry,\" Dana said. \"You were honest. Can you start Monday?\"",
+    "Sam hung up, sighed deeply, and then screamed so loud that Biscuit started barking in the hallway. \"I got it! I got the job!\" Leo handed him a plate of eggs. \"Congrats. Now give me my shirt back.\""
+  ],
+  "glossary": [
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "for only some hours of the week, not a full job",
+      "ru": "неполная занятость"
+    },
+    {
+      "text": "seeking",
+      "lemma": "seek",
+      "meaning": "looking for someone or something",
+      "ru": "искать"
+    },
+    {
+      "text": "publicity",
+      "lemma": "publicity",
+      "meaning": "work that gets public attention for a company",
+      "ru": "реклама, PR"
+    },
+    {
+      "text": "recruitment",
+      "lemma": "recruitment",
+      "meaning": "the process of finding and hiring new employees",
+      "ru": "найм персонала"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "study something carefully to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "excludes",
+      "lemma": "exclude",
+      "meaning": "doesn't let someone be part of something",
+      "ru": "отсеивать"
+    },
+    {
+      "text": "opposed",
+      "lemma": "opposed",
+      "meaning": "against something, not in favor of it",
+      "ru": "против"
+    },
+    {
+      "text": "possess",
+      "lemma": "possess",
+      "meaning": "have or own something",
+      "ru": "владеть"
+    },
+    {
+      "text": "short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only a short time, not planning far ahead",
+      "ru": "краткосрочный"
+    },
+    {
+      "text": "labor",
+      "lemma": "labour",
+      "meaning": "work done by workers, often for low pay",
+      "ru": "рабочая сила"
+    },
+    {
+      "text": "elementary",
+      "lemma": "elementary",
+      "meaning": "relating to the first years of school",
+      "ru": "начальный"
+    },
+    {
+      "text": "foundation",
+      "lemma": "foundation",
+      "meaning": "the basic part that something else is built on",
+      "ru": "основа"
+    },
+    {
+      "text": "entrepreneur",
+      "lemma": "entrepreneur",
+      "meaning": "a person who starts and runs their own business",
+      "ru": "предприниматель"
+    },
+    {
+      "text": "asset",
+      "lemma": "asset",
+      "meaning": "something useful that helps you succeed",
+      "ru": "преимущество"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a kind thing you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "tension",
+      "lemma": "tension",
+      "meaning": "a nervous, stressed feeling",
+      "ru": "напряжение"
+    },
+    {
+      "text": "pursuit",
+      "lemma": "pursuit",
+      "meaning": "the act of trying to get or achieve something",
+      "ru": "стремление"
+    },
+    {
+      "text": "executives",
+      "lemma": "executive",
+      "meaning": "a senior manager in a company",
+      "ru": "руководитель"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern, using old methods",
+      "ru": "старомодный"
+    },
+    {
+      "text": "deeply",
+      "lemma": "deeply",
+      "meaning": "in a very strong, full way",
+      "ru": "глубоко"
+    }
+  ],
+  "retell_points": [
+    "Sam panics about an AI job interview",
+    "Maya and Leo practice with him and he says \"not broke\"",
+    "Mr. Daniels tells him to give an honest answer with a foundation",
+    "Sam does the interview and adds the honest line at the end",
+    "An executive calls and offers him the job"
+  ],
+  "questions": [
+    "Have you ever had a job interview that made you really nervous? What happened?",
+    "Would you be comfortable if an AI did the first round of a job interview with you? Why or why not?",
+    "Where would you like to see yourself in ten years, and what's one step you can take now?"
+  ]
+}

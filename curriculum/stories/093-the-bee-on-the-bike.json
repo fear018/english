@@ -1,0 +1,188 @@
+{
+  "id": "the-bee-on-the-bike",
+  "order": 93,
+  "title": "The Bee on the Bike",
+  "level": "B1",
+  "unit_id": "objects-and-gifts",
+  "summary": "Maya buys a cheap second-hand bike at a yard sale, and her neighbor Mr. Daniels recognizes it right away. It used to belong to his late wife.",
+  "paragraphs": [
+    "On Saturday, Maya found a bike at a yard sale in her neighborhood. It was old-fashioned, with a wicker basket, a little bell, and a tiny yellow bee painted on the frame. \"Sixty bucks,\" the guy said. \"No tax, no tricks.\" Maya counted out the cash before she could change her mind.",
+    "She rolled it into the apartment. Leo looked up from the stove. \"Please tell me that's not yours.\"\n\"It's mine! Look at the bee. It has character.\"\n\"The back tire is totally flat, Maya. And the basket's falling apart.\"\n\"So I'll fix it. I'll watch a series of videos.\"\n\"You've never fixed anything. You're in the 'never fixed anything' category.\" He pointed his spoon directly at her. \"Whether it's vintage or junk, it's not staying in my kitchen.\"",
+    "The next morning, Maya was out front with a bike pump when Mr. Daniels came by with his dog, Biscuit. He stopped and just stared at the bike.\n\"Where did you get that?\" he asked.\n\"A yard sale on Elm Street. Why?\"\nMr. Daniels touched the little bee. \"My wife painted that. Ruth. Nineteen eighty-five.\"",
+    "\"Oh no,\" Maya said.\n\"We had forty-one years of marriage,\" he said. \"After she died, I couldn't throw her possessions away. But I couldn't look at them, either. So I buried them in the garage. My son cleaned it out while I was at the doctor and sold a bunch of stuff. He didn't know.\"",
+    "\"I'll give it back,\" Maya said right away. \"Seriously.\"\n\"No, no. That wouldn't be fair. It'd be unfair to you, I mean. You paid for it.\" He smiled a little. \"Besides, Ruth always disliked seeing things just sit there. She'd say a bike in a garage is a sad sight.\"\n\"Then help me fix it. You know more than I do.\"\n\"Give me ten minutes.\"",
+    "He came back with an old patch kit and spread his tools out on the sidewalk. He investigated the tire, running his thumb along it until he found the hole. \"Small one. The frame's fine. No damage anywhere else.\" Biscuit lay down and watched. \"This glue is older than you, but it's still effective.\"\nWhile he worked, he told her about Ruth riding to the farmers market every Sunday with flowers in that basket. Maya made a mental note to buy flowers for it. It felt like a connection, somehow.",
+    "Leo came home from his night shift, still in his scrubs. \"Why is Mr. Daniels fixing the junk bike?\"\n\"It's not junk,\" Maya said, and she told him everything.\nLeo's face changed. \"Okay. That's actually fascinating. I take it back. And I guess bikes don't fix themselves.\"\n\"Does it get to stay in the kitchen now?\"\n\"Don't push it.\"",
+    "Finally, Maya got on and rode ahead, the bell ringing, Biscuit trotting behind. At the corner, Mr. Daniels called out, \"Go left! That's the direction Ruth always went. Toward the park.\"\nMaya turned around and rode back. \"Maybe we can work out an arrangement. You can borrow it any Sunday.\"\n\"You know,\" he said, \"that bike reminds me of her. I might take you up on that.\""
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in a style from many years ago",
+      "ru": "старомодный"
+    },
+    {
+      "text": "bee",
+      "lemma": "bee",
+      "meaning": "a small flying insect that makes honey",
+      "ru": "пчела"
+    },
+    {
+      "text": "tax",
+      "lemma": "tax",
+      "meaning": "extra money added to the price that goes to the government",
+      "ru": "налог"
+    },
+    {
+      "text": "tire",
+      "lemma": "tyre",
+      "meaning": "the rubber ring around a wheel",
+      "ru": "шина"
+    },
+    {
+      "text": "series",
+      "lemma": "series",
+      "meaning": "a group of things that come one after another",
+      "ru": "серия"
+    },
+    {
+      "text": "category",
+      "lemma": "category",
+      "meaning": "a group of people or things of the same type",
+      "ru": "категория"
+    },
+    {
+      "text": "directly",
+      "lemma": "directly",
+      "meaning": "in a straight line, without anything in between",
+      "ru": "прямо"
+    },
+    {
+      "text": "whether",
+      "lemma": "whether",
+      "meaning": "used to talk about two possibilities",
+      "ru": "будь то"
+    },
+    {
+      "text": "marriage",
+      "lemma": "marriage",
+      "meaning": "the time two people are married",
+      "ru": "брак"
+    },
+    {
+      "text": "possessions",
+      "lemma": "possession",
+      "meaning": "things that belong to a person",
+      "ru": "вещи"
+    },
+    {
+      "text": "buried",
+      "lemma": "bury",
+      "meaning": "put something deep away where nobody sees it",
+      "ru": "похоронил"
+    },
+    {
+      "text": "unfair",
+      "lemma": "unfair",
+      "meaning": "not right or equal to someone",
+      "ru": "несправедливый"
+    },
+    {
+      "text": "disliked",
+      "lemma": "dislike",
+      "meaning": "didn't like something",
+      "ru": "не любила"
+    },
+    {
+      "text": "spread",
+      "lemma": "spread",
+      "meaning": "put things out over a surface",
+      "ru": "разложил"
+    },
+    {
+      "text": "investigated",
+      "lemma": "investigate",
+      "meaning": "looked closely to find out something",
+      "ru": "осмотрел"
+    },
+    {
+      "text": "damage",
+      "lemma": "damage",
+      "meaning": "harm that breaks or ruins something",
+      "ru": "повреждение"
+    },
+    {
+      "text": "effective",
+      "lemma": "effective",
+      "meaning": "working well",
+      "ru": "действенный"
+    },
+    {
+      "text": "mental",
+      "lemma": "mental",
+      "meaning": "in your mind",
+      "ru": "мысленный"
+    },
+    {
+      "text": "connection",
+      "lemma": "connection",
+      "meaning": "a link between people or things",
+      "ru": "связь"
+    },
+    {
+      "text": "fascinating",
+      "lemma": "fascinating",
+      "meaning": "very interesting",
+      "ru": "увлекательный"
+    },
+    {
+      "text": "themselves",
+      "lemma": "themselves",
+      "meaning": "by their own action, without help",
+      "ru": "сами"
+    },
+    {
+      "text": "ahead",
+      "lemma": "ahead",
+      "meaning": "in front of someone",
+      "ru": "впереди"
+    },
+    {
+      "text": "direction",
+      "lemma": "direction",
+      "meaning": "the way you go or face",
+      "ru": "направление"
+    },
+    {
+      "text": "arrangement",
+      "lemma": "arrangement",
+      "meaning": "a plan that people agree on",
+      "ru": "договорённость"
+    },
+    {
+      "text": "reminds",
+      "lemma": "remind",
+      "meaning": "makes you think of someone or something",
+      "ru": "напоминает"
+    }
+  ],
+  "retell_points": [
+    "Maya buys an old bike with a bee on it at a yard sale",
+    "Leo says it's junk and won't let it in the kitchen",
+    "Mr. Daniels recognizes the bee his wife Ruth painted",
+    "Maya offers to give it back, but he helps her fix the tire",
+    "Maya rides it, and they agree he can borrow it on Sundays"
+  ],
+  "questions": [
+    "Do you own something second-hand that has a story? What is it?",
+    "Have you ever found out that something you bought belonged to someone else? How did you feel?",
+    "What would you do if you were Maya? Would you give the bike back?"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "paper-beats-the-app",
+  "order": 126,
+  "title": "Paper Beats the App",
+  "level": "B2",
+  "unit_id": "people-in-my-life",
+  "summary": "Maya builds a neighborhood app, and Mr. Daniels hates it. Her friend Priya tells her to stop arguing and go watch him actually do things his way.",
+  "paragraphs": [
+    "Maya looked up to Priya more than anyone else at work. Priya always had a plan, a backup plan, and a snack. So when the Elm Street neighborhood association asked Maya for a favor, she called Priya right away. \"They want an app,\" Maya said. \"For residents. You know, rehearsal times for the community orchestra, reporting broken streetlights, that kind of thing.\" \"Okay, who's going to use it?\" Priya asked. \"Everybody, I guess?\" \"Maya. 'Everybody' isn't a user.\"",
+    "Maya didn't listen. She spent the whole weekend building a super clean prototype and finished at two in the morning. On Tuesday she showed it at the community center, and most people loved it. Then Mr. Daniels held the phone at arm's length, with Biscuit asleep under his chair. \"Sorry, which one's the button? This looks like one of my crossword puzzles.\" \"It's the blue one, Mr. Daniels.\" \"Why doesn't it say 'button'? Look, I'm old-fashioned. I like paper.\"",
+    "Someone in the back whispered, \"He thinks email ended civilization.\" \"I heard that,\" Mr. Daniels said. \"And I'm not wrong.\" Everybody laughed, even Maya. But she felt pretty bad in the parking lot, so she called Priya again. \"He's basically the opposition,\" she said. \"I can't win him over.\" \"He's not the opposition. He's your best test. Did you ask him what he does when a streetlight goes out?\" \"No...\" \"So go ask him. Better yet, watch him do it.\"",
+    "The next morning Maya knocked on his door. Mr. Daniels made her a coffee and pulled out his notebook. He wrote everything in it: names, dates, phone numbers. When a streetlight went out, he called the city and waited on hold for twenty minutes. \"I'm not dumb, you know,\" he said. \"I know! Honestly, it's not about intelligence. My screen was just too busy. I should've watched how you actually do things first.\" \"Well,\" he said. \"That's a start.\"",
+    "Maya redid the whole thing that week. She made the text bigger and put a label on every button. She cut it down to three screens, and she added a \"Print this page\" button that makes a one-page flyer for the community board. Priya came over on Saturday and sat with Mr. Daniels for an hour. She has a very dry sense of humor, and he loved her.",
+    "\"If you can finish the Sunday crossword,\" Priya told him, \"you can report a streetlight.\" \"Is that a challenge?\" he asked. \"Yep.\" \"Fine. Let's see this thing.\"",
+    "At the next meeting, Mr. Daniels reported a pothole in forty seconds while everyone watched. Then he looked at his phone for a second. \"Okay,\" he said. \"It's not terrible.\" The whole room clapped, and Biscuit woke up and barked.",
+    "Two weeks later he was printing flyers for half the street. Then he sent Maya a text with a list of twelve suggestions, all numbered. Maya laughed and forwarded it to Priya. \"Welcome to design,\" Priya wrote back."
+  ],
+  "glossary": [
+    {
+      "text": "looked up to",
+      "lemma": "look up to",
+      "meaning": "respected and admired someone",
+      "ru": "уважала"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area where you live and the people in it",
+      "ru": "район"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "residents",
+      "lemma": "resident",
+      "meaning": "people who live in a particular place",
+      "ru": "жители"
+    },
+    {
+      "text": "orchestra",
+      "lemma": "orchestra",
+      "meaning": "a large group of musicians who play together",
+      "ru": "оркестр"
+    },
+    {
+      "text": "puzzles",
+      "lemma": "puzzle",
+      "meaning": "games where you solve a problem, like a crossword",
+      "ru": "головоломки"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking traditional ways, not modern ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "civilization",
+      "lemma": "civilization",
+      "meaning": "human society and its modern way of life",
+      "ru": "цивилизация"
+    },
+    {
+      "text": "opposition",
+      "lemma": "opposition",
+      "meaning": "people who are against your idea or plan",
+      "ru": "противники"
+    },
+    {
+      "text": "intelligence",
+      "lemma": "intelligence",
+      "meaning": "the ability to learn and understand things",
+      "ru": "интеллект"
+    },
+    {
+      "text": "humor",
+      "lemma": "humour",
+      "meaning": "the way someone sees and shows funny things",
+      "ru": "чувство юмора"
+    }
+  ],
+  "retell_points": [
+    "Maya builds an app for her neighborhood association",
+    "Mr. Daniels hates it and says he likes paper",
+    "Priya tells Maya to go watch him use his notebook",
+    "Maya redesigns the app with bigger text and a print button",
+    "Mr. Daniels reports a pothole, then sends twelve suggestions"
+  ],
+  "questions": [
+    "Have you ever made something that other people couldn't figure out? What happened?",
+    "Who do you look up to at work or in your life, and what do they teach you?",
+    "Do you prefer paper or apps for everyday things like lists and notes? Why?"
+  ]
+}

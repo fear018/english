@@ -1,0 +1,197 @@
+{
+  "id": "the-toaster-letter",
+  "order": 89,
+  "title": "The Toaster Letter",
+  "level": "B1",
+  "unit_id": "work-study-goals",
+  "summary": "Sam needs a paid internship, but his cover letter sounds like a robot wrote it. With help from Maya, Leo, and Mr. Daniels, he finds a better story to tell: the one about the toaster.",
+  "paragraphs": [
+    "Sunday night, Sam showed up at Maya and Leo's apartment with his laptop and a worried look. \"I have to apply for an internship by tomorrow,\" he said. \"It's with the city's environmental office. And it's paid. Like, actually paid.\"",
+    "\"Oh nice!\" Maya said. \"You've been broke since August.\" \"Since forever. But there are, like, forty other candidates, and half of them are in advanced classes. My academic advisor says I have a shot, but that's it.\"",
+    "Leo was boiling pasta and stirring a spicy sauce. \"Read us your cover letter,\" he said. \"We'll be nice.\" Sam cleared his throat. \"'I admire the city's work to protect natural resources, and I'm a hard-working individual who would be proud to represent your office.'\"",
+    "\"Stop,\" Maya said. \"That sounds like a quotation from a brochure.\" \"Honestly, it sounds like a robot wrote it,\" Leo said.",
+    "\"I tend to freeze when I write about myself,\" Sam said. \"Forget the letter for a second,\" Maya said. \"Why do you care about this stuff?\"",
+    "Sam thought about it. \"Well, for my class assignment, I had to look at a trend in our neighborhood. Every weekend, people leave old electrical stuff on the curb. Toasters, lamps, fans. Most of it still works, or it's an easy fix.\"",
+    "\"Wait, so what did you do?\" Maya asked. \"I took a few home and fixed them. My professor's theory is that people throw stuff out because repairs cost too much. But I fixed a toaster with a five-dollar part. So I concluded it's more about lifestyle. Nobody wants to deal with it.\"",
+    "Leo pointed his spoon at him. \"That's your letter.\" Sam rewrote it in an hour. On Tuesday, the city office emailed him back: interview on Thursday.",
+    "\"I'm gonna throw up,\" he told Maya. \"You need practice,\" she said. \"Ask Mr. Daniels next door. He taught English for thirty years.\"",
+    "So Sam walked over and knocked on his door. \"Can I ask you a favor?\" Ten minutes later, they were on the porch. Biscuit was lying at Sam's feet, and Mr. Daniels was holding a notepad like a real interviewer.",
+    "\"Question one,\" Mr. Daniels said. \"Tell me about yourself.\"",
+    "\"I'm an ordinary college student who really cares about the—\"",
+    "\"Stop right there,\" Mr. Daniels said. \"Ordinary students don't fix toasters.\" Biscuit barked once. \"See? Even the dog agrees.\"",
+    "Sam laughed, and the next answers got better. Despite his nerves, he managed to get through every question. \"You look engaged when you talk about the toaster,\" Mr. Daniels said. \"Talk like that throughout the whole interview.\"",
+    "On Thursday, Sam wore his one nice shirt and brought a desk lamp he'd fixed. At lunch, Maya got a text: \"She laughed at the toaster story. I think it went okay??\" On Friday, the office called. Sam got the internship.",
+    "That night, Leo made a huge dinner. Mr. Daniels came over with Biscuit and a bag of dog treats.",
+    "\"I'm not surprised,\" Mr. Daniels said. \"Biscuit gets the credit,\" Sam said, and Biscuit ate another treat."
+  ],
+  "glossary": [
+    {
+      "text": "apply",
+      "lemma": "apply",
+      "meaning": "to ask officially for a job or program",
+      "ru": "подавать заявку"
+    },
+    {
+      "text": "environmental",
+      "lemma": "environmental",
+      "meaning": "about nature and protecting it",
+      "ru": "экологический"
+    },
+    {
+      "text": "candidates",
+      "lemma": "candidate",
+      "meaning": "people who are trying to get a job",
+      "ru": "кандидаты"
+    },
+    {
+      "text": "advanced",
+      "lemma": "advanced",
+      "meaning": "at a higher, more difficult level",
+      "ru": "продвинутый"
+    },
+    {
+      "text": "academic",
+      "lemma": "academic",
+      "meaning": "about school and studying",
+      "ru": "учебный"
+    },
+    {
+      "text": "boiling",
+      "lemma": "boil",
+      "meaning": "heating water until it bubbles",
+      "ru": "варить"
+    },
+    {
+      "text": "spicy",
+      "lemma": "spicy",
+      "meaning": "with a hot, strong flavor",
+      "ru": "острый"
+    },
+    {
+      "text": "admire",
+      "lemma": "admire",
+      "meaning": "to respect and like someone or something",
+      "ru": "восхищаться"
+    },
+    {
+      "text": "resources",
+      "lemma": "resource",
+      "meaning": "useful things from nature, like water or trees",
+      "ru": "ресурсы"
+    },
+    {
+      "text": "individual",
+      "lemma": "individual",
+      "meaning": "one person",
+      "ru": "человек, личность"
+    },
+    {
+      "text": "represent",
+      "lemma": "represent",
+      "meaning": "to speak or act for a group or place",
+      "ru": "представлять"
+    },
+    {
+      "text": "quotation",
+      "lemma": "quotation",
+      "meaning": "words copied from a book or other text",
+      "ru": "цитата"
+    },
+    {
+      "text": "tend",
+      "lemma": "tend",
+      "meaning": "to usually do something",
+      "ru": "обычно, склонен"
+    },
+    {
+      "text": "assignment",
+      "lemma": "assignment",
+      "meaning": "a task or homework from a teacher",
+      "ru": "задание"
+    },
+    {
+      "text": "trend",
+      "lemma": "trend",
+      "meaning": "something many people start doing more",
+      "ru": "тенденция"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "electrical",
+      "lemma": "electrical",
+      "meaning": "using or related to electricity",
+      "ru": "электрический"
+    },
+    {
+      "text": "theory",
+      "lemma": "theory",
+      "meaning": "an idea that tries to explain something",
+      "ru": "теория"
+    },
+    {
+      "text": "concluded",
+      "lemma": "conclude",
+      "meaning": "decided something after thinking about the facts",
+      "ru": "сделал вывод"
+    },
+    {
+      "text": "lifestyle",
+      "lemma": "lifestyle",
+      "meaning": "the way a person lives every day",
+      "ru": "образ жизни"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do to help someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "ordinary",
+      "lemma": "ordinary",
+      "meaning": "normal, not special",
+      "ru": "обычный"
+    },
+    {
+      "text": "Despite",
+      "lemma": "despite",
+      "meaning": "even though something is true",
+      "ru": "несмотря на"
+    },
+    {
+      "text": "managed",
+      "lemma": "manage",
+      "meaning": "was able to do something difficult",
+      "ru": "сумел"
+    },
+    {
+      "text": "engaged",
+      "lemma": "engaged",
+      "meaning": "very interested and involved",
+      "ru": "увлечённый"
+    },
+    {
+      "text": "throughout",
+      "lemma": "throughout",
+      "meaning": "during the whole time of something",
+      "ru": "на протяжении"
+    }
+  ],
+  "retell_points": [
+    "Sam needs to apply for a paid internship, but his cover letter sounds fake",
+    "Maya and Leo ask why he cares, and he tells the toaster story",
+    "He rewrites the letter and gets an interview",
+    "Mr. Daniels helps him practice on the porch with Biscuit",
+    "Sam brings a fixed lamp to the interview and gets the job"
+  ],
+  "questions": [
+    "Have you ever had to write about yourself for a job or a school? Was it hard?",
+    "Who would you ask to help you practice for an interview?",
+    "What would you do if you found a broken toaster on the curb? Would you try to fix it?"
+  ]
+}

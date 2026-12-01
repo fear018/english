@@ -1,0 +1,176 @@
+{
+  "id": "biscuits-spot",
+  "order": 109,
+  "title": "Biscuit's Spot",
+  "level": "B1",
+  "unit_id": "work-study-goals",
+  "summary": "Maya takes a night class in urban design and picks a hot, benchless bus stop as her final project. A flat tire almost ruins her big presentation, but Mr. Daniels and Biscuit save the day.",
+  "paragraphs": [
+    "Maya's goal for this year was pretty simple: learn something new that had nothing to do with work. So in January, she signed up for a night class at the community college. It was called Intro to Urban Design.",
+    "On the first night, her teacher, Ms. Ortiz, said, \"Your final project is to pick one problem in your neighborhood and analyze it. Then you present a fix. Make it real. No dream cities.\"",
+    "Maya loved the class. She was already on chapter four of the textbook, and she'd figured out that architecture wasn't only about fancy buildings. It was about how people use a space. But she was having difficulty picking a project.",
+    "Then, one hot Saturday, she saw Mr. Daniels at the bus stop on Elm Street. He was standing in the sun with Biscuit. \"Why aren't you sitting?\" she asked. \"There's no bench,\" he said. \"And no shade. Biscuit's been lying on the hot ground. Poor guy.\" Biscuit looked at Maya like he agreed.",
+    "\"Mr. Daniels, can I ask you a favor? I think this stop is my project.\" \"Sure. But I'm going to grade you,\" he said. \"Old habit. I used to teach.\"",
+    "For three weeks, Maya spent every free hour at that stop. She counted riders and took photos. Mr. Daniels offered to help, and he showed up with an old-fashioned clipboard and made tally marks. \"Paper never runs out of battery,\" he said. Her friend Priya, being Priya, made a spreadsheet.",
+    "One night, Maya showed Priya the numbers. \"The city claims this is a low-use stop,\" Maya said. \"That's why there's no bench. The cutoff is forty riders a day, and we only get thirty-one.\" \"Is that a law?\"",
+    "\"It's a city rule. But think about it. Nobody wants to wait there, so ridership stays low. Low ridership is just a symptom.\" \"Oh, I get it. No bench, so fewer riders, so no bench.\" \"Exactly. And not everyone has equal access to the bus. Mr. Daniels can't stand that long.\"",
+    "On presentation night, Maya left late, as usual. Halfway there, her bike tire went flat. \"Oh no. No, no, no.\" She called Mr. Daniels. Ten minutes later, he pulled up in his old Buick with Biscuit in the back seat. \"Hop in,\" he said. \"Hurry, please! Someone from city management is coming tonight.\" \"I'll drive exactly the speed limit,\" he said. \"Safety first.\"",
+    "They got there just as Ms. Ortiz called her name. Maya could barely breathe, but she walked up anyway. Her first slide was a photo of Biscuit lying on the hot ground with his tongue out. Everybody laughed.",
+    "\"This is my primary user,\" Maya said. \"In a climate like Austin's, shade isn't a luxury. A bench and a little roof could prevent a lot of misery and get more people on the bus.\"",
+    "The woman from city management raised her hand. \"Do you have numbers to back that up?\" \"Priya made a spreadsheet,\" Maya said. \"It's very organized.\"",
+    "Two months later, the stop had a bench and a small roof. Previously, it had nothing but a pole. The city called it a pilot, and it even used Maya's report as a reference for two other stops.",
+    "\"The city built the bench, but we made the sign ourselves,\" Maya told Priya. It said \"Biscuit's Spot.\" \"Every good project needs one strong element,\" Ms. Ortiz told her. \"Yours was a dog.\" Mr. Daniels sat down, patted the bench, and said, \"A-plus.\""
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look at something closely to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "chapter",
+      "lemma": "chapter",
+      "meaning": "one main part of a book",
+      "ru": "глава"
+    },
+    {
+      "text": "architecture",
+      "lemma": "architecture",
+      "meaning": "the design of buildings and spaces",
+      "ru": "архитектура"
+    },
+    {
+      "text": "difficulty",
+      "lemma": "difficulty",
+      "meaning": "a problem or something hard to do",
+      "ru": "трудность"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern; from an older style",
+      "ru": "старомодный"
+    },
+    {
+      "text": "claims",
+      "lemma": "claim",
+      "meaning": "says something is true, without proof",
+      "ru": "утверждает"
+    },
+    {
+      "text": "limit",
+      "lemma": "limit",
+      "meaning": "the highest number or amount allowed",
+      "ru": "предел"
+    },
+    {
+      "text": "law",
+      "lemma": "law",
+      "meaning": "an official rule made by the government",
+      "ru": "закон"
+    },
+    {
+      "text": "symptom",
+      "lemma": "symptom",
+      "meaning": "a sign that shows a bigger problem",
+      "ru": "симптом"
+    },
+    {
+      "text": "equal",
+      "lemma": "equal",
+      "meaning": "the same for everyone",
+      "ru": "равный"
+    },
+    {
+      "text": "access",
+      "lemma": "access",
+      "meaning": "the ability to use or reach something",
+      "ru": "доступ"
+    },
+    {
+      "text": "tire",
+      "lemma": "tyre",
+      "meaning": "the rubber ring around a wheel",
+      "ru": "шина"
+    },
+    {
+      "text": "management",
+      "lemma": "management",
+      "meaning": "the people who run an organization",
+      "ru": "руководство"
+    },
+    {
+      "text": "primary",
+      "lemma": "primary",
+      "meaning": "main, most important",
+      "ru": "основной"
+    },
+    {
+      "text": "climate",
+      "lemma": "climate",
+      "meaning": "the usual weather in a place",
+      "ru": "климат"
+    },
+    {
+      "text": "prevent",
+      "lemma": "prevent",
+      "meaning": "stop something from happening",
+      "ru": "предотвратить"
+    },
+    {
+      "text": "previously",
+      "lemma": "previously",
+      "meaning": "before now",
+      "ru": "раньше"
+    },
+    {
+      "text": "pilot",
+      "lemma": "pilot",
+      "meaning": "a small test of a new idea",
+      "ru": "пробный проект"
+    },
+    {
+      "text": "reference",
+      "lemma": "reference",
+      "meaning": "something you use as an example or source",
+      "ru": "образец"
+    },
+    {
+      "text": "ourselves",
+      "lemma": "ourselves",
+      "meaning": "we did it, not someone else",
+      "ru": "сами"
+    },
+    {
+      "text": "element",
+      "lemma": "element",
+      "meaning": "one important part of something",
+      "ru": "элемент"
+    }
+  ],
+  "retell_points": [
+    "Maya takes a night class and has to pick a project",
+    "She sees Mr. Daniels and Biscuit at a bus stop with no bench",
+    "She counts riders with Mr. Daniels and Priya",
+    "Her bike tire goes flat, and Mr. Daniels drives her to class",
+    "Her presentation works, and the city builds a bench"
+  ],
+  "questions": [
+    "Have you ever taken a class just for fun? What was it?",
+    "What would you change in your own neighborhood if you could?",
+    "Have you ever been late for something important? What happened?"
+  ]
+}

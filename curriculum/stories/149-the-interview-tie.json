@@ -1,0 +1,157 @@
+{
+  "id": "the-interview-tie",
+  "order": 149,
+  "title": "The Interview Tie",
+  "level": "B1",
+  "unit_id": "work-study-goals",
+  "summary": "Sam is broke and really needs a weekend job at the history museum, but he's shy and freezes up in interviews. With help from Maya, Leo, and Mr. Daniels, he finds a real answer to give.",
+  "paragraphs": [
+    "Sam called Maya on Sunday night. \"I found a job on the student union website,\" he said. \"It's at the history museum downtown. Weekend shifts, front desk.\"\n\"Sam, that's great!\" Maya said. \"So what's the catch?\"\n\"I'd be responsible for greeting people, checking bags, and helping with security. And the interview is Tuesday. You know how shy I get.\"",
+    "He came over Monday night with his resume. Leo was cooking pasta, and the whole apartment smelled like garlic. Maya scanned the page and made a face.\n\"It's pretty short,\" she said. \"Where's your employment history?\"\n\"I've only had one job. I washed dishes for two summers.\"\n\"That counts! It shows you can work hard.\"\n\"I can relate,\" Leo said, stirring the sauce. \"I get nervous before every new shift. Just practice out loud.\"",
+    "So they walked next door to Mr. Daniels. He was sitting on his porch with Biscuit, and he got excited right away.\n\"A mock interview? I love it. I've hired a lot of teachers, you know. Sit down. My policy is simple: I don't go easy on anybody.\"\nNaturally, Biscuit barked, like he agreed.",
+    "\"Tell me about yourself,\" Mr. Daniels said.\n\"Um, I'm a student. I like, you know, stuff.\"\n\"Ah. That's slightly vague. Why do you want to work at the museum?\"\n\"Because I need money?\"\nMaya covered her face. Mr. Daniels just laughed. \"Honest, but don't say that. Tell me something real. Just try to remain calm and think.\"",
+    "Sam took a breath. \"Okay. Last year I watched a documentary about the museum. There's this sculpture in the lobby, a worker with a hammer, and I've always wondered who made it.\"\n\"Now that's real,\" Mr. Daniels said. \"Say that, and smile. Your manner matters as much as your words.\" Then he went inside and came back with a green tie. \"It's a little old-fashioned, but it's a good one.\"\n\"Ties are kind of a trend again,\" Maya said. \"Wear it.\"",
+    "On Tuesday, Maya kept checking her phone at work. Around noon, Sam texted: \"Done. I think it went okay??\"\nHe told her everything later. The manager, Ms. Lopez, said they employ about forty people, and most of them are college students. Then she asked, \"Do you have a favorite piece in the museum?\"\nSam didn't freeze. \"The bronze worker in the lobby,\" he said. \"It's a mixture of metals, right? I read that the artist used old train parts. And I really like the quiet atmosphere here. It feels like a place where people slow down.\"",
+    "Ms. Lopez smiled. \"Almost nobody asks about that sculpture. Or even knows about it. Are you free this Saturday?\"\nThat night, Sam called Maya again, almost shouting. \"I got it! I start Saturday!\"\n\"No way! I'm so glad!\"\nMr. Daniels came over to hear the news. \"History museum, historical tie,\" he said proudly.\n\"First paycheck, dinner's on me,\" Sam said.\n\"Don't worry about that,\" Leo said, holding up a spoon. \"Tonight, the pasta's on me.\""
+  ],
+  "glossary": [
+    {
+      "text": "union",
+      "lemma": "union",
+      "meaning": "a student organization or club building at a college",
+      "ru": "студенческий союз"
+    },
+    {
+      "text": "responsible",
+      "lemma": "responsible",
+      "meaning": "having the job or duty to take care of something",
+      "ru": "ответственный"
+    },
+    {
+      "text": "security",
+      "lemma": "security",
+      "meaning": "keeping a place and the people in it safe",
+      "ru": "охрана"
+    },
+    {
+      "text": "shy",
+      "lemma": "shy",
+      "meaning": "nervous and quiet around other people",
+      "ru": "застенчивый"
+    },
+    {
+      "text": "scanned",
+      "lemma": "scan",
+      "meaning": "looked over something quickly",
+      "ru": "просмотрел"
+    },
+    {
+      "text": "employment",
+      "lemma": "employment",
+      "meaning": "jobs you have had; work",
+      "ru": "трудовой опыт"
+    },
+    {
+      "text": "relate",
+      "lemma": "relate",
+      "meaning": "understand a feeling because you have felt it too",
+      "ru": "понимать, быть знакомым"
+    },
+    {
+      "text": "policy",
+      "lemma": "policy",
+      "meaning": "a rule or way of doing things",
+      "ru": "правило, принцип"
+    },
+    {
+      "text": "Naturally",
+      "lemma": "naturally",
+      "meaning": "of course; as you would expect",
+      "ru": "естественно"
+    },
+    {
+      "text": "slightly",
+      "lemma": "slightly",
+      "meaning": "a little bit",
+      "ru": "немного"
+    },
+    {
+      "text": "Remain",
+      "lemma": "remain",
+      "meaning": "stay in the same state",
+      "ru": "оставаться"
+    },
+    {
+      "text": "documentary",
+      "lemma": "documentary",
+      "meaning": "a movie that shows real facts about a topic",
+      "ru": "документальный фильм"
+    },
+    {
+      "text": "sculpture",
+      "lemma": "sculpture",
+      "meaning": "a piece of art made from metal, stone, or clay",
+      "ru": "скульптура"
+    },
+    {
+      "text": "manner",
+      "lemma": "manner",
+      "meaning": "the way you act or speak",
+      "ru": "манера"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an older style; not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "trend",
+      "lemma": "trend",
+      "meaning": "something that is becoming popular",
+      "ru": "тренд"
+    },
+    {
+      "text": "employ",
+      "lemma": "employ",
+      "meaning": "to give someone a job and pay them",
+      "ru": "нанимать"
+    },
+    {
+      "text": "mixture",
+      "lemma": "mixture",
+      "meaning": "something made of different things put together",
+      "ru": "смесь"
+    },
+    {
+      "text": "atmosphere",
+      "lemma": "atmosphere",
+      "meaning": "the feeling of a place",
+      "ru": "атмосфера"
+    },
+    {
+      "text": "glad",
+      "lemma": "glad",
+      "meaning": "happy about something",
+      "ru": "рад"
+    },
+    {
+      "text": "Historical",
+      "lemma": "historical",
+      "meaning": "about the past or history",
+      "ru": "исторический"
+    }
+  ],
+  "retell_points": [
+    "Sam finds a museum job but is nervous about the interview",
+    "Maya and Leo help with his resume",
+    "Mr. Daniels runs a mock interview and Sam gives a bad answer",
+    "Sam finds a real answer about the sculpture and wears Mr. Daniels's tie",
+    "Sam gets the job and the friends celebrate"
+  ],
+  "questions": [
+    "Have you ever been nervous before a job or school interview? What did you do?",
+    "What would you say if someone asked you, \"Why do you want this job?\"",
+    "Who helps you when you're getting ready for something important?"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "the-permit-was-for-last-saturday",
+  "order": 108,
+  "title": "The Permit Was for Last Saturday",
+  "level": "B2",
+  "unit_id": "travel-and-trips",
+  "summary": "Maya has one job on a hiking trip with Priya: book the camping permit. She picks the wrong date, and the two friends have to come up with a Plan B in the Texas desert.",
+  "paragraphs": [
+    "Maya and Priya had been planning a weekend in Guadalupe Mountains National Park for months. It was part of Priya's long-term goal to hike every national park in Texas. Priya handled the gear, the food, and the route, which she'd mapped out with scary accuracy. Maya had one job: book the camping permit. \"Do it today,\" Priya told her. \"The park's popularity has gone crazy. Permits sell out fast.\" \"On it,\" Maya said. She did it that night at 1 a.m., half asleep.",
+    "The drive from Austin took eight hours. Maya was constantly playing the audio tour she'd downloaded on her phone. \"Listen to this. There used to be a stagecoach stop right here!\" Priya just smiled and kept driving.",
+    "On Friday afternoon, they walked into the ranger station. The ranger, a guy named Dave, typed for a minute and frowned. \"Hmm. I've got your permit for last Saturday.\" \"Last Saturday?\" Priya said slowly. \"It wasn't deliberate, I swear,\" Maya said. \"I'm so sorry. I was super tired.\"",
+    "\"I wish I could help,\" Dave said. \"But the backcountry has a capacity of twenty people a night, and every spot is taken. The regulations are really strict.\" \"I'll pay whatever sum you want,\" Maya said. Dave laughed. \"It's not about money. We only distribute permits online, so I can't just print you one.\" Maya made one last attempt. \"Is it legal to sleep in the car?\" \"Not in the park.\"",
+    "Priya rubbed her face. \"Eight hours, Maya.\" \"I know,\" Maya said, throwing up her hands in defeat.",
+    "Dave pulled out a trail map. \"Day hikes don't need a permit. And McKittrick Canyon is beautiful right now. The sign-in at the trailhead is voluntary, but I'd do it.\" So instead of a tent, they ended up in a tiny motel in town. For dinner, they found an old-fashioned diner with red booths. The waitress heard the whole story and laughed. \"Go up to the ridge for sunset,\" she told them. \"Tourists never do.\"",
+    "The next day, the canyon was full of fall colors. They passed a Scout troop singing really badly, and Maya laughed so hard she almost dropped her water. At sunset, they climbed the ridge, and the whole desert seemed to transform. The rocks went orange, then pink, then purple.",
+    "Later, they stood there in the dark. There were so many stars it felt like the whole universe was out there. \"Okay,\" Priya said quietly. \"The outcome was better than the plan.\" \"Is that supposed to be a metaphor?\" Maya asked. \"No. It's just true. I'm still mad, though.\" \"You're smiling.\" \"Next time, I book the permit.\" \"Deal.\""
+  ],
+  "glossary": [
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "planned for a long time into the future",
+      "ru": "долгосрочный"
+    },
+    {
+      "text": "accuracy",
+      "lemma": "accuracy",
+      "meaning": "being exactly correct and careful",
+      "ru": "точность"
+    },
+    {
+      "text": "permit",
+      "lemma": "permit",
+      "meaning": "an official paper that allows you to do something",
+      "ru": "разрешение"
+    },
+    {
+      "text": "popularity",
+      "lemma": "popularity",
+      "meaning": "when many people like something or want to go there",
+      "ru": "популярность"
+    },
+    {
+      "text": "constantly",
+      "lemma": "constantly",
+      "meaning": "all the time, again and again",
+      "ru": "постоянно"
+    },
+    {
+      "text": "audio",
+      "lemma": "audio",
+      "meaning": "recorded sound you listen to, like a tour",
+      "ru": "аудио"
+    },
+    {
+      "text": "deliberate",
+      "lemma": "deliberate",
+      "meaning": "done on purpose",
+      "ru": "намеренный"
+    },
+    {
+      "text": "capacity",
+      "lemma": "capacity",
+      "meaning": "the maximum number of people allowed",
+      "ru": "вместимость"
+    },
+    {
+      "text": "regulations",
+      "lemma": "regulation",
+      "meaning": "official rules",
+      "ru": "правила"
+    },
+    {
+      "text": "sum",
+      "lemma": "sum",
+      "meaning": "an amount of money",
+      "ru": "сумма"
+    },
+    {
+      "text": "distribute",
+      "lemma": "distribute",
+      "meaning": "to give out or hand out officially",
+      "ru": "выдавать"
+    },
+    {
+      "text": "attempt",
+      "lemma": "attempt",
+      "meaning": "a try to do something",
+      "ru": "попытка"
+    },
+    {
+      "text": "legal",
+      "lemma": "legal",
+      "meaning": "allowed by law",
+      "ru": "законный"
+    },
+    {
+      "text": "defeat",
+      "lemma": "defeat",
+      "meaning": "losing or giving up (in defeat = giving up)",
+      "ru": "поражение"
+    },
+    {
+      "text": "voluntary",
+      "lemma": "voluntary",
+      "meaning": "not required, you choose to do it",
+      "ru": "добровольный"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in a traditional style from the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "troop",
+      "lemma": "troop",
+      "meaning": "a group of Scouts",
+      "ru": "отряд скаутов"
+    },
+    {
+      "text": "transformed",
+      "lemma": "transform",
+      "meaning": "changed completely",
+      "ru": "преобразился"
+    },
+    {
+      "text": "universe",
+      "lemma": "universe",
+      "meaning": "all of space and everything in it",
+      "ru": "вселенная"
+    },
+    {
+      "text": "outcome",
+      "lemma": "outcome",
+      "meaning": "the final result",
+      "ru": "итог"
+    },
+    {
+      "text": "metaphor",
+      "lemma": "metaphor",
+      "meaning": "a phrase where one thing stands for another idea",
+      "ru": "метафора"
+    }
+  ],
+  "retell_points": [
+    "Maya books the camping permit late at night",
+    "They drive eight hours to the park",
+    "The ranger says the permit is for last Saturday",
+    "They can't camp, so they do day hikes and stay in a motel",
+    "The sunset hike turns out better than the plan"
+  ],
+  "questions": [
+    "Have you ever made a mistake that messed up a trip? What happened?",
+    "Do you like to plan everything like Priya, or go with the flow like Maya?",
+    "What would you do if your plans fell apart the night before a trip?"
+  ]
+}

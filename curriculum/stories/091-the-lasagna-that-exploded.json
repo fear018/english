@@ -1,0 +1,161 @@
+{
+  "id": "the-lasagna-that-exploded",
+  "order": 91,
+  "title": "The Lasagna That Exploded",
+  "level": "B1",
+  "unit_id": "food-and-cooking",
+  "summary": "Maya wants to impress everyone at the neighborhood potluck with a homemade lasagna. Then her blender sends hot tomato sauce all over the kitchen, and Mr. Daniels shows up to save the day.",
+  "paragraphs": [
+    "Maya signed up for the neighborhood potluck on Saturday, and this year she wasn't bringing chips. \"I'm making a real lasagna,\" she told Leo the night before. \"From scratch.\" She'd found a cooking channel with a million subscribers. \"How hard can it be?\"",
+    "Leo just smiled and went to work. He had a night shift at the ER.",
+    "At the store, Maya spent forty minutes in the pasta aisle. There was a huge range of noodles, and she had no idea which ones to get. She finally asked a staff member, and he pointed her to the right box. She also grabbed some imported Italian tomatoes, because the guy on the channel said they were a must.",
+    "Back home, she cooked the tomatoes with garlic and onions. Then she poured the hot mixture into the blender. \"The video said to blend it,\" she said to nobody. She put the lid on and hit the button.",
+    "The lid shot off, and the sauce exploded. It hit the ceiling, the cabinets, the window, and her favorite white shirt.",
+    "That's when Leo walked in, still in his scrubs. He stopped in the doorway. \"Maya? Is that blood?\"",
+    "\"It's tomato sauce!\"",
+    "\"Oh, thank goodness.\" He looked up at the ceiling and tilted his head, like he was analyzing it. \"Hot sauce, no lid. Well, that was educational.\"",
+    "\"Not helping, Leo.\"",
+    "Then someone knocked, and Mr. Daniels from next door came in with his dog, Biscuit. \"I heard a scream. Is everybody okay?\" He looked around the kitchen and laughed. \"Ah, I see. My wife made a historic mess just like this back in 1989.\"",
+    "\"Please tell me you know how to fix it,\" Maya said.",
+    "\"I do. First, do me a favor and put the blender away. We're doing this the old-fashioned way.\" He showed her how to cook the sauce slowly in a pot and mash the tomatoes with a fork. Leo, who loves cooking, perked up fast and took over the cheese. He also fixed her noodles, which were a little too soft. They built the lasagna layer by layer: noodles, sauce, cheese, and again. Biscuit sat by the stove and watched every move.",
+    "Cleaning the ceiling took two hours and gave Maya a pain in her neck. \"Well, I've come to one conclusion,\" she said. \"I'm not a chef.\"",
+    "\"Not necessarily,\" Mr. Daniels said. \"You were determined, and that counts. Honestly, it was a very ambitious first try.\"",
+    "At the potluck, the lasagna was gone in ten minutes. A woman from down the street asked for the recipe. Maya looked at Leo and Mr. Daniels and grinned. \"To summarize: use a pot, not a blender, and ask your neighbor.\"",
+    "\"And you earned some serious points today,\" Leo said.",
+    "That night, Maya got home and saw one small red spot still on the ceiling. She decided to leave it there as a reminder."
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area where you live and the people near you",
+      "ru": "район"
+    },
+    {
+      "text": "channel",
+      "lemma": "channel",
+      "meaning": "an account on a video site with many videos",
+      "ru": "канал"
+    },
+    {
+      "text": "range",
+      "lemma": "range",
+      "meaning": "a wide choice of different things",
+      "ru": "выбор"
+    },
+    {
+      "text": "staff",
+      "lemma": "staff",
+      "meaning": "people who work at a store or place",
+      "ru": "сотрудник"
+    },
+    {
+      "text": "imported",
+      "lemma": "import",
+      "meaning": "brought in from another country",
+      "ru": "импортный"
+    },
+    {
+      "text": "mixture",
+      "lemma": "mixture",
+      "meaning": "different things mixed together",
+      "ru": "смесь"
+    },
+    {
+      "text": "exploded",
+      "lemma": "explode",
+      "meaning": "burst suddenly and loudly with force",
+      "ru": "взорвался"
+    },
+    {
+      "text": "analyzing",
+      "lemma": "analyse",
+      "meaning": "looking at something carefully to understand it",
+      "ru": "изучая"
+    },
+    {
+      "text": "educational",
+      "lemma": "educational",
+      "meaning": "teaching you something useful",
+      "ru": "поучительный"
+    },
+    {
+      "text": "historic",
+      "lemma": "historic",
+      "meaning": "very big or famous, said here as a joke",
+      "ru": "исторический"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a small act of help for someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "done in a traditional way, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "layer",
+      "lemma": "layer",
+      "meaning": "one flat level on top of another",
+      "ru": "слой"
+    },
+    {
+      "text": "pain",
+      "lemma": "pain",
+      "meaning": "the feeling when part of your body hurts",
+      "ru": "боль"
+    },
+    {
+      "text": "conclusion",
+      "lemma": "conclusion",
+      "meaning": "what you decide after thinking about something",
+      "ru": "вывод"
+    },
+    {
+      "text": "necessarily",
+      "lemma": "necessarily",
+      "meaning": "in every case, always (used with not)",
+      "ru": "обязательно"
+    },
+    {
+      "text": "determined",
+      "lemma": "determined",
+      "meaning": "not giving up, wanting to succeed",
+      "ru": "решительный"
+    },
+    {
+      "text": "ambitious",
+      "lemma": "ambitious",
+      "meaning": "trying to do something big or hard",
+      "ru": "амбициозный"
+    },
+    {
+      "text": "summarize",
+      "lemma": "summarize",
+      "meaning": "say the main points in a short way",
+      "ru": "подвести итог"
+    },
+    {
+      "text": "earned",
+      "lemma": "earn",
+      "meaning": "got something because of what you did",
+      "ru": "заработала"
+    }
+  ],
+  "retell_points": [
+    "Maya decides to make homemade lasagna for the neighborhood potluck",
+    "She puts hot sauce in the blender and it explodes all over the kitchen",
+    "Leo comes home and Mr. Daniels comes over to check on the noise",
+    "Mr. Daniels teaches them the old-fashioned way to make the sauce and lasagna",
+    "Everyone loves the lasagna at the potluck, and Maya keeps one red spot on the ceiling"
+  ],
+  "questions": [
+    "Have you ever had a big cooking fail? What happened?",
+    "Do you like to follow a recipe from a video, or ask a friend or family member for help?",
+    "What dish would you bring to a potluck in your neighborhood?"
+  ]
+}

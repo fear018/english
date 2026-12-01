@@ -1,0 +1,175 @@
+{
+  "id": "the-bell-at-6-30",
+  "order": 101,
+  "title": "The Bell at 6:30",
+  "level": "B1",
+  "unit_id": "daily-routine",
+  "summary": "Maya wants to stop hitting snooze, so she starts a morning walk with Mr. Daniels and Biscuit. His wake-up plan wakes up the whole street, and then things take a funny turn.",
+  "paragraphs": [
+    "Maya had a snooze problem. Every morning, her alarm went off at 6:30, and she hit snooze five times. Then she woke up in a panic, ran around the apartment, and left late. Again.",
+    "\"It's a cycle,\" she told Leo. He had just gotten home from a night shift at the ER and was making eggs with his eyes half closed. \"I read a column online. It said a short morning walk really helps you wake up. There's a scientific study and everything. Daylight has a big impact on your sleep.\"",
+    "\"So do it,\" Leo said. \"And stop analyzing it. My policy is no snoozing. Period.\"",
+    "\"Okay, a snooze ban. I like it.\"",
+    "Next door, Mr. Daniels was on his porch with Biscuit, like always. \"Walk with us,\" he said when she asked. \"We leave at 6:45, rain or shine. Forty years of teaching, and I was never late once.\" He gave her a look. \"I have a simple belief: mornings belong to people who show up.\"",
+    "\"I'll be there,\" Maya said. \"I'll just combine it with coffee. Coffee is essential.\"",
+    "On day one, she showed up at 6:58 with one shoe untied. Mr. Daniels was already coming back up the street. \"Ah, here comes the athlete!\" he said. Biscuit was on his best behavior and just wagged his tail.",
+    "On day two, she was late again. \"Tomorrow,\" Mr. Daniels said, \"I'll wake you up myself.\" He held up a brass bell. It was old-fashioned and kind of heavy. \"It originally belonged to my classroom.\"",
+    "\"Please don't,\" Maya said. But at 6:30 the next morning, there it was. DING! DING! DING! He was standing outside her window, ringing the bell like it was the last day of school. Biscuit howled in protest.",
+    "Maya jumped out of bed and stubbed her toe on the dresser. \"Ow! I'm up! I'm up!\" Lights came on all over the neighborhood. Leo walked up to the building, back from work, laughing so hard he could barely talk. \"I'm the one suffering here when you two do this,\" he said. \"I just want to sleep!\"",
+    "The next morning, Maya woke up at 6:20, before any bell. She had to force herself out of bed, but she did it. She got dressed and walked outside. It was a pleasant morning, cool and quiet. But nobody was on the porch.",
+    "She knocked on Mr. Daniels's door. After a minute, he opened it in his pajamas, with his hair going in every direction.",
+    "\"I overslept,\" he said.",
+    "\"No way!\"",
+    "\"Don't tell the neighborhood.\" Behind him, Biscuit looked totally content on the couch. He had no plans to move.",
+    "Maya grinned. \"Give me the bell.\"",
+    "\"Why?\"",
+    "\"Because tomorrow, I'm waking you up. You're a good listener, right?\"",
+    "Mr. Daniels laughed and handed it over. \"Fair enough.\""
+  ],
+  "glossary": [
+    {
+      "text": "cycle",
+      "lemma": "cycle",
+      "meaning": "a pattern that keeps repeating again and again",
+      "ru": "замкнутый круг"
+    },
+    {
+      "text": "column",
+      "lemma": "column",
+      "meaning": "a short article in a newspaper or website",
+      "ru": "колонка"
+    },
+    {
+      "text": "scientific",
+      "lemma": "scientific",
+      "meaning": "based on science and research",
+      "ru": "научный"
+    },
+    {
+      "text": "impact",
+      "lemma": "impact",
+      "meaning": "a strong effect on something",
+      "ru": "влияние"
+    },
+    {
+      "text": "analyzing",
+      "lemma": "analyse",
+      "meaning": "thinking about something very carefully, maybe too much",
+      "ru": "анализировать"
+    },
+    {
+      "text": "policy",
+      "lemma": "policy",
+      "meaning": "a rule or plan you choose to follow",
+      "ru": "правило"
+    },
+    {
+      "text": "ban",
+      "lemma": "ban",
+      "meaning": "a rule that says you can't do something",
+      "ru": "запрет"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area and people around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "belief",
+      "lemma": "belief",
+      "meaning": "something you think is true or important",
+      "ru": "убеждение"
+    },
+    {
+      "text": "combine",
+      "lemma": "combine",
+      "meaning": "to do two things together",
+      "ru": "совмещать"
+    },
+    {
+      "text": "essential",
+      "lemma": "essential",
+      "meaning": "very important, something you really need",
+      "ru": "необходимый"
+    },
+    {
+      "text": "athlete",
+      "lemma": "athlete",
+      "meaning": "a person who is very good at sports (said as a joke here)",
+      "ru": "спортсмен"
+    },
+    {
+      "text": "behavior",
+      "lemma": "behaviour",
+      "meaning": "the way a person or animal acts",
+      "ru": "поведение"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from the past, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "originally",
+      "lemma": "originally",
+      "meaning": "at the beginning, before things changed",
+      "ru": "изначально"
+    },
+    {
+      "text": "protest",
+      "lemma": "protest",
+      "meaning": "a way of showing you don't like something",
+      "ru": "протест"
+    },
+    {
+      "text": "toe",
+      "lemma": "toe",
+      "meaning": "one of the five small parts at the end of your foot",
+      "ru": "палец ноги"
+    },
+    {
+      "text": "suffer",
+      "lemma": "suffer",
+      "meaning": "to feel pain or have a hard time",
+      "ru": "страдать"
+    },
+    {
+      "text": "force",
+      "lemma": "force",
+      "meaning": "to make yourself do something hard",
+      "ru": "заставлять"
+    },
+    {
+      "text": "pleasant",
+      "lemma": "pleasant",
+      "meaning": "nice and enjoyable",
+      "ru": "приятный"
+    },
+    {
+      "text": "content",
+      "lemma": "content",
+      "meaning": "happy and relaxed, not wanting anything else",
+      "ru": "довольный"
+    },
+    {
+      "text": "listener",
+      "lemma": "listener",
+      "meaning": "a person who listens",
+      "ru": "слушатель"
+    }
+  ],
+  "retell_points": [
+    "Maya hits snooze every morning and is always late",
+    "She decides to start a morning walk with Mr. Daniels and Biscuit",
+    "She is late twice, so Mr. Daniels wakes her up with a loud bell",
+    "Maya wakes up early on her own, but Mr. Daniels overslept",
+    "She takes the bell to wake him up the next day"
+  ],
+  "questions": [
+    "Do you hit snooze in the morning, or do you get up right away?",
+    "Have you ever tried to build a new morning habit? How did it go?",
+    "What would you do if a neighbor woke you up with a bell?"
+  ]
+}

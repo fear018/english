@@ -1,0 +1,182 @@
+{
+  "id": "the-kitchen-charger-experiment",
+  "order": 90,
+  "title": "The Kitchen Charger Experiment",
+  "level": "B2",
+  "unit_id": "health-and-habits",
+  "summary": "Maya can't stop scrolling in bed, so she tries charging her phone in the kitchen. Her first night doesn't go as planned, but with some help from Leo and Mr. Daniels, things start to improve.",
+  "paragraphs": [
+    "Maya had been sleeping badly for two weeks. Every night she'd get in bed, scroll \"for five minutes,\" and then look up and it was 1 a.m. By Thursday she was yawning through every meeting at the workplace, and her creativity was gone. She stared at a blank screen for an hour and couldn't even pick a button color.",
+    "That evening Leo was cooking dinner before his shift. \"You look terrible,\" he said. \"I'm in survival mode,\" Maya said. \"Do you think I have a sleep disorder?\" \"I think you have a phone problem. But hey, the jury's still out.\" He pointed his spatula at her. \"Try charging it in the kitchen tonight.\"",
+    "Maya decided to look for advice on a sleep forum, on her phone, of course. The majority of the posts said the same thing: keep your phone out of the bedroom. One guy even cited a study. \"Fine,\" she said. \"Technological detox. Let's do it.\" She dug an extension cord out of the mass of tangled cables behind the TV and set up a charging spot on the kitchen counter.",
+    "On her way to the trash, she ran into her neighbor, Mr. Daniels, and his dog, Biscuit. \"Rough week?\" he asked. \"I can't stop scrolling. I'm not even conscious of picking up my phone anymore.\" \"Hang on.\" He went inside and came back with an old-fashioned alarm clock with two little bells on top. \"Woke me up for school for thirty years. No phone required.\" \"Does it have a snooze button?\" \"Yep. It's called your hand. And walk Biscuit with us tomorrow. Fill your lungs with some fresh air.\"",
+    "That night Maya lay in the dark. It was so quiet. Her head felt hot, like she had a fever, and her hand kept reaching for something that wasn't there. At 2 a.m. she gave up and tiptoed to the kitchen. \"Just one check,\" she whispered. \"Is that acceptable? Yeah, it's acceptable.\" She leaned her elbow on the counter and scrolled until her eyes closed.",
+    "Leo got home at 7:30 and found her asleep at the table, cheek on her hand. \"So, how's the experiment?\" \"Unexpected results,\" she mumbled. \"I slept great. At the kitchen table.\" Leo cracked up. \"Okay, new rule. Ten minutes, maximum, and you have to stand up. Sitting makes it too comfortable. Standing up discourages you from staying all night.\"",
+    "By day three, it was working. The alarm clock ticked next to her bed, and she fell asleep in about ten minutes. \"My perception of time is back,\" she told Priya at lunch. \"I look up and it's actually the time I think it is.\" \"You look human again,\" Priya said. That afternoon Maya came up with a whole new idea for the app, and her team loved it. Even Biscuit and Maya were bonding on their morning walks. He wouldn't move an inch unless she carried his ball.",
+    "On Saturday, Leo made pancakes as a reward. He tried a new variation, blueberry and lemon. Maya's phone sat face down on the charger across the kitchen. \"Just embrace the boredom,\" Leo said, flipping a pancake. \"I'm embracing it,\" she said with her mouth full. Then she glanced at the counter. \"Ten minutes, standing up?\" \"Ten minutes, standing up,\" he said."
+  ],
+  "glossary": [
+    {
+      "text": "workplace",
+      "lemma": "workplace",
+      "meaning": "the place where you work, like an office",
+      "ru": "рабочее место"
+    },
+    {
+      "text": "creativity",
+      "lemma": "creativity",
+      "meaning": "the ability to come up with new ideas",
+      "ru": "креативность"
+    },
+    {
+      "text": "survival mode",
+      "lemma": "survival",
+      "meaning": "just trying to get through the day, with no energy for extras",
+      "ru": "режим выживания"
+    },
+    {
+      "text": "sleep disorder",
+      "lemma": "disorder",
+      "meaning": "a medical problem that affects how you sleep",
+      "ru": "расстройство"
+    },
+    {
+      "text": "the jury's still out",
+      "lemma": "jury",
+      "meaning": "we don't know the answer yet",
+      "ru": "вопрос открыт"
+    },
+    {
+      "text": "forum",
+      "lemma": "forum",
+      "meaning": "an online place where people post and discuss",
+      "ru": "форум"
+    },
+    {
+      "text": "majority",
+      "lemma": "majority",
+      "meaning": "most of a group",
+      "ru": "большинство"
+    },
+    {
+      "text": "cited",
+      "lemma": "cite",
+      "meaning": "mentioned as proof or a source",
+      "ru": "ссылаться на"
+    },
+    {
+      "text": "technological",
+      "lemma": "technological",
+      "meaning": "related to technology, like phones and computers",
+      "ru": "технологический"
+    },
+    {
+      "text": "extension cord",
+      "lemma": "extension",
+      "meaning": "a long cable that lets you plug things in farther away",
+      "ru": "удлинитель"
+    },
+    {
+      "text": "mass",
+      "lemma": "mass",
+      "meaning": "a big messy pile of things",
+      "ru": "куча"
+    },
+    {
+      "text": "conscious",
+      "lemma": "conscious",
+      "meaning": "aware of what you're doing",
+      "ru": "осознающий"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an older time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "lungs",
+      "lemma": "lung",
+      "meaning": "the organs in your chest you breathe with",
+      "ru": "лёгкие"
+    },
+    {
+      "text": "fever",
+      "lemma": "fever",
+      "meaning": "high body temperature when you're sick",
+      "ru": "жар"
+    },
+    {
+      "text": "acceptable",
+      "lemma": "acceptable",
+      "meaning": "okay, allowed",
+      "ru": "допустимо"
+    },
+    {
+      "text": "elbow",
+      "lemma": "elbow",
+      "meaning": "the joint in the middle of your arm",
+      "ru": "локоть"
+    },
+    {
+      "text": "Unexpected",
+      "lemma": "unexpected",
+      "meaning": "surprising, not what you thought would happen",
+      "ru": "неожиданный"
+    },
+    {
+      "text": "maximum",
+      "lemma": "maximum",
+      "meaning": "the most allowed or possible",
+      "ru": "максимум"
+    },
+    {
+      "text": "discourages",
+      "lemma": "discourage",
+      "meaning": "makes you less likely to do something",
+      "ru": "отбивает охоту"
+    },
+    {
+      "text": "perception",
+      "lemma": "perception",
+      "meaning": "the way you see or feel something",
+      "ru": "восприятие"
+    },
+    {
+      "text": "bonding",
+      "lemma": "bond",
+      "meaning": "becoming close friends with someone",
+      "ru": "сближаться"
+    },
+    {
+      "text": "reward",
+      "lemma": "reward",
+      "meaning": "something nice you get for doing well",
+      "ru": "награда"
+    },
+    {
+      "text": "variation",
+      "lemma": "variation",
+      "meaning": "a slightly different version of something",
+      "ru": "вариация"
+    },
+    {
+      "text": "embrace",
+      "lemma": "embrace",
+      "meaning": "accept something and even enjoy it",
+      "ru": "принять"
+    }
+  ],
+  "retell_points": [
+    "Maya can't sleep because she scrolls on her phone in bed",
+    "Leo suggests charging the phone in the kitchen",
+    "Mr. Daniels gives her an old-fashioned alarm clock",
+    "On night one she sneaks to the kitchen and falls asleep there",
+    "Leo adds a new rule and she starts sleeping better"
+  ],
+  "questions": [
+    "Do you use your phone in bed? What do you usually do with it?",
+    "Have you ever tried to change a habit? What worked and what didn't?",
+    "What would you do if you couldn't sleep for two weeks?"
+  ]
+}

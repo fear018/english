@@ -1,0 +1,140 @@
+{
+  "id": "maya-plays-rugby",
+  "order": 135,
+  "title": "Maya Plays Rugby",
+  "level": "B1",
+  "unit_id": "sport-and-fitness",
+  "summary": "Maya sees a flyer for a free rugby clinic and drags her broke brother Sam along. She's terrible at the rules but very fast, and for once she's early.",
+  "paragraphs": [
+    "Maya saw the flyer at her favorite coffee shop on Tuesday. \"Free Beginner Rugby Clinic. Saturday mornings. No experience needed.\" She took a picture with her phone. She was already smiling.",
+    "That night, her brother Sam came over to raid her fridge.\n\"Rugby?\" he said, with his mouth full of cereal. \"You? You can't even get to work on time.\"\n\"I'm fairly fast, though. I run for the bus every single morning.\"\n\"Is it free?\"\n\"Yep. I just have to fill out an application online.\"\n\"Then I'm in. Is there food?\"\n\"I doubt it, Sam.\"\n\"I'll come anyway. Free is free.\"",
+    "On Saturday, Maya was late, of course. She ran across the park with her shoes untied and got to the field just as everyone was lining up. Mr. Daniels, her neighbor, was standing by the fence with his dog, Biscuit.\n\"Maya! I didn't know you played.\"\n\"I don't. Do you?\"\n\"Thirty years ago, in college. Mainly I just got hit a lot.\" He laughed. \"Go on, have fun.\"",
+    "The coach, a woman named Kim, handed out headgear. Maya couldn't fasten hers.\n\"It's upside down,\" Sam said.\n\"Ah. That explains why I can't see.\"\nCoach Kim divided everyone into two teams. \"Standard rule,\" she said. \"You can only pass the ball backward.\"\nMaya passed it forward three times.\n\"Backward, Maya!\" Mr. Daniels yelled from the fence. Biscuit barked like he agreed.",
+    "Then Maya got the ball, and she ran like the bus was pulling away. Nobody could catch her. Sam jumped in front of her at the last second, and she hit him with so much force that he landed flat on the grass. She kept going and scored.\n\"Sorry! Sorry! Are you okay?\"\n\"I felt that impact in my teeth,\" Sam said. \"I'm gonna suffer tomorrow.\"",
+    "\"Honestly, you were simply too fast for us,\" Coach Kim told Maya. \"Keep coming and you'll graduate to the real league in the fall.\"\n\"I'm the one who got flattened,\" Sam protested, \"and nobody's talking about me!\"\n\"She frightened me, too,\" a guy on his team said. \"I saw her face.\"",
+    "Then Coach Kim opened her truck. She had six boxes of pizza in the back. \"Fuel for my hard workers,\" she said. That was really generous of her, and Sam looked at Maya like she'd lied to him.\n\"You said there wouldn't be food!\"\n\"I said I doubted it. I was wrong.\"\nMr. Daniels took a slice and sat down on the grass next to Biscuit. \"I'm old-fashioned,\" he said. \"I like a sport where you run, get muddy, and shake hands after.\"",
+    "The next Saturday, Maya showed up at nine. For the first time in her life, she was early. She was so early that nobody else was there. Practice didn't start until ten. Her phone buzzed. It was a text from Sam.\n\"Wait, are you there already? Who are you?\""
+  ],
+  "glossary": [
+    {
+      "text": "rugby",
+      "lemma": "rugby",
+      "meaning": "a team sport where you carry an oval ball and tackle",
+      "ru": "регби"
+    },
+    {
+      "text": "fairly",
+      "lemma": "fairly",
+      "meaning": "pretty, quite, but not extremely",
+      "ru": "довольно"
+    },
+    {
+      "text": "application",
+      "lemma": "application",
+      "meaning": "a form you fill out to join or ask for something",
+      "ru": "заявка"
+    },
+    {
+      "text": "doubt",
+      "lemma": "doubt",
+      "meaning": "to think something probably isn't true",
+      "ru": "сомневаться"
+    },
+    {
+      "text": "Mainly",
+      "lemma": "mainly",
+      "meaning": "most of the time, for the most part",
+      "ru": "в основном"
+    },
+    {
+      "text": "fasten",
+      "lemma": "fasten",
+      "meaning": "to close or attach something so it stays on",
+      "ru": "застегнуть"
+    },
+    {
+      "text": "divided",
+      "lemma": "divide",
+      "meaning": "split people or things into groups",
+      "ru": "разделила"
+    },
+    {
+      "text": "Standard",
+      "lemma": "standard",
+      "meaning": "normal, usual, the same for everyone",
+      "ru": "стандартный"
+    },
+    {
+      "text": "force",
+      "lemma": "force",
+      "meaning": "physical power or strength",
+      "ru": "сила"
+    },
+    {
+      "text": "impact",
+      "lemma": "impact",
+      "meaning": "the hit when two things crash together",
+      "ru": "удар"
+    },
+    {
+      "text": "suffer",
+      "lemma": "suffer",
+      "meaning": "to feel pain or have a hard time",
+      "ru": "мучиться"
+    },
+    {
+      "text": "simply",
+      "lemma": "simply",
+      "meaning": "just, only, with no other reason",
+      "ru": "просто"
+    },
+    {
+      "text": "graduate",
+      "lemma": "graduate",
+      "meaning": "to move up to a higher level",
+      "ru": "перейти на уровень выше"
+    },
+    {
+      "text": "protested",
+      "lemma": "protest",
+      "meaning": "said strongly that something wasn't fair",
+      "ru": "возмутился"
+    },
+    {
+      "text": "frightened",
+      "lemma": "frighten",
+      "meaning": "made someone feel scared",
+      "ru": "напугала"
+    },
+    {
+      "text": "Fuel",
+      "lemma": "fuel",
+      "meaning": "food or energy that helps your body keep going",
+      "ru": "подзарядка"
+    },
+    {
+      "text": "generous",
+      "lemma": "generous",
+      "meaning": "happy to give or share a lot",
+      "ru": "щедрый"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways, not new or modern ones",
+      "ru": "старомодный"
+    }
+  ],
+  "retell_points": [
+    "Maya sees a flyer for a free rugby clinic and Sam says he'll come",
+    "Maya is late and Mr. Daniels is at the field with Biscuit",
+    "She can't fasten her headgear and passes forward by mistake",
+    "She runs fast, knocks Sam down, and scores",
+    "After pizza, Maya shows up early next time, a whole hour before practice"
+  ],
+  "questions": [
+    "Have you ever tried a new sport as an adult? How did it go?",
+    "Would you rather play a team sport or an individual sport? Why?",
+    "What would you do if you were really fast at a sport you had never played before?"
+  ]
+}

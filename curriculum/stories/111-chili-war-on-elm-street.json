@@ -1,0 +1,152 @@
+{
+  "id": "chili-war-on-elm-street",
+  "order": 111,
+  "title": "Chili War on Elm Street",
+  "level": "B1",
+  "unit_id": "food-and-cooking",
+  "summary": "Leo enters the neighborhood chili cook-off and finds out his biggest competitor is Mr. Daniels. Each of them has a secret ingredient, and the judges can't pick a winner.",
+  "paragraphs": [
+    "Every October, the neighborhood has a chili cook-off on Elm Street. This year, Leo filled out the entry form the first day it came out. Cooking is his passion, and he'd been working on his recipe for weeks.",
+    "One night, he put a spoon in front of Maya. \"Can you do me a favor? Taste this and tell me the truth.\"\n\nMaya tried it. \"Whoa. That's really good. What's in it?\"\n\n\"Beef, beans, smoked peppers, dark chocolate, and a little beer. Don't worry, the alcohol cooks out.\"\n\n\"Chocolate? That sounds weird, but it works.\"\n\n\"Thanks. This wooden spoon is my secret weapon,\" Leo said.",
+    "The next day, they went to sign in at the entry table. Mr. Daniels was already there, and Biscuit was lying at his feet.\n\n\"Oh no,\" Leo whispered. \"He's my biggest competitor.\"\n\n\"His chili is famous worldwide,\" Maya said. Then she smiled. \"Well, on Elm Street.\"",
+    "Mr. Daniels laughed. \"Back in my youth, I won this three years in a row. I'm old-fashioned. No chocolate, no fancy stuff.\"\n\n\"Starting now, we're enemies,\" Leo said.\n\n\"Bring it,\" said Mr. Daniels.\n\n\"This is war!\" Leo said, and they both cracked up.",
+    "On Saturday, Maya was there to assist Leo. She carried the pots, set up the table, and tried not to spill anything. The judging team consisted of three people, and Priya was one of them.",
+    "\"Don't try to bribe me,\" Priya said, holding up a spoon. \"I'm an independent judge.\"\n\n\"I would never,\" Maya said. \"Okay, maybe a little.\"",
+    "Biscuit sat under the table the whole time. His behavior was perfect, for once. Maybe he could smell the food and knew he had to be good.",
+    "While they waited for the results, Maya walked over to Mr. Daniels' table and got a small bowl. She tried to analyze it like a detective.\n\n\"There's something in here,\" she said. \"It's dark, and kind of bitter. Is that coffee?\"\n\nMr. Daniels winked. \"A cook never tells.\"",
+    "Maya went back to Leo. \"Wait, there's a similarity here. Chocolate and coffee. You both went dark and bitter.\"\n\n\"No way,\" Leo said. He walked over and tried a spoonful. \"Okay, that's really good. Annoyingly good.\"",
+    "Finally, Priya stood up with a microphone. \"Okay, everybody. This was hard. Two chilis, two totally different styles, and we couldn't pick one. So, it's a tie!\"",
+    "Everyone clapped. The prize was a big trophy shaped like a red pepper, and Leo and Mr. Daniels both looked at it.\n\n\"I think it should live at my house,\" Mr. Daniels said.\n\n\"Or mine,\" Leo said. \"I have a shelf for it.\"",
+    "In the end, they agreed to switch every month. Mr. Daniels also had another idea.\n\n\"You know, I make a big pot of chili on a regular basis, and it's too much for one person. Why don't you come over on Sundays and we'll cook together?\"",
+    "\"Deal,\" Leo said. \"But I'm bringing the chocolate.\"\n\n\"And I'm bringing the coffee,\" said Mr. Daniels.",
+    "Biscuit barked once, like he was saying yes. Then he lay down next to the pepper trophy and fell asleep."
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around where you live, and the people there",
+      "ru": "район"
+    },
+    {
+      "text": "entry form",
+      "lemma": "entry",
+      "meaning": "a paper you fill out to join a contest",
+      "ru": "заявка на участие"
+    },
+    {
+      "text": "passion",
+      "lemma": "passion",
+      "meaning": "something you love and care about a lot",
+      "ru": "страсть"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a small thing you do to help someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "alcohol",
+      "lemma": "alcohol",
+      "meaning": "the substance in beer and wine",
+      "ru": "алкоголь"
+    },
+    {
+      "text": "weapon",
+      "lemma": "weapon",
+      "meaning": "a tool used to fight; here, a joke about a spoon",
+      "ru": "оружие"
+    },
+    {
+      "text": "competitor",
+      "lemma": "competitor",
+      "meaning": "a person who is trying to beat you in a contest",
+      "ru": "соперник"
+    },
+    {
+      "text": "worldwide",
+      "lemma": "worldwide",
+      "meaning": "in every part of the world",
+      "ru": "по всему миру"
+    },
+    {
+      "text": "youth",
+      "lemma": "youth",
+      "meaning": "the time when you were young",
+      "ru": "молодость"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking traditional ways, not new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "enemies",
+      "lemma": "enemy",
+      "meaning": "people who are against each other, here as a joke",
+      "ru": "враги"
+    },
+    {
+      "text": "war",
+      "lemma": "war",
+      "meaning": "a big fight; here, a funny way to say competition",
+      "ru": "война"
+    },
+    {
+      "text": "assisted",
+      "lemma": "assist",
+      "meaning": "helped someone do something",
+      "ru": "помогала"
+    },
+    {
+      "text": "consisted",
+      "lemma": "consist",
+      "meaning": "was made up of certain parts",
+      "ru": "состояла"
+    },
+    {
+      "text": "independent",
+      "lemma": "independent",
+      "meaning": "not on anyone's side; fair",
+      "ru": "независимый"
+    },
+    {
+      "text": "behavior",
+      "lemma": "behaviour",
+      "meaning": "the way someone acts",
+      "ru": "поведение"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look at something closely to understand it",
+      "ru": "разобрать"
+    },
+    {
+      "text": "similarity",
+      "lemma": "similarity",
+      "meaning": "a way that two things are alike",
+      "ru": "сходство"
+    },
+    {
+      "text": "basis",
+      "lemma": "basis",
+      "meaning": "how often something happens (on a regular basis)",
+      "ru": "основа, регулярность"
+    }
+  ],
+  "retell_points": [
+    "Leo enters the neighborhood chili cook-off and Maya tastes his chocolate chili",
+    "They find out Mr. Daniels is Leo's biggest competitor, and they joke about a chili war",
+    "Maya helps at the cook-off and tries Mr. Daniels' chili, which has coffee in it",
+    "Priya and the judges can't pick a winner, so it's a tie",
+    "Leo and Mr. Daniels share the trophy and plan to cook together on Sundays"
+  ],
+  "questions": [
+    "Have you ever entered a contest or competition, like a cooking contest? What happened?",
+    "What's your secret ingredient, or a food that surprises people when you add it to a dish?",
+    "Do you like cooking with other people, or do you prefer to cook alone? Why?"
+  ]
+}

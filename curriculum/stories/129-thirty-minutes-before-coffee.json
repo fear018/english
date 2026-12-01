@@ -1,0 +1,154 @@
+{
+  "id": "thirty-minutes-before-coffee",
+  "order": 129,
+  "title": "Thirty Minutes Before Coffee",
+  "level": "B1",
+  "unit_id": "work-study-goals",
+  "summary": "Maya's goal this year is to learn data analysis, so Priya makes her a plan. A few months later, Maya's work helps a big client and she gets to feel proud of herself.",
+  "paragraphs": [
+    "In January, Maya set one big goal for the year: learn how to analyze data. She's a UX designer, and she was tired of saying \"I have a feeling\" in meetings.",
+    "\"I want real numbers,\" she told Leo. He was making eggs after a night shift at the hospital.",
+    "\"Numbers are great,\" he said. \"Eggs are better.\"",
+    "Maya signed up for an online course. By March, she'd watched exactly two videos.\n\"Ah, so that's why you keep asking me what a pivot table is,\" Priya said at lunch.\n\"I'm a visual person!\" Maya said. \"Okay, can I ask you a favor? Be my study buddy.\"\n\"Only if we have a plan. A real one.\"",
+    "Priya's plan was simple: thirty minutes every morning, before email.\n\"Before coffee? That sounds unpleasant,\" Maya said.\n\"Then bring your coffee. You can't learn this in one weekend. It's like hiking. You just keep walking.\"\nSo Maya tried. Some mornings she was late and only did ten minutes, but she kept going. She even started leaving work by six, which Leo said was good for her mental health.",
+    "In May, a big global coffee client with shops in three countries sent over a huge survey. Their boss, Dan, looked around the room. \"Who can look at this data?\"\nThe whole staff suddenly got very interested in their laptops. Maya raised her hand.\n\"You?\" Priya whispered. \"You still write everything in a paper notebook.\"\n\"I know, it's old-fashioned. But I'm ready.\"",
+    "Maya spent two days on the analysis. She noticed a pattern that kept repeating: people loved the coffee, but a lot of them gave up on the app right at the payment screen.\n\"Honestly, it's kind of simple,\" she told Priya. \"Their behavior is basically saying, 'This is too many steps.'\"\nShe made a prediction: if they cut two steps, more people would finish their orders.",
+    "At the meeting, her hands were shaking a little. She was aware that everyone was looking at her. Dan asked some technical questions, like \"How did you get this number?\" Maya answered every one directly, and she didn't even look at her notes.\nThe client smiled. \"Let's test it.\"",
+    "A month later, the orders were up twelve percent.\n\"That's a definite win,\" Dan said. \"Great work, Maya.\"\nAfterward, Maya found Priya in the kitchen. \"I really admire how you stuck with it,\" Priya said.\n\"You planted the seed,\" Maya said. \"You're a talented teacher, you know.\"\n\"It's your achievement. I just gave you practical advice and bad coffee.\"",
+    "That night, Leo cooked a big dinner to celebrate, and Priya came too. Maya showed up twenty minutes late.\n\"Of course,\" Leo said, laughing.\n\"Next goal,\" Maya said. \"Being on time.\"\n\"Let's not get crazy,\" said Priya."
+  ],
+  "glossary": [
+    {
+      "text": "analyze",
+      "lemma": "analyze",
+      "meaning": "study information carefully to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "unpleasant",
+      "lemma": "unpleasant",
+      "meaning": "not nice or enjoyable",
+      "ru": "неприятный"
+    },
+    {
+      "text": "mental health",
+      "lemma": "mental",
+      "meaning": "about your mind and feelings",
+      "ru": "психическое"
+    },
+    {
+      "text": "global",
+      "lemma": "global",
+      "meaning": "in many countries around the world",
+      "ru": "глобальный"
+    },
+    {
+      "text": "staff",
+      "lemma": "staff",
+      "meaning": "the people who work at a company",
+      "ru": "сотрудники"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern; from an earlier time",
+      "ru": "старомодный"
+    },
+    {
+      "text": "analysis",
+      "lemma": "analysis",
+      "meaning": "a careful study of information",
+      "ru": "анализ"
+    },
+    {
+      "text": "repeated",
+      "lemma": "repeated",
+      "meaning": "happening again and again",
+      "ru": "повторяющийся"
+    },
+    {
+      "text": "behavior",
+      "lemma": "behavior",
+      "meaning": "the way people act",
+      "ru": "поведение"
+    },
+    {
+      "text": "prediction",
+      "lemma": "prediction",
+      "meaning": "a guess about what will happen",
+      "ru": "прогноз"
+    },
+    {
+      "text": "aware",
+      "lemma": "aware",
+      "meaning": "knowing that something is true or happening",
+      "ru": "осознающий"
+    },
+    {
+      "text": "technical",
+      "lemma": "technical",
+      "meaning": "about the details of how something works",
+      "ru": "технический"
+    },
+    {
+      "text": "directly",
+      "lemma": "directly",
+      "meaning": "in a clear, straight way",
+      "ru": "прямо"
+    },
+    {
+      "text": "definite",
+      "lemma": "definite",
+      "meaning": "clear and certain",
+      "ru": "явный"
+    },
+    {
+      "text": "admire",
+      "lemma": "admire",
+      "meaning": "respect and like someone for what they do",
+      "ru": "восхищаться"
+    },
+    {
+      "text": "seed",
+      "lemma": "seed",
+      "meaning": "the beginning of an idea or change",
+      "ru": "зерно, начало"
+    },
+    {
+      "text": "talented",
+      "lemma": "talented",
+      "meaning": "having a natural skill at something",
+      "ru": "talantливый"
+    },
+    {
+      "text": "achievement",
+      "lemma": "achievement",
+      "meaning": "something good you did with effort",
+      "ru": "достижение"
+    },
+    {
+      "text": "practical",
+      "lemma": "practical",
+      "meaning": "useful in real life",
+      "ru": "практичный"
+    }
+  ],
+  "retell_points": [
+    "Maya's goal is to learn data analysis, but she barely studies",
+    "Priya agrees to help and makes a thirty-minute morning plan",
+    "Maya analyzes a client's survey and finds people quit the app at payment",
+    "She presents her idea and the client wants to test it",
+    "Orders go up twelve percent, and Maya shows up late to the celebration dinner"
+  ],
+  "questions": [
+    "What is one goal you have this year, and what's your plan for it?",
+    "Have you ever asked a friend to help you learn something? How did it go?",
+    "What would you do if you had to present something at work and felt nervous?"
+  ]
+}

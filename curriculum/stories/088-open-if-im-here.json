@@ -1,0 +1,152 @@
+{
+  "id": "open-if-im-here",
+  "order": 88,
+  "title": "Open If I'm Here",
+  "level": "B2",
+  "unit_id": "travel-and-trips",
+  "summary": "Maya and her brother Sam get lost on a road trip to an old Colorado mining town. They end up with a retired miner, a lot of rocks, and a bowl of chili.",
+  "paragraphs": [
+    "Last October, Maya talked her brother Sam into a road trip to an old silver mining town in Colorado. Sam picked it for his history class, and it was cheap, which is always his main requirement. Before they left, their neighbor, Mr. Daniels, handed them an old-fashioned paper map. \"Phones die,\" he said. \"Paper doesn't.\" Maya laughed. By the second afternoon, she wasn't laughing.",
+    "Her phone had no signal and no battery. \"Okay, don't panic,\" Sam said, holding the map upside down. \"There's a road that runs parallel to the river.\"\n\"Which river?\"\n\"...Good question.\"\nThey took a dirt road up a steep slope, and mountains surrounded them on every side. Maya was getting increasingly nervous.\n\"Consequently, we're lost,\" Sam said.\n\"Thanks, Professor.\"",
+    "Then they saw a handmade sign: \"MUSEUM. Open if I'm here.\" Behind it was a tiny wooden house, and an old man was sitting on the porch.\n\"You two lost?\" he asked.\n\"Kind of,\" Maya said.\n\"Everybody is. I'm Walt. Come on in.\"",
+    "Inside, there were shelves full of rocks. \"I was a miner for forty years,\" Walt said. \"It was the only occupation this town ever had. Now I'm a collector.\" He picked up a bright blue rock. \"This mineral has copper in it. And this one came from that rock formation up the hill. You can see it from the porch.\"\nSam's eyes got huge. \"Can I record you? I want to get everything accurate for my paper.\"\n\"Sure. Just don't make me sound boring.\"",
+    "Walt told them the town used to be like a little empire, with three thousand people, a theater, and six bars. \"The Ute tribe lived here way before any of us showed up,\" he said. \"Don't forget that part. And this house is the only survivor. Everything else burned down.\"\nHe pointed at an empty spot on a shelf. \"Somebody stole my best rock in 1998. A theft, in a town with nine people!\"\n\"Did you find out who did it?\" Maya asked.\n\"Sure. Everybody here is related, and the thief was no exception. My nephew.\"\nMaya cracked up.",
+    "Sam was absorbing every word. Then Maya looked at her watch. \"Oh no. Our hotel stopped doing check-in hours ago.\"\n\"Hang on,\" Walt said. \"Let me consult the boss.\" He walked into the kitchen. \"Dolores! Two lost kids. Can they stay?\"\n\"Are they hungry?\" a voice yelled back. \"I made way too much chili.\"",
+    "They slept in the spare room under a heavy quilt. In the morning, Walt drew them a new map by hand. \"That paper one is from 1974,\" he said. \"The river moved.\"",
+    "Back in Austin, Sam got an A on his paper. Maya gave Mr. Daniels a little piece of copper from Walt. His dog, Biscuit, tried to eat it.\n\"So, the paper map worked great,\" Maya said.\n\"Sure it did,\" Mr. Daniels said, and smiled."
+  ],
+  "glossary": [
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an older time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "parallel",
+      "lemma": "parallel",
+      "meaning": "going in the same direction, side by side",
+      "ru": "параллельно"
+    },
+    {
+      "text": "slope",
+      "lemma": "slope",
+      "meaning": "the side of a hill or mountain",
+      "ru": "склон"
+    },
+    {
+      "text": "surrounded",
+      "lemma": "surround",
+      "meaning": "were all around something or someone",
+      "ru": "окружать"
+    },
+    {
+      "text": "increasingly",
+      "lemma": "increasingly",
+      "meaning": "more and more as time goes on",
+      "ru": "всё более"
+    },
+    {
+      "text": "Consequently",
+      "lemma": "consequently",
+      "meaning": "as a result, so",
+      "ru": "следовательно"
+    },
+    {
+      "text": "miner",
+      "lemma": "miner",
+      "meaning": "a person who digs underground for metal or rock",
+      "ru": "шахтёр"
+    },
+    {
+      "text": "occupation",
+      "lemma": "occupation",
+      "meaning": "a job or type of work",
+      "ru": "занятие, профессия"
+    },
+    {
+      "text": "collector",
+      "lemma": "collector",
+      "meaning": "a person who collects things as a hobby",
+      "ru": "коллекционер"
+    },
+    {
+      "text": "mineral",
+      "lemma": "mineral",
+      "meaning": "a natural substance found in the ground, like copper",
+      "ru": "минерал"
+    },
+    {
+      "text": "formation",
+      "lemma": "formation",
+      "meaning": "a natural shape made by rock",
+      "ru": "образование (скала)"
+    },
+    {
+      "text": "accurate",
+      "lemma": "accurate",
+      "meaning": "correct and true in every detail",
+      "ru": "точный"
+    },
+    {
+      "text": "empire",
+      "lemma": "empire",
+      "meaning": "a big, powerful place or business that controls a lot",
+      "ru": "империя"
+    },
+    {
+      "text": "tribe",
+      "lemma": "tribe",
+      "meaning": "a group of native people with shared culture and leaders",
+      "ru": "племя"
+    },
+    {
+      "text": "survivor",
+      "lemma": "survivor",
+      "meaning": "something that stayed standing when the rest was destroyed",
+      "ru": "уцелевший"
+    },
+    {
+      "text": "stole",
+      "lemma": "steal",
+      "meaning": "took something that belonged to someone else",
+      "ru": "украсть"
+    },
+    {
+      "text": "Theft",
+      "lemma": "theft",
+      "meaning": "the crime of stealing",
+      "ru": "кража"
+    },
+    {
+      "text": "exception",
+      "lemma": "exception",
+      "meaning": "someone or something that doesn't follow the rule",
+      "ru": "исключение"
+    },
+    {
+      "text": "absorbed",
+      "lemma": "absorb",
+      "meaning": "took in and understood information",
+      "ru": "впитывал"
+    },
+    {
+      "text": "consult",
+      "lemma": "consult",
+      "meaning": "ask someone for advice or permission",
+      "ru": "посоветоваться"
+    }
+  ],
+  "retell_points": [
+    "Maya and Sam drive to a mining town with Mr. Daniels' paper map",
+    "Maya's phone dies and they get lost on a mountain road",
+    "They find Walt's tiny museum and he shows them his rocks and tells stories",
+    "They miss hotel check-in, so Walt and his wife Dolores let them stay and eat chili",
+    "Back home, Maya gives Mr. Daniels a piece of copper and Biscuit tries to eat it"
+  ],
+  "questions": [
+    "Have you ever gotten lost on a trip? What did you do?",
+    "Do you like to plan a trip carefully, or just go and see what happens?",
+    "What would you do if your phone died in the middle of nowhere?"
+  ]
+}

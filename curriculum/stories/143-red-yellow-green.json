@@ -1,0 +1,125 @@
+{
+  "id": "red-yellow-green",
+  "order": 143,
+  "title": "Red, Yellow, Green",
+  "level": "B1",
+  "unit_id": "work",
+  "summary": "Maya has a wall of sticky notes and no idea what to do with them. Leo, her ER nurse roommate, shows her how to sort them like patients in the emergency room.",
+  "paragraphs": [
+    "Leo got home from work around eight in the morning. Maya was at the kitchen table with a huge pile of sticky notes in front of her.",
+    "\"Please don't tell me you've been up all night too,\" he said. \"Only since five,\" she said. \"I have a big presentation on Friday.\"",
+    "Her project was a new website for the community center in their neighborhood. The center offers free classes, like cooking, yoga, and English. But almost nobody signs up online. Most people just call the front desk.",
+    "\"I talked to twenty-eight people,\" Maya said, \"and I wrote every comment on a note. Now I have to analyze all of it, and I have no idea where to start.\"",
+    "Leo looked at the notes and laughed. \"Honestly? It looks like our waiting room on a Saturday night.\" \"That's not helping.\"",
+    "\"Okay, okay. Here's what we do at work. We sort people. Red means urgent, yellow means it can wait, green means they're fine. Give me a pen.\"",
+    "He picked up a note. \"'I can't find the class times.' That's red. 'The text is too small.' Yellow. 'I forgot my password.' Yellow.\" He stopped. \"Wait. 'The form asks for my date of birth three times.' Red! That's a careless mistake.\"",
+    "Maya put her face in her hands. \"I made that form.\" \"Ah. Sorry.\" \"No, you're right. It's terrible.\"",
+    "Leo made spicy eggs, and they kept sorting for two hours. Maya bit her lip every time the red pile got bigger. When they finished, they stuck all the notes on the wall by color, and she counted.",
+    "\"Nineteen out of twenty-eight people had trouble on the same page,\" she said. \"That's a real statistic. I can show that!\" \"See? People tend to give up on the second page. Same as patients who leave before the doctor sees them.\" \"Okay, that's kind of gross, but it makes sense.\"",
+    "One note was from Mr. Daniels, their neighbor. He had told her, \"I'm old-fashioned, so I'll always call. But I'd sign up online if it didn't feel like a test.\" Maya stuck that note right in the middle of the wall.",
+    "\"He's such a gentleman, and a genius too,\" she said. \"Let's not tell him that,\" Leo said. \"His dog, Biscuit, will get jealous.\"",
+    "On Friday, Maya showed the red pile to the center's director. She didn't read the notes out loud. She just let the director examine the wall. It took about ten seconds.",
+    "\"Wow,\" the director said. \"Let's fix these first.\"",
+    "Two weeks later, the new form was online. It had one date of birth box, bigger text, and a button that said, \"Sign up for a class.\" Maya felt like she'd nailed it.",
+    "A month later, Mr. Daniels knocked on their door with Biscuit. \"I signed up for the cooking class,\" he said. \"On the computer. By myself.\" \"No way!\" Maya said. \"It was easy. Unlike last time, when I ended up calling my niece.\"",
+    "Leo smiled behind her. \"Maya, you owe me a favor.\" \"I know. I put your name on the last slide. 'Triage method by Leo, ER nurse.'\" \"Perfect,\" he said. \"Now go to sleep. You look like a red note.\""
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look closely at information to understand it",
+      "ru": "анализировать"
+    },
+    {
+      "text": "spicy",
+      "lemma": "spicy",
+      "meaning": "with a strong, hot flavor",
+      "ru": "острый"
+    },
+    {
+      "text": "bit her lip",
+      "lemma": "lip",
+      "meaning": "pressed her teeth on her lip when nervous or worried",
+      "ru": "закусила губу"
+    },
+    {
+      "text": "birth",
+      "lemma": "birth",
+      "meaning": "the day a person is born",
+      "ru": "рождение"
+    },
+    {
+      "text": "careless",
+      "lemma": "careless",
+      "meaning": "made without enough attention or care",
+      "ru": "небрежный"
+    },
+    {
+      "text": "statistic",
+      "lemma": "statistic",
+      "meaning": "a number that shows a fact about a group",
+      "ru": "статистика"
+    },
+    {
+      "text": "tend",
+      "lemma": "tend",
+      "meaning": "usually do something",
+      "ru": "обычно склонны"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking old ways instead of new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "gentleman",
+      "lemma": "gentleman",
+      "meaning": "a polite, kind man",
+      "ru": "джентльмен"
+    },
+    {
+      "text": "examine",
+      "lemma": "examine",
+      "meaning": "look at something carefully",
+      "ru": "изучить"
+    },
+    {
+      "text": "nailed it",
+      "lemma": "nail",
+      "meaning": "did something perfectly",
+      "ru": "справилась отлично"
+    },
+    {
+      "text": "Unlike",
+      "lemma": "unlike",
+      "meaning": "different from",
+      "ru": "в отличие от"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something nice you do for someone",
+      "ru": "услуга"
+    }
+  ],
+  "retell_points": [
+    "Maya has a pile of sticky notes from interviews and doesn't know where to start",
+    "Leo shows her how to sort them like patients: red, yellow, green",
+    "They find the main problem: the form asks for the date of birth three times",
+    "Maya shows the red pile at her presentation and the center fixes the form",
+    "Mr. Daniels signs up for a class online by himself"
+  ],
+  "questions": [
+    "Have you ever had too much information and not known where to start? What did you do?",
+    "What's a trick from your job, or a friend's job, that helps in other situations?",
+    "What would you do if a website was too hard to use? Would you call someone or give up?"
+  ]
+}

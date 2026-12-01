@@ -1,0 +1,114 @@
+{
+  "id": "plan-b-for-saturday",
+  "order": 144,
+  "title": "Plan B for Saturday",
+  "level": "B2",
+  "unit_id": "weekend-plans",
+  "summary": "Maya and Priya's camping trip is ruined by a storm forecast, so they move it to Sunday. Meanwhile Sam shows up with a bookshelf he can't put together.",
+  "paragraphs": [
+    "On Thursday morning, Leo got home from his night shift and found Maya digging through the hall closet.\n\"You're up early,\" he said.\n\"I can't find my hiking boots! Priya and I booked a campsite for Saturday night. I've been looking forward to it for weeks.\"\n\"Nice. What's the weather supposed to be like?\"\n\"I don't know. Why?\" Maya pulled out her phone and her face dropped. \"Storms. All day Saturday. Seriously?\"",
+    "Her phone buzzed. It was Priya.\n\"Don't panic,\" Priya said. \"I already analyzed three weather apps. Two say storms, one says maybe. So, storms. I sent the campground an inquiry last night, and they said we can switch to Sunday for free.\"\n\"Of course you did,\" Maya said. \"You're amazing. But what am I going to do on Saturday?\"\n\"Sleep in. I work full-time, so a boring Saturday sounds great to me.\"",
+    "The rain started at nine on Saturday. Maya was on the couch in her pajamas when Sam showed up, soaking wet, carrying a huge flat box.\n\"I need a favor,\" he said. \"I got a bookshelf online for twenty bucks. I just have to construct it.\"\n\"Why build it here?\"\n\"My dorm room's tiny, and my roommate would never let me hear the end of it. Plus, my part-time job at the coffee shop doesn't exactly pay for a handyman.\"\nLeo was making chili in the kitchen. \"We'll help,\" he said. \"But nobody's reading the instructions.\"",
+    "Forty minutes later, a shelf was standing in the living room, leaning a little to the left. Then somebody knocked. It was Mr. Daniels, with his dog, Biscuit, who was wearing a bright, colorful raincoat.\n\"Half the neighborhood probably heard you guys,\" he said. \"What happened here?\"\n\"It's a bookshelf,\" Sam said.\nMr. Daniels walked around it. \"I'm old-fashioned. I always read the instructions first. And, Sam, the back panel's on the front.\"\n\"That's a design choice,\" Sam said.\n\"As a designer,\" Maya said, \"I'd say it needs more user testing.\"\nLeo laughed. \"At least you've still got your sense of humor, man.\"",
+    "They took it apart and did it again, this time with Mr. Daniels reading the steps out loud. By two o'clock the shelf was straight, and everybody was eating chili while Biscuit snored under the table.",
+    "On Sunday the sun came out. The trail was muddy, but the view at the top was perfect. Saturday was gray and wet, whereas Sunday felt like a postcard.\n\"Okay,\" Priya said, opening her water bottle. \"Next vacation. You promised you'd book something.\"\n\"Maine,\" Maya said. \"A little harbor town, lobster rolls, no laptop.\"\n\"It's a domestic flight, so it's cheap if you book today.\"\nMaya pulled out her phone and booked it right there on the rock. \"Done!\"\n\"Good. And please don't show up at the terminal late this time.\"\n\"I'm never late.\"\nPriya just looked at her.\n\"Okay, fine,\" Maya said. Then she checked the confirmation. \"Wait. The flight's at six in the morning?\"\n\"Welcome to vacation,\" Priya said."
+  ],
+  "glossary": [
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the whole normal work week, not just a few hours",
+      "ru": "на полную ставку"
+    },
+    {
+      "text": "analyzed",
+      "lemma": "analyze",
+      "meaning": "looked at carefully to understand and compare",
+      "ru": "проанализировала"
+    },
+    {
+      "text": "inquiry",
+      "lemma": "inquiry",
+      "meaning": "a question or request for information",
+      "ru": "запрос"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "something helpful you ask a friend to do for you",
+      "ru": "одолжение"
+    },
+    {
+      "text": "construct",
+      "lemma": "construct",
+      "meaning": "build or put together",
+      "ru": "собрать"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working only some hours each week",
+      "ru": "на неполный день"
+    },
+    {
+      "text": "colorful",
+      "lemma": "colorful",
+      "meaning": "with many bright colors",
+      "ru": "яркий"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the people and houses in the area where you live",
+      "ru": "район, соседи"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "liking traditional ways instead of new ones",
+      "ru": "старомодный"
+    },
+    {
+      "text": "humor",
+      "lemma": "humor",
+      "meaning": "the ability to see things as funny",
+      "ru": "чувство юмора"
+    },
+    {
+      "text": "whereas",
+      "lemma": "whereas",
+      "meaning": "used to compare two things that are different",
+      "ru": "тогда как"
+    },
+    {
+      "text": "harbor",
+      "lemma": "harbor",
+      "meaning": "a place by the sea where boats stay",
+      "ru": "гавань"
+    },
+    {
+      "text": "domestic",
+      "lemma": "domestic",
+      "meaning": "inside one country, not international",
+      "ru": "внутренний (рейс)"
+    },
+    {
+      "text": "terminal",
+      "lemma": "terminal",
+      "meaning": "the main building at an airport",
+      "ru": "терминал"
+    }
+  ],
+  "retell_points": [
+    "Maya finds out storms are coming on the day of her camping trip",
+    "Priya moves the campsite to Sunday",
+    "Sam shows up on Saturday with a bookshelf he can't build",
+    "Mr. Daniels spots the mistake and they fix it together",
+    "On the Sunday hike, Maya books a vacation to Maine at a very early hour"
+  ],
+  "questions": [
+    "Have you ever had to change your weekend plans because of the weather? What did you do instead?",
+    "Do you read the instructions when you build something, or do you just start like Sam and Leo?",
+    "Where would you go on your next vacation, and would you book it early or at the last minute?"
+  ]
+}

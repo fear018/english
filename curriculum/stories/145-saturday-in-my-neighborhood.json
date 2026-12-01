@@ -1,0 +1,147 @@
+{
+  "id": "saturday-in-my-neighborhood",
+  "order": 145,
+  "title": "Saturday in My Neighborhood",
+  "level": "B1",
+  "unit_id": "places-i-love",
+  "summary": "Priya says Austin feels boring after her trip to Lisbon, so Maya takes her on a walking tour of her neighborhood. A flat bike tire ends up helping.",
+  "paragraphs": [
+    "Priya had just gotten back from Portugal, and she couldn't stop talking about it. \"Lisbon was incredible,\" she said at lunch. \"The port, the old streets, tiny cafés everywhere. Nothing in Austin feels like that.\" \"Excuse me?\" Maya put down her fork. \"My neighborhood is great.\" \"I'm sure it's nice. It's just kind of... normal.\" \"Okay, that's it. Saturday, nine a.m. I'm going to show you.\"",
+    "On Saturday, Maya was late, of course. She was still looking for her sneakers when her phone buzzed. It was Priya: \"I'm on your porch. It's 9:20.\" Maya grabbed her bike and ran outside. The back tire was completely flat. \"Ah, seriously?\"",
+    "\"Let's just walk,\" Priya said. \"I'm not committing to a long hike or anything, but I'm really hungry.\" \"Perfect. First stop is Rosa's.\"",
+    "Rosa's was a tiny, old-fashioned bakery with a handwritten menu and no screens anywhere. Mrs. Alvarez, an immigrant from Mexico, had opened it thirty years ago. She smiled when she saw Maya. \"The usual?\" \"Two, please. This is my friend Priya. She thinks Austin is boring.\" \"Boring!\" Mrs. Alvarez laughed and handed Priya a warm concha. Priya took a bite and went quiet. \"Okay,\" she said. \"That's solid.\" \"Solid?\" Maya said. \"She gets up at four a.m. to make those!\" \"Same technique as my grandmother,\" Mrs. Alvarez said. \"No shortcuts.\"",
+    "They walked to the park next. Mr. Daniels was on his usual bench with his dog, Biscuit, who jumped up and tried to eat Priya's napkin. \"You picked a good day,\" Mr. Daniels said. \"Every Saturday we get various local bands. It's all free.\"",
+    "Near the stage, a teenage girl was playing the violin. She was maybe sixteen, and she had real talent. Next to her, a woman was selling handmade jewelry on a small table. Priya bought a pair of earrings without even asking the price. \"In Lisbon, I paid fifteen euros to hear something like this,\" she said. \"And here it's just... a Saturday.\" \"That's the difference,\" Maya said. \"It's not fancy. It's just ours.\"",
+    "On the way home, they passed a pile of trash on the corner, and Maya sighed. \"If I could change one thing, I'd lower the speed limit on our street. The cars go way too fast, and there's glass all over the bike lane. That's probably why my tire's flat.\" \"So it's not perfect,\" Priya said. \"No, but it has a nice balance. It's quiet, but there's always something going on.\"",
+    "Priya stopped walking. \"Okay, you win. That bread was particularly good. I take it back.\" \"Say it again. I want to record it.\" \"No way.\" Priya laughed. \"But here's a deal. Next spring, you come to Lisbon, and I show you my favorite places.\" \"Deal.\"",
+    "Back at the apartment, Priya pulled a small repair kit out of her backpack. Ten minutes later, Maya's tire was fixed. \"Thanks! You're a real traveler,\" Maya said. \"I'm just organized,\" Priya said. \"You're welcome.\""
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "port",
+      "lemma": "port",
+      "meaning": "a city or place where ships come and go",
+      "ru": "порт"
+    },
+    {
+      "text": "sneakers",
+      "lemma": "sneakers",
+      "meaning": "comfortable shoes for sports or everyday wear",
+      "ru": "кроссовки"
+    },
+    {
+      "text": "tire",
+      "lemma": "tire",
+      "meaning": "the rubber part around a wheel",
+      "ru": "шина"
+    },
+    {
+      "text": "committing",
+      "lemma": "commit",
+      "meaning": "promising to do something or accept something",
+      "ru": "обязываться"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in a style from the past",
+      "ru": "старомодный"
+    },
+    {
+      "text": "immigrant",
+      "lemma": "immigrant",
+      "meaning": "a person who moves to live in a new country",
+      "ru": "иммигрант"
+    },
+    {
+      "text": "solid",
+      "lemma": "solid",
+      "meaning": "good and reliable, not bad",
+      "ru": "крепкий, достойный"
+    },
+    {
+      "text": "technique",
+      "lemma": "technique",
+      "meaning": "a special way of doing something",
+      "ru": "метод, приём"
+    },
+    {
+      "text": "various",
+      "lemma": "various",
+      "meaning": "several different kinds of",
+      "ru": "разные"
+    },
+    {
+      "text": "talent",
+      "lemma": "talent",
+      "meaning": "a natural ability to do something very well",
+      "ru": "талант"
+    },
+    {
+      "text": "jewelry",
+      "lemma": "jewelry",
+      "meaning": "rings, earrings, necklaces and similar things you wear",
+      "ru": "украшения"
+    },
+    {
+      "text": "trash",
+      "lemma": "rubbish",
+      "meaning": "things you throw away",
+      "ru": "мусор"
+    },
+    {
+      "text": "limit",
+      "lemma": "limit",
+      "meaning": "the highest speed that is allowed",
+      "ru": "ограничение"
+    },
+    {
+      "text": "balance",
+      "lemma": "balance",
+      "meaning": "a good mix of different things",
+      "ru": "баланс"
+    },
+    {
+      "text": "particularly",
+      "lemma": "particularly",
+      "meaning": "especially",
+      "ru": "особенно"
+    },
+    {
+      "text": "deal",
+      "lemma": "agreement",
+      "meaning": "an agreement between two people",
+      "ru": "договорились"
+    },
+    {
+      "text": "traveler",
+      "lemma": "traveller",
+      "meaning": "a person who goes to many places",
+      "ru": "путешественник"
+    },
+    {
+      "text": "organized",
+      "lemma": "proper",
+      "meaning": "good at planning and keeping things in order",
+      "ru": "организованный"
+    }
+  ],
+  "retell_points": [
+    "Priya says Austin feels boring after Lisbon, so Maya promises to show her the neighborhood",
+    "Maya's bike has a flat tire, so they walk",
+    "They eat at Mrs. Alvarez's old-fashioned bakery",
+    "They hear a young violinist in the park and Priya buys jewelry",
+    "Priya admits she was wrong and fixes Maya's tire"
+  ],
+  "questions": [
+    "What is your favorite place in your neighborhood, and why do you like it?",
+    "Have you ever visited a city you loved more than your own? What was special about it?",
+    "If you could change one thing about your city, what would it be?"
+  ]
+}

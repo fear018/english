@@ -1,0 +1,134 @@
+{
+  "id": "the-thirty-nine-dollar-mystery",
+  "order": 92,
+  "title": "The Thirty-Nine Dollar Mystery",
+  "level": "B2",
+  "unit_id": "shopping-and-money",
+  "summary": "Maya buys a mystery chef box at 11 p.m. because of a flashy ad. Leo and Sam help her figure out what she actually bought, and dinner turns out better than expected.",
+  "paragraphs": [
+    "Maya was in bed at 11 p.m., scrolling on her phone, when an ad popped up. A spokesperson in a white apron was holding up a black box while fireworks went off behind her. \"The Mystery Chef Box,\" she said. \"Enhance every meal you make. Just $39!\" Maya's thumb moved before her brain did. She hit \"Buy\" and went to sleep.",
+    "Three days later, Leo got home from a night shift and found her sitting on the living room floor with a big box.\n\"What's that?\"\n\"No idea. That's kind of the point,\" Maya said. \"It's mysterious!\"\n\"You paid for a mystery?\"\n\"It was thirty-nine dollars. It's not like I spent a grand.\"",
+    "They opened it together. Inside was a pretty random pile of stuff: a tiny wooden spoon, a garlic press, a magnet shaped like a chicken, and a little packet that said \"Secret Blend.\" A card said, \"Unlock your inner chef!\" Leo opened the packet and sniffed it.\n\"Okay. The so-called secret blend is paprika, salt, and more salt.\"\n\"Maybe there's a special ingredient.\"\n\"Maya, there's not a trace of anything mysterious in here.\"",
+    "Sam walked in without knocking, like always. He's 21 and always broke, so he can smell free food from a mile away.\n\"Is that dinner?\"\n\"It's a chef box,\" Maya said. \"Think of it as an investment.\"\n\"Thirty-nine bucks? That's like a month of ramen for me. You're not an investor, you're a person who shops at 11 p.m.\"\n\"Hey!\"\n\"Don't enable her,\" Sam told Leo.",
+    "Leo turned the little spoon over in his hand. \"Look at the tiny print. 'Spoon is strictly decorative.'\"\n\"What? Who sells a spoon you can't use?\"\n\"Let's analyze the evidence,\" Leo said, like a detective. \"We've got a decorative spoon, a chicken magnet, and a packet of salt. Honestly, I feel kind of robbed, and it's not even my money.\"\n\"Fine,\" Maya said. \"But let's test the blend before we judge it.\"",
+    "So Leo cooked chicken and rice with the secret blend. Ten minutes later, the whole apartment smelled amazing. He took a bite and chewed for a while.\n\"Okay. I'm trying to stay neutral here.\"\n\"And?\" Maya asked.\n\"It's a significant upgrade from my usual chicken. But I might have a bias. I haven't eaten since six this morning.\"\nSam was already on his second plate. \"Honestly, nothing unites us like free food.\"",
+    "After dinner, Leo checked the label again. \"It's paprika, garlic powder, and salt. I can make this for fifty cents.\"\n\"So I paid thirty-nine dollars for a recipe,\" Maya said.\n\"Yep.\"\nShe groaned and laughed at the same time. \"Okay, new rule. I have to wait 24 hours before I buy anything. And nothing after 10 p.m.\"\n\"Good plan,\" Sam said. \"Can I have the chicken magnet?\"",
+    "Leo wrote the recipe on a sticky note and put it on the fridge: \"Secret Blend, 50 cents.\" Maya took the chicken magnet back from Sam and stuck it right on top. \"Thirty-nine dollars well spent,\" she said. Nobody argued with her."
+  ],
+  "glossary": [
+    {
+      "text": "spokesperson",
+      "lemma": "spokesperson",
+      "meaning": "a person who speaks for a company in ads or news",
+      "ru": "представитель"
+    },
+    {
+      "text": "fireworks",
+      "lemma": "firework",
+      "meaning": "explosives that make bright lights in the sky",
+      "ru": "фейерверк"
+    },
+    {
+      "text": "Enhance",
+      "lemma": "enhance",
+      "meaning": "make something better",
+      "ru": "улучшить"
+    },
+    {
+      "text": "mysterious",
+      "lemma": "mysterious",
+      "meaning": "strange and not explained; hard to understand",
+      "ru": "загадочный"
+    },
+    {
+      "text": "grand",
+      "lemma": "grand",
+      "meaning": "one thousand dollars (informal)",
+      "ru": "тысяча долларов"
+    },
+    {
+      "text": "packet",
+      "lemma": "packet",
+      "meaning": "a small paper or plastic bag with something inside",
+      "ru": "пакетик"
+    },
+    {
+      "text": "So-called",
+      "lemma": "so-called",
+      "meaning": "called that, but maybe not really true",
+      "ru": "так называемый"
+    },
+    {
+      "text": "trace",
+      "lemma": "trace",
+      "meaning": "a very small sign or amount of something",
+      "ru": "след"
+    },
+    {
+      "text": "investment",
+      "lemma": "investor",
+      "meaning": "something you spend money on hoping it pays off later",
+      "ru": "инвестиция"
+    },
+    {
+      "text": "enable",
+      "lemma": "enable",
+      "meaning": "help someone keep doing a bad habit",
+      "ru": "потакать"
+    },
+    {
+      "text": "strictly",
+      "lemma": "strictly",
+      "meaning": "only; completely and with no exceptions",
+      "ru": "строго"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "look at something carefully to understand it",
+      "ru": "разобрать"
+    },
+    {
+      "text": "robbed",
+      "lemma": "rob",
+      "meaning": "cheated; feeling like someone took your money unfairly",
+      "ru": "обокраденный"
+    },
+    {
+      "text": "neutral",
+      "lemma": "neutral",
+      "meaning": "not taking a side; not showing an opinion",
+      "ru": "нейтральный"
+    },
+    {
+      "text": "significant",
+      "lemma": "significant",
+      "meaning": "big enough to notice",
+      "ru": "значительный"
+    },
+    {
+      "text": "bias",
+      "lemma": "bias",
+      "meaning": "a feeling that makes you unfair to one side",
+      "ru": "предвзятость"
+    },
+    {
+      "text": "unites",
+      "lemma": "unite",
+      "meaning": "brings people together",
+      "ru": "объединяет"
+    }
+  ],
+  "retell_points": [
+    "Maya sees an ad at night and buys the Mystery Chef Box",
+    "The box arrives with a spoon, a magnet, and a packet of spice",
+    "Leo and Sam make fun of her purchase",
+    "Leo cooks with the blend and it tastes great",
+    "Maya makes a 24-hour rule for shopping"
+  ],
+  "questions": [
+    "Have you ever bought something because of an ad? What happened?",
+    "What would you do if you bought something and it was a total disappointment?",
+    "Do you think a waiting rule before buying things is a good idea? Why or why not?"
+  ]
+}

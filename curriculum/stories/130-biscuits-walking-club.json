@@ -1,0 +1,123 @@
+{
+  "id": "biscuits-walking-club",
+  "order": 130,
+  "title": "Biscuit's Walking Club",
+  "level": "B2",
+  "unit_id": "health-and-habits",
+  "summary": "Maya's back hurts from sitting all day, so she tries a bunch of health trends. The one that works best is a slow evening walk with Mr. Daniels and his dog.",
+  "paragraphs": [
+    "Maya had a full-time job, and she sat in the same chair for nine hours a day. By Friday her back hurt so much that she could hardly turn her head.",
+    "\"Okay, something has to change,\" she told Priya at lunch.\n\n\"You need to move more,\" Priya said. \"Come hiking with me on Saturday.\"",
+    "\"Honestly, I'll try anything. Just something short-term, you know? Like a two-week challenge.\"\n\n\"That's not how habits work, Maya. You need something long-term.\"\n\n\"Fine, fine. But I'm also gonna try some of the stuff I saw online.\"",
+    "So she did. On Saturday she built a standing desk out of cardboard boxes and a pile of books. Then she made a green juice using a recipe from a so-called wellness influencer. One sip and her whole face scrunched up. \"It tastes like battery acid,\" she said. She drank half of it anyway.",
+    "On Sunday night she read that cold exposure in the morning wakes you up better than coffee. So on Monday at 6:45 she turned the shower to cold and stepped in. She screamed. Really loud.",
+    "A few minutes later, someone knocked on the door. It was her neighbor Leo, who had just gotten home from a night shift, and he looked exhausted. Mr. Daniels was standing behind him in the hallway, and Biscuit was barking like crazy.",
+    "\"Maya? Are you okay?\" Leo asked.\n\n\"I'm fine! It's a wellness thing!\"\n\n\"Biscuit thought it was an earthquake,\" Mr. Daniels said.",
+    "That evening, Maya ran into Mr. Daniels outside, walking Biscuit. She told him the whole story, and he laughed so hard he had to hold onto the fence.",
+    "\"Forty years of teaching, and I never once needed ice water,\" he said. \"I just walk Biscuit every evening. Forty minutes. It's old-fashioned, but it works.\"",
+    "\"Can I come with you?\"\n\n\"Sure. Do me a favor, though, and leave the phone in your pocket. Biscuit hates it when people look down.\"",
+    "So they walked around the neighborhood, slowly, with Biscuit stopping at every single tree. Maya noticed things she'd never seen before, like a bright blue door and a garden full of colorful flowers. Mr. Daniels pointed out who lived where and told her stories about every house. He had a great sense of humor, too. By the end of the walk, her back felt better, and she hadn't thought about work once.",
+    "The next day, she told Priya about it.\n\n\"A psychologist I know says the best habit is the one you actually enjoy,\" Priya said.\n\n\"Then mine is walking with Biscuit.\"\n\n\"That's not a hike, but I'll take it. Just keep doing it.\"",
+    "Sam, a coworker, heard about it and wanted to come along. \"Free exercise? I'm in. My part-time job pays almost nothing, so I can't afford a gym anyway.\"",
+    "Now Maya and Sam walk with Mr. Daniels every evening. Maya still has the cardboard standing desk, but she gave up on the green juice and the cold showers.",
+    "The funny thing is, she doesn't even have to think about it anymore. When she gets home, she just grabs her sneakers, almost on autopilot. Biscuit is usually waiting by the door."
+  ],
+  "glossary": [
+    {
+      "text": "full-time",
+      "lemma": "full-time",
+      "meaning": "working the normal number of hours each week",
+      "ru": "полный рабочий день"
+    },
+    {
+      "text": "short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only for a short time",
+      "ru": "краткосрочный"
+    },
+    {
+      "text": "long-term",
+      "lemma": "long-term",
+      "meaning": "lasting for a long time",
+      "ru": "долгосрочный"
+    },
+    {
+      "text": "so-called",
+      "lemma": "so-called",
+      "meaning": "called that by people, but maybe not really true",
+      "ru": "так называемый"
+    },
+    {
+      "text": "acid",
+      "lemma": "acid",
+      "meaning": "a strong sour chemical; here, a very bad sour taste",
+      "ru": "кислота"
+    },
+    {
+      "text": "exposure",
+      "lemma": "exposure",
+      "meaning": "being in contact with something, like cold or sun",
+      "ru": "воздействие"
+    },
+    {
+      "text": "earthquake",
+      "lemma": "earthquake",
+      "meaning": "a sudden strong shaking of the ground",
+      "ru": "землетрясение"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from the past, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "something nice you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighborhood",
+      "meaning": "the area around where you live",
+      "ru": "район"
+    },
+    {
+      "text": "colorful",
+      "lemma": "colorful",
+      "meaning": "having many bright colors",
+      "ru": "яркий"
+    },
+    {
+      "text": "humor",
+      "lemma": "humor",
+      "meaning": "the ability to be funny or enjoy funny things",
+      "ru": "юмор"
+    },
+    {
+      "text": "psychologist",
+      "lemma": "psychologist",
+      "meaning": "a person who studies how people think and behave",
+      "ru": "психолог"
+    },
+    {
+      "text": "part-time",
+      "lemma": "part-time",
+      "meaning": "working fewer hours than a normal job",
+      "ru": "неполный рабочий день"
+    }
+  ],
+  "retell_points": [
+    "Maya's back hurts from sitting all day, so she decides to change something",
+    "She tries online trends: a box standing desk, nasty green juice, a cold shower",
+    "Her scream makes Biscuit bark, and Mr. Daniels and Leo come knocking",
+    "Mr. Daniels invites her on his evening walk with Biscuit",
+    "Maya and Sam make the walk a daily habit"
+  ],
+  "questions": [
+    "Have you ever tried a health trend you saw online? How did it go?",
+    "What would you do if you had to sit all day at work? How would you stay active?",
+    "Is there a habit you want to change? What could make it easier to stick with?"
+  ]
+}

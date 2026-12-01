@@ -1,0 +1,209 @@
+{
+  "id": "the-orange-creek",
+  "order": 139,
+  "title": "The Orange Creek",
+  "level": "B1",
+  "unit_id": "nature-environment",
+  "summary": "Mr. Daniels asks Maya to help clean up the creek behind their neighborhood. They find a lot of trash, a strange orange water spot, and a ring that isn't what Sam hoped.",
+  "paragraphs": [
+    "Mr. Daniels knocked on Maya's door at eight on Saturday morning. Biscuit sat next to him, wagging his tail.",
+    "\"Maya, can I ask you a favor?\" he said. \"I'm cleaning up the creek behind our neighborhood today. I could use some help.\"",
+    "Maya was still in her pajamas. \"Today? Sure. Give me ten minutes.\"\n\"Maya minutes,\" Leo said from the kitchen. He'd just gotten home from his shift. \"That means thirty.\"",
+    "She showed up forty minutes later, and Sam was already there. Mr. Daniels had announced on the neighborhood app that there'd be free pizza.",
+    "\"Free pizza? My financial situation said yes,\" Sam said, pulling on his gloves.\n\"I thought this would be a quick cleanup,\" Maya said.",
+    "\"Depends on your definition of quick,\" said Mr. Daniels. He handed her a trash bag and an old-fashioned grabber stick. \"I taught poetry for thirty-five years. Now I fish bottles out of the water. Life's funny.\"",
+    "The creek was worse than they thought. In an hour, they'd found about fifty plastic bags, a car tire, and a shopping cart.\n\"Plastic bags are my number one enemy,\" Mr. Daniels said.",
+    "\"Who pushes a cart all the way from the mall?\" Maya asked.\n\"In my engineering class, we learned that storm drains carry everything straight into creeks,\" Sam said. \"Everything.\"",
+    "Meanwhile, Biscuit jumped in the water and rolled in the mud. \"Biscuit, your behavior today is not great,\" Mr. Daniels said. Biscuit shook himself all over Sam.",
+    "Near the northern end of the creek, Maya stopped. The water looked pale and kind of oily, with an orange-colored cloud in it.\n\"That doesn't look right,\" she said. It made her really uncomfortable. \"I'm praying it's not something bad.\"",
+    "\"My generation never thought about this stuff,\" Mr. Daniels said quietly. \"Let's get a sample.\"\nMaya had an empty jam jar in her bag. Biscuit kept pulling on his leash, so it was hard to concentrate, but she filled the jar. \"We can ask the city to analyze it,\" she said.",
+    "Leo showed up with sandwiches and coffee. \"Wash your hands, okay?\" he said. \"Creek water can give you a disease. I see it at work.\"\n\"Yes, nurse,\" Sam said with his mouth full.",
+    "Then Maya saw something shiny in the mud. \"Oh! Jewelry!\" She pulled out a little silver ring with a blue stone.\n\"Is it real?\" Sam asked.\n\"Real plastic,\" Maya said. \"I think it's from a gumball machine.\"",
+    "Sam looked disappointed. Maya put it on anyway. \"I love it.\"",
+    "Four days later, the city called. The orange color came from iron in the rocks, a natural element. \"So it's not poison,\" Maya told Mr. Daniels. \"But the reality is, the trash is still a problem. And that new development upstream sends mud down every time it rains.\"",
+    "\"Then we'll combine cleanups with letters to the city,\" Mr. Daniels said. \"First Saturday of every month.\"\n\"Will there be pizza?\" Sam asked.\n\"There'll be pizza.\"",
+    "Maya looked at the ring on her finger. \"Okay. But I'm setting an alarm this time.\"\nLeo laughed. \"Sure you are.\""
+  ],
+  "glossary": [
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a small thing you do to help someone",
+      "ru": "услуга"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area around your home where neighbors live",
+      "ru": "район"
+    },
+    {
+      "text": "announced",
+      "lemma": "announce",
+      "meaning": "told many people something in public",
+      "ru": "объявил"
+    },
+    {
+      "text": "financial",
+      "lemma": "financial",
+      "meaning": "about money",
+      "ru": "финансовый"
+    },
+    {
+      "text": "definition",
+      "lemma": "definition",
+      "meaning": "the meaning of a word or idea",
+      "ru": "определение"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an older time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "poetry",
+      "lemma": "poetry",
+      "meaning": "writing in poems",
+      "ru": "поэзия"
+    },
+    {
+      "text": "tire",
+      "lemma": "tyre",
+      "meaning": "the rubber ring on a car wheel",
+      "ru": "шина"
+    },
+    {
+      "text": "enemy",
+      "lemma": "enemy",
+      "meaning": "someone or something you fight against or hate",
+      "ru": "враг"
+    },
+    {
+      "text": "mall",
+      "lemma": "mall",
+      "meaning": "a big building with many stores",
+      "ru": "торговый центр"
+    },
+    {
+      "text": "engineering",
+      "lemma": "engineering",
+      "meaning": "the study of building and designing things",
+      "ru": "инженерия"
+    },
+    {
+      "text": "behavior",
+      "lemma": "behaviour",
+      "meaning": "the way someone acts",
+      "ru": "поведение"
+    },
+    {
+      "text": "northern",
+      "lemma": "northern",
+      "meaning": "in the north part of a place",
+      "ru": "северный"
+    },
+    {
+      "text": "pale",
+      "lemma": "pale",
+      "meaning": "light in color, not strong",
+      "ru": "бледный"
+    },
+    {
+      "text": "colored",
+      "lemma": "coloured",
+      "meaning": "having a certain color",
+      "ru": "цвета, окрашенный"
+    },
+    {
+      "text": "uncomfortable",
+      "lemma": "uncomfortable",
+      "meaning": "worried or not relaxed",
+      "ru": "неуютно"
+    },
+    {
+      "text": "praying",
+      "lemma": "pray",
+      "meaning": "hoping strongly that something is true",
+      "ru": "молюсь, надеюсь"
+    },
+    {
+      "text": "generation",
+      "lemma": "generation",
+      "meaning": "people born around the same time",
+      "ru": "поколение"
+    },
+    {
+      "text": "sample",
+      "lemma": "sample",
+      "meaning": "a small amount taken to test",
+      "ru": "образец, проба"
+    },
+    {
+      "text": "concentrate",
+      "lemma": "concentrate",
+      "meaning": "focus your attention on something",
+      "ru": "сосредоточиться"
+    },
+    {
+      "text": "analyze",
+      "lemma": "analyse",
+      "meaning": "test and study something carefully",
+      "ru": "проанализировать"
+    },
+    {
+      "text": "disease",
+      "lemma": "disease",
+      "meaning": "an illness",
+      "ru": "болезнь"
+    },
+    {
+      "text": "Jewelry",
+      "lemma": "jewellery",
+      "meaning": "rings, necklaces and similar things you wear",
+      "ru": "украшения"
+    },
+    {
+      "text": "disappointed",
+      "lemma": "disappointed",
+      "meaning": "sad because something wasn't as good as hoped",
+      "ru": "разочарованный"
+    },
+    {
+      "text": "element",
+      "lemma": "element",
+      "meaning": "a basic chemical substance, like iron",
+      "ru": "элемент"
+    },
+    {
+      "text": "reality",
+      "lemma": "reality",
+      "meaning": "how things really are",
+      "ru": "реальность"
+    },
+    {
+      "text": "development",
+      "lemma": "development",
+      "meaning": "a new area of buildings",
+      "ru": "застройка"
+    },
+    {
+      "text": "combine",
+      "lemma": "combine",
+      "meaning": "put two things together",
+      "ru": "совместить"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels asks Maya for a favor and invites her to clean the creek",
+    "The group finds a lot of trash, and Biscuit gets muddy",
+    "Maya finds strange orange water and takes a sample",
+    "She finds a ring, but it's only a toy",
+    "The city says the orange color is natural, and they plan monthly cleanups"
+  ],
+  "questions": [
+    "Have you ever helped clean up a park, beach, or river? What was it like?",
+    "What would you do if you saw strange-colored water near your home?",
+    "What can people in your neighborhood do to keep nature clean?"
+  ]
+}

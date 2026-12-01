@@ -1,0 +1,140 @@
+{
+  "id": "plan-b-in-the-rain",
+  "order": 104,
+  "title": "Plan B in the Rain",
+  "level": "B2",
+  "unit_id": "weekend-plans",
+  "summary": "Priya's big hiking plan gets rained out, so Maya suggests an art installation she never bought tickets for. The day turns out better than anyone expected, and they end up planning a trip to Japan.",
+  "paragraphs": [
+    "On Friday at lunch, Priya looked at her phone and groaned. \"Ugh. Saturday's supposed to be thunderstorms all day.\" \"Seriously? What about our hike?\" Maya asked. \"Canceled. I researched that trail extensively, and I even booked a short-term rental near the trailhead.\" \"Can't we just go anyway?\" \"On a giant granite rock? In lightning? No way.\"",
+    "Maya thought for a second. \"Okay, what if we do something inside? There's this art installation downtown that I've wanted to see for months. It's super abstract, apparently. Like a hundred hanging lights.\" \"Did you buy tickets?\" \"I was gonna.\" \"Maya.\" \"I know, I know.\"",
+    "Priya checked the website. \"It's sold out online, but they let in a few walk-ins every hour. Honestly, it's kind of a scandal that you didn't buy tickets, but we can still try. I'll pick you up at nine.\" She gave Maya a look. \"You won't be ready.\" \"I'll be totally ready!\"",
+    "On Saturday, the rain was coming down hard. Priya pulled up outside at nine sharp and honked. Maya ran out at 9:25 with wet hair and a piece of toast. \"Sorry! I couldn't find my keys.\" \"They're in your hand.\" \"Oh. Right.\" \"Do me a favor and set two alarms next time. Now, what's the location again?\" \"It's in an old warehouse in that cool neighborhood by the river. Take the Fifth Street exit.\"",
+    "They found an old-fashioned brick building with a line outside. After forty minutes of standing in the rain, a guy at the door looked at them and smiled. \"You're in luck. Two people just canceled.\" \"See?\" Maya whispered. \"Everything works out.\" \"Because of the weather,\" Priya said. \"Not because of you.\"",
+    "Inside, the room was dark and totally silent. Hundreds of little lights hung from the ceiling, and they changed color when you walked under them. Maya just stood there with her mouth open. \"Okay,\" Priya whispered. \"This is better than the hike.\" \"Don't say that so loud. Your hiking boots might hear you.\"",
+    "That night, Maya's roommate Leo had the night off for once, and when they got back to the apartment, the whole place smelled amazing. \"Dinner's ready,\" he said. \"Mushroom pasta. Priya, you said you're cutting out dairy, right? So I used cashews instead of cream. The flavor's a little different, but I think it works.\" Priya took a bite. \"Leo. This is incredible.\" \"It's the ultimate rainy-day dinner,\" he said.",
+    "Over dessert, Priya brought up their next vacation. \"So, Japan in April? I've been looking at flights.\" \"Do we need a visa?\" Maya asked. \"Not for a short trip. Just your passport.\" Maya was already tapping on her phone. \"Done! I booked it. The flight departs at 6:10 in the morning.\" Leo almost choked on his water. \"You? At 6:10?\" \"I'll overcome it, I promise. Mornings just aren't really my territory.\" Priya shook her head and smiled. \"I'm picking you up at three a.m. And I'm coming inside to get you.\""
+  ],
+  "glossary": [
+    {
+      "text": "extensively",
+      "lemma": "extensively",
+      "meaning": "in a very detailed and thorough way",
+      "ru": "очень подробно"
+    },
+    {
+      "text": "short-term",
+      "lemma": "short-term",
+      "meaning": "lasting only a short time",
+      "ru": "краткосрочный"
+    },
+    {
+      "text": "installation",
+      "lemma": "installation",
+      "meaning": "an art piece built inside a space",
+      "ru": "инсталляция"
+    },
+    {
+      "text": "abstract",
+      "lemma": "abstract",
+      "meaning": "not showing real things, just shapes and ideas",
+      "ru": "абстрактный"
+    },
+    {
+      "text": "scandal",
+      "lemma": "scandal",
+      "meaning": "something shocking that seems very wrong (a joke here)",
+      "ru": "позор"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "a small thing you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "location",
+      "lemma": "location",
+      "meaning": "the place where something is",
+      "ru": "место, адрес"
+    },
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "a part of a city where people live",
+      "ru": "район"
+    },
+    {
+      "text": "exit",
+      "lemma": "exit",
+      "meaning": "the road where you leave a highway",
+      "ru": "съезд"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in an old style, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "silent",
+      "lemma": "silent",
+      "meaning": "completely quiet, with no sound",
+      "ru": "тихий"
+    },
+    {
+      "text": "dairy",
+      "lemma": "dairy",
+      "meaning": "milk, cheese, and other foods made from milk",
+      "ru": "молочные продукты"
+    },
+    {
+      "text": "flavor",
+      "lemma": "flavour",
+      "meaning": "the taste of food",
+      "ru": "вкус"
+    },
+    {
+      "text": "ultimate",
+      "lemma": "ultimate",
+      "meaning": "the best of its kind",
+      "ru": "идеальный"
+    },
+    {
+      "text": "visa",
+      "lemma": "visa",
+      "meaning": "official permission to enter a country",
+      "ru": "виза"
+    },
+    {
+      "text": "departs",
+      "lemma": "depart",
+      "meaning": "leaves, used for planes and trains",
+      "ru": "вылетает"
+    },
+    {
+      "text": "overcome",
+      "lemma": "overcome",
+      "meaning": "deal with a problem and win against it",
+      "ru": "справиться"
+    },
+    {
+      "text": "territory",
+      "lemma": "territory",
+      "meaning": "an area or subject you're comfortable with",
+      "ru": "стихия"
+    }
+  ],
+  "retell_points": [
+    "Priya cancels the hike because of thunderstorms",
+    "Maya suggests the art installation but forgot to buy tickets",
+    "Maya shows up late, but they still get in as walk-ins",
+    "Leo cooks a dairy-free dinner for them",
+    "Maya books a very early flight to Japan"
+  ],
+  "questions": [
+    "What do you usually do when the weather ruins your weekend plans?",
+    "Have you ever forgotten to book something and had to find a backup plan?",
+    "Are you a morning person? What would you do to catch a 6 a.m. flight?"
+  ]
+}

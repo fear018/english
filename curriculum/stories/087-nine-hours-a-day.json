@@ -1,0 +1,134 @@
+{
+  "id": "nine-hours-a-day",
+  "order": 87,
+  "title": "Nine Hours a Day",
+  "level": "B1",
+  "unit_id": "tech-daily-life",
+  "summary": "Maya finds out how much she uses her phone, so Priya takes her on a hike with no phones allowed. Maya ends up learning she doesn't need her phone as much as she thought.",
+  "paragraphs": [
+    "On Sunday morning, Maya's phone buzzed with a message: \"Your screen time last week was 9 hours a day.\" She walked into the kitchen and showed it to Leo, who was making pancakes after a night shift.\n\"Nine hours?\" she said. \"That's not possible.\"\n\"Honestly, it's not a shock,\" Leo said. \"You watch videos at breakfast. You watched a whole documentary on that tiny screen. You answer texts while you brush your teeth.\"\n\"Okay, that's fair.\"",
+    "On Monday, she told Priya about it at work. Priya was eating a very organized salad.\n\"Come hiking with me on Saturday,\" Priya said. \"No phones. Specifically, yours stays in the car.\"\n\"What if something happens?\"\n\"That's unlikely. But if it does, I'll be the captain, and I'll bring a paper map. Deal?\"\nMaya made a face, but she said yes. She was going to commit to it, at least for one day.",
+    "That night, Maya ran into Mr. Daniels on the stairs. His dog, Biscuit, was pulling on the leash like always. She told him about the plan.\n\"I'd advise you to try it,\" Mr. Daniels said. He took out an old-fashioned flip phone. \"This does calls, and that's it. I'm a champion of boring technology.\"\n\"Isn't it rare to see one of those anymore?\"\n\"Very rare. And my battery lasts a week.\" He smiled. \"Just avoid checking it first thing in the morning. That's my best tip.\"",
+    "On Saturday, Maya locked her phone in the car, and her hand kept going to her pocket anyway. Twenty minutes into the hike, she stopped.\n\"My thumb actually hurts,\" she said.\n\"That's not a thing,\" Priya said.\n\"It is! It wants to scroll.\"\n\"Well, give it some nature instead.\"",
+    "The trail went up through a quiet valley. A runner passed them and said hi, and Maya waved back. She noticed she wasn't filming anything or looking for a good angle. It was kind of nice. Her legs were burning, but she didn't mind the physical part as much as she thought she would.",
+    "Then they came to a fork in the trail, and nobody knew which way to go.\n\"We're in the middle of nowhere, so there's no signal anyway,\" Priya said. She gave Maya the paper map. \"Your turn.\"\n\"Me? I can't even read a normal map.\"\n\"It's the same as the one on your phone. It just doesn't talk.\"\nMaya turned the map around three times. Then she saw a little blue line.\n\"Wait. That's the creek we passed. We should've gone left a long time ago.\"\n\"Nice work,\" Priya said. \"I'm shocked, honestly.\"",
+    "At the top, the sun was going down over the hills, and the whole sky was orange. Maya stood there with her hands in her pockets.\n\"Normally I'd take forty pictures right now,\" she said.\n\"And then you'd look at the pictures instead of the sunset,\" Priya said.\n\"Yeah. That's the sad part.\"\nIt was the first time in months she had just watched something with her own eyes, and honestly, it was a real pleasure.",
+    "The next week, her phone sent a new report: six hours a day. Leo read it over her shoulder.\n\"Still a lot,\" he said.\n\"I know. But it's a start. I think my attitude's changing.\" She held up her laptop. \"I just ordered my own paper map online. It's coming tomorrow.\"\nLeo laughed. \"You're using the phone to buy a thing so you can use the phone less?\"\n\"Hey, nobody's perfect,\" Maya said."
+  ],
+  "glossary": [
+    {
+      "text": "documentary",
+      "lemma": "documentary",
+      "meaning": "a movie or show about real people or events",
+      "ru": "документальный фильм"
+    },
+    {
+      "text": "Specifically",
+      "lemma": "specifically",
+      "meaning": "used to say exactly what you mean",
+      "ru": "конкретно"
+    },
+    {
+      "text": "unlikely",
+      "lemma": "unlikely",
+      "meaning": "not probably going to happen",
+      "ru": "маловероятно"
+    },
+    {
+      "text": "captain",
+      "lemma": "captain",
+      "meaning": "the leader of a group or team",
+      "ru": "капитан"
+    },
+    {
+      "text": "commit",
+      "lemma": "commit",
+      "meaning": "promise to do something and really try",
+      "ru": "взять на себя обязательство"
+    },
+    {
+      "text": "advise",
+      "lemma": "advise",
+      "meaning": "tell someone what you think they should do",
+      "ru": "советовать"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "from an earlier time, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "champion",
+      "lemma": "champion",
+      "meaning": "someone who loves and supports something very strongly",
+      "ru": "большой поклонник"
+    },
+    {
+      "text": "rare",
+      "lemma": "rare",
+      "meaning": "not common, hard to find",
+      "ru": "редкий"
+    },
+    {
+      "text": "avoid",
+      "lemma": "avoid",
+      "meaning": "try not to do something",
+      "ru": "избегать"
+    },
+    {
+      "text": "nature",
+      "lemma": "nature",
+      "meaning": "trees, animals, and the outdoors",
+      "ru": "природа"
+    },
+    {
+      "text": "valley",
+      "lemma": "valley",
+      "meaning": "low land between hills or mountains",
+      "ru": "долина"
+    },
+    {
+      "text": "runner",
+      "lemma": "runner",
+      "meaning": "a person who runs for exercise",
+      "ru": "бегун"
+    },
+    {
+      "text": "physical",
+      "lemma": "physical",
+      "meaning": "about your body, not your mind",
+      "ru": "физический"
+    },
+    {
+      "text": "nowhere",
+      "lemma": "nowhere",
+      "meaning": "in the middle of nowhere means very far from towns",
+      "ru": "глушь"
+    },
+    {
+      "text": "pleasure",
+      "lemma": "pleasure",
+      "meaning": "a feeling of enjoyment and happiness",
+      "ru": "удовольствие"
+    },
+    {
+      "text": "attitude",
+      "lemma": "attitude",
+      "meaning": "the way you think and feel about something",
+      "ru": "отношение"
+    }
+  ],
+  "retell_points": [
+    "Maya sees her screen time report and Leo isn't surprised",
+    "Priya invites her on a hike with no phone",
+    "Mr. Daniels gives her advice about his flip phone",
+    "On the trail, Maya reads the paper map and fixes a wrong turn",
+    "At the top she enjoys the sunset, and later her screen time goes down"
+  ],
+  "questions": [
+    "How many hours a day do you think you use your phone? Would the number surprise you?",
+    "Have you ever gone a whole day without your phone? What was it like?",
+    "What would you do if you were lost and your phone had no signal?"
+  ]
+}

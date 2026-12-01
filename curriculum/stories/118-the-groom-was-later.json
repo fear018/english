@@ -1,0 +1,148 @@
+{
+  "id": "the-groom-was-later",
+  "order": 118,
+  "title": "The Groom Was Later",
+  "level": "B2",
+  "unit_id": "celebrations-traditions",
+  "summary": "Maya drives her neighbor Mr. Daniels to his former student's wedding. A flat tire makes them panic, but the groom turns out to be even later than they are.",
+  "paragraphs": [
+    "Mr. Daniels has lived in the neighborhood for forty years. On Friday night he knocked on Maya's door with Biscuit's leash in one hand and a cream-colored envelope in the other. \"Maya, could I ask you a favor?\" he said. \"My old student Nadia is getting married tomorrow, and I don't like driving on the highway anymore.\" \"Of course! Is she the Nadia with the amazing thesis?\" \"That's the one. Her senior thesis on Mark Twain was better than some grad school papers I've read. She's always had a real literary mind.\"",
+    "Maya looked at the invitation. It was going to be a big affair. Nadia's family is Indian, and her fiancé Jake's family is from a small town in Texas, so the day would mix both traditions. At the bottom, the invitation specified, \"Ceremony at 2:00 sharp.\" \"Sharp, Maya,\" Mr. Daniels said. \"I know, I know,\" she said. \"I'm always late. I think it's in my genes.\" \"Well, I'll knock at 11:45 to ensure we leave on time,\" he said.",
+    "On Saturday, Maya was actually ready. Mr. Daniels showed up in an old-fashioned gray suit and a bow tie, and honestly, he looked great. \"Don't say anything,\" he told her. \"I know I look like a funeral director.\" He has a dry sense of humor, so Maya just grinned. Her roommate Leo had just gotten home from a night shift, so he took Biscuit and went straight to the couch.",
+    "An hour into the drive, something went thump-thump-thump. Maya pulled over. The back tire was completely flat. \"Do you know how to change it?\" Mr. Daniels asked. \"I watched a video once. You?\" \"I did it in 1985. My back still remembers.\"",
+    "It was 12:50. Maya called her brother. \"Sam, I need a favor.\" \"Does it involve money? Because I have, like, four dollars.\" \"It involves a spare tire and free cake.\" \"Okay, where are you? I did have a prior commitment, but it was just a nap.\"",
+    "Sam got there in fifteen minutes. Maya held the phone with the video on it, and Sam did the work. By 1:35, they were back on the road, and Maya drove way faster than Mr. Daniels liked.",
+    "They pulled into the parking lot at 2:20. It was apparent right away that something strange was going on. Nobody was inside. Everybody was out in the lot, clapping along to a drum. \"Are we too late?\" Maya asked a woman in a green sari. \"Nope! The groom's late too. His horse won't get out of the trailer.\"",
+    "Maya laughed so hard she had to hold onto the car. Ten minutes later, Jake finally rode in wearing a turban and cowboy boots, which broke every convention at once. The bride was waiting at the door, smiling from ear to ear.",
+    "At the reception, Nadia hugged Mr. Daniels and asked him to say a few words. \"It's an honor,\" he said. \"Marriage is a pretty old institution, and traditions are commonly passed down like old books. But every tradition is an evolution of something older. Today I watched two of them become one. And I watched a horse refuse to cooperate.\" Everybody cheered. Sam had followed them there, and he ate three slices of cake and ended up dancing with Nadia's grandmother.",
+    "On the drive home, Maya checked the clock. \"Technically, we were only twenty minutes late.\" \"Technically,\" Mr. Daniels said, \"the groom was later.\""
+  ],
+  "glossary": [
+    {
+      "text": "neighborhood",
+      "lemma": "neighbourhood",
+      "meaning": "the area where you live and the people around you",
+      "ru": "район"
+    },
+    {
+      "text": "favor",
+      "lemma": "favour",
+      "meaning": "something helpful you do for someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "thesis",
+      "lemma": "thesis",
+      "meaning": "a long paper written for school or university",
+      "ru": "дипломная работа"
+    },
+    {
+      "text": "literary",
+      "lemma": "literary",
+      "meaning": "connected with books and writing",
+      "ru": "литературный"
+    },
+    {
+      "text": "affair",
+      "lemma": "affair",
+      "meaning": "an event, usually a big or important one",
+      "ru": "событие"
+    },
+    {
+      "text": "specified",
+      "lemma": "specify",
+      "meaning": "said clearly and exactly what is needed",
+      "ru": "указывать"
+    },
+    {
+      "text": "genes",
+      "lemma": "gene",
+      "meaning": "parts of your cells that you get from your parents",
+      "ru": "гены"
+    },
+    {
+      "text": "ensure",
+      "lemma": "ensure",
+      "meaning": "make sure something happens",
+      "ru": "обеспечить"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "in a style from the past, not modern",
+      "ru": "старомодный"
+    },
+    {
+      "text": "humor",
+      "lemma": "humour",
+      "meaning": "the way someone finds things funny",
+      "ru": "чувство юмора"
+    },
+    {
+      "text": "tire",
+      "lemma": "tyre",
+      "meaning": "the rubber part around a car wheel",
+      "ru": "шина"
+    },
+    {
+      "text": "prior",
+      "lemma": "prior",
+      "meaning": "planned or happening earlier",
+      "ru": "прежний"
+    },
+    {
+      "text": "apparent",
+      "lemma": "apparent",
+      "meaning": "easy to see or understand",
+      "ru": "очевидный"
+    },
+    {
+      "text": "convention",
+      "lemma": "convention",
+      "meaning": "the usual way of doing something",
+      "ru": "условность"
+    },
+    {
+      "text": "bride",
+      "lemma": "bride",
+      "meaning": "a woman who is getting married",
+      "ru": "невеста"
+    },
+    {
+      "text": "honor",
+      "lemma": "honour",
+      "meaning": "something that makes you feel proud and respected",
+      "ru": "честь"
+    },
+    {
+      "text": "institution",
+      "lemma": "institution",
+      "meaning": "an old, important custom or system in society",
+      "ru": "институт"
+    },
+    {
+      "text": "commonly",
+      "lemma": "commonly",
+      "meaning": "usually, in most cases",
+      "ru": "обычно"
+    },
+    {
+      "text": "evolution",
+      "lemma": "evolution",
+      "meaning": "slow change and development over time",
+      "ru": "эволюция"
+    }
+  ],
+  "retell_points": [
+    "Mr. Daniels asks Maya to drive him to Nadia's wedding",
+    "The invitation says the ceremony starts at 2:00 sharp",
+    "A flat tire stops them on the highway",
+    "Sam comes to help and changes the tire",
+    "They arrive late, but the groom's horse made him even later"
+  ],
+  "questions": [
+    "Have you ever been late to an important event? What happened?",
+    "What wedding traditions in your country are changing or mixing with others?",
+    "What would you do if you got a flat tire on the way to a wedding?"
+  ]
+}

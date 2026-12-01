@@ -1,0 +1,170 @@
+{
+  "id": "the-gray-button",
+  "order": 103,
+  "title": "The Gray Button",
+  "level": "B1",
+  "unit_id": "work",
+  "summary": "Maya has to finish a website for a garden club by Friday, but nobody finishes the sign-up form. She asks her 70-year-old neighbor, Mr. Daniels, to test it, and he shows her exactly what's wrong.",
+  "paragraphs": [
+    "Maya had a big week at work. She was building a new website for the Eastside Garden Club, a small organization that teaches people how to grow their own food in the city. The old site was pretty old-fashioned. It looked like it came from 2003.",
+    "On Monday, Priya made an announcement at the team meeting. \"The club wants to see a demo on Friday,\" she said. \"Are we going to be ready?\"\n\"Sure,\" Maya said. \"Totally.\" She wasn't sure at all.",
+    "By Wednesday, she'd finished the home page. She'd also done a quick analysis of the old site, and the numbers were bad. \"Almost everybody gives up on the sign-up form,\" she told Priya. \"Sixty percent!\"\n\"Wow. Why?\"\n\"I have no idea. I need a real person to try it. I know the site too well. That's the disadvantage of being the designer.\"",
+    "So that night she walked next door. Mr. Daniels was on his porch with Biscuit. \"Can I ask you for a favor?\" Maya said. \"Can you test my new website?\"\n\"Me? I'm seventy. I'm not exactly qualified. I barely know how to use the web.\"\n\"That's why you're perfect. You don't need any special knowledge.\"\n\"Okay,\" he said. \"But in exchange, you get the first tomato I grow.\"\n\"Deal.\"",
+    "He put on his glasses and started clicking. The porch had a nice, quiet atmosphere, except for Biscuit snoring. Then Mr. Daniels stopped. \"It says, 'Enter your garden preference.' What does that mean? Do I want good soil? A sunny spot?\"\n\"It means a plot or a pot.\"\n\"Then why doesn't it just say that?\"\nMaya wrote that down. Good question.\n\"And where's the button?\" he asked. \"I filled everything out, and now nothing happens.\"\n\"It's right there, at the bottom. The light gray one.\"\n\"That's a button? I thought it was turned off.\" He frowned. \"Am I stupid?\"\n\"No! It's the design. It's so light it barely exists.\"",
+    "Maya worked late on Thursday. The old design leaned heavily on light gray text, so she made the button bright green. She cut the form from eight fields to four. She changed \"garden preference\" to \"Do you want a plot or a pot?\" Similarly, she rewrote all the other fancy labels in plain English. Priya stopped by her desk. \"You're still here?\"\n\"I want to get this right. The rest of the page can remain the same, but the form has to be a proper form.\"\n\"Want me to ask the development team to help?\"\n\"Yes, please!\"",
+    "On Friday, Ms. Ortiz, the club president, clicked through the new site. \"This is so much easier,\" she said. \"We really want to promote our spring classes, and now people can actually sign up and participate.\" She smiled at the photos. \"Look at all the vegetables our gardens produce!\"\n\"Thanks,\" Maya said. \"Honestly, a neighbor helped a lot.\"",
+    "Within a week, forty people had signed up. Mr. Daniels was number one. He picked a small plot, and he's already planning his tomatoes. Meanwhile, Biscuit has been digging in the soil like he owns the place.\n\"Don't forget my first tomato,\" Maya told him.\n\"I won't,\" Mr. Daniels said. \"But next time, make the button green on the first try.\""
+  ],
+  "glossary": [
+    {
+      "text": "organization",
+      "lemma": "organization",
+      "meaning": "a group of people with a shared goal or job",
+      "ru": "организация"
+    },
+    {
+      "text": "old-fashioned",
+      "lemma": "old-fashioned",
+      "meaning": "not modern; belonging to an earlier time",
+      "ru": "старомодный"
+    },
+    {
+      "text": "announcement",
+      "lemma": "announcement",
+      "meaning": "a public statement giving news or information",
+      "ru": "объявление"
+    },
+    {
+      "text": "analysis",
+      "lemma": "analysis",
+      "meaning": "a careful look at information to understand it",
+      "ru": "анализ"
+    },
+    {
+      "text": "disadvantage",
+      "lemma": "disadvantage",
+      "meaning": "something that makes a situation harder or worse",
+      "ru": "недостаток"
+    },
+    {
+      "text": "favor",
+      "lemma": "favor",
+      "meaning": "a kind thing you do to help someone",
+      "ru": "одолжение"
+    },
+    {
+      "text": "qualified",
+      "lemma": "qualified",
+      "meaning": "having the skills or training for something",
+      "ru": "квалифицированный"
+    },
+    {
+      "text": "web",
+      "lemma": "web",
+      "meaning": "the internet",
+      "ru": "интернет"
+    },
+    {
+      "text": "knowledge",
+      "lemma": "knowledge",
+      "meaning": "things you know from learning or experience",
+      "ru": "знания"
+    },
+    {
+      "text": "exchange",
+      "lemma": "exchange",
+      "meaning": "giving something and getting something back",
+      "ru": "обмен"
+    },
+    {
+      "text": "atmosphere",
+      "lemma": "atmosphere",
+      "meaning": "the general feeling of a place",
+      "ru": "атмосфера"
+    },
+    {
+      "text": "soil",
+      "lemma": "soil",
+      "meaning": "the earth where plants grow",
+      "ru": "почва"
+    },
+    {
+      "text": "stupid",
+      "lemma": "stupid",
+      "meaning": "not smart; showing bad thinking",
+      "ru": "глупый"
+    },
+    {
+      "text": "exists",
+      "lemma": "exist",
+      "meaning": "is real or is there; is present",
+      "ru": "существует"
+    },
+    {
+      "text": "heavily",
+      "lemma": "heavily",
+      "meaning": "very much; to a large degree",
+      "ru": "сильно"
+    },
+    {
+      "text": "Similarly",
+      "lemma": "similarly",
+      "meaning": "in the same way",
+      "ru": "аналогично"
+    },
+    {
+      "text": "remain",
+      "lemma": "remain",
+      "meaning": "stay the same; not change",
+      "ru": "оставаться"
+    },
+    {
+      "text": "proper",
+      "lemma": "proper",
+      "meaning": "correct and working the way it should",
+      "ru": "нормальный"
+    },
+    {
+      "text": "development",
+      "lemma": "development",
+      "meaning": "the work of building and creating software",
+      "ru": "разработка"
+    },
+    {
+      "text": "promote",
+      "lemma": "promote",
+      "meaning": "tell people about something so they want it",
+      "ru": "продвигать"
+    },
+    {
+      "text": "participate",
+      "lemma": "participate",
+      "meaning": "take part in an activity",
+      "ru": "участвовать"
+    },
+    {
+      "text": "produce",
+      "lemma": "produce",
+      "meaning": "make or grow something",
+      "ru": "выращивать"
+    },
+    {
+      "text": "Meanwhile",
+      "lemma": "meanwhile",
+      "meaning": "at the same time as something else",
+      "ru": "тем временем"
+    }
+  ],
+  "retell_points": [
+    "Maya has to show a new garden club website on Friday",
+    "She finds out most people quit the sign-up form",
+    "Mr. Daniels tests the site and can't find the gray button",
+    "Maya fixes the button and the confusing words",
+    "The club loves it and Mr. Daniels signs up first"
+  ],
+  "questions": [
+    "Have you ever tried to use a website or an app that was hard to understand? What happened?",
+    "Who would you ask to test something you made, and why?",
+    "What makes a workday good for you: finishing something, getting help, or hearing 'good job'?"
+  ]
+}
