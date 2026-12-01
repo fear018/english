@@ -1,0 +1,206 @@
+{
+ "id": "rain-check-on-the-hike",
+ "text_hash": "f48feecf8615cb55",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm all in favor of pizza.",
+   "match": "I'm all in favor of pizza"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Friday at lunch, Priya looked at her phone and frowned.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Neither of them was really into westerns, but it sounded kind of peaceful, so they said yes.",
+   "match": "Neither of them"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's so cruel.",
+   "match": "That's so cruel"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "There's a new pizza place in central Austin with a coal oven.",
+   "match": "a new pizza place"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The pizza was incredible.",
+   "match": "The pizza"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "I found some cheap flights.",
+   "match": "some cheap flights"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Friday at lunch, Priya looked at her phone and frowned.",
+   "match": "On Friday at lunch"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"Mine's fine,\" Maya said.",
+   "match": "Mine's fine"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "I've wanted to try it forever, but I never booked anything.\"",
+   "match": "I never booked anything"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "That's so cruel.",
+   "match": "so cruel"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "I've wanted to try it forever, but I never booked anything.\"",
+   "match": "never booked"
+  },
+  {
+   "code": "V.INT.do_does",
+   "sentence": "\"Okay, I do have one idea.",
+   "match": "I do have one idea"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "So on Saturday, they sat inside by the window and watched the rain come down.",
+   "match": "come down"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Thunder is likely after noon.\"",
+   "match": "Thunder is likely"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I have sunflower seeds and everything.\"",
+   "match": "I have sunflower seeds"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "If I'm reading this correctly, it's going to rain all day Saturday.",
+   "match": "I'm reading this correctly"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "We've had this planned for a month!\" Maya said.",
+   "match": "We've had this planned"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The pizza was incredible.",
+   "match": "The pizza was incredible"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "I even packed a bag already,\" Priya said.",
+   "match": "I even packed a bag already"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "On Sunday, the rain was still coming down.",
+   "match": "the rain was still coming down"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "It had expired in March.",
+   "match": "It had expired in March"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll bring the sunflower seeds to the passport office.\"",
+   "match": "I'll bring"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I've wanted to try it forever, but I never booked anything.\"",
+   "match": "wanted to try"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Check the date first.\"",
+   "match": "Check the date first"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's do it.\"",
+   "match": "Let's do it"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "If I'm reading this correctly, it's going to rain all day Saturday.",
+   "match": "it's going to rain"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "You should come.",
+   "match": "You should come"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll bring the sunflower seeds to the passport office.\"",
+   "match": "I'll bring"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"Lisbon would be amazing,\" Priya said.",
+   "match": "Lisbon would be amazing"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's a new pizza place in central Austin with a coal oven.",
+   "match": "There's a new pizza place"
+  },
+  {
+   "code": "CC",
+   "sentence": "On Friday at lunch, Priya looked at her phone and frowned.",
+   "match": "looked at her phone and frowned"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When they got home, Mr. Daniels was on his porch with his dog, Biscuit, looking at the sky.",
+   "match": "When they got home"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If I'm reading this correctly, it's going to rain all day Saturday.",
+   "match": "If I'm reading this correctly"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Okay, while we're here, let's talk about our next vacation.",
+   "match": "while we're here"
+  },
+  {
+   "code": "RBREL",
+   "sentence": "\"I've never been to a foreign country where I couldn't read the signs.\"",
+   "match": "where I couldn't read the signs"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Neither of them was really into westerns, but it sounded kind of peaceful, so they said yes.",
+   "match": "it sounded kind of peaceful"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I found some cheap flights.",
+   "match": "I found some cheap flights"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "She sent Priya a text right away: \"Good news and bad news.",
+   "match": "sent Priya a text"
+  },
+  {
+   "code": "CAUS.have.get_NP_VN",
+   "sentence": "We've had this planned for a month!\" Maya said.",
+   "match": "had this planned"
+  }
+ ]
+}

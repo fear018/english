@@ -1,3 +1,6 @@
+import { mkdir, mkdtemp, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { errorResponseSchema, healthResponseSchema } from '@engt/shared';
 import { afterEach, describe, expect, it } from 'vitest';
 import { z } from 'zod';
@@ -111,5 +114,27 @@ describe('error format', () => {
     const body = errorResponseSchema.parse(res.json());
     expect(body.error).toEqual({ code: 'INTERNAL_ERROR', message: 'Internal server error' });
     expect(res.body).not.toContain('secret');
+  });
+});
+
+describe('serving the built web app (WEB_DIR)', () => {
+  it('serves files, falls back to index.html for app routes and keeps API 404s as JSON', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'engt-web-'));
+    await mkdir(join(dir, 'assets'));
+    await writeFile(join(dir, 'index.html'), '<!doctype html><div id="root"></div>');
+    await writeFile(join(dir, 'assets', 'app.js'), 'console.log(1)');
+    app = await buildTestApp({}, { WEB_DIR: dir });
+
+    const index = await app.inject('/');
+    expect(index.statusCode).toBe(200);
+    expect(index.body).toContain('id="root"');
+    const route = await app.inject('/stories/some-story');
+    expect(route.statusCode).toBe(200);
+    expect(route.headers['content-type']).toContain('text/html');
+    const asset = await app.inject('/assets/app.js');
+    expect(asset.body).toBe('console.log(1)');
+    const api = await app.inject('/api/nope');
+    expect(api.statusCode).toBe(404);
+    expect(errorResponseSchema.parse(api.json()).error.code).toBe('NOT_FOUND');
   });
 });

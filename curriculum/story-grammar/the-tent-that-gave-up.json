@@ -1,0 +1,241 @@
+{
+ "id": "the-tent-that-gave-up",
+ "text_hash": "fb28f91fb014fbf7",
+ "items": [
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Maya and Priya had been planning a weekend at Big Bend National Park for a month.",
+   "match": "had been planning"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya and Priya had been planning a weekend at Big Bend National Park for a month.",
+   "match": "at Big Bend National Park"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The aim was simple: relax, hike, and look at the stars.",
+   "match": "the stars"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Priya made a checklist, of course.",
+   "match": "a checklist"
+  },
+  {
+   "code": "CC",
+   "sentence": "The aim was simple: relax, hike, and look at the stars.",
+   "match": "relax, hike, and look"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The aim was simple: relax, hike, and look at the stars.",
+   "match": "The aim was simple"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Priya made a checklist, of course.",
+   "match": "Priya made a checklist"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Priya made a checklist, of course.",
+   "match": "Priya made a checklist"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya showed up forty minutes late with a coffee in each hand.",
+   "match": "showed up"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're literally forty minutes late,\" Priya said.",
+   "match": "You're literally forty minutes late"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's a crucial part of my system.\"",
+   "match": "It's a crucial part of my system"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I know, I'm a fool.",
+   "match": "I'm a fool"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I know, I'm a fool.",
+   "match": "I know"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "But look, I brought you a coffee!\"",
+   "match": "look"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Okay, that helps.",
+   "match": "that helps"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's go.\"",
+   "match": "Let's go"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Near the border, they took a so-called shortcut that turned into a dirt road.",
+   "match": "shortcut that turned into a dirt road"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Near the border, they took a so-called shortcut that turned into a dirt road.",
+   "match": "a so-called shortcut"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Priya calmly pulled a paper map out of her bag.",
+   "match": "pulled a paper map out"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Priya calmly pulled a paper map out of her bag.",
+   "match": "her bag"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Always.",
+   "match": "Always"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a crucial part of my system.\"",
+   "match": "It's a crucial part"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I appreciate you so much right now.\"",
+   "match": "so much"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Maya dragged out the tent she'd borrowed from her brother Sam and dumped everything on the ground.",
+   "match": "the tent she'd borrowed from her brother Sam"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya dragged out the tent she'd borrowed from her brother Sam and dumped everything on the ground.",
+   "match": "she'd borrowed"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Maya dragged out the tent she'd borrowed from her brother Sam and dumped everything on the ground.",
+   "match": "everything"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No poles.",
+   "match": "No poles"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where are the poles?\"",
+   "match": "Where are the poles"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"They should be in there!",
+   "match": "They should be in there"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "Sam said it was a complete tent.\"",
+   "match": "Sam said it was a complete tent"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Sam said it was a complete tent.\"",
+   "match": "said it was a complete tent"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's no signal.",
+   "match": "There's no signal"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Sam took them out.\"",
+   "match": "took them out"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Give me the rope.\"",
+   "match": "Give me the rope"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Then Priya looked at her two matching trekking poles.",
+   "match": "matching trekking poles"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She tied the knots efficiently, and twenty minutes later one corner hung from a tree while the poles held up the middle.",
+   "match": "while the poles held up the middle"
+  },
+  {
+   "code": "RBDEG.enough",
+   "sentence": "It wasn't pretty, but it was solid enough.",
+   "match": "solid enough"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"You could say that,\" Priya said.",
+   "match": "You could say that"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"We've seen worse,\" his wife said.",
+   "match": "We've seen"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"Ours fell down in a storm about a decade ago.",
+   "match": "Ours"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "They gave them a roll of duct tape, and Maya and Priya used it to attach the rope to the poles.",
+   "match": "to attach the rope"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "The wind blew freely through the open side.",
+   "match": "The wind blew freely"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "\"Don't push it,\" Priya said, but she was smiling.",
+   "match": "she was smiling"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, this is worth it,\" she whispered.",
+   "match": "this is worth it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll pay you back in pizza.\"",
+   "match": "I'll pay you back"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "And next time, I'll be on time.\"",
+   "match": "I'll be on time"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"And let's never talk about the pole incident again.\"",
+   "match": "never"
+  }
+ ]
+}

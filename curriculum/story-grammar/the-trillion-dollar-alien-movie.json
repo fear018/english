@@ -1,0 +1,231 @@
+{
+ "id": "the-trillion-dollar-alien-movie",
+ "text_hash": "be753bcc0d9246ea",
+ "items": [
+  {
+   "code": "PGEN",
+   "sentence": "Maya ran into the kitchen with her phone in her hand.",
+   "match": "her phone"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya ran into the kitchen with her phone in her hand.",
+   "match": "into the kitchen"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya ran into the kitchen with her phone in her hand.",
+   "match": "the kitchen"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Leo had just gotten home from a night shift and was making eggs.",
+   "match": "a night shift"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya ran into the kitchen with her phone in her hand.",
+   "match": "ran"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo had just gotten home from a night shift and was making eggs.",
+   "match": "had just gotten"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo had just gotten home from a night shift and was making eggs.",
+   "match": "was making"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo had just gotten home from a night shift and was making eggs.",
+   "match": "and"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Leo, you have to see this!\" she said.",
+   "match": "have to see"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"A huge studio is shooting an alien movie right here in our suburb.",
+   "match": "is shooting"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "They need extras, and the fee is two hundred dollars a day!\"",
+   "match": "They need"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "They need extras, and the fee is two hundred dollars a day!\"",
+   "match": "the fee is"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where did you see that?\"",
+   "match": "Where did you see that"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's all over social media.",
+   "match": "It's all over social media"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's even a quote from a studio spokeswoman.",
+   "match": "There's even a quote"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "She says the budget is a trillion dollars.\"",
+   "match": "She says"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "She says the budget is a trillion dollars.\"",
+   "match": "She says the budget is a trillion dollars"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Somehow I just don't think it's real.\"",
+   "match": "I just don't think it's real"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're just tired,\" she said.",
+   "match": "You're just tired"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Sam wants me to transfer him twenty bucks for a haircut, so he looks good on camera.\"",
+   "match": "wants me to transfer him"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Sam wants me to transfer him twenty bucks for a haircut, so he looks good on camera.\"",
+   "match": "me"
+  },
+  {
+   "code": "CL.so_that",
+   "sentence": "Sam wants me to transfer him twenty bucks for a haircut, so he looks good on camera.\"",
+   "match": "so he looks good on camera"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Sam wants me to transfer him twenty bucks for a haircut, so he looks good on camera.\"",
+   "match": "he looks good"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "I could hear you from the yard.\"",
+   "match": "could hear you"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Maya showed him the post.",
+   "match": "showed him the post"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Okay, let's evaluate this the way I used to teach my students,\" he said.",
+   "match": "let's evaluate this"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"Okay, let's evaluate this the way I used to teach my students,\" he said.",
+   "match": "used to teach"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Has any real news outlet said anything?",
+   "match": "said anything"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "See that little label?",
+   "match": "See that little label"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "See that little label?",
+   "match": "that little label"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"The trillion dollars should've been a big clue, though.\"",
+   "match": "should've been"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"The trillion dollars should've been a big clue, though.\"",
+   "match": "should've been a big clue"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Their only intention is to get clicks.",
+   "match": "to get clicks"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If a story makes you really excited or scared, wait ten minutes before you share it.\"",
+   "match": "If a story makes you really excited or scared"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "If a story makes you really excited or scared, wait ten minutes before you share it.\"",
+   "match": "makes you really excited"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "If a story makes you really excited or scared, wait ten minutes before you share it.\"",
+   "match": "really excited"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "If a story makes you really excited or scared, wait ten minutes before you share it.\"",
+   "match": "before you share it"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "It was Priya: \"Made a color-coded list of what extras should wear.",
+   "match": "what extras should wear"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "It was Priya: \"Made a color-coded list of what extras should wear.",
+   "match": "color-coded list"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is so awkward.\" She texted back the truth.",
+   "match": "This is so awkward"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "They turned off the lights and used flashlights to get the right atmosphere.",
+   "match": "turned off"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Sam held the camera and tried to keep it steady.",
+   "match": "tried to keep"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Best actor we've got,\" Mr. Daniels said.",
+   "match": "Best actor we've got"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"And there's no fee!\" Maya said.",
+   "match": "there's no fee"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "I'm not getting paid?\"",
+   "match": "getting paid"
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "id": "sam-gets-the-bass",
+ "text_hash": "719a7d5ad9e140cf",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm learning bass,\" he said.",
+   "match": "I'm learning bass"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're trying to play too fast.",
+   "match": "You're trying to play too fast"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"Is it inappropriate to ask if you still have yours?\" Sam said.",
+   "match": "Is it inappropriate"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "You and the drummer are a team, and you can't interfere with him.",
+   "match": "You and the drummer are a team"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "My band was called the Rusty Nails.",
+   "match": "My band"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Of course you do,\" Maya said, and she gave him a hard time about it all the way out to the porch.",
+   "match": "gave him a hard time"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Well, that's the thing.",
+   "match": "that's the thing"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"I watched this video of a guy playing, and now I'm kind of obsessed.\"",
+   "match": "this video"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's older than you are.\"",
+   "match": "It's older than you are"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I watched this video of a guy playing, and now I'm kind of obsessed.\"",
+   "match": "a guy playing"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"Of course you do,\" Maya said, and she gave him a hard time about it all the way out to the porch.",
+   "match": "the porch"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Inside, there was an old bass and some sheet music scattered around it.",
+   "match": "some sheet music"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Sam found it, and he played the remainder of the song without a single mistake.",
+   "match": "without a single mistake"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Sunday, Sam showed up at Maya's apartment with big news.",
+   "match": "On Sunday"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"Is it inappropriate to ask if you still have yours?\" Sam said.",
+   "match": "you still have yours"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Biscuit howled the whole time, and everybody cheered.",
+   "match": "everybody cheered"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"He just doesn't have one.\"",
+   "match": "He just doesn't have one"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "You're trying to play too fast.",
+   "match": "too fast"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "It's older than you are.\"",
+   "match": "older than you are"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "Sam tried a more moderate tempo.",
+   "match": "a more moderate tempo"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "\"One song,\" Sam said, with a lot more optimism than he really felt.",
+   "match": "a lot more optimism"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "She compiled a playlist of old funk songs for inspiration, and one bass line got so embedded in her head that she hummed it in the shower.",
+   "match": "so embedded in her head that she hummed it"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Sunday, Sam showed up at Maya's apartment with big news.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Mr. Daniels tightened the strings, plugged it into a tiny amp, and handed it over.",
+   "match": "handed it over"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"The block party is Saturday,\" Mr. Daniels said.",
+   "match": "The block party is Saturday"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I have forty dollars.\"",
+   "match": "I have forty dollars"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Sam wants to learn,\" Maya said.",
+   "match": "Sam wants to learn"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm learning bass,\" he said.",
+   "match": "I'm learning bass"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've practiced for three days and I still sound like a broken fridge.\"",
+   "match": "I've practiced for three days"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "\"It's been sitting in the rear of my closet for thirty years.\"",
+   "match": "It's been sitting in the rear"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "By Wednesday, Sam was frustrated.",
+   "match": "Sam was frustrated"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Sunday, Sam showed up at Maya's apartment with big news.",
+   "match": "Sam showed up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels was walking by with Biscuit.",
+   "match": "was walking by"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Afterward, someone had put twenty bucks in Sam's empty coffee cup.",
+   "match": "someone had put twenty bucks"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "You and the drummer are a team, and you can't interfere with him.",
+   "match": "you can't interfere with him"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"Maya says you used to play.\" Mr. Daniels laughed.",
+   "match": "you used to play"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Okay, we need a goal,\" she said.",
+   "match": "we need a goal"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Now I just need to save for a strap.\"",
+   "match": "I just need to save"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Inside, there was an old bass and some sheet music scattered around it.",
+   "match": "there was an old bass"
+  },
+  {
+   "code": "CC",
+   "sentence": "Mr. Daniels tightened the strings, plugged it into a tiny amp, and handed it over.",
+   "match": "tightened the strings, plugged it into a tiny amp, and handed it over"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "I think I'm losing circulation in them.\"",
+   "match": "I think I'm losing circulation in them"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think I'm losing circulation in them.\"",
+   "match": "I think I'm losing circulation"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Is it inappropriate to ask if you still have yours?\" Sam said.",
+   "match": "ask if you still have yours"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"Well, that's the thing.",
+   "match": "that's the thing"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "It's older than you are.\"",
+   "match": "older than you are"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Now I just need to save for a strap.\"",
+   "match": "need to save for a strap"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Sam wants to learn,\" Maya said.",
+   "match": "wants to learn"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "\"Is it inappropriate to ask if you still have yours?\" Sam said.",
+   "match": "inappropriate to ask"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "\"Is it inappropriate to ask if you still have yours?\" Sam said.",
+   "match": "Is it inappropriate to ask"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Now stop thinking so much.",
+   "match": "stop thinking so much"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Bass isn't about being flashy.",
+   "match": "about being flashy"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"Now stop thinking so much.",
+   "match": "stop thinking"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "\"I watched this video of a guy playing, and now I'm kind of obsessed.\"",
+   "match": "a guy playing"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "He came over to Maya's holding up his hand.",
+   "match": "holding up his hand"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Inside, there was an old bass and some sheet music scattered around it.",
+   "match": "sheet music scattered around it"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Okay, sit down and put it on your lap.",
+   "match": "sit down and put it on your lap"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Don't drop it.",
+   "match": "Don't drop it"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "The sound was low and warm.",
+   "match": "The sound was low and warm"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Sam tried a more moderate tempo.",
+   "match": "Sam tried a more moderate tempo"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Mr. Daniels played a few chords on an old guitar, and Sam came in with the bass.",
+   "match": "Mr. Daniels played a few chords"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Biscuit howled the whole time, and everybody cheered.",
+   "match": "everybody cheered"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "My band was called the Rusty Nails.",
+   "match": "My band was called the Rusty Nails"
+  },
+  {
+   "code": "INT.which_N",
+   "sentence": "Which bass are you getting?\"",
+   "match": "Which bass are you getting"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"I'm learning bass,\" he said.",
+   "match": "he said"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"Of course you do,\" Maya said, and she gave him a hard time about it all the way out to the porch.",
+   "match": "Of course you do"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "On Saturday, a whole delegation of neighbors showed up, with string lights hanging over the street as a backdrop.",
+   "match": "string lights hanging over the street"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "You and the drummer are a team, and you can't interfere with him.",
+   "match": "you can't interfere"
+  }
+ ]
+}

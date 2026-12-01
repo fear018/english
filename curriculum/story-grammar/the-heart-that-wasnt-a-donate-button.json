@@ -1,0 +1,216 @@
+{
+ "id": "the-heart-that-wasnt-a-donate-button",
+ "text_hash": "fff17ecfea988eb9",
+ "items": [
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Maya had been working on a new donation page for the Eastside Animal Shelter for three weeks.",
+   "match": "had been working on"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had been working on a new donation page for the Eastside Animal Shelter for three weeks.",
+   "match": "on a new donation page"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had been working on a new donation page for the Eastside Animal Shelter for three weeks.",
+   "match": "a new donation page"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "It was her biggest project of the year, and the launch was on Friday.",
+   "match": "the launch was on Friday"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was her biggest project of the year, and the launch was on Friday.",
+   "match": "It was her biggest project"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was her biggest project of the year, and the launch was on Friday.",
+   "match": "It was her biggest project"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "It was her biggest project of the year, and the launch was on Friday.",
+   "match": "her biggest project of the year"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "It was her biggest project of the year, and the launch was on Friday.",
+   "match": "her biggest project"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "On Monday morning, she felt pretty good about it.",
+   "match": "she felt pretty good"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Did you read the guidelines they sent us?\" Priya asked from the next desk.",
+   "match": "the guidelines they sent us"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Did you read the guidelines they sent us?\" Priya asked from the next desk.",
+   "match": "sent us"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"They want the photos in a specific format, and the logo has to be in the top corner.",
+   "match": "the logo has to be in the top corner"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Your design is great, but it doesn't follow their framework.\" Maya groaned.",
+   "match": "Maya groaned"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "Another revision.",
+   "match": "Another revision"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Priya turned her screen around.",
+   "match": "turned her screen around"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was already running behind on everything.",
+   "match": "was already running behind"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She'd used a little heart icon for the donate button.",
+   "match": "She'd used a little heart icon"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"I need someone to test it,\" she said.",
+   "match": "I need someone to test it"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I need someone to test it,\" she said.",
+   "match": "someone"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"Somebody who isn't a designer.\"",
+   "match": "Somebody who isn't a designer"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Just conduct a quick test.",
+   "match": "Just conduct a quick test"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "\"I know exactly who to ask.\"",
+   "match": "who to ask"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Pretend you want to give twenty dollars to the shelter.",
+   "match": "want to give twenty dollars"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What would you click?\"",
+   "match": "What would you click"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "What would you click?\"",
+   "match": "What would you click"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I guess that's, you know, to say you like the page?\"",
+   "match": "I guess that's"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the donate button.\"",
+   "match": "That's the donate button"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When a student doesn't get something, it's usually on the teacher.\"",
+   "match": "When a student doesn't get something"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "When a student doesn't get something, it's usually on the teacher.\"",
+   "match": "it's usually on the teacher"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "My so-called clear design isn't clear at all.\"",
+   "match": "My so-called clear design"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "She got rid of the heart and added a big green button that said, \"Give $20 and feed a dog for a month.\"",
+   "match": "a big green button that said"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "The next morning, she showed it to Priya.",
+   "match": "she showed it to Priya"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Okay, now I get it,\" Priya said.",
+   "match": "now I get it"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why didn't you do that in the first place?\"",
+   "match": "Why didn't you do that"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "I really liked it.\"",
+   "match": "I really liked it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can tell.\"",
+   "match": "I can tell"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "The shelter only has one full-time employee, and it's pretty dependent on online donations, so everyone was nervous.",
+   "match": "The shelter only has one full-time employee"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "By noon, the page had generated more money than the shelter usually gets in a whole month.",
+   "match": "than the shelter usually gets"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Priya analyzed the numbers during a virtual meeting, and the director couldn't stop smiling on camera.",
+   "match": "couldn't stop smiling"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Honestly,\" Maya said afterward, \"I'm really satisfied with this one.\"",
+   "match": "I'm really satisfied"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "On the way home, Maya stopped at the pet store and bought the biggest dog treat she could find.",
+   "match": "she could find"
+  },
+  {
+   "code": "CC",
+   "sentence": "Priya analyzed the numbers during a virtual meeting, and the director couldn't stop smiling on camera.",
+   "match": "and the director couldn't stop smiling"
+  }
+ ]
+}

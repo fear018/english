@@ -1,0 +1,336 @@
+{
+ "id": "coach-maya",
+ "text_hash": "91e7a8ecfd2c6bca",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm a designer.\"",
+   "match": "I'm a designer"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're good with kids, and my knees aren't what they used to be.\"",
+   "match": "You're good with kids"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"We're just bad,\" he said.",
+   "match": "We're just bad"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"Nobody's bad at nine,\" Maya said.",
+   "match": "Nobody's bad at nine"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's pretty unlikely we'll ever win.\"",
+   "match": "It's pretty unlikely we'll ever win"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's fine.",
+   "match": "That's fine"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Mr. Daniels was sitting on his porch with Biscuit when Maya walked by on Saturday morning.",
+   "match": "Mr. Daniels was sitting on his porch"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"You were great,\" she told him.",
+   "match": "she told him"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Your job is to stay there and wait for the ball.\"",
+   "match": "Your job is to stay there"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I need a volunteer.\"",
+   "match": "a volunteer"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The next game was at the park, and Maya showed up ten minutes late, of course.",
+   "match": "The next game was at the park"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"That was our best game ever!\"",
+   "match": "That was our best game ever"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels was sitting on his porch with Biscuit when Maya walked by on Saturday morning.",
+   "match": "on his porch with Biscuit"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "The Tigers lost 2-1, but nobody cared.",
+   "match": "nobody cared"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"It's pretty unlikely we'll ever win.\"",
+   "match": "ever win"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "The Tigers wore old yellow uniforms that were way too big for them, and they lost 5-0.",
+   "match": "way too big for them"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Mr. Daniels, I've never played soccer.",
+   "match": "I've never played soccer"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "Honestly, Maya didn't know how to say no.",
+   "match": "Honestly, Maya didn't know"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"That was our best game ever!\"",
+   "match": "our best game ever"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "The Tigers wore old yellow uniforms that were way too big for them, and they lost 5-0.",
+   "match": "too big for them"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "The next game was at the park, and Maya showed up ten minutes late, of course.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Her brother Sam came along because Mr. Daniels paid his helpers in pizza, and Sam was broke again.",
+   "match": "came along"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "I'm a designer.\"",
+   "match": "I'm a designer"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I coach the kids' soccer team in the neighborhood.",
+   "match": "I coach the kids' soccer team"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I can't believe how competitive I'm getting over nine-year-olds,\" Maya said.",
+   "match": "I'm getting"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "We've lost six games in a row, and my assistant coach just moved to Denver.\"",
+   "match": "We've lost six games in a row"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The next game was at the park, and Maya showed up ten minutes late, of course.",
+   "match": "The next game was at the park"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels was sitting on his porch with Biscuit when Maya walked by on Saturday morning.",
+   "match": "Maya walked by"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels was sitting on his porch with Biscuit when Maya walked by on Saturday morning.",
+   "match": "was sitting on his porch"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Ava was standing there, just like Maya had told her.",
+   "match": "Maya had told her"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"It's pretty unlikely we'll ever win.\"",
+   "match": "we'll ever win"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can't believe how competitive I'm getting over nine-year-olds,\" Maya said.",
+   "match": "I can't believe"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "You're good with kids, and my knees aren't what they used to be.\"",
+   "match": "used to be"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Honestly, Maya didn't know how to say no.",
+   "match": "didn't know how to say no"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Honestly, Maya didn't know how to say no.",
+   "match": "to say no"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "She watched it three times and tried to analyze it like a design problem.",
+   "match": "tried to analyze it"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "Honestly, Maya didn't know how to say no.",
+   "match": "how to say no"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "Your job is to stay there and wait for the ball.\"",
+   "match": "Your job is to stay there"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "Your job is to stay there and wait for the ball.\"",
+   "match": "to stay there and wait"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "Sam ran the passing drills, and the noise in that gym was unreal, with sneakers squeaking and kids yelling.",
+   "match": "sneakers squeaking and kids yelling"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Your job is to stay there and wait for the ball.\"",
+   "match": "to stay there"
+  },
+  {
+   "code": "CC",
+   "sentence": "We've lost six games in a row, and my assistant coach just moved to Denver.\"",
+   "match": "and my assistant coach just moved"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Biscuit barked like he agreed.",
+   "match": "barked like he agreed"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Mr. Daniels was sitting on his porch with Biscuit when Maya walked by on Saturday morning.",
+   "match": "when Maya walked by"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "But what if each kid had a job?\"",
+   "match": "what if each kid had a job"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Her brother Sam came along because Mr. Daniels paid his helpers in pizza, and Sam was broke again.",
+   "match": "because Mr. Daniels paid his helpers in pizza"
+  },
+  {
+   "code": "CL.so_that",
+   "sentence": "On Tuesday it rained, so they moved practice into the school gym.",
+   "match": "so they moved practice"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "Honestly, Maya didn't know how to say no.",
+   "match": "didn't know how to say no"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "He grabbed the ball and took off while everybody laughed.",
+   "match": "while everybody laughed"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "The Tigers wore old yellow uniforms that were way too big for them, and they lost 5-0.",
+   "match": "uniforms that were way too big"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "That night she watched the video she'd filmed on her phone.",
+   "match": "the video she'd filmed on her phone"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "\"For what?\" she asked.",
+   "match": "For what"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where did you learn this?\" he asked.",
+   "match": "Where did you learn this"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"For what?\" she asked.",
+   "match": "For what?"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you commit to the whole season?\"",
+   "match": "Can you commit to the whole season"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"That's fine.",
+   "match": "That's fine"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I coach the kids' soccer team in the neighborhood.",
+   "match": "I coach the kids' soccer team"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Biscuit barked like he agreed.",
+   "match": "Biscuit barked"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "Then Marcus got the ball, looked up, and passed it right to the blue spot.",
+   "match": "Marcus got the ball"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Sam, come look.",
+   "match": "come look"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Trust me.",
+   "match": "Trust me"
+  },
+  {
+   "code": "SUBJ.PAST.AFF",
+   "sentence": "But what if each kid had a job?\"",
+   "match": "what if each kid had a job"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"You were great,\" she told him.",
+   "match": "she told him"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "Mr. Daniels watched from the bench.",
+   "match": "watched from the bench"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Ava was standing there, just like Maya had told her.",
+   "match": "Ava was standing there"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"It's pretty unlikely we'll ever win.\"",
+   "match": "we'll ever win"
+  }
+ ]
+}

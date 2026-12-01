@@ -1,0 +1,286 @@
+{
+ "id": "barely-used-allegedly",
+ "text_hash": "71ed0f08aece9596",
+ "items": [
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Maya had been looking at stand mixers for two weeks.",
+   "match": "had been looking"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The problem was the price.",
+   "match": "The problem was the price"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Leo's birthday was on Saturday, and he'd been talking about baking bread from scratch.",
+   "match": "about baking bread"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He works full-time as an ER nurse, and cooking is basically his therapy.",
+   "match": "He works full-time"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "He works full-time as an ER nurse, and cooking is basically his therapy.",
+   "match": "cooking is basically his therapy"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The problem was the price.",
+   "match": "The problem"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "A new mixer was almost four hundred dollars.",
+   "match": "A new mixer"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's insane,\" she told Priya at lunch.",
+   "match": "That's insane"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm not paying that.\"",
+   "match": "I'm not paying that"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"So buy a used one,\" Priya said.",
+   "match": "buy a used one"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Somebody's always selling one they used twice.\"",
+   "match": "Somebody's always selling"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Somebody's always selling one they used twice.\"",
+   "match": "always"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Somebody's always selling one they used twice.\"",
+   "match": "Somebody's always selling"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Somebody's always selling one they used twice.\"",
+   "match": "one they used twice"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "That night, Maya found one online for ninety dollars.",
+   "match": "for ninety dollars"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "That night, Maya found one online for ninety dollars.",
+   "match": "Maya found one online"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "She was so tempted that she clicked \"buy\" right away.",
+   "match": "so tempted that she clicked"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "She was so tempted that she clicked \"buy\" right away.",
+   "match": "so tempted"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Even with twelve dollars for shipping, it was way cheaper than a new one.",
+   "match": "cheaper than a new one"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Thursday, a huge box showed up at the door.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Someone had written \"FRAGILE\" on it in red marker, three times.",
+   "match": "Someone had written"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Don't throw anything away,\" Priya wrote back.",
+   "match": "throw anything away"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Inspect everything before you plug it in.",
+   "match": "before you plug it in"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "The metal bowl was dented, and the base had a crack in it.",
+   "match": "was dented"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she turned the mixer on, it made a horrible grinding noise that echoed through the whole kitchen.",
+   "match": "When she turned the mixer on"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "When she turned the mixer on, it made a horrible grinding noise that echoed through the whole kitchen.",
+   "match": "horrible grinding noise"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "When she turned the mixer on, it made a horrible grinding noise that echoed through the whole kitchen.",
+   "match": "that echoed through the whole kitchen"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "He seemed so nice in his messages.",
+   "match": "He seemed so nice"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "I hate confronting people.\"",
+   "match": "I hate confronting people"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're not fighting with him,\" Priya said.",
+   "match": "You're not fighting"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"You're just telling him the truth.",
+   "match": "telling him the truth"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"You're just telling him the truth.",
+   "match": "telling him"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's different.\"",
+   "match": "It's different"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "He was really sorry and said it had worked fine a year ago.",
+   "match": "said it had worked fine"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "He offered a full refund, but she'd have to pay to ship it back.",
+   "match": "she'd have to pay"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "He offered a full refund, but she'd have to pay to ship it back.",
+   "match": "to pay"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way,\" Priya said when Maya told her.",
+   "match": "No way"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If it doesn't, he's liable for the shipping.",
+   "match": "If it doesn't"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "If it doesn't, he's liable for the shipping.",
+   "match": "he's liable"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "Ask him to cover it.\" Maya asked.",
+   "match": "Ask him to cover it"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Ask him to cover it.\" Maya asked.",
+   "match": "Ask him to cover it"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "He sent a prepaid label and promised to initiate the refund as soon as the box shipped.",
+   "match": "promised to initiate"
+  },
+  {
+   "code": "CL.as_soon_as",
+   "sentence": "He sent a prepaid label and promised to initiate the refund as soon as the box shipped.",
+   "match": "as soon as the box shipped"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "I might have to postpone the whole party.\"",
+   "match": "I might have to postpone"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "Just borrow mine.\"",
+   "match": "borrow mine"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why?",
+   "match": "Why"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "My cousin gave it to me for my birthday and I never bake.\"",
+   "match": "gave it to me"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "My cousin gave it to me for my birthday and I never bake.\"",
+   "match": "I never bake"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"You had a mixer this whole time?!\"",
+   "match": "this whole time"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I thought you were just venting about prices.\"",
+   "match": "I thought you were just venting"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "\"I thought you were just venting about prices.\"",
+   "match": "you were just venting"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where did you find it?\"",
+   "match": "Where did you find it"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I tell you while you make the bread?\"",
+   "match": "Can I tell you"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Can I tell you while you make the bread?\"",
+   "match": "Can I tell you"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo's birthday was on Saturday, and he'd been talking about baking bread from scratch.",
+   "match": "and he'd been talking"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"My mixer.",
+   "match": "My mixer"
+  }
+ ]
+}

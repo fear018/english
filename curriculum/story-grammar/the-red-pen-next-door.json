@@ -1,0 +1,231 @@
+{
+ "id": "the-red-pen-next-door",
+ "text_hash": "b929dd81073a429e",
+ "items": [
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a long face.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a long face.",
+   "match": "Sam showed up at the apartment"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a long face.",
+   "match": "a long face"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a long face.",
+   "match": "the apartment"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a long face.",
+   "match": "at the apartment on Sunday"
+  },
+  {
+   "code": "CC",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a long face.",
+   "match": "laptop and a long face"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I have a problem,\" he told Maya.",
+   "match": "I have a problem"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I have a problem,\" he told Maya.",
+   "match": "I have a problem"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm taking a news writing class, and I have to interview someone about how our neighborhood has changed.",
+   "match": "I'm taking a news writing class"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"I'm taking a news writing class, and I have to interview someone about how our neighborhood has changed.",
+   "match": "I have to interview someone"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I'm taking a news writing class, and I have to interview someone about how our neighborhood has changed.",
+   "match": "has changed"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"I'm taking a news writing class, and I have to interview someone about how our neighborhood has changed.",
+   "match": "our neighborhood"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's due tomorrow.\"",
+   "match": "It's due tomorrow"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's due tomorrow.\"",
+   "match": "It's due tomorrow"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "I need someone with a good story.",
+   "match": "someone"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was already late for lunch with Priya, but she stopped at the door.",
+   "match": "Maya was already late"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Ask Mr. Daniels.\"",
+   "match": "Ask Mr. Daniels"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"He'll talk for three hours.\"",
+   "match": "He'll talk"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"He'll talk for three hours.\"",
+   "match": "He'll talk"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's the point.",
+   "match": "That's the point"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He taught literature at the high school for thirty-five years, and he's still pretty old-fashioned.",
+   "match": "he's still pretty old-fashioned"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He writes everything on a yellow notepad.",
+   "match": "He writes everything"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "The keyboard was so old that the E key kept sticking.",
+   "match": "so old that the E key kept sticking"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "The keyboard was so old that the E key kept sticking.",
+   "match": "kept sticking"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Ask me something.\"",
+   "match": "Ask me something"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's your background?",
+   "match": "What's your background"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "How long have you lived here?\"",
+   "match": "How long have you lived here"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Back then, this street had one grocery store and a hardware store.",
+   "match": "this street"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Because a teacher never really retires.",
+   "match": "never really retires"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Because a teacher never really retires.",
+   "match": "really"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "Why are you helping me so much?\"",
+   "match": "are you helping"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Particularly the loud girl and the roommate who cooks at midnight.\" Sam laughed.",
+   "match": "the roommate who cooks at midnight"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm her biggest supporter.\"",
+   "match": "I'm her biggest supporter"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "I'm her biggest supporter.\"",
+   "match": "biggest supporter"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "It showed the street in 1986, with the hardware store and a much younger Mr. Daniels with a lot more hair.",
+   "match": "much younger"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"That's Frank,\" he said, pointing at a man in the doorway.",
+   "match": "pointing at a man in the doorway"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"He gave me a discount on every screw I ever bought.\"",
+   "match": "He gave me a discount"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"He gave me a discount on every screw I ever bought.\"",
+   "match": "every screw I ever bought"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"He looks familiar.\"",
+   "match": "He looks familiar"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"He should.",
+   "match": "He should"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I use that?\"",
+   "match": "Can I use that"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Tell me what you actually saw.\"",
+   "match": "Tell me what you actually saw"
+  },
+  {
+   "code": "PERC.VI",
+   "sentence": "\"I saw the hardware store turn into a coffee shop with seven-dollar lattes.\"",
+   "match": "saw the hardware store turn into a coffee shop"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why are you helping me so much?\"",
+   "match": "Why are you helping me so much"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "His professor wrote, \"I felt like I was sitting on his porch.\"",
+   "match": "I was sitting on his porch"
+  }
+ ]
+}

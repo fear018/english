@@ -1,0 +1,246 @@
+{
+ "id": "biscuit-the-art-star",
+ "text_hash": "1c9e71e82e5eff48",
+ "items": [
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "On Saturday morning, Maya was running late again.",
+   "match": "was running"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she got to Mr. Daniels's porch, he was standing there with Biscuit and a big clay dog.",
+   "match": "When she got to Mr. Daniels's porch"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "When she got to Mr. Daniels's porch, he was standing there with Biscuit and a big clay dog.",
+   "match": "a big clay dog"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The library branch on Fifth Street picked it for their neighborhood art exhibition.\"",
+   "match": "The library branch"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "When she got to Mr. Daniels's porch, he was standing there with Biscuit and a big clay dog.",
+   "match": "to Mr. Daniels's porch"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It sure is,\" he said.",
+   "match": "It sure is"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"I took up pottery in my leisure time after I retired.",
+   "match": "took up pottery"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"I took up pottery in my leisure time after I retired.",
+   "match": "took up"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"I took up pottery in my leisure time after I retired.",
+   "match": "after I retired"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "The library branch on Fifth Street picked it for their neighborhood art exhibition.\"",
+   "match": "their neighborhood art exhibition"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "The library branch on Fifth Street picked it for their neighborhood art exhibition.\"",
+   "match": "picked it"
+  },
+  {
+   "code": "INV.neither._V_NP",
+   "sentence": "\"Neither was I,\" he said.",
+   "match": "Neither was I"
+  },
+  {
+   "code": "VG",
+   "sentence": "The problem was getting it there.",
+   "match": "getting it there"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Mr. Daniels's car was too small, so Maya texted her brother.",
+   "match": "was too small"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Mr. Daniels's car was too small, so Maya texted her brother.",
+   "match": "too small"
+  },
+  {
+   "code": "CC",
+   "sentence": "Mr. Daniels's car was too small, so Maya texted her brother.",
+   "match": "so Maya texted her brother"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Sam was broke, as usual, and he showed up in a borrowed van twenty minutes later.",
+   "match": "a borrowed van"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "He agreed to drive for twenty bucks and a slice of pizza.",
+   "match": "agreed to drive"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Okay, listen,\" Mr. Daniels said.",
+   "match": "listen"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Firstly, nobody drops it.",
+   "match": "nobody drops it"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who makes a dog this big?\" Sam said, out of breath.",
+   "match": "Who makes a dog this big"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"A man who loves his dog,\" Mr. Daniels said.",
+   "match": "who loves his dog"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll fasten it in with a seat belt,\" Maya said.",
+   "match": "I'll fasten it in"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"I'll fasten it in with a seat belt,\" Maya said.",
+   "match": "fasten it in"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm responsible for this thing now,\" Sam said when they got going.",
+   "match": "I'm responsible"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"I'm responsible for this thing now,\" Sam said when they got going.",
+   "match": "this thing"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"It's staring at me.",
+   "match": "It's staring at me"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"It's staring at me.",
+   "match": "at me"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She looked at the statue and then at the little square table she had saved for it.",
+   "match": "she had saved"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "She looked at the statue and then at the little square table she had saved for it.",
+   "match": "the little square table she had saved for it"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"It's a bit bigger than the table,\" Mr. Daniels said.",
+   "match": "bigger than the table"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "\"It's a lot bigger than the table.\"",
+   "match": "a lot bigger than the table"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Maya had to persuade her to try something different.",
+   "match": "had to persuade"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Maya had to persuade her to try something different.",
+   "match": "persuade her to try"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "Maya had to persuade her to try something different.",
+   "match": "something different"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "People can walk all the way around it.",
+   "match": "can walk"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Honestly, it'll look better.\"",
+   "match": "it'll look better"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's try it.\"",
+   "match": "Let's try it"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "He gave Biscuit his pill with a piece of cheese.",
+   "match": "gave Biscuit his pill"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There are two dogs!\" she said.",
+   "match": "There are two dogs"
+  },
+  {
+   "code": "INT.which",
+   "sentence": "\"Which one is the art?\"",
+   "match": "Which one is the art"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Some of them were even trying to pet the statue, and Sam kept saying, \"Please don't touch the art!\"",
+   "match": "kept saying"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "Ms. Ortiz walked right up to Mr. Daniels and handed it to him.",
+   "match": "handed it to him"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've finally achieved my dream of being an artist.\"",
+   "match": "I've finally achieved"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"I've finally achieved my dream of being an artist.\"",
+   "match": "of being an artist"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"We have an issue.\"",
+   "match": "We have an issue"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Biscuit gets the ribbon, and I get the credit.\"",
+   "match": "Biscuit gets the ribbon"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's like a horror movie in here.\"",
+   "match": "It's like a horror movie"
+  }
+ ]
+}

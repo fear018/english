@@ -1,0 +1,221 @@
+{
+ "id": "the-keyboard-with-the-bee-sticker",
+ "text_hash": "31458c7cb6cb9215",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Leo got home from his night shift at seven a.m., and the first thing he heard was clack, clack, clack.",
+   "match": "got home"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was at her desk, typing like she was late for a train.",
+   "match": "was at her desk"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Leo got home from his night shift at seven a.m., and the first thing he heard was clack, clack, clack.",
+   "match": "the first thing"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "I have a deadline!\"",
+   "match": "a deadline"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Leo got home from his night shift at seven a.m., and the first thing he heard was clack, clack, clack.",
+   "match": "from his night shift"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo got home from his night shift at seven a.m., and the first thing he heard was clack, clack, clack.",
+   "match": "and the first thing he heard"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Leo got home from his night shift at seven a.m., and the first thing he heard was clack, clack, clack.",
+   "match": "the first thing he heard"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was at her desk, typing like she was late for a train.",
+   "match": "her desk"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya was at her desk, typing like she was late for a train.",
+   "match": "like she was late for a train"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Maya stood there holding the box for a long minute.",
+   "match": "holding the box"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Which, honestly, she usually was.",
+   "match": "usually"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Which, honestly, she usually was.",
+   "match": "Which, honestly, she usually was"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"Maya, it's seven in the morning,\" he said.",
+   "match": "it's seven in the morning"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Maya, it's seven in the morning,\" he said.",
+   "match": "it's seven"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I have a deadline!\"",
+   "match": "I have a deadline"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I have a deadline!\"",
+   "match": "I have a deadline"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"That keyboard is incredibly loud.",
+   "match": "That keyboard"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "It sounds like a horse running on a roof.\"",
+   "match": "a horse running on a roof"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She ignored him and kept typing.",
+   "match": "ignored him"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She ignored him and kept typing.",
+   "match": "kept typing"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Leo picked up the keyboard and turned it over.",
+   "match": "picked up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Leo picked up the keyboard and turned it over.",
+   "match": "turned it over"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "The E key had no letter on it anymore, and the surface of every key was shiny and worn.",
+   "match": "no letter"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why is there a leaf in your keyboard?\"",
+   "match": "Why is there a leaf"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"Why is there a leaf in your keyboard?\"",
+   "match": "is there a leaf"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "It's been there a while.\"",
+   "match": "It's been there a while"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"This thing is so old-fashioned, Maya.",
+   "match": "so old-fashioned"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Just throw it away.\"",
+   "match": "Just throw it away"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "My dad gave it to me when I was twelve.",
+   "match": "gave it to me"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "My dad gave it to me when I was twelve.",
+   "match": "when I was twelve"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's a photographer, and he found it at a garage sale in the countryside for five bucks.",
+   "match": "He's a photographer"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, that's a great story.",
+   "match": "that's a great story"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I read that you can put tiny rubber rings under the keys.",
+   "match": "you can put"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's go look at a new one.",
+   "match": "Let's go look"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "My childhood self will forgive me.\"",
+   "match": "will forgive me"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "My childhood self will forgive me.\"",
+   "match": "will forgive"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "I read that you can put tiny rubber rings under the keys.",
+   "match": "read that you can put"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "It makes them way quieter.",
+   "match": "makes them way quieter"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "It makes them way quieter.",
+   "match": "quieter"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"You'd really do that?\"",
+   "match": "You'd really do that"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm doing it for my sleep, not for you.\"",
+   "match": "I'm doing it"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Maya sat next to him and handed him the keys one by one, like a nurse helping a surgeon.",
+   "match": "handed him the keys"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "\"Let's go look at a new one.",
+   "match": "a new one"
+  }
+ ]
+}

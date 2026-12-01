@@ -1,0 +1,221 @@
+{
+ "id": "the-bride-in-the-pickup-truck",
+ "text_hash": "52e25757b9b6f0d0",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya and Priya drove to Big Bend, in southern Texas, for a three-day trip.",
+   "match": "drove"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya and Priya drove to Big Bend, in southern Texas, for a three-day trip.",
+   "match": "to Big Bend"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya and Priya drove to Big Bend, in southern Texas, for a three-day trip.",
+   "match": "a three-day trip"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Priya planned everything: the hikes, the snacks, and the accommodation, a cabin with breakfast included.",
+   "match": "the hikes"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya and Priya drove to Big Bend, in southern Texas, for a three-day trip.",
+   "match": "Maya and Priya"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Priya planned everything: the hikes, the snacks, and the accommodation, a cabin with breakfast included.",
+   "match": "Priya planned everything"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "She had to show up on time with the car.",
+   "match": "had to show up"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "She had to show up on time with the car.",
+   "match": "show up"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "She was forty minutes late.",
+   "match": "She was forty minutes late"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's fine,\" Priya said.",
+   "match": "It's fine"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's fine,\" Priya said.",
+   "match": "It's fine"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"We'll skip the northern entrance and go straight to the cabin.\"",
+   "match": "We'll skip"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Actually, my phone shows a cool shortcut.",
+   "match": "my phone"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Actually, my phone shows a cool shortcut.",
+   "match": "my phone shows"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Twenty minutes down a dirt road with red soil, something went BANG.",
+   "match": "something"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where's your spare?\"",
+   "match": "Where's your spare"
+  },
+  {
+   "code": "INT.when",
+   "sentence": "\"When did you last check this?\" Priya asked.",
+   "match": "When did you last check this"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"...Never?\"",
+   "match": "Never"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "It was impossible to get a signal out there.",
+   "match": "It was impossible to get a signal"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "It was impossible to get a signal out there.",
+   "match": "to get a signal"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "They sat on a rock, and Priya handed her a granola bar without a word.",
+   "match": "handed her a granola bar"
+  },
+  {
+   "code": "PPO",
+   "sentence": "They sat on a rock, and Priya handed her a granola bar without a word.",
+   "match": "handed her"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "A woman in a big white dress was driving it.",
+   "match": "was driving it"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Some of the guys towed your car over here.\"",
+   "match": "towed your car over"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Come to the wedding!\"",
+   "match": "Come to the wedding"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm the bride!\" the woman said.",
+   "match": "I'm the bride"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm getting married in an hour at the stone chapel down the road.",
+   "match": "I'm getting married"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I can't fix a tire, but my fiancé's uncle can.",
+   "match": "my fiancé's uncle can"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Honestly, please do.",
+   "match": "please do"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Half the guests are my fiancé's fishing buddies, and I need some friendly faces.\"",
+   "match": "some friendly faces"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Half the guests are my fiancé's fishing buddies, and I need some friendly faces.\"",
+   "match": "I need some friendly faces"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "An older man said a short prayer, and the little diamond on her ring caught the light.",
+   "match": "An older man"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There were no gifts.",
+   "match": "There were no gifts"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "There were no gifts.",
+   "match": "no gifts"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The groom cried before his bride even got to the front.",
+   "match": "before his bride even got to the front"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "A jar by the door said donations went to a local charity for park rangers, so Maya and Priya put in every dollar they had.",
+   "match": "every dollar they had"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I run the general store down the road, and I hear you have a flat.",
+   "match": "I hear you have a flat"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How much do we owe you?\" Priya asked.",
+   "match": "How much do we owe you"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "Maya danced with a seventy-year-old fisherman, and Priya got pulled into a line dance.",
+   "match": "got pulled into a line dance"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Later, back in the car, Priya said, \"Next time, I'm checking the spare myself.\"",
+   "match": "myself"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"No, you won't.\" \"Okay, no, I won't. But you have to admit, it was the best wedding we've ever been to.\" Priya laughed.",
+   "match": "we've ever been to"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"No, you won't.\" \"Okay, no, I won't. But you have to admit, it was the best wedding we've ever been to.\" Priya laughed.",
+   "match": "the best wedding"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "\"No, you won't.\" \"Okay, no, I won't. But you have to admit, it was the best wedding we've ever been to.\" Priya laughed.",
+   "match": "the best wedding we've ever been to"
+  }
+ ]
+}

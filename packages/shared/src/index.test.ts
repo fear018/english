@@ -3,6 +3,6 @@ import { APP_NAME } from './index.js';
 
 describe('shared', () => {
   it('exports the app name', () => {
-    expect(APP_NAME).toBe('English Speaking Trainer');
+    expect(APP_NAME).toBe('English Stories');
   });
 });

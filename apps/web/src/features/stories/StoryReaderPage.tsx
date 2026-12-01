@@ -1,20 +1,44 @@
-import { Link, useNavigate, useParams } from 'react-router';
-import { useRetellStory, useStory } from '../../api/stories';
+import { Link, useParams } from 'react-router';
+import { useMarkRead, useStory } from '../../api/stories';
 import { Button, Card, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
 import { LevelBadge } from './StoriesPage';
 import { StoryText } from './StoryText';
 
-/** Read a story (tap a word or select text to see it in Russian), then retell it. */
+function MarkRead({ storyId, readAt }: { storyId: string; readAt: string | null }) {
+  const mark = useMarkRead(storyId);
+  return (
+    <Card className="mt-6 flex items-center gap-4">
+      {readAt ? (
+        <>
+          <span className="font-medium text-emerald-700">Read ✓</span>
+          <Link to="/stories">
+            <Button>Next story</Button>
+          </Link>
+          <Button
+            variant="ghost"
+            disabled={mark.isPending}
+            onClick={() => mark.mutate({ read: false })}
+          >
+            Mark as unread
+          </Button>
+        </>
+      ) : (
+        <>
+          <span className="text-slate-600">Finished reading?</span>
+          <Button disabled={mark.isPending} onClick={() => mark.mutate({ read: true })}>
+            Mark as read
+          </Button>
+        </>
+      )}
+      {mark.error ? <ErrorMessage error={mark.error} /> : null}
+    </Card>
+  );
+}
+
+/** Read a story: tap a word or select text to see it in Russian, then mark it as read. */
 export function StoryReaderPage() {
   const { storyId } = useParams();
   const story = useStory(storyId);
-  const retell = useRetellStory();
-  const navigate = useNavigate();
-  async function startRetell() {
-    if (!storyId) return;
-    const session = await retell.mutateAsync(storyId);
-    void navigate(`/practice/${session.id}`);
-  }
 
   if (story.isLoading) return <Spinner />;
   if (story.error) return <ErrorMessage error={story.error} />;
@@ -42,24 +66,7 @@ export function StoryReaderPage() {
         <StoryText paragraphs={data.paragraphs} translation={data.translation} />
       </Card>
 
-      <Card className="mt-6">
-        <h2 className="font-semibold">Now retell it out loud</h2>
-        <p className="mt-1 text-sm text-slate-500">
-          Tell the story in your own words for a minute or two, using some of the new words. Then we
-          chat about it a bit.
-        </p>
-        <ol className="mt-3 list-decimal space-y-1 pl-5 text-sm text-slate-700">
-          {data.retellPoints.map((point) => (
-            <li key={point}>{point}</li>
-          ))}
-        </ol>
-        <div className="mt-4">
-          <Button onClick={() => void startRetell()} disabled={retell.isPending}>
-            {retell.isPending ? 'Starting…' : 'Retell this story'}
-          </Button>
-          {retell.error ? <ErrorMessage error={retell.error} /> : null}
-        </div>
-      </Card>
+      <MarkRead storyId={data.id} readAt={data.readAt} />
 
       {data.glossary.length > 0 ? (
         <Card className="mt-6">

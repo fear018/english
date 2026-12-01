@@ -1,0 +1,236 @@
+{
+ "id": "the-bell-at-6-30",
+ "text_hash": "1a9eaff73b5e7ce6",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a snooze problem.",
+   "match": "a snooze problem"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya had a snooze problem.",
+   "match": "Maya had a snooze problem"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had a snooze problem.",
+   "match": "Maya had a snooze problem"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Every morning, her alarm went off at 6:30, and she hit snooze five times.",
+   "match": "her alarm"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Every morning, her alarm went off at 6:30, and she hit snooze five times.",
+   "match": "went off"
+  },
+  {
+   "code": "CC",
+   "sentence": "Every morning, her alarm went off at 6:30, and she hit snooze five times.",
+   "match": "and she hit snooze"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Every morning, her alarm went off at 6:30, and she hit snooze five times.",
+   "match": "at 6:30"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Then she woke up in a panic, ran around the apartment, and left late.",
+   "match": "the apartment"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a cycle,\" she told Leo.",
+   "match": "It's a cycle"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He had just gotten home from a night shift at the ER and was making eggs with his eyes half closed.",
+   "match": "had just gotten home"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He had just gotten home from a night shift at the ER and was making eggs with his eyes half closed.",
+   "match": "was making eggs"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "It said a short morning walk really helps you wake up.",
+   "match": "really"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "It said a short morning walk really helps you wake up.",
+   "match": "It said a short morning walk really helps you wake up"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Daylight has a big impact on your sleep.\"",
+   "match": "Daylight has a big impact"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's a scientific study and everything.",
+   "match": "There's a scientific study"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"So do it,\" Leo said.",
+   "match": "do it"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"And stop analyzing it.",
+   "match": "stop analyzing it"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "My policy is no snoozing.",
+   "match": "My policy is no snoozing"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I like it.\"",
+   "match": "I like it"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Next door, Mr. Daniels was on his porch with Biscuit, like always.",
+   "match": "always"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Next door, Mr. Daniels was on his porch with Biscuit, like always.",
+   "match": "Mr. Daniels was on his porch"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Walk with us,\" he said when she asked.",
+   "match": "Walk with us"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"Walk with us,\" he said when she asked.",
+   "match": "when she asked"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Forty years of teaching, and I was never late once.\"",
+   "match": "I was never late once"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Forty years of teaching, and I was never late once.\"",
+   "match": "of teaching"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "He gave her a look.",
+   "match": "He gave her a look"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"I have a simple belief: mornings belong to people who show up.\"",
+   "match": "people who show up"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll be there,\" Maya said.",
+   "match": "I'll be there"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Tomorrow,\" Mr. Daniels said, \"I'll wake you up myself.\"",
+   "match": "wake you up"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"Tomorrow,\" Mr. Daniels said, \"I'll wake you up myself.\"",
+   "match": "myself"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Tomorrow,\" Mr. Daniels said, \"I'll wake you up myself.\"",
+   "match": "I'll wake you up myself"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "He was standing outside her window, ringing the bell like it was the last day of school.",
+   "match": "ringing the bell like it was the last day of school"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "He was standing outside her window, ringing the bell like it was the last day of school.",
+   "match": "like it was the last day of school"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Leo walked up to the building, back from work, laughing so hard he could barely talk.",
+   "match": "so hard he could barely talk"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Leo walked up to the building, back from work, laughing so hard he could barely talk.",
+   "match": "he could barely talk"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "\"I'm the one suffering here when you two do this,\" he said.",
+   "match": "the one suffering here"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm the one suffering here when you two do this,\" he said.",
+   "match": "I'm the one"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I just want to sleep!\"",
+   "match": "want to sleep"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "She had to force herself out of bed, but she did it.",
+   "match": "had to force herself"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "She got dressed and walked outside.",
+   "match": "got dressed"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "But nobody was on the porch.",
+   "match": "nobody was on the porch"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "He had no plans to move.",
+   "match": "no plans"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why?\"",
+   "match": "Why"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Because tomorrow, I'm waking you up.",
+   "match": "I'm waking you up"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're a good listener, right?\"",
+   "match": "You're a good listener"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Behind him, Biscuit looked totally content on the couch.",
+   "match": "looked totally content"
+  }
+ ]
+}

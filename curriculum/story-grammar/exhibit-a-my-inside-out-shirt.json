@@ -1,0 +1,301 @@
+{
+ "id": "exhibit-a-my-inside-out-shirt",
+ "text_hash": "0b5eaca5447ea526",
+ "items": [
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a workshop about mornings.\"",
+   "match": "It's a workshop about mornings"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"That's exactly why I'm here!\"",
+   "match": "I'm here"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Her full-time job as a UX designer was great, but every day started like a race she was already losing.",
+   "match": "Her full-time job as a UX designer was great"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her full-time job as a UX designer was great, but every day started like a race she was already losing.",
+   "match": "Her full-time job"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Public transportation hates me.\"",
+   "match": "hates me"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Last month, Maya decided to register for a workshop called \"Better Mornings.\"",
+   "match": "a workshop"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The class was at a fitness facility in her neighborhood, at 7:30 on a Saturday.",
+   "match": "The class"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "So build in some margin, like ten extra minutes, and do small things the night before.",
+   "match": "some margin"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "The class was at a fitness facility in her neighborhood, at 7:30 on a Saturday.",
+   "match": "at a fitness facility in her neighborhood"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I can't retain anything unless I write it,\" she whispered.",
+   "match": "anything"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Her full-time job as a UX designer was great, but every day started like a race she was already losing.",
+   "match": "every day"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Really?\" Priya whispered.",
+   "match": "Really"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Unfortunate timing,\" Maya whispered back.",
+   "match": "Unfortunate timing"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"My bus never came.",
+   "match": "never came"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"The hardest aspect isn't waking up.",
+   "match": "The hardest aspect"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Monday, the alarm went off at 6:45.",
+   "match": "went off"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She groaned, stumbled into the kitchen, turned it off, and made coffee.",
+   "match": "turned it off"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's a workshop about mornings.\"",
+   "match": "It's a workshop about mornings"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I get home at eight in the morning, have the same snack, take the same shower, and close the blackout curtains.",
+   "match": "I get home at eight in the morning"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Public transportation hates me.\"",
+   "match": "Public transportation hates me"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Wait, you're leaving already?",
+   "match": "you're leaving already"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Her full-time job as a UX designer was great, but every day started like a race she was already losing.",
+   "match": "was great"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya showed up twenty minutes late.",
+   "match": "Maya showed up twenty minutes late"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "At the door, she ran into Leo, who was just getting home.",
+   "match": "who was just getting home"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "By Friday, she'd been on time four days out of five.",
+   "match": "she'd been on time"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "It's a certainty that I'll hit it.\" Everyone laughed.",
+   "match": "I'll hit it"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Small habits have a compound effect, but you have to reinforce them every day.\" Maya wrote everything down in an old-fashioned paper notebook.",
+   "match": "you have to reinforce them"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can't retain anything unless I write it,\" she whispered.",
+   "match": "I can't retain anything"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Clothes on the chair, bag by the door, and her phone charging in the kitchen so she'd have to get out of bed.",
+   "match": "she'd have to get out of bed"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "It's a certainty that I'll hit it.\" Everyone laughed.",
+   "match": "I'll hit it"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "Priya reserved the seat next to hers and texted, \"Don't be late.",
+   "match": "Don't be late"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "So build in some margin, like ten extra minutes, and do small things the night before.",
+   "match": "build in some margin"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's see.\"",
+   "match": "Let's see"
+  },
+  {
+   "code": "CC",
+   "sentence": "Her full-time job as a UX designer was great, but every day started like a race she was already losing.",
+   "match": "but every day started"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When it was Maya's turn, she stood up.",
+   "match": "When it was Maya's turn"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "It's a certainty that I'll hit it.\" Everyone laughed.",
+   "match": "that I'll hit it"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Dana thought it was amusing, too.",
+   "match": "thought it was amusing"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"I can't retain anything unless I write it,\" she whispered.",
+   "match": "unless I write it"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Last month, Maya decided to register for a workshop called \"Better Mornings.\"",
+   "match": "to register for a workshop"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Last month, Maya decided to register for a workshop called \"Better Mornings.\"",
+   "match": "decided to register"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "The instructor, a calm woman named Dana, asked everybody to share their biggest problem.",
+   "match": "asked everybody to share"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "The instructor, a calm woman named Dana, asked everybody to share their biggest problem.",
+   "match": "asked everybody to share"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "That night, Maya found Leo in the kitchen, cooking before his shift.",
+   "match": "before his shift"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Clothes on the chair, bag by the door, and her phone charging in the kitchen so she'd have to get out of bed.",
+   "match": "her phone charging"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "Clothes on the chair, bag by the door, and her phone charging in the kitchen so she'd have to get out of bed.",
+   "match": "her phone charging in the kitchen"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "At the door, she ran into Leo, who was just getting home.",
+   "match": "who was just getting home"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "At the door, she ran into Leo, who was just getting home.",
+   "match": "Leo, who was just getting home"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "what did you do"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Her full-time job as a UX designer was great, but every day started like a race she was already losing.",
+   "match": "job as a UX designer was great"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "So Maya made a plan.",
+   "match": "Maya made a plan"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Four out of five,\" Priya said, handing her a sticker.",
+   "match": "handing her a sticker"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Don't worry,\" she said.",
+   "match": "she said"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "Who are you"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "what did you do with Maya"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "How?\"",
+   "match": "How"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Priya waved from the back row.",
+   "match": "Priya waved from the back row"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Small habits have a compound effect, but you have to reinforce them every day.\" Maya wrote everything down in an old-fashioned paper notebook.",
+   "match": "an old-fashioned paper notebook"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"So leave earlier.\"",
+   "match": "leave earlier"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "That night, Maya found Leo in the kitchen, cooking before his shift.",
+   "match": "found Leo in the kitchen, cooking"
+  }
+ ]
+}

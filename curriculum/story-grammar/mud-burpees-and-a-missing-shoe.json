@@ -1,0 +1,216 @@
+{
+ "id": "mud-burpees-and-a-missing-shoe",
+ "text_hash": "022d6565ef11f2a6",
+ "items": [
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+   "match": "signed the four of them up"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+   "match": "a big race"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+   "match": "the details"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+   "match": "their district"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+   "match": "the four of them"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+   "match": "on a Tuesday night"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+   "match": "and of course she didn't read"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya signed the four of them up for the Eastside Mud Run, a big race in their district, on a Tuesday night, and of course she didn't read the details.",
+   "match": "signed"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"Okay, so there's a requirement,\" Priya said.",
+   "match": "there's a requirement"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Matching shirts are compulsory?\"",
+   "match": "Matching shirts are compulsory"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "\"Matching shirts are compulsory?\"",
+   "match": "Matching shirts"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's in the email you didn't read.\"",
+   "match": "It's in the email"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "It's in the email you didn't read.\"",
+   "match": "the email you didn't read"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Sam almost choked on his cereal when Maya told him.",
+   "match": "when Maya told him"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll cover you,\" Maya said.",
+   "match": "I'll cover you"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"You can pay me back in pizza.\" Leo said he was in, too, even though he'd be coming straight off a night shift.",
+   "match": "You can pay me back"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"You can pay me back in pizza.\" Leo said he was in, too, even though he'd be coming straight off a night shift.",
+   "match": "Leo said he was in"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"You can pay me back in pizza.\" Leo said he was in, too, even though he'd be coming straight off a night shift.",
+   "match": "even though he'd be coming"
+  },
+  {
+   "code": "MD.MD_PRG.AFF",
+   "sentence": "\"You can pay me back in pizza.\" Leo said he was in, too, even though he'd be coming straight off a night shift.",
+   "match": "he'd be coming"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'll be half dead, but I'm in.\"",
+   "match": "I'm in"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Priya made a color-coded training plan, because being organized is her best trait.",
+   "match": "color-coded training plan"
+  },
+  {
+   "code": "VG.being_VN",
+   "sentence": "Priya made a color-coded training plan, because being organized is her best trait.",
+   "match": "being organized"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Honestly, I've done a fraction of the training you have,\" Maya admitted.",
+   "match": "I've done a fraction"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On race day, Maya showed up ten minutes early.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "There were twelve obstacles.",
+   "match": "There were twelve obstacles"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "Who are you"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "what did you do with Maya"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm wearing my oldest shoes!\"",
+   "match": "I'm wearing my oldest shoes"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "I'm wearing my oldest shoes!\"",
+   "match": "oldest shoes"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "The first few were easy: crawl under a net, jump over some hay bales.",
+   "match": "some hay bales"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the equivalent of my whole training week,\" Maya gasped.",
+   "match": "That's the equivalent"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I can't detect anything broken, and it doesn't look severely swollen,\" Leo said.",
+   "match": "anything broken"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "\"I can't detect anything broken, and it doesn't look severely swollen,\" Leo said.",
+   "match": "anything broken"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"I can't detect anything broken, and it doesn't look severely swollen,\" Leo said.",
+   "match": "it doesn't look severely swollen"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"If it's still swollen tomorrow, go to a clinic,\" the medic told him.",
+   "match": "If it's still swollen tomorrow"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"If it's still swollen tomorrow, go to a clinic,\" the medic told him.",
+   "match": "go to a clinic"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya's neighbor, Mr. Daniels, was waiting with his dog, Biscuit.",
+   "match": "was waiting"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I reckon that's the muddiest team I've seen in forty years,\" he said.",
+   "match": "I reckon that's the muddiest team"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Biscuit jumped up on Maya, and now she was even muddier.",
+   "match": "even muddier"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "Biscuit jumped up on Maya, and now she was even muddier.",
+   "match": "even muddier"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"This photo is our ticket to fame,\" Sam said.",
+   "match": "This photo"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Zero regret,\" Maya said, holding up her one shoe.",
+   "match": "holding up her one shoe"
+  }
+ ]
+}

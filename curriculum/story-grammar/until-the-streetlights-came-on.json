@@ -1,0 +1,236 @@
+{
+ "id": "until-the-streetlights-came-on",
+ "text_hash": "f23672c8907a175a",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm seventy.",
+   "match": "I'm seventy"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's already dark?\"",
+   "match": "It's already dark"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "We're going to the park.\"",
+   "match": "We're going to the park"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"I have to write a narrative for my sociology class,\" he said.",
+   "match": "my sociology class"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Call me?",
+   "match": "Call me"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's sad,\" Mr. Daniels said.",
+   "match": "That's sad"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a worried face.",
+   "match": "a worried face"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a worried face.",
+   "match": "the apartment"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Back home, Sam's phone was dead, so he wrote some notes on a napkin.",
+   "match": "some notes"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No phones.",
+   "match": "No phones"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a worried face.",
+   "match": "on Sunday"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "But we learned to explore and figure things out ourselves.\"",
+   "match": "ourselves"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody knew where we were.\"",
+   "match": "Nobody knew"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "I always checked the volcanoes twice.\"",
+   "match": "always checked"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Gus was a very hungry guy.\"",
+   "match": "very hungry"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"What was the hardest part of being a kid then?\" Sam asked.",
+   "match": "the hardest part"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Maya ran so hard she almost lost a shoe.",
+   "match": "ran so hard she almost lost a shoe"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a worried face.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "But we learned to explore and figure things out ourselves.\"",
+   "match": "figure things out"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"I'm seventy.",
+   "match": "I'm seventy"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I need to interview someone old.",
+   "match": "I need"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"He loves telling stories.\"",
+   "match": "He loves"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm calling the paper 'Until the Streetlights Came On,'\" he told Maya.",
+   "match": "I'm calling the paper"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Mr. Daniels was on his porch with Biscuit.",
+   "match": "Mr. Daniels was on his porch"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam showed up at the apartment on Sunday with his laptop and a worried face.",
+   "match": "Sam showed up"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"I have to write a narrative for my sociology class,\" he said.",
+   "match": "I have to write"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I have to write a narrative for my sociology class,\" he said.",
+   "match": "to write a narrative"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I need to interview someone old.",
+   "match": "need to interview"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"He loves telling stories.\"",
+   "match": "loves telling stories"
+  },
+  {
+   "code": "VG",
+   "sentence": "Being bored.",
+   "match": "Being bored"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"What was the hardest part of being a kid then?\" Sam asked.",
+   "match": "of being a kid"
+  },
+  {
+   "code": "CC",
+   "sentence": "He poured lemonade, and Sam put his phone on the table to record.",
+   "match": "and Sam put"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "\"I read that only about a third of kids play outside every day now.",
+   "match": "I read that only about a third of kids play"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "Nobody knew where we were.\"",
+   "match": "knew where we were"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "It sounded simple, but Sam said the rules got pretty complex, especially since Mr. Daniels kept changing them.",
+   "match": "Sam said the rules got pretty complex"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When the streetlights came on, Sam looked up, surprised.",
+   "match": "When the streetlights came on"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "We went outside after breakfast and didn't come home until the streetlights came on.\"",
+   "match": "until the streetlights came on"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"So, where did you grow up?\" Sam asked.",
+   "match": "where did you grow up"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What else do you remember?\" Sam asked.",
+   "match": "What else do you remember"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "It sounded simple, but Sam said the rules got pretty complex, especially since Mr. Daniels kept changing them.",
+   "match": "It sounded simple"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He poured lemonade, and Sam put his phone on the table to record.",
+   "match": "He poured lemonade"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"My mom knitted me wool sweaters.",
+   "match": "My mom knitted me wool sweaters"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Sam laughed.",
+   "match": "Sam laughed"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "It sounded simple, but Sam said the rules got pretty complex, especially since Mr. Daniels kept changing them.",
+   "match": "Sam said the rules got pretty complex"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Ask Mr. Daniels,\" Leo called from the kitchen.",
+   "match": "Ask Mr. Daniels"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "\"I had an imaginary friend named Gus.",
+   "match": "friend named Gus"
+  }
+ ]
+}

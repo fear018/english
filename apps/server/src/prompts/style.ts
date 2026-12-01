@@ -1,4 +1,4 @@
-import type { Level } from '@engt/shared';
+import type { UnitLevel as Level } from '@engt/shared';
 
 /**
  * The one spoken-English register used by every prompt: natural, casual American English as

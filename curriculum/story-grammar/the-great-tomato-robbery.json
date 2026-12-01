@@ -1,0 +1,251 @@
+{
+ "id": "the-great-tomato-robbery",
+ "text_hash": "136ddf8dbe9e6b02",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm going to catch him.\"",
+   "match": "I'm going to catch him"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's a thief,\" Leo said.",
+   "match": "He's a thief"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"We're not putting a raccoon in jail,\" Leo said.",
+   "match": "We're not putting"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "\"They're building those new apartments down the street.",
+   "match": "They're building"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She bought some big pots and a bag of dirt and turned the deck behind their apartment into a tiny garden.",
+   "match": "their apartment"
+  },
+  {
+   "code": "PPO",
+   "sentence": "I'm going to catch him.\"",
+   "match": "catch him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's a real reduction.\"",
+   "match": "That's a real reduction"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "\"They're building those new apartments down the street.",
+   "match": "those new apartments"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"He's gotten into my trash twice this week.",
+   "match": "this week"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a robbery!\"",
+   "match": "It's a robbery"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "She bought some big pots and a bag of dirt and turned the deck behind their apartment into a tiny garden.",
+   "match": "a bag of dirt"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "She bought some big pots and a bag of dirt and turned the deck behind their apartment into a tiny garden.",
+   "match": "the deck"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "She bought some big pots and a bag of dirt and turned the deck behind their apartment into a tiny garden.",
+   "match": "some big pots"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "\"Another one will show up next week.",
+   "match": "Another one"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "In April, Maya decided to go greener.",
+   "match": "In April"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Maya also put up a little light that turns on when something triggers the motion sensor.",
+   "match": "something triggers"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "\"He gets the ugly ones.\"",
+   "match": "the ugly ones"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"He looks so offended,\" Maya whispered.",
+   "match": "so offended"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Around midnight, the raccoon showed up.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"He's a thief,\" Leo said.",
+   "match": "He's a thief"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Ultimately, you need to protect the plants.\"",
+   "match": "you need to protect"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"He gets the ugly ones.\"",
+   "match": "He gets the ugly ones"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"They're building those new apartments down the street.",
+   "match": "They're building"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"He's gotten into my trash twice this week.",
+   "match": "He's gotten into my trash"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was quiet for a second.",
+   "match": "Maya was quiet"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "In April, Maya decided to go greener.",
+   "match": "Maya decided to go greener"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "The pots were knocked over, there was dirt everywhere, and half-eaten tomatoes were lying on the deck.",
+   "match": "were lying on the deck"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He'd just gotten home from a night shift.",
+   "match": "He'd just gotten home"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Another one will show up next week.",
+   "match": "Another one will show up"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "I'm going to catch him.\"",
+   "match": "I'm going to catch him"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Another one will show up next week.",
+   "match": "will show up"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "Ultimately, you need to protect the plants.\"",
+   "match": "you need to protect"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "The pots were knocked over, there was dirt everywhere, and half-eaten tomatoes were lying on the deck.",
+   "match": "The pots were knocked over"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "The pots were knocked over, there was dirt everywhere, and half-eaten tomatoes were lying on the deck.",
+   "match": "half-eaten tomatoes"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "\"Less food shipped in on trucks burning fossil fuel.",
+   "match": "food shipped in on trucks"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "\"Less food shipped in on trucks burning fossil fuel.",
+   "match": "trucks burning fossil fuel"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Leo built a frame over the pots, like a mini greenhouse, and added extra boards to strengthen it.",
+   "match": "to strengthen it"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "In April, Maya decided to go greener.",
+   "match": "decided to go"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Think about it,\" she told Leo.",
+   "match": "Think about it"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "The pots were knocked over, there was dirt everywhere, and half-eaten tomatoes were lying on the deck.",
+   "match": "there was dirt everywhere"
+  },
+  {
+   "code": "CC",
+   "sentence": "She bought some big pots and a bag of dirt and turned the deck behind their apartment into a tiny garden.",
+   "match": "a bag of dirt and turned"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When he couldn't get in, he sat down and stared at them through the glass door.",
+   "match": "When he couldn't get in"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Do you think it'll work?\" she asked.",
+   "match": "you think it'll work"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Maya also put up a little light that turns on when something triggers the motion sensor.",
+   "match": "a little light that turns on"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"This is the absolute best sauce I've ever made,\" he said.",
+   "match": "the absolute best sauce I've ever made"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"But why is he here now?\" Maya asked.",
+   "match": "why is he here now"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"He looks so offended,\" Maya whispered.",
+   "match": "He looks so offended"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "It worked.",
+   "match": "It worked"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She bought some big pots and a bag of dirt and turned the deck behind their apartment into a tiny garden.",
+   "match": "She bought some big pots"
+  }
+ ]
+}

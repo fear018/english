@@ -1,0 +1,336 @@
+{
+ "id": "marcos-spaghetti",
+ "text_hash": "d558fbe1339ee451",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Leo, I need a specialist,\" he said.",
+   "match": "I need a specialist"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"Okay, we're doing this,\" Maya said.",
+   "match": "we're doing this"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a legend.\"",
+   "match": "It's a legend"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's Marco, the owner.\"",
+   "match": "That's Marco"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "The place closed years ago, but the owner wrote his recipe on a napkin for me once, and I copied it onto this card.",
+   "match": "this card"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Mr. Daniels knocked on the door on Tuesday afternoon with Biscuit on a leash and a stained index card in his hand.",
+   "match": "a leash"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Mr. Daniels knocked on the door on Tuesday afternoon with Biscuit on a leash and a stained index card in his hand.",
+   "match": "the door"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Some of that.",
+   "match": "Some of that"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way!",
+   "match": "No way"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Our anniversary is Saturday.",
+   "match": "Our anniversary"
+  },
+  {
+   "code": "PPO",
+   "sentence": "The place closed years ago, but the owner wrote his recipe on a napkin for me once, and I copied it onto this card.",
+   "match": "for me"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels knocked on the door on Tuesday afternoon with Biscuit on a leash and a stained index card in his hand.",
+   "match": "on the door"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "On Saturday night, Mr. Daniels cooked it himself.",
+   "match": "himself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "But something's missing.\"",
+   "match": "something's missing"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "She still talks about their spaghetti.",
+   "match": "still talks"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Maya erupted into cheers, and Biscuit barked so loudly that Leo had to cover his ears.",
+   "match": "so loudly"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "Honestly, they're vital.\"",
+   "match": "Honestly"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Honestly, that's the best review I've ever gotten.\"",
+   "match": "I've ever gotten"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"It's considerably better than anything I could make.",
+   "match": "better than anything"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Honestly, that's the best review I've ever gotten.\"",
+   "match": "the best review"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Maya erupted into cheers, and Biscuit barked so loudly that Leo had to cover his ears.",
+   "match": "so loudly that Leo had to cover his ears"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "\"It's considerably better than anything I could make.",
+   "match": "considerably better than"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Hold on.",
+   "match": "Hold on"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"It brings out the flavor.",
+   "match": "brings out the flavor"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Our anniversary is Saturday.",
+   "match": "Our anniversary is Saturday"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Leo, I need a specialist,\" he said.",
+   "match": "I need a specialist"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "She still talks about their spaghetti.",
+   "match": "She still talks about"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Okay, we're doing this,\" Maya said.",
+   "match": "we're doing this"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Honestly, that's the best review I've ever gotten.\"",
+   "match": "I've ever gotten"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The first try, on Wednesday, was way too sweet.",
+   "match": "was way too sweet"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels knocked on the door on Tuesday afternoon with Biscuit on a leash and a stained index card in his hand.",
+   "match": "knocked on the door"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was already typing.",
+   "match": "was already typing"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"But I'd take the joy in that photo over a five-star rating any day.\"",
+   "match": "I'd take"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Can you describe it?\" Leo asked.",
+   "match": "Can you describe it"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"It's considerably better than anything I could make.",
+   "match": "I could make"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"But I'd take the joy in that photo over a five-star rating any day.\"",
+   "match": "I'd take the joy"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Maya erupted into cheers, and Biscuit barked so loudly that Leo had to cover his ears.",
+   "match": "had to cover his ears"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "\"Leo, I need a specialist,\" he said.",
+   "match": "I need a specialist"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There are old reviews from 2008.\"",
+   "match": "There are old reviews"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "Here's the problem.",
+   "match": "Here's the problem"
+  },
+  {
+   "code": "CC",
+   "sentence": "The place closed years ago, but the owner wrote his recipe on a napkin for me once, and I copied it onto this card.",
+   "match": "but the owner wrote"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "\"Then she told me she knew I was up to something, because the whole house smelled like garlic all week.",
+   "match": "told me she knew I was up to something"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Then she told me she knew I was up to something, because the whole house smelled like garlic all week.",
+   "match": "she knew I was up to something"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"I don't know.",
+   "match": "I don't know"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Then she told me she knew I was up to something, because the whole house smelled like garlic all week.",
+   "match": "because the whole house smelled"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Our mission is to rebuild that spaghetti.\"",
+   "match": "is to rebuild that spaghetti"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "\"Our mission is to rebuild that spaghetti.\"",
+   "match": "is to rebuild that spaghetti"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Something small that you bite into.",
+   "match": "that you bite into"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "Something small that you bite into.",
+   "match": "that you bite into"
+  },
+  {
+   "code": "PRELO.that",
+   "sentence": "Something small that you bite into.",
+   "match": "that you bite into"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"It's considerably better than anything I could make.",
+   "match": "anything I could make"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"Aw, who drew this?\"",
+   "match": "who drew this"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "His eyes got a little watery.",
+   "match": "got a little watery"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She picked up the card.",
+   "match": "picked up the card"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Around nine, he texted Leo a photo of two plates, two candles, and Linda laughing.",
+   "match": "texted Leo a photo"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "She scrolled for a minute.",
+   "match": "She scrolled for a minute"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"Then she told me she knew I was up to something, because the whole house smelled like garlic all week.",
+   "match": "told me she knew I was up to something"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Aw, who drew this?\"",
+   "match": "who drew this"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you describe it?\" Leo asked.",
+   "match": "Can you describe it"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "A slight crunch, maybe?",
+   "match": "maybe"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Maya came running in, late as usual, with her laptop bag half open.",
+   "match": "came running in"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Look at the measurements.\"",
+   "match": "Look at the measurements"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Mr. Daniels knocked on the door on Tuesday afternoon with Biscuit on a leash and a stained index card in his hand.",
+   "match": "a stained index card"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"We're not even in the restaurant business,\" Leo said, smiling.",
+   "match": "said, smiling"
+  },
+  {
+   "code": "EXCL.how",
+   "sentence": "Guilty!",
+   "match": "Guilty!"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"It's considerably better than anything I could make.",
+   "match": "I could make"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "id": "friday-quotations",
+ "text_hash": "530317b5e264efdf",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a problem.",
+   "match": "a problem"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The historic library on Pine Street was putting up a wall called \"People We Admire,\" and everybody had to turn in a portrait and a short summary by Friday.",
+   "match": "The historic library"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya had a problem.",
+   "match": "Maya had a problem"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had a problem.",
+   "match": "Maya had a problem"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "The historic library on Pine Street was putting up a wall called \"People We Admire,\" and everybody had to turn in a portrait and a short summary by Friday.",
+   "match": "on Pine Street"
+  },
+  {
+   "code": "CC",
+   "sentence": "The historic library on Pine Street was putting up a wall called \"People We Admire,\" and everybody had to turn in a portrait and a short summary by Friday.",
+   "match": "and everybody had to turn in"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "The historic library on Pine Street was putting up a wall called \"People We Admire,\" and everybody had to turn in a portrait and a short summary by Friday.",
+   "match": "was putting up"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "The historic library on Pine Street was putting up a wall called \"People We Admire,\" and everybody had to turn in a portrait and a short summary by Friday.",
+   "match": "a wall called"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "The historic library on Pine Street was putting up a wall called \"People We Admire,\" and everybody had to turn in a portrait and a short summary by Friday.",
+   "match": "had to turn in"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "The historic library on Pine Street was putting up a wall called \"People We Admire,\" and everybody had to turn in a portrait and a short summary by Friday.",
+   "match": "turn in"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was Wednesday night, and she had nothing.",
+   "match": "It was Wednesday night"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "It was Wednesday night, and she had nothing.",
+   "match": "she had nothing"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "This time she was determined to finish on time.",
+   "match": "to finish on time"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Just pick your mom,\" Leo said.",
+   "match": "pick your mom"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Just pick your mom,\" Leo said.",
+   "match": "your mom"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Everybody picks their mom.\"",
+   "match": "Everybody picks their mom"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I want someone different.\"",
+   "match": "I want someone different"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Outside, Biscuit started barking.",
+   "match": "started barking"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "Maya looked out the window and saw Mr. Daniels walking by in his old flat cap.",
+   "match": "saw Mr. Daniels walking by"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why would anybody want a picture of me?\" Mr. Daniels asked.",
+   "match": "Why would anybody want a picture of me"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"Why would anybody want a picture of me?\" Mr. Daniels asked.",
+   "match": "Why would anybody want"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Why would anybody want a picture of me?\" Mr. Daniels asked.",
+   "match": "of me"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm just an old man with a dog.\"",
+   "match": "I'm just an old man"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "Some of your students might still remember you.\" He laughed.",
+   "match": "might still remember you"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "I still dislike cell phones, and I used to make everybody write by hand.\"",
+   "match": "I used to make everybody write"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "I still dislike cell phones, and I used to make everybody write by hand.\"",
+   "match": "make everybody write"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What are you proudest of?\" Maya asked.",
+   "match": "What are you proudest of"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "I always kept a supply of chalk in my pocket.\"",
+   "match": "I always kept a supply"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"'History doesn't care if you're ready.' I told them it was from a Roman emperor.",
+   "match": "I told them it was from"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "Years later, I found out my book had a bad translation, and the real quote said something totally different.",
+   "match": "something totally different"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "So I guess that one was originally mine.\"",
+   "match": "I guess that one was originally mine"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "So I guess that one was originally mine.\"",
+   "match": "mine"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Thirty-eight years of Fridays, and I made it up by accident,\" he said.",
+   "match": "made it up"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "I'm no expert on history, but I still think about your Friday quotations.",
+   "match": "I'm no expert"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "That was the biggest influence on my first album.",
+   "match": "the biggest influence"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Even though it came from a bad translation?\"",
+   "match": "Even though it came from"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Anybody can say something that matters.\"",
+   "match": "something that matters"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Anybody can say something that matters.\"",
+   "match": "Anybody can say something"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "Later, Mr. Daniels borrowed a marker and wrote under the portrait: \"Friday quotation: Be on time.",
+   "match": "Be on time"
+  }
+ ]
+}

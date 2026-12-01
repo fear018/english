@@ -1,0 +1,271 @@
+{
+ "id": "the-camera-in-the-box",
+ "text_hash": "5c488e64c1e646dc",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Last Saturday, Mr. Daniels had a garage sale.",
+   "match": "a garage sale"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "There was a whole range of stuff on the tables: old records, plates, sweaters, and various boxes of cables.",
+   "match": "the tables"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya walked over with Sam, who badly needed a cheap lamp for his dorm room.",
+   "match": "with Sam"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Last Saturday, Mr. Daniels had a garage sale.",
+   "match": "had a garage sale"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Last Saturday, Mr. Daniels had a garage sale.",
+   "match": "Mr. Daniels had a garage sale"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "He's moving to a little cottage in the countryside, so he's getting rid of a lot of stuff.",
+   "match": "He's moving to a little cottage"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Maya walked over with Sam, who badly needed a cheap lamp for his dorm room.",
+   "match": "who badly needed a cheap lamp"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Maya walked over with Sam, who badly needed a cheap lamp for his dorm room.",
+   "match": "Sam, who badly needed a cheap lamp"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Biscuit ran up to greet them, his tail going a mile a minute.",
+   "match": "his tail"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Biscuit ran up to greet them, his tail going a mile a minute.",
+   "match": "greet them"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Biscuit ran up to greet them, his tail going a mile a minute.",
+   "match": "to greet them"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Biscuit ran up to greet them, his tail going a mile a minute.",
+   "match": "his tail going a mile a minute"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "“Take a look around,” Mr. Daniels said.",
+   "match": "Take a look around"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "“Everything's cheap.",
+   "match": "Everything's cheap"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Is there anything specific you're looking for?”",
+   "match": "anything specific"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "Is there anything specific you're looking for?”",
+   "match": "anything specific"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Is there anything specific you're looking for?”",
+   "match": "Is there anything specific"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Is there anything specific you're looking for?”",
+   "match": "anything specific you're looking for"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "Is there anything specific you're looking for?”",
+   "match": "you're looking for"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "“I can actually afford that.”",
+   "match": "I can actually afford that"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was digging through a plastic container marked “$10 each” when she found an old camera in a leather case.",
+   "match": "was digging through a plastic container"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Maya was digging through a plastic container marked “$10 each” when she found an old camera in a leather case.",
+   "match": "container marked “$10 each”"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya was digging through a plastic container marked “$10 each” when she found an old camera in a leather case.",
+   "match": "when she found an old camera"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She picked it up and examined it.",
+   "match": "picked it up"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "“I haven't even looked at it recently.",
+   "match": "I haven't even looked at it"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why keep stuff you don't use?”",
+   "match": "Why keep stuff"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "He smiled, but his voice sounded kind of quiet.",
+   "match": "his voice sounded kind of quiet"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "That night she showed it to Leo, who was making pasta before his shift.",
+   "match": "showed it to Leo"
+  },
+  {
+   "code": "PREL.which",
+   "sentence": "That night she showed it to Leo, who was making pasta before his shift.",
+   "match": "who was making pasta"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "“Oh nice, look at that leather,” he said.",
+   "match": "that leather"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "“No way!",
+   "match": "No way"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "Close it, close it!",
+   "match": "Close it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "The light will ruin it.”",
+   "match": "The light will ruin it"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "The guy said it would take a few days, and Maya could hardly concentrate at work all week.",
+   "match": "it would take a few days"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "The guy said it would take a few days, and Maya could hardly concentrate at work all week.",
+   "match": "said it would take a few days"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "The guy said it would take a few days, and Maya could hardly concentrate at work all week.",
+   "match": "said it would take"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "The guy said it would take a few days, and Maya could hardly concentrate at work all week.",
+   "match": "could hardly concentrate"
+  },
+  {
+   "code": "RB.NEG.QU",
+   "sentence": "The guy said it would take a few days, and Maya could hardly concentrate at work all week.",
+   "match": "could hardly concentrate"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "A boy giving a presentation, red in the face and so proud.",
+   "match": "A boy giving a presentation"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "A boy giving a presentation, red in the face and so proud.",
+   "match": "so proud"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "She had a feeling she knew who the woman was.",
+   "match": "knew who the woman was"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He sat down on a box and went through the photos slowly.",
+   "match": "sat down"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "“She'd just finished decorating the porch.",
+   "match": "She'd just finished decorating"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "“She'd just finished decorating the porch.",
+   "match": "finished decorating the porch"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "“I keep telling myself it's easier to throw things away than to look at them.",
+   "match": "it's easier to throw things away"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "“I keep telling myself it's easier to throw things away than to look at them.",
+   "match": "it's easier to throw things away"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "“I keep telling myself it's easier to throw things away than to look at them.",
+   "match": "easier to throw things away than"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "“I keep telling myself it's easier to throw things away than to look at them.",
+   "match": "telling myself"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "“You don't have to get rid of everything,” Maya said.",
+   "match": "You don't have to get rid of"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "“I know.",
+   "match": "I know"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Even a cottage with a super low ceiling has room for a few pictures.",
+   "match": "has room for a few pictures"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "It was a gift from Ellen for a special occasion, and she'd want somebody to use it.",
+   "match": "want somebody to use it"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Just promise you'll take pictures of my new place.”",
+   "match": "you'll take pictures"
+  }
+ ]
+}

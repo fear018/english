@@ -1,0 +1,206 @@
+{
+ "id": "cash-only-since-1987",
+ "text_hash": "9a135230f605a4d1",
+ "items": [
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Maya had been trying to persuade Priya to try Gus's Diner for a month.",
+   "match": "had been trying"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya had been trying to persuade Priya to try Gus's Diner for a month.",
+   "match": "trying to persuade"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Maya had been trying to persuade Priya to try Gus's Diner for a month.",
+   "match": "persuade Priya to try"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had been trying to persuade Priya to try Gus's Diner for a month.",
+   "match": "for a month"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's in my neighborhood, so it's super convenient,\" she said.",
+   "match": "it's super convenient"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"It's in my neighborhood, so it's super convenient,\" she said.",
+   "match": "my neighborhood"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Honestly, it's really nice here,\" Priya said.",
+   "match": "it's really nice here"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"It's in my neighborhood, so it's super convenient,\" she said.",
+   "match": "so it's super convenient"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"And it's old-fashioned in the best way.",
+   "match": "the best way"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Priya was already in a booth with a coffee.",
+   "match": "a booth with a coffee"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was twenty minutes late.",
+   "match": "Maya was twenty minutes late"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I see you're enjoying a nice, peaceful morning without me.\"",
+   "match": "you're enjoying"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"I see you're enjoying a nice, peaceful morning without me.\"",
+   "match": "you're enjoying"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"I see you're enjoying a nice, peaceful morning without me.\"",
+   "match": "without me"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Honestly, it's really nice here,\" Priya said.",
+   "match": "really nice"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Gus even bans phones at the counter.",
+   "match": "Gus even bans phones"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She opened her wallet.",
+   "match": "She opened her wallet"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "The sign says, and I quote, 'Talk to each other.",
+   "match": "Talk to each other"
+  },
+  {
+   "code": "PREF.each_other",
+   "sentence": "The sign says, and I quote, 'Talk to each other.",
+   "match": "each other"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "They ordered pancakes, eggs, and more coffee.",
+   "match": "They ordered pancakes"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "He looked a little tired.",
+   "match": "looked a little tired"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "This is amazing.\"",
+   "match": "This is amazing"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a gum wrapper and an old receipt.",
+   "match": "There was a gum wrapper"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I thought I had cash.\"",
+   "match": "I thought I had cash"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I never carry cash,\" Priya said.",
+   "match": "I never carry cash"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who does?\"",
+   "match": "Who does"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"People who eat at Gus's,\" Gus said, and smiled.",
+   "match": "People who eat at Gus's"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll go,\" Maya said.",
+   "match": "I'll go"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Priya, can you stay here?\"",
+   "match": "can you stay here"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya ran out.",
+   "match": "ran out"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"This neighborhood has changed a lot,\" he said.",
+   "match": "This neighborhood"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"This neighborhood has changed a lot,\" he said.",
+   "match": "has changed a lot"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Some of it's a real improvement.",
+   "match": "Some of it's"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"My regulars would leave.",
+   "match": "would leave"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "Some of them have been coming here for thirty years.\"",
+   "match": "have been coming here"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"We'll bring cash,\" Priya said, laughing.",
+   "match": "laughing"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "I had to walk to the grocery store and buy gum just to get cash back.",
+   "match": "I had to walk"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "I had to walk to the grocery store and buy gum just to get cash back.",
+   "match": "to get cash back"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She still had a few quarters from the store, so she walked over to the jukebox and dropped a coin in.",
+   "match": "dropped a coin in"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "Here, I'm so sorry.\"",
+   "match": "I'm so sorry"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "boxes-or-books",
+ "text_hash": "4a5342ab5ad6df1d",
+ "items": [
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up at Maya's apartment on Sunday night with his phone in his hand and a big, tired smile.",
+   "match": "showed up"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up at Maya's apartment on Sunday night with his phone in his hand and a big, tired smile.",
+   "match": "at Maya's apartment"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"I got two offers,\" he said.",
+   "match": "I got two offers"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam showed up at Maya's apartment on Sunday night with his phone in his hand and a big, tired smile.",
+   "match": "a big, tired smile"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "He dropped onto the couch.",
+   "match": "onto the couch"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I got two offers,\" he said.",
+   "match": "I got two offers"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"And I can't decide between them.\"",
+   "match": "between them"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come in.",
+   "match": "Come in"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Tell me everything.\"",
+   "match": "everything"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"The first one's at a warehouse.",
+   "match": "The first one's at a warehouse"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It pays twenty-two dollars an hour.",
+   "match": "It pays twenty-two dollars"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I'd operate a forklift and wear a helmet, which is not a good look on me.\"",
+   "match": "I'd operate a forklift"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "I'd operate a forklift and wear a helmet, which is not a good look on me.\"",
+   "match": "which is not a good look on me"
+  },
+  {
+   "code": "CC",
+   "sentence": "I'd operate a forklift and wear a helmet, which is not a good look on me.\"",
+   "match": "operate a forklift and wear a helmet"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a summer placement at a small publishing company.",
+   "match": "It's a summer placement"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "They can't pay me, but the college gives me a small monthly grant.",
+   "match": "gives me a small monthly grant"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Yeah, that's a big difference.\"",
+   "match": "that's a big difference"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Leo walked in, still in his scrubs from the night shift, and started cracking eggs into a pan.",
+   "match": "started cracking eggs"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's going on?\"",
+   "match": "What's going on"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Sam's trying to decide between money and books,\" Maya said.",
+   "match": "Sam's trying to decide"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Sam's trying to decide between money and books,\" Maya said.",
+   "match": "trying to decide"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"You've been broke since you were eighteen.\"",
+   "match": "You've been broke"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"You've been broke since you were eighteen.\"",
+   "match": "since you were eighteen"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"The money was fabulous, but the hours were nasty, and that concrete floor killed my feet.\"",
+   "match": "The money was fabulous"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"But I'm really into books.",
+   "match": "I'm really into books"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"But I'm really into books.",
+   "match": "really into books"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"Okay, let me get this straight,\" Maya said.",
+   "match": "let me get this straight"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "The editor said I'd sit in on sessions with the writers.",
+   "match": "sit in on sessions"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "The editor said I'd sit in on sessions with the writers.",
+   "match": "The editor said I'd sit in"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"They do innovative science books for kids.",
+   "match": "They do innovative science books"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's an assessment at the end of the summer, and if it goes well, they might hire me after I graduate.\"",
+   "match": "There's an assessment"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "There's an assessment at the end of the summer, and if it goes well, they might hire me after I graduate.\"",
+   "match": "if it goes well"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "There's an assessment at the end of the summer, and if it goes well, they might hire me after I graduate.\"",
+   "match": "they might hire me"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "If you hate your job, it gets old fast.\"",
+   "match": "your job"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"So ask the warehouse if you can work nights and weekends.",
+   "match": "you can work nights"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "\"So ask the warehouse if you can work nights and weekends.",
+   "match": "ask the warehouse if you can work nights and weekends"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why didn't I think of that?\"",
+   "match": "Why didn't I think of that"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Because you're twenty-one,\" Leo said.",
+   "match": "you're twenty-one"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Just make sure you sleep sometimes.\"",
+   "match": "sleep sometimes"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "The warehouse said they'd happily take him on weekends and some nights.",
+   "match": "some nights"
+  },
+  {
+   "code": "COMP.and",
+   "sentence": "\"I'm getting more and more tired.",
+   "match": "more and more tired"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "\"I'm getting more and more tired.",
+   "match": "more and more tired"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Ms. Brooks woke me up and said, 'Sam, page forty.",
+   "match": "woke me up"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Apparently.",
+   "match": "Apparently"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "And she wants me to stay on in the fall.\"",
+   "match": "wants me to stay on"
+  }
+ ]
+}

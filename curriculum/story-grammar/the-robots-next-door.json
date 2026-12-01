@@ -1,0 +1,316 @@
+{
+ "id": "the-robots-next-door",
+ "text_hash": "bcaf1767e412a2a4",
+ "items": [
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Maya, are you free Tuesday night?",
+   "match": "are you free"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I am old-fashioned.",
+   "match": "I am old-fashioned"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"We're talking about two hundred jobs.\"",
+   "match": "We're talking"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Mr. Daniels had saved her a seat next to her brother Sam.",
+   "match": "her brother Sam"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Do me a favor,\" Mr. Daniels said.",
+   "match": "Do me a favor"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"This form is awful.",
+   "match": "This form"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"It's a really dynamic project,\" she said.",
+   "match": "a really dynamic project"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"The big empty building by the highway?\"",
+   "match": "The big empty building by the highway"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "A woman from the mayor's administration put up some slides.",
+   "match": "some slides"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels knocked on Maya's door Saturday morning with Biscuit pulling on the leash.",
+   "match": "on Maya's door"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Maya surprised herself and raised her hand.",
+   "match": "surprised herself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody knows what.\"",
+   "match": "Nobody knows what"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"It's a really dynamic project,\" she said.",
+   "match": "really dynamic"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Half the neighborhood used to work there, and now somebody wants to do something new with it.",
+   "match": "used to work there"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "Half the neighborhood used to work there, and now somebody wants to do something new with it.",
+   "match": "used to work"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Hey, I could design a better sign-up page for them.\"",
+   "match": "a better sign-up page"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "A man from the union stood up.",
+   "match": "stood up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "A woman from the mayor's administration put up some slides.",
+   "match": "put up some slides"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"This form is awful.",
+   "match": "This form is awful"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "We already have a lot of unemployment around here.",
+   "match": "We already have a lot"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Nobody knows what.\"",
+   "match": "Nobody knows what"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"We're talking about two hundred jobs.\"",
+   "match": "We're talking about"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was still in her pajamas, holding a coffee.",
+   "match": "Maya was still in her pajamas"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels knocked on Maya's door Saturday morning with Biscuit pulling on the leash.",
+   "match": "knocked on Maya's door"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Mr. Daniels had saved her a seat next to her brother Sam.",
+   "match": "had saved her a seat"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Most of the work will be automated, but we'll need people to run the machines and fix them.\"",
+   "match": "will be automated"
+  },
+  {
+   "code": "TA.FUTPRG.AFF",
+   "sentence": "\"And you're coming to the first class.\"",
+   "match": "you're coming to the first class"
+  },
+  {
+   "code": "PASS.FUT.AFF",
+   "sentence": "Most of the work will be automated, but we'll need people to run the machines and fix them.\"",
+   "match": "will be automated"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Half the neighborhood used to work there, and now somebody wants to do something new with it.",
+   "match": "to do something new"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Also, I need a part-time job.",
+   "match": "I need a part-time job"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "Half the neighborhood used to work there, and now somebody wants to do something new with it.",
+   "match": "to do something new"
+  },
+  {
+   "code": "VG",
+   "sentence": "Maya was still in her pajamas, holding a coffee.",
+   "match": "holding a coffee"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Maya was still in her pajamas, holding a coffee.",
+   "match": "holding a coffee"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"We're talking about two hundred jobs.\"",
+   "match": "talking about two hundred jobs"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Make the buttons big.",
+   "match": "Make the buttons big"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Some of us can't see so well.\"",
+   "match": "can't see so well"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Hey, I could design a better sign-up page for them.\"",
+   "match": "I could design"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Oh, I'll be there,\" he said.",
+   "match": "I'll be there"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Somebody has to ask the hard questions.\"",
+   "match": "has to ask"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I'd like to be asked this time.\"",
+   "match": "I'd like to be asked"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "We already have a lot of unemployment around here.",
+   "match": "a lot of unemployment"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Okay, here's what we can do.",
+   "match": "here's what we can do"
+  },
+  {
+   "code": "CC",
+   "sentence": "Half the neighborhood used to work there, and now somebody wants to do something new with it.",
+   "match": "and now somebody wants"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "\"One characteristic of a good plan is that it's written down.",
+   "match": "is that it's written down"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "Nobody knows what.\"",
+   "match": "Nobody knows what"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Outside, Biscuit was happily eating a pizza crust somebody dropped.",
+   "match": "Outside, Biscuit was happily eating a pizza crust"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The governor's office is giving us money for training, so we'll hire locally first.",
+   "match": "so we'll hire locally first"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why are you here?\" she whispered.",
+   "match": "Why are you here"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where are the people in your pictures?",
+   "match": "Where are the people"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's the long-term plan?",
+   "match": "What's the long-term plan"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"You sound old-fashioned,\" Maya whispered.",
+   "match": "You sound old-fashioned"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Sam grabbed a sign-up sheet.",
+   "match": "Sam grabbed a sign-up sheet"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "People laughed, even the woman from the mayor's office.",
+   "match": "People laughed"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Half the neighborhood used to work there, and now somebody wants to do something new with it.",
+   "match": "somebody wants to do"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Outside, Biscuit was happily eating a pizza crust somebody dropped.",
+   "match": "a pizza crust somebody dropped"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"Is that in writing?\" Maya asked.",
+   "match": "Is that in writing"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"One characteristic of a good plan is that it's written down.",
+   "match": "it's written down"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Then globalization shut it down, and nobody asked us anything.",
+   "match": "Then globalization shut it down"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "Nobody knows what.\"",
+   "match": "knows what"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Most of the work will be automated, but we'll need people to run the machines and fix them.\"",
+   "match": "need people to run the machines"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Most people said yes, as long as the training was real.",
+   "match": "said yes, as long as the training was real"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "It was pretty democratic: everybody just put their hands up.",
+   "match": "everybody just put their hands up"
+  }
+ ]
+}

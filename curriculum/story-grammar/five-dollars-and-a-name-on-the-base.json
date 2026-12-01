@@ -1,0 +1,241 @@
+{
+ "id": "five-dollars-and-a-name-on-the-base",
+ "text_hash": "54792d01cc06be87",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm so sorry,\" Maya said.",
+   "match": "I'm so sorry"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's such a gentleman,\" Leo whispered in the kitchen.",
+   "match": "He's such a gentleman"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's sad.",
+   "match": "It's sad"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"It sat on my desk for thirty years,\" he said.",
+   "match": "on my desk"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Then he pushed the lamp back toward her.",
+   "match": "toward her"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's the point.\"",
+   "match": "That's the point"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"But that bulb is too powerful.",
+   "match": "that bulb"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Then she saw a green metal desk lamp on a folding table.",
+   "match": "a green metal desk lamp"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Any relation to our Mr. Daniels?\"",
+   "match": "Any relation"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way,\" Leo said.",
+   "match": "No way"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Saturday morning, Maya was walking around the neighborhood when she saw a garage sale on Oak Street.",
+   "match": "around the neighborhood"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "Is it yours?\"",
+   "match": "Is it yours"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm so sorry,\" Maya said.",
+   "match": "so sorry"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "That afternoon, Mr. Daniels came over with Biscuit and a softer bulb.",
+   "match": "a softer bulb"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "The chemical cleaner smelled so bad that Leo had to open a window.",
+   "match": "smelled so bad that Leo had to open a window"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "That afternoon, Mr. Daniels came over with Biscuit and a softer bulb.",
+   "match": "came over"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He turned it on.",
+   "match": "turned it on"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's sad.",
+   "match": "It's sad"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"You already have a lamp, Maya.\"",
+   "match": "You already have a lamp"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It looks kind of old-fashioned.\"",
+   "match": "It looks kind of old-fashioned"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Best five dollars I've ever spent.\"",
+   "match": "I've ever spent"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"My daughter cleaned out my garage last weekend while I was at my sister's. I told her to get rid of the junk.",
+   "match": "I was at my sister's"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"He taught high school for thirty years.",
+   "match": "He taught high school"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was making pancakes when she got home.",
+   "match": "Leo was making pancakes"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Then he sat at Maya's desk like he'd done it a thousand times, and Biscuit fell asleep under his chair.",
+   "match": "he'd done it a thousand times"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "It gets stuck.",
+   "match": "It gets stuck"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"My daughter cleaned out my garage last weekend while I was at my sister's. I told her to get rid of the junk.",
+   "match": "told her to get rid of the junk"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "\"My daughter cleaned out my garage last weekend while I was at my sister's. I told her to get rid of the junk.",
+   "match": "told her to get rid of"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Here, take it back.\"",
+   "match": "take it back"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "You have to push it right here.\"",
+   "match": "You have to push it"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "A lamp should be on, not sitting in a box.",
+   "match": "A lamp should be on"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "My students used to say I was grading with a spotlight.",
+   "match": "used to say"
+  },
+  {
+   "code": "CC",
+   "sentence": "The light reflected in his glasses, and he smiled.",
+   "match": "and he smiled"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I guess she didn't know what was junk.\"",
+   "match": "I guess she didn't know"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "I guess she didn't know what was junk.\"",
+   "match": "know what was junk"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "On Saturday morning, Maya was walking around the neighborhood when she saw a garage sale on Oak Street.",
+   "match": "when she saw a garage sale"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Okay, but only if you come visit it.\"",
+   "match": "only if you come visit it"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"My daughter cleaned out my garage last weekend while I was at my sister's. I told her to get rid of the junk.",
+   "match": "while I was at my sister's"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Then she saw a green metal desk lamp on a folding table.",
+   "match": "a folding table"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "When she wiped the base, she saw tiny letters scratched into the surface.",
+   "match": "letters scratched into the surface"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Best five dollars I've ever spent.\"",
+   "match": "five dollars I've ever spent"
+  },
+  {
+   "code": "RBREL.NOANT",
+   "sentence": "Maya smiled and pushed the arm back, right where Mr. Daniels had shown her.",
+   "match": "where Mr. Daniels had shown her"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where did you get that?\"",
+   "match": "Where did you get that"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How much for the lamp?\" she asked.",
+   "match": "How much for the lamp"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "He went quiet.",
+   "match": "He went quiet"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She cleaned it at the kitchen table.",
+   "match": "She cleaned it"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "My students used to say I was grading with a spotlight.",
+   "match": "used to say I was grading"
+  }
+ ]
+}

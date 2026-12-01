@@ -1,0 +1,201 @@
+{
+ "id": "the-friday-night-vote",
+ "text_hash": "a9f820a9da6363d0",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Last Sunday, Maya was digging through a box in the hall closet when she found a green notebook.",
+   "match": "a box"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Last Sunday, Maya was digging through a box in the hall closet when she found a green notebook.",
+   "match": "the hall closet"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Last Sunday, Maya was digging through a box in the hall closet when she found a green notebook.",
+   "match": "through a box"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Last Sunday, Maya was digging through a box in the hall closet when she found a green notebook.",
+   "match": "was digging through a box"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Last Sunday, Maya was digging through a box in the hall closet when she found a green notebook.",
+   "match": "when she found a green notebook"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Last Sunday, Maya was digging through a box in the hall closet when she found a green notebook.",
+   "match": "she found a green notebook"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The handwriting inside was surprisingly neat.",
+   "match": "The handwriting inside was surprisingly neat"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Get over here.",
+   "match": "Get over here"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "You have to see this.\"",
+   "match": "You have to see this"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Sam walked in with cereal in a coffee mug, because every bowl in the apartment was dirty.",
+   "match": "because every bowl in the apartment was dirty"
+  },
+  {
+   "code": "CC",
+   "sentence": "He read the cover and groaned.",
+   "match": "He read the cover and groaned"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "When they were kids, their dad held an election every Friday to pick dinner.",
+   "match": "their dad"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "When they were kids, their dad held an election every Friday to pick dinner.",
+   "match": "to pick dinner"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Every participant got one vote, and the winner was elected Dinner Boss for the night.",
+   "match": "the winner was elected Dinner Boss"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"Let me guess,\" Sam said.",
+   "match": "Let me guess"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"I always said there was a conspiracy.\"",
+   "match": "I always said"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"I always said there was a conspiracy.\"",
+   "match": "I always said there was a conspiracy"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There was no conspiracy!\"",
+   "match": "There was no conspiracy"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There was no conspiracy!\"",
+   "match": "no conspiracy"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's pretty dishonest.",
+   "match": "That's pretty dishonest"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "How do you justify nine weeks of pizza in a row?\"",
+   "match": "How do you justify nine weeks of pizza"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "I just really liked pizza.\"",
+   "match": "I just really liked pizza"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"And you gave me your dessert every Thursday.",
+   "match": "you gave me your dessert"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"And you gave me your dessert every Thursday.",
+   "match": "gave me"
+  },
+  {
+   "code": "TO.VV_not_to_do",
+   "sentence": "Maya tried not to laugh.",
+   "match": "tried not to laugh"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody had rules.\"",
+   "match": "Nobody had rules"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm cooking anyway.\"",
+   "match": "I'm cooking anyway"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"We'll need an agenda,\" Maya said.",
+   "match": "We'll need an agenda"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"And I'm not counting the votes,\" she added, before Sam could say anything.",
+   "match": "could say anything"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I'd be happy to count.\"",
+   "match": "I'd be happy to count"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They're cheap, and I'm broke.\"",
+   "match": "They're cheap"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "They're cheap, and I'm broke.\"",
+   "match": "I'm broke"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Leo held up a wooden spoon.",
+   "match": "held up"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"A campaign promise isn't a bribe if you actually deliver,\" Mr. Daniels said.",
+   "match": "if you actually deliver"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"Brownies are allowed.\"",
+   "match": "Brownies are allowed"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Mr. Daniels looked at Biscuit, who was sitting on Leo's foot.",
+   "match": "who was sitting on Leo's foot"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "I vote for the guy holding the food.\"",
+   "match": "the guy holding the food"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Lasagna wins, two to one to one.",
+   "match": "Lasagna wins"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"I lost an election I organized.\"",
+   "match": "an election I organized"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "the-lens-cap-incident",
+ "text_hash": "2bea3266588bc385",
+ "items": [
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had wanted to see the Austin bats for years.",
+   "match": "had wanted"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya had wanted to see the Austin bats for years.",
+   "match": "wanted to see"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya had wanted to see the Austin bats for years.",
+   "match": "the Austin bats"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had wanted to see the Austin bats for years.",
+   "match": "for years"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "Last week, Priya finally said, \"We're going Saturday.",
+   "match": "We're going"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Last week, Priya finally said, \"We're going Saturday.",
+   "match": "We're going"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "Be at my place at 7:30.",
+   "match": "Be at my place"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Be at my place at 7:30.",
+   "match": "my place"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "The bats usually fly out from under the Congress Avenue Bridge at roughly sunset, so there was no room for Maya's usual chaos.",
+   "match": "usually fly out"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "The bats usually fly out from under the Congress Avenue Bridge at roughly sunset, so there was no room for Maya's usual chaos.",
+   "match": "usually fly out"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "The bats usually fly out from under the Congress Avenue Bridge at roughly sunset, so there was no room for Maya's usual chaos.",
+   "match": "there was no room"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "The bats usually fly out from under the Congress Avenue Bridge at roughly sunset, so there was no room for Maya's usual chaos.",
+   "match": "no room"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Friday, Maya mentioned the trip to Mr. Daniels at the mailbox.",
+   "match": "mentioned the trip"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "On Friday, Maya mentioned the trip to Mr. Daniels at the mailbox.",
+   "match": "mentioned the trip"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "His eyes lit up.",
+   "match": "lit up"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Hold on,\" he said, and came back with an old mechanical film camera and a huge lens.",
+   "match": "Hold on"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"Hold on,\" he said, and came back with an old mechanical film camera and a huge lens.",
+   "match": "and came back"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"Hold on,\" he said, and came back with an old mechanical film camera and a huge lens.",
+   "match": "an old mechanical film camera"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"My students used to beg me to bring this on field trips.",
+   "match": "used to beg me"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"My students used to beg me to bring this on field trips.",
+   "match": "beg me to bring"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"My students used to beg me to bring this on field trips.",
+   "match": "beg me"
+  },
+  {
+   "code": "IMP.do_V",
+   "sentence": "No rush to bring it back, but do bring it back.\"",
+   "match": "do bring it back"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "His dog, Biscuit, sniffed the camera bag like it was a sandwich.",
+   "match": "like it was a sandwich"
+  },
+  {
+   "code": "VG",
+   "sentence": "She'd spent twenty minutes trying to figure out how the camera worked.",
+   "match": "trying to figure out"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "She'd spent twenty minutes trying to figure out how the camera worked.",
+   "match": "figure out how the camera worked"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's only fifteen!\"",
+   "match": "It's only fifteen"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"Fifteen is a big deal when you're meeting bats.\"",
+   "match": "when you're meeting bats"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Fifteen is a big deal when you're meeting bats.\"",
+   "match": "you're meeting"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Maya had packed a camera she couldn't use.",
+   "match": "a camera she couldn't use"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The bridge was packed.",
+   "match": "The bridge was packed"
+  },
+  {
+   "code": "WH.-ever",
+   "sentence": "People lined the railing, and wherever Maya looked, someone had a phone in the air.",
+   "match": "wherever Maya looked"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "A guy next to them said, \"Most of the bats under there are pregnant females.",
+   "match": "are pregnant females"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "They come here every spring to have their babies.\"",
+   "match": "to have their babies"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "The sky got darker, but nothing happened.",
+   "match": "got darker"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "The sky got darker, but nothing happened.",
+   "match": "nothing happened"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "They'll come out when they feel like it.\"",
+   "match": "They'll come out"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "They'll come out when they feel like it.\"",
+   "match": "They'll come out"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think the camera's broken.\"",
+   "match": "I think the camera's broken"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm gonna compose the perfect shot.\"",
+   "match": "I'm gonna compose"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm gonna compose the perfect shot.\"",
+   "match": "I'm gonna compose"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Priya leaned over and started laughing.",
+   "match": "started laughing"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "Maya pulled it off just as the crowd gasped.",
+   "match": "just as the crowd gasped"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya pulled it off just as the crowd gasped.",
+   "match": "pulled it off"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "A thin, dark outline was curling out from under the bridge, like smoke.",
+   "match": "was curling out"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "Then another one.",
+   "match": "another one"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I don't think a camera can catch this,\" Maya said.",
+   "match": "a camera can catch this"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"You have to wait.\"",
+   "match": "You have to wait"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the fun part with film,\" he said.",
+   "match": "That's the fun part"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "\"Also, I forgot to take the lens cap off at first.\" Mr. Daniels laughed so hard Biscuit started barking.",
+   "match": "so hard Biscuit started barking"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Well, that's very Maya,\" he said.",
+   "match": "very Maya"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Yeah,\" she said, smiling.",
+   "match": "smiling"
+  },
+  {
+   "code": "V.INT.did",
+   "sentence": "\"I really did.\"",
+   "match": "I really did"
+  }
+ ]
+}

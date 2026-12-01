@@ -1,0 +1,326 @@
+{
+ "id": "the-poem-in-the-trash",
+ "text_hash": "6d48e349ad8b9951",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm off tonight.",
+   "match": "I'm off tonight"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's the host.\"",
+   "match": "He's the host"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's kind of sad.\"",
+   "match": "It's kind of sad"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"I did write it down!\" Maya said.",
+   "match": "I did write it down"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "Every single day, he says, 'They're in the fridge.'",
+   "match": "They're in the fridge"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "One Saturday afternoon, he knocked on Maya and Leo's door.",
+   "match": "Maya and Leo's door"
+  },
+  {
+   "code": "PPO",
+   "sentence": "He gave her a weird look while she dug through coffee cups.",
+   "match": "gave her a weird look"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I need a favor,\" he said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"The theme is 'home.'",
+   "match": "The theme is 'home.'"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "At a red light, she wrote a few lines on a napkin.",
+   "match": "a few lines"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No, no, no.\"",
+   "match": "No, no, no."
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "One Saturday afternoon, he knocked on Maya and Leo's door.",
+   "match": "on Maya and Leo's door"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "The library was located at the end of a short path behind the old church, so nobody was around, except a guy walking his dog.",
+   "match": "nobody was around"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Every single day, he says, 'They're in the fridge.'",
+   "match": "Every single day"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I haven't read a poem since high school.\"",
+   "match": "I haven't read a poem"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"Honestly, the version in my head was better,\" Maya said.",
+   "match": "was better"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "\"He's the most reliable person I know,\" she said.",
+   "match": "the most reliable person"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Then she grabbed her coffee, ran up to the library, and threw all her trash in the bin by the door.",
+   "match": "ran up to the library"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"No, you didn't.\" Leo pulled something out of his jacket pocket.",
+   "match": "pulled something out of his jacket pocket"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"He's the host.\"",
+   "match": "He's the host"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I need a favor,\" he said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Leo makes pancakes at seven a.m. after working all night, and I run around looking for my keys with my shoes on backwards.",
+   "match": "Leo makes pancakes"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"But I'm not writing anything.\"",
+   "match": "I'm not writing anything"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I haven't read a poem since high school.\"",
+   "match": "I haven't read a poem"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Of course, Maya was late.",
+   "match": "Maya was late"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Leo went first.",
+   "match": "Leo went first"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "His dog, Biscuit, was standing next to him in a tiny cape.",
+   "match": "was standing next to him"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She figured out what she'd done when she touched the door handle.",
+   "match": "she'd done"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Mr. Daniels, a native Austinite, had been running a poetry night at the neighborhood library for ten years.",
+   "match": "had been running a poetry night"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll bring a huge quantity of lemon cookies.\" Leo laughed.",
+   "match": "I'll bring a huge quantity"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "The library was located at the end of a short path behind the old church, so nobody was around, except a guy walking his dog.",
+   "match": "was located at the end"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Mr. Daniels rang an old-fashioned brass bell to start the night, and Biscuit howled.",
+   "match": "to start the night"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Then he asked if they'd come back next month, and he didn't have to try hard to convince them.",
+   "match": "didn't have to try hard"
+  },
+  {
+   "code": "TO.in_order_to_do",
+   "sentence": "Various people came up afterward to say they loved the keys poem.",
+   "match": "came up afterward to say"
+  },
+  {
+   "code": "VG",
+   "sentence": "Standing up in front of twenty people was frightening.",
+   "match": "Standing up in front of twenty people"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Leo makes pancakes at seven a.m. after working all night, and I run around looking for my keys with my shoes on backwards.",
+   "match": "after working all night"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "People were laughing and nodding now.",
+   "match": "People were laughing and nodding now"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "It was a wet, coffee-stained napkin.",
+   "match": "a wet, coffee-stained napkin"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Around twenty people sat on folding chairs.",
+   "match": "folding chairs"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "The library was located at the end of a short path behind the old church, so nobody was around, except a guy walking his dog.",
+   "match": "a guy walking his dog"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can read exactly one word,\" he said.",
+   "match": "I can read exactly one word"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "Leo had a funny expression on his face, like he might cry.",
+   "match": "he might cry"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll bring a huge quantity of lemon cookies.\" Leo laughed.",
+   "match": "I'll bring"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Then he asked if they'd come back next month, and he didn't have to try hard to convince them.",
+   "match": "they'd come back next month"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Then he asked if they'd come back next month, and he didn't have to try hard to convince them.",
+   "match": "didn't have to try hard"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's a bucket in the kitchen.",
+   "match": "There's a bucket in the kitchen"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"Poetry night is tonight, and only three people signed up.",
+   "match": "and only three people signed up"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "Various people came up afterward to say they loved the keys poem.",
+   "match": "say they loved the keys poem"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "She figured out what she'd done when she touched the door handle.",
+   "match": "what she'd done"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"Our roof leaks when it rains.",
+   "match": "when it rains"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "He gave her a weird look while she dug through coffee cups.",
+   "match": "while she dug through coffee cups"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Various people came up afterward to say they loved the keys poem.",
+   "match": "say they loved the keys poem"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Mr. Daniels, who's very generous with cookies, gave them the whole box.",
+   "match": "who's very generous with cookies"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Mr. Daniels, who's very generous with cookies, gave them the whole box.",
+   "match": "who's very generous with cookies"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"So I'll just tell you what it said.\"",
+   "match": "what it said"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "I saw it when I got here.\"",
+   "match": "I saw it when I got here"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "It's kind of sad.\"",
+   "match": "It's kind of sad"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I need a favor,\" he said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"So, um, I wrote a poem,\" she said.",
+   "match": "she said"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "A woman asked if Maya had a book.",
+   "match": "asked if Maya had a book"
+  },
+  {
+   "code": "SUBJ.as_if.though_PAST",
+   "sentence": "Leo had a funny expression on his face, like he might cry.",
+   "match": "like he might cry"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Leo went first.",
+   "match": "Leo went first"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You two know a lot about that.",
+   "match": "You two know a lot"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "Somebody who knows where your keys are.\"",
+   "match": "Somebody who knows"
+  }
+ ]
+}

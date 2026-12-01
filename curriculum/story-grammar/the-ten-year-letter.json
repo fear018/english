@@ -1,0 +1,251 @@
+{
+ "id": "the-ten-year-letter",
+ "text_hash": "17db08689001fa5d",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya got home late, again.",
+   "match": "got home late"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo had already made dinner, and Sam was sitting at the table, staring at his laptop like it owed him money.",
+   "match": "had already made dinner"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo had already made dinner, and Sam was sitting at the table, staring at his laptop like it owed him money.",
+   "match": "was sitting at the table"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo had already made dinner, and Sam was sitting at the table, staring at his laptop like it owed him money.",
+   "match": "and Sam was sitting"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Leo had already made dinner, and Sam was sitting at the table, staring at his laptop like it owed him money.",
+   "match": "like it owed him money"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"Shocker,\" Leo said, and he put a plate in front of her.",
+   "match": "a plate"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Leo had already made dinner, and Sam was sitting at the table, staring at his laptop like it owed him money.",
+   "match": "the table"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "My meeting ran long,\" Maya said.",
+   "match": "My meeting"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Shocker,\" Leo said, and he put a plate in front of her.",
+   "match": "in front of her"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "\"Shocker,\" Leo said, and he put a plate in front of her.",
+   "match": "in front of her"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam didn't even look up.",
+   "match": "look up"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"I have to pick a major by Friday, and I can't do it.",
+   "match": "I have to pick a major"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I have to pick a major by Friday, and I can't do it.",
+   "match": "have to pick"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I have to pick a major by Friday, and I can't do it.",
+   "match": "I can't do it"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everybody says AI is gonna take all the jobs.",
+   "match": "Everybody says"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Everybody says AI is gonna take all the jobs.",
+   "match": "AI is gonna take all the jobs"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "Everybody says AI is gonna take all the jobs.",
+   "match": "Everybody says AI is gonna take"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Everybody says AI is gonna take all the jobs.",
+   "match": "says AI is gonna take"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "I read that it's an unprecedented change.",
+   "match": "read that it's an unprecedented change"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "I read that it's an unprecedented change.",
+   "match": "it's an unprecedented change"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What's the point of studying anything?\"",
+   "match": "What's the point"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "What's the point of studying anything?\"",
+   "match": "of studying anything"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, that's kind of dramatic,\" Leo said.",
+   "match": "that's kind of dramatic"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "\"AI can make a first draft in seconds, but someone still has to decide if it's any good.",
+   "match": "decide if it's any good"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "You just have to keep learning.\"",
+   "match": "keep learning"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "He was returning one of Leo's dishes, and of course Leo made him sit down and eat.",
+   "match": "made him sit down"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"What's going on with this guy?\" Mr. Daniels asked, pointing his fork at Sam.",
+   "match": "What's going on"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"What's going on with this guy?\" Mr. Daniels asked, pointing his fork at Sam.",
+   "match": "this guy"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"What's going on with this guy?\" Mr. Daniels asked, pointing his fork at Sam.",
+   "match": "pointing his fork at Sam"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've seen countless gadgets come and go.",
+   "match": "I've seen"
+  },
+  {
+   "code": "PERC.VI",
+   "sentence": "\"I've seen countless gadgets come and go.",
+   "match": "seen countless gadgets come and go"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When I started teaching, parents were furious about calculators.",
+   "match": "When I started teaching"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "It was a pretty radical idea, and there was a lot of resistance.",
+   "match": "there was a lot of resistance"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"But most of them learned to ask better questions.",
+   "match": "better questions"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Every big transformation scares people at first.\"",
+   "match": "Every big transformation scares people"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Short-term, you're broke,\" Mr. Daniels said.",
+   "match": "you're broke"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Long-term, who knows?",
+   "match": "who knows"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "So here's what we're doing.",
+   "match": "what we're doing"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "So here's what we're doing.",
+   "match": "here's what we're doing"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Write a letter to yourself, ten years from now.",
+   "match": "Write a letter to yourself"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Write a letter to yourself, ten years from now.",
+   "match": "yourself"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll keep them.\"",
+   "match": "I'll keep them"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why you?\" Maya asked.",
+   "match": "Why you"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "Maya read hers out loud first.",
+   "match": "read hers out loud"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"'Dear Sam, I hope you picked something you like, and not just something that pays.",
+   "match": "something you like"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "And I hope you have a robot that does the dishes.'\" Everybody laughed.",
+   "match": "a robot that does the dishes"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Thanks for being so supportive, you guys,\" Sam said.",
+   "match": "so supportive"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll be eighty.",
+   "match": "I'll be eighty"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "He didn't tell anyone what it was until dinner.",
+   "match": "tell anyone what it was"
+  }
+ ]
+}

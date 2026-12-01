@@ -1,0 +1,256 @@
+{
+ "id": "ugly-dumplings",
+ "text_hash": "f525b4acbbf5c721",
+ "items": [
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up on Sunday looking tired.",
+   "match": "showed up"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up on Sunday looking tired.",
+   "match": "on Sunday"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Sam showed up on Sunday looking tired.",
+   "match": "looking tired"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam showed up on Sunday looking tired.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "He was broke again, and he'd been eating instant noodles all week.",
+   "match": "He was broke again"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "He was broke again, and he'd been eating instant noodles all week.",
+   "match": "he'd been eating instant noodles"
+  },
+  {
+   "code": "CC",
+   "sentence": "He was broke again, and he'd been eating instant noodles all week.",
+   "match": "and he'd been eating"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Honestly, I'm so sick of noodles,\" he said.",
+   "match": "I'm so sick of noodles"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Honestly, I'm so sick of noodles,\" he said.",
+   "match": "so sick"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Honestly, I'm so sick of noodles,\" he said.",
+   "match": "I'm so sick"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"My bank account looks crazy right now.\"",
+   "match": "My bank account"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"My bank account looks crazy right now.\"",
+   "match": "looks crazy"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"My bank account looks crazy right now.\"",
+   "match": "My bank account looks crazy"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm making dumplings tonight.",
+   "match": "I'm making dumplings tonight"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I watched a video.\"",
+   "match": "I watched a video"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "I watched a video.\"",
+   "match": "a video"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Hey, I can follow a recipe.\"",
+   "match": "I can follow a recipe"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She was in a hurry because Sam kept saying he was starving, and the pressure was getting to her.",
+   "match": "because Sam kept saying"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She was in a hurry because Sam kept saying he was starving, and the pressure was getting to her.",
+   "match": "kept saying"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was in a hurry because Sam kept saying he was starving, and the pressure was getting to her.",
+   "match": "the pressure was getting to her"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Don't bother weighing anything,\" he told her.",
+   "match": "told her"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Soon there was flour on every surface in the kitchen.",
+   "match": "there was flour"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He'd just gotten home from a night shift at the ER, and he was barely able to keep his eyes open.",
+   "match": "He'd just gotten home"
+  },
+  {
+   "code": "MD.be_able_to.AFF",
+   "sentence": "He'd just gotten home from a night shift at the ER, and he was barely able to keep his eyes open.",
+   "match": "was barely able to keep"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I've never seen such a mess.",
+   "match": "never seen"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've never seen such a mess.",
+   "match": "I've never seen such a mess"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What happened?\"",
+   "match": "What happened?"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"Okay, let me assist before it gets worse.",
+   "match": "let me assist"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "First trick: the dough has to rest for thirty minutes.\"",
+   "match": "the dough has to rest"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Sam's going to fall over.\"",
+   "match": "Sam's going to fall over"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll live,\" Sam said.",
+   "match": "I'll live"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"He'll stare all night.\"",
+   "match": "He'll stare all night"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Don't bother weighing anything,\" he told her.",
+   "match": "anything"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Just taste it.\"",
+   "match": "Just taste it"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Then he showed her the technique.",
+   "match": "he showed her the technique"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's ugly,\" Sam said.",
+   "match": "That's ugly"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's my first one!\"",
+   "match": "It's my first one"
+  },
+  {
+   "code": "VG.not_VG",
+   "sentence": "\"The hardest task is not putting in too much filling,\" Leo said, and he went back to his coffee.",
+   "match": "not putting in too much filling"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "Under the table, Biscuit got a small piece of plain pork, and he was the happiest one in the room.",
+   "match": "the happiest one"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"I could smell ginger from the hallway,\" he said.",
+   "match": "I could smell ginger"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Want to stay and eat?\" Maya asked.",
+   "match": "Want to stay"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Want to stay and eat?\" Maya asked.",
+   "match": "to stay"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd love to.",
+   "match": "I'd love to"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "My mom used to make a version of these, an old folk recipe.",
+   "match": "used to make"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "She just said you have to feel it.\"",
+   "match": "She just said you have to feel it"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "She just said you have to feel it.\"",
+   "match": "said you have to feel it"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "These are so good.",
+   "match": "These are so good"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why do you look so surprised?\"",
+   "match": "Why do you look so surprised?"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Just like my first car.\" Sam asked if he could come back next Sunday.",
+   "match": "asked if he could come back"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Only if you wash the dishes,\" Leo said.",
+   "match": "if you wash the dishes"
+  }
+ ]
+}

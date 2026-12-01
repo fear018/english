@@ -1,0 +1,196 @@
+{
+ "id": "open-if-im-here",
+ "text_hash": "2efda2d6a70ea04e",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm Walt.",
+   "match": "I'm Walt"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"Consequently, we're lost,\" Sam said.",
+   "match": "we're lost"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Before they left, their neighbor, Mr. Daniels, handed them an old-fashioned paper map.",
+   "match": "their neighbor"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Before they left, their neighbor, Mr. Daniels, handed them an old-fashioned paper map.",
+   "match": "handed them an old-fashioned paper map"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"This mineral has copper in it.",
+   "match": "This mineral"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Last October, Maya talked her brother Sam into a road trip to an old silver mining town in Colorado.",
+   "match": "a road trip"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Her phone had no signal and no battery.",
+   "match": "no signal and no battery"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "\"I made way too much chili.\"",
+   "match": "too much chili"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Last October, Maya talked her brother Sam into a road trip to an old silver mining town in Colorado.",
+   "match": "in Colorado"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Everybody is.",
+   "match": "Everybody is"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Sam picked it for his history class, and it was cheap, which is always his main requirement.",
+   "match": "always"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He picked up a bright blue rock.",
+   "match": "picked up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Everybody is.",
+   "match": "Everybody is"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Phones die,\" he said.",
+   "match": "Phones die"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"This mineral has copper in it.",
+   "match": "This mineral has copper in it"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"I was a miner for forty years,\" Walt said.",
+   "match": "I was a miner for forty years"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Before they left, their neighbor, Mr. Daniels, handed them an old-fashioned paper map.",
+   "match": "handed them an old-fashioned paper map"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was getting increasingly nervous.",
+   "match": "was getting increasingly nervous"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I want to get everything accurate for my paper.\"",
+   "match": "want to get"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Our hotel stopped doing check-in hours ago.\"",
+   "match": "stopped doing check-in"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Okay, don't panic,\" Sam said, holding the map upside down.",
+   "match": "holding the map upside down"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Come on in.\"",
+   "match": "Come on in"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "You can see it from the porch.\"",
+   "match": "You can see it"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "Walt told them the town used to be like a little empire, with three thousand people, a theater, and six bars.",
+   "match": "used to be"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Inside, there were shelves full of rocks.",
+   "match": "there were shelves full of rocks"
+  },
+  {
+   "code": "CC",
+   "sentence": "Sam picked it for his history class, and it was cheap, which is always his main requirement.",
+   "match": "and it was cheap"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "Open if I'm here.\"",
+   "match": "if I'm here"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Before they left, their neighbor, Mr. Daniels, handed them an old-fashioned paper map.",
+   "match": "Before they left"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"Did you find out who did it?\" Maya asked.",
+   "match": "find out who did it"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "\"There's a road that runs parallel to the river.\"",
+   "match": "a road that runs parallel"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Sam picked it for his history class, and it was cheap, which is always his main requirement.",
+   "match": "which is always his main requirement"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"It was the only occupation this town ever had.",
+   "match": "the only occupation this town ever had"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He picked up a bright blue rock.",
+   "match": "picked up a bright blue rock"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "In the morning, Walt drew them a new map by hand.",
+   "match": "drew them a new map"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "Walt told them the town used to be like a little empire, with three thousand people, a theater, and six bars.",
+   "match": "told them the town used to be"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"Let me consult the boss.\"",
+   "match": "Let me consult the boss"
+  },
+  {
+   "code": "INT.which_N",
+   "sentence": "\"Which river?\"",
+   "match": "Which river"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I record you?",
+   "match": "Can I record you"
+  }
+ ]
+}

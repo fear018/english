@@ -1,0 +1,241 @@
+{
+ "id": "thirty-minutes-before-coffee",
+ "text_hash": "acb7d194701f2339",
+ "items": [
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "In January, Maya set one big goal for the year: learn how to analyze data.",
+   "match": "In January"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "In January, Maya set one big goal for the year: learn how to analyze data.",
+   "match": "Maya set one big goal"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "In January, Maya set one big goal for the year: learn how to analyze data.",
+   "match": "Maya set one big goal"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "In January, Maya set one big goal for the year: learn how to analyze data.",
+   "match": "how to analyze data"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "She's a UX designer, and she was tired of saying \"I have a feeling\" in meetings.",
+   "match": "She's a UX designer"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "She's a UX designer, and she was tired of saying \"I have a feeling\" in meetings.",
+   "match": "a UX designer"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "She's a UX designer, and she was tired of saying \"I have a feeling\" in meetings.",
+   "match": "she was tired of saying"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "She's a UX designer, and she was tired of saying \"I have a feeling\" in meetings.",
+   "match": "of saying"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I want real numbers,\" she told Leo.",
+   "match": "I want real numbers"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was making eggs after a night shift at the hospital.",
+   "match": "He was making eggs"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Numbers are great,\" he said.",
+   "match": "Numbers are great"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"Eggs are better.\"",
+   "match": "Eggs are better"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Maya signed up for an online course.",
+   "match": "signed up for an online course"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "By March, she'd watched exactly two videos.",
+   "match": "she'd watched exactly two videos"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"Ah, so that's why you keep asking me what a pivot table is,\" Priya said at lunch.",
+   "match": "you keep asking me"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "\"Ah, so that's why you keep asking me what a pivot table is,\" Priya said at lunch.",
+   "match": "asking me what a pivot table is"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Ah, so that's why you keep asking me what a pivot table is,\" Priya said at lunch.",
+   "match": "asking me"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm a visual person!\" Maya said.",
+   "match": "I'm a visual person"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Okay, can I ask you a favor?",
+   "match": "can I ask you a favor"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Okay, can I ask you a favor?",
+   "match": "can I ask"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "Be my study buddy.\"",
+   "match": "Be my study buddy"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Be my study buddy.\"",
+   "match": "my study buddy"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Only if we have a plan.",
+   "match": "if we have a plan"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "That sounds unpleasant,\" Maya said.",
+   "match": "That sounds unpleasant"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Then bring your coffee.",
+   "match": "bring your coffee"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's like hiking.",
+   "match": "It's like hiking"
+  },
+  {
+   "code": "CC",
+   "sentence": "Some mornings she was late and only did ten minutes, but she kept going.",
+   "match": "but she kept going"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Some mornings she was late and only did ten minutes, but she kept going.",
+   "match": "Some mornings"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "She even started leaving work by six, which Leo said was good for her mental health.",
+   "match": "which Leo said was good"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "In May, a big global coffee client with shops in three countries sent over a huge survey.",
+   "match": "sent over a huge survey"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who can look at this data?\"",
+   "match": "Who can look at this data"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Who can look at this data?\"",
+   "match": "this data"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The whole staff suddenly got very interested in their laptops.",
+   "match": "The whole staff"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "The whole staff suddenly got very interested in their laptops.",
+   "match": "very interested"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"You still write everything in a paper notebook.\"",
+   "match": "everything"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "She noticed a pattern that kept repeating: people loved the coffee, but a lot of them gave up on the app right at the payment screen.",
+   "match": "a pattern that kept repeating"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Their behavior is basically saying, 'This is too many steps.'\"",
+   "match": "This is too many steps"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Their behavior is basically saying, 'This is too many steps.'\"",
+   "match": "is basically saying"
+  },
+  {
+   "code": "SUBJ.PAST.AFF",
+   "sentence": "She made a prediction: if they cut two steps, more people would finish their orders.",
+   "match": "if they cut two steps, more people would finish"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "She made a prediction: if they cut two steps, more people would finish their orders.",
+   "match": "more people would finish"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "Dan asked some technical questions, like \"How did you get this number?\" Maya answered every one directly, and she didn't even look at her notes.",
+   "match": "How did you get this number"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's test it.\"",
+   "match": "Let's test it"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "I just gave you practical advice and bad coffee.\"",
+   "match": "gave you practical advice"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "That night, Leo cooked a big dinner to celebrate, and Priya came too.",
+   "match": "to celebrate"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Of course,\" Leo said, laughing.",
+   "match": "Leo said, laughing"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Being on time.\"",
+   "match": "Being on time"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're a talented teacher, you know.\"",
+   "match": "You're a talented teacher"
+  }
+ ]
+}

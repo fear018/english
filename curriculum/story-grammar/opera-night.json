@@ -1,0 +1,241 @@
+{
+ "id": "opera-night",
+ "text_hash": "bb6dfeb958eaf9e5",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm gonna need a therapist.\"",
+   "match": "I'm gonna need"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Every Christmas Eve, their dad made them wear bathrobes and perform a whole opera in the living room.",
+   "match": "their dad made them wear"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Dad gave me his old record player, so I'm gonna sell it online.\"",
+   "match": "gave me"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a shame that tape survived,\" Sam said.",
+   "match": "It's a shame"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Sorry to disturb you, but this guy's been howling at your wall for ten minutes.\"",
+   "match": "this guy"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam showed up at Maya's apartment with a dusty box and a big smile.",
+   "match": "a dusty box and a big smile"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The record player was old-fashioned, with a wooden lid and a cracked cord.",
+   "match": "The record player"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Then he helped them install a new needle, and Leo fixed the cord with some tape.",
+   "match": "with some tape"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up at Maya's apartment with a dusty box and a big smile.",
+   "match": "at Maya's apartment"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Somebody knocked.",
+   "match": "Somebody knocked"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Sam had severe stage fright back then, but he never missed a show.",
+   "match": "he never missed a show"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up at Maya's apartment with a dusty box and a big smile.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Put it back.\"",
+   "match": "Put it back"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "He wrote the story, made decorations for the stage, and even came up with a slogan: \"Sing loud, eat more!\"",
+   "match": "came up with a slogan"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Now it's the thing I miss the most.\"",
+   "match": "it's the thing"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I need rent money,\" he said.",
+   "match": "I need rent money"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"You'd pay for a record player that smells like a garage?\"",
+   "match": "smells like a garage"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm withdrawing the sale.\"",
+   "match": "I'm withdrawing the sale"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "\"Sorry to disturb you, but this guy's been howling at your wall for ten minutes.\"",
+   "match": "this guy's been howling at your wall"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The record player was old-fashioned, with a wooden lid and a cracked cord.",
+   "match": "The record player was old-fashioned"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam showed up at Maya's apartment with a dusty box and a big smile.",
+   "match": "Sam showed up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "It was Mr. Daniels, their neighbor, with his dog Biscuit, who was pulling hard on the leash.",
+   "match": "who was pulling hard on the leash"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had already pressed play.",
+   "match": "Maya had already pressed play"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"And I won't criticize your high note.",
+   "match": "I won't criticize your high note"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Don't sell the record player, and I'll give you fifty bucks to keep it here.\" Sam sighed.",
+   "match": "to keep it here"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Mr. Daniels offered to lend them a few records from his vast collection, mostly from estate sales.",
+   "match": "offered to lend them"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Leo walked out of his room, hair a mess, just up from sleeping after a night shift.",
+   "match": "from sleeping"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "The record player was old-fashioned, with a wooden lid and a cracked cord.",
+   "match": "a cracked cord"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Put it back.\"",
+   "match": "Put it back"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Dad gave me his old record player, so I'm gonna sell it online.\"",
+   "match": "I'm gonna sell it online"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Or I could just send it to Mom.\"",
+   "match": "I could just send it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "Don't sell the record player, and I'll give you fifty bucks to keep it here.\" Sam sighed.",
+   "match": "I'll give you fifty bucks"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"You'd pay for a record player that smells like a garage?\"",
+   "match": "You'd pay for a record player"
+  },
+  {
+   "code": "CC",
+   "sentence": "Sam showed up at Maya's apartment with a dusty box and a big smile.",
+   "match": "a dusty box and a big smile"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "She thought it made us sophisticated.",
+   "match": "thought it made us sophisticated"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "\"You'd pay for a record player that smells like a garage?\"",
+   "match": "record player that smells like a garage"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Now it's the thing I miss the most.\"",
+   "match": "the thing I miss"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "It was Mr. Daniels, their neighbor, with his dog Biscuit, who was pulling hard on the leash.",
+   "match": "Biscuit, who was pulling hard"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "Is this what I think it is?\"",
+   "match": "what I think it is"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's that noise?\" he asked.",
+   "match": "What's that noise"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya looked inside.",
+   "match": "Maya looked inside"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He devoted the whole week to it.",
+   "match": "He devoted the whole week to it"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Dad gave me his old record player, so I'm gonna sell it online.\"",
+   "match": "Dad gave me his old record player"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "Or I could just send it to Mom.\"",
+   "match": "send it to Mom"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "She thought it made us sophisticated.",
+   "match": "it made us sophisticated"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Every Christmas Eve, their dad made them wear bathrobes and perform a whole opera in the living room.",
+   "match": "made them wear bathrobes"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Holy cow,\" Leo said, laughing.",
+   "match": "Leo said, laughing"
+  }
+ ]
+}

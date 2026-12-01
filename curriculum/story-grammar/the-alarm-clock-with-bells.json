@@ -1,0 +1,246 @@
+{
+ "id": "the-alarm-clock-with-bells",
+ "text_hash": "423c38bcb6d17f1f",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a phone problem.",
+   "match": "a phone problem"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "One morning, Leo got home from his shift and found her at the kitchen table, rubbing her temples.",
+   "match": "the kitchen table"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya had a phone problem.",
+   "match": "Maya had a phone problem"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had a phone problem.",
+   "match": "Maya had a phone problem"
+  },
+  {
+   "code": "CC",
+   "sentence": "Every night she said \"just one more video,\" and every night she ended up scrolling until two in the morning.",
+   "match": "and every night she ended up"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Every night she said \"just one more video,\" and every night she ended up scrolling until two in the morning.",
+   "match": "until two in the morning"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her boss had even mentioned it in her evaluation.",
+   "match": "her evaluation"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Her boss had even mentioned it in her evaluation.",
+   "match": "had even mentioned it"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"You seem tired in meetings,\" he wrote.",
+   "match": "You seem tired"
+  },
+  {
+   "code": "PPO",
+   "sentence": "When she told him the plan, his face lit up.",
+   "match": "told him"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "One morning, Leo got home from his shift and found her at the kitchen table, rubbing her temples.",
+   "match": "found her at the kitchen table, rubbing her temples"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I only wanted to check one email, and then I proceeded to watch, like, forty videos of people restoring old furniture.\"",
+   "match": "wanted to check"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "\"I only wanted to check one email, and then I proceeded to watch, like, forty videos of people restoring old furniture.\"",
+   "match": "people restoring old furniture"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Maya, that's not just a bad habit.",
+   "match": "that's not just a bad habit"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "Those apps exploit your brain.",
+   "match": "Those apps"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "They're made to stimulate you so you can't stop.\"",
+   "match": "They're made to stimulate you"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They're made to stimulate you so you can't stop.\"",
+   "match": "They're made"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "They're made to stimulate you so you can't stop.\"",
+   "match": "you can't stop"
+  },
+  {
+   "code": "CL.so_that",
+   "sentence": "They're made to stimulate you so you can't stop.\"",
+   "match": "so you can't stop"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's not an addiction,\" Maya said, trying to defend herself.",
+   "match": "It's not an addiction"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"It's not an addiction,\" Maya said, trying to defend herself.",
+   "match": "trying to defend herself"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"It's not an addiction,\" Maya said, trying to defend herself.",
+   "match": "herself"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was holding her phone.",
+   "match": "was holding her phone"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She didn't even remember picking it up.",
+   "match": "remember picking it up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She didn't even remember picking it up.",
+   "match": "picking it up"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"But that doesn't prove anything.\"",
+   "match": "doesn't prove anything"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I work in healthcare, remember?",
+   "match": "I work in healthcare"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Bad sleep messes up your biological clock.",
+   "match": "Bad sleep messes up your biological clock"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Bad sleep messes up your biological clock.",
+   "match": "messes up"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's a lot of psychology behind this stuff, too.",
+   "match": "There's a lot of psychology"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "Honestly, sleep is the best treatment for, like, everything.\"",
+   "match": "the best treatment"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"So what do I do?\"",
+   "match": "what do I do"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Charge it in the kitchen.",
+   "match": "Charge it in the kitchen"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"No, I'm asking nicely.\"",
+   "match": "I'm asking nicely"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"No, I'm asking nicely.\"",
+   "match": "I'm asking"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"But how am I supposed to wake up?\"",
+   "match": "how am I supposed to wake up"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she told him the plan, his face lit up.",
+   "match": "When she told him the plan"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "When she told him the plan, his face lit up.",
+   "match": "she told him the plan"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"It's lasted me a lifetime.",
+   "match": "It's lasted me a lifetime"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "You'll hear it in Houston.\"",
+   "match": "You'll hear it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "You'll hear it in Houston.\"",
+   "match": "You'll hear it"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"It's my night off, but my body thinks it's noon.",
+   "match": "my body thinks it's noon"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's my night off, but my body thinks it's noon.",
+   "match": "It's my night off"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Her current record was seven and a half hours of sleep.",
+   "match": "Her current record was seven and a half hours"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "She even thought she could suspend her account for a whole weekend.",
+   "match": "she could suspend her account"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"Scrolling used to feel like a full-time job, and now I get my evenings back.",
+   "match": "used to feel"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Scrolling used to feel like a full-time job, and now I get my evenings back.",
+   "match": "Scrolling"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"Oh, he's a big fan,\" Mr. Daniels said.",
+   "match": "he's a big fan"
+  }
+ ]
+}

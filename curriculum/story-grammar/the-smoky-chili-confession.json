@@ -1,0 +1,201 @@
+{
+ "id": "the-smoky-chili-confession",
+ "text_hash": "23bb0f660f3a018e",
+ "items": [
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had promised to bring chili to the building potluck at six.",
+   "match": "had promised"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya had promised to bring chili to the building potluck at six.",
+   "match": "promised to bring"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Maya had promised to bring chili to the building potluck at six.",
+   "match": "to bring"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had promised to bring chili to the building potluck at six.",
+   "match": "at six"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya had promised to bring chili to the building potluck at six.",
+   "match": "the building potluck"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Leo had left his recipe on the fridge, held up by a magnetic clip.",
+   "match": "a magnetic clip"
+  },
+  {
+   "code": "VN.P.AFF",
+   "sentence": "Leo had left his recipe on the fridge, held up by a magnetic clip.",
+   "match": "held up by a magnetic clip"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "At the bottom he'd written, \"Beans to meat ratio is two to one.",
+   "match": "ratio is two to one"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Leo was at the hospital, so with him gone, Maya was on her own.",
+   "match": "Leo was at the hospital"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Leo was at the hospital, so with him gone, Maya was on her own.",
+   "match": "with him gone"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Right then, her phone played its goofy little melody.",
+   "match": "her phone"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "At four, she dumped in the crushed tomatoes, the beans, the meat, everything.",
+   "match": "the crushed tomatoes"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "At four, she dumped in the crushed tomatoes, the beans, the meat, everything.",
+   "match": "she dumped in"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Then she turned the heat up to full blast.",
+   "match": "turned the heat up"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"Faster is better, right?\" she said to the empty kitchen.",
+   "match": "Faster is better"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was her boss, and it turned into a lengthy call about a design review.",
+   "match": "It was her boss"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she finally hung up, the whole apartment smelled like smoke.",
+   "match": "When she finally hung up"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "When she finally hung up, the whole apartment smelled like smoke.",
+   "match": "hung up"
+  },
+  {
+   "code": "CC",
+   "sentence": "She ran to the stove and looked in the pot.",
+   "match": "ran to the stove and looked"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "The bottom was covered in black residue.",
+   "match": "was covered in black residue"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Sam walked in with his backpack, eager as always when there was free food.",
+   "match": "there was free food"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "\"I got distracted and burned it.",
+   "match": "got distracted"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Maybe I'll just say I'm sick and conceal the evidence.\"",
+   "match": "I'll just say"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Maybe I'll just say I'm sick and conceal the evidence.\"",
+   "match": "say I'm sick"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Maybe I'll just say I'm sick and conceal the evidence.\"",
+   "match": "I'm sick"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"Or you could ask Mr. Daniels.",
+   "match": "you could ask"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "He appointed himself head taster and lifted the lid for a quick inspection.",
+   "match": "appointed himself head taster"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Everybody does it once,\" he said.",
+   "match": "Everybody does it"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Everybody does it once,\" he said.",
+   "match": "Everybody does it"
+  },
+  {
+   "code": "WH.-ever",
+   "sentence": "\"Whatever you do, don't scrape the bottom.",
+   "match": "Whatever you do"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Move the top part into a clean pot.",
+   "match": "Move the top part into a clean pot"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Smoky, but good,\" they said simultaneously, and Biscuit barked like he agreed.",
+   "match": "like he agreed"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Undoubtedly the best burnt chili in Austin,\" Sam added.",
+   "match": "the best burnt chili"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Still, people kept coming back for seconds of the chili.",
+   "match": "kept coming back"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's your secret?\" one guy asked.",
+   "match": "What's your secret"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Later that night, Maya sent Leo a photo of the empty pot.",
+   "match": "sent Leo a photo"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Later that night, Maya sent Leo a photo of the empty pot.",
+   "match": "that night"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I owe them all dinner.\" Then she added, \"And I'm setting a timer next time.\"",
+   "match": "I'm setting a timer"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "Who saved you?\"",
+   "match": "Who saved you"
+  }
+ ]
+}

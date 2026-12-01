@@ -1,0 +1,301 @@
+{
+ "id": "ten-years-from-now",
+ "text_hash": "9e539511523100d2",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm already late.\"",
+   "match": "I'm already late"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're always late.\"",
+   "match": "You're always late"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's for my last class on campus before I graduate.",
+   "match": "It's for my last class"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's kind of scary.\"",
+   "match": "That's kind of scary"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "I'd recommend starting a small project this summer, so you have something to show.\"",
+   "match": "this summer"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"I need your help,\" he said.",
+   "match": "your help"
+  },
+  {
+   "code": "PPO",
+   "sentence": "On Friday, Sam texted them both.",
+   "match": "texted them both"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam made an uncomfortable face.",
+   "match": "an uncomfortable face"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "He put his smartphone on the table and hit record.",
+   "match": "on the table"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "\"Here's another tip,\" Mr. Daniels said.",
+   "match": "another tip"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam came by Maya's apartment on Sunday with his laptop.",
+   "match": "on Sunday with his laptop"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "The reality is, nobody really knows.",
+   "match": "nobody really knows"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "It won't take every job, but people who can use it will get the good ones.",
+   "match": "the good ones"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"You're always late.\"",
+   "match": "always late"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "The reality is, nobody really knows.",
+   "match": "really knows"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Fewer cars, more trains and bikes, cleaner fuel.",
+   "match": "cleaner fuel"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "And stay in contact with people who teach you things.\" Sam wrote that down.",
+   "match": "wrote that down"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Try next Friday,\" she wrote back.",
+   "match": "wrote back"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Half my team is remote already.",
+   "match": "Half my team is remote already"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Okay, but I only have twenty minutes.",
+   "match": "I only have twenty minutes"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Everybody complains about gas prices.\"",
+   "match": "Everybody complains about gas prices"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm still waiting.",
+   "match": "I'm still waiting"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "When I was your age, everybody said we'd have flying cars by now.",
+   "match": "I was your age"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "He put his smartphone on the table and hit record.",
+   "match": "He put his smartphone on the table"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "They took the phone next door to Mr. Daniels, who was sitting on his porch with Biscuit.",
+   "match": "was sitting on his porch"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Location won't matter much.\"",
+   "match": "Location won't matter much"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I want to be the guy who lends money, not the guy who asks for it.\" Maya laughed.",
+   "match": "to be the guy"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I want to be the guy who lends money, not the guy who asks for it.\" Maya laughed.",
+   "match": "want to be"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"I taught high school for thirty-five years, and I always encouraged my kids to ask questions.",
+   "match": "encouraged my kids to ask questions"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "I'd strongly advise you to learn how to use it.",
+   "match": "how to use it"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "I'd recommend starting a small project this summer, so you have something to show.\"",
+   "match": "something to show"
+  },
+  {
+   "code": "VG",
+   "sentence": "I'd recommend starting a small project this summer, so you have something to show.\"",
+   "match": "starting a small project"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Stay active, keep learning, and you'll be prepared for almost anything.",
+   "match": "keep learning"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Then start by paying back the forty dollars you owe me.\"",
+   "match": "by paying back"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "When I was your age, everybody said we'd have flying cars by now.",
+   "match": "flying cars"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Stay active, keep learning, and you'll be prepared for almost anything.",
+   "match": "Stay active"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Question one: What's going to change?\"",
+   "match": "What's going to change"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "It won't take every job, but people who can use it will get the good ones.",
+   "match": "people who can use it"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "In ten years I could live in the mountains and design apps from my kitchen.",
+   "match": "I could live in the mountains"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "I have to ask three people what life will be like in ten years.\"",
+   "match": "I have to ask three people"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "It won't take every job, but people who can use it will get the good ones.",
+   "match": "will get the good ones"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "When I was your age, everybody said we'd have flying cars by now.",
+   "match": "we'd have flying cars"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Here's another tip,\" Mr. Daniels said.",
+   "match": "Here's another tip"
+  },
+  {
+   "code": "CC",
+   "sentence": "He put his smartphone on the table and hit record.",
+   "match": "and hit record"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"Among my friends, nobody knows what job they'll have.\"",
+   "match": "knows what job they'll have"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When I was your age, everybody said we'd have flying cars by now.",
+   "match": "When I was your age"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"It's for my last class on campus before I graduate.",
+   "match": "before I graduate"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "When I was your age, everybody said we'd have flying cars by now.",
+   "match": "said we'd have flying cars"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "And stay in contact with people who teach you things.\" Sam wrote that down.",
+   "match": "people who teach you things"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "They took the phone next door to Mr. Daniels, who was sitting on his porch with Biscuit.",
+   "match": "Mr. Daniels, who was sitting"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Then start by paying back the forty dollars you owe me.\"",
+   "match": "the forty dollars you owe me"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "\"In ten years, I want a job I'm keen on, an apartment with a real couch, and...\"",
+   "match": "a job I'm keen on"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Okay, who's the third person?\" Maya asked.",
+   "match": "who's the third person"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Question one: What's going to change?\"",
+   "match": "What's going to change"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I ask about money?",
+   "match": "Can I ask about money"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He put his smartphone on the table and hit record.",
+   "match": "put his smartphone on the table"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "And stay in contact with people who teach you things.\" Sam wrote that down.",
+   "match": "teach you things"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "The professor said my interviews were honest and funny.",
+   "match": "The professor said my interviews were honest"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "I have to ask three people what life will be like in ten years.\"",
+   "match": "ask three people what life will be like"
+  }
+ ]
+}

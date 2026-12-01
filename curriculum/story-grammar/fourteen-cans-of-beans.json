@@ -1,0 +1,286 @@
+{
+ "id": "fourteen-cans-of-beans",
+ "text_hash": "7d823ca33844ab0c",
+ "items": [
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're a prime target.\"",
+   "match": "You're a prime target"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She looked at her phone.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "He'd taught English and journalism for thirty years, so Maya showed him the post.",
+   "match": "showed him the post"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "Maya typed back, \"Everyone's sharing it!\" Priya answered, \"That's not a source.\"",
+   "match": "That's not a source"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "Those are Florida license plates.\"",
+   "match": "Those are Florida license plates"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's all over the news!\"",
+   "match": "It's all over the news"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "This video's from a hurricane years ago.",
+   "match": "This video's from a hurricane"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "With inflation, those beans weren't cheap.",
+   "match": "those beans"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "There's a hurricane coming!\"",
+   "match": "a hurricane"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya ran into the kitchen.",
+   "match": "the kitchen"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Is there any chili left?\"",
+   "match": "any chili left"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No name, no website.",
+   "match": "No name, no website"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Friday morning, Maya's phone lit up with a post from an account called StormWatch Pro.",
+   "match": "On Friday morning"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Maya typed back, \"Everyone's sharing it!\" Priya answered, \"That's not a source.\"",
+   "match": "Everyone's sharing it"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Never mind,\" Maya said.",
+   "match": "Never mind"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"The long-term fix is easier.",
+   "match": "The long-term fix is easier"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "That night, Leo turned the beans into the biggest pot of chili Elm Street had ever seen.",
+   "match": "the biggest pot of chili"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Friday morning, Maya's phone lit up with a post from an account called StormWatch Pro.",
+   "match": "lit up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's all over the news!\"",
+   "match": "It's all over the news"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Posts like that go after people who panic fast,\" he said.",
+   "match": "Posts like that go after people"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Leo, who works nights full-time at the ER, had just walked in the door.",
+   "match": "Leo, who works nights"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Maya typed back, \"Everyone's sharing it!\" Priya answered, \"That's not a source.\"",
+   "match": "Everyone's sharing it"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "There was a video, too, with huge waves, bent trees and a jet landing sideways in the wind.",
+   "match": "There was a video"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya ran into the kitchen.",
+   "match": "Maya ran into the kitchen"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Outside, Mr. Daniels was walking Biscuit.",
+   "match": "Mr. Daniels was walking Biscuit"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Forty thousand people had already shared it.",
+   "match": "had already shared it"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "A good novelist can make you cry with made-up stuff.",
+   "match": "made-up stuff"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "There's a hurricane coming!\"",
+   "match": "a hurricane coming"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Leo came out in his pajamas, yawning.",
+   "match": "Leo came out in his pajamas, yawning"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Don't ever let me share anything again without asking you first.\"",
+   "match": "without asking you first"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "A whole gang of accounts keeps reposting it for clicks.\"",
+   "match": "keeps reposting it"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "A good novelist can make you cry with made-up stuff.",
+   "match": "can make you cry"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "And look at the cars in this video.",
+   "match": "look at the cars in this video"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "A good novelist can make you cry with made-up stuff.",
+   "match": "can make you cry"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"They should regulate that stuff,\" he said.",
+   "match": "They should regulate that stuff"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "If a hurricane were coming, he'd have texted me by now.",
+   "match": "he'd have texted me"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "If a hurricane were coming, he'd have texted me by now.",
+   "match": "he'd have texted me"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a video, too, with huge waves, bent trees and a jet landing sideways in the wind.",
+   "match": "There was a video"
+  },
+  {
+   "code": "CC",
+   "sentence": "By nine, she'd filled up her gas tank, bought fourteen cans of beans and called her insurance company.",
+   "match": "bought fourteen cans of beans and called"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I know it sounds old-fashioned, but find two or three diverse sources first.",
+   "match": "I know it sounds old-fashioned"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "She was still on hold when Sam called.",
+   "match": "She was still on hold when Sam called"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If a hurricane were coming, he'd have texted me by now.",
+   "match": "If a hurricane were coming"
+  },
+  {
+   "code": "SUBJ.PAST.AFF",
+   "sentence": "If a hurricane were coming, he'd have texted me by now.",
+   "match": "If a hurricane were coming, he'd have texted"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"Posts like that go after people who panic fast,\" he said.",
+   "match": "people who panic fast"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Leo, who works nights full-time at the ER, had just walked in the door.",
+   "match": "Leo, who works nights"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"My stance is simple: don't share anything you haven't checked,\" he went on.",
+   "match": "anything you haven't checked"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Priya came too.",
+   "match": "Priya came too"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"I know it sounds old-fashioned, but find two or three diverse sources first.",
+   "match": "it sounds old-fashioned"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "By nine, she'd filled up her gas tank, bought fourteen cans of beans and called her insurance company.",
+   "match": "bought fourteen cans of beans"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "He'd taught English and journalism for thirty years, so Maya showed him the post.",
+   "match": "Maya showed him the post"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "The difference is, they tell you it's fiction.\"",
+   "match": "they tell you it's fiction"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where did you hear that?\"",
+   "match": "Where did you hear that?"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "I don't know!\" Then Priya texted: \"Who posted it?",
+   "match": "Who posted it?"
+  },
+  {
+   "code": "INT.which_N",
+   "sentence": "\"Which news?\"",
+   "match": "Which news?"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"Hi, how can I help you today?\"",
+   "match": "how can I help you today"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you do me a favor?\" Maya asked her.",
+   "match": "Can you do me a favor?"
+  }
+ ]
+}

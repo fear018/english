@@ -1,0 +1,246 @@
+{
+ "id": "fifty-cents-and-a-go-cart",
+ "text_hash": "18c45017bad8fe4f",
+ "items": [
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I need a favor,\" he said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I need a favor,\" he said.",
+   "match": "a favor"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a class project.",
+   "match": "It's a class project"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "I have to interview someone from an older generation about growing up.",
+   "match": "I have to interview someone"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "On Saturday, Maya was twenty minutes late, like always.",
+   "match": "Maya was twenty minutes late"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam hit record.",
+   "match": "Sam hit record"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Sam was already on Mr. Daniels's porch with his phone out, and Biscuit, Mr. Daniels's dog, was lying on his shoe.",
+   "match": "Biscuit, Mr. Daniels's dog, was lying on his shoe"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Now he lives in Arizona and complains about the heat.\"",
+   "match": "he lives in Arizona and complains"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where did you grow up?\"",
+   "match": "Where did you grow up?"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"How did you talk to your friends?\" Sam asked.",
+   "match": "How did you talk to your friends?"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What about toys?\" Sam asked.",
+   "match": "What about toys?"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"We didn't have much money, but nobody talked about poverty.",
+   "match": "We didn't have much money, but nobody talked"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"We didn't have much money, but nobody talked about poverty.",
+   "match": "nobody talked about poverty"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "\"We didn't have much money, but nobody talked about poverty.",
+   "match": "much money"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"You never told me that!\"",
+   "match": "You never told me that"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "My leg muscles were always sore from running around.\"",
+   "match": "were always sore"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"It's worth about fifty cents.\" Maya laughed so hard that Biscuit barked.",
+   "match": "so hard"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "I know how that sounds.\"",
+   "match": "I know how that sounds"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"I know exactly who.\"",
+   "match": "I know exactly who"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"I get mad if someone takes ten minutes to text me back.\"",
+   "match": "if someone takes ten minutes to text me back"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "My mom would yell from the porch when supper was ready.",
+   "match": "when supper was ready"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "We played outside until dark.",
+   "match": "until dark"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Mr. Daniels went inside and came back with a thick stamp album.",
+   "match": "came back"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "My only ambition right now is to eat something besides ramen.\" Mr. Daniels laughed and flipped through the pages.",
+   "match": "flipped through the pages"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Before they left, he took the 1962 stamp out of the album and gave it to Sam.",
+   "match": "took the 1962 stamp out of the album"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"We used to go to the mall every Saturday with Mom,\" Sam said.",
+   "match": "We used to go to the mall"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm not going to sell it,\" Sam said.",
+   "match": "I'm not going to sell it"
+  },
+  {
+   "code": "TO.be_about_to_do",
+   "sentence": "\"I was just about to educate you on the meaning of 'on time.'\"",
+   "match": "I was just about to educate you"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "My only ambition right now is to eat something besides ramen.\" Mr. Daniels laughed and flipped through the pages.",
+   "match": "is to eat something"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "My only ambition right now is to eat something besides ramen.\" Mr. Daniels laughed and flipped through the pages.",
+   "match": "ambition right now is to eat something"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I have to interview someone from an older generation about growing up.",
+   "match": "have to interview"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "I have to interview someone from an older generation about growing up.",
+   "match": "about growing up"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Put it in your report.\"",
+   "match": "Put it in your report"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Little pictures of places I'd never get to see.\"",
+   "match": "places I'd never get to see"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "The winters were incredibly cold.\"",
+   "match": "The winters were incredibly cold"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Before they left, he took the 1962 stamp out of the album and gave it to Sam.",
+   "match": "gave it to Sam"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "Before they left, he took the 1962 stamp out of the album and gave it to Sam.",
+   "match": "gave it to Sam"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "My twin brother Walt and I built a go-cart with an old lawn mower engine.",
+   "match": "built a go-cart"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya grinned.",
+   "match": "Maya grinned"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "The arrival of the mailman was the big event of the day.\"",
+   "match": "the big event"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's the difference.\"",
+   "match": "That's the difference"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"This one's from 1962.\"",
+   "match": "This one's from 1962"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The arrival of the mailman was the big event of the day.\"",
+   "match": "The arrival of the mailman"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"I get mad if someone takes ten minutes to text me back.\"",
+   "match": "text me back"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "My twin brother Walt and I built a go-cart with an old lawn mower engine.",
+   "match": "My twin brother Walt"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No problem,\" said Mr. Daniels.",
+   "match": "No problem"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "\"A tiny town in northern Minnesota, right by the Canadian border.",
+   "match": "in northern Minnesota"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"This one's from 1962.\"",
+   "match": "This one's from 1962"
+  }
+ ]
+}

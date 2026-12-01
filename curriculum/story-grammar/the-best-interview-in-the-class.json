@@ -1,0 +1,226 @@
+{
+ "id": "the-best-interview-in-the-class",
+ "text_hash": "bfa658f74cddcdc4",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam got home Tuesday night looking stressed.",
+   "match": "Sam got home Tuesday night"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Sam got home Tuesday night looking stressed.",
+   "match": "looking stressed"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I've got a paper due Friday and I have nothing,\" he told Maya.",
+   "match": "a paper due Friday"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I've got a paper due Friday and I have nothing,\" he told Maya.",
+   "match": "I have nothing"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"I've got a paper due Friday and I have nothing,\" he told Maya.",
+   "match": "and I have nothing"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"I have to select someone who's lived in the same neighborhood for decades and analyze how it's changed.",
+   "match": "I have to select"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"I have to select someone who's lived in the same neighborhood for decades and analyze how it's changed.",
+   "match": "someone who's lived"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I have to select someone who's lived in the same neighborhood for decades and analyze how it's changed.",
+   "match": "who's lived in the same neighborhood"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Some so-called local expert.",
+   "match": "Some so-called local expert"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Some so-called local expert.",
+   "match": "so-called local expert"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya didn't even look up from her laptop.",
+   "match": "her laptop"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "He's lived across the street for forty years.",
+   "match": "across the street for forty years"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's the logical choice.\"",
+   "match": "He's"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "He's the logical choice.\"",
+   "match": "He's the logical choice"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "He's the logical choice.\"",
+   "match": "the logical choice"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Bring a notebook,\" Leo called from the kitchen.",
+   "match": "Bring a notebook"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"He'll talk for hours.\"",
+   "match": "He'll talk for hours"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The next afternoon, Sam sat on Mr. Daniels's porch while Biscuit rested his head on Sam's shoe.",
+   "match": "while Biscuit rested his head"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I taught high school English for thirty-five years, so fair warning, I'm tough.\"",
+   "match": "I'm tough"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "So how has the neighborhood changed?\"",
+   "match": "how has the neighborhood changed"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When I moved here, we had one grocery store, one barbershop and a gas station.",
+   "match": "When I moved here"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Now there's an Ethiopian restaurant on the corner, a Korean bakery, a Mexican market.",
+   "match": "there's an Ethiopian restaurant"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"The diversity is the best thing that's happened to this street.",
+   "match": "the best thing"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "\"The diversity is the best thing that's happened to this street.",
+   "match": "thing that's happened"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "Immigration brought so much life here.",
+   "match": "so much life"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Come on.\"",
+   "match": "Come on"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What was the hardest time?\" Sam asked.",
+   "match": "What was the hardest time"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "Mrs. Alvarez's husband got laid off, so she took a full-time job plus night shifts, and she still organized everything.",
+   "match": "got laid off"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's real leadership.",
+   "match": "That's real leadership"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "I've never seen that kind of unity since.",
+   "match": "never"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Then the screen went black.",
+   "match": "the screen went black"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Don't tell me you forgot to charge it,\" said Mr. Daniels.",
+   "match": "forgot to charge it"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "A charger isn't a luxury, it's a necessity!\"",
+   "match": "it's a necessity"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "And you remember more when you write it down.\"",
+   "match": "write it down"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"How do people perceive this street now, compared to back then?\"",
+   "match": "this street"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "He specializes in exactly one haircut, and it's mine.\"",
+   "match": "it's mine"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"You should go.",
+   "match": "You should go"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "He brought the paper over to Mr. Daniels, who read it with a red pen in his hand and a look of real satisfaction.",
+   "match": "Mr. Daniels, who read it"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd buy you a thank-you gift, but I'm broke,\" Sam said.",
+   "match": "I'd buy you a thank-you gift"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Then do me a favor.",
+   "match": "do me a favor"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "My knees aren't what they used to be.\"",
+   "match": "what they used to be"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "My knees aren't what they used to be.\"",
+   "match": "used to be"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Biscuit wagged his tail like he'd understood every word.",
+   "match": "he'd understood every word"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"He's a better boss than my professor.\"",
+   "match": "a better boss than my professor"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "id": "the-hundred-eighty-dollar-sneakers",
+ "text_hash": "1d420452983778d1",
+ "items": [
+  {
+   "code": "PP.it_is",
+   "sentence": "It was an ad for sneakers.",
+   "match": "It was an ad for sneakers"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "It was an ad for sneakers.",
+   "match": "an ad for sneakers"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "\"Just look at these.\"",
+   "match": "these"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's just peer pressure,\" Maya said.",
+   "match": "That's just peer pressure"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "\"Those aren't exactly cool,\" Sam said.",
+   "match": "Those aren't exactly cool"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm old-fashioned.\"",
+   "match": "I'm old-fashioned"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "\"They're kind of a status thing now.\"",
+   "match": "They're kind of a status thing now"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Sam showed up at Maya's apartment on Saturday morning with his phone in his hand and a huge smile on his face.",
+   "match": "Maya's apartment on Saturday morning with his phone in his hand"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Okay, don't judge me,\" he said.",
+   "match": "don't judge me"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up at Maya's apartment on Saturday morning with his phone in his hand and a huge smile on his face.",
+   "match": "at Maya's apartment on Saturday morning"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Well, I'm no economist, but that's a lot of money for shoes.\"",
+   "match": "I'm no economist"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"But here's some wisdom from a retired teacher.",
+   "match": "some wisdom from a retired teacher"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Wait a week before you buy anything expensive.",
+   "match": "anything expensive"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "Wait a week before you buy anything expensive.",
+   "match": "anything expensive"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Okay, but I really want them.\"",
+   "match": "I really want them"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"I walk past it every day.\"",
+   "match": "every day"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Who makes them, what they're made of, and whether anything cheaper looks the same.",
+   "match": "cheaper"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "\"Honestly, they feel better than the ones in the ad.\"",
+   "match": "the ones in the ad"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up at Maya's apartment on Saturday morning with his phone in his hand and a huge smile on his face.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He sounded a little sensitive about it, so Maya softened up and took him out to the porch.",
+   "match": "took him out"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "On the way home, Sam ran into the corner store and grabbed a bag of dog treats.",
+   "match": "ran into"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's a whole phenomenon.\"",
+   "match": "It's a whole phenomenon"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I know, I know.",
+   "match": "I know"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Sam wants to spend $180 on sneakers,\" Maya said.",
+   "match": "Sam wants to spend $180"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Mr. Daniels was walking by with Biscuit, and the dog flopped down and occupied the whole top step like he owned the place.",
+   "match": "was walking by"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I've resoled them twice.\"",
+   "match": "I've resoled them twice"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was an ad for sneakers.",
+   "match": "It was an ad for sneakers"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"Sam, you ate ramen three nights in a row last week.\"",
+   "match": "you ate ramen"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels was walking by with Biscuit, and the dog flopped down and occupied the whole top step like he owned the place.",
+   "match": "was walking by"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Who makes them, what they're made of, and whether anything cheaper looks the same.",
+   "match": "what they're made of"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "Who makes them, what they're made of, and whether anything cheaper looks the same.",
+   "match": "they're made of"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Sam wants to spend $180 on sneakers,\" Maya said.",
+   "match": "to spend $180 on sneakers"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Sam wants to spend $180 on sneakers,\" Maya said.",
+   "match": "wants to spend"
+  },
+  {
+   "code": "TO.be_about_to_do",
+   "sentence": "\"I'd be honored.\" Biscuit sighed, like he knew it was going to take a while.",
+   "match": "going to take"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'd be honored.\" Biscuit sighed, like he knew it was going to take a while.",
+   "match": "it was going to take a while"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"Two months, if I keep eating ramen.\"",
+   "match": "keep eating ramen"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Wait a week before you buy anything expensive.",
+   "match": "Wait a week"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Just look at these.\"",
+   "match": "Just look at these"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's analyze them first.",
+   "match": "Let's analyze them first"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd be honored.\" Biscuit sighed, like he knew it was going to take a while.",
+   "match": "I'd be honored"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"But here's some wisdom from a retired teacher.",
+   "match": "here's some wisdom"
+  },
+  {
+   "code": "CC",
+   "sentence": "They were bright orange and blue, super colorful, and they cost $180.",
+   "match": "They were bright orange and blue"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If you still want it, then go for it.\"",
+   "match": "If you still want it"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Wait a week before you buy anything expensive.",
+   "match": "before you buy anything expensive"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "They figure out what you like and then follow you around for a week.\"",
+   "match": "figure out what you like"
+  },
+  {
+   "code": "CL.WH.whether",
+   "sentence": "Who makes them, what they're made of, and whether anything cheaper looks the same.",
+   "match": "whether anything cheaper looks the same"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Wait a week before you buy anything expensive.",
+   "match": "before you buy anything expensive"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I'd be honored.\" Biscuit sighed, like he knew it was going to take a while.",
+   "match": "he knew it was going to take a while"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Who makes them, what they're made of, and whether anything cheaper looks the same.",
+   "match": "Who makes them"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "He sounded a little sensitive about it, so Maya softened up and took him out to the porch.",
+   "match": "He sounded a little sensitive"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"Sam, you ate ramen three nights in a row last week.\"",
+   "match": "you ate ramen"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Then do me a favor,\" Maya said.",
+   "match": "do me a favor"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's the big discussion?\"",
+   "match": "What's the big discussion"
+  },
+  {
+   "code": "INT.what_N",
+   "sentence": "\"That's, what, a month of groceries?\"",
+   "match": "what, a month of groceries"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "Sam found out that most of the price was just marketing.",
+   "match": "most of the price was just marketing"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya laughed.",
+   "match": "Maya laughed"
+  },
+  {
+   "code": "INTF.why_not",
+   "sentence": "\"Want to help?\"",
+   "match": "Want to help"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "\"Then do me a favor,\" Maya said.",
+   "match": "do me a favor"
+  },
+  {
+   "code": "SUBJ.PAST.AFF",
+   "sentence": "\"Two months, if I keep eating ramen.\"",
+   "match": "if I keep eating ramen"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "Lots of people said the soles wore out in four months.",
+   "match": "people said the soles wore out"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "They figure out what you like and then follow you around for a week.\"",
+   "match": "figure out what you like"
+  }
+ ]
+}

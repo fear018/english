@@ -1,0 +1,271 @@
+{
+ "id": "poetry-night",
+ "text_hash": "181dd8c381995bc4",
+ "items": [
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're up fourth.\"",
+   "match": "You're up fourth"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm your biggest supporter.",
+   "match": "I'm your biggest supporter"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was poetry night, and the place was packed.",
+   "match": "It was poetry night"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"You said you'd read something if I paid for your coffee last week.",
+   "match": "your coffee"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"You tricked me.\"",
+   "match": "tricked me"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Up on the little stage, a guy in a shiny gray suit was reading a long poem about the moon.",
+   "match": "a guy in a shiny gray suit"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya got to the cafe in central Austin twenty minutes late, like always.",
+   "match": "the cafe"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Anyway, any complaints about the apartment while I was out?\"",
+   "match": "any complaints about the apartment"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya got to the cafe in central Austin twenty minutes late, like always.",
+   "match": "in central Austin"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Nobody's forcing you,\" Priya said.",
+   "match": "Nobody's forcing you"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Maya got to the cafe in central Austin twenty minutes late, like always.",
+   "match": "always"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Everybody's so serious,\" Maya whispered.",
+   "match": "so serious"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "She cleared her throat and used her most serious voice.",
+   "match": "most serious voice"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"I'm your biggest supporter.",
+   "match": "biggest supporter"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "\"Even better.\"",
+   "match": "Even better"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "The room was so quiet you could hear the espresso machine.",
+   "match": "so quiet you could hear the espresso machine"
+  },
+  {
+   "code": "V.INT.did",
+   "sentence": "\"But you did say you'd do it.\"",
+   "match": "did say"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "After the show, a man with a notebook came over.",
+   "match": "came over"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Can I put you down?\"",
+   "match": "put you down"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "A cheerful woman in a red apron stepped up to the microphone.",
+   "match": "stepped up to the microphone"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"That's just item number six.\"",
+   "match": "That's just item number six"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I want credit.\"",
+   "match": "I want credit"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He still owes me forty bucks in cash.",
+   "match": "He still owes me"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Nobody's forcing you,\" Priya said.",
+   "match": "Nobody's forcing you"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "She was next.",
+   "match": "She was next"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"Well, I wasn't. I already put your name on the list.\"",
+   "match": "I already put your name on the list"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Up on the little stage, a guy in a shiny gray suit was reading a long poem about the moon.",
+   "match": "was reading a long poem"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Priya had already saved two seats near the back and ordered two bubble teas.",
+   "match": "had already saved two seats"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I'd love to analyze it.",
+   "match": "love to analyze it"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I'd love to analyze it.",
+   "match": "to analyze it"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Then the whole room started clapping, and a woman in the front row said, \"Wow.\"",
+   "match": "started clapping"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "The line about breathing really had an impact on me.\"",
+   "match": "about breathing"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Call the landlord about the flood under the sink.",
+   "match": "Call the landlord about the flood"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Okay, everybody, please welcome Maya!\"",
+   "match": "please welcome Maya"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm gonna die.\"",
+   "match": "I'm gonna die"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Maya smiled and typed back, \"Only if I can read your text at the next one.\"",
+   "match": "I can read your text"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "The room was so quiet you could hear the espresso machine.",
+   "match": "you could hear"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Priya was laughing so hard she had to put her head down on the table.",
+   "match": "she had to put her head down"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd love to analyze it.",
+   "match": "I'd love to analyze it"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's water under the sink again.\"",
+   "match": "There's water under the sink"
+  },
+  {
+   "code": "CC",
+   "sentence": "It was poetry night, and the place was packed.",
+   "match": "and the place was packed"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"You said you'd read something if I paid for your coffee last week.",
+   "match": "said you'd read something"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"You said you'd read something if I paid for your coffee last week.",
+   "match": "if I paid for your coffee"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Anyway, any complaints about the apartment while I was out?\"",
+   "match": "while I was out"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Maya grabbed her phone and scanned her notes app for anything that sounded like a poem.",
+   "match": "anything that sounded like a poem"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "All she found was her to-do list.",
+   "match": "All she found"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"Is this what friendship means to you?\"",
+   "match": "what friendship means to you"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"So, how was poetry night?\"",
+   "match": "how was poetry night"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "Can I put you down?\"",
+   "match": "Can I put you down"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Priya had already saved two seats near the back and ordered two bubble teas.",
+   "match": "ordered two bubble teas"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "It was Sam: \"Priya sent me the video.",
+   "match": "sent me the video"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"You said you'd read something if I paid for your coffee last week.",
+   "match": "You said you'd read something"
+  },
+  {
+   "code": "PERC.VI",
+   "sentence": "Maya felt her stomach drop.",
+   "match": "felt her stomach drop"
+  }
+ ]
+}

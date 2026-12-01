@@ -1,0 +1,271 @@
+{
+ "id": "paw-prints-on-the-fence",
+ "text_hash": "cbaad75913755885",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya stared at a screen all day.",
+   "match": "a screen"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"The neighborhood wants a mural on the garden fence,\" he said while Biscuit sniffed her shoes.",
+   "match": "the garden fence"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya stared at a screen all day.",
+   "match": "at a screen"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya stared at a screen all day.",
+   "match": "stared at a screen all day"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had already made a grid on her tablet.",
+   "match": "Maya had already made a grid"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm a so-called artist.",
+   "match": "I'm a so-called artist"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was bright and colorful, and Maya had yellow paint on her elbows and a huge smile on her face.",
+   "match": "It was bright and colorful"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You can't just hit undo.\"",
+   "match": "You can't just hit undo"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She designed apps for a living, and after work she usually just scrolled on her phone.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "So when Mr. Daniels asked her for a favor, she said yes before she even heard the question.",
+   "match": "asked her for a favor"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "She designed apps for a living, and after work she usually just scrolled on her phone.",
+   "match": "usually"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm so sorry,\" Maya said.",
+   "match": "so sorry"
+  },
+  {
+   "code": "CC",
+   "sentence": "She designed apps for a living, and after work she usually just scrolled on her phone.",
+   "match": "and after work she usually just scrolled"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "So when Mr. Daniels asked her for a favor, she said yes before she even heard the question.",
+   "match": "when Mr. Daniels asked her for a favor"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "So when Mr. Daniels asked her for a favor, she said yes before she even heard the question.",
+   "match": "before she even heard the question"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I'm old-fashioned, I like real paint.\"",
+   "match": "I like real paint"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "They're the best part.\"",
+   "match": "They're the best part"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It says, \"Paw prints by Biscuit.\"",
+   "match": "It says"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've been awake for twenty hours, but I wasn't gonna miss this.\"",
+   "match": "I've been awake for twenty hours"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had already made a grid on her tablet.",
+   "match": "had already made"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was bright and colorful, and Maya had yellow paint on her elbows and a huge smile on her face.",
+   "match": "It was bright and colorful"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Come on, it'll be fun.",
+   "match": "it'll be fun"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Nobody's gonna analyze every line.\"",
+   "match": "Nobody's gonna analyze"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can paint over them.\"",
+   "match": "I can paint over them"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll paint for food.\"",
+   "match": "I'll paint for food"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "She wanted to implement it on the fence, with every flower in its own little box.",
+   "match": "wanted to implement"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "She wanted to implement it on the fence, with every flower in its own little box.",
+   "match": "to implement"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Around noon, Leo showed up straight from his night shift with a box of lemon bars.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "I got carried away.\"",
+   "match": "got carried away"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Keep going.",
+   "match": "Keep going"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "Come on, it'll be fun.",
+   "match": "it'll be fun"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "By late afternoon, the fence looked amazing.",
+   "match": "the fence looked amazing"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "On Saturday morning, Mr. Daniels showed her his long-term plan: a big sun, a bunch of sunflowers, and a bee.",
+   "match": "showed her his long-term plan"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Everybody went quiet.",
+   "match": "Everybody went quiet"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Ten minutes later, there were colored handprints all along the fence, right next to Biscuit's paw prints.",
+   "match": "there were colored handprints"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "I got carried away.\"",
+   "match": "got carried away"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Then Mr. Daniels started laughing so hard he had to sit down on a bucket.",
+   "match": "started laughing"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Maya, that looks like an app,\" he said, laughing.",
+   "match": "he said, laughing"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Then Mr. Daniels started laughing so hard he had to sit down on a bucket.",
+   "match": "had to sit down"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "\"The flavor's great, but they're a little too sour.",
+   "match": "a little too sour"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Best deal I've heard all week,\" Mr. Daniels said.",
+   "match": "Best deal I've heard all week"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Best deal I've heard all week,\" Mr. Daniels said.",
+   "match": "Best deal I've heard"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "Now Maya paints every Sunday, and she's on her phone a lot less.",
+   "match": "a lot less"
+  },
+  {
+   "code": "COMP.INFER",
+   "sentence": "Now Maya paints every Sunday, and she's on her phone a lot less.",
+   "match": "a lot less"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "Now Maya paints every Sunday, and she's on her phone a lot less.",
+   "match": "a lot less"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Ten minutes later, there were colored handprints all along the fence, right next to Biscuit's paw prints.",
+   "match": "colored handprints"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "He grabbed a brush and painted a fat, serious-looking bee.",
+   "match": "serious-looking bee"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"How are they?\" Maya asked.",
+   "match": "How are they?"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can we add our hands?\" one of them asked.",
+   "match": "Can we add our hands?"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Don't you dare.",
+   "match": "Don't you dare"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "She wanted to implement it on the fence, with every flower in its own little box.",
+   "match": "with every flower in its own little box"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Last week, somebody put up a small sign next to the fence.",
+   "match": "put up a small sign"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"I've been awake for twenty hours, but I wasn't gonna miss this.\"",
+   "match": "wasn't gonna miss this"
+  }
+ ]
+}

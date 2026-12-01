@@ -1,0 +1,251 @@
+{
+ "id": "the-chef-pants",
+ "text_hash": "99fddb176c4447f1",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Yep, I'm all set,\" Maya said.",
+   "match": "I'm all set"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Sorry, are you the chef?",
+   "match": "are you the chef"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "The guide, Ranger Dana, was a New Mexico native and a real professional.",
+   "match": "Ranger Dana, was a New Mexico native"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "\"Well, at least they're clean.\"",
+   "match": "they're clean"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Watch your step,\" she told the group.",
+   "match": "told the group"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "\"These are Leo's chef pants!\"",
+   "match": "These are Leo's chef pants"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is an awful plan,\" Maya said.",
+   "match": "This is an awful plan"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's the only plan.\"",
+   "match": "It's the only plan"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya and Priya drove eight hours from Austin to Carlsbad Caverns in New Mexico.",
+   "match": "in New Mexico"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"The floor's wet, and some of the rocks are sharp.\"",
+   "match": "some of the rocks"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Please tell me there's no cave dust on them.\"",
+   "match": "no cave dust"
+  },
+  {
+   "code": "QUANT.little",
+   "sentence": "\"Maybe a little.\"",
+   "match": "a little"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya and Priya drove eight hours from Austin to Carlsbad Caverns in New Mexico.",
+   "match": "from Austin to Carlsbad Caverns"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Everything's closed, so we can't replace anything tonight,\" Priya said.",
+   "match": "Everything's closed"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"These aren't mine,\" she said.",
+   "match": "These aren't mine"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Priya laughed so hard she had to sit down.",
+   "match": "so hard"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"We share the dryer.",
+   "match": "We share the dryer"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's the only plan.\"",
+   "match": "It's the only plan"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"We share the dryer.",
+   "match": "We share the dryer"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The guide, Ranger Dana, was a New Mexico native and a real professional.",
+   "match": "was a New Mexico native"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya opened her bag and froze.",
+   "match": "Maya opened her bag and froze"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Priya had planned the trip for months, and she even had the tickets saved on her tablet.",
+   "match": "Priya had planned the trip"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"But next time, I'm checking your bag.\"",
+   "match": "I'm checking your bag"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"But next time, I'm checking your bag.\"",
+   "match": "I'm checking your bag"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "At the end of the tour, a woman with a big camera came over.",
+   "match": "came over"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "In the car, Maya texted a picture to Leo.",
+   "match": "texted a picture to Leo"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Priya laughed so hard she had to sit down.",
+   "match": "had to sit down"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Priya laughed so hard she had to sit down.",
+   "match": "had to sit down"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Everything's closed, so we can't replace anything tonight,\" Priya said.",
+   "match": "we can't replace anything tonight"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's a lunchroom?\" Maya asked.",
+   "match": "There's a lunchroom"
+  },
+  {
+   "code": "CC",
+   "sentence": "Priya had planned the trip for months, and she even had the tickets saved on her tablet.",
+   "match": "and she even had the tickets"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I wonder who found it first.\"",
+   "match": "I wonder who found it first"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"I wonder who found it first.\"",
+   "match": "I wonder who found it first"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"If they end up in a headline, I want credit,\" he wrote.",
+   "match": "If they end up in a headline"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya felt ridiculous, although honestly, she kind of loved it.",
+   "match": "although honestly, she kind of loved it"
+  },
+  {
+   "code": "CL.so_that",
+   "sentence": "Priya had to look at the wall so she wouldn't laugh.",
+   "match": "so she wouldn't laugh"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"How did that happen?\"",
+   "match": "How did that happen"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "Can I take your picture?\"",
+   "match": "Can I take your picture"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Maya felt ridiculous, although honestly, she kind of loved it.",
+   "match": "felt ridiculous"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya opened her bag and froze.",
+   "match": "opened her bag"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Yep, I'm all set,\" Maya said.",
+   "match": "Maya said"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Watch your step,\" she told the group.",
+   "match": "Watch your step"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Please tell me there's no cave dust on them.\"",
+   "match": "Please tell me"
+  },
+  {
+   "code": "COMP.INFER",
+   "sentence": "\"Honestly, best trip ever.\"",
+   "match": "best trip ever"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Inside was a pair of black-and-white checkered pants.",
+   "match": "black-and-white checkered pants"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"I wonder who found it first.\"",
+   "match": "who found it first"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya laughed.",
+   "match": "Maya laughed"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Please tell me there's no cave dust on them.\"",
+   "match": "tell me there's no cave dust"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I only have shorts.\"",
+   "match": "I only have shorts"
+  }
+ ]
+}

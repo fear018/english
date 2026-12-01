@@ -120,6 +120,20 @@
       "when": 1796144496299,
       "tag": "0016_unknown_tomas",
       "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1796145467124,
+      "tag": "0017_exotic_daredevil",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1796145471095,
+      "tag": "0018_tranquil_kylun",
+      "breakpoints": true
     }
   ]
 }

@@ -34,7 +34,7 @@ export function Layout() {
     <div className="flex h-full min-w-[1024px]">
       <aside className="flex w-56 shrink-0 flex-col border-r border-slate-200 bg-white px-4 py-6">
         <div className="mb-8 px-2">
-          <div className="text-lg font-semibold tracking-tight">Speaking Trainer</div>
+          <div className="text-lg font-semibold tracking-tight">English Stories</div>
           <div className="text-xs text-slate-500">Stories · Words · Grammar</div>
         </div>
         <nav className="flex flex-1 flex-col gap-1">

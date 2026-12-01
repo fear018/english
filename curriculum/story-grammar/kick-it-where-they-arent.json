@@ -1,0 +1,271 @@
+{
+ "id": "kick-it-where-they-arent",
+ "text_hash": "00e41ed04e34e38d",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm serious, Maya.\"",
+   "match": "I'm serious"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"I presume you're the team in last place?\" he said.",
+   "match": "you're the team in last place"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "The Kick Starters' pitcher was a local weatherman, a pretty high-profile guy around town, and people kept asking him for selfies between innings.",
+   "match": "was a local weatherman"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They were the Pixel Pushers, a kickball team from work, and they were 0-3.",
+   "match": "They were the Pixel Pushers"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Please put in your availability by Wednesday,\" she wrote.",
+   "match": "your availability"
+  },
+  {
+   "code": "PPO",
+   "sentence": "They'd lost three successive games, and this week they were playing the Kick Starters, who'd beaten them 14-2 last time.",
+   "match": "beaten them"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's not exactly revolutionary.\"",
+   "match": "That's not exactly revolutionary"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It is today.\"",
+   "match": "It is today"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Priya sent the whole team a spreadsheet on Monday.",
+   "match": "a spreadsheet"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Priya sent the whole team a spreadsheet on Monday.",
+   "match": "the whole team"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There's no justice in this league.\"",
+   "match": "no justice"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Priya sent the whole team a spreadsheet on Monday.",
+   "match": "on Monday"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "The cheering drowned out everything else, and Maya's pulse was pounding in her ears.",
+   "match": "everything else"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Halfway to third, it finally dawned on her that her leg really hurt.",
+   "match": "really hurt"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "The Kick Starters' pitcher was a local weatherman, a pretty high-profile guy around town, and people kept asking him for selfies between innings.",
+   "match": "kept asking"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "Halfway to third, it finally dawned on her that her leg really hurt.",
+   "match": "finally dawned"
+  },
+  {
+   "code": "COMP.the_the",
+   "sentence": "Your mobility is going to be terrible.\"",
+   "match": "Your mobility is going to be terrible"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "After the game, the weatherman came over.",
+   "match": "came over"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Maya showed up ten minutes late, still tying her shoe.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Put it in the spreadsheet.\"",
+   "match": "Put it in"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It is today.\"",
+   "match": "It is today"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Right now you all kick it straight at the pitcher.",
+   "match": "you all kick it"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Warming up is a ritual, Maya.",
+   "match": "Warming up is a ritual"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Next week, you're stretching.\"",
+   "match": "you're stretching"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Well, you've got nowhere to go but up.\"",
+   "match": "you've got nowhere"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "They were the Pixel Pushers, a kickball team from work, and they were 0-3.",
+   "match": "They were the Pixel Pushers"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Priya sent the whole team a spreadsheet on Monday.",
+   "match": "sent"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "They'd lost three successive games, and this week they were playing the Kick Starters, who'd beaten them 14-2 last time.",
+   "match": "they were playing"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "They'd lost three successive games, and this week they were playing the Kick Starters, who'd beaten them 14-2 last time.",
+   "match": "They'd lost"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Your mobility is going to be terrible.\"",
+   "match": "is going to be"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Your mobility is going to be terrible.\"",
+   "match": "going to be"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Your mobility is going to be terrible.\"",
+   "match": "is going to be"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Can I get a picture with the dog?\"",
+   "match": "Can I get a picture"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "Can I get a picture with the dog?\"",
+   "match": "Can I get a picture with the dog"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Try it.\"",
+   "match": "Try it"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Please put in your availability by Wednesday,\" she wrote.",
+   "match": "Please put in your availability"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I think I pulled something.\"",
+   "match": "I think I pulled something"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "The Kick Starters' energy took a dip when the weatherman dropped an easy catch.",
+   "match": "when the weatherman dropped an easy catch"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She kept going anyway, and when the throw sailed over the third baseman's head, she slid into home.",
+   "match": "when the throw sailed over"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "Halfway to third, it finally dawned on her that her leg really hurt.",
+   "match": "it finally dawned on her that her leg really hurt"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's no justice in this league.\"",
+   "match": "There's no justice"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "They'd lost three successive games, and this week they were playing the Kick Starters, who'd beaten them 14-2 last time.",
+   "match": "who'd beaten them"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Maya showed up ten minutes late, still tying her shoe.",
+   "match": "still tying her shoe"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "The momentum totally shifted, and Biscuit woke up and started barking.",
+   "match": "started barking"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Don't worry, it's probably just a cramp,\" Priya said, trying to reassure her.",
+   "match": "trying to reassure her"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Priya sent the whole team a spreadsheet on Monday.",
+   "match": "Priya sent the whole team a spreadsheet"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Biscuit loved it.",
+   "match": "Biscuit loved it"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya limped to the car.",
+   "match": "Maya limped to the car"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Today's about revenge,\" Priya said in the parking lot.",
+   "match": "Priya said"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"Is that a thing?\" Maya asked.",
+   "match": "Is that a thing?"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Your mobility is going to be terrible.\"",
+   "match": "going to be"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "\"Please put in your availability by Wednesday,\" she wrote.",
+   "match": "availability"
+  },
+  {
+   "code": "EXCL.how",
+   "sentence": "\"Happy to oblige.",
+   "match": "Happy to oblige"
+  }
+ ]
+}

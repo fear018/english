@@ -1,0 +1,201 @@
+{
+ "id": "ask-mr-daniels",
+ "text_hash": "c7128c4f48c1a0c5",
+ "items": [
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Sunday, Sam showed up at Maya's apartment looking stressed.",
+   "match": "showed up"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "On Sunday, Sam showed up at Maya's apartment looking stressed.",
+   "match": "looking stressed"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Sunday, Sam showed up at Maya's apartment looking stressed.",
+   "match": "at Maya's apartment"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "He had a paper due for his cultural studies class, and he had to interview a long-term resident of the neighborhood.",
+   "match": "a paper due"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "He had a paper due for his cultural studies class, and he had to interview a long-term resident of the neighborhood.",
+   "match": "the neighborhood"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "He had a paper due for his cultural studies class, and he had to interview a long-term resident of the neighborhood.",
+   "match": "he had to interview"
+  },
+  {
+   "code": "CC",
+   "sentence": "He had a paper due for his cultural studies class, and he had to interview a long-term resident of the neighborhood.",
+   "match": "and he had to interview"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "He had a paper due for his cultural studies class, and he had to interview a long-term resident of the neighborhood.",
+   "match": "He had a paper due"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I don't know anybody like that,\" he said.",
+   "match": "anybody"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Everyone I know moves every year.\"",
+   "match": "Everyone I know"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Everyone I know moves every year.\"",
+   "match": "Everyone I know moves every year"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Ask Mr. Daniels,\" Maya said.",
+   "match": "Ask Mr. Daniels"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"He's lived next door for forty years.",
+   "match": "He's lived next door"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Honestly, he's one of my favorite people.\"",
+   "match": "he's one of my favorite people"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Honestly, he's one of my favorite people.\"",
+   "match": "my favorite people"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Isn't he gonna be boring?\"",
+   "match": "he gonna be boring"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "Be nice.\"",
+   "match": "Be nice"
+  },
+  {
+   "code": "PPO",
+   "sentence": "And do me a favor, okay?",
+   "match": "do me a favor"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Sam knocked, and Biscuit started barking right away.",
+   "match": "started barking"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Sam set his phone on the table to record and asked, \"So, what was the neighborhood like when you moved here?\"",
+   "match": "to record"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "Sam set his phone on the table to record and asked, \"So, what was the neighborhood like when you moved here?\"",
+   "match": "what was the neighborhood like"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Sam set his phone on the table to record and asked, \"So, what was the neighborhood like when you moved here?\"",
+   "match": "when you moved here"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Sam set his phone on the table to record and asked, \"So, what was the neighborhood like when you moved here?\"",
+   "match": "what was the neighborhood like"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"Where the taco place is now, there used to be a hardware store.",
+   "match": "there used to be a hardware store"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "You'd go in for one screw and stay for an hour.\" He laughed.",
+   "match": "You'd go in for one screw"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"Now it's all coffee shops and murals.",
+   "match": "it's all coffee shops and murals"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "It's colorful, I'll give it that.",
+   "match": "I'll give it that"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "The flavor on that al pastor?",
+   "match": "that al pastor"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I work part-time at a coffee shop, and I'm still broke.\"",
+   "match": "I'm still broke"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I work part-time at a coffee shop, and I'm still broke.\"",
+   "match": "I work part-time"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Welcome to being twenty-one,\" Mr. Daniels said.",
+   "match": "to being twenty-one"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "He had a very dry sense of humor, and Sam couldn't tell when he was joking.",
+   "match": "very dry sense of humor"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He had a very dry sense of humor, and Sam couldn't tell when he was joking.",
+   "match": "he was joking"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "He had a very dry sense of humor, and Sam couldn't tell when he was joking.",
+   "match": "tell when he was joking"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Mr. Daniels had pulled out a box of old photos, and they were already on the third one.",
+   "match": "had pulled out"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He held up the recording.",
+   "match": "held up the recording"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is really good, Sam.",
+   "match": "This is really good"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "Can you show me how to send a text without calling my daughter first?\"",
+   "match": "how to send a text"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you show me how to send a text without calling my daughter first?\"",
+   "match": "Can you show me"
+  }
+ ]
+}

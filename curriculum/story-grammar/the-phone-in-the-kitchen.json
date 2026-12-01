@@ -1,0 +1,236 @@
+{
+ "id": "the-phone-in-the-kitchen",
+ "text_hash": "651ad1093ac85a37",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Last week, Maya went to a seminar at work called \"Own Your Mornings.\" The speaker said a predictable morning makes for a better day.",
+   "match": "a seminar"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Last week, Maya went to a seminar at work called \"Own Your Mornings.\" The speaker said a predictable morning makes for a better day.",
+   "match": "The speaker"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Last week, Maya went to a seminar at work called \"Own Your Mornings.\" The speaker said a predictable morning makes for a better day.",
+   "match": "to a seminar at work"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Last week, Maya went to a seminar at work called \"Own Your Mornings.\" The speaker said a predictable morning makes for a better day.",
+   "match": "went to a seminar"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Last week, Maya went to a seminar at work called \"Own Your Mornings.\" The speaker said a predictable morning makes for a better day.",
+   "match": "a seminar at work called"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "Last week, Maya went to a seminar at work called \"Own Your Mornings.\" The speaker said a predictable morning makes for a better day.",
+   "match": "said a predictable morning makes"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Last week, Maya went to a seminar at work called \"Own Your Mornings.\" The speaker said a predictable morning makes for a better day.",
+   "match": "said a predictable morning makes"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya wrote that down in her notebook.",
+   "match": "wrote that down"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya wrote that down in her notebook.",
+   "match": "her notebook"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "At lunch, she told Priya the plan.",
+   "match": "told Priya the plan"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Priya is passionate about sunrise hikes and pretty much lives for mornings.",
+   "match": "Priya is passionate"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Priya is passionate about sunrise hikes and pretty much lives for mornings.",
+   "match": "lives for mornings"
+  },
+  {
+   "code": "CC",
+   "sentence": "Priya is passionate about sunrise hikes and pretty much lives for mornings.",
+   "match": "and pretty much lives"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Okay, so I'm getting up at six, going for a walk, and eating a real breakfast.\"",
+   "match": "I'm getting up at six"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Okay, so I'm getting up at six, going for a walk, and eating a real breakfast.\"",
+   "match": "I'm getting up"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Okay, so I'm getting up at six, going for a walk, and eating a real breakfast.\"",
+   "match": "getting up"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's a big commitment for someone who's late every single day.\"",
+   "match": "That's a big commitment"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"That's a big commitment for someone who's late every single day.\"",
+   "match": "someone who's late"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "I can't guarantee anything.\"",
+   "match": "anything"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I can't guarantee anything.\"",
+   "match": "can't guarantee"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Start small, and find something to motivate you besides a notebook.\"",
+   "match": "Start small"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "\"Start small, and find something to motivate you besides a notebook.\"",
+   "match": "something to motivate you"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"I was awake at six.",
+   "match": "I was awake at six"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "My alarm kept going off and I kept negotiating with it.\"",
+   "match": "kept negotiating with it"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Then you have to get out of bed to shut it off.\"",
+   "match": "you have to get out of bed"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Then you have to get out of bed to shut it off.\"",
+   "match": "get out of bed"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Then you have to get out of bed to shut it off.\"",
+   "match": "to shut it off"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Otherwise I'd sleep through everything.\"",
+   "match": "I'd sleep through everything"
+  },
+  {
+   "code": "MD.might_as_well.AFF",
+   "sentence": "Maya stumbled through the darkness, shut it off, and decided she might as well make coffee.",
+   "match": "she might as well make coffee"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Mr. Daniels was on the sidewalk with Biscuit, like always.",
+   "match": "like always"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Very funny.",
+   "match": "Very funny"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Walk with us.",
+   "match": "with us"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I give you some feedback?\" Mr. Daniels asked.",
+   "match": "Can I give you some feedback"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Can I give you some feedback?\" Mr. Daniels asked.",
+   "match": "some feedback"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"You walk like you're late.\"",
+   "match": "like you're late"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You walk like you're late.\"",
+   "match": "you're late"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "The kids who showed up early weren't smarter.",
+   "match": "smarter"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Her frequent lateness had kind of become a team joke, so nobody had high expectations.",
+   "match": "had kind of become"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "Who are you, and what did you do with Maya?\"",
+   "match": "Who are you"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "Who are you, and what did you do with Maya?\"",
+   "match": "what did you do with Maya"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's see how Saturday goes.\"",
+   "match": "Let's see"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "Let's see how Saturday goes.\"",
+   "match": "see how Saturday goes"
+  },
+  {
+   "code": "VN.P.AFF",
+   "sentence": "Then she heard a distinct bark outside her window, followed by a knock.",
+   "match": "followed by a knock"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Mr. Daniels stood at the door with Biscuit, who was wagging his whole body.",
+   "match": "Biscuit, who was wagging"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels stood at the door with Biscuit, who was wagging his whole body.",
+   "match": "was wagging his whole body"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's Saturday!\"",
+   "match": "It's Saturday"
+  }
+ ]
+}

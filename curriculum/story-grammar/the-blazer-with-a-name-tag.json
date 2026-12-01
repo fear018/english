@@ -1,0 +1,216 @@
+{
+ "id": "the-blazer-with-a-name-tag",
+ "text_hash": "a13e5e79cf542b62",
+ "items": [
+  {
+   "code": "CC",
+   "sentence": "Sam called Maya on Saturday morning, and he sounded stressed.",
+   "match": "and he sounded stressed"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Sam called Maya on Saturday morning, and he sounded stressed.",
+   "match": "he sounded stressed"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam called Maya on Saturday morning, and he sounded stressed.",
+   "match": "called Maya"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam called Maya on Saturday morning, and he sounded stressed.",
+   "match": "on Saturday morning"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Sam called Maya on Saturday morning, and he sounded stressed.",
+   "match": "called Maya"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I got an interview for a summer gig at a design studio,\" he said.",
+   "match": "an interview"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's on Monday.",
+   "match": "It's on Monday"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's on Monday.",
+   "match": "It's on Monday"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "And I have nothing to wear.\"",
+   "match": "I have nothing to wear"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "And I have nothing to wear.\"",
+   "match": "nothing"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "And I have nothing to wear.\"",
+   "match": "nothing to wear"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Sam, that's great!",
+   "match": "that's great"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"But don't you already owe me seventy bucks?\"",
+   "match": "owe me seventy bucks"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm not gonna beg.",
+   "match": "I'm not gonna beg"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "I'm not gonna beg.",
+   "match": "I'm not gonna beg"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "So they met at the flea market that afternoon.",
+   "match": "at the flea market"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "Maya was actually prompt for once, and Sam said it was a miracle.",
+   "match": "Sam said it was a miracle"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Maya was actually prompt for once, and Sam said it was a miracle.",
+   "match": "said it was a miracle"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was actually prompt for once, and Sam said it was a miracle.",
+   "match": "Maya was actually prompt"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a huge selection of stuff: a dozen racks of used clothes, boxes of old records, and a guy selling cameras.",
+   "match": "There was a huge selection"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Sam found a gray wool blazer with big brown buttons and held it up.",
+   "match": "held it up"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Trust my judgement.",
+   "match": "Trust my judgement"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Trust my judgement.",
+   "match": "my judgement"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's a student.",
+   "match": "He's a student"
+  },
+  {
+   "code": "INTF.how_about",
+   "sentence": "How about forty?\"",
+   "match": "How about forty"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Forty-five, and we'll tell all our friends about your booth.\" The guy laughed.",
+   "match": "we'll tell all our friends"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Forty-five, and we'll tell all our friends about your booth.\" The guy laughed.",
+   "match": "we'll tell"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Sam was so relieved.",
+   "match": "so relieved"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm keeping a list,\" Maya said.",
+   "match": "I'm keeping a list"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where did you get that?\"",
+   "match": "Where did you get that"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why?",
+   "match": "Why"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"That's mine,\" he said.",
+   "match": "mine"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"My wife gave away a bag of my old clothes last spring.",
+   "match": "gave away"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "I wore that jacket every day when I taught, for thirty years.\"",
+   "match": "when I taught"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "I wore that jacket every day when I taught, for thirty years.\"",
+   "match": "that jacket"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can give it back.",
+   "match": "I can give it back"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "It looks better on you.\"",
+   "match": "looks better on you"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It looks better on you.\"",
+   "match": "It looks better"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "I was horrible about cleaning that thing.",
+   "match": "about cleaning that thing"
+  },
+  {
+   "code": "CAUS.have.get_NP_VN",
+   "sentence": "Keep it, but get it dry cleaned.",
+   "match": "get it dry cleaned"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "On Monday it was ninety-eight degrees in Austin, which is particularly bad for a wool blazer.",
+   "match": "which is particularly bad"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"They said I was the only applicant who wore a blazer in July.",
+   "match": "who wore a blazer"
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "id": "the-groom-was-later",
+ "text_hash": "f42b5e709ed32370",
+ "items": [
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "Mr. Daniels has lived in the neighborhood for forty years.",
+   "match": "has lived"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Mr. Daniels has lived in the neighborhood for forty years.",
+   "match": "the neighborhood"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels has lived in the neighborhood for forty years.",
+   "match": "in the neighborhood"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "On Friday night he knocked on Maya's door with Biscuit's leash in one hand and a cream-colored envelope in the other.",
+   "match": "a cream-colored envelope"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Friday night he knocked on Maya's door with Biscuit's leash in one hand and a cream-colored envelope in the other.",
+   "match": "knocked"
+  },
+  {
+   "code": "INTF.could_I",
+   "sentence": "\"Maya, could I ask you a favor?\" he said.",
+   "match": "could I ask you a favor"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"My old student Nadia is getting married tomorrow, and I don't like driving on the highway anymore.\"",
+   "match": "My old student"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"My old student Nadia is getting married tomorrow, and I don't like driving on the highway anymore.\"",
+   "match": "is getting married"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"My old student Nadia is getting married tomorrow, and I don't like driving on the highway anymore.\"",
+   "match": "like driving"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the one.",
+   "match": "That's the one"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Her senior thesis on Mark Twain was better than some grad school papers I've read.",
+   "match": "was better than"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Her senior thesis on Mark Twain was better than some grad school papers I've read.",
+   "match": "was better than"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Her senior thesis on Mark Twain was better than some grad school papers I've read.",
+   "match": "papers I've read"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Her senior thesis on Mark Twain was better than some grad school papers I've read.",
+   "match": "some grad school papers"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "She's always had a real literary mind.\"",
+   "match": "always"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "It was going to be a big affair.",
+   "match": "was going to be"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Nadia's family is Indian, and her fiancé Jake's family is from a small town in Texas, so the day would mix both traditions.",
+   "match": "family is Indian"
+  },
+  {
+   "code": "CC",
+   "sentence": "Nadia's family is Indian, and her fiancé Jake's family is from a small town in Texas, so the day would mix both traditions.",
+   "match": "and"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Nadia's family is Indian, and her fiancé Jake's family is from a small town in Texas, so the day would mix both traditions.",
+   "match": "would mix"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I know, I know,\" she said.",
+   "match": "I know"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm always late.",
+   "match": "I'm always late"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think it's in my genes.\"",
+   "match": "I think it's in my genes"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Well, I'll knock at 11:45 to ensure we leave on time,\" he said.",
+   "match": "I'll knock"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Well, I'll knock at 11:45 to ensure we leave on time,\" he said.",
+   "match": "I'll knock"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Well, I'll knock at 11:45 to ensure we leave on time,\" he said.",
+   "match": "to ensure"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Mr. Daniels showed up in an old-fashioned gray suit and a bow tie, and honestly, he looked great.",
+   "match": "showed up"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Mr. Daniels showed up in an old-fashioned gray suit and a bow tie, and honestly, he looked great.",
+   "match": "he looked great"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Don't say anything,\" he told her.",
+   "match": "told her"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Don't say anything,\" he told her.",
+   "match": "anything"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He has a dry sense of humor, so Maya just grinned.",
+   "match": "He has a dry sense"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Her roommate Leo had just gotten home from a night shift, so he took Biscuit and went straight to the couch.",
+   "match": "had just gotten"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "\"Do you know how to change it?\" Mr. Daniels asked.",
+   "match": "how to change it"
+  },
+  {
+   "code": "V.INT.did",
+   "sentence": "I did have a prior commitment, but it was just a nap.\"",
+   "match": "did have"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Okay, where are you?",
+   "match": "where are you"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Because I have, like, four dollars.\"",
+   "match": "Because I have"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "By 1:35, they were back on the road, and Maya drove way faster than Mr. Daniels liked.",
+   "match": "way faster than"
+  },
+  {
+   "code": "PP.it_that.AFF",
+   "sentence": "It was apparent right away that something strange was going on.",
+   "match": "It was apparent right away that something strange"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "It was apparent right away that something strange was going on.",
+   "match": "something strange"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "It was apparent right away that something strange was going on.",
+   "match": "was going on"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Everybody was out in the lot, clapping along to a drum.",
+   "match": "clapping along to a drum"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Are we too late?\" Maya asked a woman in a green sari.",
+   "match": "too late"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "His horse won't get out of the trailer.\"",
+   "match": "get out of the trailer"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Maya laughed so hard she had to hold onto the car.",
+   "match": "so hard she had to hold"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Maya laughed so hard she had to hold onto the car.",
+   "match": "had to hold"
+  },
+  {
+   "code": "PREL.which",
+   "sentence": "Ten minutes later, Jake finally rode in wearing a turban and cowboy boots, which broke every convention at once.",
+   "match": "which broke every convention"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Ten minutes later, Jake finally rode in wearing a turban and cowboy boots, which broke every convention at once.",
+   "match": "which broke every convention"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "At the reception, Nadia hugged Mr. Daniels and asked him to say a few words.",
+   "match": "asked him to say"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "At the reception, Nadia hugged Mr. Daniels and asked him to say a few words.",
+   "match": "asked him to say"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's an honor,\" he said.",
+   "match": "It's an honor"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"Marriage is a pretty old institution, and traditions are commonly passed down like old books.",
+   "match": "are commonly passed down"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "And I watched a horse refuse to cooperate.\"",
+   "match": "refuse to cooperate"
+  }
+ ]
+}

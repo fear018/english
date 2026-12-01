@@ -41,7 +41,7 @@ describe('extractJson', () => {
 describe('LlmService', () => {
   it('resolves the model from the tier and logs the call', async () => {
     const { service, transport, logger } = setup(new MockLlmTransport().enqueue('Hi there!'));
-    const text = await service.complete({ ...request, tier: 'main', sessionId: 's1' });
+    const text = await service.complete({ ...request, tier: 'main' });
     expect(text).toBe('Hi there!');
     expect(transport.calls[0]?.model).toBe('claude-sonnet-5-5');
     expect(logger.entries).toEqual([
@@ -50,7 +50,6 @@ describe('LlmService', () => {
         model: 'claude-sonnet-5-5',
         success: true,
         latencyMs: 10,
-        sessionId: 's1',
       }),
     ]);
     expect(logger.entries[0]?.outputTokens).toBeGreaterThan(0);

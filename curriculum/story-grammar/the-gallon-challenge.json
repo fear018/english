@@ -1,0 +1,266 @@
+{
+ "id": "the-gallon-challenge",
+ "text_hash": "358b92d8a2aaefe4",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm good!\" she said.",
+   "match": "I'm good"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Does that entitle me to a nap?\"",
+   "match": "entitle me"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's a gallon.\"",
+   "match": "That's a gallon"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's simple logic.",
+   "match": "It's simple logic"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Maya, you're carrying that whole gallon?\" she said.",
+   "match": "that whole gallon"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "It held a full gallon, and it had little times printed down the side: \"8 AM: Let's go!\"",
+   "match": "a full gallon"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "She held the bottle up and looked at it with a lot of affection.",
+   "match": "the bottle"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Want some guidance?\"",
+   "match": "some guidance"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There's no bathroom out here, you know.\"",
+   "match": "no bathroom"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya's new water bottle showed up on Monday.",
+   "match": "on Monday"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "And don't deprive yourself of coffee either.",
+   "match": "yourself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Maya turned her bottle upside down, and nothing came out.",
+   "match": "nothing"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya's new water bottle showed up on Monday.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She held the bottle up and looked at it with a lot of affection.",
+   "match": "held the bottle up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "By 10:30, she'd walked out of a meeting with a high-profile client twice.",
+   "match": "walked out of a meeting"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's simple logic.",
+   "match": "It's simple logic"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I know!",
+   "match": "I know"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It weighs like eight pounds.",
+   "match": "It weighs like eight pounds"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm staying hydrated!\"",
+   "match": "I'm staying hydrated"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"We've stopped five times.",
+   "match": "We've stopped five times"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The first casualty of the plan was her dignity.",
+   "match": "was her dignity"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "It held a full gallon, and it had little times printed down the side: \"8 AM: Let's go!\"",
+   "match": "It held a full gallon"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was making eggs after his night shift.",
+   "match": "was making eggs"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Priya had allocated four hours for the trail, and she'd printed a map, of course.",
+   "match": "Priya had allocated four hours"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "She'd been getting headaches lately, and the internet said she wasn't drinking enough.",
+   "match": "She'd been getting headaches"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "At this rate, we'll finish in the dark.\" Maya laughed so hard she almost fell off a rock.",
+   "match": "we'll finish in the dark"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "I have to finish it by five.\"",
+   "match": "to finish it"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Twenty minutes later, Maya had to stop.",
+   "match": "had to stop"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "It entitles you to carry it back down.\"",
+   "match": "entitles you to carry it"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "The frustration was real, but she kept drinking.",
+   "match": "she kept drinking"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "You can minimize the bathroom trips by sipping all day instead of chugging.\"",
+   "match": "by sipping all day"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"12 PM: Keep going!\"",
+   "match": "Keep going"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "It held a full gallon, and it had little times printed down the side: \"8 AM: Let's go!\"",
+   "match": "Let's go"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "You can minimize the bathroom trips by sipping all day instead of chugging.\"",
+   "match": "You can minimize the bathroom trips"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "I have to finish it by five.\"",
+   "match": "I have to finish it"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "You should conserve your energy.\"",
+   "match": "You should conserve your energy"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "At this rate, we'll finish in the dark.\" Maya laughed so hard she almost fell off a rock.",
+   "match": "we'll finish"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's no bathroom out here, you know.\"",
+   "match": "There's no bathroom"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Okay, here's my guidance, for free.",
+   "match": "here's my guidance"
+  },
+  {
+   "code": "CC",
+   "sentence": "It held a full gallon, and it had little times printed down the side: \"8 AM: Let's go!\"",
+   "match": "and it had little times"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When they finally got to the top, her legs were shaking, but she'd endured the whole thing.",
+   "match": "When they finally got to the top"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "He laughed until he had to put his coffee down.",
+   "match": "until he had to put his coffee down"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "They mostly went away, which was kind of annoying, because she had to admit he was right.",
+   "match": "admit he was right"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "At this rate, we'll finish in the dark.\" Maya laughed so hard she almost fell off a rock.",
+   "match": "so hard she almost fell off a rock"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why?\"",
+   "match": "Why"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "The terrain was rocky and steep, and Priya was a robust hiker who barely breathed hard.",
+   "match": "who barely breathed hard"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "They mostly went away, which was kind of annoying, because she had to admit he was right.",
+   "match": "which was kind of annoying"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"It's a short-term trick, but a long-term habit has to be something you can actually stick with.",
+   "match": "something you can actually stick with"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "\"It's a short-term trick, but a long-term habit has to be something you can actually stick with.",
+   "match": "something you can actually stick with"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "It held a full gallon, and it had little times printed down the side: \"8 AM: Let's go!\"",
+   "match": "It held a full gallon"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Sunday morning, Maya told Leo the whole story.",
+   "match": "Maya told Leo the whole story"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "She'd been getting headaches lately, and the internet said she wasn't drinking enough.",
+   "match": "the internet said she wasn't drinking enough"
+  }
+ ]
+}

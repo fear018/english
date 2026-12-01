@@ -1,0 +1,241 @@
+{
+ "id": "check-the-pockets",
+ "text_hash": "4a010da2c2a2f132",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam called Maya from a thrift store on Tuesday, and he sounded way too excited.",
+   "match": "Sam called Maya"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam called Maya from a thrift store on Tuesday, and he sounded way too excited.",
+   "match": "a thrift store"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "My wage at the coffee shop is pretty sad, so I really need this.\"",
+   "match": "the coffee shop"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam called Maya from a thrift store on Tuesday, and he sounded way too excited.",
+   "match": "from a thrift store"
+  },
+  {
+   "code": "CC",
+   "sentence": "Sam called Maya from a thrift store on Tuesday, and he sounded way too excited.",
+   "match": "and he sounded way too excited"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Sam called Maya from a thrift store on Tuesday, and he sounded way too excited.",
+   "match": "too excited"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Sam called Maya from a thrift store on Tuesday, and he sounded way too excited.",
+   "match": "he sounded way too excited"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I found a jacket.",
+   "match": "I found a jacket"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Tweed, my size, fourteen dollars.\"",
+   "match": "my size"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What do you need a tweed jacket for?\"",
+   "match": "What do you need a tweed jacket for"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "My wage at the coffee shop is pretty sad, so I really need this.\"",
+   "match": "My wage at the coffee shop is pretty sad"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I think this is yours,\" Sam said.",
+   "match": "I think this is yours"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Sam, you have a tendency to show up to things in a hoodie.\"",
+   "match": "show up"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"That's exactly why I'm buying the jacket.\"",
+   "match": "I'm buying"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"That's exactly why I'm buying the jacket.\"",
+   "match": "I'm buying the jacket"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "That night, Sam put it on in the living room.",
+   "match": "put it on"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Maya sat on the couch to assess the outfit, and Leo watched from the kitchen while he ate before his shift.",
+   "match": "to assess the outfit"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya sat on the couch to assess the outfit, and Leo watched from the kitchen while he ate before his shift.",
+   "match": "while he ate"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's pure wool,\" Leo said.",
+   "match": "It's pure wool"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It smells a little like a library,\" Maya said.",
+   "match": "It smells a little like a library"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"That's called character,\" Sam said.",
+   "match": "That's called character"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come on, take a picture.",
+   "match": "take a picture"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "He struck a pose, and Leo laughed so hard he almost dropped his fork.",
+   "match": "so hard he almost dropped his fork"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Then Sam reached into the pocket and pulled out a folded card.",
+   "match": "a folded card"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Inside, there were dozens of signatures.",
+   "match": "there were dozens of signatures"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Thirty-four years of economics, and you never once let us leave early.'",
+   "match": "never once"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Thirty-four years of economics, and you never once let us leave early.'",
+   "match": "let us leave early"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Thirty-four years of economics, and you never once let us leave early.'",
+   "match": "us"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way,\" Sam said.",
+   "match": "No way"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Mr. Daniels opened the door, and his dog, Biscuit, was instantly engaged in a battle with Sam's shoelace.",
+   "match": "was instantly engaged in a battle"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"It was in the pocket of a jacket at the thrift store.\"",
+   "match": "It was in the pocket"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think this is yours,\" Sam said.",
+   "match": "I think this is yours"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "I think this is yours,\" Sam said.",
+   "match": "this is yours"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "I think this is yours,\" Sam said.",
+   "match": "yours"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "I kept that card for years, and then I gave it away with the jacket.\"",
+   "match": "that card"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"I wore that jacket on my first day of teaching,\" he said.",
+   "match": "of teaching"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "My daughter said it was falling apart.\"",
+   "match": "said it was falling apart"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "My daughter said it was falling apart.\"",
+   "match": "it was falling apart"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Let me clarify something.",
+   "match": "something"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "A jacket like that should get worn, not sit in a closet.",
+   "match": "should get worn"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "A jacket like that should get worn, not sit in a closet.",
+   "match": "get worn"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "I know a nervous kid when I see one.\"",
+   "match": "when I see one"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "\"Then you need it more than I do.",
+   "match": "need it more than I do"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "On Friday afternoon, Sam knocked on Mr. Daniels's door, grinning like crazy.",
+   "match": "grinning like crazy"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Behind him, on the shelf over the fireplace, Sam could see the retirement card, standing open right where it should've been all along.",
+   "match": "could see"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "Behind him, on the shelf over the fireplace, Sam could see the retirement card, standing open right where it should've been all along.",
+   "match": "could see the retirement card, standing open"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "Behind him, on the shelf over the fireplace, Sam could see the retirement card, standing open right where it should've been all along.",
+   "match": "should've been"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "biscuits-walking-club",
+ "text_hash": "4df956756d915f1d",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a full-time job, and she sat in the same chair for nine hours a day.",
+   "match": "a full-time job"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya had a full-time job, and she sat in the same chair for nine hours a day.",
+   "match": "the same chair"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya had a full-time job, and she sat in the same chair for nine hours a day.",
+   "match": "and she sat"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had a full-time job, and she sat in the same chair for nine hours a day.",
+   "match": "in the same chair"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya had a full-time job, and she sat in the same chair for nine hours a day.",
+   "match": "she sat in the same chair"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had a full-time job, and she sat in the same chair for nine hours a day.",
+   "match": "Maya had a full-time job"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "By Friday her back hurt so much that she could hardly turn her head.",
+   "match": "her back hurt"
+  },
+  {
+   "code": "RB.NEG.QU",
+   "sentence": "By Friday her back hurt so much that she could hardly turn her head.",
+   "match": "hardly"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "By Friday her back hurt so much that she could hardly turn her head.",
+   "match": "could hardly turn her head"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "By Friday her back hurt so much that she could hardly turn her head.",
+   "match": "so much that she could hardly turn"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Okay, something has to change,\" she told Priya at lunch.",
+   "match": "something"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Okay, something has to change,\" she told Priya at lunch.",
+   "match": "has to change"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "\"You need to move more,\" Priya said.",
+   "match": "You need to move more"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"You need to move more,\" Priya said.",
+   "match": "need to move"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come hiking with me on Saturday.\"",
+   "match": "Come hiking with me"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Come hiking with me on Saturday.\"",
+   "match": "with me"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Honestly, I'll try anything.",
+   "match": "I'll try anything"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "But I'm also gonna try some of the stuff I saw online.\"",
+   "match": "I'm also gonna try"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "But I'm also gonna try some of the stuff I saw online.\"",
+   "match": "I'm"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "But I'm also gonna try some of the stuff I saw online.\"",
+   "match": "some of the stuff"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "But I'm also gonna try some of the stuff I saw online.\"",
+   "match": "the stuff I saw online"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "On Saturday she built a standing desk out of cardboard boxes and a pile of books.",
+   "match": "a standing desk"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Then she made a green juice using a recipe from a so-called wellness influencer.",
+   "match": "so-called wellness influencer"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Then she made a green juice using a recipe from a so-called wellness influencer.",
+   "match": "a green juice using a recipe"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "One sip and her whole face scrunched up.",
+   "match": "scrunched up"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It tastes like battery acid,\" she said.",
+   "match": "It tastes like battery acid"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "On Sunday night she read that cold exposure in the morning wakes you up better than coffee.",
+   "match": "read that cold exposure in the morning wakes"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "On Sunday night she read that cold exposure in the morning wakes you up better than coffee.",
+   "match": "wakes you up"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "On Sunday night she read that cold exposure in the morning wakes you up better than coffee.",
+   "match": "better than coffee"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Really loud.",
+   "match": "Really loud"
+  },
+  {
+   "code": "QUANT.few",
+   "sentence": "A few minutes later, someone knocked on the door.",
+   "match": "A few minutes later"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "It was her neighbor Leo, who had just gotten home from a night shift, and he looked exhausted.",
+   "match": "who had just gotten home"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "It was her neighbor Leo, who had just gotten home from a night shift, and he looked exhausted.",
+   "match": "had just gotten home"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "It was her neighbor Leo, who had just gotten home from a night shift, and he looked exhausted.",
+   "match": "he looked exhausted"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels was standing behind him in the hallway, and Biscuit was barking like crazy.",
+   "match": "was standing behind him"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a wellness thing!\"",
+   "match": "It's a wellness thing"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"I'm fine!",
+   "match": "I'm fine"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Biscuit thought it was an earthquake,\" Mr. Daniels said.",
+   "match": "thought it was an earthquake"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "That evening, Maya ran into Mr. Daniels outside, walking Biscuit.",
+   "match": "walking Biscuit"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "She told him the whole story, and he laughed so hard he had to hold onto the fence.",
+   "match": "told him the whole story"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Forty years of teaching, and I never once needed ice water,\" he said.",
+   "match": "never once needed"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I just walk Biscuit every evening.",
+   "match": "I just walk Biscuit"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I come with you?\"",
+   "match": "Can I come with you"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Can I come with you?\"",
+   "match": "Can I come"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Biscuit hates it when people look down.\"",
+   "match": "when people look down"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"A psychologist I know says the best habit is the one you actually enjoy,\" Priya said.",
+   "match": "the best habit"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"Then mine is walking with Biscuit.\"",
+   "match": "mine"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Then mine is walking with Biscuit.\"",
+   "match": "walking with Biscuit"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Just keep doing it.\"",
+   "match": "keep doing it"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Maya still has the cardboard standing desk, but she gave up on the green juice and the cold showers.",
+   "match": "gave up on the green juice"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Biscuit is usually waiting by the door.",
+   "match": "usually"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Biscuit is usually waiting by the door.",
+   "match": "is usually waiting by the door"
+  }
+ ]
+}

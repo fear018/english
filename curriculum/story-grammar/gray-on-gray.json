@@ -1,0 +1,261 @@
+{
+ "id": "gray-on-gray",
+ "text_hash": "244e7a6fc99b8146",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a big demonstration coming up on Friday.",
+   "match": "a big demonstration"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Her team was building an app for Austin Table, a local food bank, and her assignment was the sign-up screen.",
+   "match": "the sign-up screen"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had a big demonstration coming up on Friday.",
+   "match": "on Friday"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her team was building an app for Austin Table, a local food bank, and her assignment was the sign-up screen.",
+   "match": "Her team"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya had a big demonstration coming up on Friday.",
+   "match": "had a big demonstration"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The first batch was black.",
+   "match": "The first batch was black"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Her team was building an app for Austin Table, a local food bank, and her assignment was the sign-up screen.",
+   "match": "was building an app"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Her team was building an app for Austin Table, a local food bank, and her assignment was the sign-up screen.",
+   "match": "was building an app"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Families could pick a weekly pickup time and see the nutrition info for each box.",
+   "match": "Families could pick a weekly pickup time"
+  },
+  {
+   "code": "CC",
+   "sentence": "Families could pick a weekly pickup time and see the nutrition info for each box.",
+   "match": "and"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"I just have to show it to somebody.\"",
+   "match": "I just have to show it"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I just have to show it to somebody.\"",
+   "match": "somebody"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "\"I just have to show it to somebody.\"",
+   "match": "show it to somebody"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Priya looked up from her color-coded planner.",
+   "match": "looked up"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Priya looked up from her color-coded planner.",
+   "match": "color-coded planner"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've tested it with multiple people.\"",
+   "match": "I've tested it"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "He was reaching for the eggs when Maya jumped in front of the fridge.",
+   "match": "when Maya jumped in front of the fridge"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Stick to apps,\" he said.",
+   "match": "Stick to apps"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Pretend you're signing up for a food box.\"",
+   "match": "you're signing up"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "Pretend you're signing up for a food box.\"",
+   "match": "you're signing up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Pretend you're signing up for a food box.\"",
+   "match": "signing up for a food box"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll make the coffee.",
+   "match": "I'll make the coffee"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll make the coffee.",
+   "match": "I'll make the coffee"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who?\"",
+   "match": "Who?"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where?\"",
+   "match": "Where?"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"That tiny gray thing?",
+   "match": "That tiny gray thing"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I thought the app froze.\"",
+   "match": "I thought the app froze"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's gray on gray.\"",
+   "match": "It's gray on gray"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's gray on gray.\"",
+   "match": "It's gray on gray"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "And I read tiny labels all day for a living.",
+   "match": "I read tiny labels all day"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "People expect an app to be obvious nowadays.\"",
+   "match": "expect an app to be obvious"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "At work, Maya had to confess everything to Priya.",
+   "match": "had to confess everything"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm just thinking it really loudly.\"",
+   "match": "I'm just thinking it"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "I'm just thinking it really loudly.\"",
+   "match": "really loudly"
+  },
+  {
+   "code": "VG",
+   "sentence": "They spent all of Thursday fixing it.",
+   "match": "fixing it"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She kept talking, and it came back.",
+   "match": "kept talking"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "Maya made the button big and bright green, which matched the food bank's brand colors.",
+   "match": "made the button big and bright green"
+  },
+  {
+   "code": "PREL.which",
+   "sentence": "Maya made the button big and bright green, which matched the food bank's brand colors.",
+   "match": "which matched the food bank's brand colors"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Maya made the button big and bright green, which matched the food bank's brand colors.",
+   "match": "which matched the food bank's brand colors"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Priya typed rapidly and added a Spanish option that translates every screen.",
+   "match": "that translates every screen"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Priya typed rapidly and added a Spanish option that translates every screen.",
+   "match": "translates every screen"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She even had a spare charger in her bag, because of course she did.",
+   "match": "because of course she did"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Oh, that's easy,\" she said.",
+   "match": "that's easy"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "A lot of our clients are homeless, so a phone isn't always an option.\"",
+   "match": "isn't always"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"We could integrate a text-message option and let volunteers sign people up at the door.\"",
+   "match": "let volunteers sign people up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"We could integrate a text-message option and let volunteers sign people up at the door.\"",
+   "match": "sign people up"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"That would be a huge boost.\"",
+   "match": "That would be a huge boost"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"Honestly, this exceeds what we asked for.",
+   "match": "what we asked for"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "\"Honestly, this exceeds what we asked for.",
+   "match": "what we asked for"
+  },
+  {
+   "code": "PPO",
+   "sentence": "You owe me breakfast.\"",
+   "match": "owe me breakfast"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Maya had a big demonstration coming up on Friday.",
+   "match": "demonstration coming up on Friday"
+  }
+ ]
+}

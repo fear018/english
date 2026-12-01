@@ -1,0 +1,256 @@
+{
+ "id": "seventy-one-and-nobody-needs-a-party",
+ "text_hash": "2e468808f1280382",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm broke, so I can't buy a present,\" Sam said.",
+   "match": "I'm broke"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're still smarter than my router.\" He sighed, grabbed Biscuit's leash, and followed her.",
+   "match": "You're still smarter than my router"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's the nicest guy on earth.\"",
+   "match": "He's the nicest guy on earth"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "I'll use my grandma's recipe.\"",
+   "match": "my grandma's recipe"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"We can't let him sit alone on his birthday.",
+   "match": "let him sit alone"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's for the birthday boy!\" Mr. Daniels laughed so hard he had to sit down.",
+   "match": "That's for the birthday boy"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a whole collection.",
+   "match": "It's a whole collection"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "That night, Maya told Leo and Sam about it.",
+   "match": "That night"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"At my age, it's just a regular day with a cake nobody needs.\"",
+   "match": "a regular day"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "He's the nicest guy on earth.\"",
+   "match": "the nicest guy"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"So, any big birthday plans?\" she asked.",
+   "match": "any big birthday plans"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Monday, Maya found out that Mr. Daniels was turning seventy-one on Saturday.",
+   "match": "on Saturday"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"At my age, it's just a regular day with a cake nobody needs.\"",
+   "match": "nobody needs"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "He always said improvement matters more than grades.\"",
+   "match": "always said"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Some of the messages were really good.",
+   "match": "really good"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"You're still smarter than my router.\" He sighed, grabbed Biscuit's leash, and followed her.",
+   "match": "smarter than my router"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "He always said improvement matters more than grades.\"",
+   "match": "matters more than grades"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "He's the nicest guy on earth.\"",
+   "match": "the nicest guy"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "That's for the birthday boy!\" Mr. Daniels laughed so hard he had to sit down.",
+   "match": "so hard he had to sit down"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Monday, Maya found out that Mr. Daniels was turning seventy-one on Saturday.",
+   "match": "found out"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"He loves lemon.",
+   "match": "He loves lemon"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"We have one candle,\" Leo said when she walked in.",
+   "match": "We have one candle"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She walked over to his porch with two coffees.",
+   "match": "She walked over to his porch"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "On Monday, Maya found out that Mr. Daniels was turning seventy-one on Saturday.",
+   "match": "was turning"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She'd gone back home for the binder, and she'd forgotten the candles.",
+   "match": "She'd gone back home"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was late on Saturday, of course.",
+   "match": "Maya was late on Saturday"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll make a lemon cake,\" Leo said.",
+   "match": "I'll make a lemon cake"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Leo's guest list kept expanding, and now six neighbors were squeezed into the living room.",
+   "match": "were squeezed into the living room"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Nobody had asked Mr. Daniels for permission, so Maya was kind of nervous when she went to get him.",
+   "match": "to get him"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I tend to run late,\" she told Leo on the phone, \"but I swear I'm two minutes away.\"",
+   "match": "tend to run late"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "They exchanged a look and started laughing.",
+   "match": "started laughing"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Make a wish.\"",
+   "match": "Make a wish"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"But I can do him a favor.",
+   "match": "I can do him a favor"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "An author wrote that Mr. Daniels was the first person who told him he could write.",
+   "match": "he could write"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "That's for the birthday boy!\" Mr. Daniels laughed so hard he had to sit down.",
+   "match": "had to sit down"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll make a lemon cake,\" Leo said.",
+   "match": "I'll make"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"I'm broke, so I can't buy a present,\" Sam said.",
+   "match": "so I can't buy a present"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "On Monday, Maya found out that Mr. Daniels was turning seventy-one on Saturday.",
+   "match": "found out that Mr. Daniels was turning"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When he walked in, everybody yelled, \"Surprise!\"",
+   "match": "When he walked in"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I thought everybody forgot about me,\" he finally said.",
+   "match": "thought everybody forgot about me"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "He always said improvement matters more than grades.\"",
+   "match": "than grades"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "An author wrote that Mr. Daniels was the first person who told him he could write.",
+   "match": "person who told him"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Time's the only resource I have.\"",
+   "match": "resource I have"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "A painter sent a drawing of him and Biscuit, made from an old photo.",
+   "match": "made from an old photo"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"We can't let him sit alone on his birthday.",
+   "match": "let him sit alone"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "He sent out a short survey with just one question: \"What do you remember about Mr. Daniels?\"",
+   "match": "What do you remember about Mr. Daniels"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I put it in a binder.\"",
+   "match": "I put it in a binder"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Then Sam handed him the binder.",
+   "match": "Sam handed him the binder"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "He always said improvement matters more than grades.\"",
+   "match": "said improvement matters more than grades"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "An author wrote that Mr. Daniels was the first person who told him he could write.",
+   "match": "told him he could write"
+  }
+ ]
+}

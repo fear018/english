@@ -1,0 +1,286 @@
+{
+ "id": "a-glass-of-flour",
+ "text_hash": "b49d09a40de792d9",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I have an assignment for my culture class.",
+   "match": "I have an assignment"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "But it's mostly time.\"",
+   "match": "it's mostly time"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Hey, can you do me a favor?\"",
+   "match": "can you do me a favor"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Is it going to cost money?\"",
+   "match": "Is it going to cost money"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I can't read Polish either, but we'll figure it out.\"",
+   "match": "I can't read Polish"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "We have to cook a dish from our family and analyze what it means to us.",
+   "match": "We have to cook a dish"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I can't read Polish either, but we'll figure it out.\"",
+   "match": "we'll figure it out"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up an hour later with the card and a bag of onions.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya took a picture of the card and ran it through a translation app.",
+   "match": "ran it through a translation app"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "I can't read Polish either, but we'll figure it out.\"",
+   "match": "figure it out"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam called Maya on Sunday morning.",
+   "match": "Sam called Maya"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "He was suddenly wide awake.",
+   "match": "He was suddenly wide awake"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I have an assignment for my culture class.",
+   "match": "I have an assignment"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"That's what it says.\"",
+   "match": "it says"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's called Food and Identity.",
+   "match": "It's called Food and Identity"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Okay, I'll weigh it.",
+   "match": "I'll weigh it"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "It's called Food and Identity.",
+   "match": "It's called Food and Identity"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I want to make Grandma's pierogi.",
+   "match": "to make Grandma's pierogi"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I want to make Grandma's pierogi.",
+   "match": "want to make"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "The professor asked Sam to read his conclusion out loud.",
+   "match": "asked Sam to read his conclusion"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "The professor asked Sam to read his conclusion out loud.",
+   "match": "asked Sam to read his conclusion"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "He grabbed a glass from the cabinet and put it on the kitchen scale.",
+   "match": "the cabinet"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I have an assignment for my culture class.",
+   "match": "an assignment"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Did somebody say pierogi?\" he asked.",
+   "match": "somebody"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam called Maya on Sunday morning.",
+   "match": "on Sunday morning"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"I have an assignment for my culture class.",
+   "match": "my culture class"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Hey, can you do me a favor?\"",
+   "match": "do me a favor"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody measures anything.\"",
+   "match": "Nobody measures anything"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Too much salt,\" she said.",
+   "match": "Too much salt"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "By dinner they had twenty good pierogi on a shiny plate.",
+   "match": "By dinner they had twenty good pierogi"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Sam called Maya on Sunday morning.",
+   "match": "Sam called Maya"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "He showed Sam how to press them shut.",
+   "match": "showed Sam how to press them shut"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Then add more flour until the dough feels like an ear.\"",
+   "match": "the dough feels like an ear"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "We have to cook a dish from our family and analyze what it means to us.",
+   "match": "analyze what it means to us"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "By dinner they had twenty good pierogi on a shiny plate.",
+   "match": "By dinner"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya stood guard over the onions so nobody burned them, and she was actually good at it, for once.",
+   "match": "so nobody burned them"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "He showed Sam how to press them shut.",
+   "match": "how to press them shut"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"It's about people who stand in a kitchen and figure it out together.\"",
+   "match": "people who stand in a kitchen"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"That's what it says.\"",
+   "match": "That's what it says"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Add a glass of flour.",
+   "match": "Add a glass of flour"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Go back.\"",
+   "match": "Go back"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Okay, what's going on?\"",
+   "match": "what's going on"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Okay, what's going on?\"",
+   "match": "what's going on"
+  },
+  {
+   "code": "V.INT.did",
+   "sentence": "\"You didn't pinch the edges hard enough.",
+   "match": "You didn't pinch the edges hard enough"
+  },
+  {
+   "code": "RBDEG.enough",
+   "sentence": "\"You didn't pinch the edges hard enough.",
+   "match": "hard enough"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There was a taco truck!",
+   "match": "There was a taco truck"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"The recipe isn't really about measuring,\" he read.",
+   "match": "he read"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I can't read Polish either, but we'll figure it out.\"",
+   "match": "I can't read Polish either, but we'll figure it out"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "What was I supposed to do?\"",
+   "match": "What was I supposed to do"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "What was I supposed to do?\"",
+   "match": "was I supposed to do"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"The recipe isn't really about measuring,\" he read.",
+   "match": "about measuring"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"You didn't pinch the edges hard enough.",
+   "match": "You didn't pinch"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "She went back.",
+   "match": "She went back"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "A guy in his group brought fancy sushi, and everyone was kind of competitive about whose dish was best.",
+   "match": "whose dish was best"
+  },
+  {
+   "code": "EXCL.what",
+   "sentence": "What was I supposed to do?\"",
+   "match": "What was I supposed to do"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "That's how old-fashioned recipes work.",
+   "match": "how old-fashioned recipes work"
+  }
+ ]
+}

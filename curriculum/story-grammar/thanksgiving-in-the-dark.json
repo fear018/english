@@ -1,0 +1,331 @@
+{
+ "id": "thanksgiving-in-the-dark",
+ "text_hash": "419f0965e8bdea94",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Hey, I'm broke.",
+   "match": "I'm broke"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Sir, you're a lifesaver,\" Leo said.",
+   "match": "you're a lifesaver"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"Sam, that's rude,\" Maya whispered.",
+   "match": "that's rude"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's the thought that counts.\"",
+   "match": "It's the thought"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"I have this image in my head,\" Maya said.",
+   "match": "in my head"
+  },
+  {
+   "code": "PPO",
+   "sentence": "The dog just blinked at him and licked his lips.",
+   "match": "blinked at him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's your big contribution?\" Maya asked.",
+   "match": "That's your big contribution"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Maya wanted this Thanksgiving to be perfect.",
+   "match": "this Thanksgiving"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam showed up right on time with a bag of chips and a bottle of sparkling cider.",
+   "match": "a bag of chips"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The turkey was still raw in the middle.",
+   "match": "The turkey"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "They invited Sam, Mr. Daniels, and a few people from the neighborhood.",
+   "match": "a few people"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"It has no alcohol, but it's fancy,\" he said.",
+   "match": "It has no alcohol"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "I never trusted anything electric.\"",
+   "match": "anything electric"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "I never trusted anything electric.\"",
+   "match": "never trusted"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "I never trusted anything electric.\"",
+   "match": "I never trusted anything"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm not very religious, but I like the tradition.",
+   "match": "very religious"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "They cut the turkey into pieces so it would cook faster.",
+   "match": "cook faster"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "\"It's better.\"",
+   "match": "better"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "People brought pies, flashlights, and even their relatives, and a few kids played basketball in the street until it got too dark.",
+   "match": "it got too dark"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up right on time with a bag of chips and a bottle of sparkling cider.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"It's an award,\" he said, and Mr. Daniels held it up like a trophy.",
+   "match": "held it up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's the thought that counts.\"",
+   "match": "It's the thought"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I have a gas grill.",
+   "match": "I have a gas grill"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It has no alcohol, but it's fancy,\" he said.",
+   "match": "It has no alcohol"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The turkey was still raw in the middle.",
+   "match": "The turkey was still raw"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Then somebody knocked.",
+   "match": "somebody knocked"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Soon half the neighborhood was standing in Mr. Daniels' yard.",
+   "match": "was standing in Mr. Daniels' yard"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "At two o'clock, Leo had already invested three hours in that turkey.",
+   "match": "had already invested three hours"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Leo had the day off, and he'd been planning the dinner for two weeks.",
+   "match": "he'd been planning the dinner"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Candles were the only light, so Maya got her wish after all.",
+   "match": "Candles were the only light"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Later, Leo gave Mr. Daniels a paper plate with \"Best Turkey Rescue\" written on it.",
+   "match": "written on it"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "They cut the turkey into pieces so it would cook faster.",
+   "match": "it would cook faster"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Maya wanted this Thanksgiving to be perfect.",
+   "match": "to be perfect"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya wanted this Thanksgiving to be perfect.",
+   "match": "wanted this Thanksgiving to be perfect"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Maya wanted this Thanksgiving to be perfect.",
+   "match": "wanted this Thanksgiving to be perfect"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Candles, a huge turkey, everybody laughing.\"",
+   "match": "everybody laughing"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "He looked at the dead oven and the sad turkey and started laughing.",
+   "match": "started laughing"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "That's the advantage of being old-fashioned.",
+   "match": "of being old-fashioned"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "\"Candles, a huge turkey, everybody laughing.\"",
+   "match": "everybody laughing"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Bring that bird to my backyard.",
+   "match": "Bring that bird to my backyard"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Don't jinx it,\" Leo said.",
+   "match": "Don't jinx it"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "So let's say it together.\"",
+   "match": "let's say it together"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "No way, no way, no way.\"",
+   "match": "No way"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo had the day off, and he'd been planning the dinner for two weeks.",
+   "match": "Leo had the day off, and he'd"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "Then Maya noticed that a drumstick was missing.",
+   "match": "noticed that a drumstick was missing"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"A tree fell on a power line, I think,\" Leo said.",
+   "match": "I think"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When the turkey was finally ready, everybody squeezed into Mr. Daniels' living room.",
+   "match": "When the turkey was finally ready"
+  },
+  {
+   "code": "CL.so_that",
+   "sentence": "They cut the turkey into pieces so it would cook faster.",
+   "match": "so it would cook faster"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "People brought pies, flashlights, and even their relatives, and a few kids played basketball in the street until it got too dark.",
+   "match": "until it got too dark"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "While they went around the table saying what they were thankful for, Biscuit sat underneath it and looked innocent.",
+   "match": "saying what they were thankful for"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "While they went around the table saying what they were thankful for, Biscuit sat underneath it and looked innocent.",
+   "match": "what they were thankful for"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "While they went around the table saying what they were thankful for, Biscuit sat underneath it and looked innocent.",
+   "match": "what they were thankful for"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"It's not the picture I had in my head,\" she said.",
+   "match": "the picture I had in my head"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "It's the thought that counts.\"",
+   "match": "the thought that counts"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "It looks great.\"",
+   "match": "It looks great"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Sam grabbed a fork right away.",
+   "match": "Sam grabbed a fork"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Later, Leo gave Mr. Daniels a paper plate with \"Best Turkey Rescue\" written on it.",
+   "match": "Leo gave Mr. Daniels a paper plate"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Mr. Daniels stood up.",
+   "match": "Mr. Daniels stood up"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "Leo had the day off, and he'd been planning the dinner for two weeks.",
+   "match": "Leo had the day off"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What caused this?\" Maya asked.",
+   "match": "What caused this?"
+  },
+  {
+   "code": "PIND.none",
+   "sentence": "Candles were the only light, so Maya got her wish after all.",
+   "match": "the only light"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Leo made sure everybody got an equal slice.",
+   "match": "Leo made sure everybody got"
+  },
+  {
+   "code": "INTF.shall_we",
+   "sentence": "Was it a perfect Thanksgiving?\"",
+   "match": "Was it a perfect Thanksgiving?"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "While they went around the table saying what they were thankful for, Biscuit sat underneath it and looked innocent.",
+   "match": "saying what they were thankful for"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"My wife and I always said a little prayer before dinner,\" he said.",
+   "match": "always said a little prayer"
+  }
+ ]
+}

@@ -17,5 +17,19 @@ services:
       timeout: 5s
       retries: 10
 
+  # The app (API + web) on http://localhost:8080. For development run only the database:
+  # `docker compose up -d postgres`, then `pnpm dev`.
+  app:
+    build: .
+    container_name: engt-app
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-engt}:${POSTGRES_PASSWORD:-engt}@postgres:5432/${POSTGRES_DB:-engt}
+    ports:
+      - '127.0.0.1:${APP_PORT:-8080}:3001'
+
 volumes:
   engt-pgdata:

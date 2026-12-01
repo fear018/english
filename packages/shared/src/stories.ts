@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { cefrLevelSchema } from './knowledge.js';
+import { cefrLevelSchema } from './curriculum.js';
 
 const slug = z
   .string()
@@ -82,8 +82,8 @@ export const storySummarySchema = z.object({
   summary: z.string(),
   wordCount: z.number().int(),
   glossaryCount: z.number().int(),
-  /** Ended retelling sessions of this story. */
-  retells: z.number().int(),
+  /** When the learner marked the story as read (null: not read yet). */
+  readAt: z.string().nullable(),
 });
 export type StorySummary = z.infer<typeof storySummarySchema>;
 
@@ -92,9 +92,10 @@ export const storyListResponseSchema = z.object({ stories: z.array(storySummaryS
 export const storyDetailSchema = storySummarySchema.extend({
   paragraphs: z.array(z.string()),
   glossary: z.array(storyGlossEntrySchema.extend({ level: cefrLevelSchema.nullable() })),
-  retellPoints: z.array(z.string()),
-  questions: z.array(z.string()),
   /** Precomputed reader translation; null until `pnpm stories:translate` ran for this story. */
   translation: storyTranslationSchema.nullable(),
 });
 export type StoryDetail = z.infer<typeof storyDetailSchema>;
+
+export const storyReadBodySchema = z.object({ read: z.boolean() });
+export type StoryReadBody = z.infer<typeof storyReadBodySchema>;

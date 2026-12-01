@@ -1,0 +1,231 @@
+{
+ "id": "check-before-you-share",
+ "text_hash": "19231ef4809ec3b7",
+ "items": [
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "On Sunday morning, Maya was on the couch with her phone when she yelled, \"No way!\"",
+   "match": "Maya was on the couch"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Sunday morning, Maya was on the couch with her phone when she yelled, \"No way!\"",
+   "match": "her phone"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Sunday morning, Maya was on the couch with her phone when she yelled, \"No way!\"",
+   "match": "the couch"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Sunday morning, Maya was on the couch with her phone when she yelled, \"No way!\"",
+   "match": "on the couch"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "On Sunday morning, Maya was on the couch with her phone when she yelled, \"No way!\"",
+   "match": "when she yelled"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Taxpayers paid for that place.",
+   "match": "Taxpayers paid for that place"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was flipping pancakes in the kitchen.",
+   "match": "Leo was flipping pancakes"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm starting a petition right now.\"",
+   "match": "I'm starting a petition"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm starting a petition right now.\"",
+   "match": "I'm starting"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"The city's tearing down the Hillside Library to build a parking garage!",
+   "match": "tearing down"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"The city's tearing down the Hillside Library to build a parking garage!",
+   "match": "to build a parking garage"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "And look at the letter.",
+   "match": "look at the letter"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Look, there's even a letter from the mayor.\"",
+   "match": "there's even a letter"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "That would suck.\"",
+   "match": "That would suck"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Taxpayers paid for that place.",
+   "match": "that place"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I taught history for thirty years,\" he said.",
+   "match": "I taught history"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "She shared the post with everybody she knew.",
+   "match": "everybody she knew"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "She shared the post with everybody she knew.",
+   "match": "everybody she knew"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Somebody wanted to march to City Hall with signs.",
+   "match": "wanted to march"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Then someone knocked.",
+   "match": "someone knocked"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was Mr. Daniels, with his dog and best companion, Biscuit.",
+   "match": "It was Mr. Daniels"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They're destroying our library!\"",
+   "match": "They're destroying"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who posted this?\"",
+   "match": "Who posted this"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Never heard of it.",
+   "match": "Never heard of it"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo grabbed his laptop, and they started to probe around the city's website.",
+   "match": "and they started"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "The city had pledged money for a new roof and a bigger kids' section, and the budget allocation was right there.",
+   "match": "had pledged money"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "The city had pledged money for a new roof and a bigger kids' section, and the budget allocation was right there.",
+   "match": "a bigger kids' section"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "I feel like I betrayed everybody who trusted me.",
+   "match": "everybody who trusted me"
+  },
+  {
+   "code": "PPO",
+   "sentence": "I feel like I betrayed everybody who trusted me.",
+   "match": "trusted me"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Fake stories work because they make you angry fast.",
+   "match": "Fake stories work"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It happens to everyone,\" Mr. Daniels said.",
+   "match": "It happens to everyone"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Fake stories work because they make you angry fast.",
+   "match": "because they make you angry fast"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "\"Fake stories work because they make you angry fast.",
+   "match": "make you angry"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "And the subtle ones are even worse, like a real photo with a fake caption.\"",
+   "match": "even worse"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "And the subtle ones are even worse, like a real photo with a fake caption.\"",
+   "match": "the subtle ones"
+  },
+  {
+   "code": "RBREL",
+   "sentence": "\"Like that movie we watched, where the whole town believes a rumor,\" Leo said.",
+   "match": "where the whole town believes a rumor"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "The book shows how it all starts with one small lie.\"",
+   "match": "shows how it all starts"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "Here's the real article.",
+   "match": "Here's the real article"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"Yeah, but it's better than letting the lie keep going.\"",
+   "match": "letting the lie keep going"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Maya even turned her petition into one that supported the new kids' section, and people kept signing it all afternoon.",
+   "match": "kept signing it"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Maya even turned her petition into one that supported the new kids' section, and people kept signing it all afternoon.",
+   "match": "one that supported the new kids' section"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "And I'll enforce it.\"",
+   "match": "I'll enforce it"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"That's the best legacy a teacher could ask for.\"",
+   "match": "the best legacy"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"That's the best legacy a teacher could ask for.\"",
+   "match": "a teacher could ask for"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "\"That's the best legacy a teacher could ask for.\"",
+   "match": "a teacher could ask for"
+  }
+ ]
+}

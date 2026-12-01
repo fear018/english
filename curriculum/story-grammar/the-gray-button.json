@@ -1,0 +1,256 @@
+{
+ "id": "the-gray-button",
+ "text_hash": "c971fa58c9410580",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a big week at work.",
+   "match": "a big week"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The old site was pretty old-fashioned.",
+   "match": "The old site"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had a big week at work.",
+   "match": "at work"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "On Monday, Priya made an announcement at the team meeting.",
+   "match": "Priya made an announcement"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya had a big week at work.",
+   "match": "Maya had a big week"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The old site was pretty old-fashioned.",
+   "match": "The old site was pretty old-fashioned"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was building a new website for the Eastside Garden Club, a small organization that teaches people how to grow their own food in the city.",
+   "match": "She was building a new website"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "She was building a new website for the Eastside Garden Club, a small organization that teaches people how to grow their own food in the city.",
+   "match": "a small organization that teaches people"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "She was building a new website for the Eastside Garden Club, a small organization that teaches people how to grow their own food in the city.",
+   "match": "how to grow"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She was building a new website for the Eastside Garden Club, a small organization that teaches people how to grow their own food in the city.",
+   "match": "their own food"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"The club wants to see a demo on Friday,\" she said.",
+   "match": "to see a demo"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"The club wants to see a demo on Friday,\" she said.",
+   "match": "wants to see a demo"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"The club wants to see a demo on Friday,\" she said.",
+   "match": "The club wants"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Are we going to be ready?\"",
+   "match": "Are we going to be ready"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "By Wednesday, she'd finished the home page.",
+   "match": "she'd finished the home page"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Almost everybody gives up on the sign-up form,\" she told Priya.",
+   "match": "Almost everybody"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"Almost everybody gives up on the sign-up form,\" she told Priya.",
+   "match": "gives up on the sign-up form"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"I have no idea.",
+   "match": "I have no idea"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I have no idea.",
+   "match": "I have no idea"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "I know the site too well.",
+   "match": "too well"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's the disadvantage of being the designer.\"",
+   "match": "That's the disadvantage"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "That's the disadvantage of being the designer.\"",
+   "match": "of being the designer"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm seventy.",
+   "match": "I'm seventy"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I ask you for a favor?\" Maya said.",
+   "match": "Can I ask you for a favor"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Can you test my new website?\"",
+   "match": "Can you test my new website"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you test my new website?\"",
+   "match": "Can you test my new website"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"That's why you're perfect.",
+   "match": "you're perfect"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "You don't need any special knowledge.\"",
+   "match": "any special knowledge"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"But in exchange, you get the first tomato I grow.\"",
+   "match": "the first tomato I grow"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"But in exchange, you get the first tomato I grow.\"",
+   "match": "But in exchange"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He put on his glasses and started clicking.",
+   "match": "put on his glasses"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "He put on his glasses and started clicking.",
+   "match": "started clicking"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"It says, 'Enter your garden preference.'",
+   "match": "Enter your garden preference"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What does that mean?",
+   "match": "What does that mean"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Then why doesn't it just say that?\" Maya wrote that down.",
+   "match": "why doesn't it just say that"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"And where's the button?\" he asked.",
+   "match": "where's the button"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"I filled everything out, and now nothing happens.\"",
+   "match": "filled everything out"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's right there, at the bottom.",
+   "match": "It's right there"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I thought it was turned off.\"",
+   "match": "I thought it was turned off"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "I thought it was turned off.\"",
+   "match": "was turned off"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "It's so light it barely exists.\"",
+   "match": "so light it barely exists"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "The old design leaned heavily on light gray text, so she made the button bright green.",
+   "match": "she made the button bright green"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "The rest of the page can remain the same, but the form has to be a proper form.\"",
+   "match": "has to be a proper form"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"Want me to ask the development team to help?\"",
+   "match": "Want me to ask"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "\"Want me to ask the development team to help?\"",
+   "match": "ask the development team to help"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"This is so much easier,\" she said.",
+   "match": "so much easier"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "\"This is so much easier,\" she said.",
+   "match": "so much easier"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "Meanwhile, Biscuit has been digging in the soil like he owns the place.",
+   "match": "has been digging"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "He picked a small plot, and he's already planning his tomatoes.",
+   "match": "he's already planning his tomatoes"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Don't forget my first tomato,\" Maya told him.",
+   "match": "told him"
+  }
+ ]
+}

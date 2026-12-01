@@ -1,0 +1,221 @@
+{
+ "id": "good-morning-robot",
+ "text_hash": "41e153ef0e92ecec",
+ "items": [
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was on the porch with her coffee when a small white robot rolled down the street.",
+   "match": "Maya was on the porch"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya was on the porch with her coffee when a small white robot rolled down the street.",
+   "match": "a small white robot rolled down the street"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was on the porch with her coffee when a small white robot rolled down the street.",
+   "match": "her coffee"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya was on the porch with her coffee when a small white robot rolled down the street.",
+   "match": "the porch"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya was on the porch with her coffee when a small white robot rolled down the street.",
+   "match": "a small white robot"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya was on the porch with her coffee when a small white robot rolled down the street.",
+   "match": "on the porch"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya was on the porch with her coffee when a small white robot rolled down the street.",
+   "match": "when a small white robot rolled down the street"
+  },
+  {
+   "code": "CC",
+   "sentence": "It had six wheels and a tiny orange flag.",
+   "match": "six wheels and a tiny orange flag"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "It had six wheels and a tiny orange flag.",
+   "match": "It had six wheels"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, that's odd,\" Maya said.",
+   "match": "that's odd"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He barked, and the robot backed up slightly.",
+   "match": "backed up"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm Dana.",
+   "match": "I'm Dana"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "We're testing these in the neighborhood.\"",
+   "match": "We're testing"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "We're testing these in the neighborhood.\"",
+   "match": "We're testing these"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Right now we just want to see how people react.\"",
+   "match": "want to see"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "Right now we just want to see how people react.\"",
+   "match": "see how people react"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Honestly, I think it's fascinating,\" Maya said.",
+   "match": "I think it's fascinating"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Don't look at me like that.\"",
+   "match": "at me"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "I don't trust anything that doesn't say hello.\"",
+   "match": "anything that doesn't say hello"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "I don't trust anything that doesn't say hello.\"",
+   "match": "that doesn't say hello"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"People get nervous when they can't read a robot's emotions.\"",
+   "match": "they can't read"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a box with wheels.",
+   "match": "It's a box with wheels"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's a box with wheels.",
+   "match": "It's a box with wheels"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Here's something funny.",
+   "match": "Here's something funny"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "\"Here's something funny.",
+   "match": "something funny"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "A big percentage of people talk to it, and then feel silly.",
+   "match": "people talk to it"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "A big percentage of people talk to it, and then feel silly.",
+   "match": "feel silly"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "You said 'Thank you' when you took your bag out, Mr. Daniels.",
+   "match": "took your bag out"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "\"I was being polite.\"",
+   "match": "I was being polite"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "\"I was raised right.\"",
+   "match": "I was raised right"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Will robots take everybody's jobs, though?",
+   "match": "Will robots take everybody's jobs"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Somebody has to fix these things, map the streets, and test them.",
+   "match": "Somebody has to fix these things"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "Somebody has to fix these things, map the streets, and test them.",
+   "match": "these things"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Our conclusion so far is that it changes employment more than it ends it.",
+   "match": "it changes employment"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's a funny similarity, actually.",
+   "match": "There's a funny similarity"
+  },
+  {
+   "code": "VG",
+   "sentence": "Training a robot is a lot like training a dog.",
+   "match": "Training a robot"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "But every time the robot enters a new street, some dog loses it.",
+   "match": "some dog"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "We'd love someone patient with real passion for explaining things.",
+   "match": "We'd love someone"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "We'd love someone patient with real passion for explaining things.",
+   "match": "for explaining things"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "You'd walk Biscuit past it every morning, and we'd write down what occurs.",
+   "match": "what occurs"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "We'll need to run further tests across the whole region, but we have to start somewhere.\"",
+   "match": "We'll need to run"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Mr. Daniels tried to hide his excitement.",
+   "match": "to hide his excitement"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Look at that,\" Maya said.",
+   "match": "Look at that"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "biscuit-likes-the-chorus",
+ "text_hash": "7a538fbd8b47f92f",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm gonna learn it.\"",
+   "match": "I'm"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's fine,\" Mr. Daniels said.",
+   "match": "He's fine"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's genetic.\"",
+   "match": "It's genetic"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "I love you, but this is kind of rough for me.",
+   "match": "this is kind of rough"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Your rhythm's somewhat all over the place.",
+   "match": "Your rhythm's"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Which, to be fair, was pretty normal for her.",
+   "match": "for her"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya found the ukulele at a thrift store on Saturday.",
+   "match": "a thrift store"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya found the ukulele at a thrift store on Saturday.",
+   "match": "the ukulele"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way.",
+   "match": "No way"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everybody breaks something in here.\"",
+   "match": "Everybody breaks something"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya found the ukulele at a thrift store on Saturday.",
+   "match": "at a thrift store"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Honestly?",
+   "match": "Honestly"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Leo, half asleep in a hoodie, clapped louder than anybody.",
+   "match": "louder than anybody"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "When she finished, strangers came over to say hi.",
+   "match": "came over"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Then, right at the chorus, Biscuit threw his head back and howled.",
+   "match": "threw his head back"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "I love you, but this is kind of rough for me.",
+   "match": "this is kind of rough"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Okay, just remember I sleep during the day.\"",
+   "match": "I sleep during the day"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "But Biscuit's a tough critic, and he likes it.\"",
+   "match": "he likes it"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was only twenty dollars, a real bargain, and it still had a little sun sticker on the back.",
+   "match": "It was only twenty dollars"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya found the ukulele at a thrift store on Saturday.",
+   "match": "Maya found the ukulele"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She accidentally knocked over a shelf of mugs while she was grabbing it, but the cashier just laughed.",
+   "match": "she was grabbing it"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "On Saturday, someone had hung little flags across the street, and a cornhole tournament was already going on by the grill.",
+   "match": "someone had hung little flags"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll go outside.\"",
+   "match": "I'll go outside"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll go outside.\"",
+   "match": "I'll go"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "I'm gonna learn it.\"",
+   "match": "I'm gonna learn it"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "You should play.\"",
+   "match": "You should play"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Every time she strummed and sang at the same time, she'd speed up like she was late for something.",
+   "match": "she'd speed up"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"His mom used to win the howling contest at the county fair.",
+   "match": "used to win"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "I need to sleep.\"",
+   "match": "I need to sleep"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "When she finished, strangers came over to say hi.",
+   "match": "to say hi"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Mr. Daniels came down the sidewalk with Biscuit, and the second she hit the chorus, Biscuit sat down and started to howl.",
+   "match": "started to howl"
+  },
+  {
+   "code": "VG",
+   "sentence": "Strumming's like walking.",
+   "match": "Strumming's"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Strumming's like walking.",
+   "match": "like walking"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She sat on the front steps and started playing again.",
+   "match": "started playing"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "On Wednesday morning, Leo came home from a twelve-hour shift and found her playing in the kitchen.",
+   "match": "found her playing"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "\"His mom used to win the howling contest at the county fair.",
+   "match": "howling contest"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Tap your foot and count out loud.",
+   "match": "Tap your foot"
+  },
+  {
+   "code": "CC",
+   "sentence": "She accidentally knocked over a shelf of mugs while she was grabbing it, but the cashier just laughed.",
+   "match": "but the cashier just laughed"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Okay, just remember I sleep during the day.\"",
+   "match": "remember I sleep during the day"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"Is that a ukulele?\" Leo asked when she got home.",
+   "match": "when she got home"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "But if I freeze, it's your fault.\"",
+   "match": "if I freeze"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "Her hands were shaking as she sat down on a folding chair.",
+   "match": "as she sat down"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She accidentally knocked over a shelf of mugs while she was grabbing it, but the cashier just laughed.",
+   "match": "while she was grabbing it"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "She felt a lot of pride, because for once she'd actually accomplished something she started.",
+   "match": "something she started"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya found the ukulele at a thrift store on Saturday.",
+   "match": "Maya found the ukulele"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Besides, I dare you.\" Maya laughed.",
+   "match": "Maya laughed"
+  },
+  {
+   "code": "SUBJ.as_if.though_PAST",
+   "sentence": "Every time she strummed and sang at the same time, she'd speed up like she was late for something.",
+   "match": "like she was late for something"
+  }
+ ]
+}

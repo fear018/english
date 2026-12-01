@@ -1,0 +1,226 @@
+{
+ "id": "the-table-with-no-words",
+ "text_hash": "23095b688d601901",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "On Saturday morning, Maya's new entry table showed up in a flat box.",
+   "match": "a flat box"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "She used the pictures as a reference, and an hour later the frame finally looked like a table.",
+   "match": "the pictures"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Saturday morning, Maya's new entry table showed up in a flat box.",
+   "match": "in a flat box"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Saturday morning, Maya's new entry table showed up in a flat box.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Saturday morning, Maya's new entry table showed up in a flat box.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She'd ordered it online for sixty dollars.",
+   "match": "She'd ordered it"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"It's gonna look so good by the front door,\" she told Leo.",
+   "match": "It's gonna look"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"It's gonna look so good by the front door,\" she told Leo.",
+   "match": "so good"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"It's gonna look so good by the front door,\" she told Leo.",
+   "match": "look so good"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "He'd just gotten home from a night shift and could barely keep his eyes open.",
+   "match": "could barely keep his eyes open"
+  },
+  {
+   "code": "RB.NEG.QU",
+   "sentence": "He'd just gotten home from a night shift and could barely keep his eyes open.",
+   "match": "barely"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Just no drilling, okay?\"",
+   "match": "no drilling"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's nine a.m.\" \"Still.\"",
+   "match": "It's nine a.m."
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's nine a.m.\" \"Still.\"",
+   "match": "It's nine a.m."
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Just pictures of a little cartoon guy who looked confused.",
+   "match": "who looked confused"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Then she noticed the legs were on upside down.",
+   "match": "the legs were on upside down"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Putting together furniture isn't my idea of a leisure activity,\" she told the empty living room.",
+   "match": "my idea"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Putting together furniture isn't my idea of a leisure activity,\" she told the empty living room.",
+   "match": "Putting together furniture"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She fixed the legs, but the tiny metal tool from the box kept slipping.",
+   "match": "kept slipping"
+  },
+  {
+   "code": "CC",
+   "sentence": "She fixed the legs, but the tiny metal tool from the box kept slipping.",
+   "match": "but the tiny metal tool"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She was happy to see him, until he opened the fridge.",
+   "match": "to see him"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "She was happy to see him, until he opened the fridge.",
+   "match": "to see him"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She was happy to see him, until he opened the fridge.",
+   "match": "until he opened the fridge"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"Is there any food?\"",
+   "match": "Is there any food"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Is there any food?\"",
+   "match": "any food"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm broke, Maya.",
+   "match": "I'm broke"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I need help.\"",
+   "match": "I need help"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "He found some leftover pizza and ate a slice standing up.",
+   "match": "standing up"
+  },
+  {
+   "code": "INTF.why_don't_you",
+   "sentence": "\"Why don't you ask Mr. Daniels?",
+   "match": "Why don't you ask Mr. Daniels"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He has, like, every tool ever.\"",
+   "match": "He has"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was wearing a leather belt full of tools.",
+   "match": "He was wearing a leather belt"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I don't trust anything with a battery.",
+   "match": "anything with a battery"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Call me old-fashioned.\"",
+   "match": "Call me old-fashioned"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's go.\"",
+   "match": "Let's go"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya wanted to feed everybody as a thank-you, but Sam had eaten all the pizza, so she made eggs and coffee.",
+   "match": "wanted to feed everybody"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is a three-person operation now,\" Mr. Daniels said.",
+   "match": "This is a three-person operation"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "There was one screw left over.",
+   "match": "one screw left over"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"There's always one.\"",
+   "match": "There's always one"
+  },
+  {
+   "code": "RBDEG.enough",
+   "sentence": "\"Close enough.\"",
+   "match": "Close enough"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Also, free food is the best benefit of helping you.\"",
+   "match": "the best benefit"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Also, free food is the best benefit of helping you.\"",
+   "match": "of helping you"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Nobody can steal what's inside.\"",
+   "match": "Nobody can steal"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"Nobody can steal what's inside.\"",
+   "match": "what's inside"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She'd ordered it online for sixty dollars.",
+   "match": "She'd ordered it"
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": "the-3-oclock-earthquake",
+ "text_hash": "d0a82d447649381c",
+ "items": [
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "On Saturday morning, Maya was scrolling on her phone in bed when she saw a post.",
+   "match": "was scrolling on her phone"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "On Saturday morning, Maya was scrolling on her phone in bed when she saw a post.",
+   "match": "when she saw a post"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Saturday morning, Maya was scrolling on her phone in bed when she saw a post.",
+   "match": "her phone"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "On Saturday morning, Maya was scrolling on her phone in bed when she saw a post.",
+   "match": "a post"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya jumped up and ran into the kitchen.",
+   "match": "the kitchen"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Saturday morning, Maya was scrolling on her phone in bed when she saw a post.",
+   "match": "in bed"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Saturday morning, Maya was scrolling on her phone in bed when she saw a post.",
+   "match": "she saw a post"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"BREAKING: Experts indicate a huge earthquake will hit Austin today at 3 p.m.\" Under it was a photo of a cracked stadium.",
+   "match": "will hit"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"BREAKING: Experts indicate a huge earthquake will hit Austin today at 3 p.m.\" Under it was a photo of a cracked stadium.",
+   "match": "Experts indicate"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"BREAKING: Experts indicate a huge earthquake will hit Austin today at 3 p.m.\" Under it was a photo of a cracked stadium.",
+   "match": "a cracked stadium"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Her little brother Sam had shared it with the comment, \"Is this real??\"",
+   "match": "had shared it"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya jumped up and ran into the kitchen.",
+   "match": "jumped up"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya jumped up and ran into the kitchen.",
+   "match": "jumped up and ran"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's gonna be an earthquake at three!\"",
+   "match": "There's gonna be an earthquake"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "There's gonna be an earthquake at three!\"",
+   "match": "There's gonna be"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He rubbed his eyes.",
+   "match": "He rubbed his eyes"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm getting the camping stuff.",
+   "match": "I'm getting the camping stuff"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "We can sleep in the yard.\"",
+   "match": "We can sleep in the yard"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Maya, I've been awake for twelve hours.",
+   "match": "I've been awake for twelve hours"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Just then, someone knocked on the door.",
+   "match": "someone knocked"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was Mr. Daniels with his dog, Biscuit.",
+   "match": "It was Mr. Daniels"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Maya showed him the post.",
+   "match": "Maya showed him the post"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Maya showed him the post.",
+   "match": "showed him"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's analyze this.",
+   "match": "Let's analyze this"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "Who posted it?\"",
+   "match": "Who posted it"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "\"Something called Real Truth Network.\"",
+   "match": "Something called Real Truth Network"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's an odd name.",
+   "match": "That's an odd name"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm old-fashioned, but I always look for the original source.",
+   "match": "I'm old-fashioned"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"I'm old-fashioned, but I always look for the original source.",
+   "match": "I always look for"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Try a reverse image search on that photo.\"",
+   "match": "Try a reverse image search"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Two seconds later, her face fell.",
+   "match": "her face fell"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"And Austin barely gets earthquakes,\" Leo said, yawning.",
+   "match": "Leo said, yawning"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"Honestly, a big percentage of posts like this are made to scare you,\" Mr. Daniels said.",
+   "match": "are made to scare you"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Honestly, a big percentage of posts like this are made to scare you,\" Mr. Daniels said.",
+   "match": "to scare you"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "That's how they influence you before you can think.\"",
+   "match": "before you can think"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Maya felt horrible.",
+   "match": "Maya felt horrible"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "He promised he would, and said he was sorry.",
+   "match": "said he was sorry"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "He promised he would, and said he was sorry.",
+   "match": "said he was sorry"
+  },
+  {
+   "code": "COMP.INFER",
+   "sentence": "Leo, now awake and a little less grumpy, made pancakes.",
+   "match": "a little less grumpy"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "\"We survived an earthquake that never happened.\"",
+   "match": "an earthquake that never happened"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"We survived an earthquake that never happened.\"",
+   "match": "never happened"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Mr. Daniels laughed so hard he almost dropped his coffee.",
+   "match": "so hard he almost dropped his coffee"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Mr. Daniels laughed so hard he almost dropped his coffee.",
+   "match": "so hard"
+  }
+ ]
+}

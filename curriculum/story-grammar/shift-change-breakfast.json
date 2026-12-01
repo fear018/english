@@ -1,0 +1,206 @@
+{
+ "id": "shift-change-breakfast",
+ "text_hash": "ebd21e2f4a45bd7f",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Sunday night, Maya made a plan.",
+   "match": "Maya made a plan"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "On Sunday night, Maya made a plan.",
+   "match": "a plan"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Sunday night, Maya made a plan.",
+   "match": "On Sunday night"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "On Sunday night, Maya made a plan.",
+   "match": "Maya made a plan"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "She was going to adopt a new morning routine: up at six, stretch, make coffee, and sketch for ten minutes before work.",
+   "match": "She was going to adopt"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"Ten minutes,\" she told herself.",
+   "match": "herself"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How hard can it be?\"",
+   "match": "How hard can it be?"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"How hard can it be?\"",
+   "match": "can it be"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Monday, she got up at 6:50.",
+   "match": "got up"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Partly because I hit snooze, like, six times,\" she told Priya at work.",
+   "match": "because I hit snooze"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"I set a whole parade of alarms, and they just turned into one big noise.\" Priya laughed.",
+   "match": "I set a whole parade of alarms, and they just turned"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"You need a sequence.",
+   "match": "You need a sequence"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Honestly, I don't think you're sleeping adequately.\"",
+   "match": "you're sleeping adequately"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Honestly, I don't think you're sleeping adequately.\"",
+   "match": "I don't think you're sleeping adequately"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya pulled out her phone and calculated it.",
+   "match": "her phone"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"If I go to bed at one, that's... five hours.",
+   "match": "If I go to bed at one"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Tuesday, Maya put her phone on the bookshelf, all the way across the room.",
+   "match": "the bookshelf"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She walked over, half blind with sleep, shut it off, and went right back to bed.",
+   "match": "shut it off"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "At lunch, Priya sent her a checklist via text.",
+   "match": "Priya sent her a checklist"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"After you turn off the alarm, drink a glass of water.",
+   "match": "drink a glass of water"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was up at 6:05, desperately looking for the coffee filters.",
+   "match": "Maya was up at 6:05"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Maya was up at 6:05, desperately looking for the coffee filters.",
+   "match": "desperately looking for the coffee filters"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was still drawing when the front door opened.",
+   "match": "She was still drawing"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "She was still drawing when the front door opened.",
+   "match": "when the front door opened"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was Leo, back from the ER.",
+   "match": "It was Leo"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "His arrival was usually the loudest part of her morning.",
+   "match": "usually"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "His arrival was usually the loudest part of her morning.",
+   "match": "the loudest part"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're up?",
+   "match": "You're up"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Is everything okay?\"",
+   "match": "Is everything okay"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm building a habit.\"",
+   "match": "I'm building a habit"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "It's the only other thing awake at this hour.\"",
+   "match": "this hour"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "On Thursday, it worked.",
+   "match": "it worked"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Maya watched him cook.",
+   "match": "watched him cook"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"Our schedules differ so much,\" Maya said, \"but we're finally eating at the same time.\"",
+   "match": "we're finally eating"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Our schedules differ so much,\" Maya said, \"but we're finally eating at the same time.\"",
+   "match": "so much"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's call it shift-change breakfast,\" Leo said.",
+   "match": "Let's call it shift-change breakfast"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's a good deal.\"",
+   "match": "That's a good deal"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a coffee maker, a guy flipping a pancake, and a speech bubble that said \"I don't know the words.\"",
+   "match": "There was a coffee maker"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "There was a coffee maker, a guy flipping a pancake, and a speech bubble that said \"I don't know the words.\"",
+   "match": "a guy flipping a pancake"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "There was a coffee maker, a guy flipping a pancake, and a speech bubble that said \"I don't know the words.\"",
+   "match": "a speech bubble that said"
+  }
+ ]
+}

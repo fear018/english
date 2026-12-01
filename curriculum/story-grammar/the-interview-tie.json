@@ -1,0 +1,241 @@
+{
+ "id": "the-interview-tie",
+ "text_hash": "e45ee6ddc623a350",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam called Maya on Sunday night.",
+   "match": "Sam called Maya"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Sam called Maya on Sunday night.",
+   "match": "Sam called Maya"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam called Maya on Sunday night.",
+   "match": "on Sunday night"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I found a job on the student union website,\" he said.",
+   "match": "a job"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"It's at the history museum downtown.",
+   "match": "the history museum"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's at the history museum downtown.",
+   "match": "It's at the history museum"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's at the history museum downtown.",
+   "match": "It's at the history museum"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Sam, that's great!\" Maya said.",
+   "match": "that's great"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"So what's the catch?\"",
+   "match": "what's the catch"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd be responsible for greeting people, checking bags, and helping with security.",
+   "match": "I'd be responsible"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"I'd be responsible for greeting people, checking bags, and helping with security.",
+   "match": "greeting people"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"I'd be responsible for greeting people, checking bags, and helping with security.",
+   "match": "for greeting people"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "You know how shy I get.\"",
+   "match": "You know"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "You know how shy I get.\"",
+   "match": "know how shy I get"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He came over Monday night with his resume.",
+   "match": "came over"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was cooking pasta, and the whole apartment smelled like garlic.",
+   "match": "Leo was cooking pasta"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya scanned the page and made a face.",
+   "match": "scanned the page and made a face"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where's your employment history?\"",
+   "match": "Where's your employment history"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Where's your employment history?\"",
+   "match": "your employment history"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've only had one job.",
+   "match": "I've only had one job"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "It shows you can work hard.\"",
+   "match": "you can work hard"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It shows you can work hard.\"",
+   "match": "It shows"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"I can relate,\" Leo said, stirring the sauce.",
+   "match": "stirring the sauce"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Just practice out loud.\"",
+   "match": "Just practice out loud"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "My policy is simple: I don't go easy on anybody.\"",
+   "match": "anybody"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "Naturally, Biscuit barked, like he agreed.",
+   "match": "Naturally"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Naturally, Biscuit barked, like he agreed.",
+   "match": "like he agreed"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"Tell me about yourself,\" Mr. Daniels said.",
+   "match": "yourself"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Tell me about yourself,\" Mr. Daniels said.",
+   "match": "Tell me about yourself"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Um, I'm a student.",
+   "match": "I'm a student"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why do you want to work at the museum?\"",
+   "match": "Why do you want to work"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Why do you want to work at the museum?\"",
+   "match": "want to work"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "Tell me something real.",
+   "match": "something real"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "There's this sculpture in the lobby, a worker with a hammer, and I've always wondered who made it.\"",
+   "match": "this sculpture"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's this sculpture in the lobby, a worker with a hammer, and I've always wondered who made it.\"",
+   "match": "There's this sculpture"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "There's this sculpture in the lobby, a worker with a hammer, and I've always wondered who made it.\"",
+   "match": "always"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "There's this sculpture in the lobby, a worker with a hammer, and I've always wondered who made it.\"",
+   "match": "wondered who made it"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "Your manner matters as much as your words.\"",
+   "match": "as much as your words"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "On Tuesday, Maya kept checking her phone at work.",
+   "match": "kept checking her phone"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think it went okay??\" He told her everything later.",
+   "match": "I think it went okay"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "I think it went okay??\" He told her everything later.",
+   "match": "told her everything"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "The manager, Ms. Lopez, said they employ about forty people, and most of them are college students.",
+   "match": "said they employ about forty people"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "I read that the artist used old train parts.",
+   "match": "read that the artist used old train parts"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "And I really like the quiet atmosphere here.",
+   "match": "really like"
+  },
+  {
+   "code": "RBREL",
+   "sentence": "It feels like a place where people slow down.\"",
+   "match": "a place where people slow down"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way!",
+   "match": "No way"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Mr. Daniels came over to hear the news.",
+   "match": "to hear the news"
+  }
+ ]
+}

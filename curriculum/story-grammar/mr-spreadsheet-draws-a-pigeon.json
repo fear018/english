@@ -1,0 +1,281 @@
+{
+ "id": "mr-spreadsheet-draws-a-pigeon",
+ "text_hash": "e83a3169f5b11faa",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm just kind of bored.",
+   "match": "I'm just kind of bored"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "So you're buying dinner.\"",
+   "match": "you're buying"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Leo had just gotten home from a night shift and was making pasta, because that's what he does when he's tired.",
+   "match": "when he's tired"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's always about money.",
+   "match": "It's always about money"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"I want to switch my major.",
+   "match": "my major"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Sam told him everything.",
+   "match": "told him everything"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, that's truly good,\" Leo said.",
+   "match": "that's truly good"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "But no, not this time.\"",
+   "match": "this time"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with a bag of dirty laundry and a very serious face.",
+   "match": "a bag of dirty laundry"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"Mom and Dad think accounting is the reasonable choice.",
+   "match": "the reasonable choice"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "I wouldn't have any real qualifications, just a portfolio.",
+   "match": "any real qualifications"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "We don't have much money, but my boss loved your pigeon clip.",
+   "match": "We don't have much money"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with a bag of dirty laundry and a very serious face.",
+   "match": "at Maya's apartment on Sunday"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I need to tell you something,\" he said.",
+   "match": "tell you something"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"It's always about money.",
+   "match": "always about money"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with a bag of dirty laundry and a very serious face.",
+   "match": "very serious face"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"Bad news is easier with garlic bread.\"",
+   "match": "Bad news is easier with garlic bread"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with a bag of dirty laundry and a very serious face.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "By Friday, he'd signed up for Intro to Animation and kept his accounting classes.",
+   "match": "signed up for Intro to Animation"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Two hundred bucks is precious to a broke student.",
+   "match": "Two hundred bucks is precious"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I need to tell you something,\" he said.",
+   "match": "I need to tell you something"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Every company needs an accountant.",
+   "match": "Every company needs an accountant"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "So you're buying dinner.\"",
+   "match": "you're buying dinner"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "\"I've been drawing since I was twelve,\" Sam said.",
+   "match": "I've been drawing"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"I've been drawing since I was twelve,\" Sam said.",
+   "match": "I was twelve"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with a bag of dirty laundry and a very serious face.",
+   "match": "Sam showed up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "A pigeon was trying to steal a french fry from a very tired cat.",
+   "match": "was trying to steal"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo had just gotten home from a night shift and was making pasta, because that's what he does when he's tired.",
+   "match": "had just gotten home"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "\"I get paid in two weeks.\"",
+   "match": "I get paid"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I need to tell you something,\" he said.",
+   "match": "to tell you something"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I want to switch my major.",
+   "match": "want to switch"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"I had a student once who was brilliant at chemistry and loved drumming,\" he said.",
+   "match": "loved drumming"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Sit down and eat first,\" he said.",
+   "match": "Sit down and eat first"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "You can always modify the plan.\"",
+   "match": "You can always modify the plan"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "You could incorporate both into your plan.\"",
+   "match": "You could incorporate both"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "\"I need to tell you something,\" he said.",
+   "match": "I need to tell"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"So I should just go for it?\" Sam asked.",
+   "match": "I should just go for it"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I wouldn't have any real qualifications, just a portfolio.",
+   "match": "I wouldn't have any real qualifications"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"At night, when I should've been studying.",
+   "match": "I should've been studying"
+  },
+  {
+   "code": "CC",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with a bag of dirty laundry and a very serious face.",
+   "match": "dirty laundry and a very serious face"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Mom and Dad think accounting is the reasonable choice.",
+   "match": "think accounting is the reasonable choice"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"At night, when I should've been studying.",
+   "match": "when I should've been studying"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "I initially picked it because it felt safe.",
+   "match": "because it felt safe"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"I had a student once who was brilliant at chemistry and loved drumming,\" he said.",
+   "match": "who was brilliant at chemistry"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Mr. Daniels listened the whole time, which is a teacher thing.",
+   "match": "which is a teacher thing"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "Leo had just gotten home from a night shift and was making pasta, because that's what he does when he's tired.",
+   "match": "that's what he does"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya almost choked.",
+   "match": "Maya almost choked"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"He quit the drums because they seemed useless.",
+   "match": "they seemed useless"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He opened his laptop and played a short clip.",
+   "match": "opened his laptop"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "On Monday, Maya sent Sam a text.",
+   "match": "sent Sam a text"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "She said it has a lot of appeal.\" Sam wrote back in two seconds.",
+   "match": "She said it has a lot of appeal"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "Twenty years later, he told me he still thought about it every week.\"",
+   "match": "he told me he still thought about it"
+  },
+  {
+   "code": "SUBJ.as_if.though_PAST",
+   "sentence": "Biscuit barked, as if he agreed.",
+   "match": "as if he agreed"
+  },
+  {
+   "code": "INT.when",
+   "sentence": "\"When did you make this?\" Maya asked.",
+   "match": "When did you make this"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"So what's the problem?\" Maya asked.",
+   "match": "what's the problem"
+  }
+ ]
+}

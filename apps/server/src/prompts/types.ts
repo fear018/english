@@ -22,7 +22,6 @@ export interface PromptDefinition<Input, Output = string> {
 }
 
 export interface RunOptions {
-  sessionId?: string;
   /** Overrides the purpose logged in llm_calls (defaults to the prompt id). */
   purpose?: string;
 }
@@ -41,7 +40,6 @@ export function toRequest<Input, Output>(
     ...(prompt.maxTokens !== undefined ? { maxTokens: prompt.maxTokens } : {}),
     ...(prompt.timeoutMs !== undefined ? { timeoutMs: prompt.timeoutMs } : {}),
     ...(prompt.cacheSystem ? { cacheSystem: true } : {}),
-    ...(options.sessionId ? { sessionId: options.sessionId } : {}),
   };
 }
 

@@ -1,0 +1,236 @@
+{
+ "id": "three-days-to-glow",
+ "text_hash": "e462f675861de9d9",
+ "items": [
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "One Monday morning, Maya was eating toast and scrolling on her phone when an ad appeared.",
+   "match": "was eating toast and scrolling"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "One Monday morning, Maya was eating toast and scrolling on her phone when an ad appeared.",
+   "match": "an ad"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The headline said, \"Flush Out Toxins in Just Three Days!\"",
+   "match": "The headline"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "One Monday morning, Maya was eating toast and scrolling on her phone when an ad appeared.",
+   "match": "when an ad appeared"
+  },
+  {
+   "code": "CC",
+   "sentence": "One Monday morning, Maya was eating toast and scrolling on her phone when an ad appeared.",
+   "match": "eating toast and scrolling"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "One Monday morning, Maya was eating toast and scrolling on her phone when an ad appeared.",
+   "match": "her phone"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "One Monday morning, Maya was eating toast and scrolling on her phone when an ad appeared.",
+   "match": "on her phone"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "One Monday morning, Maya was eating toast and scrolling on her phone when an ad appeared.",
+   "match": "an ad appeared"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Under it was a woman on a mountain, smiling like she'd won the lottery.",
+   "match": "Under it was a woman"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Under it was a woman on a mountain, smiling like she'd won the lottery.",
+   "match": "she'd won the lottery"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Under it was a woman on a mountain, smiling like she'd won the lottery.",
+   "match": "like she'd won the lottery"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Three days later, she stood at the kitchen counter, mixing the powder into a glass of water.",
+   "match": "mixing the powder into a glass of water"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Okay, I'm sold,\" Maya said to nobody.",
+   "match": "I'm sold"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Okay, I'm sold,\" Maya said to nobody.",
+   "match": "nobody"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What is that?\" he asked.",
+   "match": "What is that"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "It's gonna change my life.\"",
+   "match": "It's gonna change my life"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It tastes like a lawn.",
+   "match": "It tastes like a lawn"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Leo picked up the bag and read the label.",
+   "match": "picked up"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Fiber, some herbs, and a lot of sugar.",
+   "match": "some herbs"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "And this one substance in here will keep you in the bathroom all day.\"",
+   "match": "this one substance"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "And this one substance in here will keep you in the bathroom all day.\"",
+   "match": "will keep you in the bathroom"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"But the ad says it removes chemicals from my body!\"",
+   "match": "the ad says it removes chemicals"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I've seen people end up in the ER after crazy cleanses.\"",
+   "match": "I've seen people"
+  },
+  {
+   "code": "PERC.VI",
+   "sentence": "I've seen people end up in the ER after crazy cleanses.\"",
+   "match": "seen people end up in the ER"
+  },
+  {
+   "code": "MD.may.AFF",
+   "sentence": "\"Results may vary.\"",
+   "match": "Results may vary"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"Somebody invented these reviews, didn't they?\"",
+   "match": "didn't they"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "\"Somebody invented these reviews, didn't they?\"",
+   "match": "these reviews"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "Honestly, if something promises everything in three days, you should generally just reject it.\"",
+   "match": "if something promises everything in three days"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "Honestly, if something promises everything in three days, you should generally just reject it.\"",
+   "match": "you should generally just reject it"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"I feel so dumb.\"",
+   "match": "I feel so dumb"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I feel so dumb.\"",
+   "match": "so dumb"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"Don't. Advertising is made to attract tired people.\"",
+   "match": "Advertising is made"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Don't. Advertising is made to attract tired people.\"",
+   "match": "to attract tired people"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"Don't. Advertising is made to attract tired people.\"",
+   "match": "tired people"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's pretty standard advice, but it works.\"",
+   "match": "It's pretty standard advice"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Then you can be bored and full.\"",
+   "match": "you can be bored and full"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "\"It's old-fashioned, but my knees used to be really painful, and walking fixed them.",
+   "match": "used to be really painful"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"It's old-fashioned, but my knees used to be really painful, and walking fixed them.",
+   "match": "walking fixed them"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"It's old-fashioned, but my knees used to be really painful, and walking fixed them.",
+   "match": "fixed them"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Come with us.\"",
+   "match": "Come with us"
+  },
+  {
+   "code": "VN.P.AFF",
+   "sentence": "Biscuit pulled her towards a huge puddle, jumped in, and came out covered in mud.",
+   "match": "covered in mud"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "He ran around like a monkey, and Mr. Daniels laughed so hard he had to stop walking.",
+   "match": "so hard he had to stop walking"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "He ran around like a monkey, and Mr. Daniels laughed so hard he had to stop walking.",
+   "match": "had to stop"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "He ran around like a monkey, and Mr. Daniels laughed so hard he had to stop walking.",
+   "match": "stop walking"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"He always entertains me,\" he said.",
+   "match": "always entertains me"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Even an insect landing on her arm didn't bother her.",
+   "match": "an insect landing on her arm"
+  }
+ ]
+}

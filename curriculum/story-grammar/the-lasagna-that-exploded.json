@@ -1,0 +1,236 @@
+{
+ "id": "the-lasagna-that-exploded",
+ "text_hash": "714c18045435571e",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm making a real lasagna,\" she told Leo the night before.",
+   "match": "I'm making"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's tomato sauce!\"",
+   "match": "It's tomato sauce"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's when Leo walked in, still in his scrubs.",
+   "match": "That's when"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Maya signed up for the neighborhood potluck on Saturday, and this year she wasn't bringing chips.",
+   "match": "this year"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "We're doing this the old-fashioned way.\"",
+   "match": "We're doing"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "It hit the ceiling, the cabinets, the window, and her favorite white shirt.",
+   "match": "her favorite white shirt"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She finally asked a staff member, and he pointed her to the right box.",
+   "match": "pointed her"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I'm making a real lasagna,\" she told Leo the night before.",
+   "match": "a real lasagna"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya signed up for the neighborhood potluck on Saturday, and this year she wasn't bringing chips.",
+   "match": "the neighborhood potluck"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "She also grabbed some imported Italian tomatoes, because the guy on the channel said they were a must.",
+   "match": "some imported Italian tomatoes"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Hot sauce, no lid.",
+   "match": "no lid"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya signed up for the neighborhood potluck on Saturday, and this year she wasn't bringing chips.",
+   "match": "on Saturday"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"The video said to blend it,\" she said to nobody.",
+   "match": "nobody"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "There was a huge range of noodles, and she had no idea which ones to get.",
+   "match": "which ones to get"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Honestly, it was a very ambitious first try.\"",
+   "match": "very ambitious"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Then someone knocked, and Mr. Daniels from next door came in with his dog, Biscuit.",
+   "match": "came in"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She put the lid on and hit the button.",
+   "match": "put the lid on"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Maya signed up for the neighborhood potluck on Saturday, and this year she wasn't bringing chips.",
+   "match": "signed up for the neighborhood potluck"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's tomato sauce!\"",
+   "match": "It's tomato sauce"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Please tell me you know how to fix it,\" Maya said.",
+   "match": "you know how to fix it"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Leo, who loves cooking, perked up fast and took over the cheese.",
+   "match": "who loves cooking"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm making a real lasagna,\" she told Leo the night before.",
+   "match": "I'm making a real lasagna"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Well, I've come to one conclusion,\" she said.",
+   "match": "I've come to one conclusion"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "There was a huge range of noodles, and she had no idea which ones to get.",
+   "match": "There was a huge range"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya signed up for the neighborhood potluck on Saturday, and this year she wasn't bringing chips.",
+   "match": "signed up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He looked up at the ceiling and tilted his head, like he was analyzing it.",
+   "match": "he was analyzing it"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She'd found a cooking channel with a million subscribers.",
+   "match": "She'd found"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "There was a huge range of noodles, and she had no idea which ones to get.",
+   "match": "to get"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "She decided to leave it there as a reminder.",
+   "match": "decided to leave"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "\"Please tell me you know how to fix it,\" Maya said.",
+   "match": "how to fix it"
+  },
+  {
+   "code": "VG",
+   "sentence": "Cleaning the ceiling took two hours and gave Maya a pain in her neck.",
+   "match": "Cleaning the ceiling"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "She also grabbed some imported Italian tomatoes, because the guy on the channel said they were a must.",
+   "match": "imported Italian tomatoes"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"To summarize: use a pot, not a blender, and ask your neighbor.\"",
+   "match": "use a pot"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Please tell me you know how to fix it,\" Maya said.",
+   "match": "Please tell me"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"How hard can it be?\"",
+   "match": "can it be"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a huge range of noodles, and she had no idea which ones to get.",
+   "match": "There was a huge range"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya signed up for the neighborhood potluck on Saturday, and this year she wasn't bringing chips.",
+   "match": "and"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She also grabbed some imported Italian tomatoes, because the guy on the channel said they were a must.",
+   "match": "because the guy on the channel said"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "She also grabbed some imported Italian tomatoes, because the guy on the channel said they were a must.",
+   "match": "said they were a must"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "She also grabbed some imported Italian tomatoes, because the guy on the channel said they were a must.",
+   "match": "said they were a must"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Leo, who loves cooking, perked up fast and took over the cheese.",
+   "match": "who loves cooking"
+  },
+  {
+   "code": "PREL.which",
+   "sentence": "He also fixed her noodles, which were a little too soft.",
+   "match": "which were a little too soft"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "He also fixed her noodles, which were a little too soft.",
+   "match": "which were a little too soft"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How hard can it be?\"",
+   "match": "How hard can it be"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She put the lid on and hit the button.",
+   "match": "hit the button"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "He looked around the kitchen and laughed.",
+   "match": "He looked around the kitchen and laughed"
+  }
+ ]
+}

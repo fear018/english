@@ -1,0 +1,261 @@
+{
+ "id": "your-future-here",
+ "text_hash": "194ef88965fe8778",
+ "items": [
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Maya had been staring at her laptop for ten minutes, and Leo noticed.",
+   "match": "had been staring"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya had been staring at her laptop for ten minutes, and Leo noticed.",
+   "match": "and"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya had been staring at her laptop for ten minutes, and Leo noticed.",
+   "match": "her laptop"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had been staring at her laptop for ten minutes, and Leo noticed.",
+   "match": "at her laptop"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "She's never that quiet.",
+   "match": "She's never that quiet"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "She's never that quiet.",
+   "match": "never"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was chopping onions at the counter, getting dinner ready before his night shift.",
+   "match": "was chopping onions"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "He was chopping onions at the counter, getting dinner ready before his night shift.",
+   "match": "getting dinner ready"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"Okay, I need a second opinion,\" she said.",
+   "match": "a second opinion"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Okay, I need a second opinion,\" she said.",
+   "match": "I need a second opinion"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"Okay, I need a second opinion,\" she said.",
+   "match": "I need a second opinion"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"Tom, the founder of the startup, just emailed me.\"",
+   "match": "the founder of the startup"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Tom, the founder of the startup, just emailed me.\"",
+   "match": "emailed me"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I've been a contractor there for six months.",
+   "match": "I've been a contractor"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Listen: 'Can we talk Thursday about your future here?'",
+   "match": "Can we talk Thursday"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Listen: 'Can we talk Thursday about your future here?'",
+   "match": "Listen"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "I was hoping for a permanent job, but the tone is so weird.",
+   "match": "so weird"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "It could imply they want to keep me, or it could mean they're letting me go.\"",
+   "match": "It could imply"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "It could imply they want to keep me, or it could mean they're letting me go.\"",
+   "match": "want to keep me"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "It could imply they want to keep me, or it could mean they're letting me go.\"",
+   "match": "they're letting me go"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"You're overthinking it,\" Leo said.",
+   "match": "You're overthinking it"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're overthinking it,\" Leo said.",
+   "match": "You're overthinking it"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm interpreting.\"",
+   "match": "I'm interpreting"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Just then, Priya came over to drop off some hiking maps.",
+   "match": "came over"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Just then, Priya came over to drop off some hiking maps.",
+   "match": "to drop off some hiking maps"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Just then, Priya came over to drop off some hiking maps.",
+   "match": "some hiking maps"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She read the email twice.",
+   "match": "She read the email twice"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"Honestly, I'd infer it's good news.",
+   "match": "I'd infer it's good news"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Honestly, I'd infer it's good news.",
+   "match": "I'd infer it's good news"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody says 'your future' when they're firing you.\"",
+   "match": "Nobody says"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Nobody says 'your future' when they're firing you.\"",
+   "match": "when they're firing you"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "\"My goal this year was to move to a bigger company in the health sector.",
+   "match": "was to move to a bigger company"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"My goal this year was to move to a bigger company in the health sector.",
+   "match": "a bigger company"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If I take a permanent job, I'll stop looking elsewhere, and I'll never find out what my potential is.\"",
+   "match": "If I take a permanent job"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "If I take a permanent job, I'll stop looking elsewhere, and I'll never find out what my potential is.\"",
+   "match": "I'll stop looking elsewhere"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "If I take a permanent job, I'll stop looking elsewhere, and I'll never find out what my potential is.\"",
+   "match": "stop looking elsewhere"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "If I take a permanent job, I'll stop looking elsewhere, and I'll never find out what my potential is.\"",
+   "match": "find out what my potential is"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "Those jobs are really hard to get.\"",
+   "match": "Those jobs"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "Can I say something?",
+   "match": "Can I say something"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "I just think you'd need a stronger portfolio.\"",
+   "match": "you'd need a stronger portfolio"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a knock at the open door.",
+   "match": "There was a knock"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Everybody makes assumptions.",
+   "match": "Everybody makes assumptions"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "So she wrote back: \"Before Thursday, can you tell me what this is about?",
+   "match": "can you tell me what this is about"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "\"My initial reaction was that I was getting fired!\"",
+   "match": "was getting fired"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Our biggest rival just hired three designers, so I really need you.",
+   "match": "Our biggest rival"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "I just wanted to convey that we value you.\"",
+   "match": "wanted to convey that we value you"
+  },
+  {
+   "code": "CL.so_that",
+   "sentence": "\"But I want a clause in my contract so I can take a health tech UX course one evening a week.\"",
+   "match": "so I can take a health tech UX course"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Honestly, it sounds good for us too.\"",
+   "match": "it sounds good for us"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's broadly the same plan, just with a safety net.",
+   "match": "It's broadly the same plan"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "And if something better arises, I can still leave.\"",
+   "match": "something better"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "It was Priya: \"Told you it was good news.\"",
+   "match": "Told you it was good news"
+  }
+ ]
+}

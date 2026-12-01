@@ -4,21 +4,12 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { CurriculumError, loadCurriculum } from './loader.js';
 
-describe('repository curriculum (T-13)', () => {
-  it('has 20 valid units in order (B1, then B2), each with IELTS parts', async () => {
+describe('repository curriculum', () => {
+  it('has 20 valid topic units in order (B1, then B2)', async () => {
     const units = await loadCurriculum();
     expect(units.map((u) => u.order)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1));
     expect(units.filter((u) => u.level === 'B2').map((u) => u.order)).toEqual([17, 18, 19, 20]);
-    const cardTitles = units.flatMap((u) => u.cue_cards.map((c) => c.title));
-    expect(new Set(cardTitles).size).toBe(cardTitles.length);
-    for (const unit of units) {
-      expect(unit.grammar_targets.length).toBeGreaterThanOrEqual(1);
-      expect(unit.vocab_targets).toHaveLength(10);
-      expect(unit.conversation_topics).toHaveLength(5);
-      expect(unit.warmup_prompts).toHaveLength(6);
-      expect(unit.cue_cards).toHaveLength(6);
-      expect(unit.discussion_questions.length).toBeGreaterThanOrEqual(8);
-    }
+    for (const unit of units) expect(unit.conversation_topics.length).toBeGreaterThanOrEqual(3);
   });
 });
 

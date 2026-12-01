@@ -1,0 +1,271 @@
+{
+ "id": "the-dog-alarm",
+ "text_hash": "dbe368859a5609cf",
+ "items": [
+  {
+   "code": "VG",
+   "sentence": "Being late was an ongoing problem for Maya.",
+   "match": "Being late"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Being late was an ongoing problem for Maya.",
+   "match": "Being late was an ongoing problem"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Being late was an ongoing problem for Maya.",
+   "match": "an ongoing problem"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Being late was an ongoing problem for Maya.",
+   "match": "for Maya"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her alarm went off at 6:30, and she hit snooze at ten-minute intervals until it was almost 7:30.",
+   "match": "Her alarm"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Her alarm went off at 6:30, and she hit snooze at ten-minute intervals until it was almost 7:30.",
+   "match": "went off"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Her alarm went off at 6:30, and she hit snooze at ten-minute intervals until it was almost 7:30.",
+   "match": "Her alarm went off"
+  },
+  {
+   "code": "CC",
+   "sentence": "Her alarm went off at 6:30, and she hit snooze at ten-minute intervals until it was almost 7:30.",
+   "match": "and she hit snooze"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Her alarm went off at 6:30, and she hit snooze at ten-minute intervals until it was almost 7:30.",
+   "match": "until it was almost 7:30"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Her alarm went off at 6:30, and she hit snooze at ten-minute intervals until it was almost 7:30.",
+   "match": "she hit snooze"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Her alarm went off at 6:30, and she hit snooze at ten-minute intervals until it was almost 7:30.",
+   "match": "she hit snooze"
+  },
+  {
+   "code": "CL.by_the_time",
+   "sentence": "By the time she finally got up, her heart was racing and she was already behind.",
+   "match": "By the time she finally got up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "By the time she finally got up, her heart was racing and she was already behind.",
+   "match": "her heart was racing"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "She'd been getting steadily later all month.",
+   "match": "She'd been getting steadily later"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "She'd been getting steadily later all month.",
+   "match": "later"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "One morning Leo got home from his night shift and found her running around the kitchen with one shoe on.",
+   "match": "found her running around the kitchen"
+  },
+  {
+   "code": "PPO",
+   "sentence": "One morning Leo got home from his night shift and found her running around the kitchen with one shoe on.",
+   "match": "found her running"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "He looked pale and tired, but he still had advice.",
+   "match": "He looked pale and tired"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"You need a system,\" he said.",
+   "match": "You need a system"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Your mornings are different every single day.\"",
+   "match": "Your mornings are different"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "It says my fundamental problem is 'poor time awareness.'\"",
+   "match": "It says my fundamental problem is"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It says my fundamental problem is 'poor time awareness.'\"",
+   "match": "It says"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "How much did that cost?\"",
+   "match": "How much did that cost"
+  },
+  {
+   "code": "RB.NEG.QU",
+   "sentence": "Mr. Daniels walked Biscuit past their window at 7:40 every morning, and his timing barely varied.",
+   "match": "barely varied"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"When I see Biscuit, I leave,\" she said.",
+   "match": "When I see Biscuit, I leave"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No excuses.",
+   "match": "No excuses"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll be on time all week.\"",
+   "match": "I'll be on time all week"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll be on time all week.\"",
+   "match": "I'll be on time"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's ambitious.\"",
+   "match": "That's ambitious"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "He never alters his route.\"",
+   "match": "never alters"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"So you're using our neighbor as a clock.",
+   "match": "you're using our neighbor"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"So you're using our neighbor as a clock.",
+   "match": "you're using"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's old-fashioned teamwork.\"",
+   "match": "It's old-fashioned teamwork"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "It's old-fashioned teamwork.\"",
+   "match": "old-fashioned teamwork"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Biscuit's tail would go by the window, Maya would grab her keys, and she'd be out the door.",
+   "match": "Maya would grab her keys"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who are you, and what did you do with Maya?\" Priya asked.",
+   "match": "Who are you"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Who are you, and what did you do with Maya?\" Priya asked.",
+   "match": "what did you do with Maya"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Keep this up and they'll promote you.\"",
+   "match": "Keep this up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Keep this up and they'll promote you.\"",
+   "match": "Keep this up"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Maya made her coffee really slowly.",
+   "match": "really slowly"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's just running late,\" she told herself.",
+   "match": "He's just running"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"He's just running late,\" she told herself.",
+   "match": "herself"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where were you this morning?\"",
+   "match": "Where were you"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "He loves being outdoors.",
+   "match": "loves being outdoors"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why?\"",
+   "match": "Why"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Mr. Daniels laughed so hard that Biscuit looked up at him.",
+   "match": "laughed so hard that Biscuit looked up"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Forty years as a teacher, and now I'm a clock!\" he said.",
+   "match": "I'm a clock"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"I'll buy you a coffee.\"",
+   "match": "I'll buy you a coffee"
+  },
+  {
+   "code": "TA.FUTPRG.AFF",
+   "sentence": "\"I'll buy you a coffee.\"",
+   "match": "I'll buy you"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "He sounded way too enthusiastic about it.",
+   "match": "too enthusiastic about it"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Monday morning, at 7:40 exactly, there was a scratch, scratch, scratch at the door, and then one loud bark.",
+   "match": "there was a scratch"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He'd just gotten home.",
+   "match": "He'd just gotten home"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Give him time,\" Maya said, grabbing her keys.",
+   "match": "grabbing her keys"
+  }
+ ]
+}

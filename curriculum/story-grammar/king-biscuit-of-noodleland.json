@@ -1,0 +1,221 @@
+{
+ "id": "king-biscuit-of-noodleland",
+ "text_hash": "bd5d1e1fb2b482ca",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm kind of worried about his weight.\"",
+   "match": "I'm kind of worried"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's a little round, though,\" Maya said.",
+   "match": "He's a little round"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She works in the design department all day, and at night she just scrolled on her phone.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She based him on Biscuit, Mr. Daniels' dog.",
+   "match": "based him on Biscuit"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is clever,\" he said.",
+   "match": "This is clever"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "This time, she made the king a dog.",
+   "match": "This time"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Then she found a box of old colored pencils in her closet.",
+   "match": "a box of old colored pencils"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"The crown is a nice symbol.",
+   "match": "The crown"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"I need a hobby with no device,\" she told Leo.",
+   "match": "no device"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Then she found a box of old colored pencils in her closet.",
+   "match": "in her closet"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Because nobody ever gives her snacks.\"",
+   "match": "nobody ever gives her snacks"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "She always does.",
+   "match": "She always does"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Why is she so mad?\"",
+   "match": "so mad"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Leo read it after his night shift and laughed so hard he had to sit down.",
+   "match": "sit down"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"King Biscuit is in trouble!\"",
+   "match": "King Biscuit is in trouble"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I need a hobby with no device,\" she told Leo.",
+   "match": "I need a hobby"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "She works in the design department all day, and at night she just scrolled on her phone.",
+   "match": "She works in the design department"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "When she was ten, she used to draw an imaginary nation called Noodleland.",
+   "match": "she was ten"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Then she found a box of old colored pencils in her closet.",
+   "match": "she found a box"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Biscuit jumped onto the little stage and sat down right next to Maya, like he was waiting for his crown.",
+   "match": "he was waiting for his crown"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She had already made a schedule.",
+   "match": "had already made a schedule"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"He was the best attraction we've ever had.\"",
+   "match": "we've ever had"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Sam was broke, as usual, so she offered him free pizza to perform the voices.",
+   "match": "offered him free pizza to perform"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "When she was ten, she used to draw an imaginary nation called Noodleland.",
+   "match": "used to draw"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Every night, she'd develop the story a little more.",
+   "match": "she'd develop the story"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "You should do a public reading.\"",
+   "match": "You should do a public reading"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Leo read it after his night shift and laughed so hard he had to sit down.",
+   "match": "he had to sit down"
+  },
+  {
+   "code": "CC",
+   "sentence": "She works in the design department all day, and at night she just scrolled on her phone.",
+   "match": "and at night she just scrolled"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she was ten, she used to draw an imaginary nation called Noodleland.",
+   "match": "When she was ten"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "He said yes before she finished the sentence.",
+   "match": "before she finished the sentence"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "It says he's in charge.\"",
+   "match": "says he's in charge"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"I don't know where that behavior came from.\"",
+   "match": "know where that behavior came from"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Leo read it after his night shift and laughed so hard he had to sit down.",
+   "match": "so hard he had to sit down"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She sat on the floor and started drawing it again.",
+   "match": "started drawing it"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Now consider her side.",
+   "match": "consider her side"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why is she so mad?\"",
+   "match": "Why is she so mad"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who's the bad guy?\"",
+   "match": "Who's the bad guy"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Then she found a box of old colored pencils in her closet.",
+   "match": "she found a box of old colored pencils"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Sam was broke, as usual, so she offered him free pizza to perform the voices.",
+   "match": "she offered him free pizza"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "She showed the first page to Mr. Daniels in the hallway.",
+   "match": "showed the first page to Mr. Daniels"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Then she found a box of old colored pencils in her closet.",
+   "match": "old colored pencils"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"He was the best attraction we've ever had.\"",
+   "match": "we've ever had"
+  },
+  {
+   "code": "TO.in_order_to_do",
+   "sentence": "Sam was broke, as usual, so she offered him free pizza to perform the voices.",
+   "match": "to perform the voices"
+  }
+ ]
+}

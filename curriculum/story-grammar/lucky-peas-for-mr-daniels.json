@@ -1,0 +1,201 @@
+{
+ "id": "lucky-peas-for-mr-daniels",
+ "text_hash": "b3353da27c46f066",
+ "items": [
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On New Year's Eve, Maya noticed something weird on her way home.",
+   "match": "On New Year's Eve"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On New Year's Eve, Maya noticed something weird on her way home.",
+   "match": "her way home"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"We have a mission,\" she said.",
+   "match": "a mission"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "On New Year's Eve, Maya noticed something weird on her way home.",
+   "match": "something weird"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "On New Year's Eve, Maya noticed something weird on her way home.",
+   "match": "something weird"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On New Year's Eve, Maya noticed something weird on her way home.",
+   "match": "Maya noticed something"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Mr. Daniels' porch light was off, and it's never off.",
+   "match": "light was off"
+  },
+  {
+   "code": "CC",
+   "sentence": "Mr. Daniels' porch light was off, and it's never off.",
+   "match": "and it's never off"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Mr. Daniels' porch light was off, and it's never off.",
+   "match": "never"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "Mr. Daniels' porch light was off, and it's never off.",
+   "match": "it's never off"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Biscuit was sitting in the window, looking pretty sad.",
+   "match": "was sitting in the window"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Biscuit was sitting in the window, looking pretty sad.",
+   "match": "looking pretty sad"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "She knocked.",
+   "match": "She knocked"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Sorry, I'm not much fun tonight.",
+   "match": "I'm not much fun"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "\"Sorry, I'm not much fun tonight.",
+   "match": "much fun"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "Jenny's flight got canceled, so no dinner this year.\"",
+   "match": "flight got canceled"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Jenny's flight got canceled, so no dinner this year.\"",
+   "match": "no dinner"
+  },
+  {
+   "code": "INT.what_N",
+   "sentence": "\"What dinner?\"",
+   "match": "What dinner"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Historians still argue about it.",
+   "match": "Historians still argue about it"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where does that come from?\"",
+   "match": "Where does that come from"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "It's done widely in the South, and everybody has their own story.",
+   "match": "It's done widely in the South"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It's done widely in the South, and everybody has their own story.",
+   "match": "everybody has their own story"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she finished explaining, he closed the laptop.",
+   "match": "When she finished explaining"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "When she finished explaining, he closed the laptop.",
+   "match": "finished explaining"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Say no more.",
+   "match": "Say no more"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I would never,\" Maya said.",
+   "match": "I would never"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "We're a little late.\" Maya said, \"Welcome to my life.\"",
+   "match": "We're a little late"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was one bag of black-eyed peas left, and a man was already reaching for it.",
+   "match": "There was one bag"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Sorry,\" Maya said, \"but my neighbor's whole year depends on that bag.\" The man laughed and handed it over.",
+   "match": "handed it over"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Sorry,\" Maya said, \"but my neighbor's whole year depends on that bag.\" The man laughed and handed it over.",
+   "match": "that bag"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's fine,\" Leo said.",
+   "match": "That's fine"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up with wet hair and asked, \"Where's the food?\"",
+   "match": "showed up"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Leo handed him a spoon.",
+   "match": "handed him a spoon"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Leo handed him a spoon.",
+   "match": "handed him a spoon"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Have some faith.\"",
+   "match": "some faith"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Then I'm eating the whole pot.\"",
+   "match": "I'm eating the whole pot"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Mr. Daniels never lets anyone use phones at the table, but tonight he made an exception.",
+   "match": "lets anyone use phones"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I love the notion that a bowl of peas can fix your whole year.",
+   "match": "can fix your whole year"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "Some traditions are worth preserving, even if it takes three neighbors and a spreadsheet.\"",
+   "match": "even if it takes three neighbors"
+  }
+ ]
+}

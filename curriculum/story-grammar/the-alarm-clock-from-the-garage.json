@@ -1,0 +1,246 @@
+{
+ "id": "the-alarm-clock-from-the-garage",
+ "text_hash": "d43cfdb944122838",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a theory.",
+   "match": "a theory"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya had a theory.",
+   "match": "Maya had a theory"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had a theory.",
+   "match": "Maya had a theory"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If she got up at six every morning, she'd finally stop running late.",
+   "match": "If she got up at six every morning"
+  },
+  {
+   "code": "SUBJ.PAST.AFF",
+   "sentence": "If she got up at six every morning, she'd finally stop running late.",
+   "match": "If she got up at six every morning, she'd finally stop running late"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "If she got up at six every morning, she'd finally stop running late.",
+   "match": "got up"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "If she got up at six every morning, she'd finally stop running late.",
+   "match": "stop running"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Honestly, it's possibly the best idea I've ever had,\" she told Leo.",
+   "match": "I've ever had"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Honestly, it's possibly the best idea I've ever had,\" she told Leo.",
+   "match": "idea I've ever had"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"Honestly, it's possibly the best idea I've ever had,\" she told Leo.",
+   "match": "it's possibly the best idea"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo had just gotten home from a night shift.",
+   "match": "Leo had just gotten home"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was eating eggs at the kitchen counter, still in his scrubs.",
+   "match": "He was eating eggs"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Your theory has one problem,\" he said.",
+   "match": "Your theory"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Your theory has one problem,\" he said.",
+   "match": "Your theory has one problem"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"You hit snooze nine times every day.\"",
+   "match": "You hit snooze nine times"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, that's true.\"",
+   "match": "that's true"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"But this time it's different.\"",
+   "match": "this time"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Management had just moved the team meeting up to 8:30, and her office in central Austin was twenty minutes away.",
+   "match": "moved the team meeting up"
+  },
+  {
+   "code": "CC",
+   "sentence": "She hit snooze, checked her email, and then it was 8:10.",
+   "match": "She hit snooze, checked her email, and then"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Maya, you look like you're running from a bear.\"",
+   "match": "you're running from a bear"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Maya, you look like you're running from a bear.\"",
+   "match": "like you're running from a bear"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Some mornings I'm just unable to get out of bed.",
+   "match": "I'm just unable"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Some mornings I'm just unable to get out of bed.",
+   "match": "Some mornings"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"Some mornings I'm just unable to get out of bed.",
+   "match": "get out of bed"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"Forty years of teaching, and I was never late.",
+   "match": "I was never late"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Forty years of teaching, and I was never late.",
+   "match": "never late"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Forty years of teaching, and I was never late.",
+   "match": "of teaching"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "You know why?",
+   "match": "You know why"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Put it across the room.",
+   "match": "Put it across the room"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Put it across the room.",
+   "match": "across the room"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "The clock had a layer of dust on it, and Biscuit sneezed when Maya blew it off.",
+   "match": "when Maya blew it off"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "That night, she put the clock on her dresser, as far from her bed as possible.",
+   "match": "as far from her bed as possible"
+  },
+  {
+   "code": "PERC.VI",
+   "sentence": "She watched the sun come up.",
+   "match": "watched the sun come up"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're awake?",
+   "match": "You're awake"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "\"Don't make it weird.\"",
+   "match": "make it weird"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "Honestly, that's the most sensible thing you've done all month.\"",
+   "match": "the most sensible thing"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Priya, who's always early, almost dropped her coffee.",
+   "match": "always early"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Priya, who's always early, almost dropped her coffee.",
+   "match": "who's always early"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Priya, who's always early, almost dropped her coffee.",
+   "match": "Priya, who's always early"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "Who are you"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "what did you do with Maya"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya had forgotten to turn it off.",
+   "match": "forgotten to turn it off"
+  },
+  {
+   "code": "VG",
+   "sentence": "At six in the morning, the clock started ringing.",
+   "match": "started ringing"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm so sorry!\"",
+   "match": "so sorry"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll turn it off, I promise.\"",
+   "match": "I'll turn it off"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll turn it off, I promise.\"",
+   "match": "I'll turn it off"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Later, Mr. Daniels asked how the clock was going.",
+   "match": "asked how the clock was going"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "At six, it rang like a fire truck.",
+   "match": "it rang"
+  }
+ ]
+}

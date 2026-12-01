@@ -12,7 +12,7 @@ Loaded into the database with `pnpm profiles:import`. Copied unchanged from
 
 Word levels: the Oxford level is used for every word in the Oxford 5000; CEFR-J (A1–B2) and
 Octanove (C1–C2) cover the remaining words. Multi-word headwords ("ice cream") are skipped because
-words are matched one by one. A custom list from `pnpm wordlist:import` is kept on re-import.
+words are matched one by one.
 
 Grammar item levels: the EGP column (Cambridge) is used first, then Core Inventory, then CEFR-J.
 21 items have no level in any column; their levels were assigned editorially in

@@ -1,18 +1,15 @@
 import {
-  sessionSchema,
   storyDetailSchema,
   storyListResponseSchema,
+  storyReadBodySchema,
   type StoryLevel,
 } from '@engt/shared';
-import { and, asc, eq, inArray, isNotNull, isNull, sql } from 'drizzle-orm';
+import { and, asc, eq, inArray, isNull } from 'drizzle-orm';
 import type { FastifyPluginAsyncZod } from 'fastify-type-provider-zod';
 import { z } from 'zod';
-import type { AppConfig } from '../../config/index.js';
 import type { Db } from '../../db/client.js';
-import { sessions, stories, units, vocabLevels } from '../../db/schema/index.js';
+import { stories, storyReads, units, vocabLevels } from '../../db/schema/index.js';
 import { AppError } from '../../lib/errors.js';
-import { createSessionForUnit } from '../sessions/create.js';
-import { toSession } from '../sessions/repository.js';
 import { cefrIndex, type CefrLevel } from '../wordlist/wordlist.js';
 import { storyWordCount } from './coverage.js';
 
@@ -34,25 +31,22 @@ async function levelsOf(db: Db, words: string[]): Promise<Map<string, CefrLevel>
   return result;
 }
 
-/** Reading stories and retelling (speaking) sessions. */
-export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> = (
-  app,
-  { db, config },
-) => {
+/** Reading stories (with the precomputed translation) and the learner's "read" marks. */
+export const storyRoutes: FastifyPluginAsyncZod<{ db: Db }> = (app, { db }) => {
   async function summaries(where?: ReturnType<typeof eq>) {
     const rows = await db
-      .select({ story: stories, unitTitle: units.title, unitOrder: units.order })
+      .select({
+        story: stories,
+        unitTitle: units.title,
+        unitOrder: units.order,
+        readAt: storyReads.readAt,
+      })
       .from(stories)
       .innerJoin(units, eq(units.id, stories.unitId))
+      .leftJoin(storyReads, eq(storyReads.storyId, stories.id))
       .where(and(isNull(stories.deletedAt), where))
       .orderBy(asc(stories.order));
-    const retells = await db
-      .select({ storyId: sessions.storyId, n: sql<number>`count(*)::int` })
-      .from(sessions)
-      .where(and(isNotNull(sessions.storyId), eq(sessions.status, 'ended')))
-      .groupBy(sessions.storyId);
-    const retellCount = new Map(retells.map((r) => [r.storyId, r.n]));
-    return rows.map(({ story, unitTitle, unitOrder }) => ({
+    return rows.map(({ story, unitTitle, unitOrder, readAt }) => ({
       row: story,
       summary: {
         id: story.id,
@@ -65,7 +59,7 @@ export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> =
         summary: story.summary,
         wordCount: storyWordCount(story.paragraphs),
         glossaryCount: story.glossary.length,
-        retells: retellCount.get(story.id) ?? 0,
+        readAt: readAt?.toISOString() ?? null,
       },
     }));
   }
@@ -100,26 +94,26 @@ export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> =
           ...g,
           level: levels.get(g.lemma.toLowerCase()) ?? null,
         })),
-        retellPoints: item.row.retellPoints,
-        questions: item.row.questions,
         translation: item.row.translation ?? null,
       };
     },
   );
 
-  /** Starts a retelling session: Part 2 style talk on the story, then a short discussion. */
-  app.post(
-    '/api/stories/:id/retell',
-    { schema: { params: z.object({ id: z.string() }), response: { 201: sessionSchema } } },
+  /** Marks a story as read (or not read); the reading path moves on to the next one. */
+  app.put(
+    '/api/stories/:id/read',
+    { schema: { params: z.object({ id: z.string() }), body: storyReadBodySchema } },
     async (request, reply) => {
       const story = await requireStory(request.params.id);
-      const row = await createSessionForUnit(
-        db,
-        config,
-        { mode: 'practice', unitId: story.unitId },
-        { topic: story.title, storyId: story.id, allowLocked: true },
-      );
-      return reply.status(201).send(toSession(row));
+      if (request.body.read) {
+        await db
+          .insert(storyReads)
+          .values({ storyId: story.id })
+          .onConflictDoNothing({ target: storyReads.storyId });
+      } else {
+        await db.delete(storyReads).where(eq(storyReads.storyId, story.id));
+      }
+      return reply.status(204).send();
     },
   );
 

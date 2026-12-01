@@ -1,0 +1,251 @@
+{
+ "id": "hungry-isnt-an-emergency",
+ "text_hash": "9effa8cd97328377",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm determined this time.",
+   "match": "I'm determined"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're the one who lives with the nurse, right?\" he said.",
+   "match": "You're the one"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Sunday morning, Maya picked up her phone and almost dropped it.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Don't tell me what it is.\"",
+   "match": "tell me"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is different.\"",
+   "match": "This is different"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Generally, she hated looking at that report, but this number made her smile.",
+   "match": "this number"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's an emergency!",
+   "match": "It's an emergency"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"Can you do me a favor?",
+   "match": "a favor"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The screen said, \"Your daily average this week: 9 hours, 12 minutes.\"",
+   "match": "The screen"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way.\"",
+   "match": "No way"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Sunday morning, Maya picked up her phone and almost dropped it.",
+   "match": "On Sunday morning"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nothing's gonna stop me.\"",
+   "match": "Nothing's gonna stop me"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "You frequently watch videos at breakfast.",
+   "match": "frequently"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"It was a really good mattress.\"",
+   "match": "really good"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "On the way, she noticed things she'd never seen before, like a mural on a garage and an outdoor market setting up for the weekend.",
+   "match": "never seen"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Then I'm keeping the passcode,\" said Sam, and he took the biggest slice.",
+   "match": "the biggest slice"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Then he hung up.",
+   "match": "hung up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Then she walked over to pick it up.",
+   "match": "pick it up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's right.",
+   "match": "It's right"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "You frequently watch videos at breakfast.",
+   "match": "You frequently watch videos"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It works great.\"",
+   "match": "It works great"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm keeping the limits,\" she said.",
+   "match": "I'm keeping the limits"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "It's been the same number for approximately thirty years.\"",
+   "match": "It's been the same number"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"It was a really good mattress.\"",
+   "match": "It was a really good mattress"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Sunday morning, Maya picked up her phone and almost dropped it.",
+   "match": "picked up her phone"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was making eggs at the stove.",
+   "match": "was making eggs"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "By Tuesday, she had tapped \"Ignore limit\" about ten times.",
+   "match": "she had tapped"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Nothing's gonna stop me.\"",
+   "match": "Nothing's gonna stop me"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Wait, you can call them?",
+   "match": "you can call them"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd advise you to set a limit.",
+   "match": "I'd advise you"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "She wanted to bury her phone in the couch.",
+   "match": "to bury her phone"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I even tried to guess your passcode.",
+   "match": "tried to guess your passcode"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"I'd advise you to set a limit.",
+   "match": "advise you to set a limit"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Generally, she hated looking at that report, but this number made her smile.",
+   "match": "hated looking at that report"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "Maya walked outside and found Mr. Daniels sitting on his porch with Biscuit.",
+   "match": "found Mr. Daniels sitting on his porch"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "She felt pretty content, spending less time on her phone and more time on real life.",
+   "match": "spending less time on her phone"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Set a passcode on my limits.",
+   "match": "Set a passcode on my limits"
+  },
+  {
+   "code": "CC",
+   "sentence": "She explained everything, and he laughed.",
+   "match": "She explained everything, and he laughed"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When I'm hungry, I just call Tony's Pizza.",
+   "match": "When I'm hungry"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Priya analyzed the numbers like they were a work project.",
+   "match": "like they were a work project"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"You're the one who lives with the nurse, right?\" he said.",
+   "match": "the one who lives with the nurse"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "On the way, she noticed things she'd never seen before, like a mural on a garage and an outdoor market setting up for the weekend.",
+   "match": "things she'd never seen before"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What do I get?\" Sam asked.",
+   "match": "What do I get"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you do me a favor?",
+   "match": "Can you do me a favor"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Don't tell me what it is.\"",
+   "match": "tell me what it is"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"You look upset,\" he said.",
+   "match": "You look upset"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya opened her delivery app.",
+   "match": "opened her delivery app"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "On Monday, she showed the report to Priya at work.",
+   "match": "showed the report to Priya"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "She explained everything, and he laughed.",
+   "match": "he laughed"
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": "the-turtle-in-the-creek",
+ "text_hash": "3f9c70625b171449",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Okay, I'm officially a turtle person now.\"",
+   "match": "I'm officially a turtle person"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's a victim of all this trash.\"",
+   "match": "He's a victim of all this trash"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"They don't make them like this anymore.\"",
+   "match": "make them like this"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was a turtle.",
+   "match": "It was a turtle"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's a real achievement, you guys.\"",
+   "match": "That's a real achievement"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"I've had this grabber for thirty years,\" he said.",
+   "match": "this grabber"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Priya was standing there with a clipboard and a big box of gloves.",
+   "match": "a clipboard and a big box of gloves"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "When she got to the park, about twenty people had already gathered by the water.",
+   "match": "the park"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "He loves to explore, and he was heading straight for some red berries.",
+   "match": "some red berries"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Priya was standing there with a clipboard and a big box of gloves.",
+   "match": "with a clipboard"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Mr. Daniels, there's something in there.",
+   "match": "something in there"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "She cut the plastic off very carefully.",
+   "match": "very carefully"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I never noticed.\"",
+   "match": "I never noticed"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Maya looked closer and stopped.",
+   "match": "looked closer"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Ten minutes later, a volunteer showed up with a soft box to transport the turtle.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "You can't simply pull it off.",
+   "match": "pull it off"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "He's a victim of all this trash.\"",
+   "match": "He's a victim"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I walk by here every day,\" Maya said.",
+   "match": "I walk by here every day"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Everybody has a role,\" Mr. Daniels said.",
+   "match": "Everybody has a role"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "He's acting a little slow, though.",
+   "match": "He's acting a little slow"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've had this grabber for thirty years,\" he said.",
+   "match": "I've had this grabber"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The traffic was terrible.\"",
+   "match": "The traffic was terrible"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Priya divided everybody into teams.",
+   "match": "Priya divided everybody into teams"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Priya was standing there with a clipboard and a big box of gloves.",
+   "match": "was standing"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Priya had printed the flyers for the creek cleanup on the office printer, and Maya found one on her desk on Friday.",
+   "match": "had printed"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "We'll watch his behavior for a week, and then we'll release him.\"",
+   "match": "we'll release him"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Ten minutes later, a volunteer showed up with a soft box to transport the turtle.",
+   "match": "to transport the turtle"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "He loves to explore, and he was heading straight for some red berries.",
+   "match": "loves to explore"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "A few minutes later, Biscuit started barking at a pile of branches.",
+   "match": "started barking"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Wait.",
+   "match": "Wait"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Honestly, I thought it was going to be boring,\" Maya said.",
+   "match": "was going to be boring"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "You can't simply pull it off.",
+   "match": "can't simply pull it off"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "You might hurt him more.\"",
+   "match": "might hurt him more"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll be there,\" Maya said.",
+   "match": "I'll be there"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There were chip bags, bottles, and even a rusty pipe.",
+   "match": "There were chip bags"
+  },
+  {
+   "code": "CC",
+   "sentence": "The creek was narrow here, and trash was stuck in the tree roots.",
+   "match": "The creek was narrow here, and trash"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"I'll believe it when I see it.\"",
+   "match": "when I see it"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Pollution builds up slowly, till suddenly it's a big problem.\"",
+   "match": "till suddenly it's a big problem"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Honestly, I thought it was going to be boring,\" Maya said.",
+   "match": "I thought it was going to be boring"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya looked closer and stopped.",
+   "match": "Maya looked closer and stopped"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Those look poisonous!\"",
+   "match": "Those look poisonous"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Priya divided everybody into teams.",
+   "match": "Priya divided everybody into teams"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Mr. Daniels gave him a treat.",
+   "match": "Mr. Daniels gave him a treat"
+  }
+ ]
+}

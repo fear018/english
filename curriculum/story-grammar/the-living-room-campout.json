@@ -1,0 +1,196 @@
+{
+ "id": "the-living-room-campout",
+ "text_hash": "1500bf16225bd58a",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam called on Thursday night.",
+   "match": "Sam called on Thursday night"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam called on Thursday night.",
+   "match": "on Thursday night"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Sam called on Thursday night.",
+   "match": "Sam called"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Hey, what are you doing this weekend?",
+   "match": "what are you doing this weekend"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Hey, what are you doing this weekend?",
+   "match": "are you doing"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Hey, what are you doing this weekend?",
+   "match": "this weekend"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Also, I need a favor.\"",
+   "match": "I need a favor"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Also, I need a favor.\"",
+   "match": "I need a favor"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Also, I need a favor.\"",
+   "match": "a favor"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Friday, Maya checked the weather.",
+   "match": "the weather"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"What is it?\"",
+   "match": "What is it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Can I borrow your tent?",
+   "match": "Can I borrow your tent"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I borrow your tent?",
+   "match": "Can I borrow your tent"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Can I borrow your tent?",
+   "match": "your tent"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm broke, so one night at the state park is going to be my vacation.\"",
+   "match": "I'm broke"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "I'm broke, so one night at the state park is going to be my vacation.\"",
+   "match": "is going to be my vacation"
+  },
+  {
+   "code": "CC",
+   "sentence": "I want to book a real vacation, but I keep looking at flights and closing the tab.",
+   "match": "but I keep looking"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I want to book a real vacation, but I keep looking at flights and closing the tab.",
+   "match": "I want to book"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "I want to book a real vacation, but I keep looking at flights and closing the tab.",
+   "match": "keep looking at flights"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "The airline site changes the price every time I refresh, and every departure is at 5 a.m. or midnight.\"",
+   "match": "The airline site changes the price"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"Sounds rough.",
+   "match": "Sounds rough"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why?\"",
+   "match": "Why"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"It's supposed to rain, and the temperature's going down to thirty-eight on Saturday night.\"",
+   "match": "going down"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's pretty obvious.",
+   "match": "That's pretty obvious"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everybody knows that.\"",
+   "match": "Everybody knows that"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels was watering his plants next door while they were talking in the driveway.",
+   "match": "was watering his plants"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Mr. Daniels was watering his plants next door while they were talking in the driveway.",
+   "match": "while they were talking"
+  },
+  {
+   "code": "PPO",
+   "sentence": "His dog, Biscuit, was lying next to him.",
+   "match": "next to him"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Tell you what, put the tent up in my backyard.",
+   "match": "put the tent up"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Use the thick novel,\" he said.",
+   "match": "Use the thick novel"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"He's frequently asleep on the job,\" Mr. Daniels said, \"but he means well.\"",
+   "match": "He's frequently asleep"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When Maya got home around ten, Sam had already set up the tent in Mr. Daniels' backyard with string lights all around it.",
+   "match": "When Maya got home around ten"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "When Maya got home around ten, Sam had already set up the tent in Mr. Daniels' backyard with string lights all around it.",
+   "match": "had already set up the tent"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "\"I've been trying to finish that one for ten years.\"",
+   "match": "I've been trying to finish that one"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "They put the tent in the middle of his living room and held down the corners with his heaviest ones.",
+   "match": "his heaviest ones"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "They put the tent in the middle of his living room and held down the corners with his heaviest ones.",
+   "match": "heaviest ones"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"It's warmer, too,\" Maya said.",
+   "match": "It's warmer"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "But I'll bring the tent.\"",
+   "match": "I'll bring the tent"
+  }
+ ]
+}

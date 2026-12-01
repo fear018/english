@@ -1,0 +1,176 @@
+{
+ "id": "the-so-called-like-new-bike",
+ "text_hash": "f19e1b2bcf3118b5",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam called Maya at nine on Saturday morning.",
+   "match": "Sam called Maya"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam called Maya at nine on Saturday morning.",
+   "match": "at nine on Saturday morning"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"I got the job!\" he said.",
+   "match": "the job"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "But it's across town, and I don't have a car.\"",
+   "match": "a car"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's full-time, all summer.",
+   "match": "It's full-time"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's full-time, all summer.",
+   "match": "It's full-time"
+  },
+  {
+   "code": "CC",
+   "sentence": "But it's across town, and I don't have a car.\"",
+   "match": "and"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you come with me?",
+   "match": "Can you come with me?"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Can you come with me?",
+   "match": "with me"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're better at this stuff.\"",
+   "match": "You're better at this stuff"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "You're better at this stuff.\"",
+   "match": "this stuff"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya grabbed her keys.",
+   "match": "her keys"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was running late, as usual, and she hadn't even put on any makeup, but she drove over anyway.",
+   "match": "was running late"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She was running late, as usual, and she hadn't even put on any makeup, but she drove over anyway.",
+   "match": "hadn't even put on any makeup"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "She was running late, as usual, and she hadn't even put on any makeup, but she drove over anyway.",
+   "match": "any makeup"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "She was running late, as usual, and she hadn't even put on any makeup, but she drove over anyway.",
+   "match": "drove over"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The seller was a guy named Rick who called himself a bike dealer.",
+   "match": "The seller was a guy"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "The seller was a guy named Rick who called himself a bike dealer.",
+   "match": "named Rick"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "The seller was a guy named Rick who called himself a bike dealer.",
+   "match": "who called himself a bike dealer"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "The seller was a guy named Rick who called himself a bike dealer.",
+   "match": "himself"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Look at that,\" Sam said.",
+   "match": "Look at that"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "And the chain is really rusty.\"",
+   "match": "really rusty"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "Sam openly told Rick he only had a hundred bucks total.",
+   "match": "told Rick he only had a hundred bucks"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's think about it,\" she said, and they walked outside.",
+   "match": "Let's think about it"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Right there on the sidewalk was Mr. Daniels, walking Biscuit.",
+   "match": "walking Biscuit"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He fixes up used bikes.",
+   "match": "He fixes up used bikes"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "He fixes up used bikes.",
+   "match": "used bikes"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "I bought mine there thirty years ago, and it still works.\"",
+   "match": "mine"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya typed back: \"Pay me back with tacos.\"",
+   "match": "Pay me back"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll take the basket.\"",
+   "match": "I'll take the basket"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll take the basket.\"",
+   "match": "I'll take the basket"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Hank was so happy that he threw in a one-liter water bottle for free.",
+   "match": "so happy that he threw in"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Then he gave Biscuit a bacon-flavor treat, and Biscuit practically fell in love with him.",
+   "match": "he gave Biscuit a bacon-flavor treat"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Best ninety-five bucks ever,\" Sam wrote.",
+   "match": "Best ninety-five bucks ever"
+  }
+ ]
+}

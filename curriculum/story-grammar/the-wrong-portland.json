@@ -1,0 +1,221 @@
+{
+ "id": "the-wrong-portland",
+ "text_hash": "c12a1065063db7f0",
+ "items": [
+  {
+   "code": "DT.the",
+   "sentence": "Maya got to the Austin airport with ten minutes to spare.",
+   "match": "the Austin airport"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya got to the Austin airport with ten minutes to spare.",
+   "match": "with ten minutes"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya got to the Austin airport with ten minutes to spare.",
+   "match": "got to the Austin airport"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "For once, she wasn't running late!",
+   "match": "wasn't running late"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "She was really proud of herself.",
+   "match": "She was really proud"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "She was really proud of herself.",
+   "match": "really proud"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "She was really proud of herself.",
+   "match": "herself"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She'd booked the whole trip on her own, and she hadn't even used a travel agent.",
+   "match": "She'd booked the whole trip"
+  },
+  {
+   "code": "CC",
+   "sentence": "She'd booked the whole trip on her own, and she hadn't even used a travel agent.",
+   "match": "and she hadn't even used"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "She'd booked the whole trip on her own, and she hadn't even used a travel agent.",
+   "match": "a travel agent"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her friend Priya had flown out the previous day, and the two of them were going to hike together all weekend.",
+   "match": "Her friend Priya"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Her friend Priya had flown out the previous day, and the two of them were going to hike together all weekend.",
+   "match": "the two of them"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Her friend Priya had flown out the previous day, and the two of them were going to hike together all weekend.",
+   "match": "flown out"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Her friend Priya had flown out the previous day, and the two of them were going to hike together all weekend.",
+   "match": "were going to hike"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "She jumped in a taxi and showed the driver her hotel reservation.",
+   "match": "showed the driver her hotel reservation"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're gonna love it.\"",
+   "match": "You're gonna love it"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There were boats everywhere.",
+   "match": "There were boats everywhere"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's a lot of water for a mountain trip,\" she thought.",
+   "match": "That's a lot of water"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was Priya.",
+   "match": "It was Priya"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm sending you an update from the trail.",
+   "match": "I'm sending you an update"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm sending you an update from the trail.",
+   "match": "I'm sending you an update"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where are you?\"",
+   "match": "Where are you"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think I see a port.\"",
+   "match": "I think I see a port"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Maya, what's your destination?\"",
+   "match": "what's your destination"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Priya was laughing so hard she could barely talk.",
+   "match": "so hard she could barely talk"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Priya was laughing so hard she could barely talk.",
+   "match": "could barely talk"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Maya felt really uncomfortable.",
+   "match": "felt really uncomfortable"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "It had never occurred to her to check the state.",
+   "match": "had never occurred"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's be practical.",
+   "match": "Let's be practical"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Book a flight for tomorrow morning, and tonight, eat a lobster roll for me.\"",
+   "match": "Book a flight for tomorrow morning"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "A man named Frank was hanging photos on the wall.",
+   "match": "man named Frank"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "He was a retired architect, about seventy, and he'd come in on a motorcycle.",
+   "match": "retired architect"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"That's the best kind of trip.\" He told her he'd traveled alone to forty countries.",
+   "match": "He told her he'd traveled alone"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"That's the best kind of trip.\" He told her he'd traveled alone to forty countries.",
+   "match": "the best kind of trip"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "\"I got lost all the time.",
+   "match": "got lost"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"So how was Maine?\" Priya asked.",
+   "match": "how was Maine"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Don't tell anyone.",
+   "match": "anyone"
+  },
+  {
+   "code": "SUBJ.wish_PASTPF",
+   "sentence": "I wish you'd been there, though.",
+   "match": "I wish you'd been there"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"That's the nicest thing you've said all week,\" Priya said.",
+   "match": "you've said all week"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"That's the nicest thing you've said all week,\" Priya said.",
+   "match": "thing you've said"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "Next time, I'll book.\"",
+   "match": "I'll book"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"But no more jokes about how easily I get lost.\"",
+   "match": "no more jokes"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"All that drama for a lobster roll?\"",
+   "match": "All that drama"
+  }
+ ]
+}

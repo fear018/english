@@ -1,0 +1,311 @@
+{
+ "id": "seventy-years-old-and-undefeated",
+ "text_hash": "a8f0e6664c30233f",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Sam, I'm seventy.\"",
+   "match": "I'm seventy"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's seventy!\"",
+   "match": "He's seventy"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "And it was true.",
+   "match": "it was true"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the whole point!",
+   "match": "That's the whole point"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Dude, this is unacceptable!",
+   "match": "this is unacceptable"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "That's how he ended up on Mr. Daniels's porch, with Biscuit sniffing his shoe.",
+   "match": "his shoe"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She looked at Mr. Daniels and froze.",
+   "match": "She looked at Mr. Daniels"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Winners get a medal and a $100 gift card.\"",
+   "match": "a medal and a $100 gift card"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Sam was broke again, so when he saw the flyer at the community center, he stopped.",
+   "match": "the flyer at the community center"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "They practiced all week at the park.",
+   "match": "at the park"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody will expect anything from you.\"",
+   "match": "Nobody will expect anything from you"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "You never turned in your essay on time.\"",
+   "match": "never turned in your essay"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Maya was laughing so hard she almost dropped her ice cream.",
+   "match": "so hard"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "\"That's not as flattering as you think it is.\" Mr. Daniels sighed.",
+   "match": "as flattering as you think it is"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "He needed a partner, and every friend he asked had a better excuse than the last one.",
+   "match": "a better excuse than the last one"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "One of them made a remark Sam didn't love.",
+   "match": "Sam didn't love"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya showed up on Thursday with coffee and stayed to watch.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Word got around fast.",
+   "match": "got around"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Sam, I'm seventy.\"",
+   "match": "I'm seventy"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Winners get a medal and a $100 gift card.\"",
+   "match": "Winners get a medal"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"He's improving,\" she said.",
+   "match": "He's improving"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The referee was a woman with a clipboard.",
+   "match": "The referee was a woman"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "He needed a partner, and every friend he asked had a better excuse than the last one.",
+   "match": "He needed a partner"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was laughing so hard she almost dropped her ice cream.",
+   "match": "Maya was laughing so hard"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Nobody will expect anything from you.\"",
+   "match": "Nobody will expect anything"
+  },
+  {
+   "code": "TA.FUTPRG.AFF",
+   "sentence": "\"So,\" Maya said, \"what are you gonna do with a hundred dollars, Sam?\"",
+   "match": "what are you gonna do"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Sam wanted to strike the ball as hard as he could.",
+   "match": "to strike the ball"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Sam wanted to strike the ball as hard as he could.",
+   "match": "wanted to strike the ball"
+  },
+  {
+   "code": "TO.VV_not_to_do",
+   "sentence": "By the semifinal, half the crowd was cheering for \"Grandpa,\" and Mr. Daniels pretended not to hear it.",
+   "match": "pretended not to hear it"
+  },
+  {
+   "code": "TO.not_to_do",
+   "sentence": "\"Only if you promise not to run,\" Sam said.",
+   "match": "promise not to run"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "At first, Mr. Daniels hit the ball into the net every single time, and Sam couldn't stop laughing.",
+   "match": "couldn't stop laughing"
+  },
+  {
+   "code": "VG",
+   "sentence": "The guys kept running back and forth, getting louder and angrier, while Mr. Daniels dropped the ball right in front of the net.",
+   "match": "getting louder and angrier"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Forty years of teaching teenagers gives you a lot of patience,\" he said.",
+   "match": "Forty years of teaching teenagers"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Take it easy on Grandpa, man.\"",
+   "match": "Take it easy on Grandpa"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can hear you,\" Mr. Daniels said, very calmly.",
+   "match": "I can hear you"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Sam wanted to strike the ball as hard as he could.",
+   "match": "as hard as he could"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll do my best.\"",
+   "match": "I'll do my best"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"So,\" Maya said, \"what are you gonna do with a hundred dollars, Sam?\"",
+   "match": "what are you gonna do"
+  },
+  {
+   "code": "CC",
+   "sentence": "He needed a partner, and every friend he asked had a better excuse than the last one.",
+   "match": "He needed a partner, and"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "\"He's improving,\" she said.",
+   "match": "he said"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Sam was broke again, so when he saw the flyer at the community center, he stopped.",
+   "match": "when he saw the flyer"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Only if you promise not to run,\" Sam said.",
+   "match": "Only if you promise not to run"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Mr. Daniels couldn't run, so he adapted.",
+   "match": "Mr. Daniels couldn't run, so he adapted"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "She ran in with ice cream that was already starting to melt, just as the first match started.",
+   "match": "just as the first match started"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "She ran in with ice cream that was already starting to melt, just as the first match started.",
+   "match": "ice cream that was already starting to melt"
+  },
+  {
+   "code": "PREL.which",
+   "sentence": "Danielle handed them the medals and a certificate with their names spelled right, which Mr. Daniels checked twice.",
+   "match": "which Mr. Daniels checked twice"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "He needed a partner, and every friend he asked had a better excuse than the last one.",
+   "match": "every friend he asked"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Danielle handed them the medals and a certificate with their names spelled right, which Mr. Daniels checked twice.",
+   "match": "which Mr. Daniels checked twice"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"Hard is easy.",
+   "match": "Hard is easy"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He needed a partner, and every friend he asked had a better excuse than the last one.",
+   "match": "He needed a partner"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Forty years of teaching teenagers gives you a lot of patience,\" he said.",
+   "match": "gives you a lot of patience"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "She looked at Mr. Daniels and froze.",
+   "match": "She looked at Mr. Daniels and froze"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Pickleball?\" Mr. Daniels said.",
+   "match": "Mr. Daniels said"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"So,\" Maya said, \"what are you gonna do with a hundred dollars, Sam?\"",
+   "match": "what are you gonna do with a hundred dollars"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "But I'm not running.\"",
+   "match": "I'm not running"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "He needed a partner, and every friend he asked had a better excuse than the last one.",
+   "match": "the last one"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "That's how he ended up on Mr. Daniels's porch, with Biscuit sniffing his shoe.",
+   "match": "Biscuit sniffing his shoe"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Their opponents were two college guys in matching shirts.",
+   "match": "matching shirts"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Their opponents were two college guys in matching shirts.",
+   "match": "matching shirts"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Okay, you can't say that during a tournament,\" she said, laughing.",
+   "match": "she said, laughing"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Forty years of teaching teenagers gives you a lot of patience,\" he said.",
+   "match": "gives you a lot of patience"
+  }
+ ]
+}

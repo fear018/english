@@ -1,0 +1,221 @@
+{
+ "id": "the-box-in-the-storage-closet",
+ "text_hash": "9901cd06ecffb43a",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm a prisoner again?\"",
+   "match": "I'm a prisoner"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"That's what happens when you're not a businessman,\" Sam said.",
+   "match": "you're not a businessman"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was looking for her winter coat in the storage closet when she found a dusty box.",
+   "match": "her winter coat"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Mom stepped on them every day.\"",
+   "match": "stepped on them"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"So that's the real reason,\" Maya said.",
+   "match": "that's the real reason"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Oh, I love this game.",
+   "match": "this game"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya was looking for her winter coat in the storage closet when she found a dusty box.",
+   "match": "a dusty box"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya was looking for her winter coat in the storage closet when she found a dusty box.",
+   "match": "the storage closet"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Inside were some colored pencils, a bag of plastic army men, a toy sailor, and a remote-control helicopter with no batteries.",
+   "match": "some colored pencils"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Inside were some colored pencils, a bag of plastic army men, a toy sailor, and a remote-control helicopter with no batteries.",
+   "match": "no batteries"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya was looking for her winter coat in the storage closet when she found a dusty box.",
+   "match": "in the storage closet"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Maya got nervous and made up a new rule: nobody pays rent on her street.",
+   "match": "nobody pays rent"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Never forget the importance of the orange properties,\" he said, and he bought all three.",
+   "match": "Never forget"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He picked up a plastic soldier and laughed.",
+   "match": "picked up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "I used to line these up all over the living room.",
+   "match": "line these up"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"You want fake money.\"",
+   "match": "You want fake money"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "At the very bottom was their old board game.",
+   "match": "was their old board game"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam came right over.",
+   "match": "Sam came right over"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was looking for her winter coat in the storage closet when she found a dusty box.",
+   "match": "was looking for her winter coat"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had left the front door open again.",
+   "match": "had left"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll pay you back in game money.\"",
+   "match": "I'll pay you back"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "I've got nothing else to do.",
+   "match": "to do"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "I've got nothing else to do.",
+   "match": "nothing else to do"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come look at this!\"",
+   "match": "Come look at this"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's play.",
+   "match": "Let's play"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Finally, a currency I can afford!\"",
+   "match": "I can afford"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "I used to line these up all over the living room.",
+   "match": "used to line"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"And she'd punish us by taking the helicopter away,\" Maya said.",
+   "match": "she'd punish us"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll pay you back in game money.\"",
+   "match": "I'll pay you back"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Here's some financial advice,\" Maya said.",
+   "match": "Here's some financial advice"
+  },
+  {
+   "code": "CC",
+   "sentence": "He reached into the bank and slid an extra bill into his pile.",
+   "match": "reached into the bank and slid"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya was looking for her winter coat in the storage closet when she found a dusty box.",
+   "match": "when she found a dusty box"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "We played outside until the streetlights came on.",
+   "match": "until the streetlights came on"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Inside were some colored pencils, a bag of plastic army men, a toy sailor, and a remote-control helicopter with no batteries.",
+   "match": "colored pencils"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"That's what happens when you're not a businessman,\" Sam said.",
+   "match": "what happens"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"The one you broke in two days.\"",
+   "match": "The one you broke"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "Sam bought every property he landed on.",
+   "match": "he landed on"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"And she'd punish us by taking the helicopter away,\" Maya said.",
+   "match": "by taking the helicopter away"
+  },
+  {
+   "code": "PERC.VI",
+   "sentence": "\"I once saw a marriage almost end over this game,\" Mr. Daniels said.",
+   "match": "saw a marriage almost end"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you lend me twenty bucks for pizza?\"",
+   "match": "Can you lend me twenty bucks"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "Can I sit down?\"",
+   "match": "Can I sit down"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He picked up a plastic soldier and laughed.",
+   "match": "picked up a plastic soldier"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Can you lend me twenty bucks for pizza?\"",
+   "match": "lend me twenty bucks"
+  }
+ ]
+}

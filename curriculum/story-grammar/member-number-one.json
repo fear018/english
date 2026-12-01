@@ -1,0 +1,241 @@
+{
+ "id": "member-number-one",
+ "text_hash": "ff453e80bafde7d4",
+ "items": [
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Maya's favorite place in Austin is a little café called Casa Luna, three blocks from her apartment.",
+   "match": "is a little café"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya's favorite place in Austin is a little café called Casa Luna, three blocks from her apartment.",
+   "match": "a little café"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Rosa, the owner, moved here from Oaxaca as an immigrant twenty years ago, and she still makes everything herself.",
+   "match": "the owner"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya's favorite place in Austin is a little café called Casa Luna, three blocks from her apartment.",
+   "match": "in Austin"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya's favorite place in Austin is a little café called Casa Luna, three blocks from her apartment.",
+   "match": "her apartment"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Maya's favorite place in Austin is a little café called Casa Luna, three blocks from her apartment.",
+   "match": "café called Casa Luna"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Rosa, the owner, moved here from Oaxaca as an immigrant twenty years ago, and she still makes everything herself.",
+   "match": "moved here from Oaxaca"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Rosa, the owner, moved here from Oaxaca as an immigrant twenty years ago, and she still makes everything herself.",
+   "match": "she still makes everything herself"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Rosa, the owner, moved here from Oaxaca as an immigrant twenty years ago, and she still makes everything herself.",
+   "match": "herself"
+  },
+  {
+   "code": "CC",
+   "sentence": "Rosa, the owner, moved here from Oaxaca as an immigrant twenty years ago, and she still makes everything herself.",
+   "match": "and she still makes"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Rosa, the owner, moved here from Oaxaca as an immigrant twenty years ago, and she still makes everything herself.",
+   "match": "everything"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "That night she told Leo, who was making eggs for dinner.",
+   "match": "was making eggs for dinner"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's wrong?\" Maya asked.",
+   "match": "What's wrong"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"The landlord's raising my rent by forty percent.",
+   "match": "landlord's raising my rent"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's a big new development going up next door, and he wants to cash in.\"",
+   "match": "There's a big new development"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "There's a big new development going up next door, and he wants to cash in.\"",
+   "match": "development going up next door"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "There's a big new development going up next door, and he wants to cash in.\"",
+   "match": "wants to cash in"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Priya picked up on the first ring.",
+   "match": "picked up"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "\"Honestly, I don't know if I can handle it.\"",
+   "match": "know if I can handle it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Honestly, I don't know if I can handle it.\"",
+   "match": "I can handle it"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Maya was so upset she forgot to be late for work.",
+   "match": "so upset she forgot"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Maya was so upset she forgot to be late for work.",
+   "match": "so upset"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was so upset she forgot to be late for work.",
+   "match": "Maya was so upset"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "That night she told Leo, who was making eggs for dinner.",
+   "match": "who was making eggs"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's the best part of our neighborhood!\"",
+   "match": "It's the best part"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "It's the best part of our neighborhood!\"",
+   "match": "the best part"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Call Priya,\" Leo said.",
+   "match": "Call Priya"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"She loves a project.\"",
+   "match": "She loves a project"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When he heard the news, he put down his coffee.",
+   "match": "When he heard the news"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Give them something they actually want to join.\"",
+   "match": "Give them something"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Give them something they actually want to join.\"",
+   "match": "them"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Give them something they actually want to join.\"",
+   "match": "something they actually want to join"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"I'm not good at asking people for money.\"",
+   "match": "at asking people for money"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm in.\"",
+   "match": "I'm in"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's try.\"",
+   "match": "Let's try"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"That's the best deal I've ever seen,\" Sam said.",
+   "match": "I've ever seen"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the best deal I've ever seen,\" Sam said.",
+   "match": "That's the best deal"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "He was broke, as always, so Rosa was flexible and gave students a five-dollar rate.",
+   "match": "always"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "But then Mr. Daniels walked in with Biscuit and a printed list of every name.",
+   "match": "a printed list"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "In the end, he agreed to a much smaller increase if Rosa signed a three-year lease.",
+   "match": "if Rosa signed a three-year lease"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "In the end, he agreed to a much smaller increase if Rosa signed a three-year lease.",
+   "match": "much smaller increase"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "In the end, he agreed to a much smaller increase if Rosa signed a three-year lease.",
+   "match": "much smaller increase"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"You never paid,\" Priya said.",
+   "match": "never paid"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "Maya, you're member number forty-one.\"",
+   "match": "you're member number"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Then I'm gonna have to start getting here earlier,\" Maya said.",
+   "match": "I'm gonna have to start"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Then I'm gonna have to start getting here earlier,\" Maya said.",
+   "match": "have to start"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"Then I'm gonna have to start getting here earlier,\" Maya said.",
+   "match": "start getting here earlier"
+  }
+ ]
+}

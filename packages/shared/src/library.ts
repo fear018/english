@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { cefrLevelSchema } from './knowledge.js';
+import { cefrLevelSchema } from './curriculum.js';
 import { storyLevelSchema } from './stories.js';
 
 /* ---------- Words: the Oxford 5000 and the stories they occur in ---------- */

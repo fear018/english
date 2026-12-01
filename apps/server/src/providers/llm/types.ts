@@ -19,7 +19,6 @@ export interface LlmRequest {
   timeoutMs?: number;
   /** Mark the system prompt for prompt caching (long, identical system prompts in batch jobs). */
   cacheSystem?: boolean;
-  sessionId?: string;
 }
 
 export interface LlmClient {
@@ -66,7 +65,6 @@ export interface LlmCallLogEntry {
   latencyMs: number;
   success: boolean;
   errorMessage?: string;
-  sessionId?: string;
 }
 
 export interface LlmCallLogger {

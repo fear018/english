@@ -1,0 +1,211 @@
+{
+ "id": "maya-plays-rugby",
+ "text_hash": "72fee68fb4866ab8",
+ "items": [
+  {
+   "code": "DT.the",
+   "sentence": "Maya saw the flyer at her favorite coffee shop on Tuesday.",
+   "match": "the flyer"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya saw the flyer at her favorite coffee shop on Tuesday.",
+   "match": "her favorite coffee shop"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya saw the flyer at her favorite coffee shop on Tuesday.",
+   "match": "at her favorite coffee shop"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya saw the flyer at her favorite coffee shop on Tuesday.",
+   "match": "Maya saw the flyer"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya saw the flyer at her favorite coffee shop on Tuesday.",
+   "match": "Maya saw the flyer"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No experience needed.\"",
+   "match": "No experience needed"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "She took a picture with her phone.",
+   "match": "a picture"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was already smiling.",
+   "match": "was already smiling"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "That night, her brother Sam came over to raid her fridge.",
+   "match": "came over"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "That night, her brother Sam came over to raid her fridge.",
+   "match": "to raid her fridge"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm fairly fast, though.",
+   "match": "I'm fairly fast"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"I'm fairly fast, though.",
+   "match": "I'm fairly fast"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I run for the bus every single morning.\"",
+   "match": "I run for the bus"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "I just have to fill out an application online.\"",
+   "match": "have to fill out"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Is there food?\"",
+   "match": "Is there food"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll come anyway.",
+   "match": "I'll come anyway"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "On Saturday, Maya was late, of course.",
+   "match": "Maya was late"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "She ran across the park with her shoes untied and got to the field just as everyone was lining up.",
+   "match": "just as everyone was lining up"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I didn't know you played.\"",
+   "match": "I didn't know you played"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "Mainly I just got hit a lot.\" He laughed.",
+   "match": "I just got hit a lot"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Go on, have fun.\"",
+   "match": "have fun"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "The coach, a woman named Kim, handed out headgear.",
+   "match": "a woman named Kim"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "Maya couldn't fasten hers.",
+   "match": "fasten hers"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's upside down,\" Sam said.",
+   "match": "It's upside down"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "That explains why I can't see.\"",
+   "match": "explains why I can't see"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"You can only pass the ball backward.\"",
+   "match": "You can only pass"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Biscuit barked like he agreed.",
+   "match": "like he agreed"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody could catch her.",
+   "match": "Nobody could catch her"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She kept going and scored.",
+   "match": "kept going"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"I felt that impact in my teeth,\" Sam said.",
+   "match": "that impact"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm gonna suffer tomorrow.\"",
+   "match": "I'm gonna suffer"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Honestly, you were simply too fast for us,\" Coach Kim told Maya.",
+   "match": "too fast"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"I'm the one who got flattened,\" Sam protested, \"and nobody's talking about me!\"",
+   "match": "the one who got flattened"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm the one who got flattened,\" Sam protested, \"and nobody's talking about me!\"",
+   "match": "nobody's talking about me"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "That was really generous of her, and Sam looked at Maya like she'd lied to him.",
+   "match": "she'd lied to him"
+  },
+  {
+   "code": "SUBJ.as_if.though_PASTPF",
+   "sentence": "That was really generous of her, and Sam looked at Maya like she'd lied to him.",
+   "match": "like she'd lied to him"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"You said there wouldn't be food!\"",
+   "match": "You said there wouldn't be food"
+  },
+  {
+   "code": "EX.there.MD.AFF",
+   "sentence": "\"You said there wouldn't be food!\"",
+   "match": "there wouldn't be food"
+  },
+  {
+   "code": "RBREL",
+   "sentence": "\"I like a sport where you run, get muddy, and shake hands after.\"",
+   "match": "a sport where you run"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "She was so early that nobody else was there.",
+   "match": "so early that nobody else was there"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "Who are you?\"",
+   "match": "Who are you"
+  }
+ ]
+}

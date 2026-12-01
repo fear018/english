@@ -1,0 +1,311 @@
+{
+ "id": "rocky-the-armadillo",
+ "text_hash": "02e7f7d4b0d1e232",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm kind of scared, though.",
+   "match": "I'm kind of scared"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's an ER nurse, so he had advice right away.",
+   "match": "He's an ER nurse"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"I need money for my textbooks.\"",
+   "match": "my textbooks"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Yeah, but everybody wants me to work nights, and I hardly ever wake up before ten.\"",
+   "match": "wants me to work"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "Is that a terrible idea?\"",
+   "match": "Is that a terrible idea"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Is that a terrible idea?\"",
+   "match": "a terrible idea"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The baseball team needs someone to wear the mascot costume.",
+   "match": "The baseball team"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way.",
+   "match": "No way"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "Then another text came in: \"Also, here's forty dollars.",
+   "match": "another text"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "\"I need money for my textbooks.\"",
+   "match": "for my textbooks"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Nobody sees your face.",
+   "match": "Nobody sees your face"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Yeah, but everybody wants me to work nights, and I hardly ever wake up before ten.\"",
+   "match": "hardly ever wake up"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "The stadium was really crowded.",
+   "match": "really crowded"
+  },
+  {
+   "code": "RB.NEG.QU",
+   "sentence": "\"Yeah, but everybody wants me to work nights, and I hardly ever wake up before ten.\"",
+   "match": "hardly ever wake up"
+  },
+  {
+   "code": "COMP.INFER",
+   "sentence": "\"That was the best thing I've seen all season,\" she said.",
+   "match": "the best thing"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"That was the best thing I've seen all season,\" she said.",
+   "match": "the best thing"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "It was way too big.",
+   "match": "too big"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Okay, don't hang up,\" he said.",
+   "match": "hang up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"Yeah, but everybody wants me to work nights, and I hardly ever wake up before ten.\"",
+   "match": "wake up"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I need money for my textbooks.\"",
+   "match": "I need money"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "The baseball team needs someone to wear the mascot costume.",
+   "match": "needs someone"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"That was the best thing I've seen all season,\" she said.",
+   "match": "I've seen"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The stadium was really crowded.",
+   "match": "was really crowded"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam called Maya on a Sunday night.",
+   "match": "called Maya"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was cooking dinner when Maya told him.",
+   "match": "was cooking dinner"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "The kid was upset because he'd dropped his ice cream.",
+   "match": "he'd dropped his ice cream"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll come to the first game and support you.\"",
+   "match": "I'll come"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "The baseball team needs someone to wear the mascot costume.",
+   "match": "to wear the mascot costume"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "On Saturday, Sam got to the stadium two hours early.",
+   "match": "got to the stadium"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"Yeah, but everybody wants me to work nights, and I hardly ever wake up before ten.\"",
+   "match": "wants me to work nights"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"He can't see anything in that head,\" Maya said, laughing.",
+   "match": "laughing"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "She loved her brother, but she was tired of being his bank.",
+   "match": "tired of being his bank"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "The boy stared, and then he started laughing.",
+   "match": "started laughing"
+  },
+  {
+   "code": "VG.being_VN",
+   "sentence": "She loved her brother, but she was tired of being his bank.",
+   "match": "of being his bank"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "A few minutes later, Rocky noticed a little boy crying.",
+   "match": "noticed a little boy crying"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "Be brave.",
+   "match": "Be brave"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Drink water whenever you can.",
+   "match": "Drink water"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I just can't afford them.\"",
+   "match": "can't afford them"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll come to the first game and support you.\"",
+   "match": "I'll come to the first game"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "And you'd get paid to goof around.\"",
+   "match": "you'd get paid"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's one thing, though.",
+   "match": "There's one thing"
+  },
+  {
+   "code": "CC",
+   "sentence": "I have eleven dollars in my account, and the books cost two hundred.",
+   "match": "and the books cost"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "\"Honestly, I think it's a great opportunity,\" Maya said.",
+   "match": "I think it's a great opportunity"
+  },
+  {
+   "code": "CL.WH.whether",
+   "sentence": "\"Whether you love it or hate it, it's money.",
+   "match": "Whether you love it or hate it"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Leo was cooking dinner when Maya told him.",
+   "match": "when Maya told him"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The kid was upset because he'd dropped his ice cream.",
+   "match": "because he'd dropped his ice cream"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Honestly, I think it's a great opportunity,\" Maya said.",
+   "match": "I think it's a great opportunity"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"I'm kind of scared, though.",
+   "match": "I'm kind of scared"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I need money for my textbooks.\"",
+   "match": "I need money"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "His boss, Dana, gave him the costume: a big furry head, a pair of giant gloves, and a red baseball cap.",
+   "match": "gave him the costume"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya sighed.",
+   "match": "Maya sighed"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Honestly, I think it's a great opportunity,\" Maya said.",
+   "match": "Maya said"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "Leo was cooking dinner when Maya told him.",
+   "match": "Maya told him"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why is he hugging a statue?\" Leo asked.",
+   "match": "Why is he hugging a statue"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you work every home game?\"",
+   "match": "Can you work every home game"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Why is he hugging a statue?\" Leo asked.",
+   "match": "is he hugging a statue"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "\"There's one thing, though.",
+   "match": "one thing, though"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"He's totally confused.\"",
+   "match": "He's totally confused"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "A crowd gathered, and an older lady took a video.",
+   "match": "an older lady"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Leo was still in his scrubs and holding a huge coffee.",
+   "match": "holding a huge coffee"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"Whether you love it or hate it, it's money.",
+   "match": "it's money"
+  }
+ ]
+}

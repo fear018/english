@@ -1,0 +1,236 @@
+{
+ "id": "goats-ate-my-birthday-map",
+ "text_hash": "fa14dcc743b5479f",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm wearing zero make-up, and a goat just licked my face,\" Maya said.",
+   "match": "I'm wearing zero make-up"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Priya pulled up the listing on her phone.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "A man named Walt met them in muddy boots.",
+   "match": "met them"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's Pancake,\" Walt said.",
+   "match": "That's Pancake"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's right here, Maya.\"",
+   "match": "It's right here"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya booked a farm stay for Priya's birthday weekend.",
+   "match": "a farm stay"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"Did you read the whole listing?\" Priya asked.",
+   "match": "the whole listing"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "They left at noon instead of nine, because Maya was running late as usual.",
+   "match": "at noon instead of nine"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"I'm taking everything into consideration, and I'm not mad.",
+   "match": "everything"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "Priya's a real adventure seeker, so Maya wanted to do something different.",
+   "match": "something different"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"It's gonna be so peaceful,\" Maya said.",
+   "match": "so peaceful"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Honestly?",
+   "match": "Honestly"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Priya sat down on a rock and just looked at it for a while.",
+   "match": "sat down"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Can I make it up to you?\"",
+   "match": "make it up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Chores start at 5:30, and breakfast is after that.\"",
+   "match": "breakfast is after that"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Chores start at 5:30, and breakfast is after that.\"",
+   "match": "Chores start at 5:30"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"She loves hiking, too.\"",
+   "match": "She loves hiking"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm wearing zero make-up, and a goat just licked my face,\" Maya said.",
+   "match": "I'm wearing zero make-up"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"This is the best birthday I've had in years.\"",
+   "match": "I've had in years"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The photos online were super colorful: a red barn, wildflowers, even a goat wearing a tiny hat.",
+   "match": "The photos online were super colorful"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya booked a farm stay for Priya's birthday weekend.",
+   "match": "Maya booked a farm stay"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "They left at noon instead of nine, because Maya was running late as usual.",
+   "match": "Maya was running late"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"We'll see when we get there.\"",
+   "match": "We'll see"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"So we paid money to do free labor,\" Priya whispered.",
+   "match": "to do free labor"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Priya's a real adventure seeker, so Maya wanted to do something different.",
+   "match": "wanted to do something different"
+  },
+  {
+   "code": "VG",
+   "sentence": "She spent the whole drive guessing what the place would look like.",
+   "match": "guessing what the place would look like"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"You can start by carrying the water bottles.\"",
+   "match": "by carrying the water bottles"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "The whole way up, Pancake followed them like a tiny, hungry bodyguard, and Maya kept checking her pockets so Pancake wouldn't get anything else.",
+   "match": "kept checking her pockets"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "The photos online were super colorful: a red barn, wildflowers, even a goat wearing a tiny hat.",
+   "match": "a goat wearing a tiny hat"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"I appreciate the honesty,\" Priya said, laughing.",
+   "match": "Priya said, laughing"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "A man named Walt met them in muddy boots.",
+   "match": "A man named Walt"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"This is the best birthday I've had in years.\"",
+   "match": "the best birthday I've had"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Now do me a favor and read the next line.",
+   "match": "read the next line"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"You can start by carrying the water bottles.\"",
+   "match": "You can start"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"It's gonna be so peaceful,\" Maya said.",
+   "match": "It's gonna be so peaceful"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"We'll see when we get there.\"",
+   "match": "We'll see"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "She spent the whole drive guessing what the place would look like.",
+   "match": "the place would look like"
+  },
+  {
+   "code": "CC",
+   "sentence": "The town had maybe two hundred inhabitants and one gas station.",
+   "match": "two hundred inhabitants and one gas station"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "She spent the whole drive guessing what the place would look like.",
+   "match": "guessing what the place would look like"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"We'll see when we get there.\"",
+   "match": "when we get there"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "They left at noon instead of nine, because Maya was running late as usual.",
+   "match": "because Maya was running late"
+  },
+  {
+   "code": "CL.so_that",
+   "sentence": "The whole way up, Pancake followed them like a tiny, hungry bodyguard, and Maya kept checking her pockets so Pancake wouldn't get anything else.",
+   "match": "so Pancake wouldn't get anything else"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "At 5:30 the next morning, a rooster screamed right under their window.",
+   "match": "a rooster screamed right under their window"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya booked a farm stay for Priya's birthday weekend.",
+   "match": "Maya booked a farm stay"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Walt showed them a trail behind the barn.",
+   "match": "Walt showed them a trail"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I make it up to you?\"",
+   "match": "Can I make it up to you"
+  }
+ ]
+}

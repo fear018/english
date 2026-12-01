@@ -1,0 +1,226 @@
+{
+ "id": "the-wrong-lake",
+ "text_hash": "ac6eff420c49e4b1",
+ "items": [
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Priya picked Maya up at six on Saturday morning.",
+   "match": "picked Maya up"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Priya picked Maya up at six on Saturday morning.",
+   "match": "at six on Saturday morning"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Priya picked Maya up at six on Saturday morning.",
+   "match": "picked Maya up"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I built forty minutes into the plan.",
+   "match": "I built forty minutes"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Well, she picked her up at six-forty, because Maya was still looking for her left hiking boot.",
+   "match": "her left hiking boot"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Well, she picked her up at six-forty, because Maya was still looking for her left hiking boot.",
+   "match": "picked her up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Well, she picked her up at six-forty, because Maya was still looking for her left hiking boot.",
+   "match": "was still looking"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Well, she picked her up at six-forty, because Maya was still looking for her left hiking boot.",
+   "match": "because Maya was still looking"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "They were driving out to a lake Priya had wanted to see for years.",
+   "match": "a lake"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"It was under the couch,\" Maya said, getting in the car.",
+   "match": "the couch"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"It was under the couch,\" Maya said, getting in the car.",
+   "match": "It was under the couch"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"It was under the couch,\" Maya said, getting in the car.",
+   "match": "getting in the car"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Don't say anything.\"",
+   "match": "anything"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's fine.\"",
+   "match": "It's fine"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's fine.\"",
+   "match": "It's fine"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "They were driving out to a lake Priya had wanted to see for years.",
+   "match": "had wanted"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "They were driving out to a lake Priya had wanted to see for years.",
+   "match": "wanted to see"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "They were driving out to a lake Priya had wanted to see for years.",
+   "match": "a lake Priya had wanted to see"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "She works full-time and plans trips like projects, so she had printed the directions and packed a full emergency kit.",
+   "match": "She works full-time"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya brought snacks and two phone chargers.",
+   "match": "snacks and two phone chargers"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "About an hour in, the car started shaking.",
+   "match": "started shaking"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Priya pulled over and got out.",
+   "match": "got out"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can help,\" Maya said.",
+   "match": "I can help"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"It was a really good one.\"",
+   "match": "really good"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "In the end, Priya changed the tire herself while Maya held her water bottle and gave her moral support.",
+   "match": "herself"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "In the end, Priya changed the tire herself while Maya held her water bottle and gave her moral support.",
+   "match": "gave her moral support"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "At a little gas station, an older guy looked at the spare.",
+   "match": "an older guy"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"You should get a new one in town,\" he said.",
+   "match": "You should get a new one"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Do me a favor.",
+   "match": "Do me a favor"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"That we should've left earlier.\"",
+   "match": "should've left earlier"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "But I'm staying quiet.\"",
+   "match": "I'm staying quiet"
+  },
+  {
+   "code": "CL.by_the_time",
+   "sentence": "By the time they got back on the road, it was almost noon.",
+   "match": "By the time they got back on the road"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"We can still make it if we take this turn,\" Priya said, checking her printed directions.",
+   "match": "if we take this turn"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"We can still make it if we take this turn,\" Priya said, checking her printed directions.",
+   "match": "this turn"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"We can still make it if we take this turn,\" Priya said, checking her printed directions.",
+   "match": "printed directions"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "But when they got out, the sign said Pine Creek Pond.",
+   "match": "when they got out"
+  },
+  {
+   "code": "QUANT.few",
+   "sentence": "It was tiny, with a few ducks and one guy fishing.",
+   "match": "a few ducks"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "It was tiny, with a few ducks and one guy fishing.",
+   "match": "one guy fishing"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "We have snacks, we have chargers, and we have a flat tire story that's gonna be hilarious on Monday.\"",
+   "match": "that's gonna be hilarious"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "We have snacks, we have chargers, and we have a flat tire story that's gonna be hilarious on Monday.\"",
+   "match": "that's gonna be hilarious"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"Well, there's a trail behind the pond that almost nobody knows about,\" he said.",
+   "match": "there's a trail behind the pond"
+  },
+  {
+   "code": "PRELO.that",
+   "sentence": "\"Well, there's a trail behind the pond that almost nobody knows about,\" he said.",
+   "match": "that almost nobody knows about"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "\"Well, there's a trail behind the pond that almost nobody knows about,\" he said.",
+   "match": "almost nobody knows about"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd probably end up in the wrong state.\"",
+   "match": "I'd probably end up"
+  }
+ ]
+}

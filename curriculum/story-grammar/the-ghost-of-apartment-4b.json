@@ -1,0 +1,256 @@
+{
+ "id": "the-ghost-of-apartment-4b",
+ "text_hash": "1d0ff2e56e4da034",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Maya, I'm a terrible liar.",
+   "match": "I'm a terrible liar"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "Mr. Daniels, you're the priest.",
+   "match": "you're the priest"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "For two weeks she'd been writing her own mystery game, and on Saturday night she was finally ready to try it.",
+   "match": "her own mystery game"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's a big disadvantage.\"",
+   "match": "That's a big disadvantage"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"Personally, I think it's the best ending,\" Mr. Daniels said.",
+   "match": "it's the best ending"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had turned off the big light and put a cardboard treasure chest on the coffee table.",
+   "match": "a cardboard treasure chest"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya had turned off the big light and put a cardboard treasure chest on the coffee table.",
+   "match": "the big light"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way,\" Sam said.",
+   "match": "No way"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels showed up at seven with his dog, Biscuit.",
+   "match": "with his dog"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"He simply walked over and helped himself.\"",
+   "match": "helped himself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"He must have gotten access to the chest when nobody was looking,\" Mr. Daniels said.",
+   "match": "nobody"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Mr. Daniels took the game very seriously.",
+   "match": "very seriously"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Fortunately, I have a double twist.",
+   "match": "Fortunately"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Maya had never been a party organizer before, but she had a plan.",
+   "match": "never"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Personally, I think it's the best ending,\" Mr. Daniels said.",
+   "match": "the best ending"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Mr. Daniels showed up at seven with his dog, Biscuit.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He held it up to the mirror and read it out loud.",
+   "match": "held it up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Mr. Daniels, you're the priest.",
+   "match": "you're the priest"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Fortunately, I have a double twist.",
+   "match": "I have a double twist"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"My whole plan is failing!\"",
+   "match": "My whole plan is failing"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was painful to watch.",
+   "match": "It was painful"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels showed up at seven with his dog, Biscuit.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "\"He must have gotten access to the chest when nobody was looking,\" Mr. Daniels said.",
+   "match": "nobody was looking"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had turned off the big light and put a cardboard treasure chest on the coffee table.",
+   "match": "had turned off"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "For two weeks she'd been writing her own mystery game, and on Saturday night she was finally ready to try it.",
+   "match": "she'd been writing"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll trade you my prisoner hat for more pasta.\"",
+   "match": "I'll trade"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll trade you my prisoner hat for more pasta.\"",
+   "match": "I'll trade"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"That's why it's gonna be funny,\" she said.",
+   "match": "it's gonna be funny"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Can we continue next Saturday?\" Mr. Daniels asked.",
+   "match": "Can we continue"
+  },
+  {
+   "code": "MD.must.AFF",
+   "sentence": "\"He must have gotten access to the chest when nobody was looking,\" Mr. Daniels said.",
+   "match": "must have gotten"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd like to write the next one myself.\"",
+   "match": "I'd like to write"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"He must have gotten access to the chest when nobody was looking,\" Mr. Daniels said.",
+   "match": "must have gotten"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's a key sticking out of your sock.\"",
+   "match": "There's a key"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"Pasta and garlic bread,\" Maya said.",
+   "match": "Pasta and garlic bread"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"He must have gotten access to the chest when nobody was looking,\" Mr. Daniels said.",
+   "match": "when nobody was looking"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Personally, I think it's the best ending,\" Mr. Daniels said.",
+   "match": "I think it's the best ending"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "It was painful to watch.",
+   "match": "It was painful to watch"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "He pulled a little notebook out of his jacket and started to investigate.",
+   "match": "started to investigate"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "He pulled a little notebook out of his jacket and started to investigate.",
+   "match": "to investigate"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Then they heard a small crunching sound.",
+   "match": "a small crunching sound"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "There's a key sticking out of your sock.\"",
+   "match": "a key sticking out of your sock"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Biscuit is the ghost!\" Maya said, laughing.",
+   "match": "laughing"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"A princess's necklace disappeared from a haunted house.",
+   "match": "haunted house"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Sam, you're a prisoner who escaped last night.",
+   "match": "a prisoner who escaped last night"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where were you at midnight, young man?\"",
+   "match": "Where were you at midnight"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Wait,\" Maya said.",
+   "match": "Wait"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "His eyes got wide.",
+   "match": "His eyes got wide"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She invited her brother Sam and their neighbor, Mr. Daniels.",
+   "match": "invited her brother Sam"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "He gave Biscuit a treat.",
+   "match": "gave Biscuit a treat"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Sam looked down.",
+   "match": "Sam looked down"
+  }
+ ]
+}

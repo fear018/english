@@ -1,0 +1,241 @@
+{
+ "id": "drawer-day",
+ "text_hash": "4def07ef5d801cff",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "Temporarily, I'm a new person.\"",
+   "match": "I'm a new person"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You just never taste it because you're scrolling.\"",
+   "match": "you're scrolling"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a long story.\"",
+   "match": "It's a long story"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya stared at her phone and groaned.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "We do a spring concert annually, and my fellow singers would kill me.\"",
+   "match": "would kill me"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's my daily average this week.",
+   "match": "That's my daily average"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"That's my daily average this week.",
+   "match": "this week"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I'll make you a deal,\" Leo said.",
+   "match": "a deal"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Leo was at the counter, still in his scrubs after a night shift, making coffee.",
+   "match": "the counter"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No rush, look at them Monday morning.",
+   "match": "No rush"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Leo was at the counter, still in his scrubs after a night shift, making coffee.",
+   "match": "at the counter"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Nobody needs you that badly.\"",
+   "match": "Nobody needs you"
+  },
+  {
+   "code": "PIND.none",
+   "sentence": "\"Sixty-three,\" she said, \"and none of them mattered.\"",
+   "match": "none of them mattered"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Same beans as always,\" Leo said.",
+   "match": "as always"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Ugh, this is so bitter.\"",
+   "match": "so bitter"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"You just never taste it because you're scrolling.\"",
+   "match": "never taste it"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "She sat down.",
+   "match": "sat down"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "But after thinking it over, she grabbed her keys and went next door.",
+   "match": "thinking it over"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"That's my daily average this week.",
+   "match": "That's my daily average"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "For instance, I actually finish my crossword now.\" He laughed.",
+   "match": "I actually finish my crossword"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Past Maya has a problem.\"",
+   "match": "Past Maya has a problem"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"You just never taste it because you're scrolling.\"",
+   "match": "you're scrolling"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "It's been creeping upwards for a month.\"",
+   "match": "It's been creeping upwards"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Leo was at the counter, still in his scrubs after a night shift, making coffee.",
+   "match": "Leo was at the counter"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She tapped the screen and winced.",
+   "match": "She tapped the screen"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "A little kid was learning to ride a bike.",
+   "match": "A little kid was learning to ride a bike"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "To distract herself, she cleaned her room and found numerous boxes she'd never even opened.",
+   "match": "she'd never even opened"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll make you a deal,\" Leo said.",
+   "match": "I'll make you a deal"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "To distract herself, she cleaned her room and found numerous boxes she'd never even opened.",
+   "match": "To distract herself"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "A little kid was learning to ride a bike.",
+   "match": "learning to ride a bike"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "But after thinking it over, she grabbed her keys and went next door.",
+   "match": "after thinking it over"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "By ten, her hand kept going to her pocket on its own.",
+   "match": "kept going to her pocket"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Leo was at the counter, still in his scrubs after a night shift, making coffee.",
+   "match": "making coffee"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Priya's email was right at the top, sent Friday night.",
+   "match": "sent Friday night"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come on in.",
+   "match": "Come on in"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Mr. Daniels, can I borrow your computer?",
+   "match": "can I borrow your computer"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Mr. Daniels, can I borrow your computer?",
+   "match": "can I borrow your computer"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "If you make it, I'll cook my famous lasagna.",
+   "match": "I'll cook my famous lasagna"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "It would be so easy to cheat.",
+   "match": "It would be so easy to cheat"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya rolled her eyes, but she dropped the phone in the drawer.",
+   "match": "but she dropped the phone"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If you make it, I'll cook my famous lasagna.",
+   "match": "If you make it"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"You just never taste it because you're scrolling.\"",
+   "match": "because you're scrolling"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "It would be so easy to cheat.",
+   "match": "It would be so easy to cheat"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "To distract herself, she cleaned her room and found numerous boxes she'd never even opened.",
+   "match": "boxes she'd never even opened"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What's the top app?\"",
+   "match": "What's the top app"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She tapped the screen and winced.",
+   "match": "She tapped the screen"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "He grinned.",
+   "match": "He grinned"
+  }
+ ]
+}

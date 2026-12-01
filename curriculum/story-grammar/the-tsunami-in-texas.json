@@ -1,0 +1,266 @@
+{
+ "id": "the-tsunami-in-texas",
+ "text_hash": "011d6b2b49371bda",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "Maya, I'm lying under an umbrella.",
+   "match": "I'm lying"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's a retired teacher, and he's pretty calm about everything.",
+   "match": "He's a retired teacher"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was eating cereal on Tuesday morning when her phone started buzzing.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Then she tried texting him, and nothing came back.",
+   "match": "texting him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's from a movie.",
+   "match": "That's from a movie"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's right here!",
+   "match": "It's right here"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"See that aircraft carrier in the back?",
+   "match": "that aircraft carrier"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "A video was going around.",
+   "match": "A video"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Leo rubbed his eyes and watched the video.",
+   "match": "the video"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Half of those are run by some corporation that just wants clicks.\"",
+   "match": "some corporation"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There's no tsunami?\"",
+   "match": "no tsunami"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya was eating cereal on Tuesday morning when her phone started buzzing.",
+   "match": "on Tuesday morning"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Check two other places before you believe anything.",
+   "match": "anything"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "If you share something false, you're helping it spread.\"",
+   "match": "something false"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I feel so dumb.\"",
+   "match": "so dumb"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "I'm off this week from my part-time job at the pizza place, and the most exciting thing I've done is eat a taco.\"",
+   "match": "the most exciting thing"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "Mr. Daniels says the book version of Black Tide is way better than the movie, too.\"",
+   "match": "way better than the movie"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "She laughed so hard she almost cried.",
+   "match": "so hard she almost cried"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "She sat down on the steps.",
+   "match": "sat down"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He handed the phone back.",
+   "match": "handed the phone back"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's right here!",
+   "match": "It's right here"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Honestly, I only read headlines.",
+   "match": "I only read headlines"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It has two hundred thousand interactions.",
+   "match": "It has two hundred thousand interactions"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "People are sharing it like crazy.\"",
+   "match": "People are sharing it"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I'm off this week from my part-time job at the pizza place, and the most exciting thing I've done is eat a taco.\"",
+   "match": "I've done"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Mr. Daniels was on his porch with his coffee and his old-fashioned newspaper.",
+   "match": "Mr. Daniels was on his porch"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She grabbed her keys and ran outside in her socks, and the neighbor's dog, Biscuit, started barking.",
+   "match": "grabbed her keys and ran outside"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was eating cereal on Tuesday morning when her phone started buzzing.",
+   "match": "was eating cereal"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo had just gotten home from a night shift and was still in his scrubs.",
+   "match": "had just gotten home"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "Half of those are run by some corporation that just wants clicks.\"",
+   "match": "are run by some corporation"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Then she tried texting him, and nothing came back.",
+   "match": "tried texting"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"See that aircraft carrier in the back?",
+   "match": "See that aircraft carrier"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "Please check before you share!\"",
+   "match": "Please check before you share"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "Long-term, I should probably start reading the whole article.\"",
+   "match": "I should probably start reading"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Maybe I will.",
+   "match": "I will"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's no tsunami?\"",
+   "match": "There's no tsunami"
+  },
+  {
+   "code": "CC",
+   "sentence": "A giant wave crashed over a city, and the headline said, \"TSUNAMI HITS TEXAS COAST.",
+   "match": "and the headline said"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya was eating cereal on Tuesday morning when her phone started buzzing.",
+   "match": "when her phone started buzzing"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If you share something false, you're helping it spread.\"",
+   "match": "If you share something false"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Check two other places before you believe anything.",
+   "match": "before you believe anything"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Half of those are run by some corporation that just wants clicks.\"",
+   "match": "corporation that just wants clicks"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "I'm off this week from my part-time job at the pizza place, and the most exciting thing I've done is eat a taco.\"",
+   "match": "thing I've done"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why do I have fifteen missed calls?\" he said.",
+   "match": "Why do I have fifteen missed calls"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What happened?\"",
+   "match": "What happened"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"It looks real.",
+   "match": "It looks real"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She almost dropped her bowl.",
+   "match": "dropped her bowl"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "\"That doesn't make it true,\" Leo said.",
+   "match": "make it true"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "The weather service said the Gulf was totally calm.",
+   "match": "said the Gulf was totally calm"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Mr. Daniels says the book version of Black Tide is way better than the movie, too.\"",
+   "match": "says the book version of Black Tide is way better"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "My wife made me watch it years ago.\"",
+   "match": "made me watch it"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"Why do I have fifteen missed calls?\" he said.",
+   "match": "missed calls"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Or buy a newspaper,\" Leo said, grinning.",
+   "match": "grinning"
+  }
+ ]
+}

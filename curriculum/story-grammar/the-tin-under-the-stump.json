@@ -1,0 +1,256 @@
+{
+ "id": "the-tin-under-the-stump",
+ "text_hash": "2d5ef0fe2bff5f38",
+ "items": [
+  {
+   "code": "DT.some.any",
+   "sentence": "Last Saturday, Maya's mom called with some news.",
+   "match": "some news"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Last Saturday, Maya's mom called with some news.",
+   "match": "with some news"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"The buyers want to put in a pool, honey.",
+   "match": "a pool"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"The buyers want to put in a pool, honey.",
+   "match": "The buyers"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"The buyers want to put in a pool, honey.",
+   "match": "want to put in a pool"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "They're going to dig up the whole backyard.",
+   "match": "dig up the whole backyard"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "They're going to dig up the whole backyard.",
+   "match": "They're going to dig up"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Didn't you and Sam bury something back there once?\"",
+   "match": "something"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya almost dropped her coffee.",
+   "match": "her coffee"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya almost dropped her coffee.",
+   "match": "Maya almost dropped her coffee"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She called her brother right away.",
+   "match": "She called her brother"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Sam is 21 and always broke, so his first question was, \"Is there any money in it?\"",
+   "match": "always broke"
+  },
+  {
+   "code": "CC",
+   "sentence": "Sam is 21 and always broke, so his first question was, \"Is there any money in it?\"",
+   "match": "is 21 and always broke"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Sam is 21 and always broke, so his first question was, \"Is there any money in it?\"",
+   "match": "Is there any money in it"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Sam is 21 and always broke, so his first question was, \"Is there any money in it?\"",
+   "match": "Sam is 21"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "I was the richest kid in the neighborhood.\"",
+   "match": "I was the richest kid"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "I was the richest kid in the neighborhood.\"",
+   "match": "the richest kid"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"You were the only one who used them,\" Maya said.",
+   "match": "the only one who used them"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Come on, I'll drive.\"",
+   "match": "I'll drive"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Come on, I'll drive.\"",
+   "match": "I'll drive"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come on, I'll drive.\"",
+   "match": "Come on"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Two hours later, they were standing in their old backyard.",
+   "match": "they were standing"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Everything looked so much smaller.",
+   "match": "smaller"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "Everything looked so much smaller.",
+   "match": "so much smaller"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Everything looked so much smaller.",
+   "match": "Everything looked so much smaller"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There's no tree.\"",
+   "match": "no tree"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the stump, Sam.\"",
+   "match": "That's the stump"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I doubt we're ever going to find it,\" Sam said, wiping his face.",
+   "match": "I doubt we're ever going to find it"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"I doubt we're ever going to find it,\" Sam said, wiping his face.",
+   "match": "wiping his face"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"And this heat is killing me.\"",
+   "match": "this heat is killing me"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"And this heat is killing me.\"",
+   "match": "this heat"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"You made me draw that.",
+   "match": "made me draw that"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "You said a prince needed a horse.\"",
+   "match": "You said a prince needed a horse"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "\"I thought I had so much talent.\"",
+   "match": "so much talent"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "They found a rock, a bottle cap, and one very confused worm.",
+   "match": "very confused worm"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"You gave me five dollars?\"",
+   "match": "gave me five dollars"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"You gave me five dollars?\"",
+   "match": "gave me five dollars"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What is that?\" Sam asked.",
+   "match": "What is that"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Maya started laughing.",
+   "match": "started laughing"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "I mixed baking soda, vinegar, and everything else I could find.",
+   "match": "everything else I could find"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "I mixed baking soda, vinegar, and everything else I could find.",
+   "match": "I could find"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Sam found something else, a folded envelope.",
+   "match": "a folded envelope"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"Dear Sam, here's some money for when you're rich.",
+   "match": "when you're rich"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Dear Sam, here's some money for when you're rich.",
+   "match": "you're rich"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Dear Sam, here's some money for when you're rich.",
+   "match": "here's some money"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's just old baking soda, Sam.\"",
+   "match": "It's just old baking soda"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"This is the best profit I've made all year.\"",
+   "match": "I've made"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Maya found one more note stuck to the inside of the lid, in her own messy handwriting.",
+   "match": "note stuck to the inside of the lid"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She put the lid back on the tin.",
+   "match": "put the lid back on"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"Come on, we're late.\"",
+   "match": "we're late"
+  }
+ ]
+}

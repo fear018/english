@@ -1,0 +1,296 @@
+{
+ "id": "saturday-in-my-neighborhood",
+ "text_hash": "b4efdc105f901f6d",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm sure it's nice.",
+   "match": "I'm sure"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're a real traveler,\" Maya said.",
+   "match": "You're a real traveler"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "She thinks Austin is boring.\"",
+   "match": "She thinks Austin is boring"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya put down her fork.",
+   "match": "Maya put down her fork"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Saturday, nine a.m. I'm going to show you.\"",
+   "match": "I'm going to show you"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"I'm sure it's nice.",
+   "match": "it's nice"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "This is my friend Priya.",
+   "match": "This is my friend Priya"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Rosa's was a tiny, old-fashioned bakery with a handwritten menu and no screens anywhere.",
+   "match": "a tiny, old-fashioned bakery"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The back tire was completely flat.",
+   "match": "The back tire"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No shortcuts.\"",
+   "match": "No shortcuts"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Saturday, Maya was late, of course.",
+   "match": "On Saturday"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nothing in Austin feels like that.\"",
+   "match": "Nothing in Austin feels like that"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "It's quiet, but there's always something going on.\"",
+   "match": "there's always something going on"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm not committing to a long hike or anything, but I'm really hungry.\"",
+   "match": "I'm really hungry"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I'm not committing to a long hike or anything, but I'm really hungry.\"",
+   "match": "I'm not committing"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"She gets up at four a.m. to make those!\"",
+   "match": "gets up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya put down her fork.",
+   "match": "put down her fork"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"My neighborhood is great.\"",
+   "match": "My neighborhood is great"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "She thinks Austin is boring.\"",
+   "match": "She thinks Austin is boring"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I want to record it.\"",
+   "match": "I want to record it"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm not committing to a long hike or anything, but I'm really hungry.\"",
+   "match": "I'm not committing to a long hike"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "On Saturday, Maya was late, of course.",
+   "match": "Maya was late"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya grabbed her bike and ran outside.",
+   "match": "Maya grabbed her bike and ran outside"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was still looking for her sneakers when her phone buzzed.",
+   "match": "was still looking for her sneakers"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Mrs. Alvarez, an immigrant from Mexico, had opened it thirty years ago.",
+   "match": "had opened it thirty years ago"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Saturday, nine a.m. I'm going to show you.\"",
+   "match": "I'm going to show you"
+  },
+  {
+   "code": "TA.FUTPRG.AFF",
+   "sentence": "Saturday, nine a.m. I'm going to show you.\"",
+   "match": "I'm going to show you"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Ten minutes later, Maya's tire was fixed.",
+   "match": "Maya's tire was fixed"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"She gets up at four a.m. to make those!\"",
+   "match": "to make those"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I want to record it.\"",
+   "match": "I want to record it"
+  },
+  {
+   "code": "VG",
+   "sentence": "Priya had just gotten back from Portugal, and she couldn't stop talking about it.",
+   "match": "talking about it"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Priya bought a pair of earrings without even asking the price.",
+   "match": "without even asking the price"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Priya had just gotten back from Portugal, and she couldn't stop talking about it.",
+   "match": "couldn't stop talking about it"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Say it again.",
+   "match": "Say it again"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's just walk,\" Priya said.",
+   "match": "Let's just walk"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Two, please.",
+   "match": "Two, please"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Saturday, nine a.m. I'm going to show you.\"",
+   "match": "I'm going to show you"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Priya had just gotten back from Portugal, and she couldn't stop talking about it.",
+   "match": "couldn't stop talking"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"If I could change one thing, I'd lower the speed limit on our street.",
+   "match": "If I could change one thing"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"If I could change one thing, I'd lower the speed limit on our street.",
+   "match": "I'd lower the speed limit"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "The cars go way too fast, and there's glass all over the bike lane.",
+   "match": "there's glass all over the bike lane"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"The port, the old streets, tiny cafés everywhere.",
+   "match": "The port, the old streets, tiny cafés everywhere"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "Priya had just gotten back from Portugal, and she couldn't stop talking about it.",
+   "match": "she couldn't stop talking about it"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "She smiled when she saw Maya.",
+   "match": "when she saw Maya"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"If I could change one thing, I'd lower the speed limit on our street.",
+   "match": "If I could change one thing"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I'm sure it's nice.",
+   "match": "I'm sure it's nice"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She was still looking for her sneakers when her phone buzzed.",
+   "match": "when her phone buzzed"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Mr. Daniels was on his usual bench with his dog, Biscuit, who jumped up and tried to eat Priya's napkin.",
+   "match": "who jumped up and tried to eat"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Mr. Daniels was on his usual bench with his dog, Biscuit, who jumped up and tried to eat Priya's napkin.",
+   "match": "his dog, Biscuit, who jumped up"
+  },
+  {
+   "code": "SUBJ.PAST.AFF",
+   "sentence": "\"If I could change one thing, I'd lower the speed limit on our street.",
+   "match": "If I could change one thing, I'd lower"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Nothing in Austin feels like that.\"",
+   "match": "Nothing in Austin feels like that"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya put down her fork.",
+   "match": "Maya put down her fork"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Boring!\" Mrs. Alvarez laughed and handed Priya a warm concha.",
+   "match": "handed Priya a warm concha"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Lisbon was incredible,\" she said at lunch.",
+   "match": "she said at lunch"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"Solid?\" Maya said.",
+   "match": "Solid?"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Next spring, you come to Lisbon, and I show you my favorite places.\"",
+   "match": "Next spring"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "Next spring, you come to Lisbon, and I show you my favorite places.\"",
+   "match": "my favorite places"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "The cars go way too fast, and there's glass all over the bike lane.",
+   "match": "way too fast"
+  }
+ ]
+}

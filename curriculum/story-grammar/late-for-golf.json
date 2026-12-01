@@ -1,0 +1,226 @@
+{
+ "id": "late-for-golf",
+ "text_hash": "3432a72d5d48f6af",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Well, I'm an old guy.",
+   "match": "I'm an old guy"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're late,\" I said.",
+   "match": "You're late"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "\"They're old-fashioned, but they're solid,\" he said.",
+   "match": "They're old-fashioned"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Saturday morning, Mr. Daniels knocked on our door.",
+   "match": "our door"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Priya keeps telling me to go hiking, but hiking doesn't have a score.",
+   "match": "telling me"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Just scan this code and pay for a bucket of balls.",
+   "match": "this code"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"Maya, I need a favor,\" he said.",
+   "match": "a favor"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On the third try, the ball rolled off the mat about two feet.",
+   "match": "the ball"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "I don't have any special shoes.\"",
+   "match": "any special shoes"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Saturday morning, Mr. Daniels knocked on our door.",
+   "match": "On Saturday morning"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "In contrast to my wild swings, his were slow and smooth.",
+   "match": "his were slow and smooth"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "I hadn't done anything active since my childhood soccer days.",
+   "match": "anything"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "I hadn't done anything active since my childhood soccer days.",
+   "match": "anything active"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "There's always a spot available on Saturdays.\"",
+   "match": "always"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I'm never late,\" I said.",
+   "match": "never late"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "Closest to the flag wins.\"",
+   "match": "Closest to the flag"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Mr. Daniels pulled out his clubs.",
+   "match": "pulled out"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Biscuit grabbed a ball and ran away with it.",
+   "match": "ran away with it"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Your sneakers are suitable for the driving range,\" he said.",
+   "match": "are suitable"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Maya, I need a favor,\" he said.",
+   "match": "I need"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Priya keeps telling me to go hiking, but hiking doesn't have a score.",
+   "match": "Priya keeps telling"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've had this set since 1989.\"",
+   "match": "I've had this set"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The range was in our neighborhood, about five minutes away.",
+   "match": "The range was in our neighborhood"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Saturday morning, Mr. Daniels knocked on our door.",
+   "match": "knocked on our door"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "The next Saturday, I was standing outside his door at 8:50.",
+   "match": "I was standing outside his door"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "I felt like I'd won a gold medal.",
+   "match": "I'd won a gold medal"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "But I'd been looking for a new sport, and I'm pretty competitive.",
+   "match": "I'd been looking for a new sport"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Wanna come along?\"",
+   "match": "Wanna come along"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Priya keeps telling me to go hiking, but hiking doesn't have a score.",
+   "match": "telling me to go hiking"
+  },
+  {
+   "code": "VG",
+   "sentence": "My punishment was buying tacos at the little place on the corner.",
+   "match": "buying tacos"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Priya keeps telling me to go hiking, but hiking doesn't have a score.",
+   "match": "keeps telling me"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Biscuit was with him, wagging his tail like crazy.",
+   "match": "wagging his tail like crazy"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Keep your eyes on the ball.\"",
+   "match": "Keep your eyes on the ball"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's make a bet.",
+   "match": "Let's make a bet"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's always a spot available on Saturdays.\"",
+   "match": "There's always a spot available"
+  },
+  {
+   "code": "CC",
+   "sentence": "Priya keeps telling me to go hiking, but hiking doesn't have a score.",
+   "match": "but hiking doesn't have a score"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "I wondered how far the best one went, so I asked.",
+   "match": "wondered how far the best one went"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "I wondered how far the best one went, so I asked.",
+   "match": "wondered how far the best one went"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "I think I also made a bad impression on the guy next to us, because one of my balls hit his bucket.",
+   "match": "because one of my balls hit his bucket"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think I also made a bad impression on the guy next to us, because one of my balls hit his bucket.",
+   "match": "I think I also made a bad impression"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "Priya keeps telling me to go hiking, but hiking doesn't have a score.",
+   "match": "telling me to go hiking"
+  },
+  {
+   "code": "SUBJ.PRS.AFF",
+   "sentence": "\"But I strongly suggest you buy real golf shoes first.\"",
+   "match": "suggest you buy real golf shoes"
+  },
+  {
+   "code": "INV.so_V_NP",
+   "sentence": "So did my second.",
+   "match": "So did my second"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "My first swing missed the ball completely.",
+   "match": "My first swing missed the ball"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "id": "the-purple-powder",
+ "text_hash": "8e010312ecfa9db2",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"But I'm buying Biscuit a treat.",
+   "match": "I'm buying"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're always broke!\"",
+   "match": "You're always broke"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "My school has a wellness challenge.",
+   "match": "My school"
+  },
+  {
+   "code": "PPO",
+   "sentence": "This stuff is supposed to give me crazy energy.\"",
+   "match": "give me crazy energy"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's pretty much it.\"",
+   "match": "That's pretty much it"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "This stuff is supposed to give me crazy energy.\"",
+   "match": "This stuff"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a superfood powder.",
+   "match": "It's a superfood powder"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam came over on Saturday with a big purple bag.",
+   "match": "a big purple bag"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "He picked up the bag and read the back.",
+   "match": "the bag"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Then cocoa, then some leaf powder.",
+   "match": "some leaf powder"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No more magic powder.\"",
+   "match": "No more magic powder"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam came over on Saturday with a big purple bag.",
+   "match": "on Saturday"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "It's unfair that he walked just as far as me and got nothing.\"",
+   "match": "got nothing"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "You're always broke!\"",
+   "match": "always broke"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"That's so boring.",
+   "match": "so boring"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Sadly, the purple powder is still in the cupboard,\" Maya said.",
+   "match": "Sadly"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "It's unfair that he walked just as far as me and got nothing.\"",
+   "match": "just as far as me"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"Now that's a better deal,\" Leo said.",
+   "match": "a better deal"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam came over on Saturday with a big purple bag.",
+   "match": "came over"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Leo turned the bag around.",
+   "match": "turned the bag around"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's a superfood powder.",
+   "match": "It's a superfood powder"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "They know you want a shortcut.\"",
+   "match": "They know you want a shortcut"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Be careful, he pulls hard when he sees a squirrel.\"",
+   "match": "he pulls hard"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"But I'm buying Biscuit a treat.",
+   "match": "I'm buying Biscuit a treat"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"We've been out for twenty minutes and I only have 900 steps.\"",
+   "match": "We've been out"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "You know, I smoked a pack of cigarettes a day when I was young.",
+   "match": "when I was young"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam came over on Saturday with a big purple bag.",
+   "match": "Sam came over on Saturday"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Outside, Mr. Daniels was sitting on his porch with Biscuit.",
+   "match": "was sitting on his porch"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He had heard the whole thing.",
+   "match": "He had heard the whole thing"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll walk with you every morning,\" he said.",
+   "match": "I'll walk with you"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "It's imported from Peru.\"",
+   "match": "It's imported from Peru"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I know, but I really want to get fit.",
+   "match": "to get fit"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I know, but I really want to get fit.",
+   "match": "want to get fit"
+  },
+  {
+   "code": "VG",
+   "sentence": "Walking was the first habit that actually helped me quit.\"",
+   "match": "Walking was the first habit"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"I respect that,\" Leo said, and he started making Sam a banana smoothie.",
+   "match": "started making Sam a banana smoothie"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "The next morning, Sam showed up at seven, yawning.",
+   "match": "showed up at seven, yawning"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Be careful, he pulls hard when he sees a squirrel.\"",
+   "match": "Be careful"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Wait.",
+   "match": "Wait"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I can finally buy groceries.\"",
+   "match": "I can finally buy groceries"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll walk with you every morning,\" he said.",
+   "match": "I'll walk with you"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"Two scoops is more sugar than I'd want to consume before breakfast.",
+   "match": "than I'd want to consume"
+  },
+  {
+   "code": "CC",
+   "sentence": "He picked up the bag and read the back.",
+   "match": "picked up the bag and read the back"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "They know you want a shortcut.\"",
+   "match": "know you want a shortcut"
+  },
+  {
+   "code": "CL.WH.whether",
+   "sentence": "\"I can't predict if I'll last a week, though.\"",
+   "match": "predict if I'll last a week"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "You know, I smoked a pack of cigarettes a day when I was young.",
+   "match": "when I was young"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If you participate for thirty days and walk 8,000 steps a day, you win a hundred-dollar gift card.\"",
+   "match": "If you participate for thirty days"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Outside, Biscuit barked like he understood every word.",
+   "match": "like he understood every word"
+  },
+  {
+   "code": "PP.it_that.AFF",
+   "sentence": "It's unfair that he walked just as far as me and got nothing.\"",
+   "match": "It's unfair that he walked"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"Says the guy who just paid sixty dollars for grass.\"",
+   "match": "the guy who just paid sixty dollars"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Sam grinned.",
+   "match": "Sam grinned"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Sam checked his phone.",
+   "match": "Sam checked his phone"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "This stuff is supposed to give me crazy energy.\"",
+   "match": "give me crazy energy"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Okay, so what's the shortcut, Nurse Leo?\"",
+   "match": "what's the shortcut"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where's the ambition in that?\" Maya laughed.",
+   "match": "Where's the ambition in that"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How much was it?\" Maya asked.",
+   "match": "How much was it"
+  }
+ ]
+}

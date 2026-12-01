@@ -1,0 +1,316 @@
+{
+ "id": "delivered-to-the-wrong-door",
+ "text_hash": "3f67c1fbd3387ba2",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a plan.",
+   "match": "a plan"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya had a plan.",
+   "match": "Maya had a plan"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had a plan.",
+   "match": "Maya had a plan"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Leo's birthday was on Saturday, and she wanted to make his favorite mushroom dish for once.",
+   "match": "Leo's birthday was on Saturday"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Leo's birthday was on Saturday, and she wanted to make his favorite mushroom dish for once.",
+   "match": "on Saturday"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo's birthday was on Saturday, and she wanted to make his favorite mushroom dish for once.",
+   "match": "and she wanted to make"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Leo's birthday was on Saturday, and she wanted to make his favorite mushroom dish for once.",
+   "match": "wanted to make"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Leo's birthday was on Saturday, and she wanted to make his favorite mushroom dish for once.",
+   "match": "to make"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "She ordered everything on her phone while he was at work: organic mushrooms, a bag of farro, some kind of ancient grain she couldn't pronounce, and a bottle of vitamin water for herself.",
+   "match": "everything"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She ordered everything on her phone while he was at work: organic mushrooms, a bag of farro, some kind of ancient grain she couldn't pronounce, and a bottle of vitamin water for herself.",
+   "match": "her phone"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She ordered everything on her phone while he was at work: organic mushrooms, a bag of farro, some kind of ancient grain she couldn't pronounce, and a bottle of vitamin water for herself.",
+   "match": "while he was at work"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "She ordered everything on her phone while he was at work: organic mushrooms, a bag of farro, some kind of ancient grain she couldn't pronounce, and a bottle of vitamin water for herself.",
+   "match": "some kind of ancient grain"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "She ordered everything on her phone while he was at work: organic mushrooms, a bag of farro, some kind of ancient grain she couldn't pronounce, and a bottle of vitamin water for herself.",
+   "match": "grain she couldn't pronounce"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "She ordered everything on her phone while he was at work: organic mushrooms, a bag of farro, some kind of ancient grain she couldn't pronounce, and a bottle of vitamin water for herself.",
+   "match": "herself"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "At 4:12, her phone buzzed.",
+   "match": "her phone buzzed"
+  },
+  {
+   "code": "PASS.PRSPF.AFF",
+   "sentence": "\"Your order has been delivered!\"",
+   "match": "has been delivered"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was even a photo.",
+   "match": "There was even a photo"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's not our door,\" she said out loud.",
+   "match": "That's not our door"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "She checked it again, like the bag might show up if she just had a little more patience.",
+   "match": "might show up"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "She checked it again, like the bag might show up if she just had a little more patience.",
+   "match": "show up"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "She checked it again, like the bag might show up if she just had a little more patience.",
+   "match": "if she just had a little more patience"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Right then, Leo emerged from his room in a wrinkled T-shirt, with his hair sticking up.",
+   "match": "a wrinkled T-shirt"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "He'd been napping since he got home from work.",
+   "match": "He'd been napping"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why are you pacing?\" he asked.",
+   "match": "Why are you pacing"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"I ordered stuff for your birthday dinner, and the app says it's delivered, but it's not here.\"",
+   "match": "it's delivered"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"I ordered stuff for your birthday dinner, and the app says it's delivered, but it's not here.\"",
+   "match": "the app says"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"I ordered stuff for your birthday dinner, and the app says it's delivered, but it's not here.\"",
+   "match": "the app says it's delivered"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"That's so sweet.",
+   "match": "so sweet"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Let me see the photo.\"",
+   "match": "Let me see the photo"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Let me see the photo.\"",
+   "match": "Let me see the photo"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "I know that frog.",
+   "match": "that frog"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way!",
+   "match": "No way"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Come on, let's go knock.\"",
+   "match": "let's go knock"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Biscuit was right at his heel, wagging his tail like crazy.",
+   "match": "wagging his tail like crazy"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "\"I was hoping somebody would come looking.",
+   "match": "I was hoping"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I was hoping somebody would come looking.",
+   "match": "hoping somebody would come looking"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "A bag showed up at 4:00, and I didn't know whose it was.",
+   "match": "know whose it was"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "A bag showed up at 4:00, and I didn't know whose it was.",
+   "match": "didn't know whose it was"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "Biscuit's been guarding it ever since.\"",
+   "match": "Biscuit's been guarding it"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "It's not mine.\"",
+   "match": "It's not mine"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "I know a mystery when I see one.\"",
+   "match": "when I see one"
+  },
+  {
+   "code": "PPO",
+   "sentence": "He handed her the bag.",
+   "match": "handed her the bag"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Everything was still inside, even the mushrooms, and not one of them looked bad.",
+   "match": "looked bad"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"We're really fortunate you're so honest,\" Leo said.",
+   "match": "We're really fortunate"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"We're really fortunate you're so honest,\" Leo said.",
+   "match": "you're so honest"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Honestly, I'm just old-fashioned.",
+   "match": "I'm just old-fashioned"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "I don't trust half of these apps.\"",
+   "match": "these apps"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"But I'll admit, that photo thing is pretty useful.",
+   "match": "I'll admit"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"But I'll admit, that photo thing is pretty useful.",
+   "match": "that photo thing is pretty useful"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "How did you know where it went?\"",
+   "match": "How did you know"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Maya showed him the picture on her phone.",
+   "match": "showed him the picture"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"The driver takes it when he drops the bag off.",
+   "match": "drops the bag off"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's proof, kind of.\"",
+   "match": "It's proof"
+  },
+  {
+   "code": "INTF.could_you",
+   "sentence": "\"Could you show me how to use it?",
+   "match": "Could you show me"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "\"Could you show me how to use it?",
+   "match": "how to use it"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Biscuit's treats are getting expensive at the corner store, and my knees aren't what they used to be.\"",
+   "match": "treats are getting expensive"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "Biscuit's treats are getting expensive at the corner store, and my knees aren't what they used to be.\"",
+   "match": "what they used to be"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "Biscuit's treats are getting expensive at the corner store, and my knees aren't what they used to be.\"",
+   "match": "used to be"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll show you real quick.\"",
+   "match": "I'll show you"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "This time she made sure to tell him to double-check it.",
+   "match": "tell him to double-check it"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "This time she made sure to tell him to double-check it.",
+   "match": "tell him to double-check it"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Mr. Daniels came over with a card in his careful handwriting, and Biscuit got a brand-new bag of treats that arrived at the right door.",
+   "match": "bag of treats that arrived"
+  }
+ ]
+}

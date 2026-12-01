@@ -26,7 +26,10 @@ function codeForStatus(statusCode: number): ErrorCode {
 }
 
 /** Registers handlers so that every error leaves the server as the shared error JSON. */
-export function registerErrorHandling(app: FastifyInstance): void {
+export function registerErrorHandling(
+  app: FastifyInstance,
+  options: { spaFallback?: boolean } = {},
+): void {
   app.setErrorHandler((error, request, reply) => {
     if (hasZodFastifySchemaValidationErrors(error)) {
       const context = error.validationContext ?? 'request';
@@ -52,6 +55,10 @@ export function registerErrorHandling(app: FastifyInstance): void {
   });
 
   app.setNotFoundHandler((request, reply) => {
+    // Served web app: client-side routes (/stories/x, /words…) get index.html.
+    if (options.spaFallback && request.method === 'GET' && !request.url.startsWith('/api/')) {
+      return reply.type('text/html').sendFile('index.html');
+    }
     return reply
       .status(404)
       .send(body('NOT_FOUND', `Route ${request.method} ${request.url} not found`));

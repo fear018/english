@@ -1,0 +1,276 @@
+{
+ "id": "the-wrong-ending",
+ "text_hash": "185520b0ed21c480",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm broke!\"",
+   "match": "I'm broke"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Okay, now you're just being picky,\" Leo said.",
+   "match": "you're just being picky"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's retired, a little old-fashioned, and he still gets a paper newspaper every day.",
+   "match": "He's retired"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "We're watching the movie again.\"",
+   "match": "We're watching the movie again"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a murder mystery, and she'd read it three times.",
+   "match": "It's a murder mystery"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She even collects old paperback copies of it, and the movie poster was already hanging in her room.",
+   "match": "her room"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"What happened?\" She told him the whole story.",
+   "match": "told him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's not the killer.\"",
+   "match": "That's not the killer"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "And that actor is way too attractive to play a small-town cop.\"",
+   "match": "that actor"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "It's a murder mystery, and she'd read it three times.",
+   "match": "a murder mystery"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Sunday night, Maya and Leo sat on the couch and watched the movie of her favorite book, The Pine Forest.",
+   "match": "the couch"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There's no helicopter in the book!",
+   "match": "no helicopter"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Sunday night, Maya and Leo sat on the couch and watched the movie of her favorite book, The Pine Forest.",
+   "match": "On Sunday night"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "There was no name and no contact info, so nobody knew who the owner was.",
+   "match": "nobody knew"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "The author said she'd picked the new ending herself, because she wanted to surprise people who'd already read the book.",
+   "match": "herself"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"I taught for thirty years, and I always said the same thing,\" he said.",
+   "match": "always said"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Then it'll be a very small popcorn,\" Maya said.",
+   "match": "very small"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "The female detective was stronger in the movie, and the big twist really had an effect on her.",
+   "match": "stronger in the movie"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "And that actor is way too attractive to play a small-town cop.\"",
+   "match": "too attractive to play"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Halfway through, Maya sat up.",
+   "match": "sat up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's a murder mystery, and she'd read it three times.",
+   "match": "It's a murder mystery"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I like the helicopter scene.\"",
+   "match": "I like the helicopter scene"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Sam had sent a screenshot with the message, \"Dude, did you see this?\" The post said: \"BREAKING: The author says the movie is illegal and she's going to stop it.",
+   "match": "The author says"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "We're watching the movie again.\"",
+   "match": "We're watching"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The next morning, Maya was still mad when she went outside with her coffee.",
+   "match": "Maya was still mad"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Sunday night, Maya and Leo sat on the couch and watched the movie of her favorite book, The Pine Forest.",
+   "match": "Maya and Leo sat on the couch"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels was standing there with his dog, Biscuit.",
+   "match": "was standing"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "It's a murder mystery, and she'd read it three times.",
+   "match": "she'd read it three times"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Then it'll be a very small popcorn,\" Maya said.",
+   "match": "it'll be"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "The author said she'd picked the new ending herself, because she wanted to surprise people who'd already read the book.",
+   "match": "to surprise people"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "The author said she'd picked the new ending herself, because she wanted to surprise people who'd already read the book.",
+   "match": "wanted to surprise"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Your punishment is buying the popcorn tonight.",
+   "match": "buying the popcorn"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Check where they come from.\"",
+   "match": "Check where they come from"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"So what can we conclude?\"",
+   "match": "what can we conclude"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"That I should check first,\" she said, \"and get mad later.\"",
+   "match": "I should check first"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "This time, Maya paid attention to the ending, and she had to admit it worked.",
+   "match": "she had to admit"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Sam had sent a screenshot with the message, \"Dude, did you see this?\" The post said: \"BREAKING: The author says the movie is illegal and she's going to stop it.",
+   "match": "she's going to stop it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Then it'll be a very small popcorn,\" Maya said.",
+   "match": "it'll be"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's no helicopter in the book!",
+   "match": "There's no helicopter"
+  },
+  {
+   "code": "CC",
+   "sentence": "She deleted her comment and called Sam.",
+   "match": "deleted her comment and called Sam"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"Do you know who runs it?\"",
+   "match": "know who runs it"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "The next morning, Maya was still mad when she went outside with her coffee.",
+   "match": "when she went outside"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The author said she'd picked the new ending herself, because she wanted to surprise people who'd already read the book.",
+   "match": "because she wanted to surprise people"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "The author said she'd picked the new ending herself, because she wanted to surprise people who'd already read the book.",
+   "match": "said she'd picked the new ending"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "There was no name and no contact info, so nobody knew who the owner was.",
+   "match": "knew who the owner was"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "The author said she'd picked the new ending herself, because she wanted to surprise people who'd already read the book.",
+   "match": "The author said she'd picked"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "The author said she'd picked the new ending herself, because she wanted to surprise people who'd already read the book.",
+   "match": "people who'd already read the book"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "\"A page called Book Talk Daily.\"",
+   "match": "A page called Book Talk Daily"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What happened?\" She told him the whole story.",
+   "match": "What happened?"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who said the author's going to stop it?\"",
+   "match": "Who said the author's going to stop it?"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Halfway through, Maya sat up.",
+   "match": "Maya sat up"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"You look upset,\" he said.",
+   "match": "You look upset"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She shared the post with a long, angry comment, and the likes started coming in.",
+   "match": "She shared the post"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"What happened?\" She told him the whole story.",
+   "match": "told him the whole story"
+  }
+ ]
+}

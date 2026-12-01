@@ -55,7 +55,6 @@ export class LlmService implements LlmClient {
         latencyMs: Math.round(this.now() - startedAt),
         success: result.error === undefined,
         ...(result.error !== undefined ? { errorMessage: errorMessage(result.error) } : {}),
-        ...(request.sessionId ? { sessionId: request.sessionId } : {}),
       });
     } catch (error) {
       this.options.onLogError?.(error);

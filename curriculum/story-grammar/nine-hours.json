@@ -1,0 +1,241 @@
+{
+ "id": "nine-hours",
+ "text_hash": "2a4d9f19733a3645",
+ "items": [
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Sunday morning, Maya's phone buzzed.",
+   "match": "On Sunday morning"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Next Saturday, your phone stays in the kitchen drawer.",
+   "match": "the kitchen drawer"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Today, she wrote the address on a sticky note.",
+   "match": "a sticky note"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "But my phone is essential.",
+   "match": "my phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Normally, her phone would remind her and show her the route.",
+   "match": "remind her"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, that's kind of true.\"",
+   "match": "that's kind of true"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "She was really grateful for that quiet hour.",
+   "match": "that quiet hour"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Some kids were playing soccer, and a guy was teaching his dog to catch a frisbee.",
+   "match": "Some kids"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "When she finally pressed the bell and got off, she had no idea where she was.",
+   "match": "no idea"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "\"So, the solution to too much phone is...another app?\"",
+   "match": "too much phone"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "She was really grateful for that quiet hour.",
+   "match": "really grateful"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm lost.",
+   "match": "I'm lost"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're on.\"",
+   "match": "You're on"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "Unless it's an emergency.\"",
+   "match": "it's an emergency"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Your screen time went up 40% this week,\" it said.",
+   "match": "went up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "But my theory is you pick it up when you're bored, not when you need it.\"",
+   "match": "pick it up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "But my phone is essential.",
+   "match": "my phone is essential"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I know, I know.",
+   "match": "I know"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Next Saturday, your phone stays in the kitchen drawer.",
+   "match": "your phone stays in the kitchen drawer"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm trying to get to Oak Street.\"",
+   "match": "I'm trying to get to Oak Street"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was Mr. Daniels.",
+   "match": "It was Mr. Daniels"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Sunday morning, Maya's phone buzzed.",
+   "match": "phone buzzed"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was making pancakes.",
+   "match": "Leo was making pancakes"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "When was the last time she'd looked at her own face for more than two seconds?",
+   "match": "she'd looked"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Then I'll be good.\"",
+   "match": "I'll be good"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "Okay, go straight, turn left at the red mailbox, and you'll see the old railway bridge.",
+   "match": "you'll see"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Normally, her phone would remind her and show her the route.",
+   "match": "her phone would remind her"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Hey, I have to download it first,\" she said.",
+   "match": "I have to download it"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "I'm trying to get to Oak Street.\"",
+   "match": "to get to Oak Street"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I'm trying to get to Oak Street.\"",
+   "match": "trying to get"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Some kids were playing soccer, and a guy was teaching his dog to catch a frisbee.",
+   "match": "teaching his dog to catch"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "I'm thinking of getting an app that locks my phone after two hours.\"",
+   "match": "of getting an app"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Okay, go straight, turn left at the red mailbox, and you'll see the old railway bridge.",
+   "match": "go straight"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "She got on the wrong bus, and then there was a huge traffic jam.",
+   "match": "there was a huge traffic jam"
+  },
+  {
+   "code": "CC",
+   "sentence": "On Saturday, Maya put her phone in the drawer and closed it.",
+   "match": "put her phone in the drawer and closed it"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she finally pressed the bell and got off, she had no idea where she was.",
+   "match": "When she finally pressed the bell"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Unless it's an emergency.\"",
+   "match": "Unless it's an emergency"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Then she remembered she had a haircut appointment across town at eleven.",
+   "match": "she remembered she had a haircut appointment"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "I'm thinking of getting an app that locks my phone after two hours.\"",
+   "match": "an app that locks my phone"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "On Sunday morning, Maya's phone buzzed.",
+   "match": "Maya's phone buzzed"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "She felt kind of embarrassed.",
+   "match": "She felt kind of embarrassed"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "On Saturday, Maya put her phone in the drawer and closed it.",
+   "match": "put her phone in the drawer"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Normally, her phone would remind her and show her the route.",
+   "match": "show her the route"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What are you doing way out here?\"",
+   "match": "What are you doing way out here"
+  },
+  {
+   "code": "INT.when",
+   "sentence": "When was the last time she'd looked at her own face for more than two seconds?",
+   "match": "When was the last time"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "She felt a little lonely, standing there with no screen to look at.",
+   "match": "standing there with no screen to look at"
+  },
+  {
+   "code": "SUBJ.as_if.though_PAST",
+   "sentence": "Biscuit barked, as if he agreed.",
+   "match": "as if he agreed"
+  }
+ ]
+}

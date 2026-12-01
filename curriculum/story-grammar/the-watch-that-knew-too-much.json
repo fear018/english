@@ -1,0 +1,291 @@
+{
+ "id": "the-watch-that-knew-too-much",
+ "text_hash": "bd2f9b65b73c09da",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Honestly, I'm more tired than before,\" she told Leo.",
+   "match": "I'm more tired than before"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's seventy, a retired teacher, and he looks great.",
+   "match": "He's seventy"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"Now we're friends.\"",
+   "match": "we're friends"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's called style, Leo.\"",
+   "match": "It's called style"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"It tracks my sleep, my steps, and my stress,\" she told Leo.",
+   "match": "my sleep, my steps"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"It tells me I'm stressed.\" He laughed.",
+   "match": "tells me"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Last month, Maya made a purchase she couldn't really afford: a fitness watch.",
+   "match": "a purchase"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The watch buzzed all day.",
+   "match": "The watch"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "That watch is kind of unnecessary.\"",
+   "match": "That watch"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "\"Seven a.m. Wear shoes suitable for walking, not those cute white ones.",
+   "match": "those cute white ones"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No app?\"",
+   "match": "No app"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "It came from overseas, so the delivery got delayed twice, and she was pretty annoyed by the time it finally showed up.",
+   "match": "from overseas"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Her stress was largely coming from the watch itself.",
+   "match": "the watch itself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "After two weeks, she was sleeping better, and nobody had to tell her.",
+   "match": "nobody had to tell her"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "\"Seven a.m. Wear shoes suitable for walking, not those cute white ones.",
+   "match": "those cute white ones"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "She checked her sleep score every morning, and it was always low.",
+   "match": "it was always low"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Last month, Maya made a purchase she couldn't really afford: a fitness watch.",
+   "match": "really afford"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "\"Honestly, I'm more tired than before,\" she told Leo.",
+   "match": "more tired than before"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "The hardest part was getting out of bed, and for a few days her legs hurt.",
+   "match": "The hardest part"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Mr. Daniels occasionally told stories about his worst students, and Maya laughed so hard she forgot she was exercising.",
+   "match": "laughed so hard she forgot"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "It came from overseas, so the delivery got delayed twice, and she was pretty annoyed by the time it finally showed up.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "I finally figured out that a habit you can keep up beats a fancy gadget.",
+   "match": "figured out that"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Your stress level is high!",
+   "match": "Your stress level is high"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It tracks my sleep, my steps, and my stress,\" she told Leo.",
+   "match": "It tracks my sleep"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I walk thirty minutes every morning, rain or shine.",
+   "match": "I walk thirty minutes every morning"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm doing everything right, and I'm totally confused.\"",
+   "match": "I'm doing everything right"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The first week was kind of humorous.",
+   "match": "The first week was kind of humorous"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "I taught high school for thirty years.\"",
+   "match": "I taught high school for thirty years"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was chopping vegetables before his night shift.",
+   "match": "Leo was chopping vegetables"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"It's called style, Leo.\"",
+   "match": "It's called style"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "It came from overseas, so the delivery got delayed twice, and she was pretty annoyed by the time it finally showed up.",
+   "match": "got delayed"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "The experienced nurses all say the same thing: sleep is simple, but nobody wants to hear it.",
+   "match": "nobody wants to hear it"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Biscuit stopped every ten feet to sniff a mailbox and watched her closely, like he was checking her pace.",
+   "match": "to sniff a mailbox"
+  },
+  {
+   "code": "VG",
+   "sentence": "Being consistent matters more than the data.\"",
+   "match": "Being consistent"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Seven a.m. Wear shoes suitable for walking, not those cute white ones.",
+   "match": "for walking"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Then she started checking it at 2 a.m., which kept her awake.",
+   "match": "started checking it"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "One morning, Leo got home and found her making tea.",
+   "match": "found her making tea"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Yeah,\" Maya said, smiling.",
+   "match": "smiling"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "The experienced nurses all say the same thing: sleep is simple, but nobody wants to hear it.",
+   "match": "The experienced nurses"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Take a deep breath, Maya.\"",
+   "match": "Take a deep breath"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"It's gonna change my life.\"",
+   "match": "It's gonna change my life"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can do that for free.",
+   "match": "I can do that for free"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "After two weeks, she was sleeping better, and nobody had to tell her.",
+   "match": "nobody had to tell her"
+  },
+  {
+   "code": "CC",
+   "sentence": "It came from overseas, so the delivery got delayed twice, and she was pretty annoyed by the time it finally showed up.",
+   "match": "so the delivery got delayed twice, and"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "I finally figured out that a habit you can keep up beats a fancy gadget.",
+   "match": "figured out that a habit"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Mr. Daniels occasionally told stories about his worst students, and Maya laughed so hard she forgot she was exercising.",
+   "match": "forgot she was exercising"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If I'm late, he sits by the door and stares at me.\"",
+   "match": "If I'm late"
+  },
+  {
+   "code": "CL.by_the_time",
+   "sentence": "It came from overseas, so the delivery got delayed twice, and she was pretty annoyed by the time it finally showed up.",
+   "match": "by the time it finally showed up"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She bought it purely because it looked cool.",
+   "match": "because it looked cool"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Then she started checking it at 2 a.m., which kept her awake.",
+   "match": "which kept her awake"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Last month, Maya made a purchase she couldn't really afford: a fitness watch.",
+   "match": "a purchase she couldn't really afford"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What does it do?\"",
+   "match": "What does it do"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"So how do you stay in shape?\"",
+   "match": "how do you stay in shape"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I come with you?\" Maya asked.",
+   "match": "Can I come with you"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "She bought it purely because it looked cool.",
+   "match": "it looked cool"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Last month, Maya made a purchase she couldn't really afford: a fitness watch.",
+   "match": "made a purchase"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"It tells me I'm stressed.\" He laughed.",
+   "match": "It tells me I'm stressed"
+  }
+ ]
+}

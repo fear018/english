@@ -1,9 +1,6 @@
-import { tmpdir } from 'node:os';
-import { join } from 'node:path';
 import { buildApp, type App, type AppDeps } from '../app.js';
 import type { Db } from '../db/client.js';
 import { LlmService, MemoryLlmCallLogger, MockLlmTransport } from '../providers/llm/index.js';
-import { MockSttProvider } from '../providers/stt/index.js';
 import { testConfig } from './config.js';
 
 export function mockLlm(transport = new MockLlmTransport()) {
@@ -33,9 +30,5 @@ export async function buildTestApp(
   return buildApp(testConfig(configOverrides), {
     db: deps.db ?? noDb,
     checkDb: deps.checkDb ?? (() => Promise.resolve(true)),
-    llm: deps.llm ?? mockLlm(),
-    stt: deps.stt ?? new MockSttProvider({ mode: 'timed', events: [] }),
-    mediaDir: deps.mediaDir ?? join(tmpdir(), 'engt-test-media'),
-    ...(deps.createController ? { createController: deps.createController } : {}),
   });
 }

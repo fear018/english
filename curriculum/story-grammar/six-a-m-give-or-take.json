@@ -1,0 +1,306 @@
+{
+ "id": "six-a-m-give-or-take",
+ "text_hash": "10c9bf8b34220ba5",
+ "items": [
+  {
+   "code": "PGEN",
+   "sentence": "On Thursday, Priya stopped by Maya's desk with her phone in her hand.",
+   "match": "her phone in her hand"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "We're still on for the hike, right?\"",
+   "match": "the hike"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Thursday, Priya stopped by Maya's desk with her phone in her hand.",
+   "match": "by Maya's desk"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "When she finally got to the parking lot, Priya was leaning on the car with her arms crossed.",
+   "match": "got to"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She held up the forecast.",
+   "match": "held up the forecast"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "That's going to be really unpleasant.\"",
+   "match": "That's going to be"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I have a hard time with seven!\"",
+   "match": "I have a hard time with seven"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"I like the old-fashioned ones.",
+   "match": "I like the old-fashioned ones"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "So I'm thinking six.\"",
+   "match": "I'm thinking six"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The trail was beautiful.",
+   "match": "The trail was beautiful"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "That night, Maya set three alarms.",
+   "match": "Maya set three alarms"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "When she finally got to the parking lot, Priya was leaning on the car with her arms crossed.",
+   "match": "Priya was leaning on the car"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "By noon, Leo had made a huge pot of chili, and the kitchen was somehow still tidy.",
+   "match": "Leo had made a huge pot of chili"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Then you'll only be a little late.\" Maya laughed.",
+   "match": "you'll only be a little late"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "That's going to be really unpleasant.\"",
+   "match": "That's going to be"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Maya had wanted to hit a cultural festival downtown, but it got canceled.",
+   "match": "it got canceled"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "Maya had wanted to hit a cultural festival downtown, but it got canceled.",
+   "match": "it got canceled"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"It's supposed to hit 102.\"",
+   "match": "It's supposed to hit 102"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Maya had wanted to hit a cultural festival downtown, but it got canceled.",
+   "match": "to hit a cultural festival"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya had wanted to hit a cultural festival downtown, but it got canceled.",
+   "match": "had wanted to hit"
+  },
+  {
+   "code": "VG",
+   "sentence": "Leo was in the kitchen chopping onions, and he heard all three go off at once when she tested them.",
+   "match": "chopping onions"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Then the hunt for her hiking socks took ten minutes.",
+   "match": "The hunt for her hiking socks"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Then the hunt for her hiking socks took ten minutes.",
+   "match": "hiking socks"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Then their neighbor, Mr. Daniels, knocked, in his everyday cardigan, with his dog Biscuit pulling on the leash.",
+   "match": "his dog Biscuit pulling on the leash"
+  },
+  {
+   "code": "VN.P.AFF",
+   "sentence": "\"It's supposed to hit 102.\"",
+   "match": "supposed to hit"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a desert, but the sand is totally white.\"",
+   "match": "It's a desert"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm growing as a person.\"",
+   "match": "I'm growing as a person"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"What are you doing today?",
+   "match": "What are you doing today"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's going to be really unpleasant.\"",
+   "match": "That's going to be"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "But look at this.\"",
+   "match": "this"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "We're still on for the hike, right?\"",
+   "match": "We're still on for the hike"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Around ten, her brother Sam texted her.",
+   "match": "texted her"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "At the top, they sat down with some water, and Priya got that look on her face.",
+   "match": "some water"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No blood, just a creepy house.\"",
+   "match": "No blood"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Does anyone have something for a headache?\"",
+   "match": "anyone have something"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "It was cool and quiet, and Priya was leading the way like always.",
+   "match": "like always"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "That's going to be really unpleasant.\"",
+   "match": "really unpleasant"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Does it have an ending that makes sense?\"",
+   "match": "makes sense"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she finally got to the parking lot, Priya was leaning on the car with her arms crossed.",
+   "match": "When she finally got to the parking lot"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Good, because I already made a spreadsheet.\"",
+   "match": "because I already made a spreadsheet"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "The forecast said there was a good possibility of storms, with continuous rain all day.",
+   "match": "said there was a good possibility"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "The forecast said there was a good possibility of storms, with continuous rain all day.",
+   "match": "there was a good possibility of storms"
+  },
+  {
+   "code": "INV.so_V_NP",
+   "sentence": "\"Of course you did.\"",
+   "match": "Of course you did"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "The trail was beautiful.",
+   "match": "The trail was beautiful"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "That night, Maya set three alarms.",
+   "match": "Maya set three alarms"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What are you doing today?",
+   "match": "What are you doing today"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Sit down.\"",
+   "match": "Sit down"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Mr. Daniels shook his head.",
+   "match": "Mr. Daniels shook his head"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"Whoever picked this show has to take responsibility for the nightmares.\"",
+   "match": "Whoever picked this show"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "They ended up on the couch, all four of them plus Biscuit, who hid under the coffee table.",
+   "match": "Biscuit, who hid under the coffee table"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "It wasn't the weekend Maya had planned, but it turned out to be a pretty good one.",
+   "match": "the weekend Maya had planned"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "Maya's queue was full of horror stuff anyway, and a new episode of her favorite show had just come out.",
+   "match": "had just come out"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Whoever picked this show has to take responsibility for the nightmares.\"",
+   "match": "has to take responsibility"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"Is that related to the show?\" Leo asked.",
+   "match": "Is that related to the show"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "The forecast said there was a good possibility of storms, with continuous rain all day.",
+   "match": "The forecast said there was"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "The quality was way better than anyone expected.",
+   "match": "way better than"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "The quality was way better than anyone expected.",
+   "match": "way better than anyone expected"
+  },
+  {
+   "code": "V.INT.do_does",
+   "sentence": "\"Does that actually work?\" he asked.",
+   "match": "Does that actually work"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "\"It's supposed to hit 102.\"",
+   "match": "It's supposed to hit 102"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "It wasn't the weekend Maya had planned, but it turned out to be a pretty good one.",
+   "match": "it turned out to be"
+  }
+ ]
+}

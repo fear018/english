@@ -1,0 +1,256 @@
+{
+ "id": "shorter-showers",
+ "text_hash": "0d0e381a544c2e9b",
+ "items": [
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was twenty minutes late, as usual.",
+   "match": "Maya was twenty minutes late"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Priya was already waiting at the trailhead with two water bottles and a little first aid kit, tapping her watch.",
+   "match": "was already waiting"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Priya was already waiting at the trailhead with two water bottles and a little first aid kit, tapping her watch.",
+   "match": "at the trailhead"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Priya was already waiting at the trailhead with two water bottles and a little first aid kit, tapping her watch.",
+   "match": "a little first aid kit"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Priya was already waiting at the trailhead with two water bottles and a little first aid kit, tapping her watch.",
+   "match": "the trailhead"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Priya was already waiting at the trailhead with two water bottles and a little first aid kit, tapping her watch.",
+   "match": "her watch"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Priya was already waiting at the trailhead with two water bottles and a little first aid kit, tapping her watch.",
+   "match": "tapping her watch"
+  },
+  {
+   "code": "CC",
+   "sentence": "Priya was already waiting at the trailhead with two water bottles and a little first aid kit, tapping her watch.",
+   "match": "and a little first aid kit"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Leo made breakfast and I couldn't say no.\"",
+   "match": "Leo made breakfast"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Leo made breakfast and I couldn't say no.\"",
+   "match": "Leo made breakfast"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Leo made breakfast and I couldn't say no.\"",
+   "match": "I couldn't say no"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Come on, I want to get to the cliff before it gets hot.\"",
+   "match": "Come on"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Come on, I want to get to the cliff before it gets hot.\"",
+   "match": "Come on"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Come on, I want to get to the cliff before it gets hot.\"",
+   "match": "want to get"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Come on, I want to get to the cliff before it gets hot.\"",
+   "match": "I want"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Come on, I want to get to the cliff before it gets hot.\"",
+   "match": "before it gets hot"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "The trail followed a creek and made a long curve around some big rocks.",
+   "match": "some big rocks"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Wait, this is the creek?",
+   "match": "this is the creek"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's so shallow.\"",
+   "match": "It's so shallow"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "It's so shallow.\"",
+   "match": "so shallow"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "We've had a water shortage all summer, and it's gradually getting worse.",
+   "match": "We've had a water shortage"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "We've had a water shortage all summer, and it's gradually getting worse.",
+   "match": "it's gradually getting worse"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I kind of assumed it always looked like this.\"",
+   "match": "assumed it always looked like this"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "I kind of assumed it always looked like this.\"",
+   "match": "always"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "Even the cute ones.",
+   "match": "the cute ones"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "It can be harmful to them.\"",
+   "match": "It can be harmful"
+  },
+  {
+   "code": "PPO",
+   "sentence": "It can be harmful to them.\"",
+   "match": "to them"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I wasn't gonna pick one up!",
+   "match": "I wasn't gonna pick one up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"I wasn't gonna pick one up!",
+   "match": "pick one up"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When they got to the cliff, a TV crew was setting up a camera.",
+   "match": "When they got to the cliff"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Just be honest,\" Priya whispered.",
+   "match": "be honest"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Um, honestly, I'm not a regular,\" Maya said.",
+   "match": "I'm not a regular"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"But the view is extraordinary, and my friend says the creek is way lower than usual.",
+   "match": "my friend says the creek is way lower"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"But the view is extraordinary, and my friend says the creek is way lower than usual.",
+   "match": "lower than usual"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"And what can people do to help?\" the reporter asked.",
+   "match": "what can people do"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"And what can people do to help?\" the reporter asked.",
+   "match": "to help"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Maya glanced at Priya, who mouthed, \"Showers.\"",
+   "match": "who mouthed"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Maya glanced at Priya, who mouthed, \"Showers.\"",
+   "match": "Priya, who mouthed"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "Look, the creek will probably recover if we get a good rain this fall.",
+   "match": "the creek will probably recover"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "Look, the creek will probably recover if we get a good rain this fall.",
+   "match": "if we get a good rain"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Look, the creek will probably recover if we get a good rain this fall.",
+   "match": "this fall"
+  },
+  {
+   "code": "PP.it_that.AFF",
+   "sentence": "If it stays dry, it's pretty much inevitable that the creek will keep shrinking, and the park doesn't have the funding to fix that.\"",
+   "match": "it's pretty much inevitable that the creek will keep shrinking"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "If it stays dry, it's pretty much inevitable that the creek will keep shrinking, and the park doesn't have the funding to fix that.\"",
+   "match": "keep shrinking"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Sam had texted: \"YOU'RE ON TV.",
+   "match": "Sam had texted"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "Sam had texted: \"YOU'RE ON TV.",
+   "match": "YOU'RE ON TV"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why are you so sweaty?\" Then Mr. Daniels texted: \"Biscuit barked at the screen when you came on.",
+   "match": "Why are you so sweaty"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Now you have to do it.\"",
+   "match": "you have to do it"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "That night Maya told Leo the whole story while he stirred a pot of chili.",
+   "match": "told Leo the whole story"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"And your showers are a marathon.",
+   "match": "your showers are a marathon"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Ten minutes in the shower is a luxury, Maya.\"",
+   "match": "Ten minutes in the shower is a luxury"
+  }
+ ]
+}

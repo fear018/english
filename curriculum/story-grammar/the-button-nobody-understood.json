@@ -1,0 +1,211 @@
+{
+ "id": "the-button-nobody-understood",
+ "text_hash": "b595d4c0ce61abd9",
+ "items": [
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "On Thursday morning, Maya was in a mild panic.",
+   "match": "Maya was in a mild panic"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "On Thursday morning, Maya was in a mild panic.",
+   "match": "a mild panic"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Thursday morning, Maya was in a mild panic.",
+   "match": "On Thursday morning"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Her team was going to release a new feature in their mobile recipe app the next day, and she still wasn't sure about one button.",
+   "match": "the next day"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her team was going to release a new feature in their mobile recipe app the next day, and she still wasn't sure about one button.",
+   "match": "Her team"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Her team was going to release a new feature in their mobile recipe app the next day, and she still wasn't sure about one button.",
+   "match": "was going to release"
+  },
+  {
+   "code": "CC",
+   "sentence": "Her team was going to release a new feature in their mobile recipe app the next day, and she still wasn't sure about one button.",
+   "match": "and"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "It said \"Export.\"",
+   "match": "It said"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "It sends your shopping list somewhere else.\"",
+   "match": "It sends your shopping list"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "She'd been staring at it all week.",
+   "match": "She'd been staring"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Priya, look at this,\" she said.",
+   "match": "look at this"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It sends your shopping list somewhere else.\"",
+   "match": "It sends your shopping list"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Right, but I've looked at it for two weeks.",
+   "match": "I've looked at it"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"Don't you have a roommate who cooks?\"",
+   "match": "a roommate who cooks"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "Oh nice, that's perfect.\"",
+   "match": "that's perfect"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was making soup with an oven glove on one hand.",
+   "match": "Leo was making soup"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Tap this button and tell me what you think it does.\"",
+   "match": "this button"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "\"Tap this button and tell me what you think it does.\"",
+   "match": "tell me what you think it does"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "Is it like shipping stuff to another country?\"",
+   "match": "another country"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Is it like shipping stuff to another country?\"",
+   "match": "like shipping stuff"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's for your shopping list!\"",
+   "match": "It's for your shopping list"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Then why doesn't it say that?",
+   "match": "why doesn't it say that"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm buying onions, not running a business.\" He laughed.",
+   "match": "I'm buying onions"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Honestly, I'm kind of old-fashioned.",
+   "match": "I'm kind of old-fashioned"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I still write my lists on paper and stick them on the fridge.",
+   "match": "I still write my lists"
+  },
+  {
+   "code": "PPO",
+   "sentence": "I still write my lists on paper and stick them on the fridge.",
+   "match": "stick them on the fridge"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "I only use the app because you made me.\"",
+   "match": "because you made me"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Okay, that's good to know,\" Maya said.",
+   "match": "to know"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"What would you call the button?\"",
+   "match": "What would you call the button"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What would you call the button?\"",
+   "match": "What would you call the button"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Even with no context, I'd get that right away.\"",
+   "match": "no context"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"We have to watch the length, though,\" she said.",
+   "match": "We have to watch the length"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"On a small screen, 'Send to my phone' is way too long.\"",
+   "match": "too long"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Priya, the champion of checklists, had already opened a document.",
+   "match": "had already opened"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "\"Sure, but we don't have much time,\" said Dana, the producer.",
+   "match": "much time"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There are only five of us, and the release is at four.",
+   "match": "There are only five of us"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"Does a half-finished screen qualify as done?\"",
+   "match": "a half-finished screen"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"No,\" everybody said at the same time.",
+   "match": "everybody said"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "At 3:45, Maya pressed the last button herself.",
+   "match": "herself"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"We're live,\" Dana said.",
+   "match": "We're live"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya smiled and typed back, \"I won't. But I'm putting that on a poster at work.\"",
+   "match": "typed back"
+  }
+ ]
+}

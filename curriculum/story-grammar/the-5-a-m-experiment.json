@@ -1,0 +1,251 @@
+{
+ "id": "the-5-a-m-experiment",
+ "text_hash": "738ce3eeaeffb9df",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm doing it,\" she told Leo that night.",
+   "match": "I'm doing it"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're up early!\" he called.",
+   "match": "You're up early"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "On Monday she was ten minutes late anyway, because, well, she's Maya.",
+   "match": "she's Maya"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's almost seven,\" she said.",
+   "match": "It's almost seven"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "In the Wednesday meeting, her eyes kept closing.",
+   "match": "her eyes"
+  },
+  {
+   "code": "PPO",
+   "sentence": "After work, Priya took her to get coffee.",
+   "match": "took her"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's early for me.\"",
+   "match": "That's early for me"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"I'm doing it,\" she told Leo that night.",
+   "match": "that night"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Last month, Maya got a newsletter called \"Win Your Morning, Win Your Life.\"",
+   "match": "a newsletter"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "She wrote three pages, ran around the block in the dark, and took a cold shower.",
+   "match": "the block"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "I have no energy whatsoever after ten.",
+   "match": "no energy"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "At work, she got to her desk before anyone else.",
+   "match": "At work"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "At work, she got to her desk before anyone else.",
+   "match": "anyone else"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Priya, a project coordinator who is very vocal about her love of color-coded calendars, raised an eyebrow.",
+   "match": "very vocal"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Wake up at 5, write in a journal, go for a run, and you'll maximize your whole day.",
+   "match": "Wake up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Then keep it up!\"",
+   "match": "keep it up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's almost seven,\" she said.",
+   "match": "It's almost seven"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I scroll for, like, two hours.\"",
+   "match": "I scroll"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"He has a podcast.\"",
+   "match": "He has a podcast"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm doing it,\" she told Leo that night.",
+   "match": "I'm doing"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The guy writing it was a so-called productivity expert, but honestly, it was pretty compelling.",
+   "match": "it was pretty compelling"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Last month, Maya got a newsletter called \"Win Your Morning, Win Your Life.\"",
+   "match": "Maya got a newsletter"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was packing his lunch for his shift at the ER.",
+   "match": "was packing his lunch"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "But by Friday she'd made it to the balcony four days in a row.",
+   "match": "she'd made it"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Wake up at 5, write in a journal, go for a run, and you'll maximize your whole day.",
+   "match": "you'll maximize"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Priya, a project coordinator who is very vocal about her love of color-coded calendars, raised an eyebrow.",
+   "match": "color-coded calendars"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "The guy writing it was a so-called productivity expert, but honestly, it was pretty compelling.",
+   "match": "The guy writing it"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "After work, Priya took her to get coffee.",
+   "match": "to get coffee"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "She even put the phone on the dresser, across the room, so she had to get up.",
+   "match": "had to get up"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "In the Wednesday meeting, her eyes kept closing.",
+   "match": "kept closing"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Wake up at 5, write in a journal, go for a run, and you'll maximize your whole day.",
+   "match": "Wake up at 5"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "She even put the phone on the dresser, across the room, so she had to get up.",
+   "match": "had to get up"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "She'd slash her scrolling time in half and be in bed by midnight.",
+   "match": "She'd slash"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "Wake up at 5, write in a journal, go for a run, and you'll maximize your whole day.",
+   "match": "you'll maximize"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's your underlying problem.",
+   "match": "There's your underlying problem"
+  },
+  {
+   "code": "CC",
+   "sentence": "She wrote three pages, ran around the block in the dark, and took a cold shower.",
+   "match": "and took a cold shower"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When someone asked about the new layout, she said, \"Yeah, totally,\" and Priya kicked her under the table.",
+   "match": "When someone asked about the new layout"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "On Monday she was ten minutes late anyway, because, well, she's Maya.",
+   "match": "because, well, she's Maya"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Priya, a project coordinator who is very vocal about her love of color-coded calendars, raised an eyebrow.",
+   "match": "who is very vocal"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Priya, a project coordinator who is very vocal about her love of color-coded calendars, raised an eyebrow.",
+   "match": "who is very vocal about her love"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "That's what stabilizes you.\"",
+   "match": "what stabilizes you"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Who are you, and where's Maya?\"",
+   "match": "where's Maya"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who are you, and where's Maya?\"",
+   "match": "Who are you"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "So what's keeping you up?\"",
+   "match": "what's keeping you up"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How much are you sleeping?\"",
+   "match": "How much are you sleeping"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Day one went great.",
+   "match": "Day one went great"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Last month, Maya got a newsletter called \"Win Your Morning, Win Your Life.\"",
+   "match": "Maya got a newsletter"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "That night, Maya told Leo the whole story while he stirred his superb garlic pasta.",
+   "match": "Maya told Leo the whole story"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "She screamed a little.",
+   "match": "She screamed a little"
+  }
+ ]
+}

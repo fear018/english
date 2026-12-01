@@ -1,0 +1,261 @@
+{
+ "id": "biscuit-joins-the-band",
+ "text_hash": "4bd840dcb0d93b12",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Three months ago, Maya bought a ukulele at a garage sale for twenty bucks.",
+   "match": "a ukulele at a garage sale"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Then somebody knocked on the door.",
+   "match": "the door"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Three months ago, Maya bought a ukulele at a garage sale for twenty bucks.",
+   "match": "at a garage sale for twenty bucks"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Three months ago, Maya bought a ukulele at a garage sale for twenty bucks.",
+   "match": "Maya bought a ukulele"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Three months ago, Maya bought a ukulele at a garage sale for twenty bucks.",
+   "match": "Maya bought a ukulele"
+  },
+  {
+   "code": "CC",
+   "sentence": "She'd never played an instrument before, but she figured, how hard could it be?",
+   "match": "but she figured"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "She'd never played an instrument before, but she figured, how hard could it be?",
+   "match": "She'd never played"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She'd never played an instrument before, but she figured, how hard could it be?",
+   "match": "She'd never played an instrument"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "She'd never played an instrument before, but she figured, how hard could it be?",
+   "match": "how hard could it be"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "She'd never played an instrument before, but she figured, how hard could it be?",
+   "match": "how hard could it be"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Pretty hard, it turned out.",
+   "match": "turned out"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "She knew four chords and had a lot of confidence she hadn't earned yet.",
+   "match": "confidence she hadn't earned yet"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you play something else?\" Leo called from the kitchen.",
+   "match": "Can you play something else"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "That's why I can hum it in my sleep.\"",
+   "match": "I can hum it"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Can you play something else?\" Leo called from the kitchen.",
+   "match": "something else"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was stirring a big pot of chili.",
+   "match": "was stirring a big pot"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm trying to get it right!\"",
+   "match": "I'm trying"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm trying to get it right!\"",
+   "match": "I'm trying to get it right"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I love you, but I've heard that same song forty times this week.\"",
+   "match": "I've heard that same song"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I love you, but I've heard that same song forty times this week.\"",
+   "match": "I love you"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I'm trying to get it right!\"",
+   "match": "trying to get it right"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "I love you, but I've heard that same song forty times this week.\"",
+   "match": "that same song"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "That's why I can hum it in my sleep.\"",
+   "match": "my sleep"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"Honestly, he's way better than me,\" Maya said.",
+   "match": "he's way better than me"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Maya, I'm the chairman of the block party committee,\" he said.",
+   "match": "I'm the chairman"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Yes, that's a real title.",
+   "match": "that's a real title"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "And we're short an act for Saturday.",
+   "match": "we're short an act"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "I've heard you practicing through the wall.\"",
+   "match": "heard you practicing"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "\"Nobody's asking you to be.",
+   "match": "asking you to be"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Every spectator wants you to do well.",
+   "match": "wants you to do well"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Every spectator wants you to do well.",
+   "match": "Every spectator wants you"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Do me a favor and just think about it.",
+   "match": "Do me a favor"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Do me a favor and just think about it.",
+   "match": "Do me a favor"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll accompany you on my harmonica.",
+   "match": "I'll accompany you"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll accompany you on my harmonica.",
+   "match": "I'll accompany you on my harmonica"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "I mostly play old blues, nothing contemporary, but we'll figure it out.\"",
+   "match": "figure it out"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "I mostly play old blues, nothing contemporary, but we'll figure it out.\"",
+   "match": "nothing contemporary"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Maya wanted to say no, but he looked so hopeful.",
+   "match": "so hopeful"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Maya wanted to say no, but he looked so hopeful.",
+   "match": "he looked so hopeful"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "But I'm not going to master anything by Saturday.\"",
+   "match": "I'm not going to master anything"
+  },
+  {
+   "code": "VG",
+   "sentence": "Mastering things is overrated.",
+   "match": "Mastering things"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya did fine when it was just the two of them, but every time she thought about people watching, her hands got sweaty.",
+   "match": "when it was just the two of them"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Here's a secret from forty years of teaching.",
+   "match": "Here's a secret"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Here's a secret from forty years of teaching.",
+   "match": "of teaching"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Biscuit howled whenever they hit a minor chord, which was kind of distracting.",
+   "match": "which was kind of distracting"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I'm here to witness history,\" he whispered.",
+   "match": "to witness history"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Once she got in the zone, she played the whole song without a single mistake.",
+   "match": "Once she got in the zone"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"Honestly, he's way better than me,\" Maya said.",
+   "match": "better than me"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"Don't sell yourself short,\" Leo said, handing her a cup of chili.",
+   "match": "sell yourself short"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Don't sell yourself short,\" Leo said, handing her a cup of chili.",
+   "match": "handing her a cup of chili"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "Next year, we should call you guys the Biscuit Band.\"",
+   "match": "we should call you guys"
+  }
+ ]
+}

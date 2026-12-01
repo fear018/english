@@ -14,7 +14,6 @@ export class DbLlmCallLogger implements LlmCallLogger {
       latencyMs: entry.latencyMs,
       success: entry.success,
       errorMessage: entry.errorMessage ?? null,
-      sessionId: entry.sessionId ?? null,
     });
   }
 }

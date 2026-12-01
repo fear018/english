@@ -1,0 +1,266 @@
+{
+ "id": "dont-hit-share",
+ "text_hash": "aeb09ef2881347e6",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm reposting this right now.\"",
+   "match": "I'm reposting this right now"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was Sam.",
+   "match": "It was Sam"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her book club meets on Thursday, and she was only halfway through.",
+   "match": "Her book club"
+  },
+  {
+   "code": "PPO",
+   "sentence": "When she told him the story, he laughed.",
+   "match": "told him the story"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's cheating,\" Maya said.",
+   "match": "That's cheating"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Under it, someone had written, \"Huge controversy, boycott this movie!\"",
+   "match": "this movie"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya was curled up on the couch with a thick sci-fi novel about a colony on Mars when Leo got home from his night shift.",
+   "match": "a thick sci-fi novel"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya was curled up on the couch with a thick sci-fi novel about a colony on Mars when Leo got home from his night shift.",
+   "match": "the couch"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Is any real news site reporting it?\"",
+   "match": "any real news site"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way,\" Maya said.",
+   "match": "No way"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "\"I'm too old-fashioned for this much violence,\" he said.",
+   "match": "this much violence"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya was curled up on the couch with a thick sci-fi novel about a colony on Mars when Leo got home from his night shift.",
+   "match": "on the couch"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Maya typed, \"Nobody checked, huh?",
+   "match": "Nobody checked"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm too old-fashioned for this much violence,\" he said.",
+   "match": "too old-fashioned"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Never heard of it.",
+   "match": "Never heard of it"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"It's significantly shorter, though,\" Leo said.",
+   "match": "significantly shorter"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "And the lead is even more sympathetic here.\"",
+   "match": "even more sympathetic"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "And the lead is even more sympathetic here.\"",
+   "match": "even more sympathetic"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Then a bullet whizzed past the camera with a loud crack, and Biscuit barked so loud that everybody jumped.",
+   "match": "barked so loud that everybody jumped"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya took her phone out to the porch, where Mr. Daniels was sitting with Biscuit, as usual.",
+   "match": "took her phone out"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"The book is a psychological story about people going crazy in an isolated place.",
+   "match": "The book is a psychological story"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Her book club meets on Thursday, and she was only halfway through.",
+   "match": "Her book club meets on Thursday"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Then you share before you think.\"",
+   "match": "you share before you think"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm reposting this right now.\"",
+   "match": "I'm reposting this right now"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Now you can say you've seen both.\"",
+   "match": "you've seen both"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was Sam.",
+   "match": "It was Sam"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya was curled up on the couch with a thick sci-fi novel about a colony on Mars when Leo got home from his night shift.",
+   "match": "Leo got home from his night shift"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya took her phone out to the porch, where Mr. Daniels was sitting with Biscuit, as usual.",
+   "match": "Mr. Daniels was sitting with Biscuit"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Under it, someone had written, \"Huge controversy, boycott this movie!\"",
+   "match": "someone had written"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"Fake stories like that are fundamentally built to make you angry fast.",
+   "match": "are fundamentally built to make you angry"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Fake stories like that are fundamentally built to make you angry fast.",
+   "match": "to make you angry"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Thirty-five years of teaching teenagers,\" he said, \"and my best lesson was this: learn to distinguish a headline from a fact.",
+   "match": "learn to distinguish"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Thirty-five years of teaching teenagers,\" he said, \"and my best lesson was this: learn to distinguish a headline from a fact.",
+   "match": "of teaching teenagers"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "\"The book is a psychological story about people going crazy in an isolated place.",
+   "match": "people going crazy in an isolated place"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "\"A page called Movie Daily Buzz.\"",
+   "match": "A page called Movie Daily Buzz"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Delete it.",
+   "match": "Delete it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Now you can say you've seen both.\"",
+   "match": "you can say"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I'd check first.\"",
+   "match": "I'd check first"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "Honestly, it should be in the curriculum.",
+   "match": "it should be in the curriculum"
+  },
+  {
+   "code": "CC",
+   "sentence": "Her book club meets on Thursday, and she was only halfway through.",
+   "match": "and she was only halfway through"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she told him the story, he laughed.",
+   "match": "When she told him the story"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Then you share before you think.\"",
+   "match": "before you think"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I thought it was real!\"",
+   "match": "I thought it was real"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"Don't trust everything you see right away.\"",
+   "match": "everything you see"
+  },
+  {
+   "code": "RBREL.NR",
+   "sentence": "Maya took her phone out to the porch, where Mr. Daniels was sitting with Biscuit, as usual.",
+   "match": "where Mr. Daniels was sitting with Biscuit"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who posted it?\"",
+   "match": "Who posted it?"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "She texted Sam: \"Where did you get this?\" He wrote back, \"Everybody in my group chat sent it.",
+   "match": "Where did you get this?"
+  },
+  {
+   "code": "INTF.why_don't__we",
+   "sentence": "\"Why don't we just watch the movie?\" Leo asked.",
+   "match": "Why don't we just watch the movie?"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Her phone buzzed.",
+   "match": "Her phone buzzed"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Then she found the \"About\" section.",
+   "match": "she found the \"About\" section"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "When she told him the story, he laughed.",
+   "match": "told him the story"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "\"Fake stories like that are fundamentally built to make you angry fast.",
+   "match": "make you angry"
+  }
+ ]
+}

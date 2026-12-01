@@ -1,0 +1,271 @@
+{
+ "id": "sams-big-ballet-debut",
+ "text_hash": "c793777971ef216a",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm so confident.\"",
+   "match": "I'm so confident"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Now you're speaking my language,\" he said.",
+   "match": "you're speaking"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a genre of its own.\"",
+   "match": "It's a genre of its own"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya and Sam spent Saturday at their mom's house, cleaning out the garage.",
+   "match": "their mom's house"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Give me that!\" Maya said.",
+   "match": "Give me that"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the part I love.",
+   "match": "That's the part"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"That guy has a huge stock of old electronics in his garage.",
+   "match": "That guy"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"I have no memory of this,\" Sam said.",
+   "match": "no memory"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya and Sam spent Saturday at their mom's house, cleaning out the garage.",
+   "match": "at their mom's house"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Then something strange happened on the screen.",
+   "match": "something strange"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Sam was there for one reason: Mom was paying him fifteen bucks an hour, and he was terribly broke.",
+   "match": "terribly broke"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I'd greatly appreciate it if you never showed it to anyone.\"",
+   "match": "never showed it"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "\"And honestly, you contributed more to that show than the other dancers did.\"",
+   "match": "more to that show than"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"It's not the norm for a recital,\" Mr. Daniels said, \"but it's the best one I've seen, and I sat through thirty years of school plays.",
+   "match": "the best one"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "I'm so confident.\"",
+   "match": "I'm so confident"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I'm pretty sure he still has a record player, too.\"",
+   "match": "he still has a record player"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Now you're speaking my language,\" he said.",
+   "match": "you're speaking my language"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"It's not the norm for a recital,\" Mr. Daniels said, \"but it's the best one I've seen, and I sat through thirty years of school plays.",
+   "match": "I've seen"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"I was nine.",
+   "match": "I was nine"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She flipped the tape over.",
+   "match": "flipped the tape over"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "You were looking for me, and you just walked onto the stage.\"",
+   "match": "You were looking for me"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Biscuit sat in the middle, as if he'd paid for the ticket.",
+   "match": "he'd paid for the ticket"
+  },
+  {
+   "code": "TA.FUTPRG.AFF",
+   "sentence": "Sam was there for one reason: Mom was paying him fifteen bucks an hour, and he was terribly broke.",
+   "match": "Mom was paying him"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam sat up.",
+   "match": "Sam sat up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She flipped the tape over.",
+   "match": "flipped the tape over"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"Whoa, look at this,\" Sam said, holding up a dusty tape.",
+   "match": "look at this"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Ten minutes later, the four of them were squeezed onto his couch.",
+   "match": "were squeezed onto his couch"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "He walked right up to the dancers, grabbed Maya's hand, and refused to let go.",
+   "match": "refused to let go"
+  },
+  {
+   "code": "VG",
+   "sentence": "Maya and Sam spent Saturday at their mom's house, cleaning out the garage.",
+   "match": "cleaning out the garage"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Mr. Daniels was out front with Biscuit, and in spite of the heat, he was wearing his signature cardigan.",
+   "match": "in spite of the heat"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "The picture was shaky and the colors were weird, but little Maya was easy to spot in her pink tutu.",
+   "match": "was easy to spot"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Give me that!\" Maya said.",
+   "match": "Give me that"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "Please tell me this is blackmail material.\"",
+   "match": "Please tell me this is blackmail material"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "You could probably get twenty bucks online.\"",
+   "match": "You could probably get"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "You could probably get twenty bucks online.\"",
+   "match": "You could probably get twenty bucks"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I'd never sell it.\"",
+   "match": "I'd never sell it"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya showed up two hours late, of course.",
+   "match": "Maya showed up two hours late, of course"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I don't think so.\"",
+   "match": "I don't think so"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When he heard the word VHS, his whole face lit up.",
+   "match": "When he heard the word VHS"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "Biscuit sat in the middle, as if he'd paid for the ticket.",
+   "match": "as if he'd paid for the ticket"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"I'd greatly appreciate it if you never showed it to anyone.\"",
+   "match": "if you never showed it to anyone"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The picture was shaky and the colors were weird, but little Maya was easy to spot in her pink tutu.",
+   "match": "but little Maya was easy to spot"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "The camera followed a tiny kid in dinosaur pajamas who wandered out of the corridor behind the stage.",
+   "match": "who wandered out of the corridor"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "The camera followed a tiny kid in dinosaur pajamas who wandered out of the corridor behind the stage.",
+   "match": "who wandered out of the corridor behind the stage"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"It's not the norm for a recital,\" Mr. Daniels said, \"but it's the best one I've seen, and I sat through thirty years of school plays.",
+   "match": "the best one I've seen"
+  },
+  {
+   "code": "EXCL.what",
+   "sentence": "\"Oh, what a relief,\" Maya said.",
+   "match": "what a relief"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "The picture was shaky and the colors were weird, but little Maya was easy to spot in her pink tutu.",
+   "match": "the colors were weird"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She flipped the tape over.",
+   "match": "She flipped the tape over"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "\"I'd greatly appreciate it if you never showed it to anyone.\"",
+   "match": "showed it to anyone"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Sam was there for one reason: Mom was paying him fifteen bucks an hour, and he was terribly broke.",
+   "match": "Mom was paying him fifteen bucks"
+  },
+  {
+   "code": "SUBJ.as_if.though_PASTPF",
+   "sentence": "Biscuit sat in the middle, as if he'd paid for the ticket.",
+   "match": "as if he'd paid for the ticket"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Then something strange happened on the screen.",
+   "match": "something strange happened"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"We don't even have a VCR, though.\"",
+   "match": "though"
+  }
+ ]
+}

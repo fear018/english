@@ -1,0 +1,186 @@
+{
+ "id": "the-wrong-pipe",
+ "text_hash": "b938b3ee2ef29011",
+ "items": [
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're ordering a pipe online?",
+   "match": "You're ordering"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya's biggest fear was a flood, so she grabbed her laptop.",
+   "match": "her laptop"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Websites say a lot of things,\" Hank told her.",
+   "match": "told her"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's cracked,\" he said.",
+   "match": "It's cracked"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Leo opened the cabinet and found a puddle under the pipe.",
+   "match": "a puddle"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Leo opened the cabinet and found a puddle under the pipe.",
+   "match": "the cabinet"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Leo opened the cabinet and found a puddle under the pipe.",
+   "match": "under the pipe"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nothing.",
+   "match": "Nothing"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "That would never fit.\"",
+   "match": "never fit"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "Maya's biggest fear was a flood, so she grabbed her laptop.",
+   "match": "biggest fear"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Five days later, the online pipe showed up.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "You'll figure it out.\"",
+   "match": "figure it out"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's cracked,\" he said.",
+   "match": "It's cracked"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I design apps.\"",
+   "match": "I design apps"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"So we're using a bucket until Thursday?\"",
+   "match": "we're using a bucket"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya's biggest fear was a flood, so she grabbed her laptop.",
+   "match": "fear was a flood"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Leo opened the cabinet and found a puddle under the pipe.",
+   "match": "opened the cabinet"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Then she made a decision: if she can touch it, she's going to Hank first.",
+   "match": "she can touch it"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"And I have to work tonight.",
+   "match": "I have to work"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "You'll figure it out.\"",
+   "match": "You'll figure it out"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "That would never fit.\"",
+   "match": "would never fit"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you handle it, Maya?\"",
+   "match": "Can you handle it"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo opened the cabinet and found a puddle under the pipe.",
+   "match": "and found"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"And I have to work tonight.",
+   "match": "have to work"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Last Saturday, the kitchen sink started leaking.",
+   "match": "started leaking"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Watch a video.",
+   "match": "Watch a video"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Hank took a piece of the broken pipe and disappeared down an aisle.",
+   "match": "the broken pipe"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I design apps.\"",
+   "match": "I design apps"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "She sent Leo a photo.",
+   "match": "sent Leo a photo"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "She had a few reservations about the size, but the website had an advanced search tool, and one pipe looked right.",
+   "match": "one pipe looked right"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Biscuit barked.",
+   "match": "Biscuit barked"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where are we going?\"",
+   "match": "Where are we going"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "Who are you, and what did you do with my roommate?\"",
+   "match": "Who are you"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "Who are you, and what did you do with my roommate?\"",
+   "match": "what did you do"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "Then she made a decision: if she can touch it, she's going to Hank first.",
+   "match": "if she can touch it"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"But the website said it would!\"",
+   "match": "the website said it would"
+  }
+ ]
+}

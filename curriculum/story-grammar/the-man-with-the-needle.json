@@ -1,0 +1,226 @@
+{
+ "id": "the-man-with-the-needle",
+ "text_hash": "a6eede89db6e1f4a",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm retired.\"",
+   "match": "I'm retired"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're a celebrity!",
+   "match": "You're a celebrity"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's old-fashioned, I know.",
+   "match": "It's old-fashioned"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"I have a paper due for my literature class.",
+   "match": "my literature class"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She gave me one book a month.",
+   "match": "gave me"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "This is just an informal chat.\"",
+   "match": "This is just an informal chat"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "He knocked on Mr. Daniels's door with his phone in one hand and a torn jacket in the other.",
+   "match": "a torn jacket"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The theme is 'someone you look up to.'",
+   "match": "The theme"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"I don't need any other equipment, right?",
+   "match": "any other equipment"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "And no lectures, I promise.",
+   "match": "no lectures"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "He knocked on Mr. Daniels's door with his phone in one hand and a torn jacket in the other.",
+   "match": "on Mr. Daniels's door"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "The theme is 'someone you look up to.'",
+   "match": "someone"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "People always ask about my best memory.",
+   "match": "always ask"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "My brain's too slow.",
+   "match": "too slow"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam sat down and held up his phone.",
+   "match": "held up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Mr. Daniels pulled a needle and thread out of a drawer.",
+   "match": "pulled a needle and thread out"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"Next time, stay away from fences.\"",
+   "match": "stay away from fences"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "The theme is 'someone you look up to.'",
+   "match": "The theme is"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I need a favor,\" Sam said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Sorry, he thinks it's a game.\"",
+   "match": "he thinks it's a game"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"And it's still holding together.\"",
+   "match": "it's still holding together"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "When it closed, he was unemployed for almost two years.",
+   "match": "he was unemployed"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "He knocked on Mr. Daniels's door with his phone in one hand and a torn jacket in the other.",
+   "match": "He knocked on"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I wanted to do that for other kids.\"",
+   "match": "I wanted to do that"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Sam stopped typing.",
+   "match": "stopped typing"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "He knocked on Mr. Daniels's door with his phone in one hand and a torn jacket in the other.",
+   "match": "a torn jacket"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Biscuit, drop it!",
+   "match": "drop it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I can't afford a new one right now.\"",
+   "match": "I can't afford"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "My mom would recycle everything.",
+   "match": "My mom would recycle everything"
+  },
+  {
+   "code": "CC",
+   "sentence": "It was a lazy Saturday morning, but Sam wasn't relaxing.",
+   "match": "but"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When it closed, he was unemployed for almost two years.",
+   "match": "When it closed"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "While he sewed, Mr. Daniels talked about his thirty-five years in the classroom.",
+   "match": "While he sewed"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Sorry, he thinks it's a game.\"",
+   "match": "he thinks it's a game"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "I had a ninth grader who couldn't read.",
+   "match": "a ninth grader who couldn't read"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "But I wouldn't trade the happiness I got from that job for anything.",
+   "match": "the happiness I got from that job"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "The theme is 'someone you look up to.'",
+   "match": "someone you look up to"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"So, why did you become a teacher?\" Sam asked.",
+   "match": "why did you become a teacher"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What happened to that?\"",
+   "match": "What happened to that"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "Can I interview you?\"",
+   "match": "Can I interview you"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you say that again?",
+   "match": "Can you say that again"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I need a favor,\" Sam said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "She gave me one book a month.",
+   "match": "gave me one book a month"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"But honestly, it made me feel like I was back in my youth, standing in front of a class.\"",
+   "match": "it made me feel"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"But honestly, it made me feel like I was back in my youth, standing in front of a class.\"",
+   "match": "standing in front of a class"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "rosas-table",
+ "text_hash": "96886f3ebf95621e",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels knocked on our door at nine on Saturday morning, with Biscuit pulling on the leash.",
+   "match": "Mr. Daniels knocked on our door"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Mr. Daniels knocked on our door at nine on Saturday morning, with Biscuit pulling on the leash.",
+   "match": "our door"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels knocked on our door at nine on Saturday morning, with Biscuit pulling on the leash.",
+   "match": "on our door"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Mr. Daniels knocked on our door at nine on Saturday morning, with Biscuit pulling on the leash.",
+   "match": "the leash"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Ten minutes later, we stopped in front of a small yellow building with a faded sign: Rosa's Bakery.",
+   "match": "a small yellow building"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Maya, you look like you need to escape from that laptop,\" he said.",
+   "match": "need to escape"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "\"Maya, you look like you need to escape from that laptop,\" he said.",
+   "match": "need to escape"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come with me.",
+   "match": "Come with me"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Come with me.",
+   "match": "with me"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm gonna show you my favorite place.\"",
+   "match": "I'm"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "I'm gonna show you my favorite place.\"",
+   "match": "I'm gonna show you"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "I'm gonna show you my favorite place.\"",
+   "match": "show you my favorite place"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's in the eastern part of the neighborhood.",
+   "match": "It's in the eastern part"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Ten minutes later, we stopped in front of a small yellow building with a faded sign: Rosa's Bakery.",
+   "match": "a faded sign"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was an old-fashioned tile floor, six tiny tables, and a little TV playing an old musical with the sound turned down.",
+   "match": "There was an old-fashioned tile floor"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "There was an old-fashioned tile floor, six tiny tables, and a little TV playing an old musical with the sound turned down.",
+   "match": "a little TV playing an old musical"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "And this is Maya.\"",
+   "match": "this is Maya"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Rosa is an immigrant from Mexico.",
+   "match": "Rosa is an immigrant"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Rosa is an immigrant from Mexico.",
+   "match": "Rosa is an immigrant"
+  },
+  {
+   "code": "CC",
+   "sentence": "She came here thirty years ago, and she bakes everything herself.",
+   "match": "and she bakes everything herself"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "She came here thirty years ago, and she bakes everything herself.",
+   "match": "she bakes everything herself"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "She came here thirty years ago, and she bakes everything herself.",
+   "match": "herself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "She came here thirty years ago, and she bakes everything herself.",
+   "match": "everything"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "\"I've been sitting at this table for twenty years,\" Mr. Daniels told me.",
+   "match": "I've been sitting at this table"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"I've been sitting at this table for twenty years,\" Mr. Daniels told me.",
+   "match": "this table"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can't really define why I love it.",
+   "match": "I can't really define"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"I can't really define why I love it.",
+   "match": "define why I love it"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I can't really define why I love it.",
+   "match": "really"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "She knows how I take my coffee.\"",
+   "match": "knows how I take my coffee"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Through the window, I could see a fashionable new café across the street.",
+   "match": "I could see"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "It had a line out the door and a sign that said nine-dollar toast.",
+   "match": "a sign that said nine-dollar toast"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "Rosa saw me looking and sighed.",
+   "match": "saw me looking"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "If I have a bad month, I could lose this place.\"",
+   "match": "If I have a bad month"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "It would be a big loss for him, too.",
+   "match": "It would be a big loss"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "I pulled it up on my phone.",
+   "match": "pulled it up"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "The structure was way too complex, and the menu was a giant file you couldn't even open on a phone.",
+   "match": "a giant file you couldn't even open"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll prove it can work.\"",
+   "match": "I'll prove"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I'll prove it can work.\"",
+   "match": "prove it can work"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Rosa told me her story while I typed.",
+   "match": "while I typed"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"Do me a favor,\" I texted my friend Priya when I sent her the link.",
+   "match": "when I sent her the link"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "By the next Saturday, the whole neighborhood knew about Rosa's. The page had hundreds of viewers, and her phone kept ringing.",
+   "match": "kept ringing"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who are all these people?\" Rosa asked, laughing and crying at the same time.",
+   "match": "Who are all these people"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "\"Who are all these people?\" Rosa asked, laughing and crying at the same time.",
+   "match": "these people"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Mr. Daniels walked in at nine, like always.",
+   "match": "always"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He took off his hat and smiled.",
+   "match": "took off"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Now this,\" he said, \"is the best place in the whole city.\"",
+   "match": "the best place in the whole city"
+  }
+ ]
+}

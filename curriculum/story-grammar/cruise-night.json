@@ -1,0 +1,236 @@
+{
+ "id": "cruise-night",
+ "text_hash": "690e6928fa8d8ec5",
+ "items": [
+  {
+   "code": "PGEN",
+   "sentence": "On Friday at work, Priya looked up from her phone.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Okay, let me log in and check.\"",
+   "match": "let me log in"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm locked out.\"",
+   "match": "I'm locked out"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "She'd booked a sunset cruise on Lake Travis for Saturday night, because it was Priya's birthday and Priya was really fond of boats.",
+   "match": "a sunset cruise"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Have you seen the forecast?\"",
+   "match": "the forecast"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is outstanding,\" he said.",
+   "match": "This is outstanding"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Say no more.",
+   "match": "no more"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "She'd booked a sunset cruise on Lake Travis for Saturday night, because it was Priya's birthday and Priya was really fond of boats.",
+   "match": "on Lake Travis"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Maya had finally planned something ahead of time.",
+   "match": "something"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "She'd booked a sunset cruise on Lake Travis for Saturday night, because it was Priya's birthday and Priya was really fond of boats.",
+   "match": "really fond"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"This is better than the real cruise.",
+   "match": "better than the real cruise"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "It's way more enjoyable, and I'm not freezing.\"",
+   "match": "more enjoyable"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Saturday at noon, the email came in: Cruise canceled.",
+   "match": "came in"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"It automatically sends the code to my old phone number!\" Priya laughed so hard she had to put her coffee down.",
+   "match": "put her coffee down"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"This is outstanding,\" he said.",
+   "match": "This is outstanding"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Every ship has an accident,\" Leo said.",
+   "match": "Every ship has an accident"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Tonight we're having shrimp pasta.\"",
+   "match": "we're having shrimp pasta"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "She'd booked a sunset cruise on Lake Travis for Saturday night, because it was Priya's birthday and Priya was really fond of boats.",
+   "match": "it was Priya's birthday"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya grabbed her phone.",
+   "match": "Maya grabbed her phone"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "There were candles on the coffee table, a fan blowing a fake ocean breeze, and the TV was streaming a video of waves.",
+   "match": "the TV was streaming a video of waves"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She'd booked a sunset cruise on Lake Travis for Saturday night, because it was Priya's birthday and Priya was really fond of boats.",
+   "match": "She'd booked a sunset cruise"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "We'll wait.\"",
+   "match": "We'll wait"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "But Maya was desperate to save the night.",
+   "match": "to save the night"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Being on a lake in a storm is potentially dangerous.\"",
+   "match": "Being on a lake in a storm"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Just reset it.\"",
+   "match": "Just reset it"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"It automatically sends the code to my old phone number!\" Priya laughed so hard she had to put her coffee down.",
+   "match": "she had to put her coffee down"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"Maybe we should cancel,\" Priya said.",
+   "match": "we should cancel"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll fix it.\"",
+   "match": "I'll fix it"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"Or we could make this our annual tradition,\" Leo said.",
+   "match": "we could make this our annual tradition"
+  },
+  {
+   "code": "MD.would_rather.AFF",
+   "sentence": "\"Honestly, I'd rather stay dry.\"",
+   "match": "I'd rather stay dry"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There were candles on the coffee table, a fan blowing a fake ocean breeze, and the TV was streaming a video of waves.",
+   "match": "There were candles"
+  },
+  {
+   "code": "CC",
+   "sentence": "She'd booked a sunset cruise on Lake Travis for Saturday night, because it was Priya's birthday and Priya was really fond of boats.",
+   "match": "and Priya was really fond of boats"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"If the captain cancels because of the weather, you get a full refund.",
+   "match": "If the captain cancels because of the weather"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She'd booked a sunset cruise on Lake Travis for Saturday night, because it was Priya's birthday and Priya was really fond of boats.",
+   "match": "because it was Priya's birthday"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I heard there's free food,\" he said.",
+   "match": "I heard there's free food"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "\"It automatically sends the code to my old phone number!\" Priya laughed so hard she had to put her coffee down.",
+   "match": "so hard she had to put her coffee down"
+  },
+  {
+   "code": "EXCL.what",
+   "sentence": "What a disappointment.\"",
+   "match": "What a disappointment"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"Why do you two look so sad?\" Maya told him everything.",
+   "match": "look so sad"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya grabbed her phone.",
+   "match": "Maya grabbed her phone"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Why do you two look so sad?\" Maya told him everything.",
+   "match": "Maya told him everything"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "\"It automatically sends the code to my old phone number!\" Priya laughed so hard she had to put her coffee down.",
+   "match": "sends the code to my old phone number"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"Okay, let me log in and check.\"",
+   "match": "let me log in"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "There were candles on the coffee table, a fan blowing a fake ocean breeze, and the TV was streaming a video of waves.",
+   "match": "a fan blowing a fake ocean breeze"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Sam showed up, broke as usual, wearing a captain's hat from a thrift store.",
+   "match": "wearing a captain's hat from a thrift store"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why do you two look so sad?\" Maya told him everything.",
+   "match": "Why do you two look so sad"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's fine,\" Priya said.",
+   "match": "It's fine"
+  }
+ ]
+}

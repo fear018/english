@@ -1,0 +1,246 @@
+{
+ "id": "storage-almost-full",
+ "text_hash": "b9bc3eb9fde264ac",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm at four percent, by the way.",
+   "match": "I'm at four percent"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're the queen of being prepared.\"",
+   "match": "You're the queen"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"Ah, here we are.",
+   "match": "we are"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Priya was telling her about the audiobook she was listening to.",
+   "match": "her about the audiobook"
+  },
+  {
+   "code": "PPO",
+   "sentence": "You owe me.\"",
+   "match": "You owe me"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's so old-fashioned,\" Maya said.",
+   "match": "That's so old-fashioned"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a worldwide app.",
+   "match": "It's a worldwide app"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Priya pulled a paper map out of her backpack.",
+   "match": "a paper map"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya and Priya were hiking in the greenbelt on Saturday morning.",
+   "match": "the greenbelt"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Just delete some stuff.\"",
+   "match": "some stuff"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya and Priya were hiking in the greenbelt on Saturday morning.",
+   "match": "in the greenbelt"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Despite all the warnings, she never did anything about it.",
+   "match": "anything about it"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "The water was so clear, and they were the only people there.",
+   "match": "so clear"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Despite all the warnings, she never did anything about it.",
+   "match": "never did anything"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"Honestly, I feel lighter,\" she said.",
+   "match": "lighter"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Priya laughed so hard she had to sit down.",
+   "match": "so hard she had to sit down"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Come on.",
+   "match": "Come on"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Priya pulled a paper map out of her backpack.",
+   "match": "pulled a paper map out"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"The beauty of a paper map is that it never runs out of battery,\" Priya said.",
+   "match": "runs out of battery"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's a worldwide app.",
+   "match": "It's a worldwide app"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I have two hundred pictures of the same parking sign.\"",
+   "match": "I have two hundred pictures"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Maya, your phone has eleven thousand photos.\"",
+   "match": "your phone has eleven thousand photos"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"That's the fourth time I've seen that,\" Priya said.",
+   "match": "I've seen that"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The water was so clear, and they were the only people there.",
+   "match": "The water was so clear"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya opened her map app.",
+   "match": "Maya opened her map app"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Priya was telling her about the audiobook she was listening to.",
+   "match": "Priya was telling her"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll send it to you when we get signal.",
+   "match": "I'll send it to you"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Right now we need to find the trail.",
+   "match": "we need to find the trail"
+  },
+  {
+   "code": "VG",
+   "sentence": "Sam walked in just then, looking for free food.",
+   "match": "looking for free food"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"You're the queen of being prepared.\"",
+   "match": "of being prepared"
+  },
+  {
+   "code": "VG.being_VN",
+   "sentence": "\"You're the queen of being prepared.\"",
+   "match": "being prepared"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "The little blue circle kept spinning.",
+   "match": "kept spinning"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Sam walked in just then, looking for free food.",
+   "match": "looking for free food"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Just delete some stuff.\"",
+   "match": "Just delete some stuff"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Priya laughed so hard she had to sit down.",
+   "match": "had to sit down"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I can donate it to you.\"",
+   "match": "I can donate it to you"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "Right now we need to find the trail.",
+   "match": "we need to find"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I will.",
+   "match": "I will"
+  },
+  {
+   "code": "CC",
+   "sentence": "They followed the map, and an hour later they got to a small waterfall.",
+   "match": "followed the map, and an hour later"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"I'll send it to you when we get signal.",
+   "match": "when we get signal"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "On Sunday, Maya sat in the kitchen while Leo made pancakes after his night shift.",
+   "match": "while Leo made pancakes"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"That's the fourth time I've seen that,\" Priya said.",
+   "match": "the fourth time I've seen"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "Priya was telling her about the audiobook she was listening to.",
+   "match": "she was listening to"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"Honestly, I feel lighter,\" she said.",
+   "match": "I feel lighter"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya opened her map app.",
+   "match": "Maya opened her map app"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "That night, Maya downloaded an offline map, and Priya sent her the waterfall photo.",
+   "match": "Priya sent her the waterfall photo"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "\"I'll send it to you when we get signal.",
+   "match": "send it to you"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Then she finally let the phone do its update.",
+   "match": "let the phone do its update"
+  }
+ ]
+}

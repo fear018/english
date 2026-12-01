@@ -1,0 +1,231 @@
+{
+ "id": "voices-in-the-air",
+ "text_hash": "f2042df9d89ef0b5",
+ "items": [
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Last Saturday, Maya was walking around a garage sale in the neighborhood when she spotted a huge old radio.",
+   "match": "was walking around a garage sale"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Last Saturday, Maya was walking around a garage sale in the neighborhood when she spotted a huge old radio.",
+   "match": "when she spotted a huge old radio"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Last Saturday, Maya was walking around a garage sale in the neighborhood when she spotted a huge old radio.",
+   "match": "a garage sale"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Last Saturday, Maya was walking around a garage sale in the neighborhood when she spotted a huge old radio.",
+   "match": "the neighborhood"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Last Saturday, Maya was walking around a garage sale in the neighborhood when she spotted a huge old radio.",
+   "match": "around a garage sale"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Last Saturday, Maya was walking around a garage sale in the neighborhood when she spotted a huge old radio.",
+   "match": "she spotted a huge old radio"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "It had a wooden case, a round dial, and a button that said \"shortwave.\"",
+   "match": "a button that said"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"But I'm pretty sure it doesn't work.\"",
+   "match": "I'm"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Back at the apartment, Sam looked at it like it was a dead animal.",
+   "match": "it was a dead animal"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Back at the apartment, Sam looked at it like it was a dead animal.",
+   "match": "like it was a dead animal"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"You paid twelve bucks for that?",
+   "match": "You paid twelve bucks"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's so old-fashioned.\"",
+   "match": "It's so old-fashioned"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "It's so old-fashioned.\"",
+   "match": "so old-fashioned"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Look at the mechanism inside.",
+   "match": "Look at the mechanism inside"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Is it giving off radiation or something?\"",
+   "match": "giving off"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Is it giving off radiation or something?\"",
+   "match": "something"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "You sleep with your phone under your pillow.\"",
+   "match": "You sleep with your phone"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "You sleep with your phone under your pillow.\"",
+   "match": "your phone"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "They plugged it in.",
+   "match": "plugged it in"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's ask Mr. Daniels,\" Maya said.",
+   "match": "Let's ask Mr. Daniels"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"He knows everything about old stuff.\"",
+   "match": "He knows everything"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where did you find this?",
+   "match": "Where did you find this"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "This is a great receiver.",
+   "match": "This is a great receiver"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "I used to be a ham radio operator, you know.\"",
+   "match": "I used to be a ham radio operator"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Regular people talking to other people all over the world.",
+   "match": "people talking to other people"
+  },
+  {
+   "code": "CC",
+   "sentence": "He turned a knob and listened.",
+   "match": "turned a knob and listened"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Your problem is the antenna.",
+   "match": "Your problem is the antenna"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "You need a long vertical wire, as high as you can get it.\"",
+   "match": "as high as you can get it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "You need a long vertical wire, as high as you can get it.\"",
+   "match": "you can get it"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "An hour later, Sam was up on a ladder in the backyard, hanging a wire from the maple tree.",
+   "match": "hanging a wire from the maple tree"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Maya kept running in and out, because she was late for a video call.",
+   "match": "kept running in and out"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "It was faint and in Spanish, and then there was music.",
+   "match": "there was music"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"Could be Cuba,\" Mr. Daniels said.",
+   "match": "Could be Cuba"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"So it's coming from somewhere really distant, and it's just floating in the air?\"",
+   "match": "it's coming from somewhere"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "Look, here's an issue from 1974.\"",
+   "match": "here's an issue from 1974"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "You'd need a license and a different radio.",
+   "match": "You'd need a license"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "The test has some math.",
+   "match": "some math"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How much does it cost?\"",
+   "match": "How much does it cost"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "And honestly, it's the best cure for boredom I've ever found.",
+   "match": "the best cure for boredom"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "And honestly, it's the best cure for boredom I've ever found.",
+   "match": "cure for boredom I've ever found"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "And honestly, it's the best cure for boredom I've ever found.",
+   "match": "I've ever found"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why is there Japanese in my kitchen?\"",
+   "match": "Why is there Japanese in my kitchen"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Okay, that's actually kind of cool.\" Maya called Mr. Daniels to say thanks.",
+   "match": "to say thanks"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Thanks for helping us today.",
+   "match": "for helping us"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "I had so much fun.\"",
+   "match": "so much fun"
+  }
+ ]
+}

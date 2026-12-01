@@ -1,0 +1,251 @@
+{
+ "id": "mr-daniels-orders-groceries",
+ "text_hash": "91ec963fd57b379f",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Honestly, that's why I'm studying nursing now.",
+   "match": "I'm studying"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"So,\" Maya said, \"are you a believer now?\"",
+   "match": "are you a believer"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's my roommate.",
+   "match": "He's my roommate"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"I think it's me.\"",
+   "match": "it's me"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"My knee is acting up,\" he said.",
+   "match": "My knee"
+  },
+  {
+   "code": "PPO",
+   "sentence": "He wrote his grocery list on paper, he barely touched the smartphone his daughter gave him, and he walked to the store every Saturday with Biscuit.",
+   "match": "gave him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "This is a whole expedition.",
+   "match": "This is a whole expedition"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "This is a whole expedition.",
+   "match": "a whole expedition"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Mr. Daniels was the most old-fashioned person Maya knew.",
+   "match": "the most old-fashioned person"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "I never had any intention of buying twelve.",
+   "match": "any intention"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "He wrote his grocery list on paper, he barely touched the smartphone his daughter gave him, and he walked to the store every Saturday with Biscuit.",
+   "match": "on paper"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"I'll refer you to him myself,\" Mr. Daniels said.",
+   "match": "myself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Just tap the plus sign to add something.",
+   "match": "something"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Twelve bags of dog treats is too much responsibility for me.\"",
+   "match": "too much responsibility"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "I never had any intention of buying twelve.",
+   "match": "never had"
+  },
+  {
+   "code": "RB.NEG.QU",
+   "sentence": "He wrote his grocery list on paper, he barely touched the smartphone his daughter gave him, and he walked to the store every Saturday with Biscuit.",
+   "match": "barely touched"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "Twelve bags of dog treats is too much responsibility for me.\"",
+   "match": "too much responsibility"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "Mr. Daniels was the most old-fashioned person Maya knew.",
+   "match": "the most old-fashioned person"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"My knee is acting up,\" he said.",
+   "match": "acting up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"You almost burned down my laboratory!\"",
+   "match": "burned down my laboratory"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "This is a whole expedition.",
+   "match": "This is a whole expedition"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Mr. Daniels, you have twelve bags of dog treats in your cart.\"",
+   "match": "you have twelve bags"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He works in the ER.",
+   "match": "He works in the ER"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"My knee is acting up,\" he said.",
+   "match": "is acting up"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've been me for seventy years,\" he said.",
+   "match": "I've been me"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Mr. Daniels was the most old-fashioned person Maya knew.",
+   "match": "was the most old-fashioned person"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "He wrote his grocery list on paper, he barely touched the smartphone his daughter gave him, and he walked to the store every Saturday with Biscuit.",
+   "match": "wrote his grocery list"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll refer you to him myself,\" Mr. Daniels said.",
+   "match": "I'll refer you to him"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Just tap the plus sign to add something.",
+   "match": "to add something"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"First, we need to make a profile.",
+   "match": "need to make a profile"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"My daughter lives out in the countryside, and she keeps telling me to try a grocery app.",
+   "match": "telling me to try"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "I never had any intention of buying twelve.",
+   "match": "of buying twelve"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"My daughter lives out in the countryside, and she keeps telling me to try a grocery app.",
+   "match": "keeps telling me"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "One morning, though, he knocked on Maya's door, limping.",
+   "match": "limping"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Pick a photo.\"",
+   "match": "Pick a photo"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Can you show me how it works?\"",
+   "match": "Can you show me"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "\"First, we need to make a profile.",
+   "match": "need to make"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "You should talk to Leo,\" Maya said.",
+   "match": "You should talk to Leo"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll refer you to him myself,\" Mr. Daniels said.",
+   "match": "I'll refer you"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"But the store would make a nice profit.",
+   "match": "would make a nice profit"
+  },
+  {
+   "code": "CC",
+   "sentence": "He wrote his grocery list on paper, he barely touched the smartphone his daughter gave him, and he walked to the store every Saturday with Biscuit.",
+   "match": "and he walked"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I think it's me.\"",
+   "match": "think it's me"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Mr. Daniels was the most old-fashioned person Maya knew.",
+   "match": "person Maya knew"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "It says they contain real chicken.\"",
+   "match": "It says they contain real chicken"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Can you show me how it works?\"",
+   "match": "show me how it works"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Let me do a comparison.\"",
+   "match": "Let me do a comparison"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "\"My daughter lives out in the countryside, and she keeps telling me to try a grocery app.",
+   "match": "telling me to try"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why is the price different from the chain on Main Street?",
+   "match": "Why is the price different"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you show me how it works?\"",
+   "match": "Can you show me"
+  }
+ ]
+}

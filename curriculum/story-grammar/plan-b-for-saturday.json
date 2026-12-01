@@ -1,0 +1,231 @@
+{
+ "id": "plan-b-for-saturday",
+ "text_hash": "ec010402faadfd29",
+ "items": [
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're up early,\" he said.",
+   "match": "You're up early"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Thursday morning, Leo got home from his night shift and found Maya digging through the hall closet.",
+   "match": "his night shift"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"My dorm room's tiny, and my roommate would never let me hear the end of it.",
+   "match": "let me hear"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Priya and I booked a campsite for Saturday night.",
+   "match": "a campsite"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Thursday morning, Leo got home from his night shift and found Maya digging through the hall closet.",
+   "match": "the hall closet"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Thursday morning, Leo got home from his night shift and found Maya digging through the hall closet.",
+   "match": "from his night shift"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"But nobody's reading the instructions.\"",
+   "match": "nobody's reading the instructions"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "I always read the instructions first.",
+   "match": "always read"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I'm never late.\"",
+   "match": "never late"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was Priya.",
+   "match": "It was Priya"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm old-fashioned.",
+   "match": "I'm old-fashioned"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Sunday the sun came out.",
+   "match": "came out"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "They took it apart and did it again, this time with Mr. Daniels reading the steps out loud.",
+   "match": "took it apart"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "I've been looking forward to it for weeks.\"",
+   "match": "looking forward to it"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"You're up early,\" he said.",
+   "match": "You're up early"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I need a favor,\" he said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "I work full-time, so a boring Saturday sounds great to me.\"",
+   "match": "a boring Saturday sounds great"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"But nobody's reading the instructions.\"",
+   "match": "nobody's reading"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "I've been looking forward to it for weeks.\"",
+   "match": "I've been looking"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was Priya.",
+   "match": "It was Priya"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Thursday morning, Leo got home from his night shift and found Maya digging through the hall closet.",
+   "match": "got home"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was making chili in the kitchen.",
+   "match": "Leo was making chili"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can't find my hiking boots!",
+   "match": "I can't find"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "But what am I going to do on Saturday?\"",
+   "match": "am I going to do"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "I just have to construct it.\"",
+   "match": "I just have to construct it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"We'll help,\" he said.",
+   "match": "We'll help"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"My dorm room's tiny, and my roommate would never let me hear the end of it.",
+   "match": "would never let me hear"
+  },
+  {
+   "code": "CC",
+   "sentence": "On Thursday morning, Leo got home from his night shift and found Maya digging through the hall closet.",
+   "match": "and found"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya was on the couch in her pajamas when Sam showed up, soaking wet, carrying a huge flat box.",
+   "match": "when Sam showed up"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"It's a domestic flight, so it's cheap if you book today.\"",
+   "match": "if you book today"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "By two o'clock the shelf was straight, and everybody was eating chili while Biscuit snored under the table.",
+   "match": "while Biscuit snored"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I sent the campground an inquiry last night, and they said we can switch to Sunday for free.\"",
+   "match": "they said we can switch"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "I sent the campground an inquiry last night, and they said we can switch to Sunday for free.\"",
+   "match": "they said we can switch"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"My dorm room's tiny, and my roommate would never let me hear the end of it.",
+   "match": "would never let me hear"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "On Thursday morning, Leo got home from his night shift and found Maya digging through the hall closet.",
+   "match": "found Maya digging"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Maya was on the couch in her pajamas when Sam showed up, soaking wet, carrying a huge flat box.",
+   "match": "carrying a huge flat box"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "It was Mr. Daniels, with his dog, Biscuit, who was wearing a bright, colorful raincoat.",
+   "match": "who was wearing"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "It was Mr. Daniels, with his dog, Biscuit, who was wearing a bright, colorful raincoat.",
+   "match": "Biscuit, who was wearing"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Her phone buzzed.",
+   "match": "Her phone buzzed"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "I work full-time, so a boring Saturday sounds great to me.\"",
+   "match": "sounds great"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I already analyzed three weather apps.",
+   "match": "I already analyzed three weather apps"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "I sent the campground an inquiry last night, and they said we can switch to Sunday for free.\"",
+   "match": "sent the campground an inquiry"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Sleep in.",
+   "match": "Sleep in"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What happened here?\"",
+   "match": "What happened here"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why build it here?\"",
+   "match": "Why build it here"
+  }
+ ]
+}

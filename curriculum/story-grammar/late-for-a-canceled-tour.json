@@ -1,0 +1,241 @@
+{
+ "id": "late-for-a-canceled-tour",
+ "text_hash": "1e51bde283cdd86c",
+ "items": [
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "On Thursday, Maya and Priya were eating lunch at their desks.",
+   "match": "were eating lunch"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Thursday, Maya and Priya were eating lunch at their desks.",
+   "match": "their desks"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Thursday, Maya and Priya were eating lunch at their desks.",
+   "match": "at their desks"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I booked that kayak tour for Saturday morning.",
+   "match": "I booked that kayak tour"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"So, what are you doing this weekend?\" Priya asked.",
+   "match": "what are you doing this weekend"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"So, what are you doing this weekend?\" Priya asked.",
+   "match": "are you doing"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"I booked that kayak tour for Saturday morning.",
+   "match": "that kayak tour"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"I booked that kayak tour for Saturday morning.",
+   "match": "booked"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "You said you'd come.\"",
+   "match": "said you'd come"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "You said you'd come.\"",
+   "match": "You said you'd come"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "You said you'd come.\"",
+   "match": "you'd come"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm in.",
+   "match": "I'm in"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "They'll leave without you.\"",
+   "match": "They'll leave without you"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "They'll leave without you.\"",
+   "match": "They'll leave"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I'm never late,\" Maya said.",
+   "match": "I'm never late"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Priya just looked at her.",
+   "match": "looked at her"
+  },
+  {
+   "code": "CC",
+   "sentence": "They'll probably cancel, and then we'll get a refund.\"",
+   "match": "and then we'll get a refund"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I have three.",
+   "match": "I have three"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "I even packed an external charger.\"",
+   "match": "an external charger"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Saturday, Maya woke up at 8:10 and jumped out of bed.",
+   "match": "woke up"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was an email from 6:45: Tour canceled due to weather.",
+   "match": "There was an email"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She stood there in the middle of her room while the rain hit the window.",
+   "match": "while the rain hit the window"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "She was late for a tour that didn't even exist.",
+   "match": "a tour that didn't even exist"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "She was late for a tour that didn't even exist.",
+   "match": "She was late"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He works full-time at the ER, mostly nights, but this weekend he was off.",
+   "match": "He works full-time"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"I was late for a canceled tour.\"",
+   "match": "a canceled tour"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "\"That's the most you thing I've ever heard.\"",
+   "match": "the most you thing"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"That's the most you thing I've ever heard.\"",
+   "match": "thing I've ever heard"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"That's the most you thing I've ever heard.\"",
+   "match": "I've ever heard"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the most you thing I've ever heard.\"",
+   "match": "That's"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Ten minutes later, somebody knocked.",
+   "match": "somebody knocked"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Ten minutes later, somebody knocked.",
+   "match": "somebody knocked"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was Mr. Daniels, with Biscuit and a dripping umbrella.",
+   "match": "It was Mr. Daniels"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "It was Mr. Daniels, with Biscuit and a dripping umbrella.",
+   "match": "a dripping umbrella"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come on in,\" Leo said.",
+   "match": "Come on in"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Then Sam walked in without knocking, his hair wet.",
+   "match": "without knocking"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"I have a great work ethic when there are dumplings,\" Sam said, and he sat down and started folding.",
+   "match": "when there are dumplings"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"I have a great work ethic when there are dumplings,\" Sam said, and he sat down and started folding.",
+   "match": "started folding"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"You know what they say.",
+   "match": "know what they say"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Okay, let's rank them,\" Sam said.",
+   "match": "let's rank them"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "Everybody laughed, and Sam ate three of the cheese ones anyway.",
+   "match": "the cheese ones"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "The houses are so colorful.\"",
+   "match": "so colorful"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How much are the flights?\" Maya asked.",
+   "match": "How much are the flights"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "\"Of course they are.\"",
+   "match": "they are"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Let's do some long-term planning this time.",
+   "match": "some long-term planning"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "And Maya, you're setting two alarms.\"",
+   "match": "you're setting two alarms"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "\"But the tour got canceled anyway, so I win.\"",
+   "match": "got canceled"
+  }
+ ]
+}

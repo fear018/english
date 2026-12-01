@@ -1,0 +1,236 @@
+{
+ "id": "paper-beats-the-app",
+ "text_hash": "23aa8724f2eb045b",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "Look, I'm old-fashioned.",
+   "match": "I'm old-fashioned"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's your best test.",
+   "match": "He's your best test"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's the blue one, Mr. Daniels.\"",
+   "match": "It's the blue one"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "This looks like one of my crossword puzzles.\"",
+   "match": "my crossword puzzles"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"I can't win him over.\"",
+   "match": "win him over"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Let's see this thing.\"",
+   "match": "this thing"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Priya always had a plan, a backup plan, and a snack.",
+   "match": "a plan"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Tuesday she showed it at the community center, and most people loved it.",
+   "match": "the community center"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya looked up to Priya more than anyone else at work.",
+   "match": "at work"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "He wrote everything in it: names, dates, phone numbers.",
+   "match": "everything"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Priya always had a plan, a backup plan, and a snack.",
+   "match": "always"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "My screen was just too busy.",
+   "match": "too busy"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "She made the text bigger and put a label on every button.",
+   "match": "bigger"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "He's your best test.",
+   "match": "best test"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "The whole room clapped, and Biscuit woke up and barked.",
+   "match": "woke up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"I can't win him over.\"",
+   "match": "win him over"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Maya looked up to Priya more than anyone else at work.",
+   "match": "looked up to Priya"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's the blue one, Mr. Daniels.\"",
+   "match": "It's the blue one"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I like paper.\"",
+   "match": "I like paper"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Someone in the back whispered, \"He thinks email ended civilization.\"",
+   "match": "He thinks email ended civilization"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "My screen was just too busy.",
+   "match": "My screen was just too busy"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "So when the Elm Street neighborhood association asked Maya for a favor, she called Priya right away.",
+   "match": "she called Priya right away"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Two weeks later he was printing flyers for half the street.",
+   "match": "he was printing flyers"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Okay, who's going to use it?\" Priya asked.",
+   "match": "who's going to use it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"If you can finish the Sunday crossword,\" Priya told him, \"you can report a streetlight.\"",
+   "match": "you can finish"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "I should've watched how you actually do things first.\"",
+   "match": "I should've watched"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "I should've watched how you actually do things first.\"",
+   "match": "should've watched"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "You know, rehearsal times for the community orchestra, reporting broken streetlights, that kind of thing.\"",
+   "match": "broken streetlights"
+  },
+  {
+   "code": "VG",
+   "sentence": "She spent the whole weekend building a super clean prototype and finished at two in the morning.",
+   "match": "building a super clean prototype"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"So go ask him.",
+   "match": "go ask him"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's see this thing.\"",
+   "match": "Let's see this thing"
+  },
+  {
+   "code": "CC",
+   "sentence": "But she felt pretty bad in the parking lot, so she called Priya again.",
+   "match": "But she felt pretty bad"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Someone in the back whispered, \"He thinks email ended civilization.\"",
+   "match": "He thinks email ended civilization"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When a streetlight went out, he called the city and waited on hold for twenty minutes.",
+   "match": "When a streetlight went out"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"If you can finish the Sunday crossword,\" Priya told him, \"you can report a streetlight.\"",
+   "match": "If you can finish the Sunday crossword"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "At the next meeting, Mr. Daniels reported a pothole in forty seconds while everyone watched.",
+   "match": "while everyone watched"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "She cut it down to three screens, and she added a \"Print this page\" button that makes a one-page flyer for the community board.",
+   "match": "button that makes a one-page flyer"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "But she felt pretty bad in the parking lot, so she called Priya again.",
+   "match": "she felt pretty bad"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "So when the Elm Street neighborhood association asked Maya for a favor, she called Priya right away.",
+   "match": "she called Priya"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Then he sent Maya a text with a list of twelve suggestions, all numbered.",
+   "match": "sent Maya a text"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "She made the text bigger and put a label on every button.",
+   "match": "made the text bigger"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "\"And I'm not wrong.\" Everybody laughed, even Maya.",
+   "match": "Everybody laughed"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Did you ask him what he does when a streetlight goes out?\"",
+   "match": "ask him what he does"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Okay, who's going to use it?\" Priya asked.",
+   "match": "who's going to use it"
+  },
+  {
+   "code": "INT.which",
+   "sentence": "\"Sorry, which one's the button?",
+   "match": "which one's the button"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why doesn't it say 'button'?",
+   "match": "Why doesn't it say 'button'"
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "id": "the-balloon-that-wouldnt-behave",
+ "text_hash": "a36c5f9f5d5a120f",
+ "items": [
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Is that a...\"",
+   "match": "Is that a"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "It filled the whole back seat and kept bumping the rearview mirror.",
+   "match": "the whole back seat"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had one job yesterday morning: get a giant \"30\" balloon to the apartment before Leo got home from his night shift.",
+   "match": "a giant \"30\" balloon"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "For the duration of the drive, Maya steered with one hand and pushed the balloon away with the other.",
+   "match": "her"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Can you help me?\"",
+   "match": "help me"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was already hot out, and the sun would've popped it.",
+   "match": "It was already hot out"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "At a red light, someone in the next car gave her a thumbs up.",
+   "match": "At a red light"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was 7:20.",
+   "match": "It was 7:20"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "It filled the whole back seat and kept bumping the rearview mirror.",
+   "match": "It filled the whole back seat"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had one job yesterday morning: get a giant \"30\" balloon to the apartment before Leo got home from his night shift.",
+   "match": "Maya had one job"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was observing the balloon like a scientist.",
+   "match": "He was observing the balloon"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm making breakfast.",
+   "match": "I'm making breakfast"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I've got some exotic fruit I've been saving, and I'm not eating it alone.\"",
+   "match": "I've got some exotic fruit"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "I've got some exotic fruit I've been saving, and I'm not eating it alone.\"",
+   "match": "I've been saving"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "He'll be home in, like, thirty minutes.",
+   "match": "He'll be home"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Will it fit in a Honda?\" she asked the guy at the party store.",
+   "match": "Will it fit in a Honda"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "He'd be back at eight.",
+   "match": "He'd be back at eight"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Can you help me?\"",
+   "match": "Can you help me"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you help me?\"",
+   "match": "Can you help me"
+  },
+  {
+   "code": "INTF.will_you",
+   "sentence": "\"Will it fit in a Honda?\" she asked the guy at the party store.",
+   "match": "Will it fit in a Honda"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"We were going to reveal it at the right moment.",
+   "match": "We were going to reveal it"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "It was very carefully planned.\" Leo laughed so hard he had to sit down on the steps.",
+   "match": "he had to sit down"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "It was already hot out, and the sun would've popped it.",
+   "match": "would've popped"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"Just don't let go of the string.\"",
+   "match": "don't let go of the string"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He extended his umbrella as far as it would go, and Maya climbed up on the stair railing, holding onto his sleeve.",
+   "match": "climbed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "So she pulled it out and held the string firmly.",
+   "match": "pulled it out"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"The string's too high.",
+   "match": "too high"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Biscuit sat in the kitchen the whole time, watching the balloon in the corner, just in case it tried anything.",
+   "match": "in the kitchen the whole time"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "I've got some exotic fruit I've been saving, and I'm not eating it alone.\"",
+   "match": "some exotic fruit"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Say no more.\"",
+   "match": "Say no more"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Nothing!\" Maya said.",
+   "match": "Nothing"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "We need something long.\"",
+   "match": "something long"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Biscuit barked louder.",
+   "match": "louder"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"That's the best thing I've seen in twelve hours,\" he said.",
+   "match": "the best thing"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "\"The string's too high.",
+   "match": "too high"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "He extended his umbrella as far as it would go, and Maya climbed up on the stair railing, holding onto his sleeve.",
+   "match": "as far as it would go"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya jumped, and for one second, she let go.",
+   "match": "Maya jumped, and"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya had one job yesterday morning: get a giant \"30\" balloon to the apartment before Leo got home from his night shift.",
+   "match": "before Leo got home"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya had one job yesterday morning: get a giant \"30\" balloon to the apartment before Leo got home from his night shift.",
+   "match": "before Leo got home from his night shift"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "He extended his umbrella as far as it would go, and Maya climbed up on the stair railing, holding onto his sleeve.",
+   "match": "as far as it would go"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"That's the best thing I've seen in twelve hours,\" he said.",
+   "match": "the best thing I've seen"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"That's the best thing I've seen in twelve hours,\" he said.",
+   "match": "thing I've seen"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "A gust of wind dragged her halfway across the parking lot, right toward Mr. Daniels, who was checking the mail with his dog, Biscuit.",
+   "match": "who was checking the mail"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "He looked at Biscuit, who was howling.",
+   "match": "Biscuit, who was howling"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "It was very carefully planned.\" Leo laughed so hard he had to sit down on the steps.",
+   "match": "laughed so hard he had to sit down"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's a giant 30 over your head.\"",
+   "match": "There's a giant 30"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's going on?\"",
+   "match": "What's going on"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "It was very carefully planned.\" Leo laughed so hard he had to sit down on the steps.",
+   "match": "It was very carefully planned"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He rubbed his hands together.",
+   "match": "He rubbed his hands"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Then he started barking.",
+   "match": "he started barking"
+  },
+  {
+   "code": "VG",
+   "sentence": "A gust of wind dragged her halfway across the parking lot, right toward Mr. Daniels, who was checking the mail with his dog, Biscuit.",
+   "match": "checking the mail with his dog"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Then he started barking.",
+   "match": "started barking"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "For the duration of the drive, Maya steered with one hand and pushed the balloon away with the other.",
+   "match": "with one hand and pushed"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Mr. Daniels tried to maintain a straight face.",
+   "match": "tried to maintain"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Mr. Daniels tried to maintain a straight face.",
+   "match": "to maintain a straight face"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come on,\" Leo said, wiping his eyes.",
+   "match": "Come on"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Okay, don't panic,\" Mr. Daniels said.",
+   "match": "don't panic"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Sure,\" he said.",
+   "match": "he said"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "It was very carefully planned.\" Leo laughed so hard he had to sit down on the steps.",
+   "match": "was very carefully planned"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "It was very carefully planned.\" Leo laughed so hard he had to sit down on the steps.",
+   "match": "carefully planned"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "He extended his umbrella as far as it would go, and Maya climbed up on the stair railing, holding onto his sleeve.",
+   "match": "holding onto his sleeve"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "He looked at Biscuit, who was howling.",
+   "match": "who was howling"
+  },
+  {
+   "code": "CL.so_that",
+   "sentence": "The whole thing took maybe ten minutes, but she felt like she'd run a marathon.",
+   "match": "she felt like she'd run a marathon"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "eleven-zucchinis",
+ "text_hash": "aee0f99b755a5075",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Mr. Daniels knocked on Maya and Leo's door Saturday morning with Biscuit at his feet and a huge grocery bag in his arms.",
+   "match": "a huge grocery bag"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels knocked on Maya and Leo's door Saturday morning with Biscuit at his feet and a huge grocery bag in his arms.",
+   "match": "on Maya and Leo's door"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels knocked on Maya and Leo's door Saturday morning with Biscuit at his feet and a huge grocery bag in his arms.",
+   "match": "knocked on Maya and Leo's door"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "You should see the monsters I kept.\"",
+   "match": "the monsters I kept"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "You should see the monsters I kept.\"",
+   "match": "the monsters I kept"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"My garden's gone crazy.",
+   "match": "My garden's"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"My garden's gone crazy.",
+   "match": "garden's gone crazy"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"My garden's gone crazy.",
+   "match": "garden's gone crazy"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's a constant flood of zucchini.",
+   "match": "It's a constant flood of zucchini"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "I've been giving them away all week.\"",
+   "match": "I've been giving them away"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "I've been giving them away all week.\"",
+   "match": "giving them away"
+  },
+  {
+   "code": "PPO",
+   "sentence": "I've been giving them away all week.\"",
+   "match": "giving them away"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya peeked inside.",
+   "match": "Maya peeked inside"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How many are in here?\"",
+   "match": "How many are in here"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "And those are the relatively small ones.",
+   "match": "those are the relatively small ones"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "And those are the relatively small ones.",
+   "match": "small ones"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "You should see the monsters I kept.\"",
+   "match": "You should see"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Leo walked in from his night shift, still in scrubs, and looked into the bag like it was Christmas morning.",
+   "match": "like it was Christmas morning"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Leo walked in from his night shift, still in scrubs, and looked into the bag like it was Christmas morning.",
+   "match": "it was Christmas morning"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Okay, I'm officially in chef mode.\"",
+   "match": "I'm officially in chef mode"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Cooking helps me unwind.\"",
+   "match": "Cooking helps me unwind"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Cooking helps me unwind.\"",
+   "match": "Cooking"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo treated cooking like a craft, so he was already pulling out pans.",
+   "match": "he was already pulling out pans"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Leo treated cooking like a craft, so he was already pulling out pans.",
+   "match": "pulling out pans"
+  },
+  {
+   "code": "CC",
+   "sentence": "Leo treated cooking like a craft, so he was already pulling out pans.",
+   "match": "so he was already pulling"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya decided to bake zucchini bread.",
+   "match": "decided to bake"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Just follow the recipe,\" Leo told her.",
+   "match": "Just follow the recipe"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Forty minutes later, it came out of the oven and collapsed in the middle like a sad volcano.",
+   "match": "came out of the oven"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There was no indication it would do that,\" she said.",
+   "match": "There was no indication"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There was no indication it would do that,\" she said.",
+   "match": "no indication"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"There was no indication it would do that,\" she said.",
+   "match": "it would do that"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"The dominant flavor is sugar.",
+   "match": "The dominant flavor is sugar"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Sam showed up around noon, because he could smell free food from three blocks away.",
+   "match": "he could smell"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll eat pretty much anything.",
+   "match": "I'll eat"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "I'll eat pretty much anything.",
+   "match": "anything"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"If you pile everything in, it just steams and gets mushy.",
+   "match": "If you pile everything in"
+  },
+  {
+   "code": "VG.not_VG",
+   "sentence": "\"The secret is not being lazy.\"",
+   "match": "not being lazy"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "This is amazing.",
+   "match": "This is amazing"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Priya dropped by after a hike, sweaty and cheerful, holding her phone.",
+   "match": "holding her phone"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Apparently you can convert zucchini into noodles.",
+   "match": "Apparently"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Apparently you can convert zucchini into noodles.",
+   "match": "you can convert"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "This blog says you need a special tool.\"",
+   "match": "This blog"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "This blog says you need a special tool.\"",
+   "match": "This blog says you need a special tool"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"This is the best lunch I've had all week.",
+   "match": "the best lunch"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "\"I just wanted to see how it would unfold,\" he said.",
+   "match": "see how it would unfold"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm kidding.",
+   "match": "I'm kidding"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"To summarize,\" Maya said, \"eleven zucchinis, one volcano, zero waste.\"",
+   "match": "To summarize"
+  }
+ ]
+}

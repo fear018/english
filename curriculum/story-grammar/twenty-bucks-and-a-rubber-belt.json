@@ -1,0 +1,271 @@
+{
+ "id": "twenty-bucks-and-a-rubber-belt",
+ "text_hash": "f0fa5a937b73b5f9",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm moving to a smaller place next month, and I live on a teacher's pension.",
+   "match": "I'm moving"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"So why are you selling it?\"",
+   "match": "are you selling"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"She's right, but it's hard.\"",
+   "match": "She's right"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "\"They're not worth anything sitting in a box,\" he said.",
+   "match": "They're not worth"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"She's right, but it's hard.\"",
+   "match": "it's hard"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "My daughter says I have to eliminate half my stuff.\" He sighed.",
+   "match": "My daughter"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"You owe me,\" she said.",
+   "match": "You owe me"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, that's miserable,\" Leo said.",
+   "match": "that's miserable"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "These are worth way more than twenty bucks,\" Maya said.",
+   "match": "These are worth"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "He was a mechanic, so he fixed that thing himself more times than I can count.\"",
+   "match": "that thing"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "On Saturday morning, Maya was already late for brunch with Priya when she saw Mr. Daniels setting up a table on the sidewalk.",
+   "match": "a table"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Saturday morning, Maya was already late for brunch with Priya when she saw Mr. Daniels setting up a table on the sidewalk.",
+   "match": "the sidewalk"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Saturday morning, Maya was already late for brunch with Priya when she saw Mr. Daniels setting up a table on the sidewalk.",
+   "match": "for brunch with Priya"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "He was a mechanic, so he fixed that thing himself more times than I can count.\"",
+   "match": "himself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"They're not worth anything sitting in a box,\" he said.",
+   "match": "anything sitting in a box"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "The motor hummed, but the record turned so slowly that the singer sounded like a sleepy cow.",
+   "match": "so slowly"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"I'm moving to a smaller place next month, and I live on a teacher's pension.",
+   "match": "a smaller place"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "The motor hummed, but the record turned so slowly that the singer sounded like a sleepy cow.",
+   "match": "so slowly that the singer sounded"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Saturday morning, Maya was already late for brunch with Priya when she saw Mr. Daniels setting up a table on the sidewalk.",
+   "match": "setting up a table"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Mr. Daniels turned the turntable over, looked at it from a different angle, and popped open the bottom.",
+   "match": "turned the turntable over"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"She's right, but it's hard.\"",
+   "match": "She's right"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I'm moving to a smaller place next month, and I live on a teacher's pension.",
+   "match": "I live on a teacher's pension"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Of course it works,\" Mr. Daniels said.",
+   "match": "it works"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"So why are you selling it?\"",
+   "match": "are you selling it"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "I think it's been sitting there since 1985.\"",
+   "match": "it's been sitting there"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"It was my dad's. I inherited it about thirty years ago.",
+   "match": "It was my dad's"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"It was my dad's. I inherited it about thirty years ago.",
+   "match": "I inherited it"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "His dog, Biscuit, was lying next to it, half asleep.",
+   "match": "was lying next to it"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo, who had followed them over in his socks, said, \"Okay, that's magnificent.\"",
+   "match": "who had followed them over"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"Stuff is supposed to be used.",
+   "match": "is supposed to be used"
+  },
+  {
+   "code": "TO.to_be_done",
+   "sentence": "\"Stuff is supposed to be used.",
+   "match": "to be used"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "An elderly woman walking by stopped to listen, and even Biscuit lifted his head.",
+   "match": "stopped to listen"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"Short-term, I'd stop touching it.",
+   "match": "stop touching it"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Her brother Sam was standing there, holding an old turntable like it was a baby.",
+   "match": "holding an old turntable"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "An elderly woman walking by stopped to listen, and even Biscuit lifted his head.",
+   "match": "woman walking by"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Take the records too.\"",
+   "match": "Take the records too"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's just go ask him,\" Maya said.",
+   "match": "Let's just go ask him"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "He was a mechanic, so he fixed that thing himself more times than I can count.\"",
+   "match": "I can count"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "My daughter says I have to eliminate half my stuff.\" He sighed.",
+   "match": "I have to eliminate"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Then I'd take it back.\"",
+   "match": "I'd take it back"
+  },
+  {
+   "code": "CC",
+   "sentence": "Sam only had fifteen dollars, so Maya lent him five.",
+   "match": "so Maya lent him five"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "On Saturday morning, Maya was already late for brunch with Priya when she saw Mr. Daniels setting up a table on the sidewalk.",
+   "match": "when she saw Mr. Daniels"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Her brother Sam was standing there, holding an old turntable like it was a baby.",
+   "match": "like it was a baby"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think it's been sitting there since 1985.\"",
+   "match": "I think it's been sitting"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "On Saturday morning, Maya was already late for brunch with Priya when she saw Mr. Daniels setting up a table on the sidewalk.",
+   "match": "saw Mr. Daniels setting up a table"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Leo, who had followed them over in his socks, said, \"Okay, that's magnificent.\"",
+   "match": "who had followed them over"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Leo, who had followed them over in his socks, said, \"Okay, that's magnificent.\"",
+   "match": "Leo, who had followed them over"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Walking home, Maya thought about the box of comic books under her bed and the feather she'd kept from her first hike.",
+   "match": "the feather she'd kept"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"So why are you selling it?\"",
+   "match": "why are you selling it"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I turn up the volume?\" Sam asked.",
+   "match": "Can I turn up the volume"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "My daughter says I have to eliminate half my stuff.\" He sighed.",
+   "match": "says I have to eliminate"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "The music filled the whole street.",
+   "match": "The music filled the whole street"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Sam's face dropped.",
+   "match": "Sam's face dropped"
+  }
+ ]
+}

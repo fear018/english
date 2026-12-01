@@ -34,8 +34,6 @@ function parseArgs(argv: string[]): { force: boolean; limit: number; concurrency
 async function main(): Promise<void> {
   const { force, limit, concurrency } = parseArgs(process.argv.slice(2));
   const config = loadConfig();
-  if (config.providers.mock)
-    throw new Error('Translation needs real providers (MOCK_PROVIDERS=false)');
   const stories = await loadStories();
   const existing = await loadStoryTranslations(stories);
   const todo = stories.filter((s) => force || !existing.byId.has(s.id)).slice(0, limit);

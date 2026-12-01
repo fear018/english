@@ -1,0 +1,276 @@
+{
+ "id": "not-broke-in-ten-years",
+ "text_hash": "480dbc9a43dc5608",
+ "items": [
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Tuesday morning, Sam showed up at the apartment with his laptop and a look of total panic.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Tuesday morning, Sam showed up at the apartment with his laptop and a look of total panic.",
+   "match": "Sam showed up at the apartment"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "On Tuesday morning, Sam showed up at the apartment with his laptop and a look of total panic.",
+   "match": "a look of total panic"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Tuesday morning, Sam showed up at the apartment with his laptop and a look of total panic.",
+   "match": "the apartment"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Tuesday morning, Sam showed up at the apartment with his laptop and a look of total panic.",
+   "match": "at the apartment"
+  },
+  {
+   "code": "CC",
+   "sentence": "On Tuesday morning, Sam showed up at the apartment with his laptop and a look of total panic.",
+   "match": "his laptop and a look"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I have a job interview tomorrow,\" he said.",
+   "match": "I have a job interview"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I have a job interview tomorrow,\" he said.",
+   "match": "I have a job interview tomorrow"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a part-time thing at a startup downtown.",
+   "match": "It's a part-time thing"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "But the first round is with an AI.\"",
+   "match": "the first round is with an AI"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They're seeking someone to help with publicity.",
+   "match": "They're seeking"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "They're seeking someone to help with publicity.",
+   "match": "They're seeking someone"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "They're seeking someone to help with publicity.",
+   "match": "someone"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "They're seeking someone to help with publicity.",
+   "match": "to help"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"An AI?\" Maya said, still hunting for her other shoe.",
+   "match": "her other shoe"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "It's gonna analyze my answers and, I think, my face.\"",
+   "match": "It's gonna analyze"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was making eggs after his night shift.",
+   "match": "Leo was making eggs"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's kind of creepy.",
+   "match": "That's kind of creepy"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "What if it excludes you because you look tired?\"",
+   "match": "because you look tired"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "What if it excludes you because you look tired?\"",
+   "match": "you look tired"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm not opposed to technology.",
+   "match": "I'm not opposed"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "I just don't want a computer judging my shirt.",
+   "match": "want a computer judging my shirt"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Maya sat down across from him and put on a robot voice.",
+   "match": "across from him"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where do you see yourself in ten years?\"",
+   "match": "Where do you see yourself"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Where do you see yourself in ten years?\"",
+   "match": "yourself"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Not broke.\" Leo laughed so hard he almost dropped the pan.",
+   "match": "so hard he almost dropped the pan"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"You can't say that!\"",
+   "match": "You can't say that"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"I could hear you from the hallway,\" he said.",
+   "match": "I could hear you"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was Mr. Daniels, with Biscuit pulling on the leash.",
+   "match": "It was Mr. Daniels"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Sam, I taught for forty years, and I'll tell you something.",
+   "match": "I'll tell you something"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Sam, I taught for forty years, and I'll tell you something.",
+   "match": "I'll tell you something"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Sam, I taught for forty years, and I'll tell you something.",
+   "match": "tell you something"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Everybody hates that question.",
+   "match": "that question"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Even in elementary school, kids freeze when you ask what they want to be.\"",
+   "match": "when you ask what they want to be"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Even in elementary school, kids freeze when you ask what they want to be.\"",
+   "match": "ask what they want to be"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"So what do I say?\" Sam asked.",
+   "match": "what do I say"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "\"Something true, with a foundation under it,\" Mr. Daniels said.",
+   "match": "Something true"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Right now I want to learn how a real team works.",
+   "match": "want to learn"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "Right now I want to learn how a real team works.",
+   "match": "learn how a real team works"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "Right now I want to learn how a real team works.",
+   "match": "learn how a real team works"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "In ten years, I'd like to be an entrepreneur and run my own small business.\"",
+   "match": "I'd like to be"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"That's really good,\" Maya said.",
+   "match": "really good"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Wear my blue one.",
+   "match": "Wear my blue one"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Mr. Daniels, who had somehow joined the group chat, wrote, \"Life, liberty, and the pursuit of a good answer.\"",
+   "match": "who had somehow joined the group chat"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Mr. Daniels, who had somehow joined the group chat, wrote, \"Life, liberty, and the pursuit of a good answer.\"",
+   "match": "Mr. Daniels, who had somehow joined"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Mr. Daniels, who had somehow joined the group chat, wrote, \"Life, liberty, and the pursuit of a good answer.\"",
+   "match": "had somehow joined"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "It was a real person, a woman named Dana, one of the executives at the company.",
+   "match": "a woman named Dana"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It mostly looks for keywords.",
+   "match": "It mostly looks for keywords"
+  },
+  {
+   "code": "VG.not_VG",
+   "sentence": "He'd forgotten he'd added, \"And, honestly, not being broke would be nice too.\"",
+   "match": "not being broke"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Everybody else says they want to be a leader in the industry,\" Dana said.",
+   "match": "says they want to be a leader"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Everybody else says they want to be a leader in the industry,\" Dana said.",
+   "match": "says they want"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you start Monday?\"",
+   "match": "Can you start Monday"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Sam hung up, sighed deeply, and then screamed so loud that Biscuit started barking in the hallway.",
+   "match": "started barking"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Now give me my shirt back.\"",
+   "match": "give me my shirt back"
+  }
+ ]
+}

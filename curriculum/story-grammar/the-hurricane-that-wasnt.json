@@ -1,0 +1,291 @@
+{
+ "id": "the-hurricane-that-wasnt",
+ "text_hash": "cf88f84b04b650bd",
+ "items": [
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "On Thursday morning, Maya was eating cereal when she saw the post.",
+   "match": "Maya was eating cereal"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "On Thursday morning, Maya was eating cereal when she saw the post.",
+   "match": "when she saw the post"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Thursday morning, Maya was eating cereal when she saw the post.",
+   "match": "the post"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm a designer.",
+   "match": "I'm a designer"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Then you're staying for dinner.",
+   "match": "you're staying for dinner"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Priya wrote back, \"Where did you see that?\" Sam wrote, \"Dude, I'm buying water right now.\"",
+   "match": "I'm buying water right now"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"I'm a designer.",
+   "match": "a designer"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a scary satellite photo with it.",
+   "match": "There was a scary satellite photo"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "He walked into the kitchen with his eyes half closed.",
+   "match": "into the kitchen with his eyes"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Maya showed him her phone.",
+   "match": "showed him her phone"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya showed him her phone.",
+   "match": "her phone"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Leo, wake up!\" she yelled.",
+   "match": "wake up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Then she ran into Mr. Daniels in the hallway.",
+   "match": "ran into Mr. Daniels"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "They sat on the stairs and looked up the real weather service website.",
+   "match": "looked up the real weather service website"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo had just gotten home from his night shift.",
+   "match": "Leo had just gotten home"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "He walked into the kitchen with his eyes half closed.",
+   "match": "He walked into the kitchen"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "There was a scary satellite photo with it.",
+   "match": "There was a scary satellite photo"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Is somebody hurt?\"",
+   "match": "somebody"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "He was always broke, and he ended up spending his last forty dollars on water.",
+   "match": "always"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "The thunder was really noisy, and Biscuit hid under Mr. Daniels's chair.",
+   "match": "really noisy"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "\"You know,\" Sam said, \"this script is more believable than that page.\" Maya laughed.",
+   "match": "more believable than that page"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Look!\"",
+   "match": "Look"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Come on, let's do some homework.",
+   "match": "let's do some homework"
+  },
+  {
+   "code": "CC",
+   "sentence": "He was always broke, and he ended up spending his last forty dollars on water.",
+   "match": "and he ended up spending"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's right here.",
+   "match": "It's right here"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It says the mayor told everybody to stay home.\"",
+   "match": "It says"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I know how people use scary pictures.\"",
+   "match": "I know how people use scary pictures"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Next time, I'll check first.",
+   "match": "I'll check first"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "And if a politician really said something, you'll find it on a real news site, too.\"",
+   "match": "you'll find it"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Okay, I'm going to report this page,\" Maya said.",
+   "match": "I'm going to report this page"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can't believe it,\" Maya said.",
+   "match": "I can't believe it"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Who posted this?\"",
+   "match": "this"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Come on, let's do some homework.",
+   "match": "some homework"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's kind of strange.\"",
+   "match": "That's kind of strange"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "It says the mayor told everybody to stay home.\"",
+   "match": "says the mayor told everybody to stay home"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Maya checked, and he was right.",
+   "match": "he was right"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "I know how people use scary pictures.\"",
+   "match": "I know how people use scary pictures"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "And if a politician really said something, you'll find it on a real news site, too.\"",
+   "match": "if a politician really said something"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The page was just trying to get more viewers, because more clicks meant more money.",
+   "match": "because more clicks meant more money"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "It says the mayor told everybody to stay home.\"",
+   "match": "told everybody to stay home"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "It says the mayor told everybody to stay home.\"",
+   "match": "told everybody to stay home"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "The page was just trying to get more viewers, because more clicks meant more money.",
+   "match": "trying to get more viewers"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "He was always broke, and he ended up spending his last forty dollars on water.",
+   "match": "ended up spending his last forty dollars"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why the long face?\" he asked.",
+   "match": "Why the long face"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who posted this?\"",
+   "match": "Who posted this"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What?",
+   "match": "What"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Priya wrote back, \"Where did you see that?\" Sam wrote, \"Dude, I'm buying water right now.\"",
+   "match": "Where did you see that"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Maya felt bad about that.",
+   "match": "Maya felt bad"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She almost dropped her spoon.",
+   "match": "She almost dropped her spoon"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Maya showed him her phone.",
+   "match": "Maya showed him her phone"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "It says the mayor told everybody to stay home.\"",
+   "match": "the mayor told everybody to stay home"
+  },
+  {
+   "code": "PIND.none",
+   "sentence": "\"I have forty-eight bottles of water and none of my money.\" Leo laughed.",
+   "match": "none of my money"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "Leo had just gotten home from his night shift.",
+   "match": "had just gotten home"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's from a different storm.",
+   "match": "It's from a different storm"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "A storm was hitting the coast, hundreds of miles away.",
+   "match": "hundreds of miles away"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He was walking Biscuit.",
+   "match": "He was walking Biscuit"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "On Friday, it rained all day.",
+   "match": "it rained all day"
+  }
+ ]
+}

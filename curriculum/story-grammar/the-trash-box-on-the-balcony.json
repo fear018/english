@@ -1,0 +1,281 @@
+{
+ "id": "the-trash-box-on-the-balcony",
+ "text_hash": "3576ecbb2ed1bf54",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm a pretty average consumer, Leo.",
+   "match": "I'm a pretty average consumer"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're kidding.\"",
+   "match": "You're kidding"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's bad for the environment, and it's an economic problem too.\"",
+   "match": "it's an economic problem"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was reading an article on her phone and almost dropped her coffee.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Are you trying to punish me?",
+   "match": "punish me"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya was reading an article on her phone and almost dropped her coffee.",
+   "match": "an article"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The average American makes almost five pounds of trash a day!\"",
+   "match": "The average American"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No way.",
+   "match": "No way"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's the consequence, Maya.\"",
+   "match": "That's the consequence"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "And what's this green substance in the fridge?\"",
+   "match": "this green substance"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "\"These came from another continent.",
+   "match": "another continent"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "We buy too much food and then we throw it out.",
+   "match": "too much food"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "We buy too much food and then we throw it out.",
+   "match": "too much"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya was reading an article on her phone and almost dropped her coffee.",
+   "match": "on her phone"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everything in here got used once, for ten minutes.\"",
+   "match": "Everything"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "\"I'll look for compostable ones.\"",
+   "match": "compostable ones"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "Leo made soup from vegetable scraps and said it was the best soup of his life.",
+   "match": "the best soup"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Let's find out.",
+   "match": "find out"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "We buy too much food and then we throw it out.",
+   "match": "throw it out"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"I'm a pretty average consumer, Leo.",
+   "match": "I'm a pretty average consumer"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "For one week, we keep all our trash in a box.",
+   "match": "we keep all our trash"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "The average American makes almost five pounds of trash a day!\"",
+   "match": "makes almost five pounds of trash"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"You're kidding.\"",
+   "match": "You're kidding"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "They've traveled more than I have this year.",
+   "match": "They've traveled"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "By Wednesday, the box on the balcony was full of coffee cups, snack wrappers, and plastic containers.",
+   "match": "the box on the balcony was full"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She grabbed the box and went next door.",
+   "match": "grabbed the box"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was reading an article on her phone and almost dropped her coffee.",
+   "match": "was reading an article"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll look for compostable ones.\"",
+   "match": "I'll look for compostable ones"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "Everything in here got used once, for ten minutes.\"",
+   "match": "got used"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I want to analyze it.\"",
+   "match": "want to analyze it"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "I want to analyze it.\"",
+   "match": "to analyze"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "I fix my bike tire instead of buying a new bike.",
+   "match": "instead of buying a new bike"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Leo stood in the doorway holding his nose.",
+   "match": "holding his nose"
+  },
+  {
+   "code": "VG",
+   "sentence": "We called it being broke.\"",
+   "match": "being broke"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's find out.",
+   "match": "Let's find out"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I think the whole neighborhood can smell this.",
+   "match": "can smell this"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "I need to know how bad it is.\"",
+   "match": "need to know"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll look for compostable ones.\"",
+   "match": "I'll look for"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"Maybe you should come work for me.\"",
+   "match": "you should come work for me"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya was reading an article on her phone and almost dropped her coffee.",
+   "match": "and almost dropped her coffee"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "I need to know how bad it is.\"",
+   "match": "know how bad it is"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "I need to know how bad it is.\"",
+   "match": "know how bad it is"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Can you look at my box and tell me what I'm doing wrong?\" He looked inside and laughed.",
+   "match": "tell me what I'm doing wrong"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"We didn't call it economic when I was young.",
+   "match": "when I was young"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think the whole neighborhood can smell this.",
+   "match": "I think the whole neighborhood can smell this"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "Leo made soup from vegetable scraps and said it was the best soup of his life.",
+   "match": "said it was the best soup"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "My truck's the only vehicle I have, and it only goes out once a week.",
+   "match": "the only vehicle I have"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "He pointed at Biscuit, who was wagging his tail.",
+   "match": "Biscuit, who was wagging his tail"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "He pointed at Biscuit, who was wagging his tail.",
+   "match": "who was wagging his tail"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "And what's this green substance in the fridge?\"",
+   "match": "what's this green substance"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"How's your trash can?\"",
+   "match": "How's your trash can"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Mr. Daniels, can I ask you a favor?",
+   "match": "can I ask you a favor"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you look at my box and tell me what I'm doing wrong?\" He looked inside and laughed.",
+   "match": "Can you look at my box"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I need help.\"",
+   "match": "I need help"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya looked.",
+   "match": "Maya looked"
+  }
+ ]
+}

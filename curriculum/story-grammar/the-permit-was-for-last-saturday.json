@@ -1,0 +1,226 @@
+{
+ "id": "the-permit-was-for-last-saturday",
+ "text_hash": "61aec81e2261a813",
+ "items": [
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Maya and Priya had been planning a weekend in Guadalupe Mountains National Park for months.",
+   "match": "had been planning"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya and Priya had been planning a weekend in Guadalupe Mountains National Park for months.",
+   "match": "in Guadalupe Mountains National Park"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya and Priya had been planning a weekend in Guadalupe Mountains National Park for months.",
+   "match": "a weekend"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Priya handled the gear, the food, and the route, which she'd mapped out with scary accuracy.",
+   "match": "the gear"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was part of Priya's long-term goal to hike every national park in Texas.",
+   "match": "It was part"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "It was part of Priya's long-term goal to hike every national park in Texas.",
+   "match": "to hike every national park"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Priya handled the gear, the food, and the route, which she'd mapped out with scary accuracy.",
+   "match": "Priya handled the gear"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Priya handled the gear, the food, and the route, which she'd mapped out with scary accuracy.",
+   "match": "which she'd mapped out"
+  },
+  {
+   "code": "PRELO.which",
+   "sentence": "Priya handled the gear, the food, and the route, which she'd mapped out with scary accuracy.",
+   "match": "which she'd mapped out"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Priya handled the gear, the food, and the route, which she'd mapped out with scary accuracy.",
+   "match": "she'd mapped out"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Permits sell out fast.\"",
+   "match": "sell out"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Priya handled the gear, the food, and the route, which she'd mapped out with scary accuracy.",
+   "match": "Priya handled the gear"
+  },
+  {
+   "code": "CC",
+   "sentence": "Priya handled the gear, the food, and the route, which she'd mapped out with scary accuracy.",
+   "match": "the gear, the food, and the route"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Do it today,\" Priya told her.",
+   "match": "Do it today"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Do it today,\" Priya told her.",
+   "match": "told her"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "I've got your permit for last Saturday.\"",
+   "match": "your permit"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"The park's popularity has gone crazy.",
+   "match": "has gone"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"The park's popularity has gone crazy.",
+   "match": "has gone crazy"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Permits sell out fast.\"",
+   "match": "Permits sell out fast"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was constantly playing the audio tour she'd downloaded on her phone.",
+   "match": "was constantly playing"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Maya was constantly playing the audio tour she'd downloaded on her phone.",
+   "match": "the audio tour she'd downloaded"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "There used to be a stagecoach stop right here!\"",
+   "match": "used to be"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Priya just smiled and kept driving.",
+   "match": "kept driving"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "The ranger, a guy named Dave, typed for a minute and frowned.",
+   "match": "a guy named Dave"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm so sorry.",
+   "match": "I'm so sorry"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm so sorry.",
+   "match": "so sorry"
+  },
+  {
+   "code": "SUBJ.wish_PAST",
+   "sentence": "\"I wish I could help,\" Dave said.",
+   "match": "I wish I could help"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"I wish I could help,\" Dave said.",
+   "match": "I could help"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"But the backcountry has a capacity of twenty people a night, and every spot is taken.",
+   "match": "the backcountry has a capacity"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"But the backcountry has a capacity of twenty people a night, and every spot is taken.",
+   "match": "every spot is taken"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll pay whatever sum you want,\" Maya said.",
+   "match": "I'll pay"
+  },
+  {
+   "code": "WH.-ever",
+   "sentence": "\"I'll pay whatever sum you want,\" Maya said.",
+   "match": "whatever sum you want"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "\"Is it legal to sleep in the car?\"",
+   "match": "Is it legal to sleep in the car"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"I know,\" Maya said, throwing up her hands in defeat.",
+   "match": "throwing up her hands in defeat"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "The sign-in at the trailhead is voluntary, but I'd do it.\"",
+   "match": "I'd do it"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Tourists never do.\"",
+   "match": "Tourists never do"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "They passed a Scout troop singing really badly, and Maya laughed so hard she almost dropped her water.",
+   "match": "a Scout troop singing really badly"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "They passed a Scout troop singing really badly, and Maya laughed so hard she almost dropped her water.",
+   "match": "so hard she almost dropped her water"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "At sunset, they climbed the ridge, and the whole desert seemed to transform.",
+   "match": "seemed to transform"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There were so many stars it felt like the whole universe was out there.",
+   "match": "There were so many stars"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"The outcome was better than the plan.\"",
+   "match": "better than the plan"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's just true.",
+   "match": "It's just true"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're smiling.\"",
+   "match": "You're smiling"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"You're smiling.\"",
+   "match": "You're smiling"
+  }
+ ]
+}

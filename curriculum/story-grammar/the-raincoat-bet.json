@@ -1,0 +1,206 @@
+{
+ "id": "the-raincoat-bet",
+ "text_hash": "c53df573a0bc0ce0",
+ "items": [
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was a Saturday morning with gray clouds, and Mr. Daniels was standing on his porch with Biscuit.",
+   "match": "It was a Saturday morning"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "It was a Saturday morning with gray clouds, and Mr. Daniels was standing on his porch with Biscuit.",
+   "match": "a Saturday morning"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"He hates the rain,\" Mr. Daniels told Maya.",
+   "match": "the rain"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "It was a Saturday morning with gray clouds, and Mr. Daniels was standing on his porch with Biscuit.",
+   "match": "on his porch"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "It was a Saturday morning with gray clouds, and Mr. Daniels was standing on his porch with Biscuit.",
+   "match": "was standing on his porch"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm going to get him a raincoat.\"",
+   "match": "I'm"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm going to get him a raincoat.\"",
+   "match": "I'm going to get"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"I'm going to get him a raincoat.\"",
+   "match": "get him a raincoat"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Biscuit looked miserable.",
+   "match": "Biscuit looked miserable"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"He hates the rain,\" Mr. Daniels told Maya.",
+   "match": "He hates the rain"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll order one online right now.\"",
+   "match": "I'll order one online"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I like to see things in person.\"",
+   "match": "I like to see things"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Okay, let's make it a bet,\" Maya said.",
+   "match": "let's make it a bet"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"You go to a store, and I'll order online.",
+   "match": "You go to a store, and I'll order online"
+  },
+  {
+   "code": "WH.-ever",
+   "sentence": "Whoever gets the better deal wins.\"",
+   "match": "Whoever gets the better deal wins"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I bet too?\"",
+   "match": "Can I bet too"
+  },
+  {
+   "code": "INT.what_N",
+   "sentence": "\"With what money?\" Maya asked.",
+   "match": "what money"
+  },
+  {
+   "code": "INT.PREP_WH",
+   "sentence": "\"With what money?\" Maya asked.",
+   "match": "With what money"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I thought I had eleven dollars.",
+   "match": "I thought I had eleven dollars"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Forget it.\"",
+   "match": "Forget it"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Dry is nicer.\"",
+   "match": "Dry is nicer"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"Biscuit could grow a beard by then.\"",
+   "match": "Biscuit could grow a beard"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels walked to Carla's Pet Shop in the neighborhood, with Biscuit trotting next to him.",
+   "match": "Mr. Daniels walked to Carla's Pet Shop"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Carla pulled out three coats.",
+   "match": "pulled out three coats"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Let's try them on him properly,\" she said.",
+   "match": "try them on him"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Biscuit stood very still, like he understood the plan.",
+   "match": "very still"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Biscuit stood very still, like he understood the plan.",
+   "match": "like he understood the plan"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "The third coat was dark green and decorated with tiny white bones.",
+   "match": "was dark green and decorated with"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "The coat was so big that Biscuit disappeared inside it.",
+   "match": "so big that Biscuit disappeared inside it"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way,\" Sam said.",
+   "match": "No way"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "The sight of his dog in that coat made Mr. Daniels sit down.",
+   "match": "made Mr. Daniels sit down"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "He was laughing too hard to talk.",
+   "match": "too hard to talk"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"That would destroy his dignity.",
+   "match": "That would destroy his dignity"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "I'm particular about what Biscuit wears.",
+   "match": "what Biscuit wears"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Somebody paid me back.\"",
+   "match": "Somebody paid me back"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is the highlight of my week.",
+   "match": "This is the highlight"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"This is the highlight of my week.",
+   "match": "my week"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Hey, can you do me a favor, Maya?",
+   "match": "can you do me a favor"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Help me send that banana coat back?",
+   "match": "that banana coat"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"But I'm paying for the shipping.\"",
+   "match": "I'm paying for the shipping"
+  }
+ ]
+}

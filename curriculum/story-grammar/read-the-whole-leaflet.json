@@ -1,0 +1,226 @@
+{
+ "id": "read-the-whole-leaflet",
+ "text_hash": "0951d7e8f936fb42",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya's favorite place in Austin is a tiny, old-fashioned café called the Early Bird.",
+   "match": "a tiny, old-fashioned café"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya's favorite place in Austin is a tiny, old-fashioned café called the Early Bird.",
+   "match": "the Early Bird"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya's favorite place in Austin is a tiny, old-fashioned café called the Early Bird.",
+   "match": "in Austin"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Maya's favorite place in Austin is a tiny, old-fashioned café called the Early Bird.",
+   "match": "is a tiny, old-fashioned café"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Maya's favorite place in Austin is a tiny, old-fashioned café called the Early Bird.",
+   "match": "café called the Early Bird"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "It has exposed brick, mismatched chairs, punk music playing low, and the best root beer floats in town.",
+   "match": "exposed brick"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "It has exposed brick, mismatched chairs, punk music playing low, and the best root beer floats in town.",
+   "match": "punk music playing low"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "She goes twice a week, and Rosa, the owner, usually has her order ready before she even sits down.",
+   "match": "She goes twice a week"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "She goes twice a week, and Rosa, the owner, usually has her order ready before she even sits down.",
+   "match": "usually has her order ready"
+  },
+  {
+   "code": "CC",
+   "sentence": "She goes twice a week, and Rosa, the owner, usually has her order ready before she even sits down.",
+   "match": "and Rosa"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She goes twice a week, and Rosa, the owner, usually has her order ready before she even sits down.",
+   "match": "her order"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She goes twice a week, and Rosa, the owner, usually has her order ready before she even sits down.",
+   "match": "before she even sits down"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "One Saturday, she dragged her brother Sam along.",
+   "match": "she dragged her brother Sam along"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "One Saturday, she dragged her brother Sam along.",
+   "match": "dragged her brother Sam along"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Please tell me you're paying,\" he said.",
+   "match": "Please tell me"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Please tell me you're paying,\" he said.",
+   "match": "tell me"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Please tell me you're paying,\" he said.",
+   "match": "you're paying"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're only coming for the floats anyway.\"",
+   "match": "You're only coming"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"My scholarship covers school, not expenses.",
+   "match": "My scholarship covers school"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "And I'm definitely not wealthy.\"",
+   "match": "I'm definitely not wealthy"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "But when they got to the café, there was a leaflet taped to the door.",
+   "match": "when they got to the café"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "But when they got to the café, there was a leaflet taped to the door.",
+   "match": "there was a leaflet"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"They're shutting down the Early Bird,\" Maya said, and she held up the leaflet.",
+   "match": "held up"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "Sam, they're closing it!\"",
+   "match": "they're closing it"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "The prospect of no more floats made her anxious and a little sick.",
+   "match": "made her anxious and a little sick"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "The prospect of no more floats made her anxious and a little sick.",
+   "match": "no more floats"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Inside, a man with a clipboard and a city agency badge was talking to Rosa.",
+   "match": "was talking to Rosa"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's an inspector,\" Maya whispered.",
+   "match": "That's an inspector"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's over.\"",
+   "match": "It's over"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"Or he's just checking the kitchen,\" Sam said.",
+   "match": "he's just checking"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "She sat down at the nearest table, but she couldn't settle down.",
+   "match": "the nearest table"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Mr. Daniels, a regular, was at the corner table with his dog, Biscuit, reading the editorial page of the Saturday edition.",
+   "match": "reading the editorial page of the Saturday edition"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"You look like somebody ate your sandwich.\"",
+   "match": "somebody"
+  },
+  {
+   "code": "INT.what_N",
+   "sentence": "\"What second line?\"",
+   "match": "What second line"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"'The Early Bird will stay open during construction.",
+   "match": "will stay open"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "I'm just worried business could decrease while the street is loud and blocked.\"",
+   "match": "business could decrease"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why didn't you say something?\" Maya asked.",
+   "match": "Why didn't you say something"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "\"You walked in with a face like you'd seen a ghost!",
+   "match": "you'd seen a ghost"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"Wait, we should help.",
+   "match": "we should help"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"And draw a float on it.\"",
+   "match": "draw a float on it"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "On Monday, the construction crew showed up, and the street got so loud you couldn't hear the music.",
+   "match": "so loud you couldn't hear the music"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Rosa said she'd never seen so many people at the Early Bird, and she gave Sam a free float for the sign.",
+   "match": "she'd never seen"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Rosa said she'd never seen so many people at the Early Bird, and she gave Sam a free float for the sign.",
+   "match": "gave Sam a free float"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Her stomach dropped.",
+   "match": "Her stomach dropped"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "flat-tire-big-game",
+ "text_hash": "4561ea9a2d9e4894",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm praying here.\"",
+   "match": "I'm praying"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Well, you're the only passenger I've got, so you're helping.\"",
+   "match": "you're the only passenger"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Your tire is totally flat.\"",
+   "match": "Your tire"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Sam repeated it back to her in a funny voice.",
+   "match": "to her"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's a luxury I can't afford right now.\"",
+   "match": "That's a luxury"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's fairly close,\" Maya said.",
+   "match": "It's fairly close"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Clean out that trunk.\"",
+   "match": "that trunk"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya pulled over on a quiet street in their neighborhood, and Sam got out to look.",
+   "match": "a quiet street"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Then the car started to shake.",
+   "match": "the car"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Coach said no excuses.\"",
+   "match": "no excuses"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya pulled over on a quiet street in their neighborhood, and Sam got out to look.",
+   "match": "on a quiet street"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Just then, someone said, \"Good morning!",
+   "match": "someone said"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Sam had already missed the first period, and he looked really disappointed.",
+   "match": "really disappointed"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Honestly, it's kind of fun,\" Maya said, wiping her hands on her jeans.",
+   "match": "Honestly"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "Sam pushed on the wrench as hard as he could.",
+   "match": "as hard as he could"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "His team lost 3 to 2, but he scored one of the goals, and Maya cheered so loud that people turned around.",
+   "match": "so loud that people turned around"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya pulled over on a quiet street in their neighborhood, and Sam got out to look.",
+   "match": "pulled over"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Sam repeated it back to her in a funny voice.",
+   "match": "repeated it back"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Your tire is totally flat.\"",
+   "match": "Your tire is totally flat"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I work in a laboratory all day,\" Sam said.",
+   "match": "I work in a laboratory"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"You're here, and that's what matters,\" Coach said.",
+   "match": "that's what matters"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Well, you're the only passenger I've got, so you're helping.\"",
+   "match": "you're helping"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was his first game of the season, and Maya was typically running late.",
+   "match": "It was his first game"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya pulled over on a quiet street in their neighborhood, and Sam got out to look.",
+   "match": "Maya pulled over"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Saturday morning, Maya was driving Sam to his hockey game.",
+   "match": "Maya was driving Sam"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Sam had already missed the first period, and he looked really disappointed.",
+   "match": "Sam had already missed"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"We'll make it.",
+   "match": "We'll make it"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "\"Go get changed.",
+   "match": "get changed"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Maya pulled over on a quiet street in their neighborhood, and Sam got out to look.",
+   "match": "to look"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Then the car started to shake.",
+   "match": "started to shake"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "He showed them how to loosen the nuts first.",
+   "match": "how to loosen the nuts"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Honestly, it's kind of fun,\" Maya said, wiping her hands on her jeans.",
+   "match": "wiping her hands on her jeans"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Stand on the wrench,\" Mr. Daniels said.",
+   "match": "Stand on the wrench"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's celebrate.",
+   "match": "Let's celebrate"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Please, please let the spare be okay.",
+   "match": "Please, please let the spare be okay"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "\"Please, please let the spare be okay.",
+   "match": "let the spare be okay"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I think I can identify the problem from here,\" he said with a smile.",
+   "match": "I can identify the problem"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Sam pushed on the wrench as hard as he could.",
+   "match": "as hard as he could"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"We have to be there by nine,\" Sam said.",
+   "match": "We have to be there"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "\"I might need it,\" Maya said.",
+   "match": "I might need it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"We'll make it.",
+   "match": "We'll make it"
+  },
+  {
+   "code": "CC",
+   "sentence": "It was his first game of the season, and Maya was typically running late.",
+   "match": "and Maya was typically running late"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I think I can identify the problem from here,\" he said with a smile.",
+   "match": "I think I can identify the problem"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"I worked in a tire factory one summer when I was a kid.",
+   "match": "when I was a kid"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Biscuit barked like he was cheering.",
+   "match": "like he was cheering"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "That's a luxury I can't afford right now.\"",
+   "match": "a luxury I can't afford"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"You're here, and that's what matters,\" Coach said.",
+   "match": "what matters"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Sam had already missed the first period, and he looked really disappointed.",
+   "match": "looked really disappointed"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "They opened the trunk.",
+   "match": "They opened the trunk"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Biscuit barked like he was cheering.",
+   "match": "Biscuit barked"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why do you even have all this stuff?\" Sam asked.",
+   "match": "Why do you even have all this stuff"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"How much do you weigh?\"",
+   "match": "How much do you weigh"
+  }
+ ]
+}

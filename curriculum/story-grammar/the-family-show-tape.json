@@ -1,0 +1,261 @@
+{
+ "id": "the-family-show-tape",
+ "text_hash": "b1f3f3d6078913e0",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "A big box showed up at the apartment on Saturday.",
+   "match": "A big box"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "A big box showed up at the apartment on Saturday.",
+   "match": "the apartment"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "A big box showed up at the apartment on Saturday.",
+   "match": "at the apartment on Saturday"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "A big box showed up at the apartment on Saturday.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "A big box showed up at the apartment on Saturday.",
+   "match": "showed up"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Mom's note was taped on top: \"Found this in the garage.",
+   "match": "was taped on top"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's yours and Sam's now.",
+   "match": "It's yours"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "It's yours and Sam's now.",
+   "match": "yours"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Don't throw anything out!\"",
+   "match": "anything"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Don't throw anything out!\"",
+   "match": "throw anything out"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya plunged both arms in and pulled out a substantial pile of old drawings, a plastic sheriff badge, and a videotape.",
+   "match": "plunged both arms in and pulled out"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Leo, come look at this!\" she yelled.",
+   "match": "come look at this"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Okay, so how are we gonna watch it?\"",
+   "match": "are we gonna watch it"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"Okay, so how are we gonna watch it?\"",
+   "match": "how are we gonna watch it"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No idea.\"",
+   "match": "No idea"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"My mom is not selective at all.",
+   "match": "My mom"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "She keeps everything.\"",
+   "match": "She keeps everything"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "An hour later, Sam showed up, because Leo was cooking and Sam is always broke.",
+   "match": "Sam is always broke"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "An hour later, Sam showed up, because Leo was cooking and Sam is always broke.",
+   "match": "because Leo was cooking"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "An hour later, Sam showed up, because Leo was cooking and Sam is always broke.",
+   "match": "Leo was cooking"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "An hour later, Sam showed up, because Leo was cooking and Sam is always broke.",
+   "match": "Sam is always broke"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Wait, the Family Show?\" he said, grabbing the tape.",
+   "match": "grabbing the tape"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I was, like, six!\"",
+   "match": "I was, like, six"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "\"I was, like, six!\"",
+   "match": "I was, like, six"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's a retired educator, and he's been kind of a mentor to everybody on the street since they moved in.",
+   "match": "He's a retired educator"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "He's a retired educator, and he's been kind of a mentor to everybody on the street since they moved in.",
+   "match": "retired educator"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "He's a retired educator, and he's been kind of a mentor to everybody on the street since they moved in.",
+   "match": "he's been kind of a mentor"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "He's a retired educator, and he's been kind of a mentor to everybody on the street since they moved in.",
+   "match": "moved in"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Mr. Daniels gave them premium seats on his couch, which basically means the ones without dog hair.",
+   "match": "gave them premium seats"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Mr. Daniels gave them premium seats on his couch, which basically means the ones without dog hair.",
+   "match": "them"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Mr. Daniels gave them premium seats on his couch, which basically means the ones without dog hair.",
+   "match": "which basically means the ones without dog hair"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "Mr. Daniels gave them premium seats on his couch, which basically means the ones without dog hair.",
+   "match": "the ones"
+  },
+  {
+   "code": "RBREL.NR",
+   "sentence": "\"The show always coincided with Thanksgiving weekend, when everybody was in town,\" Maya explained.",
+   "match": "when everybody was in town"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "\"I refused to take it off.\" Sam laughed so hard it took him a minute to catch his breath.",
+   "match": "so hard it took him a minute"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I refused to take it off.\" Sam laughed so hard it took him a minute to catch his breath.",
+   "match": "refused to take"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is gold.\"",
+   "match": "This is gold"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Wait, why the scarf?\" Leo asked.",
+   "match": "why the scarf"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "The sound was so bad they had to strain to hear anything, but nobody cared.",
+   "match": "had to strain"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"And our internet was so slow,\" Maya said.",
+   "match": "so slow"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"When I was a kid, we had three channels, and we thought that was luxury.\"",
+   "match": "When I was a kid"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"When I was a kid, we had three channels, and we thought that was luxury.\"",
+   "match": "we thought that was luxury"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Leo, who works full-time on night shifts and was half asleep, said, \"Honestly, it looks like way more fun than my phone.\"",
+   "match": "who works full-time"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Any objections?\"",
+   "match": "Any objections"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Only if I get to be the pirate again,\" Sam said.",
+   "match": "if I get to be the pirate"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll be the judge,\" said Mr. Daniels.",
+   "match": "I'll be the judge"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll be the judge,\" said Mr. Daniels.",
+   "match": "I'll be the judge"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"I wonder what else is waiting in there,\" he said.",
+   "match": "I wonder what else is waiting"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "\"I wonder what else is waiting in there,\" he said.",
+   "match": "I wonder what else is waiting"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I wonder what else is waiting in there,\" he said.",
+   "match": "is waiting"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I refused to take it off.\" Sam laughed so hard it took him a minute to catch his breath.",
+   "match": "to catch his breath"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Of course I have one,\" he said.",
+   "match": "I have one"
+  }
+ ]
+}

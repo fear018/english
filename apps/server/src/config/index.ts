@@ -6,44 +6,13 @@ export interface AppConfig {
   env: Env['NODE_ENV'];
   server: { host: string; port: number; logLevel: Env['LOG_LEVEL'] };
   databaseUrl: string;
-  mediaDir: string;
-  providers: {
-    mock: boolean;
+  /** Absolute or repo-relative directory of the built web app, if the server should serve it. */
+  webDir: string | undefined;
+  llm: {
+    /** Needed only by the content scripts; the app itself never calls the model. */
     anthropicApiKey: string | undefined;
-    deepgramApiKey: string | undefined;
-    llmModelFast: string;
-    llmModelMain: string;
-    sttModel: string;
-  };
-  thresholds: {
-    turnEndSilenceMs: number;
-    vadPrerollMs: number;
-    vadTailMs: number;
-    hintSilenceMs: number;
-    maxL3Hints: number;
-    hintRejectSimilarity: number;
-    hintL3UsedSimilarity: number;
-    hintL3PartialSimilarity: number;
-    fadingReducedL3Cap: number;
-    fadingReducedLookbackSessions: number;
-    fadingReducedMaxL3PerSession: number;
-    fadingManualOnlyLookbackSessions: number;
-    unitGrammarCorrectMin: number;
-    unitVocabCoverageMin: number;
-    unitPracticeSessionsMin: number;
-    vlogPauseMs: number;
-    vlogOverlayMaxWords: number;
-    /** Answers shorter than this get a follow-up instead of a new topic. */
-    shortAnswerWords: number;
-    /** Target words per answer shown live. */
-    answerGoalWords: number;
-    /** Part 2 (cue card): preparation and speaking time, earliest auto-end, silence before a nudge. */
-    monologuePrepSeconds: number;
-    monologueSpeakSeconds: number;
-    monologueMinSeconds: number;
-    monologueNudgeMs: number;
-    /** Story retelling: time to look at the main points before talking. */
-    storyPrepSeconds: number;
+    modelFast: string;
+    modelMain: string;
   };
 }
 
@@ -77,40 +46,11 @@ export function loadConfig(source: Record<string, string | undefined> = process.
     env: e.NODE_ENV,
     server: { host: e.HOST, port: e.PORT, logLevel: e.LOG_LEVEL },
     databaseUrl: e.DATABASE_URL,
-    mediaDir: e.MEDIA_DIR,
-    providers: {
-      mock: e.MOCK_PROVIDERS,
+    webDir: e.WEB_DIR,
+    llm: {
       anthropicApiKey: e.ANTHROPIC_API_KEY,
-      deepgramApiKey: e.DEEPGRAM_API_KEY,
-      llmModelFast: e.LLM_MODEL_FAST,
-      llmModelMain: e.LLM_MODEL_MAIN,
-      sttModel: e.STT_MODEL,
-    },
-    thresholds: {
-      turnEndSilenceMs: e.TURN_END_SILENCE_MS,
-      vadPrerollMs: e.VAD_PREROLL_MS,
-      vadTailMs: e.VAD_TAIL_MS,
-      hintSilenceMs: e.HINT_SILENCE_MS,
-      maxL3Hints: e.MAX_L3_HINTS,
-      hintRejectSimilarity: e.HINT_REJECT_SIMILARITY,
-      hintL3UsedSimilarity: e.HINT_L3_USED_SIMILARITY,
-      hintL3PartialSimilarity: e.HINT_L3_PARTIAL_SIMILARITY,
-      fadingReducedL3Cap: e.FADING_REDUCED_L3_CAP,
-      fadingReducedLookbackSessions: e.FADING_REDUCED_LOOKBACK_SESSIONS,
-      fadingReducedMaxL3PerSession: e.FADING_REDUCED_MAX_L3_PER_SESSION,
-      fadingManualOnlyLookbackSessions: e.FADING_MANUAL_ONLY_LOOKBACK_SESSIONS,
-      unitGrammarCorrectMin: e.UNIT_GRAMMAR_CORRECT_MIN,
-      unitVocabCoverageMin: e.UNIT_VOCAB_COVERAGE_MIN,
-      unitPracticeSessionsMin: e.UNIT_PRACTICE_SESSIONS_MIN,
-      vlogPauseMs: e.VLOG_PAUSE_MS,
-      vlogOverlayMaxWords: e.VLOG_OVERLAY_MAX_WORDS,
-      shortAnswerWords: e.SHORT_ANSWER_WORDS,
-      answerGoalWords: e.ANSWER_GOAL_WORDS,
-      monologuePrepSeconds: e.MONOLOGUE_PREP_SECONDS,
-      monologueSpeakSeconds: e.MONOLOGUE_SPEAK_SECONDS,
-      monologueMinSeconds: e.MONOLOGUE_MIN_SECONDS,
-      monologueNudgeMs: e.MONOLOGUE_NUDGE_MS,
-      storyPrepSeconds: e.STORY_PREP_SECONDS,
+      modelFast: e.LLM_MODEL_FAST,
+      modelMain: e.LLM_MODEL_MAIN,
     },
   };
 }

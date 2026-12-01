@@ -1,35 +1,22 @@
 import {
-  sessionSchema,
   storyDetailSchema,
   storyListResponseSchema,
   type StoryFile,
+  type StoryTranslation,
 } from '@engt/shared';
-import { eq } from 'drizzle-orm';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { App } from '../../app.js';
-import { unitProgress } from '../../db/schema/index.js';
-import { MockLlmTransport } from '../../providers/llm/index.js';
-import { MockSttProvider } from '../../providers/stt/index.js';
-import { buildTestApp, mockLlm } from '../../test/app.js';
-import { testConfig } from '../../test/config.js';
+import { buildTestApp } from '../../test/app.js';
 import { useTestDb } from '../../test/db.js';
 import { unitFixture } from '../../test/fixtures.js';
-import { TestSocket } from '../../test/ws.js';
 import { syncCurriculum } from '../curriculum/sync.js';
-import { buildSessionReport } from '../report/service.js';
-import { completionRules } from '../units/routes.js';
-import { loadUnitStats } from '../units/repository.js';
 import { syncStories } from './sync.js';
 
 const testDb = useTestDb();
 let app: App | undefined;
-let socket: TestSocket | undefined;
 
 afterEach(async () => {
-  await socket?.close();
-  await app?.sessionService.drain();
   await app?.close();
-  socket = undefined;
   app = undefined;
 });
 
@@ -58,45 +45,32 @@ const story: StoryFile = {
   questions: ['Have you ever burned food?', 'Do you like cooking for friends?'],
 };
 
-async function setup(transport = new MockLlmTransport(() => 'OK.')) {
+async function setup() {
   const { db } = testDb.client;
-  // The story's unit is locked: stories can still be read and retold.
-  await syncCurriculum(db, [unitFixture(), unitFixture({ id: 'past', order: 2 })]);
+  await syncCurriculum(db, [
+    unitFixture(),
+    unitFixture({ id: 'past', order: 2, title: 'The past' }),
+  ]);
   await syncStories(db, [story]);
-  app = await buildTestApp({
-    db,
-    llm: mockLlm(transport),
-    stt: new MockSttProvider({
-      mode: 'timed',
-      events: [
-        {
-          at: 300,
-          type: 'final',
-          text: 'Leo burned the lasagna and they ended up ordering pizza.',
-        },
-        { at: 330, type: 'utterance_end' },
-      ],
-    }),
-  });
+  app = await buildTestApp({ db });
   return app;
 }
 
 describe('stories', () => {
-  it('lists and shows stories with glossary levels', async () => {
+  it('lists and shows stories with glossary levels and the reader translation', async () => {
     const server = await setup();
     const list = storyListResponseSchema.parse((await server.inject('/api/stories')).json());
     expect(list.stories).toMatchObject([
-      { id: 'the-burnt-lasagna', unitTitle: 'My daily routine', retells: 0 },
+      { id: 'the-burnt-lasagna', unitTitle: 'The past', unitOrder: 2, readAt: null },
     ]);
     const detail = storyDetailSchema.parse(
       (await server.inject('/api/stories/the-burnt-lasagna')).json(),
     );
     expect(list.stories[0]?.wordCount).toBeGreaterThan(30);
     expect(detail.glossary.map((g) => g.lemma)).toEqual(['end up', 'smoke alarm']);
-    expect(detail.retellPoints).toHaveLength(3);
     expect(detail.translation).toBeNull();
 
-    const translation = story.paragraphs.map((text) => [
+    const translation: StoryTranslation = story.paragraphs.map((text) => [
       { text, ru: 'Перевод.', words: { leo: 'Лео' }, phrases: [] },
     ]);
     await syncStories(testDb.client.db, [story], new Map([[story.id, translation]]));
@@ -107,64 +81,24 @@ describe('stories', () => {
     expect((await server.inject('/api/stories/nope')).statusCode).toBe(404);
   });
 
-  it('retells a story: card with its points, no warm-up, report shows story words', async () => {
-    const server = await setup(
-      new MockLlmTransport(() => 'OK.')
-        .on(
-          'correction',
-          JSON.stringify({ needsFix: false, corrected: '', natural: '', notes: [] }),
-        )
-        .on('partner_reply', 'Ha, classic Leo! Have you ever burned food?'),
-    );
-    await server.listen({ port: 0, host: '127.0.0.1' });
-    const res = await server.inject({ method: 'POST', url: `/api/stories/${story.id}/retell` });
-    expect(res.statusCode).toBe(201);
-    const session = sessionSchema.parse(res.json());
-    expect(session).toMatchObject({
-      unitId: 'past',
-      storyId: story.id,
-      topic: 'The Burnt Lasagna',
-    });
+  it('marks a story as read and unread', async () => {
+    const server = await setup();
+    const mark = (read: boolean) =>
+      server.inject({ method: 'PUT', url: `/api/stories/${story.id}/read`, payload: { read } });
+    const readAt = async () =>
+      storyListResponseSchema.parse((await server.inject('/api/stories')).json()).stories[0]
+        ?.readAt;
 
-    socket = await TestSocket.connect(server, session.id);
-    socket.send({ type: 'start' });
-    const opening = await socket.waitFor('ai_reply_done', (m) => m.turnIndex === 0);
-    expect(opening.text).toContain('Let\'s see how much you remember of "The Burnt Lasagna"');
-    const card = await socket.waitFor('cue_card');
-    expect(card).toMatchObject({
-      title: 'Retell "The Burnt Lasagna" in your own words.',
-      points: story.retell_points,
-      prepSeconds: 30,
+    expect((await mark(true)).statusCode).toBe(204);
+    expect(await readAt()).toEqual(expect.any(String));
+    expect((await mark(true)).statusCode).toBe(204);
+    expect((await mark(false)).statusCode).toBe(204);
+    expect(await readAt()).toBeNull();
+    const missing = await server.inject({
+      method: 'PUT',
+      url: '/api/stories/nope/read',
+      payload: { read: true },
     });
-    socket.send({ type: 'start_monologue' });
-    await socket.waitFor('monologue', (m) => m.status === 'progress');
-    socket.send({ type: 'end_monologue' });
-    await socket.waitFor('ai_reply_done', (m) => m.turnIndex > 0);
-    await server.inject({ method: 'POST', url: `/api/sessions/${session.id}/end` });
-    await server.sessionService.drain();
-
-    const report = await buildSessionReport(
-      testDb.client.db,
-      completionRules(testConfig()),
-      session.id,
-    );
-    expect(report?.story).toEqual({
-      id: story.id,
-      title: story.title,
-      words: [
-        { lemma: 'end up', used: true },
-        { lemma: 'smoke alarm', used: false },
-      ],
-    });
-    // Retellings do not count as unit practice sessions.
-    const stats = await loadUnitStats(testDb.client.db, ['past']);
-    expect(stats.get('past')?.practiceSessions).toBe(0);
-    const list = storyListResponseSchema.parse((await server.inject('/api/stories')).json());
-    expect(list.stories[0]?.retells).toBe(1);
-    const [progress] = await testDb.client.db
-      .select()
-      .from(unitProgress)
-      .where(eq(unitProgress.unitId, 'past'));
-    expect(progress?.status).toBe('locked');
+    expect(missing.statusCode).toBe(404);
   });
 });

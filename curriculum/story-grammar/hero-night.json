@@ -1,0 +1,256 @@
+{
+ "id": "hero-night",
+ "text_hash": "a90bea0c4286bee2",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm just an old-fashioned guy with a dog.\"",
+   "match": "I'm just an old-fashioned guy"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're not clueless.",
+   "match": "You're not clueless"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's a retired teacher, and his dog eats my mail.\" Everybody laughed.",
+   "match": "He's a retired teacher"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her team was having a Hero Night, and everybody had to give a two-minute introduction about someone they look up to.",
+   "match": "Her team"
+  },
+  {
+   "code": "PPO",
+   "sentence": "He was fixing a bike tire, and Biscuit was lying next to him like a supervisor.",
+   "match": "next to him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, that's the end of my talk,\" she said, laughing.",
+   "match": "that's the end of my talk"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was a photo from Mr. Daniels.",
+   "match": "It was a photo"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a problem.",
+   "match": "a problem"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "I'm no good with technical stuff.\"",
+   "match": "I'm no good with technical stuff"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "That night, she came home and saw Mr. Daniels in front of his house.",
+   "match": "in front of his house"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "It was tomorrow, and she had nothing.",
+   "match": "she had nothing"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "His favorite students were the ones who thought they hated science, especially the quiet ones.",
+   "match": "the ones who thought"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Rarely.",
+   "match": "Rarely"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"That's so cool,\" Maya said.",
+   "match": "so cool"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He laughed and sat back.",
+   "match": "sat back"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"That's pretty much the whole secret.\" Maya wrote it all down.",
+   "match": "wrote it all down"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"I guess he looks up to me, too.\"",
+   "match": "looks up to me"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"So,\" she started, \"my hero is seventy years old.",
+   "match": "my hero is seventy years old"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "My daughter in Seattle wants a video call on some application, and I can't figure it out.",
+   "match": "I can't figure it out"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "He's a retired teacher, and his dog eats my mail.\" Everybody laughed.",
+   "match": "his dog eats my mail"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm doing my grandma,\" Priya said at lunch.",
+   "match": "I'm doing my grandma"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was a photo from Mr. Daniels.",
+   "match": "It was a photo"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"You taught biology for thirty-five years.",
+   "match": "You taught biology"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was fixing a bike tire, and Biscuit was lying next to him like a supervisor.",
+   "match": "He was fixing a bike tire"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "After I got divorced, that classroom kind of kept me going.",
+   "match": "I got divorced"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "I just tried to be nice and show up every day.\"",
+   "match": "to be nice"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I just tried to be nice and show up every day.\"",
+   "match": "tried to be nice"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "She told them about the girl with the drawings, and about showing up every day.",
+   "match": "about showing up"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "After I got divorced, that classroom kind of kept me going.",
+   "match": "kept me going"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Pick someone you actually know.\"",
+   "match": "Pick someone you actually know"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "My daughter in Seattle wants a video call on some application, and I can't figure it out.",
+   "match": "I can't figure it out"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "She could see Priya smiling.",
+   "match": "could see"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Her team was having a Hero Night, and everybody had to give a two-minute introduction about someone they look up to.",
+   "match": "had to give"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "I just need to interview you.",
+   "match": "need to interview you"
+  },
+  {
+   "code": "CC",
+   "sentence": "He laughed and sat back.",
+   "match": "laughed and sat back"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "The line for coffee was crazy, so she skipped it and got to the meeting just as it was her turn.",
+   "match": "just as it was her turn"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "After I got divorced, that classroom kind of kept me going.",
+   "match": "After I got divorced"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I guess he looks up to me, too.\"",
+   "match": "I guess he looks up to me"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "Maya downloaded the software, made him an account, and showed him which button to press.",
+   "match": "which button to press"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "He's a retired teacher, and his dog eats my mail.\" Everybody laughed.",
+   "match": "a retired teacher"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "He was on a video call with a woman who had his eyes, and Biscuit was sticking his nose into the screen.",
+   "match": "a woman who had his eyes"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Her team was having a Hero Night, and everybody had to give a two-minute introduction about someone they look up to.",
+   "match": "someone they look up to"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "Her team was having a Hero Night, and everybody had to give a two-minute introduction about someone they look up to.",
+   "match": "someone they look up to"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had a problem.",
+   "match": "Maya had a problem"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"She still sends me a card every year.\"",
+   "match": "sends me a card"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "One girl was close to failing, but she had real talent for drawing, so he let her draw every cell in the book.",
+   "match": "let her draw every cell"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "She could see Priya smiling.",
+   "match": "see Priya smiling"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Okay, that's the end of my talk,\" she said, laughing.",
+   "match": "she said, laughing"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Mr. Daniels, can I ask you a favor?\"",
+   "match": "can I ask you a favor"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you do me a favor?",
+   "match": "Can you do me a favor"
+  }
+ ]
+}

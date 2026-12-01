@@ -1,0 +1,201 @@
+{
+ "id": "maya-versus-the-powder",
+ "text_hash": "93e218cd324e82f4",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm broke, not proud.\"",
+   "match": "I'm broke"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're also blue.\"",
+   "match": "You're also blue"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was a really good day.",
+   "match": "It was a really good day"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her brother Sam came along, and he had exactly one reason.",
+   "match": "Her brother Sam"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Trust me.\"",
+   "match": "Trust me"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's a pretty big sacrifice,\" Sam said.",
+   "match": "That's a pretty big sacrifice"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Last March, Priya invited Maya to a Holi festival in a park on the east side of Austin.",
+   "match": "a Holi festival in a park"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Last March, Priya invited Maya to a Holi festival in a park on the east side of Austin.",
+   "match": "the east side of Austin"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "He had a samosa in his mouth and no chance.",
+   "match": "no chance"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Last March, Priya invited Maya to a Holi festival in a park on the east side of Austin.",
+   "match": "in a park on the east side of Austin"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody could tell who was who anymore.",
+   "match": "Nobody could tell"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "It was a really good day.",
+   "match": "really good"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya was late, as usual, and she showed up in brand-new white sneakers.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Holi's a spring festival.",
+   "match": "Holi's a spring festival"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "You put a tiny bit of color on an older person's feet and say \"Happy Holi.\"",
+   "match": "You put a tiny bit of color"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm planning on keeping my sneakers intact, though.\" Priya laughed.",
+   "match": "I'm planning on keeping my sneakers intact"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Priya's aunt was the first recipient of Maya's color.",
+   "match": "Priya's aunt was the first recipient"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Last March, Priya invited Maya to a Holi festival in a park on the east side of Austin.",
+   "match": "Priya invited Maya"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "By the time the sun was going down toward the horizon, everybody in the park looked like a giant painting.",
+   "match": "the sun was going down"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll bring a towel,\" he wrote.",
+   "match": "I'll bring a towel"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"And wear something you can discard afterward.",
+   "match": "you can discard"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Nobody could tell who was who anymore.",
+   "match": "Nobody could tell"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll bring a towel,\" he wrote.",
+   "match": "I'll bring"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "The old story is about good prevailing over evil, but honestly, for most people it's just a day to be silly and forget old fights.\"",
+   "match": "a day to be silly"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Then, trying to sound mature: \"And snacks for everybody.\"",
+   "match": "trying to sound mature"
+  },
+  {
+   "code": "VG",
+   "sentence": "Then, trying to sound mature: \"And snacks for everybody.\"",
+   "match": "trying to sound mature"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"I'm planning on keeping my sneakers intact, though.\" Priya laughed.",
+   "match": "on keeping my sneakers intact"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Maya versus the powder,\" Priya said, laughing.",
+   "match": "Priya said, laughing"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Wear white,\" she said.",
+   "match": "Wear white"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's free food,\" he said.",
+   "match": "There's free food"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya was late, as usual, and she showed up in brand-new white sneakers.",
+   "match": "and she showed up"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When it cleared, she was pink, yellow and green from head to toe.",
+   "match": "When it cleared, she was pink"
+  },
+  {
+   "code": "CL.by_the_time",
+   "sentence": "By the time the sun was going down toward the horizon, everybody in the park looked like a giant painting.",
+   "match": "By the time the sun was going down"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya got a glimpse of a big pink cloud right before it hit her.",
+   "match": "before it hit her"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"And wear something you can discard afterward.",
+   "match": "something you can discard"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why white?\" Maya asked.",
+   "match": "Why white?"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Nobody could tell who was who anymore.",
+   "match": "tell who was who"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Last March, Priya invited Maya to a Holi festival in a park on the east side of Austin.",
+   "match": "Priya invited Maya"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "First, Priya showed them one of the traditions.",
+   "match": "Priya showed them one of the traditions"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "greens-and-browns",
+ "text_hash": "4be3d5b124e523f2",
+ "items": [
+  {
+   "code": "PGEN",
+   "sentence": "\"Sign-ups open at nine,\" she said, reading her phone.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She told him everything, and he laughed.",
+   "match": "told him everything"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya heard about the city's free compost bin program on a Tuesday night.",
+   "match": "a Tuesday night"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya heard about the city's free compost bin program on a Tuesday night.",
+   "match": "the city's free compost bin program"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya heard about the city's free compost bin program on a Tuesday night.",
+   "match": "about the city's free compost bin program"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm up at six every day, so I signed up at nine sharp.",
+   "match": "I'm up at six"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's 8:55.",
+   "match": "It's 8:55"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"You look like somebody canceled your birthday,\" he said.",
+   "match": "somebody"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Add some browns.\"",
+   "match": "some browns"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No meat, no cheese.\"",
+   "match": "No meat, no cheese"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's absurd.\"",
+   "match": "That's absurd"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "\"Those are my banana peels?\" Maya asked.",
+   "match": "Those are my banana peels"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Sure you are,\" Leo said, and Mr. Daniels laughed so hard Biscuit barked.",
+   "match": "so hard"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"The smell's your best indicator.",
+   "match": "your best indicator"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "\"Sure you are,\" Leo said, and Mr. Daniels laughed so hard Biscuit barked.",
+   "match": "so hard Biscuit barked"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"I'm up at six every day, so I signed up at nine sharp.",
+   "match": "signed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Tomatoes falling off the plants was a daily occurrence, and Biscuit figured that out fast.",
+   "match": "figured that out"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's 8:55.",
+   "match": "It's 8:55"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"You have a protocol?\"",
+   "match": "You have a protocol"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Nature does the work.\"",
+   "match": "Nature does the work"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Next year,\" she said, \"I'm signing up at 8:30.\"",
+   "match": "I'm signing up"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "I've been composting for forty years.",
+   "match": "I've been composting"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "He was still in his scrubs after a night shift.",
+   "match": "He was still in his scrubs"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya heard about the city's free compost bin program on a Tuesday night.",
+   "match": "Maya heard about"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "A week later, the smell was lingering all over the yard.",
+   "match": "the smell was lingering"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "By Wednesday morning, she'd told Leo three times that she was totally going to sign up.",
+   "match": "she'd told Leo"
+  },
+  {
+   "code": "PASS.PRSPF.AFF",
+   "sentence": "The website said, \"Sorry, all bins have been claimed.\"",
+   "match": "all bins have been claimed"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Leo made salsa to complement the chips, and Maya carried a jar over to Mr. Daniels.",
+   "match": "to complement the chips"
+  },
+  {
+   "code": "VG",
+   "sentence": "They spent an hour tearing up old shipping boxes.",
+   "match": "tearing up old shipping boxes"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Do it now.\"",
+   "match": "Do it now"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "By Wednesday morning, she'd told Leo three times that she was totally going to sign up.",
+   "match": "was totally going to sign up"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Wait, so I can have one?\" Maya asked.",
+   "match": "I can have one"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "But you have to comply with my protocol.\"",
+   "match": "you have to comply"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll do it right after I find my shoes.\"",
+   "match": "I'll do it"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"But there's a quota.",
+   "match": "there's a quota"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya was chronically late, so of course she found her shoes at 9:12.",
+   "match": "so of course"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "By Wednesday morning, she'd told Leo three times that she was totally going to sign up.",
+   "match": "told Leo three times that she was totally going to sign up"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"Do you know how many onion ends I throw out?",
+   "match": "know how many onion ends I throw out"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "It's merely food waste until you give it a job.\"",
+   "match": "until you give it a job"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Tomatoes falling off the plants was a daily occurrence, and Biscuit figured that out fast.",
+   "match": "Tomatoes falling off the plants"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "She stomped outside and found Mr. Daniels on his porch with Biscuit, who's pretty much a fixture out there.",
+   "match": "who's pretty much a fixture"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "She stomped outside and found Mr. Daniels on his porch with Biscuit, who's pretty much a fixture out there.",
+   "match": "Biscuit, who's pretty much a fixture"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya heard about the city's free compost bin program on a Tuesday night.",
+   "match": "Maya heard about the city's free compost bin program"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "She told him everything, and he laughed.",
+   "match": "told him everything"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "By Wednesday morning, she'd told Leo three times that she was totally going to sign up.",
+   "match": "told Leo three times that she was"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "\"Do you know how many onion ends I throw out?",
+   "match": "know how many onion ends I throw out"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Sign-ups open at nine,\" she said, reading her phone.",
+   "match": "reading her phone"
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "the-gray-button-test",
+ "text_hash": "f50e25af6d0ef46a",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya was deep into phase two of the biggest project she'd ever had: an app that helps seniors book rides to the doctor.",
+   "match": "an app"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "A local bank was the sponsor, and the big demo was on Friday.",
+   "match": "the sponsor"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "Maya was deep into phase two of the biggest project she'd ever had: an app that helps seniors book rides to the doctor.",
+   "match": "the biggest project"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Maya was deep into phase two of the biggest project she'd ever had: an app that helps seniors book rides to the doctor.",
+   "match": "that helps seniors"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Maya was deep into phase two of the biggest project she'd ever had: an app that helps seniors book rides to the doctor.",
+   "match": "project she'd ever had"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "A local bank was the sponsor, and the big demo was on Friday.",
+   "match": "was the sponsor"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Maya was deep into phase two of the biggest project she'd ever had: an app that helps seniors book rides to the doctor.",
+   "match": "helps"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "The goal was to help them keep their independence.",
+   "match": "was to help them"
+  },
+  {
+   "code": "PPO",
+   "sentence": "The goal was to help them keep their independence.",
+   "match": "help them keep"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "The goal was to help them keep their independence.",
+   "match": "their independence"
+  },
+  {
+   "code": "CC",
+   "sentence": "A local bank was the sponsor, and the big demo was on Friday.",
+   "match": "and the big demo"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "A local bank was the sponsor, and the big demo was on Friday.",
+   "match": "on Friday"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Okay, here's our main criterion,\" Priya said, tapping her screen.",
+   "match": "here's our main criterion"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Okay, here's our main criterion,\" Priya said, tapping her screen.",
+   "match": "tapping her screen"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"A new user has to book a ride in under two minutes.\"",
+   "match": "has to book"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"We already tested that,\" Maya said.",
+   "match": "We already tested that"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"We already tested that,\" Maya said.",
+   "match": "We already tested that"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "\"Those are nice statistics, but they're not our real users.\"",
+   "match": "Those are nice statistics"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya groaned, because she knew Priya was right.",
+   "match": "because she knew Priya was right"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Maya groaned, because she knew Priya was right.",
+   "match": "knew Priya was right"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "\"I know exactly who we need.\"",
+   "match": "know exactly who we need"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "\"I know exactly who we need.\"",
+   "match": "know exactly who we need"
+  },
+  {
+   "code": "EX.there.MD.AFF",
+   "sentence": "\"I was told there'd be coffee,\" he said.",
+   "match": "there'd be coffee"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I was told there'd be coffee,\" he said.",
+   "match": "there'd be coffee"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "\"I was told there'd be coffee,\" he said.",
+   "match": "I was told"
+  },
+  {
+   "code": "PASS.IO.AFF",
+   "sentence": "\"I was told there'd be coffee,\" he said.",
+   "match": "I was told"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"I was told there'd be coffee,\" he said.",
+   "match": "I was told there'd be coffee"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Maya handed him a cup and her laptop.",
+   "match": "handed him a cup"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Just try to book a ride.",
+   "match": "Just try to book a ride"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Just try to book a ride.",
+   "match": "try to book"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Say everything you're thinking out loud.\"",
+   "match": "you're thinking"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Say everything you're thinking out loud.\"",
+   "match": "everything"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where's the button?",
+   "match": "Where's the button"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the button,\" Maya said, a little embarrassed.",
+   "match": "That's the button"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Priya covered her mouth to hide a laugh.",
+   "match": "to hide a laugh"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Mr. Daniels kept going.",
+   "match": "kept going"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He typed his address, then tapped the tiny arrow at the top to go back and check his zip code.",
+   "match": "go back"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "The whole form went blank.",
+   "match": "went blank"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Priya was writing fast.",
+   "match": "was writing fast"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"We never caught that,\" she whispered.",
+   "match": "never caught"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"You know, there's a myth that people my age hate technology,\" Mr. Daniels said.",
+   "match": "there's a myth"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "Make the buttons big, tell me what happens next in plain words, and don't erase my stuff.\"",
+   "match": "Make the buttons big"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Make the buttons big, tell me what happens next in plain words, and don't erase my stuff.\"",
+   "match": "tell me what happens next"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Honestly, that's the best feedback we've gotten,\" Maya said.",
+   "match": "we've gotten"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I hire you?\"",
+   "match": "Can I hire you"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "They made the buttons bigger, added a save-as-you-go feature, and rewrote the messages in plain English.",
+   "match": "bigger"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "The login was just as secure as before.",
+   "match": "just as secure as before"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "This time he booked a ride in ninety-five seconds, with no help and no gray surprises.",
+   "match": "no help and no gray surprises"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"Could this scale up to other cities?\" he asked.",
+   "match": "scale up to other cities"
+  }
+ ]
+}

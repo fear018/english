@@ -1,0 +1,271 @@
+{
+ "id": "the-bee-on-the-bike",
+ "text_hash": "9592f065b4c98a77",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "On Saturday, Maya found a bike at a yard sale in her neighborhood.",
+   "match": "a bike at a yard sale"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Leo looked up from the stove.",
+   "match": "the stove"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Saturday, Maya found a bike at a yard sale in her neighborhood.",
+   "match": "her neighborhood"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Please tell me that's not yours.\"",
+   "match": "tell me"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Saturday, Maya found a bike at a yard sale in her neighborhood.",
+   "match": "at a yard sale"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's mine!",
+   "match": "It's mine"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"It's mine!",
+   "match": "It's mine"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're in the 'never fixed anything' category.\"",
+   "match": "You're in the 'never fixed anything' category"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No tax, no tricks.\"",
+   "match": "No tax, no tricks"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"This glue is older than you, but it's still effective.\"",
+   "match": "This glue"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's the direction Ruth always went.",
+   "match": "That's the direction"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"You've never fixed anything.",
+   "match": "anything"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "And I guess bikes don't fix themselves.\"",
+   "match": "themselves"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Besides, Ruth always disliked seeing things just sit there.",
+   "match": "always disliked"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"You've never fixed anything.",
+   "match": "never fixed"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"This glue is older than you, but it's still effective.\"",
+   "match": "older than you"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Leo looked up from the stove.",
+   "match": "looked up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"After she died, I couldn't throw her possessions away.",
+   "match": "throw her possessions away"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"The back tire is totally flat, Maya.",
+   "match": "The back tire is totally flat"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "You know more than I do.\"",
+   "match": "You know more than I do"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It has character.\"",
+   "match": "It has character"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Why is Mr. Daniels fixing the junk bike?\"",
+   "match": "is Mr. Daniels fixing"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"You've never fixed anything.",
+   "match": "You've never fixed anything"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was old-fashioned, with a wicker basket, a little bell, and a tiny yellow bee painted on the frame.",
+   "match": "It was old-fashioned"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Saturday, Maya found a bike at a yard sale in her neighborhood.",
+   "match": "found a bike"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"So I'll fix it.",
+   "match": "I'll fix it"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "It was old-fashioned, with a wicker basket, a little bell, and a tiny yellow bee painted on the frame.",
+   "match": "a tiny yellow bee painted on the frame"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Maya made a mental note to buy flowers for it.",
+   "match": "to buy flowers"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Does it get to stay in the kitchen now?\"",
+   "match": "get to stay"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"Besides, Ruth always disliked seeing things just sit there.",
+   "match": "disliked seeing"
+  },
+  {
+   "code": "PERC.VI",
+   "sentence": "\"Besides, Ruth always disliked seeing things just sit there.",
+   "match": "seeing things just sit there"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "While he worked, he told her about Ruth riding to the farmers market every Sunday with flowers in that basket.",
+   "match": "about Ruth riding to the farmers market"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "He investigated the tire, running his thumb along it until he found the hole.",
+   "match": "running his thumb along it"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Look at the bee.",
+   "match": "Look at the bee"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "\"Please tell me that's not yours.\"",
+   "match": "Please tell me"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Maybe we can work out an arrangement.",
+   "match": "we can work out"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Maya counted out the cash before she could change her mind.",
+   "match": "she could change her mind"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "I might take you up on that.\"",
+   "match": "I might take you up"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll give it back,\" Maya said right away.",
+   "match": "I'll give it back"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "She'd say a bike in a garage is a sad sight.\"",
+   "match": "She'd say"
+  },
+  {
+   "code": "CC",
+   "sentence": "It was old-fashioned, with a wicker basket, a little bell, and a tiny yellow bee painted on the frame.",
+   "match": "and a tiny yellow bee"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "And I guess bikes don't fix themselves.\"",
+   "match": "I guess bikes don't fix themselves"
+  },
+  {
+   "code": "CL.WH.whether",
+   "sentence": "\"Whether it's vintage or junk, it's not staying in my kitchen.\"",
+   "match": "Whether it's vintage or junk"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "The next morning, Maya was out front with a bike pump when Mr. Daniels came by with his dog, Biscuit.",
+   "match": "when Mr. Daniels came by"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya counted out the cash before she could change her mind.",
+   "match": "before she could change her mind"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "That's the direction Ruth always went.",
+   "match": "the direction Ruth always went"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "On Saturday, Maya found a bike at a yard sale in her neighborhood.",
+   "match": "Maya found a bike"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"It's not junk,\" Maya said, and she told him everything.",
+   "match": "she told him everything"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "He stopped and just stared at the bike.",
+   "match": "He stopped"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"Please tell me that's not yours.\"",
+   "match": "tell me that's not yours"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "She'd say a bike in a garage is a sad sight.\"",
+   "match": "She'd say a bike in a garage is a sad sight"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where did you get that?\" he asked.",
+   "match": "Where did you get that"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why is Mr. Daniels fixing the junk bike?\"",
+   "match": "Why is Mr. Daniels fixing"
+  }
+ ]
+}

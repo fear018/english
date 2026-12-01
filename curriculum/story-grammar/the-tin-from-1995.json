@@ -1,0 +1,326 @@
+{
+ "id": "the-tin-from-1995",
+ "text_hash": "906653b57fdb7dff",
+ "items": [
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's called 'Austin in 2035.'",
+   "match": "It's called"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with his laptop and a long face.",
+   "match": "a long face"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Mr. Daniels opened the door with Biscuit barking behind him.",
+   "match": "the door"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with his laptop and a long face.",
+   "match": "at Maya's apartment on Sunday"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Mr. Daniels opened the door with Biscuit barking behind him.",
+   "match": "Mr. Daniels opened the door with Biscuit barking behind him"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Mr. Daniels opened the door with Biscuit barking behind him.",
+   "match": "behind him"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "And I'm currently at a C minus, so I can't take the risk.\"",
+   "match": "I'm currently at a C minus"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Now you're talking,\" Maya said.",
+   "match": "you're talking"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They'll be about how the city affects people.",
+   "match": "They'll be about"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's kind of my paper.\"",
+   "match": "That's kind of my paper"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Look at this one.",
+   "match": "this one"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "\"Here's another one,\" Sam said.",
+   "match": "another one"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way.",
+   "match": "No way"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "'Phones will translate any language.'\"",
+   "match": "any language"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "I've got nothing.",
+   "match": "nothing"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "I've got nothing.",
+   "match": "nothing"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Thanks, Mr. D. I'm really grateful.\"",
+   "match": "really grateful"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"I use it regularly at work.\"",
+   "match": "regularly"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Honestly, I'd buy that,\" Maya said.",
+   "match": "Honestly"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"Now that's the boldest one in the whole tin,\" he said.",
+   "match": "the boldest one in the whole tin"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up at Maya's apartment on Sunday with his laptop and a long face.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He took an old cookie tin off a shelf.",
+   "match": "took an old cookie tin off a shelf"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Maya cracked up.",
+   "match": "cracked up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"That's real!\" Maya said.",
+   "match": "That's real"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I use it regularly at work.\"",
+   "match": "I use it regularly at work"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I've spent two days mainly staring at the ceiling.\"",
+   "match": "I've spent two days"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "A kid guessed that in 1995, and he was right.\"",
+   "match": "he was right"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "They walked next door and knocked.",
+   "match": "walked next door and knocked"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He was already typing.",
+   "match": "He was already typing"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "He's seen a lot of changes, so he'll have ideas.\"",
+   "match": "he'll have ideas"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "My teacher's gonna know.",
+   "match": "gonna know"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "And I'm currently at a C minus, so I can't take the risk.\"",
+   "match": "I can't take the risk"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "'Phones will translate any language.'\"",
+   "match": "Phones will translate any language"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"Honestly, I'd buy that,\" Maya said.",
+   "match": "I'd buy that"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "Your teacher might hate it.\"",
+   "match": "might hate it"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"A good city should encourage people to talk to each other.\"",
+   "match": "should encourage people to talk"
+  },
+  {
+   "code": "MD.have_got_to.AFF",
+   "sentence": "I've got something for you.\"",
+   "match": "I've got something for you"
+  },
+  {
+   "code": "MD.MD_PRG.AFF",
+   "sentence": "Nobody wrote, 'We'll communicate all day, and a lot of us will still feel lonely.'\"",
+   "match": "will still feel lonely"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"Here's the funny part.",
+   "match": "Here's the funny part"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Here's another one,\" Sam said.",
+   "match": "Here's another one"
+  },
+  {
+   "code": "CC",
+   "sentence": "They walked next door and knocked.",
+   "match": "walked next door and knocked"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "A kid guessed that in 1995, and he was right.\"",
+   "match": "guessed that in 1995, and he was right"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "But nobody guessed how people would feel.",
+   "match": "guessed how people would feel"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"I have an academic paper due Friday,\" he said.",
+   "match": "I have an academic paper due Friday"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I know.",
+   "match": "I know"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"A good city should encourage people to talk to each other.\"",
+   "match": "to talk to each other"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"A good city should encourage people to talk to each other.\"",
+   "match": "encourage people to talk"
+  },
+  {
+   "code": "PREF.each_other",
+   "sentence": "\"A good city should encourage people to talk to each other.\"",
+   "match": "each other"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"'We'll live in cottages on the moon.' And this one says, 'Underwear that cleans itself.'\"",
+   "match": "cleans itself"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Sam stopped reading.",
+   "match": "stopped reading"
+  },
+  {
+   "code": "VG.PGEN_VG",
+   "sentence": "I've spent two days mainly staring at the ceiling.\"",
+   "match": "spent two days mainly staring"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He took an old cookie tin off a shelf.",
+   "match": "He took an old cookie tin"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Mr. Daniels handed him a pen and a blank piece of paper.",
+   "match": "handed him a pen"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"That's real!\" Maya said.",
+   "match": "That's real"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Draw a little diagram of it.",
+   "match": "Draw a little diagram of it"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Come in.",
+   "match": "Come in"
+  },
+  {
+   "code": "IMP.do_V",
+   "sentence": "\"Don't thank me yet.",
+   "match": "Don't thank me yet"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What do you mean?\" Maya asked.",
+   "match": "What do you mean?"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"I have an academic paper due Friday,\" he said.",
+   "match": "he said"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Everybody's doing that.\"",
+   "match": "Everybody's doing that"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"It's called 'Austin in 2035.'",
+   "match": "called"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Like, sure, electric buses, but also a small park on every block, and places where neighbors can eat together.\"",
+   "match": "places where neighbors can eat together"
+  },
+  {
+   "code": "RBREL",
+   "sentence": "Like, sure, electric buses, but also a small park on every block, and places where neighbors can eat together.\"",
+   "match": "places where neighbors can eat together"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Mr. Daniels opened the door with Biscuit barking behind him.",
+   "match": "Biscuit barking behind him"
+  }
+ ]
+}

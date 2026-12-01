@@ -1,0 +1,236 @@
+{
+ "id": "hunger-games-sunday-edition",
+ "text_hash": "2d881d63ade3b159",
+ "items": [
+  {
+   "code": "DT.the",
+   "sentence": "Sam showed up at the apartment around noon on Sunday.",
+   "match": "the apartment"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam showed up at the apartment around noon on Sunday.",
+   "match": "at the apartment"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "He looked pale, and he was holding a giant water bottle like it was a baby.",
+   "match": "a giant water bottle"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up at the apartment around noon on Sunday.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam showed up at the apartment around noon on Sunday.",
+   "match": "showed up"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "He looked pale, and he was holding a giant water bottle like it was a baby.",
+   "match": "He looked pale"
+  },
+  {
+   "code": "CC",
+   "sentence": "He looked pale, and he was holding a giant water bottle like it was a baby.",
+   "match": "and he was holding"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He looked pale, and he was holding a giant water bottle like it was a baby.",
+   "match": "was holding"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "He looked pale, and he was holding a giant water bottle like it was a baby.",
+   "match": "like it was a baby"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was hunting for her keys, as usual.",
+   "match": "her keys"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Whoa, you look terrible,\" she said.",
+   "match": "you look terrible"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm doing intermittent fasting,\" Sam said.",
+   "match": "I'm doing intermittent fasting"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I haven't eaten since last night.\"",
+   "match": "I haven't eaten"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why?\"",
+   "match": "Why"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"This guy online says you should only eat during a six-hour window.",
+   "match": "This guy"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"This guy online says you should only eat during a six-hour window.",
+   "match": "you should only eat"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"This guy online says you should only eat during a six-hour window.",
+   "match": "says you should only eat"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"This guy online says you should only eat during a six-hour window.",
+   "match": "This guy online says"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "His video is really educational.",
+   "match": "really educational"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "His video is really educational.",
+   "match": "His video is really educational"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"Of course it is.\"",
+   "match": "it is"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "He even had a document on his phone with a fasting schedule.",
+   "match": "a fasting schedule"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's an authority.\"",
+   "match": "He's an authority"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Leo looked at him.",
+   "match": "at him"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who's shaky?\" he asked.",
+   "match": "Who's shaky"
+  },
+  {
+   "code": "INT.what_N",
+   "sentence": "What symptoms do you have?\"",
+   "match": "What symptoms do you have"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "\"Those are symptoms of 'you need to eat.'\"",
+   "match": "Those are symptoms"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "\"Those are symptoms of 'you need to eat.'\"",
+   "match": "you need to eat"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Those are symptoms of 'you need to eat.'\"",
+   "match": "need to eat"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Leo put his bag down.",
+   "match": "put his bag down"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"Last month a guy fainted at my gym and ended up with a head injury.",
+   "match": "ended up with a head injury"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He hadn't eaten all day.",
+   "match": "He hadn't eaten"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "You have to protect your brain, man.",
+   "match": "You have to protect"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"That's the natural consequence of skipping breakfast,\" Maya said.",
+   "match": "of skipping breakfast"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"That's the natural consequence of skipping breakfast,\" Maya said.",
+   "match": "skipping breakfast"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Do you mind if I cook?\" Leo asked.",
+   "match": "if I cook"
+  },
+  {
+   "code": "MD.would_rather.AFF",
+   "sentence": "\"I'd rather make food than watch you faint.\"",
+   "match": "I'd rather make food"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm not gonna say no,\" Sam said.",
+   "match": "I'm not gonna say no"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "He was never shy about free food.",
+   "match": "was never shy"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "He was never shy about free food.",
+   "match": "He was never shy"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "Twenty minutes later, there was a tower of pancakes on the table, plus eggs and fruit.",
+   "match": "there was a tower of pancakes"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Leo pointed at the energy drink sticking out of Sam's backpack.",
+   "match": "energy drink sticking out"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya stole one.",
+   "match": "Maya stole one"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Look, I'm not saying fasting is evil.",
+   "match": "Look"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Some people do it with a doctor.",
+   "match": "Some people"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Then she realized she'd lost her keys again.",
+   "match": "she realized she'd lost her keys"
+  }
+ ]
+}

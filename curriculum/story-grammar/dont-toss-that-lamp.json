@@ -1,0 +1,321 @@
+{
+ "id": "dont-toss-that-lamp",
+ "text_hash": "3b9d8d87283f67ad",
+ "items": [
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was standing next to the dumpster behind their building on Saturday morning, holding her old desk lamp.",
+   "match": "Maya was standing next to the dumpster"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "The light had been flickering for weeks, and the base wobbled every time she touched it.",
+   "match": "The light had been flickering"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"It's been real.\"",
+   "match": "It's been real"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Come on, I'll take a look.\"",
+   "match": "Come on"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll just get a new one.",
+   "match": "I'll just get a new one"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's an affordable one at Target for fifteen bucks.\"",
+   "match": "There's an affordable one at Target"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's dead,\" Maya said.",
+   "match": "It's dead"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "I'll just get a new one.",
+   "match": "a new one"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya was standing next to the dumpster behind their building on Saturday morning, holding her old desk lamp.",
+   "match": "the dumpster behind their building"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya was standing next to the dumpster behind their building on Saturday morning, holding her old desk lamp.",
+   "match": "next to the dumpster behind their building on Saturday morning"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was standing next to the dumpster behind their building on Saturday morning, holding her old desk lamp.",
+   "match": "their building"
+  },
+  {
+   "code": "PPO",
+   "sentence": "You gave it to me.\"",
+   "match": "You gave it to me"
+  },
+  {
+   "code": "CC",
+   "sentence": "The light had been flickering for weeks, and the base wobbled every time she touched it.",
+   "match": "The light had been flickering for weeks, and the base wobbled"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Hold on, don't toss that!\"",
+   "match": "Hold on"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He took the lamp and turned it over.",
+   "match": "turned it over"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Right then, Sam came up the street with a laundry bag over his shoulder.",
+   "match": "came up the street"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It flickers, it wobbles, it's not stable at all.",
+   "match": "it's not stable at all"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I lose my concentration every time it blinks.",
+   "match": "I lose my concentration"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It flickers, it wobbles, it's not stable at all.",
+   "match": "It flickers, it wobbles"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "I was fourteen!",
+   "match": "I was fourteen"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "He took the lamp and turned it over.",
+   "match": "He took the lamp"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll go with you and test them.\"",
+   "match": "I'll go with you and test them"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Were you seriously throwing it away?\"",
+   "match": "seriously"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "He does his laundry at Maya's every Saturday because the machines in his dorm cost money.",
+   "match": "every Saturday"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "\"It's still the most memorable gift I got that year.",
+   "match": "the most memorable gift"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"Sometimes the fix is a lot smaller than the problem.\"",
+   "match": "a lot smaller than the problem"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "\"Sometimes the fix is a lot smaller than the problem.\"",
+   "match": "a lot smaller than the problem"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "I mowed lawns for three entire weekends to buy that!\"",
+   "match": "to buy that"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Good, because I can't afford to buy you another one.\"",
+   "match": "I can't afford to buy you another one"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "And I forbid you both to throw anything else away without asking me first.\"",
+   "match": "without asking me first"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Were you seriously throwing it away?\"",
+   "match": "Were you seriously throwing it away"
+  },
+  {
+   "code": "VG",
+   "sentence": "Maya was standing next to the dumpster behind their building on Saturday morning, holding her old desk lamp.",
+   "match": "holding her old desk lamp"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Maya was standing next to the dumpster behind their building on Saturday morning, holding her old desk lamp.",
+   "match": "holding her old desk lamp"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "\"That's pretty wise for a guy holding a screwdriver,\" Maya said.",
+   "match": "a guy holding a screwdriver"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Good, because I can't afford to buy you another one.\"",
+   "match": "I can't afford to buy you another one"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Everything has to go in one of two categories: keep or toss.\"",
+   "match": "Everything has to go"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Fifteen bucks for something that'll quit on you in a year.\"",
+   "match": "something that'll quit on you in a year"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "\"Fifteen bucks for something that'll quit on you in a year.\"",
+   "match": "something that'll quit on you"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"That's pretty wise for a guy holding a screwdriver,\" Maya said.",
+   "match": "a guy holding a screwdriver"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I bet it's just a loose wire in the circuit.",
+   "match": "I bet it's just a loose wire"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "I guess it depends on how you define broken.\"",
+   "match": "I guess it depends on how you define broken"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"If you haven't used something in a year, it goes.",
+   "match": "If you haven't used something in a year"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "The light had been flickering for weeks, and the base wobbled every time she touched it.",
+   "match": "every time she touched it"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "He does his laundry at Maya's every Saturday because the machines in his dorm cost money.",
+   "match": "because the machines in his dorm cost money"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "\"Honestly, half the job was telling kids that stuff isn't broken, it's just disconnected.\"",
+   "match": "telling kids that stuff isn't broken"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's wrong with it?\"",
+   "match": "What's wrong with it?"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Maya felt kind of bad.",
+   "match": "Maya felt kind of bad"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He took the lamp and turned it over.",
+   "match": "He took the lamp"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Sam gave it to me.\"",
+   "match": "Sam gave it to me"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "You gave it to me.\"",
+   "match": "You gave it to me"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "\"It was flickering!\" Sam laughed.",
+   "match": "Sam laughed"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "And I forbid you both to throw anything else away without asking me first.\"",
+   "match": "anything else"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "I'll just get a new one.",
+   "match": "a new one"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm keeping it.",
+   "match": "I'm keeping it"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"My roommate Leo has this new policy,\" Maya said.",
+   "match": "this new policy"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Okay, I'm sorry, Sam.",
+   "match": "I'm sorry"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "Is that my lamp?\"",
+   "match": "Is that my lamp"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Hold on, don't toss that!\"",
+   "match": "don't toss that"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "He answered in about ten seconds: \"Told you it was a great gift.\"",
+   "match": "Told you it was a great gift"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "That night, Maya put the lamp back on her newly cleaned desk and stuck a note on the base: \"Do NOT throw away.",
+   "match": "newly cleaned desk"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "They don't make these anymore.",
+   "match": "They don't make these anymore"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "They don't make these anymore.",
+   "match": "make these anymore"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "They don't make these anymore.",
+   "match": "don't make these anymore"
+  }
+ ]
+}

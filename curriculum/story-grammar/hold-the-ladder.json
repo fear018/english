@@ -1,0 +1,246 @@
+{
+ "id": "hold-the-ladder",
+ "text_hash": "805a46d5837c4cd7",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm only on the third step.\"",
+   "match": "I'm only on the third step"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"I'll hold this, and you're taking breaks.\"",
+   "match": "you're taking breaks"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Even he's bored,\" said Mr. Daniels.",
+   "match": "he's bored"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "Just a giant folder of diagrams, and they're so dull I fall asleep looking at them.\"",
+   "match": "they're so dull"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's an app for farmers in rural Kansas, and I've got nothing.",
+   "match": "It's an app"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Saturday morning, Maya was already late when she walked out to her car.",
+   "match": "her car"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Call him.",
+   "match": "Call him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Now that's a good sentence.\"",
+   "match": "that's a good sentence"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Mr. Daniels was standing on a ladder next to his house, cleaning his gutters.",
+   "match": "a ladder"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Okay, he said no ladders.",
+   "match": "no ladders"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels was standing on a ladder next to his house, cleaning his gutters.",
+   "match": "on a ladder next to his house"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "That night she deleted almost everything.",
+   "match": "almost everything"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"You're always late, but today you look like you're about to explode.\"",
+   "match": "always late"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "I'm really concerned.\"",
+   "match": "really concerned"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Just a giant folder of diagrams, and they're so dull I fall asleep looking at them.\"",
+   "match": "so dull I fall asleep"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"This is the best thing you've ever done,\" she said.",
+   "match": "the best thing"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Get down from there!\"",
+   "match": "Get down"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Get down from there!\"",
+   "match": "Get down from there"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "I'm only on the third step.\"",
+   "match": "I'm only on the third step"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Just a giant folder of diagrams, and they're so dull I fall asleep looking at them.\"",
+   "match": "I fall asleep"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Inside, it said, \"Rule number one: someone always holds the ladder.",
+   "match": "someone always holds the ladder"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"You're talking about features.",
+   "match": "You're talking about features"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"This is the best thing you've ever done,\" she said.",
+   "match": "you've ever done"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "On Saturday morning, Maya was already late when she walked out to her car.",
+   "match": "was already late"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She grabbed the ladder with both hands.",
+   "match": "grabbed the ladder"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels was standing on a ladder next to his house, cleaning his gutters.",
+   "match": "was standing on a ladder"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "By lunch, her boss had approved it.",
+   "match": "her boss had approved it"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Want to hear my teaching philosophy?",
+   "match": "Want to hear"
+  },
+  {
+   "code": "TO.be_about_to_do",
+   "sentence": "\"You're always late, but today you look like you're about to explode.\"",
+   "match": "you're about to explode"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Talk about a farmer's day.",
+   "match": "Talk about a farmer's day"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "Farmers rely on the weather, so I just want one button that tells me if it's gonna rain.\"",
+   "match": "it's gonna rain"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can't click through ten screens.",
+   "match": "I can't click through ten screens"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "He'll tell you what's relevant.\"",
+   "match": "He'll tell you"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "\"Okay, Biscuit, here's my pitch.\"",
+   "match": "here's my pitch"
+  },
+  {
+   "code": "CC",
+   "sentence": "He handed down wet leaves, and she dropped them in a bag.",
+   "match": "and she dropped them"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "On Saturday morning, Maya was already late when she walked out to her car.",
+   "match": "when she walked out to her car"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "My approach was simple: if a fifteen-year-old can't get your idea in one sentence, it's not ready.\"",
+   "match": "if a fifteen-year-old can't get your idea"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"That's typically the problem.\" Maya laughed, but it stung, because he was probably right.",
+   "match": "because he was probably right"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What happened?\"",
+   "match": "What happened"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "He'll tell you what's relevant.\"",
+   "match": "tell you what's relevant"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Farmers rely on the weather, so I just want one button that tells me if it's gonna rain.\"",
+   "match": "one button that tells me"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"This is the best thing you've ever done,\" she said.",
+   "match": "thing you've ever done"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "So she called Ray right there, holding the ladder with one hand.",
+   "match": "holding the ladder with one hand"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Then she stopped.",
+   "match": "she stopped"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "It was a big risk, and she felt kind of sick about it.",
+   "match": "felt kind of sick"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She grabbed the ladder with both hands.",
+   "match": "grabbed the ladder with both hands"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "On Tuesday, she brought Mr. Daniels a coffee and a card.",
+   "match": "brought Mr. Daniels a coffee"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"Okay, he said no ladders.",
+   "match": "he said no ladders"
+  }
+ ]
+}

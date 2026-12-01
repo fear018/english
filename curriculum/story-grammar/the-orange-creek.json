@@ -1,0 +1,261 @@
+{
+ "id": "the-orange-creek",
+ "text_hash": "f335466022c37d7e",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm cleaning up the creek behind our neighborhood today.",
+   "match": "I'm cleaning up"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"I'm praying it's not something bad.\"",
+   "match": "it's not something bad"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Sure you are.\"",
+   "match": "you are"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was still in her pajamas.",
+   "match": "her pajamas"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Give me ten minutes.\"",
+   "match": "Give me ten minutes"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"Maya, can I ask you a favor?\" he said.",
+   "match": "a favor"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"I'm cleaning up the creek behind our neighborhood today.",
+   "match": "the creek"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "I could use some help.\"",
+   "match": "some help"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "And that new development upstream sends mud down every time it rains.\"",
+   "match": "that new development"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels knocked on Maya's door at eight on Saturday morning.",
+   "match": "on Maya's door"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"In my engineering class, we learned that storm drains carry everything straight into creeks,\" Sam said.",
+   "match": "everything"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "Then Maya saw something shiny in the mud.",
+   "match": "something shiny"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "It made her really uncomfortable.",
+   "match": "really uncomfortable"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"My generation never thought about this stuff,\" Mr. Daniels said quietly.",
+   "match": "never thought"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "The creek was worse than they thought.",
+   "match": "worse than they thought"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Biscuit shook himself all over Sam.",
+   "match": "shook himself"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "She showed up forty minutes later, and Sam was already there.",
+   "match": "showed up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya put it on anyway.",
+   "match": "put it on"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Plastic bags are my number one enemy,\" Mr. Daniels said.",
+   "match": "Plastic bags are my number one enemy"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Now I fish bottles out of the water.",
+   "match": "I fish bottles out of the water"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "And that new development upstream sends mud down every time it rains.\"",
+   "match": "sends mud down"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm cleaning up the creek behind our neighborhood today.",
+   "match": "I'm cleaning up"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was still in her pajamas.",
+   "match": "Maya was still in her pajamas"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels knocked on Maya's door at eight on Saturday morning.",
+   "match": "knocked on Maya's door"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Mr. Daniels had announced on the neighborhood app that there'd be free pizza.",
+   "match": "had announced"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Then we'll combine cleanups with letters to the city,\" Mr. Daniels said.",
+   "match": "we'll combine cleanups"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "The water looked pale and kind of oily, with an orange-colored cloud in it.",
+   "match": "orange-colored cloud"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"We can ask the city to analyze it,\" she said.",
+   "match": "to analyze it"
+  },
+  {
+   "code": "CAUS.ask.tell_NP_to_do",
+   "sentence": "\"We can ask the city to analyze it,\" she said.",
+   "match": "ask the city to analyze it"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"We can ask the city to analyze it,\" she said.",
+   "match": "ask the city to analyze it"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "Biscuit kept pulling on his leash, so it was hard to concentrate, but she filled the jar.",
+   "match": "it was hard to concentrate"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Biscuit kept pulling on his leash, so it was hard to concentrate, but she filled the jar.",
+   "match": "kept pulling on his leash"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "My financial situation said yes,\" Sam said, pulling on his gloves.",
+   "match": "pulling on his gloves"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Wash your hands, okay?\" he said.",
+   "match": "Wash your hands"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's get a sample.\"",
+   "match": "Let's get a sample"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"We can ask the city to analyze it,\" she said.",
+   "match": "We can ask the city"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "I could use some help.\"",
+   "match": "I could use some help"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Then we'll combine cleanups with letters to the city,\" Mr. Daniels said.",
+   "match": "we'll combine"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I thought this would be a quick cleanup,\" Maya said.",
+   "match": "this would be a quick cleanup"
+  },
+  {
+   "code": "EX.there.MD.AFF",
+   "sentence": "\"Will there be pizza?\" Sam asked.",
+   "match": "Will there be pizza"
+  },
+  {
+   "code": "CC",
+   "sentence": "She showed up forty minutes later, and Sam was already there.",
+   "match": "and Sam was already there"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "\"In my engineering class, we learned that storm drains carry everything straight into creeks,\" Sam said.",
+   "match": "we learned that storm drains carry everything"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I thought this would be a quick cleanup,\" Maya said.",
+   "match": "I thought this would be a quick cleanup"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The creek was worse than they thought.",
+   "match": "than they thought"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who pushes a cart all the way from the mall?\" Maya asked.",
+   "match": "Who pushes a cart"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Maya, can I ask you a favor?\" he said.",
+   "match": "can I ask you a favor"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Sam looked disappointed.",
+   "match": "Sam looked disappointed"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"I taught poetry for thirty-five years.",
+   "match": "I taught poetry"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Creek water can give you a disease.",
+   "match": "can give you a disease"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "It made her really uncomfortable.",
+   "match": "made her really uncomfortable"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Near the northern end of the creek, Maya stopped.",
+   "match": "Maya stopped"
+  }
+ ]
+}

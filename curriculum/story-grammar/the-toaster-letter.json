@@ -1,0 +1,216 @@
+{
+ "id": "the-toaster-letter",
+ "text_hash": "ecd0b23737c13d94",
+ "items": [
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sunday night, Sam showed up at Maya and Leo's apartment with his laptop and a worried look.",
+   "match": "showed up"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Sunday night, Sam showed up at Maya and Leo's apartment with his laptop and a worried look.",
+   "match": "a worried look"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sunday night, Sam showed up at Maya and Leo's apartment with his laptop and a worried look.",
+   "match": "at Maya and Leo's apartment"
+  },
+  {
+   "code": "CC",
+   "sentence": "Sunday night, Sam showed up at Maya and Leo's apartment with his laptop and a worried look.",
+   "match": "Maya and Leo's"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sunday night, Sam showed up at Maya and Leo's apartment with his laptop and a worried look.",
+   "match": "showed up"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"It's with the city's environmental office.",
+   "match": "the city's environmental office"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "My academic advisor says I have a shot, but that's it.\"",
+   "match": "My academic advisor"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"I have to apply for an internship by tomorrow,\" he said.",
+   "match": "I have to apply"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's with the city's environmental office.",
+   "match": "It's"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's with the city's environmental office.",
+   "match": "It's with the city's environmental office"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"You've been broke since August.\"",
+   "match": "You've been broke"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "But there are, like, forty other candidates, and half of them are in advanced classes.",
+   "match": "there are, like, forty other candidates"
+  },
+  {
+   "code": "PPO",
+   "sentence": "But there are, like, forty other candidates, and half of them are in advanced classes.",
+   "match": "half of them"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "My academic advisor says I have a shot, but that's it.\"",
+   "match": "My academic advisor says"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "My academic advisor says I have a shot, but that's it.\"",
+   "match": "says I have a shot"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Sam cleared his throat.",
+   "match": "Sam cleared his throat"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was boiling pasta and stirring a spicy sauce.",
+   "match": "was boiling pasta"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Read us your cover letter,\" he said.",
+   "match": "Read us your cover letter"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"We'll be nice.\"",
+   "match": "We'll be nice"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"'I admire the city's work to protect natural resources, and I'm a hard-working individual who would be proud to represent your office.'\"",
+   "match": "a hard-working individual who would be proud"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"'I admire the city's work to protect natural resources, and I'm a hard-working individual who would be proud to represent your office.'\"",
+   "match": "I'm a hard-working individual"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Honestly, it sounds like a robot wrote it,\" Leo said.",
+   "match": "like a robot wrote it"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I tend to freeze when I write about myself,\" Sam said.",
+   "match": "tend to freeze"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"I tend to freeze when I write about myself,\" Sam said.",
+   "match": "when I write about myself"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"I tend to freeze when I write about myself,\" Sam said.",
+   "match": "myself"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why do you care about this stuff?\"",
+   "match": "Why do you care"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "Every weekend, people leave old electrical stuff on the curb.",
+   "match": "people leave old electrical stuff"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Wait, so what did you do?\" Maya asked.",
+   "match": "what did you do"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "My professor's theory is that people throw stuff out because repairs cost too much.",
+   "match": "throw stuff out"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "My professor's theory is that people throw stuff out because repairs cost too much.",
+   "match": "too much"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody wants to deal with it.\"",
+   "match": "Nobody"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Nobody wants to deal with it.\"",
+   "match": "to deal with it"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm gonna throw up,\" he told Maya.",
+   "match": "I'm gonna throw up"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I ask you a favor?\"",
+   "match": "Can I ask you a favor"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Can I ask you a favor?\"",
+   "match": "Can I ask"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Ten minutes later, they were on the porch.",
+   "match": "they were on the porch"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Sam laughed, and the next answers got better.",
+   "match": "got better"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"You look engaged when you talk about the toaster,\" Mr. Daniels said.",
+   "match": "You look engaged"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "On Thursday, Sam wore his one nice shirt and brought a desk lamp he'd fixed.",
+   "match": "a desk lamp he'd fixed"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "On Thursday, Sam wore his one nice shirt and brought a desk lamp he'd fixed.",
+   "match": "he'd fixed"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "\"Biscuit gets the credit,\" Sam said, and Biscuit ate another treat.",
+   "match": "another treat"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Biscuit barked once.",
+   "match": "Biscuit barked once"
+  }
+ ]
+}

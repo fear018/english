@@ -2,7 +2,7 @@ import type { StoryLevel, StorySummary } from '@engt/shared';
 import { describe, expect, it } from 'vitest';
 import { buildReadingPath } from './path';
 
-function story(id: string, level: StoryLevel, unitOrder: number, order: number, retells = 0) {
+function story(id: string, level: StoryLevel, unitOrder: number, order: number, read = false) {
   return {
     id,
     order,
@@ -14,7 +14,7 @@ function story(id: string, level: StoryLevel, unitOrder: number, order: number, 
     summary: '',
     wordCount: 500,
     glossaryCount: 20,
-    retells,
+    readAt: read ? '2026-12-01T10:00:00.000Z' : null,
   } satisfies StorySummary;
 }
 
@@ -39,20 +39,20 @@ describe('buildReadingPath', () => {
     );
   });
 
-  it('points to the first story not retold yet and counts progress per step', () => {
+  it('points to the first story not read yet and counts progress per step', () => {
     const path = buildReadingPath([
-      story('a', 'B1', 1, 1, 2),
-      story('b', 'B1', 2, 2, 1),
+      story('a', 'B1', 1, 1, true),
+      story('b', 'B1', 2, 2, true),
       story('c', 'B1', 7, 3),
       story('d', 'B2', 1, 4),
     ]);
     expect(path.next?.id).toBe('c');
     expect(path.nextStep).toBe(2);
-    expect(path.steps[0]?.retold).toBe(2);
+    expect(path.steps[0]?.read).toBe(2);
   });
 
-  it('has no next story when everything was retold', () => {
-    const path = buildReadingPath([story('a', 'B1', 1, 1, 1)]);
+  it('has no next story when everything was read', () => {
+    const path = buildReadingPath([story('a', 'B1', 1, 1, true)]);
     expect(path.next).toBeNull();
     expect(path.nextStep).toBeNull();
   });

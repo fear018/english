@@ -1,0 +1,241 @@
+{
+ "id": "sold-to-the-woman-in-the-green-jacket",
+ "text_hash": "01143bcadb1c58f2",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm just here for coffee,\" Maya said.",
+   "match": "I'm just here for coffee"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You walk through a short tunnel under the old rail line, and then you're in a huge industrial building that used to be a bakery.",
+   "match": "you're in a huge industrial building"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Honestly, it's the one place where she never feels like she's running late.",
+   "match": "she's running late"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "We're raising money for a new fence around the community garden.\"",
+   "match": "We're raising money"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They're having an auction in the back.",
+   "match": "They're having an auction"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Then she saw her old college friend across the room and waved at her.",
+   "match": "her old college friend"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She followed him, mostly because Biscuit was already pulling her that way.",
+   "match": "followed him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is a 1950s tube radio.",
+   "match": "This is a 1950s tube radio"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's not junk,\" Maya said.",
+   "match": "It's not junk"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "This Saturday, Mr. Daniels was standing near the coffee stand with Biscuit.",
+   "match": "This Saturday"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "You walk through a short tunnel under the old rail line, and then you're in a huge industrial building that used to be a bakery.",
+   "match": "a huge industrial building"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya's favorite place in her neighborhood is the Saturday market.",
+   "match": "the Saturday market"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "You walk through a short tunnel under the old rail line, and then you're in a huge industrial building that used to be a bakery.",
+   "match": "under the old rail line"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody said anything for a second.",
+   "match": "Nobody said anything"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Honestly, it's the one place where she never feels like she's running late.",
+   "match": "never feels"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "A fixed radio is worth a lot more than a box of cables.",
+   "match": "a lot more than a box of cables"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Then a voice came out, warm and a little old-fashioned, calling a baseball game.",
+   "match": "a voice came out"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Mr. Daniels pulled the brick out and turned it over, and his whole face changed.",
+   "match": "pulled the brick out"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Maya's favorite place in her neighborhood is the Saturday market.",
+   "match": "favorite place in her neighborhood is the Saturday market"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "You walk through a short tunnel under the old rail line, and then you're in a huge industrial building that used to be a bakery.",
+   "match": "You walk through a short tunnel"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Everybody says that.\"",
+   "match": "Everybody says that"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "They're having an auction in the back.",
+   "match": "They're having an auction"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was green.",
+   "match": "It was green"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She followed him, mostly because Biscuit was already pulling her that way.",
+   "match": "She followed him"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "This Saturday, Mr. Daniels was standing near the coffee stand with Biscuit.",
+   "match": "was standing near the coffee stand"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Money had been pretty tight lately.",
+   "match": "Money had been pretty tight"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "The mayor was up front holding a wooden hammer like she'd been doing this her whole life.",
+   "match": "she'd been doing this"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "It was a cardboard box full of cables, a broken lamp, and something that looked like a hollow metal brick.",
+   "match": "a broken lamp"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"Is it safe to plug in?\"",
+   "match": "to plug in"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "\"Is it safe to plug in?\"",
+   "match": "Is it safe to plug in"
+  },
+  {
+   "code": "TO.VV_not_to_do",
+   "sentence": "\"Congratulations,\" Mr. Daniels said, trying not to laugh.",
+   "match": "trying not to laugh"
+  },
+  {
+   "code": "TO.not_to_do",
+   "sentence": "\"Congratulations,\" Mr. Daniels said, trying not to laugh.",
+   "match": "not to laugh"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Then a voice came out, warm and a little old-fashioned, calling a baseball game.",
+   "match": "calling a baseball game"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Look at the dial.",
+   "match": "Look at the dial"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's give it back to the auction next month.",
+   "match": "Let's give it back to the auction"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "I ran the science club for thirty years, and we used to fix these.",
+   "match": "we used to fix these"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "First there was a crackle.",
+   "match": "there was a crackle"
+  },
+  {
+   "code": "CC",
+   "sentence": "You walk through a short tunnel under the old rail line, and then you're in a huge industrial building that used to be a bakery.",
+   "match": "and then you're in"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "She followed him, mostly because Biscuit was already pulling her that way.",
+   "match": "because Biscuit was already pulling her"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "It was a cardboard box full of cables, a broken lamp, and something that looked like a hollow metal brick.",
+   "match": "something that looked like a hollow metal brick"
+  },
+  {
+   "code": "RBREL",
+   "sentence": "Honestly, it's the one place where she never feels like she's running late.",
+   "match": "the one place where she never feels"
+  },
+  {
+   "code": "EXCL.what",
+   "sentence": "What a beauty.\"",
+   "match": "What a beauty"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why is there a pile of junk on my table?\"",
+   "match": "Why is there a pile of junk"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Biscuit slept on her foot.",
+   "match": "Biscuit slept on her foot"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She followed him, mostly because Biscuit was already pulling her that way.",
+   "match": "She followed him"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Give me one afternoon.",
+   "match": "Give me one afternoon"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "Let's give it back to the auction next month.",
+   "match": "give it back to the auction"
+  }
+ ]
+}

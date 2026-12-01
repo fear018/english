@@ -1,0 +1,266 @@
+{
+ "id": "no-laptops-at-the-green-pot",
+ "text_hash": "0c04125e8a847fbf",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm so sorry!",
+   "match": "I'm so sorry"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're gonna love it,\" she told him.",
+   "match": "You're gonna love it"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They're actually talking.\"",
+   "match": "They're actually talking"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Then Maya pulled out her laptop.",
+   "match": "her laptop"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"You're gonna love it,\" she told him.",
+   "match": "told him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's kind of silly.\"",
+   "match": "That's kind of silly"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "\"Unlike those loud places downtown, it has a backyard with real grass.\"",
+   "match": "those loud places"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "This place is incredibly good.",
+   "match": "This place"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's the official rule.",
+   "match": "It's the official rule"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a favorite place in Austin, and she really wanted Leo to see it.",
+   "match": "a favorite place"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "It was a tiny café called The Green Pot, down a gravel path by the creek.",
+   "match": "the creek"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "My phone had no signal, and I took the wrong bus.\"",
+   "match": "no signal"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "It was a tiny café called The Green Pot, down a gravel path by the creek.",
+   "match": "by the creek"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Because nobody's staring at a screen.",
+   "match": "nobody's staring"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"Huh,\" she said to herself.",
+   "match": "to herself"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "She always felt like she should be doing something.",
+   "match": "always felt"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm so sorry!",
+   "match": "so sorry"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "\"Unfortunately, I have to work tonight,\" he said.",
+   "match": "Unfortunately"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "An hour later, Leo woke up and stretched.",
+   "match": "woke up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "\"Wake me up in an hour.\"",
+   "match": "Wake me up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's the official rule.",
+   "match": "It's the official rule"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I need coffee, like, now.\"",
+   "match": "I need coffee"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Unlike those loud places downtown, it has a backyard with real grass.\"",
+   "match": "it has a backyard"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"But I'm coming back.\"",
+   "match": "I'm coming back"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "We've had it for thirty years.\"",
+   "match": "We've had it"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was a tiny café called The Green Pot, down a gravel path by the creek.",
+   "match": "It was a tiny café"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya got there at ten forty.",
+   "match": "Maya got there"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Leo was sitting on the step, almost asleep.",
+   "match": "Leo was sitting on the step"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Mr. Daniels told them the café had survived a lot.",
+   "match": "the café had survived a lot"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"You're gonna love it,\" she told him.",
+   "match": "You're gonna love it"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I'd talk to anybody, even a wall.\"",
+   "match": "I'd talk to anybody"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "She always felt like she should be doing something.",
+   "match": "she should be doing something"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"I just have to send one quick update to my team.",
+   "match": "I just have to send"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "She wanted to say something about how pretty it was, but she bit her tongue so Leo could sleep.",
+   "match": "Leo could sleep"
+  },
+  {
+   "code": "MD.MD_PRG.AFF",
+   "sentence": "She always felt like she should be doing something.",
+   "match": "should be doing something"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There were plants on every table, and the whole place smelled like fresh cinnamon rolls.",
+   "match": "There were plants on every table"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya had a favorite place in Austin, and she really wanted Leo to see it.",
+   "match": "and she really wanted Leo"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Everybody said this place was done.",
+   "match": "said this place was done"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Because nobody's staring at a screen.",
+   "match": "Because nobody's staring at a screen"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "They planned to meet at ten.",
+   "match": "planned to meet at ten"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Maya had a favorite place in Austin, and she really wanted Leo to see it.",
+   "match": "wanted Leo to see it"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "A minute later, her boss wrote back to confirm he'd gotten it.",
+   "match": "to confirm he'd gotten it"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She generally hated sitting still.",
+   "match": "hated sitting still"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Sit with us.\"",
+   "match": "Sit with us"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"Well, I'm a retired teacher.",
+   "match": "a retired teacher"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"So this is what relaxing feels like.\"",
+   "match": "what relaxing feels like"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"Sounds nice,\" Leo said.",
+   "match": "Sounds nice"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I need coffee, like, now.\"",
+   "match": "I need coffee"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya laughed.",
+   "match": "Maya laughed"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "Mr. Daniels told them the café had survived a lot.",
+   "match": "told them the café had survived a lot"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "Everybody said this place was done.",
+   "match": "Everybody said this place was done"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why?\" Leo asked.",
+   "match": "Why?"
+  }
+ ]
+}

@@ -26,9 +26,7 @@ function StoryCard({ story }: { story: StorySummary }) {
         <div className="flex items-center gap-2 text-xs text-slate-500">
           <LevelBadge level={story.level} />
           <span>{story.unitTitle}</span>
-          {story.retells > 0 ? (
-            <span className="ml-auto text-emerald-700">retold ×{story.retells}</span>
-          ) : null}
+          {story.readAt ? <span className="ml-auto text-emerald-700">read ✓</span> : null}
         </div>
         <h2 className="mt-2 text-lg font-semibold">{story.title}</h2>
         <p className="mt-1 text-sm text-slate-500">{story.summary}</p>
@@ -42,7 +40,7 @@ function StoryCard({ story }: { story: StorySummary }) {
 
 /**
  * Graded reading stories as a path: B1, then B2, then C1; inside each level the topics follow
- * the speaking units. Read a story, then retell it out loud.
+ * the unit order. "Next up" is the first story not marked as read.
  */
 export function StoriesPage() {
   const stories = useStories();
@@ -52,7 +50,7 @@ export function StoriesPage() {
     <>
       <PageHeader
         title="Stories"
-        subtitle="Short everyday stories with the Oxford 5000 words. Read one, then retell it out loud."
+        subtitle="Short everyday stories with the Oxford 5000 words. Tap any word to see it in Russian."
       />
       {stories.isLoading ? <Spinner /> : null}
       {stories.error ? <ErrorMessage error={stories.error} /> : null}
@@ -78,14 +76,14 @@ export function StoriesPage() {
         </Card>
       ) : stories.data && stories.data.stories.length > 0 ? (
         <Card className="mb-6 text-sm text-emerald-700">
-          You retold every story. Nice work! Pick any one to go again.
+          You read every story. Nice work! Pick any one to read again.
         </Card>
       ) : null}
 
       {path.steps.length > 0 ? (
         <p className="mb-4 text-sm text-slate-500">
           Go step by step: B1 first, then B2, then C1. Inside each level the topics follow your
-          speaking units. A story counts as done once you retell it.
+          topic units. Mark a story as read at the end of it.
         </p>
       ) : null}
 
@@ -104,10 +102,10 @@ export function StoriesPage() {
                 <span className="font-semibold">{step.block}</span>
                 <span
                   className={`ml-auto text-sm ${
-                    step.retold === step.stories.length ? 'text-emerald-700' : 'text-slate-500'
+                    step.read === step.stories.length ? 'text-emerald-700' : 'text-slate-500'
                   }`}
                 >
-                  {step.retold} / {step.stories.length} retold
+                  {step.read} / {step.stories.length} read
                 </span>
               </summary>
               <div className="grid grid-cols-2 gap-4 px-5 pb-5">

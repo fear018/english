@@ -1,0 +1,236 @@
+{
+ "id": "a-hundred-year-old-jar",
+ "text_hash": "561dc211a40199de",
+ "items": [
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Mr. Daniels showed up on Saturday morning with Biscuit and a glass jar full of beige goo.",
+   "match": "showed up"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels showed up on Saturday morning with Biscuit and a glass jar full of beige goo.",
+   "match": "on Saturday morning"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Mr. Daniels showed up on Saturday morning with Biscuit and a glass jar full of beige goo.",
+   "match": "a glass jar"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "He held the jar up to the light like a doctor doing an examination.",
+   "match": "the jar"
+  },
+  {
+   "code": "CC",
+   "sentence": "Mr. Daniels laughed, and Biscuit sneezed.",
+   "match": "Mr. Daniels laughed, and Biscuit sneezed"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels showed up on Saturday morning with Biscuit and a glass jar full of beige goo.",
+   "match": "showed up"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"This is my great-grandmother's sourdough starter,\" he said.",
+   "match": "my great-grandmother's sourdough starter"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is my great-grandmother's sourdough starter,\" he said.",
+   "match": "This is"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"This is my great-grandmother's sourdough starter,\" he said.",
+   "match": "This is my great-grandmother's sourdough starter"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's more than a hundred years old.",
+   "match": "It's more than a hundred years old"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Her ancestors brought it over from Germany.\"",
+   "match": "brought it over"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Her ancestors brought it over from Germany.\"",
+   "match": "Her ancestors brought it over"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo had just gotten home from a night shift.",
+   "match": "had just gotten"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "He held the jar up to the light like a doctor doing an examination.",
+   "match": "a doctor doing an examination"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm too old to bake now,\" Mr. Daniels said.",
+   "match": "I'm too old to bake"
+  },
+  {
+   "code": "RBDEG.too_to",
+   "sentence": "\"I'm too old to bake now,\" Mr. Daniels said.",
+   "match": "too old to bake"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Very alive.",
+   "match": "Very alive"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're the only person I know who cooks for fun.\"",
+   "match": "You're the only person"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"You're the only person I know who cooks for fun.\"",
+   "match": "person I know"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"You're the only person I know who cooks for fun.\"",
+   "match": "who cooks for fun"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"The cactus likes its freedom,\" she said.",
+   "match": "The cactus likes its freedom"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I'd love to take it, but I work full-time, and it's all nights,\" Leo said.",
+   "match": "I work full-time"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I'd love to take it, but I work full-time, and it's all nights,\" Leo said.",
+   "match": "I'd love to take it"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I'd love to take it, but I work full-time, and it's all nights,\" Leo said.",
+   "match": "love to take it"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"It has to be fed twice a day.\"",
+   "match": "has to be fed"
+  },
+  {
+   "code": "TO.to_be_done",
+   "sentence": "\"It has to be fed twice a day.\"",
+   "match": "to be fed"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll help!\" Maya said.",
+   "match": "I'll help"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "By Friday, there was gray liquid on top of the starter, and it smelled like nail polish remover.",
+   "match": "there was gray liquid"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "By Friday, there was gray liquid on top of the starter, and it smelled like nail polish remover.",
+   "match": "there was gray liquid"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "She sent a photo to Priya, who was sitting ten feet away at her desk at work.",
+   "match": "sent a photo to Priya"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "She sent a photo to Priya, who was sitting ten feet away at her desk at work.",
+   "match": "who was sitting ten feet away"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She sent a photo to Priya, who was sitting ten feet away at her desk at work.",
+   "match": "was sitting"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Pour off the liquid and feed it.",
+   "match": "Pour off the liquid and feed it"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "\"See those bubbles?",
+   "match": "those bubbles"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "The bacteria and the yeast are eating the flour.",
+   "match": "are eating the flour"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's keep that between us,\" Maya said.",
+   "match": "Let's keep that between us"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Let's keep that between us,\" Maya said.",
+   "match": "between us"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"You can help.\"",
+   "match": "You can help"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I know I'm in the minority, but it's good!\"",
+   "match": "I know I'm in the minority"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"We're making it plain.",
+   "match": "We're making it plain"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "\"We're making it plain.",
+   "match": "making it plain"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When Leo took the loaf out of the oven, the crust was crackling.",
+   "match": "When Leo took the loaf out"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Everybody went quiet.",
+   "match": "Everybody went quiet"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everybody went quiet.",
+   "match": "Everybody"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"My great-grandmother would've been proud,\" he said.",
+   "match": "would've been proud"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Mr. Daniels laughed, and Biscuit sneezed.",
+   "match": "Biscuit sneezed"
+  }
+ ]
+}

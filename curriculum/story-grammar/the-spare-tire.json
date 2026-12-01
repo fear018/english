@@ -1,0 +1,281 @@
+{
+ "id": "the-spare-tire",
+ "text_hash": "504762b405056cf4",
+ "items": [
+  {
+   "code": "PGEN",
+   "sentence": "Maya was already running late on Tuesday when she walked out to her car and saw it.",
+   "match": "her car"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She showed them how the new app would make food distribution easier.",
+   "match": "showed them"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "She had a big pitch at ten o'clock for the Eastside Food Bank, and the whole thing was about their expansion into three new parts of the neighborhood.",
+   "match": "a big pitch"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The back tire was totally flat.",
+   "match": "The back tire"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Everybody's hoping we can obtain that federal grant.\" Maya groaned and put the phone away.",
+   "match": "that federal grant"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Yeah, no pressure.",
+   "match": "no pressure"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Just don't take it on any road trips.\"",
+   "match": "any road trips"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya was already running late on Tuesday when she walked out to her car and saw it.",
+   "match": "on Tuesday"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "I've pretty much resigned myself to taking a rideshare and showing up late.\"",
+   "match": "resigned myself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everybody's hoping we can obtain that federal grant.\" Maya groaned and put the phone away.",
+   "match": "Everybody's hoping"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's exactly the kind of long-term plan we need.",
+   "match": "It's exactly the kind"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Now, you always loosen the nuts before you lift the car.",
+   "match": "you always loosen the nuts"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"The transition will take a few weeks,\" she said, \"but it should be really beneficial for your volunteers.\"",
+   "match": "really beneficial"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "I've never looked.\"",
+   "match": "I've never looked"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "She showed them how the new app would make food distribution easier.",
+   "match": "make food distribution easier"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "People could sign up on their phones instead of on paper sheets, and the team could analyze pickup data to see which streets needed more help.",
+   "match": "sign up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "While he got the jack out, Maya's phone buzzed.",
+   "match": "he got the jack out"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "The director's nervous.",
+   "match": "The director's nervous"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "And I have a meeting in forty minutes.",
+   "match": "I have a meeting"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It was her brother Sam, who works part-time at the food bank.",
+   "match": "who works part-time"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Everybody's hoping we can obtain that federal grant.\" Maya groaned and put the phone away.",
+   "match": "Everybody's hoping"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I've pretty much resigned myself to taking a rideshare and showing up late.\"",
+   "match": "I've pretty much resigned myself"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The back tire was totally flat.",
+   "match": "The back tire was totally flat"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "He looked at the tire and shook his head.",
+   "match": "shook his head"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was already running late on Tuesday when she walked out to her car and saw it.",
+   "match": "was already running late"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Meanwhile, Biscuit had found Maya's bag on the curb.",
+   "match": "Biscuit had found Maya's bag"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "We'll do it the old-fashioned way.\"",
+   "match": "We'll do it"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "People could sign up on their phones instead of on paper sheets, and the team could analyze pickup data to see which streets needed more help.",
+   "match": "to see which streets needed more help"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "We definitely want to pursue the grant with this.\"",
+   "match": "want to pursue"
+  },
+  {
+   "code": "VG",
+   "sentence": "I've pretty much resigned myself to taking a rideshare and showing up late.\"",
+   "match": "showing up late"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "I've pretty much resigned myself to taking a rideshare and showing up late.\"",
+   "match": "to taking a rideshare"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Hold this,\" Mr. Daniels said, handing her a wrench.",
+   "match": "handing her a wrench"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Pop the trunk.",
+   "match": "Pop the trunk"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Well, let's find out.",
+   "match": "let's find out"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Is it going to make it downtown?\"",
+   "match": "it going to make it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Everybody's hoping we can obtain that federal grant.\" Maya groaned and put the phone away.",
+   "match": "we can obtain"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "People could sign up on their phones instead of on paper sheets, and the team could analyze pickup data to see which streets needed more help.",
+   "match": "People could sign up"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"The transition will take a few weeks,\" she said, \"but it should be really beneficial for your volunteers.\"",
+   "match": "it should be really beneficial"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "We'll do it the old-fashioned way.\"",
+   "match": "We'll do"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I would've done it backwards.\"",
+   "match": "I would've done it backwards"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "I would've done it backwards.\"",
+   "match": "would've done"
+  },
+  {
+   "code": "CC",
+   "sentence": "The director raised an eyebrow, but Maya just said, \"Long story.",
+   "match": "but Maya just said"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya was already running late on Tuesday when she walked out to her car and saw it.",
+   "match": "when she walked out to her car"
+  },
+  {
+   "code": "CL.by_the_time",
+   "sentence": "By the time she turned around, he was happily eating her granola bar, wrapper and all.",
+   "match": "By the time she turned around"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "I taught driver's ed for six years before I switched to history.",
+   "match": "before I switched to history"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Everybody's hoping we can obtain that federal grant.\" Maya groaned and put the phone away.",
+   "match": "hoping we can obtain"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "It was her brother Sam, who works part-time at the food bank.",
+   "match": "who works part-time"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "It was her brother Sam, who works part-time at the food bank.",
+   "match": "who works part-time"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"It's exactly the kind of long-term plan we need.",
+   "match": "plan we need"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Mr. Daniels laughed so hard he almost dropped the wrench.",
+   "match": "so hard he almost dropped"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "The director raised an eyebrow, but Maya just said, \"Long story.",
+   "match": "raised an eyebrow"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "He wrote back a minute later: \"Just bring Biscuit a new granola bar.\" Maya laughed.",
+   "match": "Maya laughed"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "She showed them how the new app would make food distribution easier.",
+   "match": "make food distribution easier"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "She showed them how the new app would make food distribution easier.",
+   "match": "showed them how the new app would make"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "People could sign up on their phones instead of on paper sheets, and the team could analyze pickup data to see which streets needed more help.",
+   "match": "see which streets needed more help"
+  }
+ ]
+}

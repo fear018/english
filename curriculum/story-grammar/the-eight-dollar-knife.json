@@ -1,0 +1,226 @@
+{
+ "id": "the-eight-dollar-knife",
+ "text_hash": "63681496e0403921",
+ "items": [
+  {
+   "code": "DT.the",
+   "sentence": "Maya found the knife at a flea market on Saturday, in a box of old spoons and rusty tools.",
+   "match": "found the knife"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya found the knife at a flea market on Saturday, in a box of old spoons and rusty tools.",
+   "match": "at a flea market"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya found the knife at a flea market on Saturday, in a box of old spoons and rusty tools.",
+   "match": "at a flea market on Saturday"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya found the knife at a flea market on Saturday, in a box of old spoons and rusty tools.",
+   "match": "Maya found the knife"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya found the knife at a flea market on Saturday, in a box of old spoons and rusty tools.",
+   "match": "Maya found the knife"
+  },
+  {
+   "code": "CC",
+   "sentence": "The blade was brown, and the wooden handle was cracked.",
+   "match": "The blade was brown, and the wooden handle was cracked"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was a mess.",
+   "match": "It was a mess"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was a mess.",
+   "match": "It was a mess"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "But somebody had carved the letters R.T. into the handle, with a tiny anchor underneath.",
+   "match": "somebody had carved the letters"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody wants it.\"",
+   "match": "Nobody wants it"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Nobody wants it.\"",
+   "match": "Nobody wants it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll take it.\"",
+   "match": "I'll take it"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What did you get him?\"",
+   "match": "What did you get him"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Tuition ate all my money.",
+   "match": "all my money"
+  },
+  {
+   "code": "PPO",
+   "sentence": "What did you get him?\"",
+   "match": "get him"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "But at least I'm not giving the man garbage.\"",
+   "match": "I'm not giving the man garbage"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When Leo got home from his night shift, he opened the box and didn't say anything for a few seconds.",
+   "match": "When Leo got home from his night shift"
+  },
+  {
+   "code": "QUANT.few",
+   "sentence": "When Leo got home from his night shift, he opened the box and didn't say anything for a few seconds.",
+   "match": "a few seconds"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is... bizarre.",
+   "match": "This is... bizarre"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Don't be like that,\" Maya said, getting a little defensive.",
+   "match": "getting a little defensive"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Look at the handle.",
+   "match": "Look at the handle"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Somebody really loved this thing.\"",
+   "match": "really loved"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Somebody really loved this thing.\"",
+   "match": "this thing"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Leo turned it over in his hands.",
+   "match": "turned it over"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Actually, under the rust, I think this is good steel.\"",
+   "match": "I think this is good steel"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Every few minutes he'd rotate the blade and check it in the light, while Maya read him explicit instructions from a website.",
+   "match": "he'd rotate the blade"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Every few minutes he'd rotate the blade and check it in the light, while Maya read him explicit instructions from a website.",
+   "match": "while Maya read him explicit instructions"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Leo cut a tomato with such ease that Sam said, \"No way.",
+   "match": "No way"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It's like butter.\"",
+   "match": "It's like butter"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "The next morning, Mr. Daniels stopped by with his dog, Biscuit, and Leo showed him the knife.",
+   "match": "Leo showed him the knife"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "The next morning, Mr. Daniels stopped by with his dog, Biscuit, and Leo showed him the knife.",
+   "match": "stopped by"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Mr. Daniels went quiet.",
+   "match": "Mr. Daniels went quiet"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "He chopped his onions with a knife just like this and never let anybody touch it.",
+   "match": "never let anybody touch it"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "He chopped his onions with a knife just like this and never let anybody touch it.",
+   "match": "let anybody touch it"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Then one day it disappeared, and he accused every dishwasher he ever had.\" He laughed.",
+   "match": "every dishwasher he ever had"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "You should show her.\"",
+   "match": "You should show her"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Dolores lived in a little yellow house tucked right behind a big oak tree.",
+   "match": "house tucked right behind a big oak tree"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"For thirty years I told him it was in the diner somewhere.\"",
+   "match": "I told him it was in the diner"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"It's yours.",
+   "match": "It's yours"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"A knife like that is meant to be used.",
+   "match": "is meant to be used"
+  },
+  {
+   "code": "TO.to_be_done",
+   "sentence": "\"A knife like that is meant to be used.",
+   "match": "to be used"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "She said a taste test was mandatory, and everybody had to have seconds.",
+   "match": "She said a taste test was mandatory"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "She said a taste test was mandatory, and everybody had to have seconds.",
+   "match": "had to have seconds"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You two are so alike,\" she told Leo.",
+   "match": "You two are so alike"
+  }
+ ]
+}

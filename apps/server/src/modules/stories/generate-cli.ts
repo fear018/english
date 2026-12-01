@@ -60,8 +60,6 @@ function parseArgs(argv: string[]): { count: number; levels: StoryLevel[]; reedi
 async function main(): Promise<void> {
   const { count, levels, reedit } = parseArgs(process.argv.slice(2));
   const config = loadConfig();
-  if (config.providers.mock)
-    throw new Error('Story generation needs real providers (MOCK_PROVIDERS=false)');
   const client = createDbClient(config.databaseUrl, { max: 1 });
   try {
     const db = client.db;

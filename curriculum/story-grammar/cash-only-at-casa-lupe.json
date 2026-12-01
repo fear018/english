@@ -1,0 +1,221 @@
+{
+ "id": "cash-only-at-casa-lupe",
+ "text_hash": "50edf321449bbf3a",
+ "items": [
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya's favorite place in the whole neighborhood was Casa Lupe, a tiny, old-fashioned café three blocks from her apartment.",
+   "match": "place in the whole neighborhood was Casa Lupe"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya's favorite place in the whole neighborhood was Casa Lupe, a tiny, old-fashioned café three blocks from her apartment.",
+   "match": "three blocks from her apartment"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya's favorite place in the whole neighborhood was Casa Lupe, a tiny, old-fashioned café three blocks from her apartment.",
+   "match": "her apartment"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya's favorite place in the whole neighborhood was Casa Lupe, a tiny, old-fashioned café three blocks from her apartment.",
+   "match": "a tiny, old-fashioned café"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya's favorite place in the whole neighborhood was Casa Lupe, a tiny, old-fashioned café three blocks from her apartment.",
+   "match": "the whole neighborhood"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Saturday, she took her little brother Sam there.",
+   "match": "she took her little brother Sam there"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "On Saturday, she took her little brother Sam there.",
+   "match": "she took her little brother Sam"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "It had wobbly tables, a jukebox that had been out of tune since 2009, and the best cinnamon coffee in Austin.",
+   "match": "a jukebox that had been out of tune"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "It had wobbly tables, a jukebox that had been out of tune since 2009, and the best cinnamon coffee in Austin.",
+   "match": "had been out of tune"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "It had wobbly tables, a jukebox that had been out of tune since 2009, and the best cinnamon coffee in Austin.",
+   "match": "the best cinnamon coffee"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Okay, I get it,\" Sam said, looking around.",
+   "match": "I get it"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Okay, I get it,\" Sam said, looking around.",
+   "match": "looking around"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's like a hug in a building.\"",
+   "match": "It's like a hug"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's like a hug in a building.\"",
+   "match": "It's like a hug in a building"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "They ordered two cinnamon coffees and a pan dulce to share.",
+   "match": "a pan dulce to share"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "At the register, Lupe sighed.",
+   "match": "Lupe sighed"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He dug out some crumpled bills.",
+   "match": "dug out"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "He dug out some crumpled bills.",
+   "match": "some crumpled bills"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "He dug out some crumpled bills.",
+   "match": "crumpled bills"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Don't worry, you're good for it.\"",
+   "match": "you're good for it"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Honestly, it's been a slow month.",
+   "match": "it's been a slow month"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "The city's doing infrastructure work out front, so nobody can park.",
+   "match": "The city's doing infrastructure work"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "The city's doing infrastructure work out front, so nobody can park.",
+   "match": "nobody can park"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "The city's doing infrastructure work out front, so nobody can park.",
+   "match": "nobody can park"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "The city's doing infrastructure work out front, so nobody can park.",
+   "match": "so nobody can park"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "And half the people who do come in look at my menu and walk right out.\"",
+   "match": "the people who do come in"
+  },
+  {
+   "code": "V.INT.do_does",
+   "sentence": "And half the people who do come in look at my menu and walk right out.\"",
+   "match": "who do come in"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya turned around and finally read the menu.",
+   "match": "Maya turned around and finally read"
+  },
+  {
+   "code": "VN.P.AFF",
+   "sentence": "It was handwritten, covered in coffee stains, with three prices crossed out and a clip-art cactus in the corner.",
+   "match": "covered in coffee stains"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I think I see the problem.",
+   "match": "I think I see the problem"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Let me redo it.",
+   "match": "Let me redo it"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm a designer.",
+   "match": "I'm a designer"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll fix the layout and illustrate the drinks.",
+   "match": "I'll fix the layout"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll fix the layout and illustrate the drinks.",
+   "match": "I'll fix"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"You'd do that?\"",
+   "match": "You'd do that"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Only if I get a refill.\"",
+   "match": "if I get a refill"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "While Maya sketched on napkins with colored pencils from her bag, Sam kept staring at the card reader.",
+   "match": "kept staring"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"Is this thing on Wi-Fi?\"",
+   "match": "this thing"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Ten seconds later, he plugged it back in.",
+   "match": "plugged it back in"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "She even kept the cactus, because Lupe said it was basically a monument.",
+   "match": "Lupe said it was basically a monument"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "The next Saturday, Maya showed up on time for once, which shocked everybody.",
+   "match": "which shocked everybody"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Lupe waved them over to the counter.",
+   "match": "waved them over"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"You forgot your wallet again, didn't you?\"",
+   "match": "You forgot your wallet again, didn't you"
+  }
+ ]
+}

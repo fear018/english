@@ -1,0 +1,246 @@
+{
+ "id": "the-shuttle-with-no-driver",
+ "text_hash": "72bed9940de6c4a6",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Last month, the city started a temporary trial in our neighborhood: a little electric shuttle with no driver.",
+   "match": "a temporary trial"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Last month, the city started a temporary trial in our neighborhood: a little electric shuttle with no driver.",
+   "match": "the city"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Last month, the city started a temporary trial in our neighborhood: a little electric shuttle with no driver.",
+   "match": "no driver"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Last month, the city started a temporary trial in our neighborhood: a little electric shuttle with no driver.",
+   "match": "our neighborhood"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Last month, the city started a temporary trial in our neighborhood: a little electric shuttle with no driver.",
+   "match": "in our neighborhood"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Last month, the city started a temporary trial in our neighborhood: a little electric shuttle with no driver.",
+   "match": "the city started a temporary trial"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya loved the idea.",
+   "match": "Maya loved the idea"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It runs from the old highway overpass to the farmers market, and the fare is free during the trial.",
+   "match": "It runs from the old highway overpass"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "It runs from the old highway overpass to the farmers market, and the fare is free during the trial.",
+   "match": "the fare is free"
+  },
+  {
+   "code": "CC",
+   "sentence": "It runs from the old highway overpass to the farmers market, and the fare is free during the trial.",
+   "match": "and"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"Cars shouldn't drive themselves,\" he told her on the sidewalk, while Biscuit sniffed her shoe.",
+   "match": "Cars shouldn't drive themselves"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "\"Cars shouldn't drive themselves,\" he told her on the sidewalk, while Biscuit sniffed her shoe.",
+   "match": "themselves"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Cars shouldn't drive themselves,\" he told her on the sidewalk, while Biscuit sniffed her shoe.",
+   "match": "told her"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Cars shouldn't drive themselves,\" he told her on the sidewalk, while Biscuit sniffed her shoe.",
+   "match": "while Biscuit sniffed her shoe"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I know, I'm old-fashioned.",
+   "match": "I'm old-fashioned"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "\"It has zero emissions, and it's probably safer than most people,\" Maya said.",
+   "match": "safer than most people"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "\"Come on, ride it with us.",
+   "match": "Come on"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come on, ride it with us.",
+   "match": "ride it with us"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Leo's off tonight.\"",
+   "match": "Leo's off tonight"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Leo, who works full-time nights in the ER, nodded.",
+   "match": "who works full-time nights in the ER"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Leo, who works full-time nights in the ER, nodded.",
+   "match": "who works full-time nights in the ER"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"I've seen what human drivers do.",
+   "match": "I've seen"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"I've seen what human drivers do.",
+   "match": "what human drivers do"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "But I'm bringing Biscuit for protection.\"",
+   "match": "I'm bringing Biscuit"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "At the stop, a woman in a green vest was holding a tablet.",
+   "match": "was holding a tablet"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Want to try it?\"",
+   "match": "Want to try it"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The shuttle was quiet and smooth, and the whole landscape of the neighborhood slid by the windows.",
+   "match": "The shuttle was quiet and smooth"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Okay, this is kind of gorgeous at night,\" Leo said.",
+   "match": "this is kind of gorgeous"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Mr. Daniels held on to his seat anyway.",
+   "match": "held on to his seat"
+  },
+  {
+   "code": "PREF.each_other",
+   "sentence": "Maya and Leo looked at each other.",
+   "match": "each other"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everybody froze.",
+   "match": "Everybody froze"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "\"A person might have swerved.\"",
+   "match": "A person might have swerved"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"A person might have swerved.\"",
+   "match": "might have swerved"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"It's designed to stop for anything that's in the road.",
+   "match": "It's designed to stop"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"It's designed to stop for anything that's in the road.",
+   "match": "to stop"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Across the street, a protester was holding a sign that said KEEP THE DRIVERS.",
+   "match": "a sign that said KEEP THE DRIVERS"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Long-term, we'll need people to monitor the shuttles, so the jobs will change dramatically, but they won't just disappear.\"",
+   "match": "we'll need people to monitor"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "Long-term, we'll need people to monitor the shuttles, so the jobs will change dramatically, but they won't just disappear.\"",
+   "match": "the jobs will change dramatically"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Long-term, we'll need people to monitor the shuttles, so the jobs will change dramatically, but they won't just disappear.\"",
+   "match": "the jobs will change"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you restrict the speed near the senior center?",
+   "match": "Can you restrict the speed"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Can you restrict the speed near the senior center?",
+   "match": "Can you restrict"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Some of my friends walk slowly.",
+   "match": "Some of my friends"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Mr. Daniels nodded, looking really satisfied.",
+   "match": "really satisfied"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Mr. Daniels nodded, looking really satisfied.",
+   "match": "looking really satisfied"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Still, I'm not going to trust it entirely.\"",
+   "match": "I'm not going to trust it"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I thought you didn't trust it,\" she said.",
+   "match": "I thought you didn't trust it"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Third row, always late with your homework?\"",
+   "match": "always late"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Mr. Daniels sighed.",
+   "match": "Mr. Daniels sighed"
+  }
+ ]
+}

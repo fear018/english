@@ -1,0 +1,216 @@
+{
+ "id": "biscuit-votes-for-trees",
+ "text_hash": "76b59876ee932a61",
+ "items": [
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Mr. Daniels showed up at our door on Saturday morning with Biscuit and a stack of paper.",
+   "match": "Mr. Daniels showed up at our door"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Mr. Daniels showed up at our door on Saturday morning with Biscuit and a stack of paper.",
+   "match": "showed up"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels showed up at our door on Saturday morning with Biscuit and a stack of paper.",
+   "match": "at our door"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Mr. Daniels showed up at our door on Saturday morning with Biscuit and a stack of paper.",
+   "match": "a stack of paper"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Politics can't be worse than a room full of sophomores.\"",
+   "match": "a room full of sophomores"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Mr. Daniels showed up at our door on Saturday morning with Biscuit and a stack of paper.",
+   "match": "our door"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Maya, I need a favor,\" he said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"Maya, I need a favor,\" he said.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm running for president of the neighborhood association.\"",
+   "match": "I'm running"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm running for president of the neighborhood association.\"",
+   "match": "I'm running for president"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're a candidate?\"",
+   "match": "You're a candidate"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way!",
+   "match": "No way"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Don't look so surprised.",
+   "match": "so surprised"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "He handed me a flyer.",
+   "match": "He handed me a flyer"
+  },
+  {
+   "code": "PPO",
+   "sentence": "He handed me a flyer.",
+   "match": "handed me"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a little old-fashioned,\" I said.",
+   "match": "It's a little old-fashioned"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm going to fix the parking signs on Elm Street.",
+   "match": "I'm going to fix"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "He'd just gotten home from the ER, and he was holding a spatula.",
+   "match": "he was holding a spatula"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He'd just gotten home from the ER, and he was holding a spatula.",
+   "match": "He'd just gotten home"
+  },
+  {
+   "code": "INTF.why_don't_you",
+   "sentence": "\"Why don't you ask people what they want first?",
+   "match": "Why don't you ask people"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "\"Why don't you ask people what they want first?",
+   "match": "ask people what they want"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "We could use AI.",
+   "match": "We could use AI"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Artificial intelligence can analyze the answers in like five minutes.\"",
+   "match": "can analyze the answers"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It just does the math,\" I said.",
+   "match": "It just does the math"
+  },
+  {
+   "code": "CC",
+   "sentence": "We wrote a short survey with five questions and posted it in the neighborhood group chat.",
+   "match": "wrote a short survey with five questions and posted it"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "The primary thing people wrote about was shade.",
+   "match": "thing people wrote about"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "The primary thing people wrote about was shade.",
+   "match": "people wrote about"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Summers in Austin keep getting hotter.",
+   "match": "keep getting hotter"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Summers in Austin keep getting hotter.",
+   "match": "hotter"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Save the historical oak by the pub!\"",
+   "match": "Save the historical oak"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "\"Those are sensible ideas,\" Mr. Daniels said quietly.",
+   "match": "Those are sensible ideas"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I've never heard any of this at the grocery store.\"",
+   "match": "I've never heard any of this"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "I've never heard any of this at the grocery store.\"",
+   "match": "never heard"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The waiting was unpleasant.",
+   "match": "The waiting was unpleasant"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "He stood up and said, \"I'd like to express my thanks to my neighbors.",
+   "match": "I'd like to express"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "He stood up and said, \"I'd like to express my thanks to my neighbors.",
+   "match": "like to express"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Walking home, he said, \"I need you two to confirm something.",
+   "match": "Walking home, he said"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "Walking home, he said, \"I need you two to confirm something.",
+   "match": "need you two to confirm something"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody's going to find out a robot helped me.\"",
+   "match": "Nobody's going to find out"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "My aim is to get a tree on every block.\"",
+   "match": "My aim is to get a tree"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Next week, can you teach me how to make a survey myself?\"",
+   "match": "can you teach me"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "\"Next week, can you teach me how to make a survey myself?\"",
+   "match": "how to make a survey"
+  }
+ ]
+}

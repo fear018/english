@@ -1,0 +1,221 @@
+{
+ "id": "gary-the-wolf-spider",
+ "text_hash": "56d232571e923b36",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm good!",
+   "match": "I'm good"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's a retired teacher.",
+   "match": "He's a retired teacher"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's huge!\"",
+   "match": "It's huge"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya was brushing her teeth on Saturday morning when she saw it.",
+   "match": "her teeth"
+  },
+  {
+   "code": "PPO",
+   "sentence": "They found him on the porch with Biscuit.",
+   "match": "found him"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's it.\"",
+   "match": "That's it"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "He knows a lot about this stuff.\"",
+   "match": "this stuff"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "A huge brown spider was sitting on the wall above the bathtub.",
+   "match": "A huge brown spider"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "A huge brown spider was sitting on the wall above the bathtub.",
+   "match": "the wall above the bathtub"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Leo poured himself some coffee.",
+   "match": "some coffee"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "The ones with no names.\"",
+   "match": "no names"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "A huge brown spider was sitting on the wall above the bathtub.",
+   "match": "on the wall above the bathtub"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Leo poured himself some coffee.",
+   "match": "himself"
+  },
+  {
+   "code": "PIND.ones",
+   "sentence": "The ones with no names.\"",
+   "match": "The ones with no names"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I really doubt that.\"",
+   "match": "really doubt"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "It was easier than she expected.",
+   "match": "easier than she expected"
+  },
+  {
+   "code": "COMP.JJR.RBR.more",
+   "sentence": "\"It's more scared of you than you are of it.\"",
+   "match": "more scared of you than you are"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "It ran off in two seconds.",
+   "match": "ran off"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's huge!\"",
+   "match": "It's huge"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It eats mosquitoes.",
+   "match": "It eats mosquitoes"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Somewhere out there, he's eating mosquitoes.\"",
+   "match": "he's eating mosquitoes"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "\"It's been raining heavily all week, so bugs come inside.",
+   "match": "It's been raining heavily"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "You were their victim.",
+   "match": "You were their victim"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya was brushing her teeth on Saturday morning when she saw it.",
+   "match": "she saw it"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was brushing her teeth on Saturday morning when she saw it.",
+   "match": "was brushing her teeth"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He'd just gotten home from a night shift.",
+   "match": "He'd just gotten home"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll only use it outside, on mosquitoes.",
+   "match": "I'll only use it outside"
+  },
+  {
+   "code": "PASS.PASTPF.AFF",
+   "sentence": "She ran to the kitchen and grabbed the bug spray that had been delivered last week.",
+   "match": "had been delivered"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"I kind of want to apologize to him.",
+   "match": "want to apologize"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "She'd bought it after seeing an ad online: \"Plant-based.",
+   "match": "after seeing an ad online"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Get a glass and a piece of paper.",
+   "match": "Get a glass and a piece of paper"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's ask Mr. Daniels,\" Leo said.",
+   "match": "Let's ask Mr. Daniels"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"It's surely going to jump on me!\"",
+   "match": "It's surely going to jump on me"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll only use it outside, on mosquitoes.",
+   "match": "I'll only use it"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's a spider in the bathroom!\" Maya said.",
+   "match": "There's a spider in the bathroom"
+  },
+  {
+   "code": "CC",
+   "sentence": "She ran to the kitchen and grabbed the bug spray that had been delivered last week.",
+   "match": "ran to the kitchen and grabbed"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya was brushing her teeth on Saturday morning when she saw it.",
+   "match": "when she saw it"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "It was easier than she expected.",
+   "match": "than she expected"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "She ran to the kitchen and grabbed the bug spray that had been delivered last week.",
+   "match": "that had been delivered last week"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"So what do I do?\" Maya asked.",
+   "match": "what do I do"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "She felt weirdly proud.",
+   "match": "felt weirdly proud"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya ripped it open, held the bottle at arm's length, and pushed the button.",
+   "match": "pushed the button"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"He's a retired teacher.",
+   "match": "retired teacher"
+  }
+ ]
+}

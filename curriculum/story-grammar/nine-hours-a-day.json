@@ -1,0 +1,286 @@
+{
+ "id": "nine-hours-a-day",
+ "text_hash": "a7c8ffa6c52914e3",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm a champion of boring technology.\"",
+   "match": "I'm a champion"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're using the phone to buy a thing so you can use the phone less?\"",
+   "match": "You're using"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"We're in the middle of nowhere, so there's no signal anyway,\" Priya said.",
+   "match": "We're in the middle of nowhere"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "But it's a start.",
+   "match": "it's a start"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's not possible.\"",
+   "match": "That's not possible"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "That night, Maya ran into Mr. Daniels on the stairs.",
+   "match": "That night"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"My thumb actually hurts,\" she said.",
+   "match": "My thumb"
+  },
+  {
+   "code": "PPO",
+   "sentence": "She told him about the plan.",
+   "match": "told him about the plan"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "On Sunday morning, Maya's phone buzzed with a message: \"Your screen time last week was 9 hours a day.\"",
+   "match": "a message"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "She walked into the kitchen and showed it to Leo, who was making pancakes after a night shift.",
+   "match": "the kitchen"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Well, give it some nature instead.\"",
+   "match": "give it some nature"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"We're in the middle of nowhere, so there's no signal anyway,\" Priya said.",
+   "match": "there's no signal"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "She walked into the kitchen and showed it to Leo, who was making pancakes after a night shift.",
+   "match": "into the kitchen"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "Specifically, yours stays in the car.\"",
+   "match": "yours stays in the car"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Then they came to a fork in the trail, and nobody knew which way to go.",
+   "match": "nobody knew"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "His dog, Biscuit, was pulling on the leash like always.",
+   "match": "like always"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Very rare.",
+   "match": "Very rare"
+  },
+  {
+   "code": "COMP.EQ.as_as",
+   "sentence": "Her legs were burning, but she didn't mind the physical part as much as she thought she would.",
+   "match": "as much as she thought"
+  },
+  {
+   "code": "COMP.INFER",
+   "sentence": "\"You're using the phone to buy a thing so you can use the phone less?\"",
+   "match": "use the phone less"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He took out an old-fashioned flip phone.",
+   "match": "took out"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Maya turned the map around three times.",
+   "match": "turned the map around"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Honestly, it's not a shock,\" Leo said.",
+   "match": "it's not a shock"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"You watch videos at breakfast.",
+   "match": "You watch videos"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "It wants to scroll.\"",
+   "match": "It wants to scroll"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I think my attitude's changing.\"",
+   "match": "my attitude's changing"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "On Sunday morning, Maya's phone buzzed with a message: \"Your screen time last week was 9 hours a day.\"",
+   "match": "screen time last week was 9 hours a day"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She walked into the kitchen and showed it to Leo, who was making pancakes after a night shift.",
+   "match": "She walked into the kitchen"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She walked into the kitchen and showed it to Leo, who was making pancakes after a night shift.",
+   "match": "was making pancakes"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "It was the first time in months she had just watched something with her own eyes, and honestly, it was a real pleasure.",
+   "match": "she had just watched something"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "But if it does, I'll be the captain, and I'll bring a paper map.",
+   "match": "I'll be the captain"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "She was going to commit to it, at least for one day.",
+   "match": "was going to commit to it"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"You're using the phone to buy a thing so you can use the phone less?\"",
+   "match": "you can use the phone less"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "We should've gone left a long time ago.\"",
+   "match": "We should've gone left"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "But if it does, I'll be the captain, and I'll bring a paper map.",
+   "match": "I'll bring a paper map"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"Normally I'd take forty pictures right now,\" she said.",
+   "match": "I'd take forty pictures"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "We should've gone left a long time ago.\"",
+   "match": "should've gone left"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"We're in the middle of nowhere, so there's no signal anyway,\" Priya said.",
+   "match": "there's no signal"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya made a face, but she said yes.",
+   "match": "but she said yes"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I think my attitude's changing.\"",
+   "match": "I think my attitude's changing"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "But if it does, I'll be the captain, and I'll bring a paper map.",
+   "match": "if it does"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "You answer texts while you brush your teeth.\"",
+   "match": "while you brush your teeth"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "\"Isn't it rare to see one of those anymore?\"",
+   "match": "Isn't it rare to see one of those"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "Then they came to a fork in the trail, and nobody knew which way to go.",
+   "match": "which way to go"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"You're using the phone to buy a thing so you can use the phone less?\"",
+   "match": "to buy a thing"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "It wants to scroll.\"",
+   "match": "wants to scroll"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"I'd advise you to try it,\" Mr. Daniels said.",
+   "match": "advise you to try it"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"Just avoid checking it first thing in the morning.",
+   "match": "avoid checking it"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Priya was eating a very organized salad.",
+   "match": "organized salad"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "She walked into the kitchen and showed it to Leo, who was making pancakes after a night shift.",
+   "match": "Leo, who was making pancakes"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "She walked into the kitchen and showed it to Leo, who was making pancakes after a night shift.",
+   "match": "Leo, who was making pancakes"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "That's the creek we passed.",
+   "match": "the creek we passed"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Come hiking with me on Saturday,\" Priya said.",
+   "match": "Come hiking with me"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"You watch videos at breakfast.",
+   "match": "You watch videos"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "She gave Maya the paper map.",
+   "match": "gave Maya the paper map"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "She walked into the kitchen and showed it to Leo, who was making pancakes after a night shift.",
+   "match": "showed it to Leo"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "It's coming tomorrow.\" Leo laughed.",
+   "match": "Leo laughed"
+  }
+ ]
+}

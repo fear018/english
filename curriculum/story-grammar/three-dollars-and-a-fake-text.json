@@ -1,0 +1,246 @@
+{
+ "id": "three-dollars-and-a-fake-text",
+ "text_hash": "d9fc36101b3fe5bf",
+ "items": [
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're always broke,\" Maya said.",
+   "match": "You're always broke"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"You're always broke,\" Maya said.",
+   "match": "always"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's three dollars.\"",
+   "match": "It's three dollars"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Sam stood in the kitchen, staring at his cell phone like it had just insulted him.",
+   "match": "the kitchen"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "She was running late, as usual, and hopping around looking for her other shoe.",
+   "match": "her other shoe"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Sam stood in the kitchen, staring at his cell phone like it had just insulted him.",
+   "match": "in the kitchen"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Sam stood in the kitchen, staring at his cell phone like it had just insulted him.",
+   "match": "Sam stood in the kitchen"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She was running late, as usual, and hopping around looking for her other shoe.",
+   "match": "She was running late"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He had ordered them online, forty bucks on sale, and he'd been saving for weeks.",
+   "match": "He had ordered them online"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "He had ordered them online, forty bucks on sale, and he'd been saving for weeks.",
+   "match": "he'd been saving for weeks"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "There was a link.",
+   "match": "There was a link"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a link.",
+   "match": "There was a link"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's three dollars.\"",
+   "match": "It's three dollars"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Maya, I think I have a financial crisis,\" he said.",
+   "match": "I think I have a financial crisis"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It says 'delivery-help-now dot co.'\"",
+   "match": "It says"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"Maya, I think I have a financial crisis,\" he said.",
+   "match": "I think I have a financial crisis"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya opened the door, and there was Mr. Daniels with Biscuit, holding Leo's casserole dish.",
+   "match": "and there was Mr. Daniels"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"No, this is different.",
+   "match": "this is different"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Sam stood in the kitchen, staring at his cell phone like it had just insulted him.",
+   "match": "stood"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"No, this is different.",
+   "match": "this is different"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He had ordered them online, forty bucks on sale, and he'd been saving for weeks.",
+   "match": "He had ordered them"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "It's a whole campaign, and it's really widespread.",
+   "match": "really widespread"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "A spokesman for the post office said they'd never ask for a fee by text.",
+   "match": "never ask for a fee"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "A real company wouldn't require you to pay over text.",
+   "match": "A real company wouldn't require you"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Now a text said: \"Our delivery agent couldn't drop off your package.",
+   "match": "couldn't drop off your package"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "I can assure you, these people are good at it.",
+   "match": "I can assure you"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "Here, I'll demonstrate.\"",
+   "match": "I'll demonstrate"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "\"Forgive me for laughing, but I would've paid it too.\"",
+   "match": "I would've paid it too"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Now a text said: \"Our delivery agent couldn't drop off your package.",
+   "match": "drop off your package"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"First, look at the number.",
+   "match": "look at the number"
+  },
+  {
+   "code": "IMP.be.AFF",
+   "sentence": "\"Don't feel bad.",
+   "match": "Don't feel bad"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why not?\" Sam asked.",
+   "match": "Why not?"
+  },
+  {
+   "code": "INTF.why_not",
+   "sentence": "\"Why not?\" Sam asked.",
+   "match": "Why not?"
+  },
+  {
+   "code": "VG",
+   "sentence": "She was running late, as usual, and hopping around looking for her other shoe.",
+   "match": "hopping around looking for her other shoe"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Forgive me for laughing, but I would've paid it too.\"",
+   "match": "for laughing"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Maya opened the door, and there was Mr. Daniels with Biscuit, holding Leo's casserole dish.",
+   "match": "holding Leo's casserole dish"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "A real company wouldn't require you to pay over text.",
+   "match": "require you to pay"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "Sam stood in the kitchen, staring at his cell phone like it had just insulted him.",
+   "match": "like it had just insulted him"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "A spokesman for the post office said they'd never ask for a fee by text.",
+   "match": "said they'd never ask for a fee"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Because it's fraud.",
+   "match": "Because it's fraud"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "\"That's what I was thinking.\"",
+   "match": "That's what I was thinking"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"Is that a delivery text?",
+   "match": "Is that a delivery text?"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "Here, I'll demonstrate.\"",
+   "match": "Here, I'll demonstrate"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"I think I need one of these for my own phone,\" she said.",
+   "match": "I need one of these"
+  },
+  {
+   "code": "MD.need.AFF",
+   "sentence": "\"I think I need one of these for my own phone,\" she said.",
+   "match": "I need one of these"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "Here, I'll demonstrate.\"",
+   "match": "I'll demonstrate"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"So nothing's wrong.\"",
+   "match": "nothing's wrong"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No, this is different.",
+   "match": "No, this is different"
+  }
+ ]
+}

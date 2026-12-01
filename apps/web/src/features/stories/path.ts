@@ -1,6 +1,6 @@
 import { STORY_LEVELS, type StoryLevel, type StorySummary } from '@engt/shared';
 
-/** Topic blocks of the reading path, in the same order as the speaking units. */
+/** Topic blocks of the reading path, in the same order as the topic units. */
 export const TOPIC_BLOCKS = [
   { title: 'Everyday life', lastUnit: 5 },
   { title: 'People, travel and goals', lastUnit: 10 },
@@ -14,13 +14,13 @@ export interface PathStep {
   level: StoryLevel;
   block: string;
   stories: StorySummary[];
-  /** Stories of this step retold at least once. */
-  retold: number;
+  /** Stories of this step marked as read. */
+  read: number;
 }
 
 export interface ReadingPath {
   steps: PathStep[];
-  /** First story along the path that has not been retold yet. */
+  /** First story along the path that has not been read yet. */
   next: StorySummary | null;
   /** Step number of `next`. */
   nextStep: number | null;
@@ -48,12 +48,12 @@ export function buildReadingPath(stories: StorySummary[]): ReadingPath {
         level,
         block: block.title,
         stories: items,
-        retold: items.filter((s) => s.retells > 0).length,
+        read: items.filter((s) => s.readAt !== null).length,
       });
     });
   }
   for (const step of steps) {
-    const next = step.stories.find((s) => s.retells === 0);
+    const next = step.stories.find((s) => s.readAt === null);
     if (next) return { steps, next, nextStep: step.number };
   }
   return { steps, next: null, nextStep: null };

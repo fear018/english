@@ -1,0 +1,271 @@
+{
+ "id": "wrong-field-right-team",
+ "text_hash": "44ea547302ede3a0",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"Well, I'm feeling optimistic.",
+   "match": "I'm feeling optimistic"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're late to everything,\" Priya said.",
+   "match": "You're late to everything"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"We're one player short.",
+   "match": "We're one player short"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's free.\"",
+   "match": "It's free"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Are you accusing me of being late?\"",
+   "match": "accusing me of being late"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"Is this where the rugby thing is?\" she asked.",
+   "match": "Is this where the rugby thing is"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"There's a beginner league for adults.\"",
+   "match": "a beginner league for adults"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"Registration closes at six tonight.\"",
+   "match": "Registration closes at six tonight"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "Maya watched a documentary about rugby on some sports channel Sunday night, and by Monday morning she was genuinely inspired.",
+   "match": "some sports channel"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There's no trap.",
+   "match": "There's no trap"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody could catch him, and he scored.",
+   "match": "Nobody could catch him"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "\"Registration closes at six tonight.\"",
+   "match": "at six tonight"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "She frequently had to rescue Maya from deadlines, so she was already sending her the link.",
+   "match": "frequently"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Maya was so relieved.",
+   "match": "so relieved"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Never seen it here.\"",
+   "match": "Never seen it here"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "When she asked her brother Sam to join too, he groaned.",
+   "match": "join too"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She held the ball out like a sandwich, and a woman named Rosa took her down in about two seconds.",
+   "match": "took her down"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"Registration closes at six tonight.\"",
+   "match": "Registration closes"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Registration closes at six tonight.\"",
+   "match": "Registration closes"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"Well, I'm feeling optimistic.",
+   "match": "I'm feeling optimistic"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "There was litter everywhere and a rusty steel goalpost.",
+   "match": "There was litter everywhere"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Saturday, Maya left late, of course.",
+   "match": "Maya left late"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "A bunch of teens were kicking a soccer ball around.",
+   "match": "were kicking a soccer ball around"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "She hadn't gained an inch.",
+   "match": "She hadn't gained an inch"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll do it at lunch.\"",
+   "match": "I'll do it at lunch"
+  },
+  {
+   "code": "TA.FUTPRG.AFF",
+   "sentence": "\"I'm going to assign you to wing.",
+   "match": "I'm going to assign you to wing"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I'm going to play rugby,\" she told Priya at work.",
+   "match": "to play rugby"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "She frequently had to rescue Maya from deadlines, so she was already sending her the link.",
+   "match": "had to rescue Maya"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "When she asked her brother Sam to join too, he groaned.",
+   "match": "asked her brother Sam to join"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "Maya lay there looking at the sky.",
+   "match": "lay there looking at the sky"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Are you accusing me of being late?\"",
+   "match": "of being late"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Catch the ball, run, don't drop it.",
+   "match": "Catch the ball, run"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I'm going to play rugby,\" she told Priya at work.",
+   "match": "I'm going to play rugby"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"I can't turn my head,\" he said.",
+   "match": "I can't turn my head"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Nobody could catch him, and he scored.",
+   "match": "could catch him"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll do it at lunch.\"",
+   "match": "I'll do it"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "I'd love to, but I'm broke.\"",
+   "match": "I'd love to"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's a beginner league for adults.\"",
+   "match": "There's a beginner league"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya watched a documentary about rugby on some sports channel Sunday night, and by Monday morning she was genuinely inspired.",
+   "match": "and by Monday morning she was"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "The email said the venue was Pecan Field, but she typed in the wrong address and ended up at an old park by the creek.",
+   "match": "The email said the venue was Pecan Field"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When she asked her brother Sam to join too, he groaned.",
+   "match": "When she asked her brother Sam to join too"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "I'd love to, but I'm broke.\"",
+   "match": "but I'm broke"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "The email said the venue was Pecan Field, but she typed in the wrong address and ended up at an old park by the creek.",
+   "match": "The email said the venue was Pecan Field"
+  },
+  {
+   "code": "INDSP.tell",
+   "sentence": "\"I'm going to play rugby,\" she told Priya at work.",
+   "match": "she told Priya at work"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "Okay, what's the trap?\"",
+   "match": "what's the trap"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Is this where the rugby thing is?\" she asked.",
+   "match": "Is this where the rugby thing is"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Maya was so relieved.",
+   "match": "Maya was so relieved"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya watched a documentary about rugby on some sports channel Sunday night, and by Monday morning she was genuinely inspired.",
+   "match": "Maya watched a documentary"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "On Saturday, Maya left late, of course.",
+   "match": "Maya left late"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Someone passed him the ball, and he just ran.",
+   "match": "Someone passed him the ball"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "Sam was already there, sitting on the grass with a bag of chips, and the coach was just blowing her whistle.",
+   "match": "Sam was already there, sitting on the grass"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Maya watched a documentary about rugby on some sports channel Sunday night, and by Monday morning she was genuinely inspired.",
+   "match": "inspired"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"Is this where the rugby thing is?\" she asked.",
+   "match": "Is this where the rugby thing is"
+  }
+ ]
+}

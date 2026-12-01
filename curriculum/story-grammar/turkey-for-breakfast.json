@@ -1,0 +1,306 @@
+{
+ "id": "turkey-for-breakfast",
+ "text_hash": "1ac49422bf883d68",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"That's not very conventional, but I'm in.\"",
+   "match": "I'm in"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's the thought that counts.\"",
+   "match": "It's the thought"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Mr. Daniels was on his porch with his coffee and his dog, Biscuit.",
+   "match": "Mr. Daniels was on his porch"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Biscuit followed them like a shadow.",
+   "match": "followed them"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is tragic,\" she whispered to it.",
+   "match": "This is tragic"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Come on, let's tackle this.\"",
+   "match": "let's tackle this"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Leo had prepped everything before work and left an extensive list on the fridge.",
+   "match": "an extensive list"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The turkey was still on the counter, cold and sad.",
+   "match": "The turkey"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Leo had prepped everything before work and left an extensive list on the fridge.",
+   "match": "on the fridge"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody panic.\"",
+   "match": "Nobody panic"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "He was so tired he could barely function.",
+   "match": "so tired"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "\"Honestly, I don't care.",
+   "match": "Honestly"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "But if we cut it into pieces, it'll cook way faster.",
+   "match": "faster"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"This is the best turkey I've ever had, and I didn't even make it.\"",
+   "match": "the best turkey"
+  },
+  {
+   "code": "COMP.even_JJR.RBR",
+   "sentence": "But if we cut it into pieces, it'll cook way faster.",
+   "match": "way faster"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "He was so tired he could barely function.",
+   "match": "so tired he could barely function"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya jumped out of bed.",
+   "match": "jumped out"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He put his cup down.",
+   "match": "put his cup down"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Her brother Sam wandered in from the living room, where he'd been sleeping on the couch.",
+   "match": "wandered in from the living room"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"This is tragic,\" she whispered to it.",
+   "match": "This is tragic"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "And I have about an hour.\"",
+   "match": "I have about an hour"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Whole, that takes four hours.",
+   "match": "that takes four hours"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The plan was fairly simple.",
+   "match": "The plan was fairly simple"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She set one alarm.",
+   "match": "She set one alarm"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Leo had prepped everything before work and left an extensive list on the fridge.",
+   "match": "Leo had prepped everything"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Her brother Sam wandered in from the living room, where he'd been sleeping on the couch.",
+   "match": "he'd been sleeping on the couch"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Her brother Sam wandered in from the living room, where he'd been sleeping on the couch.",
+   "match": "he'd been sleeping on the couch"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"This is the best turkey I've ever had, and I didn't even make it.\"",
+   "match": "I've ever had"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll be fine.\"",
+   "match": "I'll be fine"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Maya's only job was to put the turkey in the oven at three a.m. \"Set two alarms,\" he said.",
+   "match": "to put the turkey in the oven"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Is it safe to cook it that fast?\" Maya asked.",
+   "match": "Is it safe to cook it"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "She could already see Leo walking in after twelve hours at work, absolutely furious.",
+   "match": "after twelve hours at work"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Maya's only job was to put the turkey in the oven at three a.m. \"Set two alarms,\" he said.",
+   "match": "Set two alarms"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Come on, let's tackle this.\"",
+   "match": "let's tackle this"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Leo had a night shift at the ER and wouldn't get home until seven in the morning.",
+   "match": "wouldn't get home"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "She could already see Leo walking in after twelve hours at work, absolutely furious.",
+   "match": "could already see"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "But if we cut it into pieces, it'll cook way faster.",
+   "match": "it'll cook"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There was a long pause.",
+   "match": "There was a long pause"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya loved Thanksgiving, but this year it was a problem.",
+   "match": "but"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "But if we cut it into pieces, it'll cook way faster.",
+   "match": "if we cut it into pieces"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Leo had a night shift at the ER and wouldn't get home until seven in the morning.",
+   "match": "until seven"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Leo had a night shift at the ER and wouldn't get home until seven in the morning.",
+   "match": "until seven in the morning"
+  },
+  {
+   "code": "PP.it_to_do.AFF",
+   "sentence": "\"Is it safe to cook it that fast?\" Maya asked.",
+   "match": "Is it safe to cook it that fast"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "By 8:30, they were all sitting around the table.",
+   "match": "sitting around the table"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Then he launched into a story about the year his oven died and his family ate Thanksgiving dinner at a gas station.",
+   "match": "the year his oven died"
+  },
+  {
+   "code": "RBREL",
+   "sentence": "Then he launched into a story about the year his oven died and his family ate Thanksgiving dinner at a gas station.",
+   "match": "the year his oven died"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Her brother Sam wandered in from the living room, where he'd been sleeping on the couch.",
+   "match": "where he'd been sleeping on the couch"
+  },
+  {
+   "code": "RBREL.NR",
+   "sentence": "Her brother Sam wandered in from the living room, where he'd been sleeping on the couch.",
+   "match": "where he'd been sleeping on the couch"
+  },
+  {
+   "code": "EXCL.how",
+   "sentence": "\"I'm broke, but I brought this.\"",
+   "match": "I'm broke, but I brought this"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "The plan was fairly simple.",
+   "match": "The plan was fairly simple"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Leo had prepped everything before work and left an extensive list on the fridge.",
+   "match": "Leo had prepped everything"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Sorry to interrupt, but why is there a turkey in pieces?\"",
+   "match": "why is there a turkey in pieces"
+  },
+  {
+   "code": "INT.how_JJ.RB",
+   "sentence": "\"How big is the emergency?\"",
+   "match": "How big is the emergency"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Why does it smell like turkey, and why is Mr. Daniels in my kitchen?\" Maya told him everything, wincing the whole time.",
+   "match": "wincing the whole time"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Leo smiled.",
+   "match": "Leo smiled"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I'm aware of my reputation,\" Maya said.",
+   "match": "I'm aware of my reputation"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "She could already see Leo walking in after twelve hours at work, absolutely furious.",
+   "match": "see Leo walking in"
+  },
+  {
+   "code": "PERC.VG",
+   "sentence": "She could already see Leo walking in after twelve hours at work, absolutely furious.",
+   "match": "see Leo walking in"
+  },
+  {
+   "code": "MD.have_got_to.AFF",
+   "sentence": "\"Mr. Daniels, I need a huge favor.\"",
+   "match": "I need a huge favor"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "\"I'm aware of my reputation,\" Maya said.",
+   "match": "Maya said"
+  }
+ ]
+}

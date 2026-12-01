@@ -1,0 +1,246 @@
+{
+ "id": "chili-war-on-elm-street",
+ "text_hash": "d86666d2574dece7",
+ "items": [
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Every October, the neighborhood has a chili cook-off on Elm Street.",
+   "match": "the neighborhood has a chili cook-off"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Every October, the neighborhood has a chili cook-off on Elm Street.",
+   "match": "a chili cook-off"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Every October, the neighborhood has a chili cook-off on Elm Street.",
+   "match": "the neighborhood"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Every October, the neighborhood has a chili cook-off on Elm Street.",
+   "match": "on Elm Street"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "This year, Leo filled out the entry form the first day it came out.",
+   "match": "came out"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "This year, Leo filled out the entry form the first day it came out.",
+   "match": "filled out the entry form"
+  },
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Cooking is his passion, and he'd been working on his recipe for weeks.",
+   "match": "he'd been working on his recipe"
+  },
+  {
+   "code": "VG",
+   "sentence": "Cooking is his passion, and he'd been working on his recipe for weeks.",
+   "match": "Cooking is his passion"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you do me a favor?",
+   "match": "Can you do me a favor"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Taste this and tell me the truth.\"",
+   "match": "tell me the truth"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Taste this and tell me the truth.\"",
+   "match": "Taste this and tell me the truth"
+  },
+  {
+   "code": "CC",
+   "sentence": "Taste this and tell me the truth.\"",
+   "match": "Taste this and tell me"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Taste this and tell me the truth.\"",
+   "match": "tell me the truth"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "That's really good.",
+   "match": "really good"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's really good.",
+   "match": "That's really good"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What's in it?\"",
+   "match": "What's in it"
+  },
+  {
+   "code": "QUANT.little",
+   "sentence": "\"Beef, beans, smoked peppers, dark chocolate, and a little beer.",
+   "match": "a little beer"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "That sounds weird, but it works.\"",
+   "match": "That sounds weird"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "This wooden spoon is my secret weapon,\" Leo said.",
+   "match": "This wooden spoon"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "This wooden spoon is my secret weapon,\" Leo said.",
+   "match": "my secret weapon"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "The next day, they went to sign in at the entry table.",
+   "match": "to sign in"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Mr. Daniels was already there, and Biscuit was lying at his feet.",
+   "match": "Biscuit was lying at his feet"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Mr. Daniels was already there, and Biscuit was lying at his feet.",
+   "match": "Mr. Daniels was already there"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"He's my biggest competitor.\"",
+   "match": "my biggest competitor"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's my biggest competitor.\"",
+   "match": "He's my biggest competitor"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No chocolate, no fancy stuff.\"",
+   "match": "No chocolate, no fancy stuff"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm old-fashioned.",
+   "match": "I'm old-fashioned"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Starting now, we're enemies,\" Leo said.",
+   "match": "Starting now, we're enemies"
+  },
+  {
+   "code": "PP.we_are",
+   "sentence": "\"Starting now, we're enemies,\" Leo said.",
+   "match": "we're enemies"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's dark, and kind of bitter.",
+   "match": "It's dark"
+  },
+  {
+   "code": "TO.VV_not_to_do",
+   "sentence": "She carried the pots, set up the table, and tried not to spill anything.",
+   "match": "tried not to spill anything"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "She carried the pots, set up the table, and tried not to spill anything.",
+   "match": "anything"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"I would never,\" Maya said.",
+   "match": "I would never"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"I would never,\" Maya said.",
+   "match": "I would never"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Maybe he could smell the food and knew he had to be good.",
+   "match": "he could smell the food"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Maybe he could smell the food and knew he had to be good.",
+   "match": "he had to be good"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "Maybe he could smell the food and knew he had to be good.",
+   "match": "knew he had to be good"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "While they waited for the results, Maya walked over to Mr. Daniels' table and got a small bowl.",
+   "match": "While they waited for the results"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "She tried to analyze it like a detective.",
+   "match": "tried to analyze it"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's something in here,\" she said.",
+   "match": "There's something in here"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "The prize was a big trophy shaped like a red pepper, and Leo and Mr. Daniels both looked at it.",
+   "match": "a big trophy shaped like a red pepper"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "\"I think it should live at my house,\" Mr. Daniels said.",
+   "match": "it should live at my house"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"Or mine,\" Leo said.",
+   "match": "Or mine"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "Mr. Daniels also had another idea.",
+   "match": "another idea"
+  },
+  {
+   "code": "INTF.why_don't_you",
+   "sentence": "Why don't you come over on Sundays and we'll cook together?\"",
+   "match": "Why don't you come over on Sundays"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "Why don't you come over on Sundays and we'll cook together?\"",
+   "match": "we'll cook together"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"But I'm bringing the chocolate.\"",
+   "match": "I'm bringing the chocolate"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "While they waited for the results, Maya walked over to Mr. Daniels' table and got a small bowl.",
+   "match": "walked over to Mr. Daniels' table"
+  }
+ ]
+}

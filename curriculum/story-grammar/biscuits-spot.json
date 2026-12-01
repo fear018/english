@@ -1,0 +1,311 @@
+{
+ "id": "biscuits-spot",
+ "text_hash": "5c28bce764fa1a8c",
+ "items": [
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya's goal for this year was pretty simple: learn something new that had nothing to do with work.",
+   "match": "goal for this year was pretty simple"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "So in January, she signed up for a night class at the community college.",
+   "match": "the community college"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "So in January, she signed up for a night class at the community college.",
+   "match": "a night class"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "So in January, she signed up for a night class at the community college.",
+   "match": "at the community college"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a city rule.",
+   "match": "It's a city rule"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya loved the class.",
+   "match": "Maya loved the class"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "On the first night, her teacher, Ms. Ortiz, said, \"Your final project is to pick one problem in your neighborhood and analyze it.",
+   "match": "Your final project is to pick one problem"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "On the first night, her teacher, Ms. Ortiz, said, \"Your final project is to pick one problem in your neighborhood and analyze it.",
+   "match": "is to pick one problem"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "So in January, she signed up for a night class at the community college.",
+   "match": "signed up for a night class"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "So in January, she signed up for a night class at the community college.",
+   "match": "signed up for a night class"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya loved the class.",
+   "match": "Maya loved the class"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "But she was having difficulty picking a project.",
+   "match": "she was having difficulty picking a project"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya's goal for this year was pretty simple: learn something new that had nothing to do with work.",
+   "match": "had nothing to do with work"
+  },
+  {
+   "code": "TO.thing_to_do",
+   "sentence": "Maya's goal for this year was pretty simple: learn something new that had nothing to do with work.",
+   "match": "something new that had nothing to do with work"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "But she was having difficulty picking a project.",
+   "match": "difficulty picking a project"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "It was called Intro to Urban Design.",
+   "match": "It was called Intro to Urban Design"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Make it real.",
+   "match": "Make it real"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No dream cities.\"",
+   "match": "No dream cities"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"It's very organized.\"",
+   "match": "very organized"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "Biscuit's been lying on the hot ground.",
+   "match": "Biscuit's been lying on the hot ground"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Mr. Daniels, can I ask you a favor?",
+   "match": "can I ask you a favor"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Mr. Daniels, can I ask you a favor?",
+   "match": "can I ask you a favor"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "But I'm going to grade you,\" he said.",
+   "match": "I'm going to grade you"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "I used to teach.\"",
+   "match": "I used to teach"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's no bench,\" he said.",
+   "match": "There's no bench"
+  },
+  {
+   "code": "CC",
+   "sentence": "Mr. Daniels offered to help, and he showed up with an old-fashioned clipboard and made tally marks.",
+   "match": "Mr. Daniels offered to help, and he showed up"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Mr. Daniels offered to help, and he showed up with an old-fashioned clipboard and made tally marks.",
+   "match": "offered to help"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Paper never runs out of battery,\" he said.",
+   "match": "Paper never runs out of battery"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "\"Paper never runs out of battery,\" he said.",
+   "match": "never runs out"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Maya's goal for this year was pretty simple: learn something new that had nothing to do with work.",
+   "match": "something new that had nothing to do"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody wants to wait there, so ridership stays low.",
+   "match": "Nobody wants to wait there"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "She was already on chapter four of the textbook, and she'd figured out that architecture wasn't only about fancy buildings.",
+   "match": "she'd figured out that architecture wasn't"
+  },
+  {
+   "code": "CL.that.OBJ",
+   "sentence": "She was already on chapter four of the textbook, and she'd figured out that architecture wasn't only about fancy buildings.",
+   "match": "figured out that architecture wasn't only about fancy buildings"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "It was about how people use a space.",
+   "match": "how people use a space"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "It was about how people use a space.",
+   "match": "how people use a space"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why aren't you sitting?\" she asked.",
+   "match": "Why aren't you sitting"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "Someone from city management is coming tonight.\"",
+   "match": "Someone from city management is coming tonight"
+  },
+  {
+   "code": "TA.FUTPRG.AFF",
+   "sentence": "Someone from city management is coming tonight.\"",
+   "match": "is coming tonight"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"I'll drive exactly the speed limit,\" he said.",
+   "match": "I'll drive exactly the speed limit"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll drive exactly the speed limit,\" he said.",
+   "match": "I'll drive"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Maya could barely breathe, but she walked up anyway.",
+   "match": "could barely breathe"
+  },
+  {
+   "code": "RB.NEG.QU",
+   "sentence": "Maya could barely breathe, but she walked up anyway.",
+   "match": "barely breathe"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Her friend Priya, being Priya, made a spreadsheet.",
+   "match": "being Priya"
+  },
+  {
+   "code": "VG",
+   "sentence": "Her friend Priya, being Priya, made a spreadsheet.",
+   "match": "being Priya"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "But I'm going to grade you,\" he said.",
+   "match": "But I'm going to grade you"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Nobody wants to wait there, so ridership stays low.",
+   "match": "so ridership stays low"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "No bench, so fewer riders, so no bench.\"",
+   "match": "fewer riders"
+  },
+  {
+   "code": "TAG.AFF",
+   "sentence": "\"Do you have numbers to back that up?\"",
+   "match": "Do you have numbers to back that up"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "I think this stop is my project.\"",
+   "match": "this stop"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is my primary user,\" Maya said.",
+   "match": "This is my primary user"
+  },
+  {
+   "code": "PPO",
+   "sentence": "One night, Maya showed Priya the numbers.",
+   "match": "showed Priya the numbers"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "One night, Maya showed Priya the numbers.",
+   "match": "showed Priya the numbers"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Biscuit looked at Maya like he agreed.",
+   "match": "Biscuit looked at Maya like he agreed"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "On presentation night, Maya left late, as usual.",
+   "match": "as usual"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Why aren't you sitting?\" she asked.",
+   "match": "you sitting"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "Mr. Daniels offered to help, and he showed up with an old-fashioned clipboard and made tally marks.",
+   "match": "old-fashioned clipboard"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Ten minutes later, he pulled up in his old Buick with Biscuit in the back seat.",
+   "match": "pulled up"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He was standing in the sun with Biscuit.",
+   "match": "He was standing"
+  },
+  {
+   "code": "MD.MD_PF.AFF",
+   "sentence": "The cutoff is forty riders a day, and we only get thirty-one.\"",
+   "match": "we only get thirty-one"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "\"Every good project needs one strong element,\" Ms. Ortiz told her.",
+   "match": "Every good project needs one strong element"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Mr. Daniels, can I ask you a favor?",
+   "match": "can I ask you"
+  }
+ ]
+}

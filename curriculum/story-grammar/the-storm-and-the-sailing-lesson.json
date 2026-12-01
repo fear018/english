@@ -1,0 +1,231 @@
+{
+ "id": "the-storm-and-the-sailing-lesson",
+ "text_hash": "9df9fac7c376265c",
+ "items": [
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had booked a sailing lesson for Saturday morning.",
+   "match": "had booked"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had booked a sailing lesson for Saturday morning.",
+   "match": "a sailing lesson"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had booked a sailing lesson for Saturday morning.",
+   "match": "for Saturday morning"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It was a birthday treat for her brother, Sam.",
+   "match": "It was a birthday treat"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "It was a birthday treat for her brother, Sam.",
+   "match": "It was a birthday treat"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "It was a birthday treat for her brother, Sam.",
+   "match": "her brother"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's 21, he's in college, and he's always broke, so a free gift was the best kind.",
+   "match": "He's 21"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "He's 21, he's in college, and he's always broke, so a free gift was the best kind.",
+   "match": "he's always broke"
+  },
+  {
+   "code": "CC",
+   "sentence": "He's 21, he's in college, and he's always broke, so a free gift was the best kind.",
+   "match": "and he's always broke"
+  },
+  {
+   "code": "VG.N_VG",
+   "sentence": "\"We've got a string of storms coming.",
+   "match": "storms coming"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way.",
+   "match": "No way"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Half the ER has the flu.\"",
+   "match": "Half the ER has the flu"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "The sailing school had just announced on their website that all Saturday lessons were canceled.",
+   "match": "were canceled"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "You could move to Sunday if you wanted.",
+   "match": "You could move to Sunday"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "You could move to Sunday if you wanted.",
+   "match": "if you wanted"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm in such a bad mood now.\"",
+   "match": "I'm in such a bad mood"
+  },
+  {
+   "code": "RBDEG.such_JJ",
+   "sentence": "I'm in such a bad mood now.\"",
+   "match": "such a bad mood"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Take Sunday,\" Leo said.",
+   "match": "Take Sunday"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"It's supposed to be sunny.\"",
+   "match": "to be sunny"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "But what are we gonna do tomorrow?\"",
+   "match": "what are we gonna do"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "But what are we gonna do tomorrow?\"",
+   "match": "are we gonna do"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Sam showed up that afternoon with a bag of dirty laundry.",
+   "match": "showed up"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Sam showed up that afternoon with a bag of dirty laundry.",
+   "match": "that afternoon"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When Maya told him the news, he looked really bummed.",
+   "match": "When Maya told him the news"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "When Maya told him the news, he looked really bummed.",
+   "match": "told him the news"
+  },
+  {
+   "code": "PPO",
+   "sentence": "When Maya told him the news, he looked really bummed.",
+   "match": "told him"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "When Maya told him the news, he looked really bummed.",
+   "match": "he looked really bummed"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "When Maya told him the news, he looked really bummed.",
+   "match": "really bummed"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "I've been practicing knots all week, you know.\"",
+   "match": "I've been practicing"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm making chili.",
+   "match": "I'm making chili"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You two are on chopping duty.\"",
+   "match": "You two are on chopping duty"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"If you want to eat, yes.\"",
+   "match": "want to eat"
+  },
+  {
+   "code": "WH.-ever",
+   "sentence": "Whoever chopped their onions faster won, and Leo was the judge.",
+   "match": "Whoever chopped their onions"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Whoever chopped their onions faster won, and Leo was the judge.",
+   "match": "faster"
+  },
+  {
+   "code": "QUANT.little",
+   "sentence": "\"My secret addition is a little chocolate,\" Leo said.",
+   "match": "a little chocolate"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Later, they sat on the couch with Maya's laptop while the thunder rumbled outside.",
+   "match": "while the thunder rumbled outside"
+  },
+  {
+   "code": "VG",
+   "sentence": "\"Skiing is extremely expensive, Sam.\"",
+   "match": "Skiing is extremely expensive"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Okay, you've convinced me,\" Maya said.",
+   "match": "you've convinced me"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Meanwhile, I'll be here, working.\"",
+   "match": "I'll be here"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "Their instructor showed Sam how to hold the rope.",
+   "match": "how to hold the rope"
+  },
+  {
+   "code": "INDQ.ask.etc",
+   "sentence": "Their instructor showed Sam how to hold the rope.",
+   "match": "showed Sam how to hold the rope"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everybody falls in once.\"",
+   "match": "Everybody"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Maya was laughing so hard she couldn't talk.",
+   "match": "was laughing"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Maya was laughing so hard she couldn't talk.",
+   "match": "so hard she couldn't talk"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Worth it,\" Sam said, dripping.",
+   "match": "dripping"
+  }
+ ]
+}

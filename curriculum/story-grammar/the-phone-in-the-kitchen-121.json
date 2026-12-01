@@ -1,0 +1,201 @@
+{
+ "id": "the-phone-in-the-kitchen-121",
+ "text_hash": "ab2d5c725776a73b",
+ "items": [
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had a problem, and the problem was her phone.",
+   "match": "a problem"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya had a problem, and the problem was her phone.",
+   "match": "the problem"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya had a problem, and the problem was her phone.",
+   "match": "and the problem was her phone"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya had a problem, and the problem was her phone.",
+   "match": "the problem was her phone"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Every night, one video turned into three hours.",
+   "match": "one video turned into three hours"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She knew every prince, every princess, and every palace by name.",
+   "match": "She knew every prince"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya had a problem, and the problem was her phone.",
+   "match": "her phone"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Every night she told herself, \"Just one more video.\"",
+   "match": "told herself"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Lately, it had been all about a royal family in Europe.",
+   "match": "it had been all about"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Tuesday morning, Leo walked into her room in his scrubs.",
+   "match": "into her room in his scrubs"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's 8:15.\"",
+   "match": "It's 8:15"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"My primary problem is my phone.",
+   "match": "My primary problem is my phone"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way!\"",
+   "match": "No way"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "She jumped up.",
+   "match": "jumped up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "\"You were still watching that palace show when I left at 6:30 last night.",
+   "match": "You were still watching"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"You were still watching that palace show when I left at 6:30 last night.",
+   "match": "when I left at 6:30 last night"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"You were still watching that palace show when I left at 6:30 last night.",
+   "match": "that palace show"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I bet you didn't stop until midnight.\"",
+   "match": "I bet you didn't stop"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"It has forty episodes, Leo.",
+   "match": "It has forty episodes"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "And the narrative is really good.\"",
+   "match": "really good"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "I still have to analyze the test results.\"",
+   "match": "I still have to analyze"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"Maya, you look ill.\"",
+   "match": "you look ill"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm still in shock.\"",
+   "match": "I'm still in shock"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're awake.\"",
+   "match": "You're awake"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Charge it in the kitchen.",
+   "match": "Charge it in the kitchen"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "You'll have to get up to turn it off.\"",
+   "match": "You'll have to get up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "You'll have to get up to turn it off.\"",
+   "match": "turn it off"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "You'll have to get up to turn it off.\"",
+   "match": "to turn it off"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "\"That's so simple it's annoying.\"",
+   "match": "so simple it's annoying"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's so simple it's annoying.\"",
+   "match": "That's so simple"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "She lay in bed for a while, staring at the ceiling.",
+   "match": "staring at the ceiling"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Don't talk to me yet,\" Maya said.",
+   "match": "talk to me"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "They were walking around the neighborhood like they do every morning.",
+   "match": "like they do every morning"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I spent thirty years trying to educate teenagers about sleep.",
+   "match": "trying to educate"
+  },
+  {
+   "code": "COMP.JJS.RBS.est",
+   "sentence": "\"I'm your biggest supporter.\"",
+   "match": "your biggest supporter"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "She could watch one episode of the royal show on the couch, and then the phone went back to the kitchen.",
+   "match": "She could watch one episode"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "\"The princess runs away from the palace.\"",
+   "match": "runs away from the palace"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"So what happens in the show?\"",
+   "match": "what happens in the show"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"She probably wanted to get some sleep.\"",
+   "match": "some sleep"
+  }
+ ]
+}

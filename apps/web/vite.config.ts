@@ -16,8 +16,6 @@ export default defineConfig(({ mode }) => {
       strictPort: true,
       proxy: {
         '/api': { target: `http://${serverHost}:${serverPort}`, changeOrigin: true },
-        '/ws': { target: `ws://${serverHost}:${serverPort}`, ws: true },
-        '/media': { target: `http://${serverHost}:${serverPort}`, changeOrigin: true },
       },
     },
   };

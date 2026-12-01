@@ -1,0 +1,221 @@
+{
+ "id": "the-line-is-in",
+ "text_hash": "033092e74c636127",
+ "items": [
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Priya had been talking about pickleball for two weeks.",
+   "match": "had been talking"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Priya had been talking about pickleball for two weeks.",
+   "match": "about pickleball"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Half the nation plays it now,\" she told Maya at lunch.",
+   "match": "plays it"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's easy.",
+   "match": "It's easy"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's easy.",
+   "match": "It's easy"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "You'll love it.\"",
+   "match": "You'll love it"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "You'll love it.\"",
+   "match": "You'll love it"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Maya wasn't so sure.",
+   "match": "so sure"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Of course, she was late.",
+   "match": "she was late"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "But the new courts in their neighborhood were only five minutes from the apartment, so on Saturday she finally said yes.",
+   "match": "she finally said yes"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "But the new courts in their neighborhood were only five minutes from the apartment, so on Saturday she finally said yes.",
+   "match": "their neighborhood"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "But the new courts in their neighborhood were only five minutes from the apartment, so on Saturday she finally said yes.",
+   "match": "the new courts"
+  },
+  {
+   "code": "CC",
+   "sentence": "She ran up at 9:20 with her shoes untied, and Priya was already warming up.",
+   "match": "and Priya was already warming up"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "She ran up at 9:20 with her shoes untied, and Priya was already warming up.",
+   "match": "ran up"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "She ran up at 9:20 with her shoes untied, and Priya was already warming up.",
+   "match": "was already warming up"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're twenty minutes late.\"",
+   "match": "You're twenty minutes late"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I know, I know.",
+   "match": "I know"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "I only brought mine.\"",
+   "match": "brought mine"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Take this one,\" said a voice behind the fence.",
+   "match": "Take this one"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "It was Mr. Daniels, holding out a wooden paddle.",
+   "match": "holding out a wooden paddle"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "It was Mr. Daniels, holding out a wooden paddle.",
+   "match": "a wooden paddle"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Biscuit was lying in the shade next to him.",
+   "match": "next to him"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Everybody uses the fancy plastic ones now.\"",
+   "match": "Everybody uses"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm retired, Maya.",
+   "match": "I'm retired"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "What else am I gonna do?",
+   "match": "am I gonna do"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What else am I gonna do?",
+   "match": "What else am I gonna do"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Come on, let me get involved.",
+   "match": "let me get involved"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya missed the first six balls.",
+   "match": "missed the first six balls"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "You're standing like a statue.\"",
+   "match": "You're standing"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Priya kept hitting every ball to Maya's left side.",
+   "match": "kept hitting every ball"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why do you keep doing that?\"",
+   "match": "Why do you keep doing that"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Maya screamed so loud that two people on the next court looked over.",
+   "match": "so loud that two people on the next court looked over"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "A few minutes later, Maya hit a shot that landed right on the line.",
+   "match": "a shot that landed"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "I know what a line is.\"",
+   "match": "know what a line is"
+  },
+  {
+   "code": "INDQ.know.etc",
+   "sentence": "I know what a line is.\"",
+   "match": "know what a line is"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where's Biscuit?\"",
+   "match": "Where's Biscuit"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "Somebody should arrest that dog.\"",
+   "match": "Somebody should arrest"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Somebody should arrest that dog.\"",
+   "match": "that dog"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "Priya finally got the ball back, and it was covered in dog spit.",
+   "match": "it was covered in dog spit"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Nobody wanted to touch it, so they called the game a tie.",
+   "match": "wanted to touch it"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "\"The most important rule,\" Mr. Daniels said, \"is to have fun.",
+   "match": "The most important rule"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "\"The most important rule,\" Mr. Daniels said, \"is to have fun.",
+   "match": "is to have fun"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "I need a partner who doesn't fight me on the lines.\"",
+   "match": "a partner who doesn't fight me"
+  }
+ ]
+}

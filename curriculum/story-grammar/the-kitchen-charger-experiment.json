@@ -1,0 +1,206 @@
+{
+ "id": "the-kitchen-charger-experiment",
+ "text_hash": "030b349d1a578655",
+ "items": [
+  {
+   "code": "TA.PASTPFPRG.AFF",
+   "sentence": "Maya had been sleeping badly for two weeks.",
+   "match": "had been sleeping"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had been sleeping badly for two weeks.",
+   "match": "for two weeks"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Every night she'd get in bed, scroll \"for five minutes,\" and then look up and it was 1 a.m. By Thursday she was yawning through every meeting at the workplace, and her creativity was gone.",
+   "match": "she'd get in bed"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Every night she'd get in bed, scroll \"for five minutes,\" and then look up and it was 1 a.m. By Thursday she was yawning through every meeting at the workplace, and her creativity was gone.",
+   "match": "she was yawning"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Every night she'd get in bed, scroll \"for five minutes,\" and then look up and it was 1 a.m. By Thursday she was yawning through every meeting at the workplace, and her creativity was gone.",
+   "match": "her creativity was gone"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Every night she'd get in bed, scroll \"for five minutes,\" and then look up and it was 1 a.m. By Thursday she was yawning through every meeting at the workplace, and her creativity was gone.",
+   "match": "look up"
+  },
+  {
+   "code": "CC",
+   "sentence": "Every night she'd get in bed, scroll \"for five minutes,\" and then look up and it was 1 a.m. By Thursday she was yawning through every meeting at the workplace, and her creativity was gone.",
+   "match": "and then look up and it was 1 a.m."
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Every night she'd get in bed, scroll \"for five minutes,\" and then look up and it was 1 a.m. By Thursday she was yawning through every meeting at the workplace, and her creativity was gone.",
+   "match": "her creativity"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "She stared at a blank screen for an hour and couldn't even pick a button color.",
+   "match": "a blank screen"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Every night she'd get in bed, scroll \"for five minutes,\" and then look up and it was 1 a.m. By Thursday she was yawning through every meeting at the workplace, and her creativity was gone.",
+   "match": "the workplace"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She stared at a blank screen for an hour and couldn't even pick a button color.",
+   "match": "She stared at a blank screen"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "He pointed his spatula at her.",
+   "match": "He pointed his spatula at her"
+  },
+  {
+   "code": "PPO",
+   "sentence": "He pointed his spatula at her.",
+   "match": "at her"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"You look terrible,\" he said.",
+   "match": "You look terrible"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm in survival mode,\" Maya said.",
+   "match": "I'm in survival mode"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"I'm in survival mode,\" Maya said.",
+   "match": "I'm in survival mode"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I think you have a phone problem.",
+   "match": "I think you have a phone problem"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I think you have a phone problem.",
+   "match": "you have a phone problem"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Try charging it in the kitchen tonight.\"",
+   "match": "Try charging it in the kitchen tonight"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "\"Try charging it in the kitchen tonight.\"",
+   "match": "Try charging it"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya decided to look for advice on a sleep forum, on her phone, of course.",
+   "match": "decided to look for advice"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Maya decided to look for advice on a sleep forum, on her phone, of course.",
+   "match": "to look for advice"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "Let's do it.\"",
+   "match": "Let's do it"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "She dug an extension cord out of the mass of tangled cables behind the TV and set up a charging spot on the kitchen counter.",
+   "match": "dug an extension cord out"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "She dug an extension cord out of the mass of tangled cables behind the TV and set up a charging spot on the kitchen counter.",
+   "match": "tangled cables"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "I'm not even conscious of picking up my phone anymore.\"",
+   "match": "of picking up my phone"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "It's called your hand.",
+   "match": "It's called your hand"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "It was so quiet.",
+   "match": "so quiet"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Her head felt hot, like she had a fever, and her hand kept reaching for something that wasn't there.",
+   "match": "like she had a fever"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Her head felt hot, like she had a fever, and her hand kept reaching for something that wasn't there.",
+   "match": "something"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Her head felt hot, like she had a fever, and her hand kept reaching for something that wasn't there.",
+   "match": "something that wasn't there"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "Yeah, it's acceptable.\"",
+   "match": "it's acceptable"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "\"So, how's the experiment?\"",
+   "match": "how's the experiment"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Ten minutes, maximum, and you have to stand up.",
+   "match": "you have to stand up"
+  },
+  {
+   "code": "VP.SVOC.AFF",
+   "sentence": "Sitting makes it too comfortable.",
+   "match": "makes it too comfortable"
+  },
+  {
+   "code": "VG",
+   "sentence": "Standing up discourages you from staying all night.\"",
+   "match": "Standing up"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "\"I look up and it's actually the time I think it is.\"",
+   "match": "the time I think it is"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "That afternoon Maya came up with a whole new idea for the app, and her team loved it.",
+   "match": "came up with a whole new idea"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Just embrace the boredom,\" Leo said, flipping a pancake.",
+   "match": "flipping a pancake"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm embracing it,\" she said with her mouth full.",
+   "match": "I'm embracing it"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "three-days-seven-promises",
+ "text_hash": "02e6b9d135d0b99f",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm not a good dancer!\"",
+   "match": "I'm not a good dancer"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're standing in front of the photographer.\"",
+   "match": "You're standing in front of"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "Now they're walking around the fire.",
+   "match": "they're walking around the fire"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya had never been to an Indian wedding, so she said yes right away when Priya invited her to her cousin Anika's. Then she saw the schedule.",
+   "match": "her cousin Anika's"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Maya had never been to an Indian wedding, so she said yes right away when Priya invited her to her cousin Anika's. Then she saw the schedule.",
+   "match": "invited her"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's kind of old-fashioned, but they mean well.",
+   "match": "It's kind of old-fashioned"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's the most important element.",
+   "match": "That's the most important element"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya had never been to an Indian wedding, so she said yes right away when Priya invited her to her cousin Anika's. Then she saw the schedule.",
+   "match": "an Indian wedding"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Maya read the first line and ignored the rest.",
+   "match": "the first line"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "There wasn't any convenient parking, so she ran the last two blocks.",
+   "match": "There wasn't any convenient parking"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "At the reception, there were no alcoholic drinks, just mango lassi and about forty kinds of food.",
+   "match": "no alcoholic drinks"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya had never been to an Indian wedding, so she said yes right away when Priya invited her to her cousin Anika's. Then she saw the schedule.",
+   "match": "to an Indian wedding"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "Mine would be, like, 'Don't leave dishes in the sink.'\"",
+   "match": "Mine would be"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Nobody's checking!\"",
+   "match": "Nobody's checking"
+  },
+  {
+   "code": "PREF.each_other",
+   "sentence": "When Anika and her new husband finally smiled at each other, Maya started to cry.",
+   "match": "smiled at each other"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Then the wedding organizer, a really talented woman with a clipboard and a very calm voice, tapped her shoulder.",
+   "match": "a really talented woman"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Maya had never been to an Indian wedding, so she said yes right away when Priya invited her to her cousin Anika's. Then she saw the schedule.",
+   "match": "had never been"
+  },
+  {
+   "code": "COMP.the_the",
+   "sentence": "The brighter, the better.\"",
+   "match": "The brighter, the better"
+  },
+  {
+   "code": "COMP.JJS.RBS.most",
+   "sentence": "That's the most important element.",
+   "match": "the most important element"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "The next day, Maya showed up in a bright pink outfit, and of course she was late.",
+   "match": "showed up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's kind of old-fashioned, but they mean well.",
+   "match": "It's kind of old-fashioned"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "We know a very nice boy in Dallas.\"",
+   "match": "We know a very nice boy"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "My aunt lives in your neighborhood.",
+   "match": "My aunt lives in your neighborhood"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "That's why I'm sending you a summary.",
+   "match": "I'm sending you a summary"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The next day, Maya showed up in a bright pink outfit, and of course she was late.",
+   "match": "she was late"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Maya read the first line and ignored the rest.",
+   "match": "Maya read the first line"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "The groom's family was dancing down the street, and the groom was sitting on a white horse.",
+   "match": "was dancing down the street"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had never been to an Indian wedding, so she said yes right away when Priya invited her to her cousin Anika's. Then she saw the schedule.",
+   "match": "had never been to"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll text her.",
+   "match": "I'll text her"
+  },
+  {
+   "code": "TA.FUTPRG.AFF",
+   "sentence": "And I'm going back tomorrow.",
+   "match": "I'm going back tomorrow"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya wanted to film everything on her phone.",
+   "match": "wanted to film everything"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Wear something colored.",
+   "match": "Wear something colored"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Priya, I can't even get to work on time.\"",
+   "match": "I can't even get to work"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"Happiness has to go somewhere.\"",
+   "match": "Happiness has to go somewhere"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll text her.",
+   "match": "I'll text her"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "Mine would be, like, 'Don't leave dishes in the sink.'\"",
+   "match": "Mine would be"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "At the reception, there were no alcoholic drinks, just mango lassi and about forty kinds of food.",
+   "match": "there were no alcoholic drinks"
+  },
+  {
+   "code": "CC",
+   "sentence": "Maya had never been to an Indian wedding, so she said yes right away when Priya invited her to her cousin Anika's. Then she saw the schedule.",
+   "match": "so she said yes"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When Anika and her new husband finally smiled at each other, Maya started to cry.",
+   "match": "When Anika and her new husband finally smiled"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "Just as she turned the corner, a sudden burst of drums hit her.",
+   "match": "Just as she turned the corner"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"I'll think about it,\" she said, and the woman looked thrilled.",
+   "match": "the woman looked thrilled"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya had never been to an Indian wedding, so she said yes right away when Priya invited her to her cousin Anika's. Then she saw the schedule.",
+   "match": "she saw the schedule"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "Priya's aunt handed her a tissue.",
+   "match": "handed her a tissue"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "\"Why not?",
+   "match": "Why not"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "Who are you"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"Who are you, and what did you do with Maya?\"",
+   "match": "what did you do with Maya"
+  },
+  {
+   "code": "INT.how",
+   "sentence": "How was it?\"",
+   "match": "How was it"
+  }
+ ]
+}

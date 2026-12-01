@@ -1,0 +1,261 @@
+{
+ "id": "thats-not-a-button-thats-a-typo",
+ "text_hash": "6eb89965f84d24dd",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm pretty old-fashioned.",
+   "match": "I'm pretty old-fashioned"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're the one who took ownership of the fix,\" Priya said.",
+   "match": "You're the one"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "My anxiety is through the roof right now.\"",
+   "match": "My anxiety"
+  },
+  {
+   "code": "PPO",
+   "sentence": "He looked at her over his glasses.",
+   "match": "looked at her"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's the export button.\"",
+   "match": "That's the export button"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a basic design principle: test with fresh eyes.",
+   "match": "It's a basic design principle"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "This week, Maya was working on an app for a solar company called Sunbright.",
+   "match": "an app"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "The core idea was simple: people can check how much power their panels make.",
+   "match": "The core idea"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "This week, Maya was working on an app for a solar company called Sunbright.",
+   "match": "on an app for a solar company"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Ask anybody who's never seen the app.",
+   "match": "anybody"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Biscuit, always loyal, wagged his tail like he'd signed up too.",
+   "match": "always loyal"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"A fresh perspective can really help,\" Priya said afterward.",
+   "match": "really"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Ask anybody who's never seen the app.",
+   "match": "never"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "The icon was light gray on a slightly lighter gray, and that combination was almost invisible.",
+   "match": "slightly lighter gray"
+  },
+  {
+   "code": "QUANT.much",
+   "sentence": "It doesn't take much imagination to see how you'd miss something after staring at it all week.\"",
+   "match": "much imagination"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Mr. Daniels squinted at the screen and said, \"That's not a button, that's a typo,\" and the chief laughed so hard he had to put his coffee down.",
+   "match": "so hard he had to put"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Two minutes went by.",
+   "match": "went by"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Mr. Daniels squinted at the screen and said, \"That's not a button, that's a typo,\" and the chief laughed so hard he had to put his coffee down.",
+   "match": "put his coffee down"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "Without participation, the test is pointless.\"",
+   "match": "the test is pointless"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I still have a flip phone.\"",
+   "match": "I still have a flip phone"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "That afternoon, Priya said, \"The chief product officer loves the minimal look.",
+   "match": "loves the minimal look"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"So, who's testing it tomorrow?\"",
+   "match": "who's testing it"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "Ask anybody who's never seen the app.",
+   "match": "who's never seen the app"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "The core idea was simple: people can check how much power their panels make.",
+   "match": "The core idea was simple"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She checked her email.",
+   "match": "She checked her email"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "This week, Maya was working on an app for a solar company called Sunbright.",
+   "match": "was working on"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Biscuit, always loyal, wagged his tail like he'd signed up too.",
+   "match": "he'd signed up"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"Then I'll show him the video.\"",
+   "match": "I'll show him"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Two had a conflict, and the rest just stopped answering.\"",
+   "match": "stopped answering"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "\"Thanks for pushing me,\" Maya said.",
+   "match": "for pushing me"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Ask anybody who's never seen the app.",
+   "match": "Ask anybody"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Okay, let's get this resolved.",
+   "match": "let's get this resolved"
+  },
+  {
+   "code": "CAUS.have.get_NP_VN",
+   "sentence": "\"Okay, let's get this resolved.",
+   "match": "get this resolved"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "The core idea was simple: people can check how much power their panels make.",
+   "match": "people can check"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Mr. Daniels squinted at the screen and said, \"That's not a button, that's a typo,\" and the chief laughed so hard he had to put his coffee down.",
+   "match": "he had to put"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"Then I'll show him the video.\"",
+   "match": "I'll show him"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "It doesn't take much imagination to see how you'd miss something after staring at it all week.\"",
+   "match": "you'd miss something"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's coffee and a muffin in it for you.\"",
+   "match": "There's coffee and a muffin"
+  },
+  {
+   "code": "CC",
+   "sentence": "Two had a conflict, and the rest just stopped answering.\"",
+   "match": "and the rest just stopped"
+  },
+  {
+   "code": "CL.WH.OBJ",
+   "sentence": "You know how corporate clients are.",
+   "match": "know how corporate clients are"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "\"I know.",
+   "match": "I know"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Biscuit, always loyal, wagged his tail like he'd signed up too.",
+   "match": "like he'd signed up too"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "This week, Maya was working on an app for a solar company called Sunbright.",
+   "match": "company called Sunbright"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"You're the one who took ownership of the fix,\" Priya said.",
+   "match": "who took ownership of the fix"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "By Wednesday she had a clean visual design, and she felt pretty good about it.",
+   "match": "she felt pretty good"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "She checked her email.",
+   "match": "She checked her email"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Then I'll show him the video.\"",
+   "match": "show him the video"
+  },
+  {
+   "code": "TO.VV_not_to_do",
+   "sentence": "Priya tried not to laugh.",
+   "match": "tried not to laugh"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "I need someone to test an app.\"",
+   "match": "need someone to test an app"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"So, who's testing it tomorrow?\"",
+   "match": "who's testing it tomorrow"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where is it?\"",
+   "match": "Where is it"
+  }
+ ]
+}

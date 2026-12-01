@@ -1,0 +1,231 @@
+{
+ "id": "friendsgiving-and-the-missing-milk",
+ "text_hash": "36e63455058e13fb",
+ "items": [
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "Maya decided to host Friendsgiving this year.",
+   "match": "decided to host"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "Maya decided to host Friendsgiving this year.",
+   "match": "this year"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her parents were traveling, and Sam couldn't go home because he'd picked up a part-time job at a pizza place.",
+   "match": "Her parents"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "Her parents were traveling, and Sam couldn't go home because he'd picked up a part-time job at a pizza place.",
+   "match": "were traveling"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Her parents were traveling, and Sam couldn't go home because he'd picked up a part-time job at a pizza place.",
+   "match": "couldn't go"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Her parents were traveling, and Sam couldn't go home because he'd picked up a part-time job at a pizza place.",
+   "match": "because he'd picked up a part-time job"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Her parents were traveling, and Sam couldn't go home because he'd picked up a part-time job at a pizza place.",
+   "match": "he'd picked up"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Her parents were traveling, and Sam couldn't go home because he'd picked up a part-time job at a pizza place.",
+   "match": "picked up"
+  },
+  {
+   "code": "CC",
+   "sentence": "Her parents were traveling, and Sam couldn't go home because he'd picked up a part-time job at a pizza place.",
+   "match": "and"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's our first time hosting!\"",
+   "match": "It's our first time hosting"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Leo works full-time nights at the ER, but he'd somehow gotten Thursday off, and he was already making a list.",
+   "match": "Leo works full-time nights"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "You do drinks and decorations.\"",
+   "match": "You do drinks and decorations"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "\"Easy,\" Maya said.",
+   "match": "Maya said"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "On Thursday morning, Leo was peeling potatoes when he called out from the kitchen.",
+   "match": "when he called out from the kitchen"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you run to the store?\"",
+   "match": "Can you run to the store"
+  },
+  {
+   "code": "DT.these.those_N",
+   "sentence": "\"I got apple cider, a pie, and these colored lights for the balcony.",
+   "match": "these colored lights"
+  },
+  {
+   "code": "VN.VN_N",
+   "sentence": "\"I got apple cider, a pie, and these colored lights for the balcony.",
+   "match": "colored lights"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "Aren't they great?\"",
+   "match": "Aren't they great"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where's the milk?\"",
+   "match": "Where's the milk"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is a tragedy,\" Leo said.",
+   "match": "This is a tragedy"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Never go to the store alone again.\" He laughed, though, and ran down to the corner store himself.",
+   "match": "Never go to the store alone again"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "Never go to the store alone again.\" He laughed, though, and ran down to the corner store himself.",
+   "match": "Never"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "Never go to the store alone again.\" He laughed, though, and ran down to the corner store himself.",
+   "match": "himself"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "By four o'clock, everybody was there.",
+   "match": "everybody was there"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm very conservative about stuffing.\"",
+   "match": "I'm very conservative"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "I'm very conservative about stuffing.\"",
+   "match": "very conservative"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What's in it?\"",
+   "match": "What's in it"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No raisins.",
+   "match": "No raisins"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Everybody writes down one thing they're thankful for and puts it in the bowl.",
+   "match": "one thing they're thankful for"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "Everybody writes down one thing they're thankful for and puts it in the bowl.",
+   "match": "they're thankful for"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "Half the neighborhood used to do it with us.\"",
+   "match": "used to do it"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "It's just a way to say something nice out loud.\"",
+   "match": "something nice"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "But they always remembered the cards.\"",
+   "match": "always remembered"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "After dinner, they passed the bowl around.",
+   "match": "passed the bowl around"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "It's honest!\" Priya's card said she was thankful for good friends and a good schedule.",
+   "match": "said she was thankful"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "It's honest!\" Priya's card said she was thankful for good friends and a good schedule.",
+   "match": "card said she was thankful"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "\"'Leo, who didn't murder me over the milk.'\"",
+   "match": "who didn't murder me"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "\"'Leo, who didn't murder me over the milk.'\"",
+   "match": "Leo, who didn't murder me"
+  },
+  {
+   "code": "PPOS.mine.etc",
+   "sentence": "\"That one's mine,\" Maya said, going red.",
+   "match": "That one's mine"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"Okay,\" Maya said, wiping her eyes.",
+   "match": "wiping her eyes"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Only if you're not buying the milk,\" Leo said.",
+   "match": "if you're not buying the milk"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Thursday morning, Leo was peeling potatoes when he called out from the kitchen.",
+   "match": "On Thursday morning"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"Maya, we need a liter of milk for the mashed potatoes.",
+   "match": "a liter of milk"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Can you run to the store?\"",
+   "match": "the store"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Maya decided to host Friendsgiving this year.",
+   "match": "Maya decided to host Friendsgiving"
+  }
+ ]
+}

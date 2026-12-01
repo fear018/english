@@ -1,0 +1,241 @@
+{
+ "id": "red-yellow-green",
+ "text_hash": "71e459ff3eeabd9f",
+ "items": [
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Leo got home from work around eight in the morning.",
+   "match": "from work"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "Leo got home from work around eight in the morning.",
+   "match": "the morning"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Leo got home from work around eight in the morning.",
+   "match": "got home"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was at the kitchen table with a huge pile of sticky notes in front of her.",
+   "match": "was at the kitchen table"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya was at the kitchen table with a huge pile of sticky notes in front of her.",
+   "match": "a huge pile"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"Please don't tell me you've been up all night too,\" he said.",
+   "match": "you've been up all night"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Please don't tell me you've been up all night too,\" he said.",
+   "match": "tell me"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I have a big presentation on Friday.\"",
+   "match": "I have a big presentation"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Her project was a new website for the community center in their neighborhood.",
+   "match": "Her project"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "The center offers free classes, like cooking, yoga, and English.",
+   "match": "offers free classes"
+  },
+  {
+   "code": "CC",
+   "sentence": "The center offers free classes, like cooking, yoga, and English.",
+   "match": "yoga, and English"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "But almost nobody signs up online.",
+   "match": "almost nobody signs up"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "But almost nobody signs up online.",
+   "match": "signs up"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Now I have to analyze all of it, and I have no idea where to start.\"",
+   "match": "I have to analyze"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "Now I have to analyze all of it, and I have no idea where to start.\"",
+   "match": "no idea"
+  },
+  {
+   "code": "TO.WH_to_do",
+   "sentence": "Now I have to analyze all of it, and I have no idea where to start.\"",
+   "match": "where to start"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "Here's what we do at work.",
+   "match": "what we do at work"
+  },
+  {
+   "code": "EX.here.AFF",
+   "sentence": "Here's what we do at work.",
+   "match": "Here's what we do"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Red means urgent, yellow means it can wait, green means they're fine.",
+   "match": "it can wait"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "Red means urgent, yellow means it can wait, green means they're fine.",
+   "match": "they're fine"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Give me a pen.\"",
+   "match": "Give me a pen"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's red.",
+   "match": "That's red"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "'The text is too small.'",
+   "match": "too small"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"I made that form.\"",
+   "match": "that form"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"No, you're right.",
+   "match": "you're right"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's terrible.\"",
+   "match": "It's terrible"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Leo made spicy eggs, and they kept sorting for two hours.",
+   "match": "kept sorting"
+  },
+  {
+   "code": "COMP.JJR.RBR.er",
+   "sentence": "Maya bit her lip every time the red pile got bigger.",
+   "match": "got bigger"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When they finished, they stuck all the notes on the wall by color, and she counted.",
+   "match": "When they finished"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "People tend to give up on the second page.",
+   "match": "tend to give up"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "People tend to give up on the second page.",
+   "match": "give up on the second page"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "He had told her, \"I'm old-fashioned, so I'll always call.",
+   "match": "had told her"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "He had told her, \"I'm old-fashioned, so I'll always call.",
+   "match": "I'm old-fashioned"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "He had told her, \"I'm old-fashioned, so I'll always call.",
+   "match": "I'll always call"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "He had told her, \"I'm old-fashioned, so I'll always call.",
+   "match": "always call"
+  },
+  {
+   "code": "SUBJ.PAST.AFF",
+   "sentence": "But I'd sign up online if it didn't feel like a test.\"",
+   "match": "I'd sign up online if it didn't feel like a test"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "But I'd sign up online if it didn't feel like a test.\"",
+   "match": "if it didn't feel like a test"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "But I'd sign up online if it didn't feel like a test.\"",
+   "match": "I'd sign up online"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "\"He's such a gentleman, and a genius too,\" she said.",
+   "match": "He's such a gentleman"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "On Friday, Maya showed the red pile to the center's director.",
+   "match": "showed the red pile to the center's director"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "She just let the director examine the wall.",
+   "match": "let the director examine"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's fix these first.\"",
+   "match": "Let's fix these first"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "It had one date of birth box, bigger text, and a button that said, \"Sign up for a class.\"",
+   "match": "a button that said"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Maya felt like she'd nailed it.",
+   "match": "like she'd nailed it"
+  },
+  {
+   "code": "PREFL.oneself.etc",
+   "sentence": "By myself.\"",
+   "match": "myself"
+  },
+  {
+   "code": "RBREL.NR",
+   "sentence": "Unlike last time, when I ended up calling my niece.\"",
+   "match": "last time, when I ended up calling"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "Same as patients who leave before the doctor sees them.\"",
+   "match": "patients who leave"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "forty-eight-granola-bars",
+ "text_hash": "a09a2bb4a7acd31b",
+ "items": [
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're going to the warehouse store today, right?",
+   "match": "You're going"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm doing consumer research,\" Sam said.",
+   "match": "I'm doing"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "\"They're only thirty cents each.\"",
+   "match": "They're only thirty cents each"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's lunch, Sam.\"",
+   "match": "It's lunch"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's excellent,\" he said.",
+   "match": "That's excellent"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "These are not for dogs.\"",
+   "match": "These are not for dogs"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "\"This cheddar is made the traditional way,\" he said.",
+   "match": "This cheddar"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "At the store, a woman at the first stand handed him a tiny cup of mac and cheese.",
+   "match": "a tiny cup of mac and cheese"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "At the store, a woman at the first stand handed him a tiny cup of mac and cheese.",
+   "match": "the first stand"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Old-fashioned, no shortcuts.",
+   "match": "no shortcuts"
+  },
+  {
+   "code": "DT.another",
+   "sentence": "\"Can I have another one?\"",
+   "match": "another one"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"That's your third sample, and we've been here five minutes,\" Maya said.",
+   "match": "your third sample"
+  },
+  {
+   "code": "PPO",
+   "sentence": "At the store, a woman at the first stand handed him a tiny cup of mac and cheese.",
+   "match": "handed him"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"But if anyone touches my bars, I'm calling the police.",
+   "match": "anyone"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Saturday morning, Sam texted Maya.",
+   "match": "On Saturday morning"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Okay, that's actually really good.\"",
+   "match": "really good"
+  },
+  {
+   "code": "RB.NEG",
+   "sentence": "I never have time to eat at work.\"",
+   "match": "never have time"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Mr. Daniels was walking Biscuit outside, so Sam held up a bar through the window.",
+   "match": "held up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "That's excellent,\" he said.",
+   "match": "That's excellent"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I never have time to eat at work.\"",
+   "match": "I never have time"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm doing consumer research,\" Sam said.",
+   "match": "I'm doing consumer research"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "\"That's your third sample, and we've been here five minutes,\" Maya said.",
+   "match": "we've been here five minutes"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Saturday morning, Sam texted Maya.",
+   "match": "Sam texted Maya"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "A man at the cheese stand was talking to a small audience.",
+   "match": "was talking to a small audience"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "\"But I'll think about it.\"",
+   "match": "I'll think about it"
+  },
+  {
+   "code": "PASS.PRESENT",
+   "sentence": "\"This cheddar is made the traditional way,\" he said.",
+   "match": "is made the traditional way"
+  },
+  {
+   "code": "PASS.get_VN",
+   "sentence": "\"I'm not getting involved,\" Leo said.",
+   "match": "getting involved"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "He had twenty dollars to last until Friday.",
+   "match": "to last until Friday"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "They decided to divide the box equally, twelve bars each for Sam, Maya, Leo and Mr. Daniels.",
+   "match": "decided to divide"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "They kept walking.",
+   "match": "kept walking"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Just give me the bars.\"",
+   "match": "Just give me the bars"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Can I come?\"",
+   "match": "Can I come"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "Sam could barely lift it.",
+   "match": "could barely lift it"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"You'd have to eat two a day for almost a month,\" Maya said.",
+   "match": "have to eat two a day"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"You're gonna drop it.\"",
+   "match": "You're gonna drop it"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"But I'll think about it.\"",
+   "match": "I'll think about it"
+  },
+  {
+   "code": "MD.would.AFF",
+   "sentence": "\"Where would you even put them?\"",
+   "match": "would you even put them"
+  },
+  {
+   "code": "CC",
+   "sentence": "\"That's your third sample, and we've been here five minutes,\" Maya said.",
+   "match": "and we've been here"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"But if anyone touches my bars, I'm calling the police.",
+   "match": "if anyone touches my bars"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"Unless they have samples.\"",
+   "match": "Unless they have samples"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "\"Where would you even put them?\"",
+   "match": "Where would you even put them"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "Can I come?\"",
+   "match": "Can I come"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "But she let him put the box in the cart.",
+   "match": "let him put the box"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "On Saturday morning, Sam texted Maya.",
+   "match": "Sam texted Maya"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "At the store, a woman at the first stand handed him a tiny cup of mac and cheese.",
+   "match": "handed him a tiny cup"
+  }
+ ]
+}

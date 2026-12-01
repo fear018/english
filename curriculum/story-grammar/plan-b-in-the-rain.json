@@ -1,0 +1,236 @@
+{
+ "id": "plan-b-in-the-rain",
+ "text_hash": "f743d4a383b73c00",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm picking you up at three a.m. And I'm coming inside to get you.\"",
+   "match": "I'm picking you up"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're in luck.",
+   "match": "You're in luck"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "\"They're in your hand.\"",
+   "match": "They're in your hand"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's super abstract, apparently.",
+   "match": "It's super abstract"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Friday at lunch, Priya looked at her phone and groaned.",
+   "match": "her phone"
+  },
+  {
+   "code": "PPO",
+   "sentence": "\"Do me a favor and set two alarms next time.",
+   "match": "Do me a favor"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"This is better than the hike.\"",
+   "match": "This is better than the hike"
+  },
+  {
+   "code": "DT.this.that_N",
+   "sentence": "There's this art installation downtown that I've wanted to see for months.",
+   "match": "this art installation"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "I researched that trail extensively, and I even booked a short-term rental near the trailhead.\"",
+   "match": "a short-term rental"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "On Saturday, the rain was coming down hard.",
+   "match": "the rain"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "No way.\"",
+   "match": "No way"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Friday at lunch, Priya looked at her phone and groaned.",
+   "match": "On Friday at lunch"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"Okay, what if we do something inside?",
+   "match": "do something inside"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"Don't say that so loud.",
+   "match": "so loud"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "It's super abstract, apparently.",
+   "match": "apparently"
+  },
+  {
+   "code": "CC",
+   "sentence": "I researched that trail extensively, and I even booked a short-term rental near the trailhead.\"",
+   "match": "I researched that trail extensively, and I even booked"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Priya pulled up outside at nine sharp and honked.",
+   "match": "pulled up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "I'll pick you up at nine.\"",
+   "match": "pick you up"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"You're in luck.",
+   "match": "You're in luck"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"I know, I know.\"",
+   "match": "I know"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Everything works out.\"",
+   "match": "Everything works out"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm picking you up at three a.m. And I'm coming inside to get you.\"",
+   "match": "I'm picking you up"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "There's this art installation downtown that I've wanted to see for months.",
+   "match": "I've wanted to see"
+  },
+  {
+   "code": "TA.PRPFPRG.AFF",
+   "sentence": "I've been looking at flights.\"",
+   "match": "I've been looking at flights"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Inside, the room was dark and totally silent.",
+   "match": "the room was dark"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Friday at lunch, Priya looked at her phone and groaned.",
+   "match": "looked at her phone and groaned"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "On Saturday, the rain was coming down hard.",
+   "match": "the rain was coming down"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll pick you up at nine.\"",
+   "match": "I'll pick you up"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll be totally ready!\"",
+   "match": "I'll be totally ready"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"I was gonna.\"",
+   "match": "I was gonna"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Honestly, it's kind of a scandal that you didn't buy tickets, but we can still try.",
+   "match": "we can still try"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "Your hiking boots might hear you.\"",
+   "match": "might hear you"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "\"I'm picking you up at three a.m. And I'm coming inside to get you.\"",
+   "match": "to get you"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "There's this art installation downtown that I've wanted to see for months.",
+   "match": "wanted to see"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "After forty minutes of standing in the rain, a guy at the door looked at them and smiled.",
+   "match": "of standing in the rain"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "Like a hundred hanging lights.\"",
+   "match": "hanging lights"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Take the Fifth Street exit.\"",
+   "match": "Take the Fifth Street exit"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "There's this art installation downtown that I've wanted to see for months.",
+   "match": "There's this art installation"
+  },
+  {
+   "code": "CL.if",
+   "sentence": "\"Okay, what if we do something inside?",
+   "match": "what if we do something inside"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Hundreds of little lights hung from the ceiling, and they changed color when you walked under them.",
+   "match": "when you walked under them"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "The flavor's a little different, but I think it works.\"",
+   "match": "I think it works"
+  },
+  {
+   "code": "PRELO.that",
+   "sentence": "There's this art installation downtown that I've wanted to see for months.",
+   "match": "that I've wanted to see"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I researched that trail extensively, and I even booked a short-term rental near the trailhead.\"",
+   "match": "I even booked a short-term rental"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "She gave Maya a look.",
+   "match": "gave Maya a look"
+  },
+  {
+   "code": "INDSP.explain.report.say",
+   "sentence": "Priya, you said you're cutting out dairy, right?",
+   "match": "you said you're cutting out dairy"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "Now, what's the location again?\"",
+   "match": "what's the location again"
+  }
+ ]
+}

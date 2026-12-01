@@ -20,9 +20,7 @@ async function main(): Promise<void> {
   try {
     const result = await syncCurriculum(client.db, files);
     console.log(
-      `[curriculum] synced ${result.units} units, ${result.grammarTargets} grammar targets, ` +
-        `${result.vocabTargets} vocab targets` +
-        (result.softDeletedTargets ? `, soft-deleted ${result.softDeletedTargets} targets` : '') +
+      `[curriculum] synced ${result.units} units` +
         (result.softDeletedUnits ? `, soft-deleted ${result.softDeletedUnits} units` : ''),
     );
     const storyResult = await syncStories(client.db, storyFiles, translations.byId);

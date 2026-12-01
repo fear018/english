@@ -19,7 +19,7 @@ export function chunkText(text: string): string[] {
 }
 
 /**
- * Scripted transport for tests and MOCK_PROVIDERS=true.
+ * Scripted transport for tests.
  * Resolution order: queued responses, purpose handlers, default responder.
  */
 export class MockLlmTransport implements LlmTransport {

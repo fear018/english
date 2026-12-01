@@ -1,0 +1,251 @@
+{
+ "id": "the-thirty-nine-dollar-mystery",
+ "text_hash": "f63bd475c147ae72",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "I'm trying to stay neutral here.\"",
+   "match": "I'm trying"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You're not an investor, you're a person who shops at 11 p.m.\" \"Hey!\"",
+   "match": "You're not an investor"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's 21 and always broke, so he can smell free food from a mile away.",
+   "match": "He's 21"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya's thumb moved before her brain did.",
+   "match": "her brain"
+  },
+  {
+   "code": "PPO",
+   "sentence": "A spokesperson in a white apron was holding up a black box while fireworks went off behind her.",
+   "match": "behind her"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's kind of the point,\" Maya said.",
+   "match": "That's kind of the point"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's mysterious!\"",
+   "match": "It's mysterious"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "Maya was in bed at 11 p.m., scrolling on her phone, when an ad popped up.",
+   "match": "an ad"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"The Mystery Chef Box,\" she said.",
+   "match": "The Mystery Chef Box"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No idea.",
+   "match": "No idea"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Maya was in bed at 11 p.m., scrolling on her phone, when an ad popped up.",
+   "match": "in bed"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Nobody argued with her.",
+   "match": "Nobody argued"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "He's 21 and always broke, so he can smell free food from a mile away.",
+   "match": "always broke"
+  },
+  {
+   "code": "RB.ATT",
+   "sentence": "Honestly, I feel kind of robbed, and it's not even my money.\"",
+   "match": "Honestly"
+  },
+  {
+   "code": "NN.thing_JJ",
+   "sentence": "\"Maya, there's not a trace of anything mysterious in here.\"",
+   "match": "anything mysterious"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Maya was in bed at 11 p.m., scrolling on her phone, when an ad popped up.",
+   "match": "popped up"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Leo turned the little spoon over in his hand.",
+   "match": "turned the little spoon over"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"It's mysterious!\"",
+   "match": "It's mysterious"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I can make this for fifty cents.\"",
+   "match": "I can make this"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Who sells a spoon you can't use?\"",
+   "match": "Who sells a spoon"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "I'm trying to stay neutral here.\"",
+   "match": "I'm trying to stay neutral"
+  },
+  {
+   "code": "TA.PRPF.AFF",
+   "sentence": "I haven't eaten since six this morning.\"",
+   "match": "I haven't eaten"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Maya was in bed at 11 p.m., scrolling on her phone, when an ad popped up.",
+   "match": "Maya was in bed"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "She hit \"Buy\" and went to sleep.",
+   "match": "hit \"Buy\" and went to sleep"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "A spokesperson in a white apron was holding up a black box while fireworks went off behind her.",
+   "match": "was holding up a black box"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "I have to wait 24 hours before I buy anything.",
+   "match": "to wait"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I'm trying to stay neutral here.\"",
+   "match": "trying to stay"
+  },
+  {
+   "code": "VG.PREP_VG",
+   "sentence": "Sam walked in without knocking, like always.",
+   "match": "without knocking"
+  },
+  {
+   "code": "VG.VV_NP_VG",
+   "sentence": "Three days later, Leo got home from a night shift and found her sitting on the living room floor with a big box.",
+   "match": "found her sitting on the living room floor"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Maya was in bed at 11 p.m., scrolling on her phone, when an ad popped up.",
+   "match": "scrolling on her phone"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Think of it as an investment.\"",
+   "match": "Think of it as an investment"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"But let's test the blend before we judge it.\"",
+   "match": "let's test the blend"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "He's 21 and always broke, so he can smell free food from a mile away.",
+   "match": "he can smell free food"
+  },
+  {
+   "code": "MD.might.AFF",
+   "sentence": "But I might have a bias.",
+   "match": "I might have a bias"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "I have to wait 24 hours before I buy anything.",
+   "match": "I have to wait"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"Maybe there's a special ingredient.\"",
+   "match": "there's a special ingredient"
+  },
+  {
+   "code": "CC",
+   "sentence": "The so-called secret blend is paprika, salt, and more salt.\"",
+   "match": "paprika, salt, and more salt"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Maya was in bed at 11 p.m., scrolling on her phone, when an ad popped up.",
+   "match": "when an ad popped up"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "\"But let's test the blend before we judge it.\"",
+   "match": "before we judge it"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "You're not an investor, you're a person who shops at 11 p.m.\" \"Hey!\"",
+   "match": "a person who shops at 11 p.m."
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "Inside was a pretty random pile of stuff: a tiny wooden spoon, a garlic press, a magnet shaped like a chicken, and a little packet that said \"Secret Blend.\" A card said, \"Unlock your inner chef!\"",
+   "match": "a little packet that said"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "Who sells a spoon you can't use?\"",
+   "match": "a spoon you can't use"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "Who sells a spoon you can't use?\"",
+   "match": "Who sells a spoon"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"What's that?\"",
+   "match": "What's that"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "Leo opened the packet and sniffed it.",
+   "match": "opened the packet"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Sam walked in without knocking, like always.",
+   "match": "Sam walked in"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "Honestly, I feel kind of robbed, and it's not even my money.\"",
+   "match": "I feel kind of robbed"
+  },
+  {
+   "code": "VN.N_VN",
+   "sentence": "Inside was a pretty random pile of stuff: a tiny wooden spoon, a garlic press, a magnet shaped like a chicken, and a little packet that said \"Secret Blend.\" A card said, \"Unlock your inner chef!\"",
+   "match": "a magnet shaped like a chicken"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I have the chicken magnet?\"",
+   "match": "Can I have the chicken magnet"
+  }
+ ]
+}
