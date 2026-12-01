@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { storyEditPrompt, storyPrompt } from './story.js';
+import { storyGrammarPrompt } from './story-grammar.js';
 import { storyTranslatePrompt } from './story-translate.js';
 import { formatPromptSnapshot } from './types.js';
 
@@ -47,6 +48,25 @@ describe('story prompts', () => {
             i: 2,
             text: '"We\'ll figure it out," Leo said.',
             words: ["we'll", 'figure', 'it', 'out', 'leo', 'said'],
+          },
+        ],
+      }),
+    ).toMatchSnapshot();
+  });
+
+  it('renders the story grammar prompt (main tier, cached system prompt)', () => {
+    expect(storyGrammarPrompt.cacheSystem).toBe(true);
+    expect(
+      formatPromptSnapshot(storyGrammarPrompt, {
+        title: 'The 6 A.M. Plan',
+        sentences: ["I'm going home.", 'She was reading.'],
+        items: [
+          { code: 'PP.I_am', name: 'I am', category: 'AFF. DEC.', level: 'A1' },
+          {
+            code: 'TA.PROG',
+            name: 'TENSE/ASPECT: PRESENT PROGRESSIVE',
+            category: 'AFF. DEC.',
+            level: 'A1',
           },
         ],
       }),

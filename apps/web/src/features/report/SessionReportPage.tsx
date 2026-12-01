@@ -371,8 +371,10 @@ export function SessionReportPage() {
             : undefined
         }
         actions={
-          <Link to="/practice">
-            <Button variant="secondary">Back to practice</Button>
+          <Link to={data?.story ? `/stories/${data.story.id}` : '/stories'}>
+            <Button variant="secondary">
+              {data?.story ? 'Back to the story' : 'Back to stories'}
+            </Button>
           </Link>
         }
       />

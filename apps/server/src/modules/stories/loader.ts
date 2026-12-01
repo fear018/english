@@ -3,11 +3,14 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   storyFileSchema,
+  storyGrammarFileSchema,
   storyTranslationFileSchema,
   type StoryFile,
+  type StoryGrammarFile,
   type StoryTranslation,
 } from '@engt/shared';
 import { CurriculumError } from '../curriculum/loader.js';
+import { storyTextHash } from './grammar.js';
 import { isTranslationCurrent } from './translation.js';
 
 export const DEFAULT_STORIES_DIR = fileURLToPath(
@@ -103,6 +106,49 @@ export async function loadStoryTranslations(
     }
     if (isTranslationCurrent(story.paragraphs, parsed.data.paragraphs)) {
       byId.set(story.id, parsed.data.paragraphs);
+    } else {
+      stale.push(story.id);
+    }
+  }
+  if (problems.length > 0) throw new CurriculumError(problems);
+  return { byId, stale };
+}
+
+export const DEFAULT_GRAMMAR_DIR = fileURLToPath(
+  new URL('../../../../../curriculum/story-grammar', import.meta.url),
+);
+
+export interface LoadedStoryGrammar {
+  /** Story id → grammar items made for the story's current text. */
+  byId: Map<string, StoryGrammarFile['items']>;
+  /** Stories whose grammar file was made for an older text (left out). */
+  stale: string[];
+}
+
+/** Reads `<story id>.json` grammar files for the given stories (missing files are skipped). */
+export async function loadStoryGrammar(
+  stories: StoryFile[],
+  dir: string = DEFAULT_GRAMMAR_DIR,
+): Promise<LoadedStoryGrammar> {
+  const byId = new Map<string, StoryGrammarFile['items']>();
+  const stale: string[] = [];
+  const problems: string[] = [];
+  for (const story of stories) {
+    let raw: unknown;
+    try {
+      raw = JSON.parse(await readFile(join(dir, `${story.id}.json`), 'utf8'));
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === 'ENOENT') continue;
+      problems.push(`story-grammar/${story.id}.json: invalid JSON`);
+      continue;
+    }
+    const parsed = storyGrammarFileSchema.safeParse(raw);
+    if (!parsed.success || parsed.data.id !== story.id) {
+      problems.push(`story-grammar/${story.id}.json: not a valid grammar file of "${story.id}"`);
+      continue;
+    }
+    if (parsed.data.text_hash === storyTextHash(story.paragraphs)) {
+      byId.set(story.id, parsed.data.items);
     } else {
       stale.push(story.id);
     }

@@ -61,6 +61,30 @@ Story: "The 6 A.M. Plan"
    words: we'll, figure, it, out, leo, said"
 `;
 
+exports[`story prompts > renders the story grammar prompt (main tier, cached system prompt) 1`] = `
+"# story_grammar v2 (main)
+
+## system
+
+You map a short English story to a grammar inventory (CEFR-J grammar profile), so a learner can see which stories show each grammar point.
+Return every inventory item that the story really uses at least once, from the simplest (A1) to the most advanced. For each, give "s": the number of the sentence that shows it most clearly, and "w": the exact words of that sentence that form the structure (copied from the sentence, 1 to 8 words).
+Be precise. Before adding an item, check that "w" really is that structure: its form, sentence type and meaning as described. Examples of mistakes to avoid: "I'm serious" is NOT present progressive (no -ing verb); "Wake me up" is NOT have/let/make + object + infinitive; a noun after "to" is not a to-infinitive. When in doubt, leave the item out.
+Contractions and casual spoken forms ("gonna", "I'm") count as the full form.
+Use "code" exactly as listed. Each item at most once.
+Return JSON only: {"items":[{"code":"...","s":3,"w":"went off"}]}
+
+Inventory (code | item | sentence type | level):
+PP.I_am | I am | AFF. DEC. | A1
+TA.PROG | TENSE/ASPECT: PRESENT PROGRESSIVE | AFF. DEC. | A1
+
+## user
+
+Story: "The 6 A.M. Plan"
+
+1. I'm going home.
+2. She was reading."
+`;
+
 exports[`story prompts > renders the writer prompt 1`] = `
 "# story v3 (main)
 

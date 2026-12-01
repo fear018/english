@@ -35,7 +35,7 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
 │  └─ web/             React app
 │     └─ src/
 │        ├─ pages/
-│        ├─ features/  practice, vlog, review, progress, settings
+│        ├─ features/  stories, words, grammar (tabs); practice + report (story retelling)
 │        ├─ audio/     worklet, mic hook, recorder
 │        └─ api/
 ├─ packages/
@@ -71,6 +71,7 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
 | `pnpm wordlist:import`   | Import an optional CEFR word list CSV (`word,pos,level`)                                      |
 | `pnpm stories:generate`  | Generate reading stories (`--count`, `--levels`, `--reedit`), then `pnpm curriculum:sync`     |
 | `pnpm stories:translate` | Precompute reader translations for stories without a current one (`--force`, `--limit`)       |
+| `pnpm stories:grammar`   | Precompute which grammar profile items each story uses (main model, `--force`, `--limit`)     |
 | `pnpm backup`            | DB dump (pg_dump in the container) + media archive into `backups/<timestamp>/`                |
 | `pnpm restore <dir>`     | Restore a backup (`--db <name>`, `--no-media`)                                                |
 
@@ -172,6 +173,18 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   order; "next up" = first story not retold yet. Retelling = practice session with `sessions.story_id` (no warm-up,
   card = story's retell points, `STORY_PREP_SECONDS`, discussion = story questions); excluded from
   unit session counts.
+- **Web app = three tabs** (Stories, Words, Grammar; `/` redirects to `/stories`). The old
+  Today/Practice/Vlog/Review/Progress/Grammar & Words/Settings pages were removed from the web;
+  their server modules and APIs still exist (retelling uses the practice session, its report and
+  the post-session pipeline).
+- **Words & Grammar** (`modules/library/routes.ts`): `/api/words` (Oxford headwords, lowest level,
+  story count, Russian from the first story) and `/api/words/:word`; `/api/grammar` (profile items
+  with story counts) and `/api/grammar/:code`. Data: `story_words` (pure `stories/words.ts`, any
+  inflection via `lemmaCandidates`, first sentence + token + reader translation) and
+  `story_grammar` (from `curriculum/story-grammar/<id>.json`, made by `pnpm stories:grammar`:
+  main model, cached system prompt with the whole profile, evidence words checked against the
+  sentence, `text_hash` marks stale files). Both are rebuilt by `curriculum:sync`
+  (`syncStoryLibrary`).
 - **Model story** (`modules/materials`): generated on practice session creation from the session
   `topic` (a model answer to the session's cue card); the strict `modelStorySchema` is for the API, `modelStoryLlmSchema` (with preprocess)
   only for parsing model output — the response serializer cannot encode transforms.

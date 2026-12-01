@@ -1,0 +1,241 @@
+{
+ "id": "one-cup-of-sand",
+ "text_hash": "4ed0576b9df4737f",
+ "items": [
+  {
+   "code": "DT.the",
+   "sentence": "On Thursday morning, Maya sat at the kitchen table with her laptop and her third coffee.",
+   "match": "the kitchen table"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "On Thursday morning, Maya sat at the kitchen table with her laptop and her third coffee.",
+   "match": "her laptop"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "On Thursday morning, Maya sat at the kitchen table with her laptop and her third coffee.",
+   "match": "at the kitchen table"
+  },
+  {
+   "code": "CC",
+   "sentence": "On Thursday morning, Maya sat at the kitchen table with her laptop and her third coffee.",
+   "match": "her laptop and her third coffee"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Thursday morning, Maya sat at the kitchen table with her laptop and her third coffee.",
+   "match": "Maya sat at the kitchen table"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "The recipe application she was working on was due Friday at noon, and she was way behind.",
+   "match": "she was working on"
+  },
+  {
+   "code": "PRELO.OMIT",
+   "sentence": "The recipe application she was working on was due Friday at noon, and she was way behind.",
+   "match": "application she was working on"
+  },
+  {
+   "code": "PREP.STRAND",
+   "sentence": "The recipe application she was working on was due Friday at noon, and she was way behind.",
+   "match": "she was working on"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Priya's strength was planning, and Maya's was design, so it went pretty well.",
+   "match": "Priya's strength was planning"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"You look terrible,\" he said.",
+   "match": "You look terrible"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "I need a favor.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "I need a favor.",
+   "match": "a favor"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I need a favor.",
+   "match": "I need a favor"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "Can you test my app?",
+   "match": "Can you test my app"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "Can you test my app?",
+   "match": "Can you test my app"
+  },
+  {
+   "code": "INTF.can_I",
+   "sentence": "\"Can I eat first?\"",
+   "match": "Can I eat first"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "You cook every day, so you're perfect.\"",
+   "match": "you're perfect"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "\"It's a food app, Leo.",
+   "match": "It's a food app"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Eat while you test it.\"",
+   "match": "Eat while you test it"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Eat while you test it.\"",
+   "match": "while you test it"
+  },
+  {
+   "code": "TO.be_to_do",
+   "sentence": "The standard method is to watch a real person use it without any help.",
+   "match": "is to watch a real person"
+  },
+  {
+   "code": "INT.where",
+   "sentence": "Where do I write stuff down?\"",
+   "match": "Where do I write stuff down"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "Where do I write stuff down?\"",
+   "match": "write stuff down"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "\"That's placeholder text.",
+   "match": "That's placeholder text"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "I forgot to change it!\"",
+   "match": "forgot to change it"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "Leo laughed so hard he started coughing.",
+   "match": "so hard he started coughing"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "Leo laughed so hard he started coughing.",
+   "match": "started coughing"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "\"Sorry, my throat hurts now.",
+   "match": "my throat hurts"
+  },
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm in trouble.",
+   "match": "I'm in trouble"
+  },
+  {
+   "code": "TO.VV_NP_to_do",
+   "sentence": "The app is due tomorrow and it wants people to cook with sand.\"",
+   "match": "wants people to cook"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"Okay, send me the file.",
+   "match": "send me the file"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "I'll help.",
+   "match": "I'll help"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "I'll help.",
+   "match": "I'll help"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "I know paper lists are old-fashioned, but they work.\"",
+   "match": "I know paper lists are old-fashioned"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"I just thought I could keep it all in my head.\"",
+   "match": "I could keep it all in my head"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "\"And that's a waste of time when you end up fixing the same bug twice.",
+   "match": "when you end up fixing the same bug twice"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "Come on, you know I'll persuade you anyway.",
+   "match": "Come on"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "Priya came over too and held out her hand.",
+   "match": "came over"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "Leo took a nap, then woke up and made the chili for real, following the app step by step.",
+   "match": "following the app step by step"
+  },
+  {
+   "code": "EX.there.AFF",
+   "sentence": "\"There's no alternative here.\"",
+   "match": "There's no alternative here"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"There's no alternative here.\"",
+   "match": "no alternative"
+  },
+  {
+   "code": "VP.SVOtoO.AFF",
+   "sentence": "On Friday morning, Maya showed the app to her boss.",
+   "match": "showed the app to her boss"
+  },
+  {
+   "code": "MD.used_to.AFF",
+   "sentence": "She used to think a good workday meant \"nothing breaks,\" but today she actually felt in control.",
+   "match": "used to think"
+  },
+  {
+   "code": "INT.who",
+   "sentence": "\"Who tested it?\"",
+   "match": "Who tested it"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "We should hire him.\"",
+   "match": "We should hire him"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "He's a nurse.\"",
+   "match": "He's a nurse"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "\"And I learned something.",
+   "match": "something"
+  }
+ ]
+}

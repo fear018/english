@@ -1,0 +1,256 @@
+{
+ "id": "biscuit-goes-shopping",
+ "text_hash": "599c572ea51d95a7",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm speaking at the city council meeting.",
+   "match": "I'm speaking"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"You're lucky.",
+   "match": "You're lucky"
+  },
+  {
+   "code": "PP.they_are",
+   "sentence": "They're having a big debate about the new bike lane.\"",
+   "match": "They're having"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's just a sprain.",
+   "match": "It's just a sprain"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "Maya had wrapped the leash around her hand twice, which was a bad idea.",
+   "match": "her hand"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Just don't let him pull.\"",
+   "match": "let him pull"
+  },
+  {
+   "code": "DT.these.those_are",
+   "sentence": "\"Those are really valuable!\"",
+   "match": "Those are really valuable"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "They're having a big debate about the new bike lane.\"",
+   "match": "a big debate"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "\"I'm speaking at the city council meeting.",
+   "match": "the city council meeting"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "She was getting impatient to get home and put some ice on her wrist.",
+   "match": "some ice"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"No way.",
+   "match": "No way"
+  },
+  {
+   "code": "QUANT.few",
+   "sentence": "Ice it tonight, and it should be fully better in a few days.",
+   "match": "a few days"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "Mr. Daniels knocked on Maya's door around three.",
+   "match": "on Maya's door"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "\"I'm so sorry!\" Maya said, holding her sore wrist and the leash at the same time.",
+   "match": "so sorry"
+  },
+  {
+   "code": "RBDEG.so_JJ.RB_that",
+   "sentence": "The squirrel was gone, but Biscuit was so excited that he crashed into a table.",
+   "match": "so excited that he crashed"
+  },
+  {
+   "code": "V.INT.did",
+   "sentence": "She did make one, but it hurt.",
+   "match": "did make one"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "He took off, and her thumb bent back and her wrist went *ow*.",
+   "match": "took off"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"I'm currently a total mess,\" he said.",
+   "match": "I'm currently a total mess"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "\"Maya, I hate to ask, but could you take Biscuit for an hour?\" he said.",
+   "match": "I hate to ask"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm speaking at the city council meeting.",
+   "match": "I'm speaking"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "Biscuit was not calm.",
+   "match": "Biscuit was not calm"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "Then they got to the mall, and Biscuit saw a squirrel.",
+   "match": "they got to the mall"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "They flew through the mall entrance, past a guy with flyers, and straight into a little shop that was having an exhibition of handmade silk scarves.",
+   "match": "was having an exhibition"
+  },
+  {
+   "code": "TA.PASTPF.AFF",
+   "sentence": "Maya had wrapped the leash around her hand twice, which was a bad idea.",
+   "match": "had wrapped the leash"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "You'll be great.\"",
+   "match": "You'll be great"
+  },
+  {
+   "code": "PASS.PAST.AFF",
+   "sentence": "It was covered in golden fur.",
+   "match": "was covered in golden fur"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "She was getting impatient to get home and put some ice on her wrist.",
+   "match": "to get home"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "\"Maya, I hate to ask, but could you take Biscuit for an hour?\" he said.",
+   "match": "hate to ask"
+  },
+  {
+   "code": "TO.VV_not_to_do",
+   "sentence": "The part-time worker behind the counter was trying really hard not to laugh.",
+   "match": "trying really hard not to laugh"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "And maybe stop walking monsters.\"",
+   "match": "stop walking monsters"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "\"Go!",
+   "match": "Go"
+  },
+  {
+   "code": "MD.can.AFF",
+   "sentence": "\"Well, I can't sell this one now,\" she said.",
+   "match": "I can't sell this one"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"Maya, I hate to ask, but could you take Biscuit for an hour?\" he said.",
+   "match": "could you take Biscuit"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "\"They voted yes on the bike lane!\" Then Maya told him everything, and he laughed so hard he had to sit down.",
+   "match": "he had to sit down"
+  },
+  {
+   "code": "MD.should.AFF",
+   "sentence": "Ice it tonight, and it should be fully better in a few days.",
+   "match": "it should be fully better"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "You'll be great.\"",
+   "match": "You'll be great"
+  },
+  {
+   "code": "CC",
+   "sentence": "He had on his nice jacket, and he looked a little nervous.",
+   "match": "and he looked a little nervous"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "Her roommate Leo was getting ready for his night shift when she walked in.",
+   "match": "when she walked in"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "The woman who owned the shop looked frightened.",
+   "match": "who owned the shop"
+  },
+  {
+   "code": "PREL.that",
+   "sentence": "They flew through the mall entrance, past a guy with flyers, and straight into a little shop that was having an exhibition of handmade silk scarves.",
+   "match": "that was having an exhibition"
+  },
+  {
+   "code": "PREL.NR",
+   "sentence": "Maya had wrapped the leash around her hand twice, which was a bad idea.",
+   "match": "which was a bad idea"
+  },
+  {
+   "code": "WH.-ever",
+   "sentence": "\"I'll pay for whatever he messed up.\"",
+   "match": "whatever he messed up"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "\"I'm so sorry!\" Maya said, holding her sore wrist and the leash at the same time.",
+   "match": "holding her sore wrist and the leash"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "He had on his nice jacket, and he looked a little nervous.",
+   "match": "he looked a little nervous"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "\"Maya, I hate to ask, but could you take Biscuit for an hour?\" he said.",
+   "match": "take Biscuit"
+  },
+  {
+   "code": "VP.SVOO.AFF",
+   "sentence": "\"They voted yes on the bike lane!\" Then Maya told him everything, and he laughed so hard he had to sit down.",
+   "match": "Maya told him everything"
+  },
+  {
+   "code": "CAUS.have.let.make",
+   "sentence": "Let me split it with you.\"",
+   "match": "Let me split it"
+  },
+  {
+   "code": "INTF.could_you",
+   "sentence": "\"Maya, I hate to ask, but could you take Biscuit for an hour?\" he said.",
+   "match": "could you take Biscuit"
+  },
+  {
+   "code": "INTF.can_you",
+   "sentence": "\"Can you make a fist?\"",
+   "match": "Can you make a fist"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "\"But what do I do with a scarf full of dog hair?\"",
+   "match": "what do I do"
+  }
+ ]
+}

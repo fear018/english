@@ -1,0 +1,256 @@
+{
+ "id": "the-6-a-m-plan",
+ "text_hash": "2db1611c0f62b686",
+ "items": [
+  {
+   "code": "PP.I_am",
+   "sentence": "\"I'm serious.",
+   "match": "I'm serious"
+  },
+  {
+   "code": "PP.you_are",
+   "sentence": "\"Honestly, you're trying too hard.",
+   "match": "you're trying too hard"
+  },
+  {
+   "code": "PP.he.she_is",
+   "sentence": "Priya gets up at six every day and she's always so calm.",
+   "match": "she's always so calm"
+  },
+  {
+   "code": "PP.it_is",
+   "sentence": "It's the best part.\"",
+   "match": "It's the best part"
+  },
+  {
+   "code": "DT.this.that_is",
+   "sentence": "That's great.",
+   "match": "That's great"
+  },
+  {
+   "code": "PGEN",
+   "sentence": "\"Day two of my morning routine.\"",
+   "match": "my morning routine"
+  },
+  {
+   "code": "PPO",
+   "sentence": "Hey, do you want to hike up the hill with me on Saturday?",
+   "match": "with me"
+  },
+  {
+   "code": "DT.a.an",
+   "sentence": "\"Starting tomorrow, I'm gonna be a morning person,\" she told Leo.",
+   "match": "a morning person"
+  },
+  {
+   "code": "DT.the",
+   "sentence": "What's the plan?\"",
+   "match": "the plan"
+  },
+  {
+   "code": "DT.some.any",
+   "sentence": "\"Wake up at six, stretch, do some relaxing breathing, and no phone.",
+   "match": "some relaxing breathing"
+  },
+  {
+   "code": "DT.no",
+   "sentence": "\"Wake up at six, stretch, do some relaxing breathing, and no phone.",
+   "match": "no phone"
+  },
+  {
+   "code": "IN.PREP.GENERAL",
+   "sentence": "He looked up from his pan.",
+   "match": "from his pan"
+  },
+  {
+   "code": "PIND.nobody.anything.etc",
+   "sentence": "Don't change everything at once.",
+   "match": "change everything at once"
+  },
+  {
+   "code": "RB.FRQ",
+   "sentence": "Priya gets up at six every day and she's always so calm.",
+   "match": "she's always so calm"
+  },
+  {
+   "code": "RB.INT",
+   "sentence": "Priya gets up at six every day and she's always so calm.",
+   "match": "so calm"
+  },
+  {
+   "code": "PHV.V_PART",
+   "sentence": "On Monday, her alarm went off at six.",
+   "match": "went off"
+  },
+  {
+   "code": "PHV.V_NP_PART",
+   "sentence": "He put his bag down and rubbed his eyes.",
+   "match": "put his bag down"
+  },
+  {
+   "code": "PHV.V_PART_PREP",
+   "sentence": "He looked up from his pan.",
+   "match": "looked up from his pan"
+  },
+  {
+   "code": "TA.PRESENT.be.AFF",
+   "sentence": "\"I'm serious.",
+   "match": "I'm serious"
+  },
+  {
+   "code": "TA.PRESENT.do.AFF",
+   "sentence": "I just have zero discipline.",
+   "match": "I just have zero discipline"
+  },
+  {
+   "code": "TA.PRESENT.does.AFF",
+   "sentence": "Priya gets up at six every day and she's always so calm.",
+   "match": "Priya gets up at six"
+  },
+  {
+   "code": "TA.PRPRG.AFF",
+   "sentence": "\"I'm multitasking,\" she said around the spoon.",
+   "match": "I'm multitasking"
+  },
+  {
+   "code": "TA.PAST.be.AFF",
+   "sentence": "But Maya was hungry, so she tried to follow the instructions and cook at the same time.",
+   "match": "Maya was hungry"
+  },
+  {
+   "code": "TA.PAST.do.AFF",
+   "sentence": "On Sunday night, Maya made an announcement.",
+   "match": "Maya made an announcement"
+  },
+  {
+   "code": "TA.PASTPRG.AFF",
+   "sentence": "When Leo walked in at 7:30, she was standing on one leg in the kitchen with a spoon in her mouth, trying to bend down and touch her toes.",
+   "match": "she was standing on one leg"
+  },
+  {
+   "code": "TA.FUT.AFF",
+   "sentence": "We'll watch the sunrise.\"",
+   "match": "We'll watch the sunrise"
+  },
+  {
+   "code": "MD.be_going_to.AFF",
+   "sentence": "\"Starting tomorrow, I'm gonna be a morning person,\" she told Leo.",
+   "match": "I'm gonna be"
+  },
+  {
+   "code": "MD.could.AFF",
+   "sentence": "\"Maybe I could do this regularly,\" she said.",
+   "match": "I could do this"
+  },
+  {
+   "code": "MD.will.AFF",
+   "sentence": "\"I'll be perfectly quiet,\" she said.",
+   "match": "I'll be perfectly quiet"
+  },
+  {
+   "code": "MD.have_to.AFF",
+   "sentence": "Her alarm rang at six, and she had to cross the room to turn it off.",
+   "match": "she had to cross the room"
+  },
+  {
+   "code": "IMP.let's_V.AFF",
+   "sentence": "\"Let's just start with next Saturday,\" Priya said.",
+   "match": "Let's just start"
+  },
+  {
+   "code": "TO.to_do",
+   "sentence": "Her alarm rang at six, and she had to cross the room to turn it off.",
+   "match": "to turn it off"
+  },
+  {
+   "code": "TO.VV_to_do",
+   "sentence": "But Maya was hungry, so she tried to follow the instructions and cook at the same time.",
+   "match": "tried to follow"
+  },
+  {
+   "code": "VG.VV_VG",
+   "sentence": "She opened the curtains, turned on a meditation app, and started making oatmeal.",
+   "match": "started making oatmeal"
+  },
+  {
+   "code": "IMP.V.AFF",
+   "sentence": "Pick one thing.",
+   "match": "Pick one thing"
+  },
+  {
+   "code": "IMP.please_V.AFF",
+   "sentence": "I get home from the hospital around seven thirty and go straight to bed, so please keep it down.\"",
+   "match": "please keep it down"
+  },
+  {
+   "code": "CC",
+   "sentence": "It didn't come naturally, but she did it.",
+   "match": "but she did it"
+  },
+  {
+   "code": "CL.that.OMIT",
+   "sentence": "She realized it actually felt good.",
+   "match": "realized it actually felt good"
+  },
+  {
+   "code": "CL.when",
+   "sentence": "When Leo walked in at 7:30, she was standing on one leg in the kitchen with a spoon in her mouth, trying to bend down and touch her toes.",
+   "match": "When Leo walked in at 7:30"
+  },
+  {
+   "code": "CL.as",
+   "sentence": "Leo got home just as she was leaving.",
+   "match": "just as she was leaving"
+  },
+  {
+   "code": "CL_after.etc",
+   "sentence": "Out the door before I even get to bed.\"",
+   "match": "before I even get to bed"
+  },
+  {
+   "code": "PREL.who",
+   "sentence": "The girl who's late to everything?\"",
+   "match": "who's late to everything"
+  },
+  {
+   "code": "PREL.what",
+   "sentence": "I want what she has.\"",
+   "match": "what she has"
+  },
+  {
+   "code": "INT.what",
+   "sentence": "What's the plan?\"",
+   "match": "What's the plan"
+  },
+  {
+   "code": "INT.why",
+   "sentence": "Why didn't I think of that?\"",
+   "match": "Why didn't I think of that"
+  },
+  {
+   "code": "VP.SVC.AFF",
+   "sentence": "\"You look confident today.",
+   "match": "You look confident today"
+  },
+  {
+   "code": "VP.SVO.AFF",
+   "sentence": "On Sunday night, Maya made an announcement.",
+   "match": "Maya made an announcement"
+  },
+  {
+   "code": "VP.SV.AFF",
+   "sentence": "Maya smiled.",
+   "match": "Maya smiled"
+  },
+  {
+   "code": "VG.VG_N",
+   "sentence": "\"Wake up at six, stretch, do some relaxing breathing, and no phone.",
+   "match": "relaxing breathing"
+  },
+  {
+   "code": "VG.P.AFF",
+   "sentence": "When Leo walked in at 7:30, she was standing on one leg in the kitchen with a spoon in her mouth, trying to bend down and touch her toes.",
+   "match": "trying to bend down and touch her toes"
+  }
+ ]
+}

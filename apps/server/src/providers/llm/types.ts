@@ -17,6 +17,8 @@ export interface LlmRequest {
   maxTokens?: number;
   /** Overrides the tier's request timeout (long batch outputs on the fast tier). */
   timeoutMs?: number;
+  /** Mark the system prompt for prompt caching (long, identical system prompts in batch jobs). */
+  cacheSystem?: boolean;
   sessionId?: string;
 }
 

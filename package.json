@@ -24,7 +24,8 @@
     "restore": "node scripts/restore.mjs",
     "profiles:import": "pnpm --filter @engt/server profiles:import",
     "stories:generate": "pnpm --filter @engt/server stories:generate",
-    "stories:translate": "pnpm --filter @engt/server stories:translate"
+    "stories:translate": "pnpm --filter @engt/server stories:translate",
+    "stories:grammar": "pnpm --filter @engt/server stories:grammar"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

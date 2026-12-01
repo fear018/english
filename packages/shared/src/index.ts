@@ -12,3 +12,4 @@ export * from './knowledge.js';
 export * from './model-story.js';
 export * from './stories.js';
 export * from './sentences.js';
+export * from './library.js';

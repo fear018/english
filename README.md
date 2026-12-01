@@ -1,10 +1,9 @@
 # English Speaking Trainer
 
-Personal web app for spoken English practice (B1 → B2). You speak, an AI partner answers in
-text on screen. Daily practice on curriculum units shaped like a relaxed IELTS Speaking test
-(warm-up questions → a 1–2 minute talk on a cue card → a discussion), tiered hints and live
-grammar and vocabulary tracking; a vlog mode with a live co-host overlay; session reports;
-spaced-repetition review; progress charts.
+Personal web app for English reading and speaking practice (B1 → C1), built around three tabs:
+**Stories** (graded everyday stories with tap-to-translate and a spoken retelling), **Words**
+(the Oxford 5000 and the stories each word appears in) and **Grammar** (the CEFR-J grammar
+profile and the stories that use each item).
 
 Runs only on your machine (`localhost`), single user. The full spec is in
 [docs/PLAN.md](docs/PLAN.md).
@@ -33,7 +32,7 @@ pnpm profiles:import          # CEFR vocabulary A1–C2 and grammar profile (dat
 pnpm dev                      # server on :3001, web on http://localhost:5173
 ```
 
-Open http://localhost:5173 and allow microphone (and camera for vlogs) access.
+Open http://localhost:5173 and allow microphone access (for retelling).
 
 ### Environment
 
@@ -51,60 +50,23 @@ All variables live in the repo-root `.env` (see `.env.example` for every option 
 | `MEDIA_DIR`                                                           | Where vlog videos are saved, relative to the repo root (default `./media`)              |
 | `HINT_SILENCE_MS`, `TURN_END_SILENCE_MS`, `VAD_*`, `VLOG_PAUSE_MS`, … | Behaviour thresholds (section 8 of the plan). Defaults are tuned; change only if needed |
 
-Level, co-host style, hint timing, practice days and vlog day are set in the app under **Settings**.
-
 ## Using the app
 
-- **Today** — your current unit, today's planned activity (practice Mon–Thu, vlog Fri by
-  default), cards due for review and your streak.
-- **Practice** — three parts, like IELTS Speaking but in everyday American English:
-  **Part 1** warm-up (short questions from the unit, one-line feedback); **Part 2** a cue card
-  ("Describe a place…" with points to cover): 1 minute to think (or **Start talking now**), then
-  talk for up to 2 minutes while the AI only listens — the card ticks off covered points, a short
-  nudge appears when you pause, **I'm done** ends the talk; **Part 3** a discussion around the
-  card topic (why, compare, your opinion; the AI shares its own view too).
-  20 units cover the common IELTS Speaking topic families (daily life, work and study, places,
-  people, technology, travel, health, food, shopping and money, things and gifts, hobbies and
-  music, sport, movies/books/news, childhood, celebrations, nature and environment, the future);
-  units 17–20 move toward B2. Each unit has 6 cards across the usual card types (a person, a
-  place, an object, an event or experience, an activity, media). Each session takes the unit's
-  next card; **Random card** (top of the Practice page) gives an exam-style surprise card from
-  any unlocked unit, skipping cards you had recently.
-  A hint appears after a pause, or press **Space**: idea → sentence starter → full sentence.
-  The right panel ticks off grammar and words as you use them. **End session** opens the report.
-  Before the session you read a **model story**: a model answer to today's cue card, a model
-  discussion and useful chunks. When you make a mistake you see the corrected and a more natural version and
-  **say it again out loud** (Settings → Corrections: fix and repeat / show only / off). Under each
-  question a **word bank** offers chunks you can use; a meter shows your words per answer.
-- **Stories** — short everyday stories (A2–C1, same casual American English) built to cover the
-  Oxford 5000 words, each word in about three stories, with a list of key words under each. **Tap any word** to see it in Russian as it's meant in that
-  sentence (with the phrase it belongs to, like "figure out"), or **select a sentence** to
-  translate it — all translated once in advance, so reading never calls the AI. They are laid out as a **path**: B1, then B2, then C1, and
-  inside each level four topic blocks in the same order as the speaking units; "Next up" shows the
-  first story you haven't retold yet. Then **retell it**
-  out loud (a card with the main points, 30 seconds to look, then a short chat about it). The
-  report shows which of the story's key words you used. Retellings don't count toward unit
-  completion.
-- **Report** — an IELTS-style **speaking estimate** (fluency & coherence, vocabulary, grammar;
-  bands 3–9, from the transcript, no pronunciation, not an official score) with tips, the Part 2
-  talk length, speaking time, words per minute, errors per 100 words, hints, corrections,
-  more natural rewrites, new words (tick them to add to review). Corrections are added to
-  review automatically.
-- **Review** — due cards one by one. For correction cards you can say the correct sentence and
-  get a match score.
-- **Vlog** — 1) answer a few prep questions, 2) generate and edit the outline, 3) record with the
-  camera. The co-host overlay shows the next point or a connector when you pause; the overlay is
-  not part of the video. Afterwards: video, cleaned transcript, corrections, Markdown and SRT
-  downloads.
-- **Progress** — charts per metric over time (estimated band, Part 2 talk length, words per
-  answer and more; practice and vlog), and first vs latest vlog.
-- **Grammar & Words** — grammar A1–C2 (262 points, levels from the Cambridge English Grammar
-  Profile where available; after each session the app marks which ones you used and how
-  correctly), your vocabulary by CEFR level A1–C2, the grammar map of your units, unit words,
-  review words by strength, and the CEFR level mix of each session (share of B1+).
-
-A unit is completed when every grammar target was used correctly 5 times, 70% of its words were
-used at least once, and you did 3 practice sessions. The next unit then unlocks.
+- **Stories** — short everyday stories (B1–C1, casual American English) built to cover the
+  Oxford 5000 words. **Tap any word** to see it in Russian as it's meant in that sentence (with
+  the phrase it belongs to, like "figure out"), or **select a sentence** to translate it — all
+  translated once in advance, so reading never calls the AI. The stories are laid out as a
+  **path**: B1, then B2, then C1, and inside each level four topic blocks; "Next up" shows the
+  first story you haven't retold yet. Then **retell it** out loud: a card with the main points,
+  30 seconds to look, a 1–2 minute talk while the AI listens, then a short chat about it. The
+  report shows a speaking estimate, corrections, more natural rewrites and which of the story's
+  key words you used.
+- **Words** — every Oxford 5000 word with its level, its Russian meaning and the stories it
+  appears in (the sentence with the word highlighted). Search, filter by level, or show only the
+  words that are not in any story yet.
+- **Grammar** — the 262 grammar items of the CEFR-J profile (A1–C2), grouped by level. Open an
+  item to see the stories that use it, with the example sentence and the structure highlighted.
+  Items that are formal, written or British are marked, with the spoken alternative.
 
 ## Commands
 
@@ -120,6 +82,7 @@ used at least once, and you did 3 practice sessions. The next unit then unlocks.
 | `pnpm wordlist:import <file.csv>`            | Optional CEFR word list (`word,pos,level`) for vocabulary level control                                                 |
 | `pnpm stories:generate -- --count 10`        | Write new reading stories (writer + editor pass), then `pnpm curriculum:sync`; `--levels B1,B2`, `--reedit`             |
 | `pnpm stories:translate`                     | Translate stories for the reader once (words in context + sentences), then `pnpm curriculum:sync`; `--force` redoes all |
+| `pnpm stories:grammar`                       | Map stories to the grammar profile once (main model), then `pnpm curriculum:sync`; `--force` redoes all                 |
 | `pnpm backup`                                | Database dump + media archive into `backups/<timestamp>/`                                                               |
 | `pnpm restore <folder>`                      | Restore a backup (see below)                                                                                            |
 

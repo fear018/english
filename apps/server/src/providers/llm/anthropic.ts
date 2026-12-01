@@ -36,7 +36,9 @@ export function buildParams(request: ResolvedLlmRequest): CreateParams {
   const params: CreateParams = {
     model: request.model,
     max_tokens: request.maxTokens,
-    system: request.system,
+    system: request.cacheSystem
+      ? [{ type: 'text', text: request.system, cache_control: { type: 'ephemeral' } }]
+      : request.system,
     messages: request.messages.map((message) => ({
       role: message.role,
       content: message.content,

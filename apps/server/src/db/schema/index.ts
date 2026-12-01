@@ -8,6 +8,7 @@ import {
   jsonb,
   pgEnum,
   pgTable,
+  primaryKey,
   real,
   serial,
   smallint,
@@ -185,6 +186,51 @@ export const stories = pgTable(
     updatedAt: updatedAt(),
   },
   (table) => [index('stories_order_idx').on(table.order)],
+);
+
+/** Oxford 5000 words occurring in each story (computed by curriculum:sync). */
+export const storyWords = pgTable(
+  'story_words',
+  {
+    storyId: text('story_id')
+      .notNull()
+      .references(() => stories.id, { onDelete: 'cascade' }),
+    /** Oxford headword. */
+    word: text('word').notNull(),
+    /** First sentence of the story with the word. */
+    sentence: text('sentence').notNull(),
+    /** The word form used in that sentence ("spotted"). */
+    token: text('token').notNull().default(''),
+    /** Russian for the word in that sentence (reader translation), if translated. */
+    ru: text('ru'),
+    /** How many times the word occurs in the story. */
+    count: integer('count').notNull(),
+  },
+  (table) => [
+    primaryKey({ columns: [table.storyId, table.word] }),
+    index('story_words_word_idx').on(table.word),
+  ],
+);
+
+/** Grammar profile items used in each story (precomputed, loaded by curriculum:sync). */
+export const storyGrammar = pgTable(
+  'story_grammar',
+  {
+    storyId: text('story_id')
+      .notNull()
+      .references(() => stories.id, { onDelete: 'cascade' }),
+    itemCode: text('item_code')
+      .notNull()
+      .references(() => grammarProfileItems.code, { onDelete: 'cascade' }),
+    /** Example sentence of the story. */
+    sentence: text('sentence').notNull(),
+    /** Words of the sentence that form the structure. */
+    match: text('match').notNull().default(''),
+  },
+  (table) => [
+    primaryKey({ columns: [table.storyId, table.itemCode] }),
+    index('story_grammar_item_idx').on(table.itemCode),
+  ],
 );
 
 /** id is `${unitId}:${key}` so it stays stable and unique across units. */
@@ -575,4 +621,6 @@ export const TABLE_NAMES = [
   'grammar_item_usages',
   'session_materials',
   'stories',
+  'story_words',
+  'story_grammar',
 ] as const;

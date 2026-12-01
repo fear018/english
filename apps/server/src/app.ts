@@ -16,6 +16,7 @@ import { addCorrectionCards } from './modules/review/service.js';
 import { reviewRoutes } from './modules/review/routes.js';
 import { createRandomCardSession, createSessionForUnit } from './modules/sessions/create.js';
 import { storyRoutes } from './modules/stories/routes.js';
+import { libraryRoutes } from './modules/library/routes.js';
 import { createModeController } from './modules/sessions/controllers/index.js';
 import { sessionRoutes, type ControllerFactory } from './modules/sessions/routes.js';
 import { SessionService } from './modules/sessions/service.js';
@@ -88,6 +89,7 @@ export async function buildApp(config: AppConfig, deps: AppDeps) {
   await app.register(todayRoutes, { db: deps.db, config });
   await app.register(knowledgeRoutes, { db: deps.db, config });
   await app.register(storyRoutes, { db: deps.db, config });
+  await app.register(libraryRoutes, { db: deps.db });
   await app.register(vlogRoutes, { db: deps.db, llm: deps.llm, config, mediaDir: deps.mediaDir });
   await app.register(sessionRoutes, {
     db: deps.db,

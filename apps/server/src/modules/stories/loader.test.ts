@@ -4,7 +4,8 @@ import { join } from 'node:path';
 import type { StoryFile } from '@engt/shared';
 import { describe, expect, it } from 'vitest';
 import { CurriculumError } from '../curriculum/loader.js';
-import { loadStoryTranslations } from './loader.js';
+import { storyTextHash } from './grammar.js';
+import { loadStoryGrammar, loadStoryTranslations } from './loader.js';
 
 function story(id: string, paragraphs: string[]): StoryFile {
   return {
@@ -48,5 +49,27 @@ describe('loadStoryTranslations', () => {
     await expect(loadStoryTranslations([story('bad', ['A.'])], dir)).rejects.toBeInstanceOf(
       CurriculumError,
     );
+  });
+});
+
+describe('loadStoryGrammar', () => {
+  it('loads grammar made for the current text and reports stale files', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'engt-grammar-'));
+    const fresh = story('fresh', ['I am here.']);
+    const item = { code: 'I_AM', sentence: 'I am here.', match: 'I am' };
+    await writeFile(
+      join(dir, 'fresh.json'),
+      JSON.stringify({ id: 'fresh', text_hash: storyTextHash(fresh.paragraphs), items: [item] }),
+    );
+    await writeFile(
+      join(dir, 'edited.json'),
+      JSON.stringify({ id: 'edited', text_hash: 'old', items: [] }),
+    );
+    const result = await loadStoryGrammar(
+      [fresh, story('edited', ['New.']), story('none', ['X.'])],
+      dir,
+    );
+    expect(result.byId.get('fresh')).toEqual([item]);
+    expect(result.stale).toEqual(['edited']);
   });
 });

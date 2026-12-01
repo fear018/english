@@ -8,3 +8,4 @@ apps/server/src/db/migrations
 apps/web/public/vad
 data/profiles
 curriculum/story-translations
+curriculum/story-grammar
