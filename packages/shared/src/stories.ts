@@ -52,6 +52,8 @@ export const storySummarySchema = z.object({
   level: storyLevelSchema,
   unitId: z.string(),
   unitTitle: z.string(),
+  /** Order of the story's unit (topic order of the reading path). */
+  unitOrder: z.number().int(),
   summary: z.string(),
   wordCount: z.number().int(),
   glossaryCount: z.number().int(),

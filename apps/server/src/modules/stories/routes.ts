@@ -41,7 +41,7 @@ export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> =
 ) => {
   async function summaries(where?: ReturnType<typeof eq>) {
     const rows = await db
-      .select({ story: stories, unitTitle: units.title })
+      .select({ story: stories, unitTitle: units.title, unitOrder: units.order })
       .from(stories)
       .innerJoin(units, eq(units.id, stories.unitId))
       .where(and(isNull(stories.deletedAt), where))
@@ -52,7 +52,7 @@ export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> =
       .where(and(isNotNull(sessions.storyId), eq(sessions.status, 'ended')))
       .groupBy(sessions.storyId);
     const retellCount = new Map(retells.map((r) => [r.storyId, r.n]));
-    return rows.map(({ story, unitTitle }) => ({
+    return rows.map(({ story, unitTitle, unitOrder }) => ({
       row: story,
       summary: {
         id: story.id,
@@ -61,6 +61,7 @@ export const storyRoutes: FastifyPluginAsyncZod<{ db: Db; config: AppConfig }> =
         level: story.level as StoryLevel,
         unitId: story.unitId,
         unitTitle,
+        unitOrder,
         summary: story.summary,
         wordCount: storyWordCount(story.paragraphs),
         glossaryCount: story.glossary.length,

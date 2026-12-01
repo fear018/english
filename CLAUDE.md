@@ -161,7 +161,9 @@ The full spec and the task list live in [docs/PLAN.md](docs/PLAN.md). Work throu
   reading stories for Oxford 5000 coverage. `pnpm stories:generate` = writer prompt
   (`prompts/story.ts`, candidates from `pickCandidates`: least-covered Oxford words of the story's
   band) + editor prompt (naturalness, no "word showcase" sentences); `coverage.ts` checks which
-  words really occur. The reader is plain text plus a key-words list (no translation). Retelling = practice session with `sessions.story_id` (no warm-up,
+  words really occur. The reader is plain text plus a key-words list (no translation). The Stories page is a
+  reading path (pure `web/features/stories/path.ts`): level by level, then 4 topic blocks in unit
+  order; "next up" = first story not retold yet. Retelling = practice session with `sessions.story_id` (no warm-up,
   card = story's retell points, `STORY_PREP_SECONDS`, discussion = story questions); excluded from
   unit session counts.
 - **Model story** (`modules/materials`): generated on practice session creation from the session
