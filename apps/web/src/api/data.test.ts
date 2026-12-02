@@ -1,0 +1,45 @@
+import { describe, expect, it } from 'vitest';
+import { z } from 'zod';
+import { DataError, dataUrl, loadData, type FetchLike } from './data';
+
+function respond(status: number, body: unknown): FetchLike {
+  return () => Promise.resolve(new Response(JSON.stringify(body), { status }));
+}
+
+describe('dataUrl', () => {
+  it('puts the file under data/ of the site base', () => {
+    expect(dataUrl('stories.json', '/')).toBe('/data/stories.json');
+    expect(dataUrl('words/a.json', '/english/')).toBe('/english/data/words/a.json');
+    expect(dataUrl('words.json', '/english')).toBe('/english/data/words.json');
+  });
+});
+
+describe('loadData', () => {
+  const schema = z.object({ a: z.number() });
+
+  it('returns validated data', async () => {
+    await expect(loadData('x.json', schema, undefined, respond(200, { a: 1 }))).resolves.toEqual({
+      a: 1,
+    });
+  });
+
+  it('reports a missing file as Not found', async () => {
+    await expect(loadData('x.json', schema, undefined, respond(404, {}))).rejects.toMatchObject({
+      status: 404,
+      message: 'Not found',
+    });
+  });
+
+  it('rejects data that does not match the schema', async () => {
+    await expect(
+      loadData('x.json', schema, undefined, respond(200, { a: 'no' })),
+    ).rejects.toBeInstanceOf(DataError);
+  });
+
+  it('wraps network failures', async () => {
+    const promise = loadData('x.json', schema, undefined, () =>
+      Promise.reject(new Error('offline')),
+    );
+    await expect(promise).rejects.toMatchObject({ status: 0, message: 'offline' });
+  });
+});

@@ -1,33 +1,10 @@
 import { NavLink, Outlet } from 'react-router';
-import { useHealth } from '../api/health';
 
 const NAV_ITEMS = [
   { to: '/stories', label: 'Stories', end: false },
   { to: '/words', label: 'Words', end: false },
   { to: '/grammar', label: 'Grammar', end: false },
 ] as const;
-
-function ServerStatus() {
-  const health = useHealth();
-  let color = 'bg-slate-300';
-  let label = 'Checking server…';
-  if (health.isError) {
-    color = 'bg-red-500';
-    label = 'Server offline';
-  } else if (health.data?.db === 'down') {
-    color = 'bg-amber-500';
-    label = 'Database offline';
-  } else if (health.data) {
-    color = 'bg-emerald-500';
-    label = 'Connected';
-  }
-  return (
-    <div className="flex items-center gap-2 text-xs text-slate-500">
-      <span className={`h-2 w-2 rounded-full ${color}`} />
-      {label}
-    </div>
-  );
-}
 
 export function Layout() {
   return (
@@ -55,9 +32,7 @@ export function Layout() {
             </NavLink>
           ))}
         </nav>
-        <div className="px-2">
-          <ServerStatus />
-        </div>
+        <div className="px-2 text-xs text-slate-400">Read marks are saved in this browser.</div>
       </aside>
       <main className="min-w-0 flex-1 overflow-y-auto">
         <div className="mx-auto max-w-5xl px-10 py-8">

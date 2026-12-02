@@ -14,23 +14,16 @@ function MarkRead({ storyId, readAt }: { storyId: string; readAt: string | null 
           <Link to="/stories">
             <Button>Next story</Button>
           </Link>
-          <Button
-            variant="ghost"
-            disabled={mark.isPending}
-            onClick={() => mark.mutate({ read: false })}
-          >
+          <Button variant="ghost" onClick={() => mark.mark(false)}>
             Mark as unread
           </Button>
         </>
       ) : (
         <>
           <span className="text-slate-600">Finished reading?</span>
-          <Button disabled={mark.isPending} onClick={() => mark.mutate({ read: true })}>
-            Mark as read
-          </Button>
+          <Button onClick={() => mark.mark(true)}>Mark as read</Button>
         </>
       )}
-      {mark.error ? <ErrorMessage error={mark.error} /> : null}
     </Card>
   );
 }
@@ -46,7 +39,7 @@ export function StoryReaderPage() {
   if (!data) return null;
 
   return (
-    <div className="max-w-3xl">
+    <div>
       <PageHeader
         title={data.title}
         subtitle={`${data.unitTitle} · ${data.wordCount} words`}

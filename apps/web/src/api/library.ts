@@ -1,33 +1,35 @@
 import {
   grammarDetailSchema,
   grammarListResponseSchema,
-  wordDetailSchema,
+  STATIC_PATHS,
   wordListResponseSchema,
+  wordShardSchema,
+  type WordDetail,
 } from '@engt/shared';
 import { useQuery } from '@tanstack/react-query';
-import { apiRequest } from './client';
+import { loadData } from './data';
 
 export function useWords() {
   return useQuery({
     queryKey: ['words'],
-    queryFn: ({ signal }) => apiRequest('/api/words', { schema: wordListResponseSchema, signal }),
+    queryFn: ({ signal }) => loadData(STATIC_PATHS.words, wordListResponseSchema, signal),
   });
 }
 
 export function useWordDetail(word: string, enabled: boolean) {
+  const key = word.toLowerCase();
   return useQuery({
-    queryKey: ['words', word],
+    queryKey: ['word-shard', STATIC_PATHS.wordShard(key)],
     enabled,
-    queryFn: ({ signal }) =>
-      apiRequest(`/api/words/${encodeURIComponent(word)}`, { schema: wordDetailSchema, signal }),
+    queryFn: ({ signal }) => loadData(STATIC_PATHS.wordShard(key), wordShardSchema, signal),
+    select: (shard): WordDetail => ({ word: key, stories: shard[key] ?? [] }),
   });
 }
 
 export function useGrammar() {
   return useQuery({
     queryKey: ['grammar'],
-    queryFn: ({ signal }) =>
-      apiRequest('/api/grammar', { schema: grammarListResponseSchema, signal }),
+    queryFn: ({ signal }) => loadData(STATIC_PATHS.grammar, grammarListResponseSchema, signal),
   });
 }
 
@@ -35,10 +37,6 @@ export function useGrammarDetail(code: string, enabled: boolean) {
   return useQuery({
     queryKey: ['grammar', code],
     enabled,
-    queryFn: ({ signal }) =>
-      apiRequest(`/api/grammar/${encodeURIComponent(code)}`, {
-        schema: grammarDetailSchema,
-        signal,
-      }),
+    queryFn: ({ signal }) => loadData(STATIC_PATHS.grammarItem(code), grammarDetailSchema, signal),
   });
 }

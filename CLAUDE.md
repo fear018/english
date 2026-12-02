@@ -57,6 +57,7 @@ original spec, kept for history); the speaking, vlog, review and progress parts 
 | `docker compose up -d postgres` | Only Postgres 16 on `127.0.0.1:5433` (volume `engt-pgdata`), for development         |
 | `pnpm dev`                      | Server (tsx watch, :3001) and web (Vite, http://localhost:5173) together             |
 | `pnpm build`                    | Build all packages                                                                   |
+| `pnpm static:export`            | Write the static site data (JSON) into `apps/web/public/data`; web dev/build run it  |
 | `pnpm lint`                     | ESLint (flat config, type-aware)                                                     |
 | `pnpm typecheck`                | `tsc --noEmit` in every package                                                      |
 | `pnpm test`                     | All Vitest projects: server, server-int (needs Docker), web, shared                  |
@@ -124,7 +125,12 @@ original spec, kept for history); the speaking, vlog, review and progress parts 
 - **Sync** (`curriculum:sync`): units → `units`; stories (+ translation) → `stories`;
   `syncStoryLibrary` rebuilds `story_words` (pure `stories/words.ts`: every inflection via
   `lemmaCandidates`, first sentence, token, Russian) and `story_grammar`.
-- **API**: `/api/stories`, `/api/stories/:id`, `PUT /api/stories/:id/read` (`story_reads`);
+- **Static site** (GitHub Pages, `.github/workflows/pages.yml`, `BASE_PATH=/english/`): the web
+  app reads only JSON files under `data/` (paths in shared `STATIC_PATHS`), written from
+  `curriculum/` and `data/profiles` by `pnpm static:export` (pure `modules/static/build.ts`, no
+  database). "Read" marks live in localStorage (`features/stories/read-marks.ts`). `404.html` is
+  a copy of `index.html` for deep links on Pages.
+- **API** (no longer used by the web app): `/api/stories`, `/api/stories/:id`, `PUT /api/stories/:id/read` (`story_reads`);
   `/api/words`, `/api/words/:word`, `/api/grammar`, `/api/grammar/:code`
   (`modules/library/routes.ts`); `/api/health`.
 - **Web**: three tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,

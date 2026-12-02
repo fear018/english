@@ -88,6 +88,7 @@ export const storySummarySchema = z.object({
 export type StorySummary = z.infer<typeof storySummarySchema>;
 
 export const storyListResponseSchema = z.object({ stories: z.array(storySummarySchema) });
+export type StoryListResponse = z.infer<typeof storyListResponseSchema>;
 
 export const storyDetailSchema = storySummarySchema.extend({
   paragraphs: z.array(z.string()),

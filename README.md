@@ -15,9 +15,11 @@ any word or sentence, plus two reference tabs:
   that use it, with the example sentence and the structure highlighted.
 
 Everything is precomputed and stored in this repository, so **running the app needs no API keys
-and makes no paid calls**.
+and makes no paid calls**. The app is a static site: **open it at
+https://fear018.github.io/english/**. Every push to `main` rebuilds it
+(`.github/workflows/pages.yml`). "Read" marks are kept in your browser.
 
-## Run it (only Docker needed)
+## Run it locally (only Docker needed)
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and start it.
 2. In a terminal:
@@ -31,7 +33,7 @@ and makes no paid calls**.
 3. Open **http://localhost:8080**. The first start builds the app and takes a few minutes; later
    starts take seconds.
 
-Stop it with `docker compose down` (your "read" marks are kept). Update after a `git pull` with
+Stop it with `docker compose down`. Update after a `git pull` with
 `docker compose up -d --build`.
 
 If port 8080 is taken, start it as `APP_PORT=9090 docker compose up -d` and open
@@ -54,6 +56,7 @@ pnpm dev                        # API on :3001, web on http://localhost:5173
 | Command                 | What it does                                                                   |
 | ----------------------- | ------------------------------------------------------------------------------ |
 | `pnpm dev`              | Server (tsx watch) and web (Vite) together                                     |
+| `pnpm static:export`    | Write the site data (JSON) into `apps/web/public/data` (no database needed)    |
 | `pnpm lint`             | ESLint                                                                         |
 | `pnpm typecheck`        | `tsc --noEmit` in every package                                                |
 | `pnpm test`             | All tests (integration tests start Postgres with Testcontainers, needs Docker) |

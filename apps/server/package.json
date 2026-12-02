@@ -14,7 +14,8 @@
     "profiles:import": "tsx --conditions=source src/modules/profiles/import-cli.ts",
     "stories:generate": "tsx --conditions=source src/modules/stories/generate-cli.ts",
     "stories:translate": "tsx --conditions=source src/modules/stories/translate-cli.ts",
-    "stories:grammar": "tsx --conditions=source src/modules/stories/grammar-cli.ts"
+    "stories:grammar": "tsx --conditions=source src/modules/stories/grammar-cli.ts",
+    "static:export": "tsx --conditions=source src/modules/static/export-cli.ts"
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^12.2.1",

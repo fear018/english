@@ -1,22 +1,11 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
-import { defineConfig, loadEnv } from 'vite';
+import { defineConfig } from 'vite';
 
-export default defineConfig(({ mode }) => {
-  // The repo-root .env holds HOST/PORT of the Fastify server.
-  const env = loadEnv(mode, '../../', '');
-  const serverHost = env.HOST || '127.0.0.1';
-  const serverPort = env.PORT || '3001';
-
-  return {
-    plugins: [react(), tailwindcss()],
-    resolve: { conditions: ['source'] },
-    server: {
-      port: 5173,
-      strictPort: true,
-      proxy: {
-        '/api': { target: `http://${serverHost}:${serverPort}`, changeOrigin: true },
-      },
-    },
-  };
+// BASE_PATH: where the site is served from, e.g. /english/ on GitHub Pages (default /).
+export default defineConfig({
+  base: process.env.BASE_PATH ?? '/',
+  plugins: [react(), tailwindcss()],
+  resolve: { conditions: ['source'] },
+  server: { port: 5173, strictPort: true },
 });

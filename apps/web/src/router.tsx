@@ -6,17 +6,20 @@ import { StoryReaderPage } from './features/stories/StoryReaderPage';
 import { WordsPage } from './features/words/WordsPage';
 import { NotFoundPage } from './pages/placeholders';
 
-export const router = createBrowserRouter([
-  {
-    path: '/',
-    element: <Layout />,
-    children: [
-      { index: true, element: <Navigate to="/stories" replace /> },
-      { path: 'stories', element: <StoriesPage /> },
-      { path: 'stories/:storyId', element: <StoryReaderPage /> },
-      { path: 'words', element: <WordsPage /> },
-      { path: 'grammar', element: <GrammarPage /> },
-      { path: '*', element: <NotFoundPage /> },
-    ],
-  },
-]);
+export const router = createBrowserRouter(
+  [
+    {
+      path: '/',
+      element: <Layout />,
+      children: [
+        { index: true, element: <Navigate to="/stories" replace /> },
+        { path: 'stories', element: <StoriesPage /> },
+        { path: 'stories/:storyId', element: <StoryReaderPage /> },
+        { path: 'words', element: <WordsPage /> },
+        { path: 'grammar', element: <GrammarPage /> },
+        { path: '*', element: <NotFoundPage /> },
+      ],
+    },
+  ],
+  { basename: import.meta.env.BASE_URL.replace(/\/$/, '') || '/' },
+);

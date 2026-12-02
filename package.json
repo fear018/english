@@ -24,7 +24,8 @@
     "profiles:import": "pnpm --filter @engt/server profiles:import",
     "stories:generate": "pnpm --filter @engt/server stories:generate",
     "stories:translate": "pnpm --filter @engt/server stories:translate",
-    "stories:grammar": "pnpm --filter @engt/server stories:grammar"
+    "stories:grammar": "pnpm --filter @engt/server stories:grammar",
+    "static:export": "pnpm --filter @engt/server static:export"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

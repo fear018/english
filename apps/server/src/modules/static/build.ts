@@ -1,0 +1,188 @@
+import {
+  STATIC_PATHS,
+  STORY_LEVELS,
+  type GrammarDetail,
+  type GrammarListResponse,
+  type LibraryStoryRef,
+  type StoryDetail,
+  type StoryFile,
+  type StoryGrammarFile,
+  type StoryListResponse,
+  type StorySummary,
+  type StoryTranslation,
+  type UnitFile,
+  type WordListResponse,
+  type WordShard,
+} from '@engt/shared';
+import type { GrammarProfileItem } from '../profiles/grammar.js';
+import { storyWordCount } from '../stories/coverage.js';
+import { oxfordIndex, storyWordOccurrences } from '../stories/words.js';
+import { cefrIndex, type CefrLevel, type WordlistRow } from '../wordlist/wordlist.js';
+
+export interface StaticInput {
+  units: UnitFile[];
+  stories: StoryFile[];
+  /** Story id → current reader translation. */
+  translations: Map<string, StoryTranslation>;
+  /** Story id → current grammar items. */
+  grammar: Map<string, StoryGrammarFile['items']>;
+  /** Oxford 5000 rows (their levels win). */
+  oxford: WordlistRow[];
+  /** CEFR-J / Octanove rows (levels of the other words). */
+  profile: WordlistRow[];
+  grammarItems: GrammarProfileItem[];
+}
+
+/** Lowest level per single word. */
+function levelMap(rows: WordlistRow[]): Map<string, CefrLevel> {
+  const levels = new Map<string, CefrLevel>();
+  for (const row of rows) {
+    const current = levels.get(row.word);
+    if (!current || cefrIndex(row.level) < cefrIndex(current)) levels.set(row.word, row.level);
+  }
+  return levels;
+}
+
+/**
+ * Every JSON file the web app reads (path under `data/` → content): the story list, each story
+ * with its translation, the Words list with a file per first letter, the Grammar list with a file
+ * per item. Pure: the same data the API used to serve from the database.
+ */
+export function buildStaticData(input: StaticInput): Map<string, unknown> {
+  const files = new Map<string, unknown>();
+  const units = new Map(input.units.map((u) => [u.id, u]));
+
+  /* ---------- Stories ---------- */
+  const summaries: StorySummary[] = [];
+  const oxfordLevels = levelMap(input.oxford);
+  const profileLevels = levelMap(input.profile);
+  for (const story of input.stories) {
+    const unit = units.get(story.unit_id);
+    if (!unit) throw new Error(`Story "${story.id}" has an unknown unit "${story.unit_id}"`);
+    const summary: StorySummary = {
+      id: story.id,
+      order: story.order,
+      title: story.title,
+      level: story.level,
+      unitId: unit.id,
+      unitTitle: unit.title,
+      unitOrder: unit.order,
+      summary: story.summary,
+      wordCount: storyWordCount(story.paragraphs),
+      glossaryCount: story.glossary.length,
+      readAt: null,
+    };
+    summaries.push(summary);
+    const detail: StoryDetail = {
+      ...summary,
+      paragraphs: story.paragraphs,
+      glossary: story.glossary.map((g) => {
+        const lemma = g.lemma.toLowerCase();
+        return { ...g, level: oxfordLevels.get(lemma) ?? profileLevels.get(lemma) ?? null };
+      }),
+      translation: input.translations.get(story.id) ?? null,
+    };
+    files.set(STATIC_PATHS.story(story.id), detail);
+  }
+  files.set(STATIC_PATHS.stories, { stories: summaries } satisfies StoryListResponse);
+
+  // Library references follow the reading path: level first, then story order.
+  const pathOrder = [...input.stories].sort(
+    (a, b) => STORY_LEVELS.indexOf(a.level) - STORY_LEVELS.indexOf(b.level) || a.order - b.order,
+  );
+
+  /* ---------- Words ---------- */
+  const byWord = new Map<string, { level: CefrLevel; pos: Set<string> }>();
+  for (const row of input.oxford) {
+    const current = byWord.get(row.word);
+    if (!current)
+      byWord.set(row.word, { level: row.level, pos: new Set(row.pos ? [row.pos] : []) });
+    else {
+      if (cefrIndex(row.level) < cefrIndex(current.level)) current.level = row.level;
+      if (row.pos) current.pos.add(row.pos);
+    }
+  }
+  const index = oxfordIndex([...byWord.keys()]);
+  const refs = new Map<string, LibraryStoryRef[]>();
+  for (const story of pathOrder) {
+    const occurrences = storyWordOccurrences(
+      story.paragraphs,
+      input.translations.get(story.id) ?? null,
+      index,
+    );
+    for (const o of occurrences) {
+      const ref: LibraryStoryRef = {
+        id: story.id,
+        title: story.title,
+        level: story.level,
+        sentence: o.sentence,
+        highlight: o.token || null,
+        ru: o.ru,
+      };
+      const list = refs.get(o.word);
+      if (list) list.push(ref);
+      else refs.set(o.word, [ref]);
+    }
+  }
+  const words: WordListResponse['words'] = [...byWord]
+    .map(([word, info]) => {
+      const list = refs.get(word) ?? [];
+      return {
+        word,
+        level: info.level,
+        pos: [...info.pos],
+        storyCount: list.length,
+        ru: list.find((r) => r.ru !== null)?.ru ?? null,
+      };
+    })
+    .sort((a, b) => cefrIndex(a.level) - cefrIndex(b.level) || a.word.localeCompare(b.word));
+  files.set(STATIC_PATHS.words, { words } satisfies WordListResponse);
+  const shards = new Map<string, WordShard>();
+  for (const [word, list] of refs) {
+    const path = STATIC_PATHS.wordShard(word);
+    const shard = shards.get(path) ?? {};
+    shard[word] = list;
+    shards.set(path, shard);
+  }
+  for (const [path, shard] of shards) files.set(path, shard);
+
+  /* ---------- Grammar ---------- */
+  const uses = new Map<string, LibraryStoryRef[]>();
+  for (const story of pathOrder) {
+    for (const item of input.grammar.get(story.id) ?? []) {
+      const ref: LibraryStoryRef = {
+        id: story.id,
+        title: story.title,
+        level: story.level,
+        sentence: item.sentence,
+        highlight: item.match || null,
+        ru: null,
+      };
+      const list = uses.get(item.code);
+      if (list) list.push(ref);
+      else uses.set(item.code, [ref]);
+    }
+  }
+  const items = [...input.grammarItems].sort((a, b) => a.sort - b.sort);
+  files.set(STATIC_PATHS.grammar, {
+    items: items.map((item) => ({
+      code: item.code,
+      name: item.name,
+      category: item.category,
+      level: item.level,
+      register: item.register,
+      spokenAlternative: item.spokenAlternative,
+      storyCount: uses.get(item.code)?.length ?? 0,
+    })),
+  } satisfies GrammarListResponse);
+  for (const item of items) {
+    const path = STATIC_PATHS.grammarItem(item.code);
+    if (files.has(path)) throw new Error(`Grammar codes collide in file ${path}`);
+    files.set(path, {
+      code: item.code,
+      stories: uses.get(item.code) ?? [],
+    } satisfies GrammarDetail);
+  }
+
+  return files;
+}
