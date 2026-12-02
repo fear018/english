@@ -94,7 +94,7 @@ export function GrammarPage() {
       {grammar.error ? <ErrorMessage error={grammar.error} /> : null}
       {grammar.data && all.length === 0 ? (
         <p className="text-sm text-slate-500">
-          The grammar profile is not loaded yet: run pnpm profiles:import.
+          The grammar profile is missing from the site data: run pnpm static:export.
         </p>
       ) : null}
       <div className="space-y-6">

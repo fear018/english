@@ -1,2 +1,0 @@
-ALTER TABLE "settings" ALTER COLUMN "cohost_style" SET DEFAULT 'Warm and upbeat, like a friend from San Francisco who works in tech: curious, positive, a bit playful, talks in everyday American English.';--> statement-breakpoint
-UPDATE "settings" SET "cohost_style" = 'Warm and upbeat, like a friend from San Francisco who works in tech: curious, positive, a bit playful, talks in everyday American English.' WHERE "cohost_style" = 'Friendly, curious and encouraging.';

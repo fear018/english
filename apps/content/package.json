@@ -1,0 +1,23 @@
+{
+  "name": "@engt/content",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "stories:generate": "tsx --conditions=source src/modules/stories/generate-cli.ts",
+    "stories:translate": "tsx --conditions=source src/modules/stories/translate-cli.ts",
+    "stories:grammar": "tsx --conditions=source src/modules/stories/grammar-cli.ts",
+    "static:export": "tsx --conditions=source src/modules/static/export-cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "tsx": "^4.23.15"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "@engt/shared": "workspace:*",
+    "wink-lemmatizer": "^3.0.4",
+    "zod": "^4.6.7"
+  }
+}

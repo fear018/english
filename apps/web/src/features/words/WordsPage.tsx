@@ -86,7 +86,7 @@ export function WordsPage() {
       {words.error ? <ErrorMessage error={words.error} /> : null}
       {words.data && all.length === 0 ? (
         <p className="text-sm text-slate-500">
-          The Oxford list is not loaded yet: run pnpm profiles:import, then pnpm curriculum:sync.
+          The Oxford list is missing from the site data: run pnpm static:export.
         </p>
       ) : null}
       {all.length > 0 ? (

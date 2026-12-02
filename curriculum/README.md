@@ -7,8 +7,8 @@
 | `story-translations/` | Russian for every sentence and word of each story, in context           | `pnpm stories:translate` |
 | `story-grammar/`      | Grammar profile items each story uses, with the example sentence        | `pnpm stories:grammar`   |
 
-Everything is loaded into the database with `pnpm curriculum:sync` (the Docker container runs it
-on start). The three content scripts call Claude and need `ANTHROPIC_API_KEY` in `.env`; nothing
+`pnpm static:export` (run by `pnpm dev` and `pnpm build`) turns everything into the JSON the site
+reads. The three content scripts call Claude and need `ANTHROPIC_API_KEY` in `.env`; nothing
 else does.
 
 - **Units** set the topic order of the reading path (B1 units 1–16, B2 units 17–20) and the

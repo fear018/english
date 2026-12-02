@@ -19,57 +19,33 @@ and makes no paid calls**. The app is a static site: **open it at
 https://fear018.github.io/english/**. Every push to `main` rebuilds it
 (`.github/workflows/pages.yml`). "Read" marks are kept in your browser.
 
-## Run it locally (only Docker needed)
+## Run it locally
 
-1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and start it.
-2. In a terminal:
-
-   ```bash
-   git clone https://github.com/fear018/english.git
-   cd english
-   docker compose up -d
-   ```
-
-3. Open **http://localhost:8080**. The first start builds the app and takes a few minutes; later
-   starts take seconds.
-
-Stop it with `docker compose down`. Update after a `git pull` with
-`docker compose up -d --build`.
-
-If port 8080 is taken, start it as `APP_PORT=9090 docker compose up -d` and open
-http://localhost:9090.
-
-## Development
-
-Needs Node.js 22+ (24 works), pnpm 10 (`corepack enable`) and Docker.
+Needs Node.js 22+ (24 works) and pnpm 10 (`corepack enable`).
 
 ```bash
+git clone https://github.com/fear018/english.git
+cd english
 pnpm install
-cp .env.example .env
-docker compose up -d postgres   # only the database, on 127.0.0.1:5433
-pnpm db:migrate
-pnpm profiles:import            # Oxford 5000 + CEFR-J/Octanove word levels, grammar profile
-pnpm curriculum:sync            # units, stories, translations, grammar → database
-pnpm dev                        # API on :3001, web on http://localhost:5173
+pnpm dev        # http://localhost:5173
 ```
 
-| Command                 | What it does                                                                   |
-| ----------------------- | ------------------------------------------------------------------------------ |
-| `pnpm dev`              | Server (tsx watch) and web (Vite) together                                     |
-| `pnpm static:export`    | Write the site data (JSON) into `apps/web/public/data` (no database needed)    |
-| `pnpm lint`             | ESLint                                                                         |
-| `pnpm typecheck`        | `tsc --noEmit` in every package                                                |
-| `pnpm test`             | All tests (integration tests start Postgres with Testcontainers, needs Docker) |
-| `pnpm db:generate`      | SQL migration from the Drizzle schema                                          |
-| `pnpm db:migrate`       | Apply migrations                                                               |
-| `pnpm curriculum:sync`  | Load `curriculum/` into the database and rebuild the Words and Grammar indexes |
-| `pnpm profiles:import`  | Load the word levels and the grammar profile from `data/profiles`              |
-| `pnpm backup`           | Database dump into `backups/<timestamp>/`                                      |
-| `pnpm restore <folder>` | Restore a dump (`--db <name>` to restore into another database)                |
+`pnpm dev` and `pnpm build` first write the site data (`pnpm static:export`: stories,
+translations, Words and Grammar as JSON from `curriculum/` and `data/profiles`) into
+`apps/web/public/data`, then start or build the web app.
+
+| Command              | What it does                                                          |
+| -------------------- | --------------------------------------------------------------------- |
+| `pnpm dev`           | Site data + web app (Vite) on http://localhost:5173                   |
+| `pnpm build`         | Build the site into `apps/web/dist` (`BASE_PATH=/english/` for Pages) |
+| `pnpm static:export` | Only write the site data into `apps/web/public/data`                  |
+| `pnpm lint`          | ESLint                                                                |
+| `pnpm typecheck`     | `tsc --noEmit` in every package                                       |
+| `pnpm test`          | All tests                                                             |
 
 ### Making new content (needs your own Anthropic key)
 
-Only these scripts call Claude. Put `ANTHROPIC_API_KEY` in `.env`, then:
+Only these scripts call Claude. Put `ANTHROPIC_API_KEY` in `.env` (see `.env.example`), then:
 
 | Command                                           | What it does                                                        |
 | ------------------------------------------------- | ------------------------------------------------------------------- |
@@ -77,8 +53,9 @@ Only these scripts call Claude. Put `ANTHROPIC_API_KEY` in `.env`, then:
 | `pnpm stories:translate`                          | Translate stories that have no current translation (`--force`: all) |
 | `pnpm stories:grammar`                            | Map stories to the grammar profile (`--force`: all)                 |
 
-Then `pnpm curriculum:sync`. Every model call is logged in the `llm_calls` table (tokens), so
-you can check costs. See [curriculum/README.md](curriculum/README.md) for the content files.
+Commit the new files in `curriculum/` and push: the site rebuilds itself. Every model call is
+appended to `logs/llm-calls.jsonl` (tokens), so you can check costs. See
+[curriculum/README.md](curriculum/README.md) for the content files.
 
 ## Data and licences
 

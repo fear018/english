@@ -4,7 +4,6 @@ coverage/
 *.tsbuildinfo
 .env
 .env.local
-media/
-backups/
+logs/
 .DS_Store
 apps/web/public/data/

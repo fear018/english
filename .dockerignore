@@ -1,9 +1,0 @@
-.git
-.env
-.env.*
-**/node_modules
-**/dist
-coverage
-backups
-media
-.DS_Store

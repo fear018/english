@@ -82,7 +82,7 @@ export const storySummarySchema = z.object({
   summary: z.string(),
   wordCount: z.number().int(),
   glossaryCount: z.number().int(),
-  /** When the learner marked the story as read (null: not read yet). */
+  /** When the reader marked the story as read in this browser (null: not read yet). */
   readAt: z.string().nullable(),
 });
 export type StorySummary = z.infer<typeof storySummarySchema>;
@@ -97,6 +97,3 @@ export const storyDetailSchema = storySummarySchema.extend({
   translation: storyTranslationSchema.nullable(),
 });
 export type StoryDetail = z.infer<typeof storyDetailSchema>;
-
-export const storyReadBodySchema = z.object({ read: z.boolean() });
-export type StoryReadBody = z.infer<typeof storyReadBodySchema>;

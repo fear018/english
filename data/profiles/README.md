@@ -1,6 +1,6 @@
 # CEFR profiles (vocabulary A1–C2, grammar A1–C2)
 
-Loaded into the database with `pnpm profiles:import`. Copied unchanged from
+Read by `pnpm static:export` (the site data) and the content scripts. Copied unchanged from
 [openlanguageprofiles/olp-en-cefrj](https://github.com/openlanguageprofiles/olp-en-cefrj).
 
 | File | Content | Licence |
@@ -16,7 +16,7 @@ words are matched one by one.
 
 Grammar item levels: the EGP column (Cambridge) is used first, then Core Inventory, then CEFR-J.
 21 items have no level in any column; their levels were assigned editorially in
-`apps/server/src/modules/profiles/grammar.ts` and are marked as such in the app.
+`apps/content/src/modules/profiles/grammar.ts` and are marked as such in the app.
 
 ## Citation
 

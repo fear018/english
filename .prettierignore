@@ -2,10 +2,7 @@ node_modules
 dist
 coverage
 pnpm-lock.yaml
-media
-backups
-apps/server/src/db/migrations
-apps/web/public/vad
 data/profiles
 curriculum/story-translations
 curriculum/story-grammar
+apps/web/public/data

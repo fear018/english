@@ -34,15 +34,7 @@ export default tseslint.config(
     },
   },
   {
-    files: [
-      'apps/server/**/*.ts',
-      'packages/shared/**/*.ts',
-      'scripts/**/*.ts',
-      'apps/web/scripts/**/*.mjs',
-      'scripts/**/*.mjs',
-      '*.js',
-      '*.ts',
-    ],
+    files: ['apps/content/**/*.ts', 'packages/shared/**/*.ts', '*.js', '*.ts'],
     languageOptions: { globals: globals.node },
   },
   {

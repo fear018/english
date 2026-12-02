@@ -56,7 +56,7 @@ export function StoriesPage() {
       {stories.error ? <ErrorMessage error={stories.error} /> : null}
       {stories.data && stories.data.stories.length === 0 ? (
         <EmptyState title="No stories yet">
-          Generate some with pnpm stories:generate, then run pnpm curriculum:sync.
+          Generate some with pnpm stories:generate, then run pnpm static:export.
         </EmptyState>
       ) : null}
 

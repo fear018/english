@@ -7,25 +7,18 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "pnpm --parallel --filter @engt/server --filter @engt/web dev",
+    "dev": "pnpm --filter @engt/web dev",
     "build": "pnpm -r build",
     "lint": "eslint .",
     "typecheck": "pnpm -r typecheck",
     "test": "vitest run",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test:unit": "vitest run --project server --project web --project shared",
-    "test:int": "vitest run --project server-int",
-    "db:generate": "pnpm --filter @engt/server db:generate",
-    "db:migrate": "pnpm --filter @engt/server db:migrate",
-    "curriculum:sync": "pnpm --filter @engt/server curriculum:sync",
-    "backup": "node scripts/backup.mjs",
-    "restore": "node scripts/restore.mjs",
-    "profiles:import": "pnpm --filter @engt/server profiles:import",
-    "stories:generate": "pnpm --filter @engt/server stories:generate",
-    "stories:translate": "pnpm --filter @engt/server stories:translate",
-    "stories:grammar": "pnpm --filter @engt/server stories:grammar",
-    "static:export": "pnpm --filter @engt/server static:export"
+    "test:unit": "vitest run",
+    "stories:generate": "pnpm --filter @engt/content stories:generate",
+    "stories:translate": "pnpm --filter @engt/content stories:translate",
+    "stories:grammar": "pnpm --filter @engt/content stories:grammar",
+    "static:export": "pnpm --filter @engt/content static:export"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
