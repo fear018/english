@@ -1,0 +1,107 @@
+{
+  "id": "the-3-a-m-page",
+  "order": 172,
+  "title": "The 3 A.M. Page",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "It's Nina's first week on call, and her phone goes off in the middle of the night. The whole system is down, and for twenty minutes she's completely alone with it.",
+  "paragraphs": [
+    "At Stockpot, every engineer was on call for one week out of four. \"It's easy,\" Omar had told Nina. \"You keep your laptop close, and you sleep badly for seven days.\"",
+    "On the third night, at 3:07, her phone screamed. It wasn't a normal ring. It was the alert sound, and she had picked the most horrible one on purpose. Taco flew off the bed.",
+    "Nina sat up and read the screen with one eye. SYSTEM DOWN. She was wide awake in a second.",
+    "She opened her laptop on the kitchen floor, because that was where the charger was. The dashboard was a wall of red. Nobody could log in, nobody could order, nothing worked anywhere.",
+    "\"Okay,\" she told the cat. \"Don't panic. What changed?\" Nothing had changed. There hadn't been a release since Tuesday, so there was nothing to roll back.",
+    "She restarted the app. It came up for ten seconds and died again. She went through the logs, line after line, trying not to rush. And there it was, the same message a thousand times: \"No space left on disk.\"",
+    "The database was full. It was like a kitchen with dirty plates on every surface. You can't cook anything, even if the stove works fine.",
+    "Nina checked the folders. One of them was enormous, and it was called \"old_backup_kevin.\" Kevin again. She could delete it, and the whole thing would probably be over in a minute.",
+    "Her finger was already over the key. Probably. It was 3:20 in the morning, she was barefoot, and \"probably\" suddenly didn't sound good enough. Give yourself an hour and then go bother somebody, Marcus had said. She had a feeling that tonight an hour was too long.",
+    "Omar answered on the fifth ring. \"Who died?\" \"The database. The disk is full. There's a huge folder called 'old backup Kevin.' Can I delete it?\" Suddenly he sounded awake too. \"Do not touch that folder.\"",
+    "\"Why? It says 'old.'\" \"Kevin was terrible at names. That's not old, and it's not a backup. That's where every receipt from the last four years is.\"",
+    "Nina slowly took her hand off the keyboard and put it in her lap.",
+    "\"Okay,\" said Omar, and she could hear him walking to his own laptop. \"Update the status page first, so people know that we know. Then we'll make some room.\"",
+    "She typed: \"We're having problems and we're working on it. Next update in thirty minutes.\" Then Omar talked her through it, step by step. The real problem was the log files. The app had been writing down every tiny thing since March, and nobody had ever cleaned them up.",
+    "They moved the old logs to another server, and at 3:58, one little square on the dashboard turned green. Then another one. Then all of them.",
+    "\"We're back,\" Nina said. Her voice came out funny. \"Who's awake at four in the morning anyway?\" Omar asked. \"Did anybody even notice?\"",
+    "A new message popped up from Mrs. Alvarez. \"The bread doesn't care if your app is sleeping. All good now. Why are you up, honey? Go to bed.\"",
+    "Nina laughed until Taco came back to see what was wrong. \"Thanks for picking up,\" she told Omar. \"I almost deleted four years of receipts.\" \"But you called first,\" he said. \"That's the whole job. Now rename that stupid folder and get some sleep.\""
+  ],
+  "glossary": [
+    {
+      "text": "on call",
+      "lemma": "on call",
+      "meaning": "ready to fix problems at any time, even at night",
+      "ru": "на дежурстве"
+    },
+    {
+      "text": "alert",
+      "lemma": "alert",
+      "meaning": "a message that something is wrong",
+      "ru": "оповещение, тревога"
+    },
+    {
+      "text": "database",
+      "lemma": "database",
+      "meaning": "the place where an app keeps its information",
+      "ru": "база данных"
+    },
+    {
+      "text": "disk",
+      "lemma": "disk",
+      "meaning": "the part of a computer that stores data",
+      "ru": "диск"
+    },
+    {
+      "text": "dashboard",
+      "lemma": "dashboard",
+      "meaning": "a screen with numbers that show how the system is doing",
+      "ru": "дашборд, панель показателей"
+    },
+    {
+      "text": "delete",
+      "lemma": "delete",
+      "meaning": "remove a file forever",
+      "ru": "удалить"
+    },
+    {
+      "text": "status page",
+      "lemma": "status page",
+      "meaning": "a web page that tells customers if the service works",
+      "ru": "страница статуса сервиса"
+    },
+    {
+      "text": "wide awake",
+      "lemma": "wide awake",
+      "meaning": "not sleepy at all",
+      "ru": "совсем без сна"
+    },
+    {
+      "text": "restarted",
+      "lemma": "restart",
+      "meaning": "turn off and on again",
+      "ru": "перезапустить"
+    },
+    {
+      "text": "rename",
+      "lemma": "rename",
+      "meaning": "give something a new name",
+      "ru": "переименовать"
+    },
+    {
+      "text": "enormous",
+      "lemma": "enormous",
+      "meaning": "very, very big",
+      "ru": "огромный"
+    }
+  ],
+  "retell_points": [
+    "Nina's phone wakes her up at 3:07 a.m.",
+    "The database is full, and nothing works",
+    "She wants to delete files but calls Omar first",
+    "They free up space and bring the system back before the bakeries open"
+  ],
+  "questions": [
+    "Have you ever been responsible for something in the middle of the night?",
+    "When do you ask for help, and when do you try to fix things alone?",
+    "What helps you think clearly under pressure?"
+  ]
+}

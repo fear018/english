@@ -1,0 +1,104 @@
+{
+  "id": "youre-on-mute",
+  "order": 168,
+  "title": "You're on Mute",
+  "level": "B1",
+  "unit_id": "tech-company",
+  "summary": "Nina works from home and has to show a new feature to a customer on video. Her neighbor, her cat, and one wrong click all try to ruin the call.",
+  "paragraphs": [
+    "On rainy days, half the Stockpot team worked from home. That Tuesday, Nina had an important call at eleven. Mrs. Alvarez, who owned three bakeries, wanted to see the new menu feature.",
+    "Nina cleaned the wall behind her, put on a nice shirt, and kept her pajama pants on. She put her cat, Taco, in the bedroom and closed the door. \"Not today,\" she told him.",
+    "At eleven, three faces came up on the screen: Tess, Marcus, and Mrs. Alvarez, who was sitting very close to her camera. \"Good morning, everybody!\" Tess said. \"We have a short agenda today. Nina will show you the new menu, and then we'll take your questions. Nina?\"",
+    "Nina smiled and started. She explained how the old menu worked, why people didn't like it, and what the team had changed. It was the best introduction of her life.",
+    "Mrs. Alvarez moved even closer to her camera. \"Is she talking? I see her mouth.\" \"Nina, you're on mute,\" Marcus said.",
+    "Nina clicked the button. \"Sorry! How much of that did you hear?\" \"None of it,\" Tess said. \"But your hands were great.\"",
+    "She started again, a little faster. Then her neighbor upstairs started too, with a drill. Then the picture froze with Nina's eyes half closed. \"You're breaking up,\" Tess said. \"Maybe turn off your camera?\"",
+    "That helped. \"Okay, let me just share my screen,\" Nina said. She clicked, and for a moment it was very quiet. \"Can everybody see the menu?\"",
+    "\"No,\" said Mrs. Alvarez slowly. \"I see a chat with Hannah. It says, 'Wish me luck, I'm so nervous, what if she hates it?'\"",
+    "Nina wanted to turn off the internet forever. Wrong tab. She closed it so fast that she almost broke the trackpad. \"I am so, so sorry,\" she said. \"That was really awkward.\"",
+    "But Mrs. Alvarez was laughing. \"Honey, yesterday I sent a photo of my feet to my bank. Show me the menu.\"",
+    "So Nina showed her. She changed the price of a chocolate cake once, and it changed in all three bakeries. Mrs. Alvarez stopped laughing and put on her glasses. \"Do that again,\" she said. \"Every Monday, I spend two hours on that. Two hours! When can I have it?\"",
+    "\"We can turn it on for you this week,\" Tess said. Just then, the bedroom door opened. Taco walked across the keyboard and sat down in front of the camera, which somehow came back on.",
+    "\"And who's this?\" asked Mrs. Alvarez. \"That's our head of sales,\" Marcus said.",
+    "After the call, Nina sent everybody a recap: what they'd agreed on, who was doing what, and when. There were three action items. Tess turns on the feature by Thursday. Nina sends a short guide. The last one was from Mrs. Alvarez herself: \"Please send one photo of the cat.\""
+  ],
+  "glossary": [
+    {
+      "text": "on mute",
+      "lemma": "on mute",
+      "meaning": "with your microphone turned off",
+      "ru": "с выключенным микрофоном"
+    },
+    {
+      "text": "share",
+      "lemma": "share",
+      "meaning": "let other people see your screen",
+      "ru": "показать (экран)"
+    },
+    {
+      "text": "agenda",
+      "lemma": "agenda",
+      "meaning": "a list of things to talk about in a meeting",
+      "ru": "повестка, план встречи"
+    },
+    {
+      "text": "awkward",
+      "lemma": "awkward",
+      "meaning": "a little embarrassing",
+      "ru": "неловкий"
+    },
+    {
+      "text": "tab",
+      "lemma": "tab",
+      "meaning": "one open page in your browser",
+      "ru": "вкладка"
+    },
+    {
+      "text": "recap",
+      "lemma": "recap",
+      "meaning": "a short list of what was said",
+      "ru": "краткий итог"
+    },
+    {
+      "text": "action items",
+      "lemma": "action item",
+      "meaning": "a task that somebody agrees to do after a meeting",
+      "ru": "задача по итогам встречи"
+    },
+    {
+      "text": "breaking up",
+      "lemma": "break up",
+      "meaning": "lose sound during a call",
+      "ru": "пропадать (о связи)"
+    },
+    {
+      "text": "froze",
+      "lemma": "freeze",
+      "meaning": "stop moving (about a screen)",
+      "ru": "зависнуть"
+    },
+    {
+      "text": "turn off",
+      "lemma": "turn off",
+      "meaning": "stop a machine or program from working",
+      "ru": "выключить"
+    },
+    {
+      "text": "nervous",
+      "lemma": "nervous",
+      "meaning": "worried before something important",
+      "ru": "взволнованный"
+    }
+  ],
+  "retell_points": [
+    "Nina works from home and prepares for a call with a customer",
+    "She talks for a whole minute on mute",
+    "She shares the wrong screen, and the customer reads her chat",
+    "The customer laughs, the demo goes well, and Nina sends a recap"
+  ],
+  "questions": [
+    "What's the funniest thing that ever happened to you on a video call?",
+    "Do you work better at home or in an office?",
+    "What should people always do before and after a meeting?"
+  ]
+}

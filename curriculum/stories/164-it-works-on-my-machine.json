@@ -1,0 +1,109 @@
+{
+  "id": "it-works-on-my-machine",
+  "order": 164,
+  "title": "It Works on My Machine",
+  "level": "B1",
+  "unit_id": "tech-company",
+  "summary": "Hannah finds a bug that Nina can't see on her own computer. They spend a whole day looking for the reason, and it turns out to be sitting in Florida.",
+  "paragraphs": [
+    "Nina was having a great Wednesday until Hannah stopped at her desk. \"I broke your report page,\" Hannah said. She looked very happy about it.",
+    "Hannah's job was to break things before customers did. She had already opened a ticket with a picture. \"See? The total for yesterday is wrong. It's missing three orders.\"",
+    "Nina opened the same page on her laptop, which had finally arrived from Dallas. The total was right. She tried again. Still right. \"It works on my machine,\" she said.",
+    "Omar laughed from across the room. \"Are we going to send your machine to every restaurant?\"",
+    "\"Okay, okay,\" Nina said. \"Hannah, can you show me the exact steps?\" Hannah sat down next to her. \"I open the page, I pick yesterday, and I look at the total.\" This time, it was right on Hannah's computer too. \"No!\" Hannah said. \"It was wrong ten minutes ago, I swear.\"",
+    "A bug you can't reproduce is the worst kind. They tried three browsers, two phones, and Grant's old tablet, which still had soup on it. Nothing.",
+    "\"Maybe it's random,\" Nina said after lunch. \"It's never random,\" Omar said. \"We call it random when we don't understand it yet. Don't guess. Look at the logs.\"",
+    "So Nina and Hannah made a list of every restaurant with a wrong total. There were six of them. Hannah read the names out loud. \"Joe's Crab Shack, Miami Beans, Sunny Side, Tampa Grill...\" She stopped. \"Wait a minute. They're all in Florida!\"",
+    "Nina stared at the screen. \"What's different about Florida?\" \"Alligators,\" Omar said. \"Be serious.\" \"Okay. What time is it in Miami right now?\"",
+    "Nina looked at the clock. It was two in Austin, so it was three in Miami. \"Oh no,\" she said. \"It's the time zone.\"",
+    "It all made sense now. The server thought every restaurant was in Texas. When it was midnight in Miami, it was still eleven at night in Austin. So orders from the last hour went into the wrong day, and the total looked right or wrong depending on when you checked.",
+    "\"I just assumed everybody was in the same time zone,\" Nina said. \"That's so dumb.\" \"Everybody makes that mistake once,\" Omar said. \"I made it with Australia.\"",
+    "The fix was only four lines. Then Nina wrote a test with a fake restaurant in Florida, so it would never happen again. She named it Alligator Cafe.",
+    "Hannah checked all six restaurants one more time and closed the ticket. \"Good job,\" she said. \"So, I found something weird on the menu page.\" Nina put her head on the desk. \"Does it work on my machine?\" Hannah smiled. \"Not even on yours.\""
+  ],
+  "glossary": [
+    {
+      "text": "bug",
+      "lemma": "bug",
+      "meaning": "a mistake in a program",
+      "ru": "баг, ошибка в программе"
+    },
+    {
+      "text": "ticket",
+      "lemma": "ticket",
+      "meaning": "a note in a work system that describes a problem or task",
+      "ru": "тикет, задача"
+    },
+    {
+      "text": "total",
+      "lemma": "total",
+      "meaning": "the whole amount",
+      "ru": "итог, итоговая сумма"
+    },
+    {
+      "text": "steps",
+      "lemma": "step",
+      "meaning": "one thing you do in a process",
+      "ru": "шаг"
+    },
+    {
+      "text": "reproduce",
+      "lemma": "reproduce",
+      "meaning": "make the same problem happen again",
+      "ru": "воспроизвести"
+    },
+    {
+      "text": "random",
+      "lemma": "random",
+      "meaning": "happening without a clear reason",
+      "ru": "случайный"
+    },
+    {
+      "text": "logs",
+      "lemma": "log",
+      "meaning": "a record of what the program did",
+      "ru": "лог, журнал событий"
+    },
+    {
+      "text": "server",
+      "lemma": "server",
+      "meaning": "a computer that runs the app for everybody",
+      "ru": "сервер"
+    },
+    {
+      "text": "time zone",
+      "lemma": "time zone",
+      "meaning": "an area that uses the same time",
+      "ru": "часовой пояс"
+    },
+    {
+      "text": "midnight",
+      "lemma": "midnight",
+      "meaning": "twelve o'clock at night",
+      "ru": "полночь"
+    },
+    {
+      "text": "test",
+      "lemma": "test",
+      "meaning": "a small program that checks the code",
+      "ru": "тест"
+    },
+    {
+      "text": "made a list",
+      "lemma": "make a list",
+      "meaning": "write several things one after another",
+      "ru": "составить список"
+    }
+  ],
+  "retell_points": [
+    "Hannah reports that yesterday's totals are sometimes wrong",
+    "Nina can't reproduce the bug on her computer",
+    "They find out that only restaurants in Florida have it",
+    "The problem is the time zone, and Nina adds a test"
+  ],
+  "questions": [
+    "Have you ever had a problem that disappeared when you tried to show it to someone?",
+    "How do you explain a problem so other people can understand it quickly?",
+    "Do you like looking for the reason behind a problem, or do you just want it fixed?"
+  ]
+}

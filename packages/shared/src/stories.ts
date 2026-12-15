@@ -33,7 +33,7 @@ export const storyFileSchema = z
     /** Unit whose topic the story is about (retelling sessions belong to this unit). */
     unit_id: slug,
     summary: nonEmpty,
-    paragraphs: z.array(nonEmpty).min(3).max(20),
+    paragraphs: z.array(nonEmpty).min(3).max(40),
     glossary: z.array(storyGlossEntrySchema).max(60),
     /** Main points, shown as the card for the retelling. */
     retell_points: z.array(nonEmpty).min(3).max(5),

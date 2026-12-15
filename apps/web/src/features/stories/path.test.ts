@@ -41,6 +41,18 @@ describe('buildReadingPath', () => {
     );
   });
 
+  it('puts the tech company serial first in its level, in story order', () => {
+    const path = buildReadingPath([
+      story('b1-routine', 'B1', 1, 1),
+      { ...story('episode-2', 'B1', 21, 163), priorityRank: 2 },
+      { ...story('episode-1', 'B1', 21, 162), priorityRank: 9 },
+    ]);
+    expect(path.steps.map((s) => [s.block, s.stories.map((x) => x.id)])).toEqual([
+      ['Life at a tech company', ['episode-1', 'episode-2']],
+      ['Everyday life', ['b1-routine']],
+    ]);
+  });
+
   it('points to the first story not read yet and counts progress per step', () => {
     const path = buildReadingPath([
       story('a', 'B1', 1, 1, true),

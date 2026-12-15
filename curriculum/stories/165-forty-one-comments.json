@@ -1,0 +1,102 @@
+{
+  "id": "forty-one-comments",
+  "order": 165,
+  "title": "Forty-One Comments",
+  "level": "B1",
+  "unit_id": "tech-company",
+  "summary": "Nina is proud of her first big feature until Omar leaves forty-one comments on her code. She's upset, so she decides to just go talk to him.",
+  "paragraphs": [
+    "Nina had worked on the new menu feature for two weeks. Now restaurants could change a price once, and it changed everywhere. On Thursday afternoon, she sent her code for review and leaned back in her chair. She felt pretty proud of it.",
+    "An hour later, she checked the page. Omar had left one comment. \"Not bad,\" she thought, and went to get a coffee. When she got back, there were nineteen. She hit refresh. Forty-one.",
+    "\"Why?\" said the first one. \"This name is confusing,\" said the second. \"No,\" said number twelve. Just \"no.\"",
+    "Nina's face got hot. She closed her laptop and walked to the kitchen, where Hannah was eating cereal out of a coffee cup. \"Omar hates me,\" Nina said.",
+    "\"How many comments?\" \"Forty-one.\" Hannah almost dropped her spoon. \"Forty-one? Wow. He must really like you.\" \"How is that good?\" \"When he thinks the code is hopeless, he writes one comment. It says, 'Let's talk.'\"",
+    "Nina laughed a little, but she was still upset. \"I worked so hard on this. Maybe I'm just not good enough for this job.\" \"Or maybe you should go ask him,\" Hannah said. \"Messages always sound worse than people.\"",
+    "Omar was at his desk, in his headphones, of course. Nina pulled up a chair. \"Hey, do you have ten minutes? I'd like to go over your comments.\" \"Sure. Did I miss something?\" She took a breath. \"No. It's just, there are forty-one of them, and one of them says 'no.' I felt pretty bad.\"",
+    "Omar looked really surprised. \"Oh. Number twelve? I was answering your question. You wrote, 'Is this too slow?' And it's not. So, no.\" Nina opened the page and read it again. He was right.",
+    "\"And 'why'?\" she asked. \"I really wanted to know why. It's a smart idea. I've never seen anybody do it that way.\" \"You could've written that!\" Omar thought about it. \"Yeah. I guess I could.\"",
+    "They went through the whole list together. About thirty comments were tiny things, like a space or the name of a variable. Five were good questions. Six were real problems, and one of them was big: if two people changed a price at the same time, the app got confused.",
+    "\"Okay, I'm really glad you caught that one,\" Nina said. \"That's why we do reviews. It's not personal. Last month, Marcus left me fifty-two.\"",
+    "\"Can we agree on something?\" Nina asked. \"If it's a tiny thing, write 'nit' in front of it. And if you like something, say so.\" \"Say that I like it? In writing?\" \"Just try it.\"",
+    "Nina fixed everything the next day and sent the code again. Omar's review came back with two comments. The first one said, \"Nit: extra space.\" Nina fixed it. The second one was better. \"This part is really nice.\" She took a picture of it."
+  ],
+  "glossary": [
+    {
+      "text": "feature",
+      "lemma": "feature",
+      "meaning": "something new that an app can do",
+      "ru": "функция, фича"
+    },
+    {
+      "text": "comments",
+      "lemma": "comment",
+      "meaning": "a note that somebody leaves on your work",
+      "ru": "комментарий"
+    },
+    {
+      "text": "refresh",
+      "lemma": "refresh",
+      "meaning": "load the page again to see new things",
+      "ru": "обновить"
+    },
+    {
+      "text": "confusing",
+      "lemma": "confusing",
+      "meaning": "hard to understand",
+      "ru": "запутанный"
+    },
+    {
+      "text": "upset",
+      "lemma": "upset",
+      "meaning": "sad or a little angry",
+      "ru": "расстроенный"
+    },
+    {
+      "text": "personal",
+      "lemma": "personal",
+      "meaning": "about you, not about your work",
+      "ru": "личный"
+    },
+    {
+      "text": "nit",
+      "lemma": "nit",
+      "meaning": "a very small thing in a code review, nice to fix but not important",
+      "ru": "мелочь, придирка"
+    },
+    {
+      "text": "variable",
+      "lemma": "variable",
+      "meaning": "a name for a piece of data in code",
+      "ru": "переменная"
+    },
+    {
+      "text": "review",
+      "lemma": "review",
+      "meaning": "a check of your code by another engineer",
+      "ru": "ревью, проверка кода"
+    },
+    {
+      "text": "go over",
+      "lemma": "go over",
+      "meaning": "look at something carefully, point by point",
+      "ru": "пройтись по"
+    },
+    {
+      "text": "hopeless",
+      "lemma": "hopeless",
+      "meaning": "so bad that it can't be fixed",
+      "ru": "безнадёжный"
+    }
+  ],
+  "retell_points": [
+    "Nina sends her first big feature for code review",
+    "Omar leaves forty-one comments, and she feels terrible",
+    "Hannah tells her to go talk to him",
+    "Omar explains the comments, and they agree on a better way to write them"
+  ],
+  "questions": [
+    "How do you feel when somebody gives you a lot of comments on your work?",
+    "Why do short messages sometimes sound angry when they aren't?",
+    "How do you tell someone that their work needs changes without hurting them?"
+  ]
+}

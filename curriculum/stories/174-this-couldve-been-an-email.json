@@ -1,0 +1,107 @@
+{
+  "id": "this-couldve-been-an-email",
+  "order": 174,
+  "title": "This Could've Been an Email",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "The team has so many meetings that nobody has time to work. Nina counts the hours, and the number is so bad that even Tess agrees to an experiment.",
+  "paragraphs": [
+    "Nina looked at her calendar on Monday and tried to find two free hours in a row. There weren't any. The week looked like a wall of little colored bricks, and every brick was a meeting.",
+    "There was the Big Lou's sync, the design sync, and a meeting to plan the next meeting. There was one just called \"Quick chat,\" with nine people in it.",
+    "\"When do you write code?\" she asked Omar. \"Between 6:40 and 8:15 in the morning,\" he said. \"Before anybody finds me.\"",
+    "It wasn't only the hours. It was the holes between them. Every time she got deep into the search code, a reminder popped up, and it took her twenty minutes to find her way back.",
+    "At the Big Lou's sync, she did an experiment. She counted. Eight people attended. Three people talked. Two people were clearly buying shoes.",
+    "That night, she opened a spreadsheet, and the next morning she showed it to Marcus. \"Last week, the eight of us spent a hundred and twelve hours in meetings,\" she said. \"That's almost three full-time people. We basically hired three people to sit in meetings.\"",
+    "Marcus looked at the number for a long time. \"Can you send me an invitation so we can talk about this?\" Then he heard himself and put his head in his hands.",
+    "Tess was the hard part. She had made most of those meetings herself. \"But how will people know what's going on?\" she asked. \"Last time I skipped a sync, design and engineering built two different screens.\"",
+    "It was a fair point, and Nina didn't have a smart answer. \"Let's just try it for one week,\" she said. \"No meetings on Wednesday at all. For the rest, there are two rules. No agenda, no meeting. And if you're not going to talk, you don't have to come.\"",
+    "\"And if nobody comes?\" asked Tess. \"Then it could've been an email,\" said Omar.",
+    "On Wednesday, the office was so quiet that Grant came out of his room to check if everybody was okay. Nina put on her headphones at nine. When she looked up, it was one thirty, the search was three times faster, and she was starving.",
+    "\"I forgot my job was fun,\" said Omar, eating standing up by the window.",
+    "Tess had a harder week. She wrote short updates instead of calling people. What we decided, why, and who's doing what. Five lines, every day at four. By Friday, she noticed something strange: people were answering with better questions than they'd ever asked out loud.",
+    "But not everything went well. On Friday afternoon, Maya called. \"So, did anybody see my message about the new colors? I've been waiting since Tuesday.\" Nobody had. It was the thirty-seventh message in a very long thread.",
+    "\"We lost three days on that,\" said Tess. \"In the design sync, it would've taken five minutes.\" Nina had to admit it. \"Okay, you're right. That one wasn't an email.\"",
+    "So they went through the calendar together and looked at every recurring meeting, one at a time. The design sync stayed. The stand-up stayed. If you needed a decision or an argument, you got a meeting. If you only needed news, you got five lines at four o'clock.",
+    "They deleted eleven meetings. Tess clicked the last one herself and made a small sad noise. \"That was Quick Chat,\" she said. \"I started it in my first week. I don't even know what it was for.\"",
+    "At four, a new invitation landed in everybody's calendar: \"Friday, 4:30. Attendance optional. Agenda: tacos.\" All eight people came."
+  ],
+  "glossary": [
+    {
+      "text": "calendar",
+      "lemma": "calendar",
+      "meaning": "a plan of your days and meetings",
+      "ru": "календарь"
+    },
+    {
+      "text": "invitation",
+      "lemma": "invitation",
+      "meaning": "a message that asks you to come",
+      "ru": "приглашение"
+    },
+    {
+      "text": "recurring",
+      "lemma": "recurring",
+      "meaning": "happening again and again at the same time",
+      "ru": "регулярный, повторяющийся"
+    },
+    {
+      "text": "sync",
+      "lemma": "sync",
+      "meaning": "a short meeting to share news about work",
+      "ru": "синк, созвон для сверки"
+    },
+    {
+      "text": "experiment",
+      "lemma": "experiment",
+      "meaning": "a test to see what happens",
+      "ru": "эксперимент"
+    },
+    {
+      "text": "optional",
+      "lemma": "optional",
+      "meaning": "allowed but not necessary",
+      "ru": "необязательный"
+    },
+    {
+      "text": "decision",
+      "lemma": "decision",
+      "meaning": "a choice after thinking",
+      "ru": "решение"
+    },
+    {
+      "text": "thread",
+      "lemma": "thread",
+      "meaning": "a chain of messages on one topic",
+      "ru": "ветка сообщений"
+    },
+    {
+      "text": "updates",
+      "lemma": "update",
+      "meaning": "a short message with the latest news",
+      "ru": "апдейт"
+    },
+    {
+      "text": "argument",
+      "lemma": "argument",
+      "meaning": "a talk where people disagree",
+      "ru": "спор"
+    },
+    {
+      "text": "popped up",
+      "lemma": "pop up",
+      "meaning": "appear suddenly",
+      "ru": "выскочить"
+    }
+  ],
+  "retell_points": [
+    "Nina can't find two free hours to work on the search",
+    "She counts the cost of the team's meetings",
+    "They try a week with no meetings on Wednesdays and new rules",
+    "It works, but they find out that one meeting was worth keeping"
+  ],
+  "questions": [
+    "How many hours a week do you spend in meetings?",
+    "Which of your meetings could be an email?",
+    "When do you do your best work, and what usually interrupts you?"
+  ]
+}

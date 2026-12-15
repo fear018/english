@@ -1,0 +1,113 @@
+{
+  "id": "the-fifteen-minute-stand-up",
+  "order": 163,
+  "title": "The Fifteen-Minute Stand-up",
+  "level": "B1",
+  "unit_id": "tech-company",
+  "summary": "The team's daily stand-up is supposed to take fifteen minutes, but it never does. Then Nina suggests a rule that makes everybody talk a lot less.",
+  "paragraphs": [
+    "Every morning at ten, the Stockpot team had a stand-up. It was supposed to take fifteen minutes. On Nina's second Tuesday, it was already ten thirty-five, and only three people had talked.",
+    "\"So the customer said the button was blue,\" Tess was saying, \"and I said it was green, and then we figured out he was looking at a different app.\" Tess was the product manager. She was smart and friendly, and she loved a good story.",
+    "Omar was next. \"Yesterday I worked on payments. Today I'm working on payments. That's it.\" \"Oh, about payments!\" Tess said. \"Can we talk about the new screen for a second?\" It was not a second.",
+    "Nina shifted from one foot to the other. She was actually stuck, and she needed help with the login page. But by the time it was her turn, half the team was looking at their phones. \"I'm blocked on the login,\" she said quickly. \"Great, thanks, everybody!\" Marcus said. \"Have a good day!\"",
+    "She walked back to her desk. Nobody had heard her. Hannah, the tester, rolled her chair over. \"I heard you,\" she said. \"But I was hungry, so I didn't say anything. Sorry.\"",
+    "\"Is it always like this?\" Nina asked. \"Last week Omar ate a whole sandwich during Tess's update.\" \"It was a good sandwich,\" Omar said without turning around.",
+    "The next morning, Nina raised her hand before anyone could start. Her heart was beating fast. She was still the new person. \"I have a suggestion,\" she said. \"Everybody answers three questions. What did you do, what's next, and are you blocked? If you want to talk about details, do it after, with the people who need it.\"",
+    "\"We tried that,\" Marcus said. \"We always forget.\" \"Right. So there's one more rule,\" Nina said. \"You have to stand on one leg while you talk.\"",
+    "For a second, nobody said a word. Then Omar put down his coffee and lifted one foot. \"Yesterday, payments. Today, payments. Not blocked.\" He put his foot down. \"I love this rule.\"",
+    "Tess lasted forty seconds. \"So, this customer called me, and it's actually a really funny...\" She started to fall and grabbed Marcus's arm. \"Okay, okay! New payment screen today. Not blocked!\"",
+    "Then it was Nina's turn. \"I'm blocked on the login page. I need somebody who knows the old code.\" This time, everybody heard it. \"That's me,\" Omar said. \"I'll come by right after this.\"",
+    "Marcus looked at the timer on his phone. \"Nine minutes,\" he said. \"That's a new record.\" \"So what do we do with the rest of the hour?\" Tess asked. Hannah was already at the door. \"Breakfast,\" she said. \"And Tess, I want to hear the rest of that story.\""
+  ],
+  "glossary": [
+    {
+      "text": "stand-up",
+      "lemma": "stand-up",
+      "meaning": "a short daily team meeting where people say what they're doing",
+      "ru": "стендап (ежедневная встреча)"
+    },
+    {
+      "text": "supposed",
+      "lemma": "be supposed to",
+      "meaning": "should happen in a certain way",
+      "ru": "должен (по плану)"
+    },
+    {
+      "text": "update",
+      "lemma": "update",
+      "meaning": "short news about your work",
+      "ru": "новости по работе"
+    },
+    {
+      "text": "product manager",
+      "lemma": "product manager",
+      "meaning": "a person who decides what the team should build and why",
+      "ru": "продакт-менеджер"
+    },
+    {
+      "text": "blocked",
+      "lemma": "blocked",
+      "meaning": "not able to continue because of a problem",
+      "ru": "застрял, заблокирован"
+    },
+    {
+      "text": "tester",
+      "lemma": "tester",
+      "meaning": "a person who checks the software for problems",
+      "ru": "тестировщик"
+    },
+    {
+      "text": "login",
+      "lemma": "login",
+      "meaning": "the act of entering an app with your name and password",
+      "ru": "вход в систему"
+    },
+    {
+      "text": "details",
+      "lemma": "detail",
+      "meaning": "a small fact about something",
+      "ru": "деталь, подробность"
+    },
+    {
+      "text": "suggestion",
+      "lemma": "suggestion",
+      "meaning": "an idea you offer to other people",
+      "ru": "предложение"
+    },
+    {
+      "text": "timer",
+      "lemma": "timer",
+      "meaning": "a clock that counts down",
+      "ru": "таймер"
+    },
+    {
+      "text": "record",
+      "lemma": "record",
+      "meaning": "the best result ever",
+      "ru": "рекорд"
+    },
+    {
+      "text": "figured out",
+      "lemma": "figure out",
+      "meaning": "understand something after thinking",
+      "ru": "понять, разобраться"
+    },
+    {
+      "text": "come by",
+      "lemma": "come by",
+      "meaning": "visit someone for a short time",
+      "ru": "подойти, заглянуть"
+    }
+  ],
+  "retell_points": [
+    "The fifteen-minute stand-up takes almost an hour",
+    "Nina's news about being blocked gets lost at the end",
+    "She suggests that people talk while standing on one leg",
+    "The meeting takes nine minutes, and Nina gets help right away"
+  ],
+  "questions": [
+    "Which meetings in your week are too long?",
+    "What would you say at a stand-up today: what you did, what's next, and what's blocking you?",
+    "Do you speak up when a meeting is a waste of time?"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "nobodys-fault",
+  "order": 173,
+  "title": "Nobody's Fault",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "The morning after the outage, Grant wants to know who's responsible. Marcus runs a meeting where nobody is allowed to blame anyone, and it gets surprisingly honest.",
+  "paragraphs": [
+    "\"I want to know who did this,\" Grant said. It was nine in the morning, six hours after the outage, and he had already talked to eleven angry customers.",
+    "Nina had slept for maybe three hours. She hadn't done anything wrong, but her stomach hurt anyway.",
+    "\"We'll talk about it at ten,\" said Marcus. \"All of us, with coffee. And there's one rule.\" \"Standing on one leg?\" asked Hannah. \"No names,\" said Marcus. \"We ask what happened and why. We don't ask who.\"",
+    "Grant crossed his arms. \"In my kitchen, if somebody burned the soup, I knew who it was.\" \"And did people tell you when the soup was burning?\" Grant didn't answer that.",
+    "At ten, Marcus drew a long line on the whiteboard. \"Let's start with the timeline. 3:07, the alert. 3:20, Nina calls Omar. 3:58, everything's back. That's the end of the story. Where's the beginning?\"",
+    "\"March,\" said Omar. \"That's when we turned on the extra logs.\" \"Why did we do that?\" \"We had a weird payment bug, and we needed to see more details.\" \"Good reason,\" said Marcus, and he wrote it down. \"Why didn't we turn them off after that?\"",
+    "Omar rubbed his neck. Nina could see that he was getting defensive. \"Because I forgot, okay? That one's on me.\" \"That's a who,\" said Marcus calmly. \"Everybody forgets things. Why was it so easy to forget?\"",
+    "Nobody said anything for a moment. \"Because it wasn't written anywhere,\" Nina said slowly. \"There was no ticket for it. It was just in Omar's head.\"",
+    "\"Now we're getting somewhere,\" said Marcus. \"Next one. The disk was filling up for seven months. Why didn't we see it?\"",
+    "Hannah turned her laptop around. \"We did see it, kind of. The system sent a warning every day for three weeks. It went to a channel called 'alerts-misc.' It has four thousand unread messages.\" \"I muted that one in my first week,\" Nina admitted. \"I muted it in 2022,\" said Omar.",
+    "It turned out that the whole team had muted it. It told you when the disk was almost full, but it also told you when somebody changed their profile picture. When everything is an alert, nothing is.",
+    "Grant had been quiet for a long time. He was looking at the line on the board. \"Can I add something?\" he asked. \"In June, Omar asked me for a week to clean up the servers. I said no. I told him customers don't pay for clean servers.\"",
+    "You could hear the refrigerator in the kitchen. Omar stared at him. He clearly hadn't planned to mention it.",
+    "\"This morning I gave back nine hundred dollars in refunds,\" Grant went on. \"A week of cleaning sounds pretty cheap now. So put that on the line too: June.\" For once, Marcus didn't make a joke. He just wrote \"June.\"",
+    "By eleven, they had a list of fixes, and every one of them had a person and a date. Old logs get deleted every week, by a script, not by somebody's memory. Real alerts go to the phone of the person on call, and everything else goes away. And one Friday a month is for cleaning. No new features, no exceptions.",
+    "\"What about the folder?\" asked Nina. \"I renamed it to 'receipts, do not delete.'\" \"That's beautiful,\" said Omar. \"Kevin would've hated it.\"",
+    "As they were leaving, Grant stopped at the whiteboard. \"So whose fault was it, in the end?\" Marcus handed him the eraser. \"Read it again,\" he said. \"It took all of us.\""
+  ],
+  "glossary": [
+    {
+      "text": "fault",
+      "lemma": "fault",
+      "meaning": "the responsibility for a mistake",
+      "ru": "вина"
+    },
+    {
+      "text": "timeline",
+      "lemma": "timeline",
+      "meaning": "events in the order they happened",
+      "ru": "хронология"
+    },
+    {
+      "text": "warning",
+      "lemma": "warning",
+      "meaning": "a sign that something bad may happen",
+      "ru": "предупреждение"
+    },
+    {
+      "text": "channel",
+      "lemma": "channel",
+      "meaning": "a group chat about one topic",
+      "ru": "канал (в чате)"
+    },
+    {
+      "text": "defensive",
+      "lemma": "defensive",
+      "meaning": "protecting yourself because you feel attacked",
+      "ru": "оборонительный"
+    },
+    {
+      "text": "outage",
+      "lemma": "outage",
+      "meaning": "a time when a service doesn't work",
+      "ru": "сбой"
+    },
+    {
+      "text": "muted",
+      "lemma": "mute",
+      "meaning": "turn off the sound or messages",
+      "ru": "заглушить"
+    },
+    {
+      "text": "refunds",
+      "lemma": "refund",
+      "meaning": "money you give back to a customer",
+      "ru": "возврат денег"
+    },
+    {
+      "text": "exceptions",
+      "lemma": "exception",
+      "meaning": "something that doesn't follow the rule",
+      "ru": "исключение"
+    },
+    {
+      "text": "filling up",
+      "lemma": "fill up",
+      "meaning": "become full",
+      "ru": "заполняться"
+    },
+    {
+      "text": "servers",
+      "lemma": "server",
+      "meaning": "a computer that runs programs for many users",
+      "ru": "сервер"
+    }
+  ],
+  "retell_points": [
+    "Grant is angry and wants a name",
+    "Marcus makes a timeline and asks \"why\" again and again",
+    "It turns out that there were warnings nobody read",
+    "Grant admits his part, and the team fixes the process"
+  ],
+  "questions": [
+    "What happens at your work when something goes wrong?",
+    "Why is it hard to admit a mistake in front of other people?",
+    "Can you think of a problem that was really about the process, not the person?"
+  ]
+}

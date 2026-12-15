@@ -1,0 +1,107 @@
+{
+  "id": "the-candidate",
+  "order": 176,
+  "title": "The Candidate",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "Nina has to interview an engineer for the first time, and she's more nervous than he is. One candidate has perfect answers, and the other one keeps saying \"I don't know.\"",
+  "paragraphs": [
+    "\"You want me to interview people?\" Nina said. \"I've been here for seven months!\" \"That's perfect,\" said Marcus. \"You still remember what it feels like.\"",
+    "The pilot with Big Lou's was growing, and the team needed another engineer. Nina would have each candidate for one hour.",
+    "\"What should I ask?\" she asked Omar. \"Ask how many golf balls fit in a school bus.\" \"Why? Do we need somebody to put golf balls in a bus?\" He thought about it. \"Fair enough. I hated those puzzles too.\"",
+    "So Nina decided to use something real. She took a small piece of their own code, with a bug that had once cost her a whole afternoon. \"We'll just work on it together,\" she told herself. \"Like on a normal day.\"",
+    "The first candidate was Brad. His resume was impressive: two famous companies and a prize. He shook her hand and looked over her shoulder. \"Is the engineer coming?\" \"I'm the engineer,\" said Nina.",
+    "He was fast, she had to give him that. He looked at the code for ten seconds and said, \"First of all, nobody writes it like this anymore.\" Then he started rewriting the whole thing.",
+    "\"Before you do that,\" said Nina, \"there's a reason it waits two seconds here. There's an old printer that...\" \"Yeah, you don't need that,\" said Brad, and he deleted it. Somewhere in El Paso, eleven pizzas got very sad.",
+    "On Wednesday, Felix came in. He was wearing a tie, and he had clearly tied it in the elevator. His hands were shaking so much that he spilled water on the table.",
+    "\"I'm sorry,\" he said. \"I really want this job, and it's making me weird.\" Nina gave him some napkins. \"On my first day, I got a computer with pizza on it. You're doing fine.\"",
+    "She showed him the code. He read it for a long time without saying anything. \"I don't know this part,\" he said finally. \"I've never worked with printers. Can I ask you some questions?\"",
+    "He asked who used it, what happened when it failed, and who got the phone call. He asked about the two seconds before he touched them. Twice he said, \"I don't know, but here's how I'd find out.\"",
+    "He found the bug ten minutes before the end. Then he frowned and pointed at the screen. \"Is this one on purpose too?\" Nina leaned in. It was not on purpose. It was a second bug, a real one, and it had been sitting there for two years.",
+    "\"So?\" said Grant that afternoon. \"Who's our star?\" \"Brad has more experience,\" said Marcus, reading his notes. \"He's faster too. What did you think, Nina?\"",
+    "\"I liked Felix,\" she said. \"But I'm worried that I only liked him because he was nervous, like me.\" \"That's a good thing to worry about,\" Marcus said. \"So don't tell me your gut feeling. Tell me what he did.\"",
+    "Nina opened her notebook. \"Brad deleted code he didn't understand, after I told him why it was there. Felix asked nine questions and found a bug that all of us had missed.\"",
+    "Omar looked up. \"Which bug?\" She showed him. He looked at it for a while, and his ears turned red. \"That's my code,\" he said. \"Hire him before he finds more.\"",
+    "Marcus called Felix that evening. He put it on speaker so that Nina could hear. They talked about the salary and the start date, and Felix said yes before Marcus had finished the sentence. \"Can I ask one more thing?\" Felix said. \"What did I do right? I said 'I don't know' like six times.\"",
+    "\"Seven,\" said Nina, smiling. \"I counted.\""
+  ],
+  "glossary": [
+    {
+      "text": "candidate",
+      "lemma": "candidate",
+      "meaning": "a person who wants to get the job",
+      "ru": "кандидат"
+    },
+    {
+      "text": "interview",
+      "lemma": "interview",
+      "meaning": "a meeting to decide who gets a job",
+      "ru": "собеседование"
+    },
+    {
+      "text": "resume",
+      "lemma": "resume",
+      "meaning": "a page about your jobs and skills",
+      "ru": "резюме"
+    },
+    {
+      "text": "Hire",
+      "lemma": "hire",
+      "meaning": "give somebody a job",
+      "ru": "нанять"
+    },
+    {
+      "text": "impressive",
+      "lemma": "impressive",
+      "meaning": "so good that people admire it",
+      "ru": "впечатляющий"
+    },
+    {
+      "text": "salary",
+      "lemma": "salary",
+      "meaning": "the money you get for your job",
+      "ru": "зарплата"
+    },
+    {
+      "text": "gut feeling",
+      "lemma": "gut feeling",
+      "meaning": "a strong feeling without clear reasons",
+      "ru": "интуиция, чутьё"
+    },
+    {
+      "text": "pilot",
+      "lemma": "pilot",
+      "meaning": "a small test of a project with real customers",
+      "ru": "пилотный проект"
+    },
+    {
+      "text": "experience",
+      "lemma": "experience",
+      "meaning": "what you know from past work",
+      "ru": "опыт"
+    },
+    {
+      "text": "on purpose",
+      "lemma": "on purpose",
+      "meaning": "because you wanted to, not by accident",
+      "ru": "специально"
+    },
+    {
+      "text": "elevator",
+      "lemma": "elevator",
+      "meaning": "a machine that takes you up and down in a building",
+      "ru": "лифт"
+    }
+  ],
+  "retell_points": [
+    "The team needs a new engineer, and Nina has to run an interview",
+    "Brad is fast and confident but doesn't listen",
+    "Felix doesn't know everything, but he asks good questions and finds a real bug",
+    "The team argues about it and makes Felix an offer"
+  ],
+  "questions": [
+    "What's the best or worst interview you've ever had?",
+    "Is it okay to say \"I don't know\" in a job interview?",
+    "Who would you rather work with: somebody brilliant but difficult, or somebody slower but easy to talk to?"
+  ]
+}

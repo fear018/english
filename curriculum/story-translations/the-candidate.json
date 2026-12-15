@@ -1,0 +1,1330 @@
+{
+ "id": "the-candidate",
+ "paragraphs": [
+  [
+   {
+    "text": "\"You want me to interview people?\" Nina said.",
+    "ru": "«Ты хочешь, чтобы я проводила собеседования? — сказала Нина.",
+    "words": {
+     "you": "ты",
+     "want": "хочешь",
+     "me": "мне",
+     "to": "чтобы",
+     "interview": "собеседования",
+     "people": "людей",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I've been here for seven months!\"",
+    "ru": "Я здесь всего семь месяцев!»",
+    "words": {
+     "i've": "я",
+     "been": "(вспом. глагол)",
+     "here": "здесь",
+     "for": "для",
+     "seven": "семь",
+     "months": "месяцев"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's perfect,\" said Marcus.",
+    "ru": "«Вот и отлично, — сказал Маркус.",
+    "words": {
+     "that's": "вот",
+     "perfect": "отлично",
+     "said": "сказал",
+     "marcus": "Маркус"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You still remember what it feels like.\"",
+    "ru": "Ты ещё помнишь, каково это».",
+    "words": {
+     "you": "ты",
+     "still": "ещё",
+     "remember": "помнишь",
+     "what": "каково",
+     "it": "это",
+     "feels": "ощущается",
+     "like": "как"
+    },
+    "phrases": [
+     {
+      "text": "what it feels like",
+      "ru": "каково это"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The pilot with Big Lou's was growing, and the team needed another engineer.",
+    "ru": "Пилот с Big Lou's рос, и команде был нужен ещё один инженер.",
+    "words": {
+     "pilot": "пилотный проект",
+     "with": "с",
+     "big": "большой",
+     "lou's": "Big Lou's (название сети)",
+     "was": "был",
+     "growing": "рос",
+     "and": "и",
+     "team": "команде",
+     "needed": "нужен был",
+     "another": "ещё",
+     "engineer": "инженер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nina would have each candidate for one hour.",
+    "ru": "С каждым кандидатом у Нины был час.",
+    "words": {
+     "nina": "Нина",
+     "would": "(вспом. глагол)",
+     "have": "у",
+     "each": "каждым",
+     "candidate": "кандидатом",
+     "for": "у",
+     "one": "один",
+     "hour": "час"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"What should I ask?\" she asked Omar.",
+    "ru": "«Что мне спрашивать?» — спросила она Омара.",
+    "words": {
+     "what": "что",
+     "should": "стоит",
+     "i": "мне",
+     "ask": "спрашивать",
+     "she": "она",
+     "asked": "спросила",
+     "omar": "Омар"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Ask how many golf balls fit in a school bus.\"",
+    "ru": "«Спроси, сколько мячей для гольфа влезет в школьный автобус».",
+    "words": {
+     "ask": "спроси",
+     "how": "сколько",
+     "many": "много",
+     "golf": "для гольфа",
+     "balls": "мячей",
+     "fit": "влезет",
+     "in": "в",
+     "school": "школьный",
+     "bus": "автобус"
+    },
+    "phrases": [
+     {
+      "text": "golf balls",
+      "ru": "мячи для гольфа"
+     },
+     {
+      "text": "school bus",
+      "ru": "школьный автобус"
+     },
+     {
+      "text": "how many",
+      "ru": "сколько"
+     }
+    ]
+   },
+   {
+    "text": "\"Why?",
+    "ru": "«Зачем?",
+    "words": {
+     "why": "зачем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Do we need somebody to put golf balls in a bus?\"",
+    "ru": "Нам нужен кто-то, кто будет складывать мячи в автобус?»",
+    "words": {
+     "do": "(вспом. глагол)",
+     "we": "нам",
+     "need": "нужен",
+     "somebody": "кто-то",
+     "to": "в",
+     "put": "класть",
+     "golf": "гольф",
+     "balls": "мячей",
+     "in": "в",
+     "bus": "автобус"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He thought about it.",
+    "ru": "Он задумался.",
+    "words": {
+     "he": "он",
+     "thought": "подумал",
+     "about": "об",
+     "it": "он"
+    },
+    "phrases": [
+     {
+      "text": "thought about it",
+      "ru": "подумал об этом"
+     }
+    ]
+   },
+   {
+    "text": "\"Fair enough.",
+    "ru": "«Справедливо.",
+    "words": {
+     "fair": "справедливо",
+     "enough": "достаточно"
+    },
+    "phrases": [
+     {
+      "text": "fair enough",
+      "ru": "справедливо"
+     }
+    ]
+   },
+   {
+    "text": "I hated those puzzles too.\"",
+    "ru": "Я и сам ненавидел эти головоломки».",
+    "words": {
+     "i": "я",
+     "hated": "ненавидел",
+     "those": "эти",
+     "puzzles": "(часть фразы)",
+     "too": "тоже"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So Nina decided to use something real.",
+    "ru": "Поэтому Нина решила взять что-то настоящее.",
+    "words": {
+     "so": "поэтому",
+     "nina": "Нина",
+     "decided": "решила",
+     "to": "(частица)",
+     "use": "использовать",
+     "something": "что-то",
+     "real": "настоящее"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She took a small piece of their own code, with a bug that had once cost her a whole afternoon.",
+    "ru": "Она взяла небольшой кусок их собственного кода с багом, который однажды стоил ей целого дня.",
+    "words": {
+     "she": "она",
+     "took": "взяла",
+     "small": "небольшой",
+     "piece": "кусок",
+     "of": "(частица)",
+     "their": "их",
+     "own": "собственного",
+     "code": "код",
+     "with": "с",
+     "bug": "баг",
+     "that": "который",
+     "had": "(вспом. глагол)",
+     "once": "однажды",
+     "cost": "стоил",
+     "her": "ей",
+     "whole": "целого",
+     "afternoon": "дня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We'll just work on it together,\" she told herself.",
+    "ru": "«Просто поработаем над ним вместе, — сказала она себе.",
+    "words": {
+     "we'll": "мы",
+     "just": "просто",
+     "work": "поработаем",
+     "on": "над",
+     "it": "она",
+     "together": "вместе",
+     "she": "она",
+     "told": "сказала",
+     "herself": "себе"
+    },
+    "phrases": [
+     {
+      "text": "work on",
+      "ru": "поработаем над"
+     }
+    ]
+   },
+   {
+    "text": "\"Like on a normal day.\"",
+    "ru": "Как в обычный день».",
+    "words": {
+     "like": "как",
+     "on": "в",
+     "normal": "обычный",
+     "day": "день"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The first candidate was Brad.",
+    "ru": "Первым кандидатом был Брэд.",
+    "words": {
+     "first": "первым",
+     "candidate": "кандидатом",
+     "was": "был",
+     "brad": "Брэд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His resume was impressive: two famous companies and a prize.",
+    "ru": "Резюме у него было впечатляющее: две известные компании и премия.",
+    "words": {
+     "his": "его",
+     "resume": "резюме",
+     "was": "было",
+     "impressive": "впечатляющее",
+     "two": "две",
+     "famous": "известные",
+     "companies": "компании",
+     "and": "и",
+     "prize": "премия"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He shook her hand and looked over her shoulder.",
+    "ru": "Он пожал ей руку и посмотрел ей за спину.",
+    "words": {
+     "he": "он",
+     "shook": "пожал",
+     "her": "ей",
+     "hand": "руку",
+     "and": "и",
+     "looked": "посмотрел",
+     "over": "за",
+     "shoulder": "плечо"
+    },
+    "phrases": [
+     {
+      "text": "shook her hand",
+      "ru": "пожал ей руку"
+     },
+     {
+      "text": "over her shoulder",
+      "ru": "через её плечо"
+     }
+    ]
+   },
+   {
+    "text": "\"Is the engineer coming?\"",
+    "ru": "«А инженер придёт?»",
+    "words": {
+     "is": "(вспом. глагол)",
+     "engineer": "инженер",
+     "coming": "придёт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm the engineer,\" said Nina.",
+    "ru": "«Инженер — это я», — сказала Нина.",
+    "words": {
+     "i'm": "я",
+     "engineer": "инженер",
+     "said": "сказала",
+     "nina": "Нина"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "He was fast, she had to give him that.",
+    "ru": "Он был быстрый, этого не отнять.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "fast": "быстрый",
+     "she": "она",
+     "had": "был",
+     "to": "(частица)",
+     "give": "отдать должное",
+     "him": "ему",
+     "that": "этого"
+    },
+    "phrases": [
+     {
+      "text": "give him that",
+      "ru": "признать за ним это"
+     }
+    ]
+   },
+   {
+    "text": "He looked at the code for ten seconds and said, \"First of all, nobody writes it like this anymore.\"",
+    "ru": "Он десять секунд смотрел на код и сказал: «Во-первых, так уже никто не пишет».",
+    "words": {
+     "he": "он",
+     "looked": "смотрел",
+     "at": "на",
+     "code": "код",
+     "for": "на",
+     "ten": "десять",
+     "seconds": "секунд",
+     "and": "и",
+     "said": "сказал",
+     "first": "во-первых",
+     "of": "(частица)",
+     "all": "всего",
+     "nobody": "никто",
+     "writes": "пишет",
+     "it": "он",
+     "like": "как",
+     "this": "это",
+     "anymore": "больше"
+    },
+    "phrases": [
+     {
+      "text": "first of all",
+      "ru": "во-первых"
+     },
+     {
+      "text": "like this",
+      "ru": "вот так"
+     }
+    ]
+   },
+   {
+    "text": "Then he started rewriting the whole thing.",
+    "ru": "И начал переписывать всё целиком.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "started": "начал",
+     "rewriting": "переписывать",
+     "whole": "всё",
+     "thing": "всё"
+    },
+    "phrases": [
+     {
+      "text": "the whole thing",
+      "ru": "всё целиком"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Before you do that,\" said Nina, \"there's a reason it waits two seconds here.",
+    "ru": "«Прежде чем вы начнёте, — сказала Нина, — есть причина, почему тут пауза в две секунды.",
+    "words": {
+     "before": "прежде чем",
+     "you": "вы",
+     "do": "делать",
+     "that": "это",
+     "said": "сказала",
+     "nina": "Нина",
+     "there's": "есть",
+     "reason": "причина",
+     "it": "это",
+     "waits": "ждёт",
+     "two": "две",
+     "seconds": "секунды",
+     "here": "тут"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's an old printer that...\"",
+    "ru": "Есть старый принтер, который...»",
+    "words": {
+     "there's": "есть",
+     "old": "старый",
+     "printer": "принтер",
+     "that": "который"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yeah, you don't need that,\" said Brad, and he deleted it.",
+    "ru": "«Да это вам не нужно», — сказал Брэд и удалил.",
+    "words": {
+     "yeah": "да",
+     "you": "вам",
+     "don't": "не",
+     "need": "нужно",
+     "that": "это",
+     "said": "сказал",
+     "brad": "Брэд",
+     "and": "и",
+     "he": "он",
+     "deleted": "удалил",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Somewhere in El Paso, eleven pizzas got very sad.",
+    "ru": "Где-то в Эль-Пасо очень загрустили одиннадцать пицц.",
+    "words": {
+     "somewhere": "где-то",
+     "in": "в",
+     "el": "Эль-Пасо",
+     "paso": "Эль-Пасо",
+     "eleven": "одиннадцать",
+     "pizzas": "пиццы",
+     "got": "стали",
+     "very": "очень",
+     "sad": "грустными"
+    },
+    "phrases": [
+     {
+      "text": "got very sad",
+      "ru": "очень загрустили"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Wednesday, Felix came in.",
+    "ru": "В среду пришёл Феликс.",
+    "words": {
+     "on": "в",
+     "wednesday": "среду",
+     "felix": "Феликс",
+     "came": "пришёл",
+     "in": "в"
+    },
+    "phrases": [
+     {
+      "text": "came in",
+      "ru": "пришёл"
+     }
+    ]
+   },
+   {
+    "text": "He was wearing a tie, and he had clearly tied it in the elevator.",
+    "ru": "На нём был галстук, и завязывал он его явно в лифте.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "wearing": "носил (на нём был)",
+     "tie": "галстук",
+     "and": "и",
+     "had": "был",
+     "clearly": "явно",
+     "tied": "завязал",
+     "it": "его",
+     "in": "в",
+     "elevator": "лифте"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His hands were shaking so much that he spilled water on the table.",
+    "ru": "Руки у него так дрожали, что он пролил воду на стол.",
+    "words": {
+     "his": "его",
+     "hands": "руки",
+     "were": "были",
+     "shaking": "дрожали",
+     "so": "так",
+     "much": "так",
+     "that": "что",
+     "he": "он",
+     "spilled": "пролил",
+     "water": "воду",
+     "on": "на",
+     "table": "стол"
+    },
+    "phrases": [
+     {
+      "text": "so much that",
+      "ru": "так сильно, что"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I'm sorry,\" he said.",
+    "ru": "«Извините, — сказал он.",
+    "words": {
+     "i'm": "я",
+     "sorry": "извините",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I really want this job, and it's making me weird.\"",
+    "ru": "Я очень хочу эту работу и поэтому веду себя странно».",
+    "words": {
+     "i": "я",
+     "really": "очень",
+     "want": "хочу",
+     "this": "эту",
+     "job": "работу",
+     "and": "и",
+     "it's": "я",
+     "making": "делает",
+     "me": "мне",
+     "weird": "странно"
+    },
+    "phrases": [
+     {
+      "text": "making me weird",
+      "ru": "из-за этого я странный"
+     }
+    ]
+   },
+   {
+    "text": "Nina gave him some napkins.",
+    "ru": "Нина дала ему салфеток.",
+    "words": {
+     "nina": "Нина",
+     "gave": "дала",
+     "him": "ему",
+     "some": "немного",
+     "napkins": "салфеток"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"On my first day, I got a computer with pizza on it.",
+    "ru": "«В мой первый день мне выдали компьютер с пиццей.",
+    "words": {
+     "on": "в",
+     "my": "мой",
+     "first": "первый",
+     "day": "день",
+     "i": "мне",
+     "got": "получила",
+     "computer": "компьютер",
+     "with": "с",
+     "pizza": "пиццей",
+     "it": "нём"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You're doing fine.\"",
+    "ru": "Вы прекрасно справляетесь».",
+    "words": {
+     "you're": "вы",
+     "doing": "справляетесь",
+     "fine": "прекрасно"
+    },
+    "phrases": [
+     {
+      "text": "doing fine",
+      "ru": "хорошо справляетесь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "She showed him the code.",
+    "ru": "Она показала ему код.",
+    "words": {
+     "she": "она",
+     "showed": "показала",
+     "him": "ему",
+     "code": "код"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He read it for a long time without saying anything.",
+    "ru": "Он долго читал молча.",
+    "words": {
+     "he": "он",
+     "read": "читал",
+     "it": "он",
+     "for": "долго",
+     "long": "долго",
+     "time": "долго",
+     "without": "молча",
+     "saying": "говоря",
+     "anything": "ничего"
+    },
+    "phrases": [
+     {
+      "text": "for a long time",
+      "ru": "долго"
+     }
+    ]
+   },
+   {
+    "text": "\"I don't know this part,\" he said finally.",
+    "ru": "«Эту часть я не знаю, — сказал он наконец.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "know": "знаю",
+     "this": "эту",
+     "part": "часть",
+     "he": "он",
+     "said": "сказал",
+     "finally": "наконец"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I've never worked with printers.",
+    "ru": "Я никогда не работал с принтерами.",
+    "words": {
+     "i've": "я",
+     "never": "никогда",
+     "worked": "работал",
+     "with": "с",
+     "printers": "принтеры"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Can I ask you some questions?\"",
+    "ru": "Можно задать вам вопросы?»",
+    "words": {
+     "can": "можно",
+     "i": "я",
+     "ask": "задать",
+     "you": "вам",
+     "some": "немного",
+     "questions": "вопросы"
+    },
+    "phrases": [
+     {
+      "text": "ask you some questions",
+      "ru": "задать вам несколько вопросов"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "He asked who used it, what happened when it failed, and who got the phone call.",
+    "ru": "Он спросил, кто этим пользуется, что бывает, когда оно ломается, и кому потом звонят.",
+    "words": {
+     "he": "он",
+     "asked": "спросил",
+     "who": "кто",
+     "used": "пользовался",
+     "it": "он",
+     "what": "что",
+     "happened": "происходило",
+     "when": "когда",
+     "failed": "ломалось",
+     "and": "и",
+     "got": "получал",
+     "phone": "телефонный",
+     "call": "звонят"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He asked about the two seconds before he touched them.",
+    "ru": "Про две секунды он спросил до того, как их трогать.",
+    "words": {
+     "he": "он",
+     "asked": "спросил",
+     "about": "про",
+     "two": "две",
+     "seconds": "секунды",
+     "before": "до",
+     "touched": "трогать",
+     "them": "их"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Twice he said, \"I don't know, but here's how I'd find out.\"",
+    "ru": "Дважды он сказал: «Не знаю, но вот как я бы это выяснил».",
+    "words": {
+     "twice": "дважды",
+     "he": "он",
+     "said": "сказал",
+     "i": "я",
+     "don't": "не",
+     "know": "знаю",
+     "but": "но",
+     "here's": "вот",
+     "how": "как",
+     "i'd": "я бы",
+     "find": "выяснил",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "here's how",
+      "ru": "вот как"
+     },
+     {
+      "text": "find out",
+      "ru": "выяснить"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "He found the bug ten minutes before the end.",
+    "ru": "Баг он нашёл за десять минут до конца.",
+    "words": {
+     "he": "он",
+     "found": "нашёл",
+     "bug": "баг",
+     "ten": "десять",
+     "minutes": "минут",
+     "before": "до",
+     "end": "конца"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then he frowned and pointed at the screen.",
+    "ru": "Потом нахмурился и показал на экран.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "frowned": "нахмурился",
+     "and": "и",
+     "pointed": "показал",
+     "at": "на",
+     "screen": "экран"
+    },
+    "phrases": [
+     {
+      "text": "pointed at",
+      "ru": "показал на"
+     }
+    ]
+   },
+   {
+    "text": "\"Is this one on purpose too?\"",
+    "ru": "«А это тоже специально?»",
+    "words": {
+     "is": "это",
+     "this": "это",
+     "one": "один",
+     "on": "специально",
+     "purpose": "специально",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "on purpose",
+      "ru": "специально"
+     }
+    ]
+   },
+   {
+    "text": "Nina leaned in.",
+    "ru": "Нина наклонилась поближе.",
+    "words": {
+     "nina": "Нина",
+     "leaned": "наклонилась",
+     "in": "в"
+    },
+    "phrases": [
+     {
+      "text": "leaned in",
+      "ru": "наклонилась поближе"
+     }
+    ]
+   },
+   {
+    "text": "It was not on purpose.",
+    "ru": "Это было не специально.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "not": "не",
+     "on": "специально",
+     "purpose": "специально"
+    },
+    "phrases": [
+     {
+      "text": "on purpose",
+      "ru": "специально"
+     }
+    ]
+   },
+   {
+    "text": "It was a second bug, a real one, and it had been sitting there for two years.",
+    "ru": "Это был второй баг, настоящий, и сидел он там уже два года.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "second": "второй",
+     "bug": "баг",
+     "real": "настоящий",
+     "one": "один",
+     "and": "и",
+     "had": "был",
+     "been": "был",
+     "sitting": "сидел",
+     "there": "там",
+     "for": "для",
+     "two": "два",
+     "years": "года"
+    },
+    "phrases": [
+     {
+      "text": "a real one",
+      "ru": "настоящий"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"So?\" said Grant that afternoon.",
+    "ru": "«Ну? — спросил Грант в тот же день.",
+    "words": {
+     "so": "ну",
+     "said": "спросил",
+     "grant": "грант",
+     "that": "тот",
+     "afternoon": "день"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Who's our star?\"",
+    "ru": "Кто наша звезда?»",
+    "words": {
+     "who's": "кто",
+     "our": "наша",
+     "star": "звезда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Brad has more experience,\" said Marcus, reading his notes.",
+    "ru": "«У Брэда больше опыта, — сказал Маркус, читая заметки.",
+    "words": {
+     "brad": "Брэд",
+     "has": "есть у",
+     "more": "больше",
+     "experience": "опыт",
+     "said": "сказал",
+     "marcus": "Маркус",
+     "reading": "читая",
+     "his": "его",
+     "notes": "заметки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He's faster too.",
+    "ru": "И он быстрее.",
+    "words": {
+     "he's": "он",
+     "faster": "быстрее",
+     "too": "тоже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What did you think, Nina?\"",
+    "ru": "Что скажешь, Нина?»",
+    "words": {
+     "what": "что",
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "think": "подумала",
+     "nina": "Нина"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"I liked Felix,\" she said.",
+    "ru": "«Мне понравился Феликс, — сказала она.",
+    "words": {
+     "i": "мне",
+     "liked": "понравился",
+     "felix": "Феликс",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I'm worried that I only liked him because he was nervous, like me.\"",
+    "ru": "Но я боюсь, что только потому, что он нервничал, как я».",
+    "words": {
+     "but": "но",
+     "i'm": "я",
+     "worried": "беспокоюсь",
+     "that": "что",
+     "i": "я",
+     "only": "только",
+     "liked": "понравился",
+     "him": "ему",
+     "because": "потому что",
+     "he": "он",
+     "was": "был",
+     "nervous": "нервничал",
+     "like": "как",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's a good thing to worry about,\" Marcus said.",
+    "ru": "«Правильно, что ты об этом думаешь, — сказал Маркус.",
+    "words": {
+     "that's": "это",
+     "good": "правильно",
+     "thing": "что",
+     "to": "(частица)",
+     "worry": "беспокоиться",
+     "about": "об",
+     "marcus": "Маркус",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "worry about",
+      "ru": "беспокоиться о"
+     }
+    ]
+   },
+   {
+    "text": "\"So don't tell me your gut feeling.",
+    "ru": "Поэтому не рассказывай мне про чутьё.",
+    "words": {
+     "so": "поэтому",
+     "don't": "не",
+     "tell": "рассказывай",
+     "me": "мне",
+     "your": "твой",
+     "gut": "внутреннее",
+     "feeling": "чутьё"
+    },
+    "phrases": [
+     {
+      "text": "gut feeling",
+      "ru": "чутьё, интуиция"
+     }
+    ]
+   },
+   {
+    "text": "Tell me what he did.\"",
+    "ru": "Расскажи, что он делал».",
+    "words": {
+     "tell": "расскажи",
+     "me": "мне",
+     "what": "что",
+     "he": "он",
+     "did": "делал"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina opened her notebook.",
+    "ru": "Нина открыла блокнот.",
+    "words": {
+     "nina": "Нина",
+     "opened": "открыла",
+     "her": "её",
+     "notebook": "блокнот"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Brad deleted code he didn't understand, after I told him why it was there.",
+    "ru": "«Брэд удалил код, которого не понял, после того как я объяснила, зачем он нужен.",
+    "words": {
+     "brad": "Брэд",
+     "deleted": "удалил",
+     "code": "код",
+     "he": "он",
+     "didn't": "не",
+     "understand": "понимал",
+     "after": "после",
+     "i": "я",
+     "told": "сказала",
+     "him": "ему",
+     "why": "зачем",
+     "it": "он",
+     "was": "был",
+     "there": "там"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Felix asked nine questions and found a bug that all of us had missed.\"",
+    "ru": "Феликс задал девять вопросов и нашёл баг, который пропустили мы все».",
+    "words": {
+     "felix": "Феликс",
+     "asked": "задал",
+     "nine": "девять",
+     "questions": "вопросов",
+     "and": "и",
+     "found": "нашёл",
+     "bug": "баг",
+     "that": "который",
+     "all": "все",
+     "of": "(частица)",
+     "us": "мы",
+     "had": "(вспом. глагол)",
+     "missed": "пропустили"
+    },
+    "phrases": [
+     {
+      "text": "all of us",
+      "ru": "все мы"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Omar looked up.",
+    "ru": "Омар поднял голову.",
+    "words": {
+     "omar": "Омар",
+     "looked": "поднял",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "looked up",
+      "ru": "поднял голову"
+     }
+    ]
+   },
+   {
+    "text": "\"Which bug?\"",
+    "ru": "«Какой баг?»",
+    "words": {
+     "which": "какой",
+     "bug": "баг"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She showed him.",
+    "ru": "Она показала.",
+    "words": {
+     "she": "она",
+     "showed": "показала",
+     "him": "ему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked at it for a while, and his ears turned red.",
+    "ru": "Он какое-то время смотрел, и уши у него покраснели.",
+    "words": {
+     "he": "он",
+     "looked": "смотрел",
+     "at": "у",
+     "it": "он",
+     "for": "у",
+     "while": "время",
+     "and": "и",
+     "his": "его",
+     "ears": "уши",
+     "turned": "стали",
+     "red": "покраснели"
+    },
+    "phrases": [
+     {
+      "text": "for a while",
+      "ru": "какое-то время"
+     },
+     {
+      "text": "turned red",
+      "ru": "покраснели"
+     }
+    ]
+   },
+   {
+    "text": "\"That's my code,\" he said.",
+    "ru": "«Это мой код, — сказал он.",
+    "words": {
+     "that's": "это",
+     "my": "мой",
+     "code": "код",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hire him before he finds more.\"",
+    "ru": "Нанимайте его, пока он не нашёл ещё».",
+    "words": {
+     "hire": "нанимай",
+     "him": "его",
+     "before": "пока не",
+     "he": "он",
+     "finds": "найдёт",
+     "more": "ещё"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Marcus called Felix that evening.",
+    "ru": "Вечером Маркус позвонил Феликсу.",
+    "words": {
+     "marcus": "Маркус",
+     "called": "позвонил",
+     "felix": "Феликс",
+     "that": "это",
+     "evening": "вечером"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He put it on speaker so that Nina could hear.",
+    "ru": "Он включил громкую связь, чтобы Нина слышала.",
+    "words": {
+     "he": "он",
+     "put": "включил",
+     "it": "он",
+     "on": "на",
+     "speaker": "громкая связь",
+     "so": "чтобы",
+     "that": "это",
+     "nina": "Нина",
+     "could": "могла",
+     "hear": "слышать"
+    },
+    "phrases": [
+     {
+      "text": "on speaker",
+      "ru": "на громкой связи"
+     },
+     {
+      "text": "so that",
+      "ru": "чтобы"
+     }
+    ]
+   },
+   {
+    "text": "They talked about the salary and the start date, and Felix said yes before Marcus had finished the sentence.",
+    "ru": "Они поговорили о зарплате и дате выхода, и Феликс согласился раньше, чем Маркус договорил.",
+    "words": {
+     "they": "они",
+     "talked": "поговорили",
+     "about": "о",
+     "salary": "зарплате",
+     "and": "и",
+     "start": "выход на работу",
+     "date": "дата",
+     "felix": "Феликс",
+     "said": "сказал",
+     "yes": "да",
+     "before": "раньше",
+     "marcus": "Маркус",
+     "had": "(вспом. глагол)",
+     "finished": "закончил",
+     "sentence": "предложение"
+    },
+    "phrases": [
+     {
+      "text": "start date",
+      "ru": "дата выхода на работу"
+     }
+    ]
+   },
+   {
+    "text": "\"Can I ask one more thing?\" Felix said.",
+    "ru": "«Можно ещё вопрос? — сказал Феликс.",
+    "words": {
+     "can": "можно",
+     "i": "я",
+     "ask": "спросить",
+     "one": "один",
+     "more": "ещё",
+     "thing": "вопрос",
+     "felix": "Феликс",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "one more thing",
+      "ru": "ещё одна вещь"
+     }
+    ]
+   },
+   {
+    "text": "\"What did I do right?",
+    "ru": "Что я сделал правильно?",
+    "words": {
+     "what": "что",
+     "did": "сделал",
+     "i": "я",
+     "do": "сделал",
+     "right": "правильно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I said 'I don't know' like six times.\"",
+    "ru": "Я раз шесть сказал „не знаю“».",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "don't": "не",
+     "know": "знаю",
+     "like": "где-то, типа",
+     "six": "шесть",
+     "times": "раз"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Seven,\" said Nina, smiling.",
+    "ru": "«Семь, — улыбаясь, сказала Нина.",
+    "words": {
+     "seven": "семь",
+     "said": "сказала",
+     "nina": "Нина",
+     "smiling": "улыбаясь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I counted.\"",
+    "ru": "Я считала».",
+    "words": {
+     "i": "я",
+     "counted": "считала"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

@@ -1,11 +1,15 @@
 import { STORY_LEVELS, type StoryLevel, type StorySummary } from '@engt/shared';
 
-/** Topic blocks of the reading path, in the same order as the topic units. */
+/**
+ * Topic blocks of the reading path, in path order. A block holds the units from `firstUnit` to
+ * `lastUnit`. A serial (one ongoing story with the same characters) is read in story order.
+ */
 export const TOPIC_BLOCKS = [
-  { title: 'Everyday life', lastUnit: 5 },
-  { title: 'People, travel and goals', lastUnit: 10 },
-  { title: 'Free time and interests', lastUnit: 16 },
-  { title: 'Memories and the bigger picture', lastUnit: Number.POSITIVE_INFINITY },
+  { title: 'Life at a tech company', firstUnit: 21, lastUnit: 21, serial: true },
+  { title: 'Everyday life', firstUnit: 1, lastUnit: 5, serial: false },
+  { title: 'People, travel and goals', firstUnit: 6, lastUnit: 10, serial: false },
+  { title: 'Free time and interests', firstUnit: 11, lastUnit: 16, serial: false },
+  { title: 'Memories and the bigger picture', firstUnit: 17, lastUnit: 20, serial: false },
 ] as const;
 
 export interface PathStep {
@@ -27,13 +31,13 @@ export interface ReadingPath {
 }
 
 function blockIndex(unitOrder: number): number {
-  const index = TOPIC_BLOCKS.findIndex((b) => unitOrder <= b.lastUnit);
+  const index = TOPIC_BLOCKS.findIndex((b) => unitOrder >= b.firstUnit && unitOrder <= b.lastUnit);
   return index === -1 ? TOPIC_BLOCKS.length - 1 : index;
 }
 
 /**
  * Orders stories into a reading path: level by level (A2 → C1), and inside a level by topic
- * block. Inside a block the most useful stories come first. Empty steps are left out.
+ * block. Inside a block the most useful stories come first, except in a serial. Empty steps are left out.
  */
 export function buildReadingPath(stories: StorySummary[]): ReadingPath {
   const steps: PathStep[] = [];
@@ -41,7 +45,7 @@ export function buildReadingPath(stories: StorySummary[]): ReadingPath {
     TOPIC_BLOCKS.forEach((block, index) => {
       const items = stories
         .filter((s) => s.level === level && blockIndex(s.unitOrder) === index)
-        .sort((a, b) => a.priorityRank - b.priorityRank);
+        .sort((a, b) => (block.serial ? a.order - b.order : a.priorityRank - b.priorityRank));
       if (items.length === 0) return;
       steps.push({
         number: steps.length + 1,

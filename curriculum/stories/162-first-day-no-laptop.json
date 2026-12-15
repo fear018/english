@@ -1,0 +1,120 @@
+{
+  "id": "first-day-no-laptop",
+  "order": 162,
+  "title": "First Day, No Laptop",
+  "level": "B1",
+  "unit_id": "tech-company",
+  "summary": "Nina starts her first startup job, but her laptop isn't there and the setup guide is two years old. She still finds a way to help on day one.",
+  "paragraphs": [
+    "On Monday morning, Nina stood outside a small office over a taco place in Austin. It was her first day at Stockpot, a startup that makes software for small restaurants. She was the new engineer, and she was twenty minutes early.",
+    "A tall man with a coffee opened the door. \"You must be Nina! I'm Marcus, your manager. Come on in. So, I have good news and bad news.\"",
+    "\"Okay,\" Nina said. \"What's the bad news?\" \"Your laptop is in Dallas.\" \"Why is it in Dallas?\" \"Nobody knows. The good news is, we have tacos.\"",
+    "Marcus walked her around the office, which took about one minute. There were eight desks, one tired plant, and a huge metal pot by the window. \"That's from Grant's old restaurant,\" he said. \"He's our founder. He used to be a chef, so every time we get a new customer, he hits the pot with a spoon.\"",
+    "A guy in headphones looked up from his screen. \"It's louder than you think,\" he said. \"I'm Omar. I sit next to it.\"",
+    "Omar found an old computer in the closet. It had a pizza sticker on it, and it was as heavy as a suitcase. \"You can borrow this one,\" he said. \"Just follow the setup guide. It'll take you an hour.\"",
+    "It did not take an hour. Step two told her to install a program that didn't exist anymore. Step five said, \"Ask Kevin for the password.\"",
+    "\"Who's Kevin?\" Nina asked. Omar took off his headphones. \"Kevin left two years ago.\" \"So how did you get the password?\" \"I started before Kevin left.\"",
+    "Nina felt a little stupid asking so many questions. But then she thought, the next new person is going to have the same problem. So she opened a blank page and wrote down everything that was wrong.",
+    "By four o'clock, she had a list of eleven problems, and the app was finally running on the pizza computer. \"Hey, Marcus,\" she said. \"The guide is pretty outdated. Can I fix it?\"",
+    "Marcus looked at her list and then at Omar. \"We've been saying we should do that since last spring.\" \"I was busy,\" Omar said.",
+    "Nina rewrote the guide and sent her first pull request. It didn't have any code in it, just clear steps and no Kevin. Omar read the whole thing and approved it in five minutes. \"Merged,\" he said. \"You just shipped something on your first day. It took me two weeks.\"",
+    "Suddenly there was a loud BONG. A man in an apron was standing by the window with a spoon in his hand. \"New customer?\" Nina asked. \"Nope,\" Grant said with a big smile. \"New engineer.\""
+  ],
+  "glossary": [
+    {
+      "text": "startup",
+      "lemma": "startup",
+      "meaning": "a small, new company that wants to grow fast",
+      "ru": "стартап"
+    },
+    {
+      "text": "engineer",
+      "lemma": "engineer",
+      "meaning": "a person who builds software",
+      "ru": "инженер"
+    },
+    {
+      "text": "laptop",
+      "lemma": "laptop",
+      "meaning": "a computer you can carry",
+      "ru": "ноутбук"
+    },
+    {
+      "text": "founder",
+      "lemma": "founder",
+      "meaning": "a person who started the company",
+      "ru": "основатель"
+    },
+    {
+      "text": "setup guide",
+      "lemma": "setup guide",
+      "meaning": "a page that tells you how to prepare your computer for work",
+      "ru": "инструкция по настройке"
+    },
+    {
+      "text": "outdated",
+      "lemma": "outdated",
+      "meaning": "old and not correct anymore",
+      "ru": "устаревший"
+    },
+    {
+      "text": "install",
+      "lemma": "install",
+      "meaning": "put a program on a computer",
+      "ru": "установить"
+    },
+    {
+      "text": "password",
+      "lemma": "password",
+      "meaning": "a secret word that lets you in",
+      "ru": "пароль"
+    },
+    {
+      "text": "borrow",
+      "lemma": "borrow",
+      "meaning": "use something for a while and give it back",
+      "ru": "одолжить"
+    },
+    {
+      "text": "pull request",
+      "lemma": "pull request",
+      "meaning": "a change to the code that you ask your team to check",
+      "ru": "пул-реквест"
+    },
+    {
+      "text": "approved",
+      "lemma": "approve",
+      "meaning": "say yes to something officially",
+      "ru": "одобрить"
+    },
+    {
+      "text": "Merged",
+      "lemma": "merge",
+      "meaning": "add your change to the main code",
+      "ru": "влить (код)"
+    },
+    {
+      "text": "headphones",
+      "lemma": "headphones",
+      "meaning": "things you wear on your ears to listen to sound",
+      "ru": "наушники"
+    },
+    {
+      "text": "good news and bad news",
+      "lemma": "good news and bad news",
+      "meaning": "a common way to start telling someone two things",
+      "ru": "хорошая и плохая новость"
+    }
+  ],
+  "retell_points": [
+    "Nina arrives at Stockpot, but her laptop is late",
+    "She borrows an old computer with a pizza sticker and follows the setup guide",
+    "The guide is wrong, so she writes down every problem",
+    "She fixes the guide, and that's her first change at work"
+  ],
+  "questions": [
+    "What do you remember about your first day at a new job?",
+    "When something at work is broken or outdated, do you fix it or just get used to it?",
+    "What makes a new person feel welcome on a team?"
+  ]
+}

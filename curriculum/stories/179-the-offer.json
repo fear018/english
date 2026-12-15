@@ -1,0 +1,102 @@
+{
+  "id": "the-offer",
+  "order": 179,
+  "title": "The Offer",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "A huge company wants to buy Stockpot, and the investor is finally ready too. The team has one weekend to decide what kind of company it wants to be.",
+  "paragraphs": [
+    "It was the Friday before Nina's one-year anniversary, and Grant was sitting in the dark. \"Did you forget to pay the electric bill?\" she asked from the door. \"Two things happened today,\" he said. \"Come in. Get everybody.\"",
+    "They sat around the long table, and he put two envelopes on it. He had printed two emails and put them in envelopes, because he was Grant.",
+    "\"This one is from Carol. She's in. It's enough money for two years.\" Tess screamed. Felix knocked over his water.",
+    "\"And this one is from PlateWorks.\" Nobody screamed this time. PlateWorks was their biggest competitor, with four thousand people and a building with a slide in it. \"They want to acquire us,\" said Grant. He wrote a number on a napkin and turned it around.",
+    "Omar leaned over and counted the zeros. Then he counted them again.",
+    "\"I don't really get how my stock options work,\" Felix said quietly. \"Is that a lot for me?\" \"You've been here for five months, so yours haven't vested yet,\" said Marcus. \"For Omar, it's a house.\" \"A small house,\" said Omar. His voice sounded strange.",
+    "\"I own most of the shares, so I could decide this alone,\" said Grant. \"But I don't want to. Their lawyers need an answer on Monday. So tell me what you think. Really.\"",
+    "And they did. It was the most honest meeting they'd ever had, and it had no agenda at all. Marcus had two kids and was tired of being scared every spring. Tess wanted to see what they could build with real money. Omar said he didn't care, and then he talked for ten minutes.",
+    "\"What happens to the product?\" Nina asked. \"If they buy us, do they keep it?\" Grant turned the envelope over in his hands. \"They say they'll integrate it.\" \"That's not an answer.\" \"I know,\" he said.",
+    "So on Saturday morning, Grant and Nina got on a call with a friendly man in an expensive sweater. He talked about vision and about how much he admired the team. Nina waited until he stopped to breathe.",
+    "\"Mrs. Alvarez has three bakeries,\" she said. \"She uses our app every day at four in the morning. A year after you buy us, what does she see when she opens it?\"",
+    "The man smiled, and then he stopped smiling. To his credit, he told the truth. \"She'd see a message asking her to move to PlateWorks. We'd shut yours down. Honestly, we mostly want the engineers and the forecast.\"",
+    "\"And how much does PlateWorks cost for a small bakery?\" \"We don't really do small bakeries,\" he said.",
+    "After the call, Grant walked over to the old metal pot and put his hand on it, like it was a dog. \"That number on the napkin,\" he said. \"With that money, I could open ten restaurants.\" \"Would you want to?\" That made him laugh. \"God, no. I'd like to help ten thousand of them not close.\"",
+    "Then he got serious. \"But it's not only my life. Marcus has kids. Omar could have his house.\" \"So ask them,\" said Nina. \"And fix that part. Carol's money is enough for two years. Is it enough to pay people properly?\"",
+    "On Sunday night, Grant sent an email to the whole team. It was five lines long, the way Tess had taught them. What: we're staying independent. Why: Mrs. Alvarez. Who: everybody gets a raise and more equity, and whoever wants to leave gets my help and no hard feelings. When: Monday. The last line said, \"I may regret this. Please test before Friday.\"",
+    "Omar answered first, at 11:40 p.m. \"Small houses are overrated.\"",
+    "On Monday, Grant signed Carol's papers. Then Nina got to the office early, because there was something she had to do. She put a new laptop on an empty desk, checked that it turned on, and put a pizza sticker on it. At nine, there was a knock at the door.",
+    "Hannah was standing there with a cardboard box and a plant. \"I heard you have money now,\" she said. \"Also, your login page is broken.\" BONG, went the pot."
+  ],
+  "glossary": [
+    {
+      "text": "acquire",
+      "lemma": "acquire",
+      "meaning": "buy a company",
+      "ru": "приобрести (компанию)"
+    },
+    {
+      "text": "shares",
+      "lemma": "share",
+      "meaning": "one of the equal parts of a company",
+      "ru": "акция"
+    },
+    {
+      "text": "stock options",
+      "lemma": "stock option",
+      "meaning": "the right to buy a part of the company cheaply",
+      "ru": "опцион на акции"
+    },
+    {
+      "text": "integrate",
+      "lemma": "integrate",
+      "meaning": "make two things work as one",
+      "ru": "интегрировать"
+    },
+    {
+      "text": "independent",
+      "lemma": "independent",
+      "meaning": "not controlled by anyone else",
+      "ru": "независимый"
+    },
+    {
+      "text": "regret",
+      "lemma": "regret",
+      "meaning": "feel sorry about a choice you made",
+      "ru": "сожалеть"
+    },
+    {
+      "text": "vision",
+      "lemma": "vision",
+      "meaning": "a clear idea of the future you want",
+      "ru": "видение"
+    },
+    {
+      "text": "equity",
+      "lemma": "equity",
+      "meaning": "a part of a company that you own",
+      "ru": "доля в компании"
+    },
+    {
+      "text": "vested",
+      "lemma": "vest",
+      "meaning": "become really yours after some time",
+      "ru": "перейти в собственность"
+    },
+    {
+      "text": "overrated",
+      "lemma": "overrated",
+      "meaning": "not as good as people say",
+      "ru": "переоценённый"
+    }
+  ],
+  "retell_points": [
+    "A big company offers to buy Stockpot for a lot of money",
+    "Grant tells the team, and everybody wants something different",
+    "Nina asks what will happen to the customers and gets an honest answer",
+    "They choose the investor, and a new person starts on Monday"
+  ],
+  "questions": [
+    "Would you sell your company if somebody offered you enough money to stop working?",
+    "What questions would you ask before your company was sold?",
+    "What have you learned in the past year that you didn't expect?"
+  ]
+}

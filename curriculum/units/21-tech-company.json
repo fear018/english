@@ -1,0 +1,13 @@
+{
+  "id": "tech-company",
+  "order": 21,
+  "title": "Life at a tech company",
+  "level": "B2",
+  "conversation_topics": [
+    "Meetings and how teams talk",
+    "Bugs, releases and things that break",
+    "Working with a manager",
+    "Hiring and layoffs",
+    "Startups and investors"
+  ]
+}

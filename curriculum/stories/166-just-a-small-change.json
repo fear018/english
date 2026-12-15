@@ -1,0 +1,107 @@
+{
+  "id": "just-a-small-change",
+  "order": 166,
+  "title": "Just a Small Change",
+  "level": "B1",
+  "unit_id": "tech-company",
+  "summary": "Tess needs one tiny button by Friday, and Nina says yes too fast. Three days later, the tiny button has grown into a monster.",
+  "paragraphs": [
+    "\"Nina, do you have a second?\" Tess asked on Tuesday. \"It's just a small change.\" Behind her, Omar shook his head very slowly. Nina didn't notice. \"Sure! What is it?\"",
+    "\"People want to leave a tip in the app. So we need a button that says 'Add a tip.' That's all. Can you do it by Friday?\" \"One button? No problem,\" Nina said.",
+    "Tess gave her two thumbs up and ran to her next meeting. \"You shouldn't have said that,\" Omar said. \"It's a button, Omar.\" \"It's never a button.\"",
+    "By Tuesday night, the button was done. On Wednesday morning, Tess came back. \"I love it! One tiny thing. How much is the tip? People should be able to pick fifteen, eighteen, or twenty percent.\"",
+    "\"Right, that makes sense,\" Nina said, and she added it. At noon, there was a message. \"Can they also type their own number?\" At two, there was another one. \"The tip has to be on the receipt too, right?\" At four, Grant walked by. \"What if three friends want to split the tip?\"",
+    "On Thursday, Nina was still at her desk at seven. She had fixed the receipt and broken the total. She'd told her sister she'd be home for dinner, and now she was eating crackers from Hannah's drawer.",
+    "Marcus was putting on his jacket when he saw her. \"Is something on fire?\" \"No, I'm just working on the tip button.\" \"The small one?\" Nina put down her cracker. \"It used to be small.\"",
+    "Marcus sat on the edge of the desk. \"Did you give Tess an estimate?\" \"I said Friday.\" \"That's not an estimate. That's her deadline with your name on it,\" he said. \"When the work changes, you have to say it out loud. She can't see it. From her side, it's still one button.\"",
+    "On Friday morning, Nina wrote every request on a sticky note and put them all on the wall. There were nine of them. Then she asked Tess to come over.",
+    "Tess looked at the wall, and her mouth opened. \"I asked for all of that?\" \"You asked for seven. Grant asked for two.\" \"Oh, Nina. Why didn't you tell me?\" \"I didn't want to say no in my first month,\" Nina said. \"But I can't finish all of this today. I can finish two, and they'll work well. Which two matter the most?\"",
+    "Tess didn't even need a minute. She took two notes off the wall. \"Three choices and the receipt. The rest can wait.\" She put the other notes in a folder called \"Backlog.\" \"Is that where ideas go to die?\" Omar asked. \"It's version two,\" Tess said.",
+    "They launched at three, and by five, a waiter in Houston had gotten the first tip. It was four dollars. Tess put her coat on and stopped at Nina's desk. \"So, for Monday, I have a very small...\" Nina handed her a sticky note and a pen. \"Write it down,\" she said."
+  ],
+  "glossary": [
+    {
+      "text": "tiny",
+      "lemma": "tiny",
+      "meaning": "very small",
+      "ru": "крошечный"
+    },
+    {
+      "text": "tip",
+      "lemma": "tip",
+      "meaning": "extra money you leave for a waiter",
+      "ru": "чаевые"
+    },
+    {
+      "text": "button",
+      "lemma": "button",
+      "meaning": "a place you press on the screen",
+      "ru": "кнопка"
+    },
+    {
+      "text": "receipt",
+      "lemma": "receipt",
+      "meaning": "a paper that shows what you paid",
+      "ru": "чек"
+    },
+    {
+      "text": "estimate",
+      "lemma": "estimate",
+      "meaning": "a guess about how long something will take",
+      "ru": "оценка сроков"
+    },
+    {
+      "text": "deadline",
+      "lemma": "deadline",
+      "meaning": "the day when the work must be ready",
+      "ru": "дедлайн, срок"
+    },
+    {
+      "text": "request",
+      "lemma": "request",
+      "meaning": "something that a person asks for",
+      "ru": "просьба, запрос"
+    },
+    {
+      "text": "split",
+      "lemma": "split",
+      "meaning": "divide into parts",
+      "ru": "разделить"
+    },
+    {
+      "text": "Backlog",
+      "lemma": "backlog",
+      "meaning": "a list of work the team wants to do later",
+      "ru": "бэклог, список задач на потом"
+    },
+    {
+      "text": "version",
+      "lemma": "version",
+      "meaning": "one form of a product, and the next one is usually better",
+      "ru": "версия"
+    },
+    {
+      "text": "sticky note",
+      "lemma": "sticky note",
+      "meaning": "a small piece of paper that sticks to a wall",
+      "ru": "стикер"
+    },
+    {
+      "text": "makes sense",
+      "lemma": "make sense",
+      "meaning": "be clear and logical",
+      "ru": "быть логичным"
+    }
+  ],
+  "retell_points": [
+    "Tess asks for a small tip button, and Nina promises it by Friday",
+    "More and more small requests come in",
+    "Nina writes every request on a sticky note and puts them on the wall",
+    "They choose the one thing they really need and launch it on Friday"
+  ],
+  "questions": [
+    "Do you ever say yes too fast? What happens next?",
+    "How do you tell someone that a \"small\" request is actually big?",
+    "What would you put in version one, and what would you leave for later?"
+  ]
+}

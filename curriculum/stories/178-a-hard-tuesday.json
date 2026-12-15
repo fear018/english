@@ -1,0 +1,99 @@
+{
+  "id": "a-hard-tuesday",
+  "order": 178,
+  "title": "A Hard Tuesday",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "The investor takes longer than expected, and Grant has to cut costs. The team loses people it loves, and nobody knows what to say.",
+  "paragraphs": [
+    "The invitation came on Monday night: \"All hands, Tuesday at nine.\" There was no agenda. Tess never sent invitations without an agenda, and it wasn't from Tess.",
+    "\"Maybe it's good news,\" said Felix in the group chat. Nobody answered him, and that was an answer too.",
+    "In the morning, Hannah was already at her desk, eating cereal out of her coffee cup like always. \"If it's bad, I'm taking the plant,\" she told Nina. Then Marcus came up and asked her quietly if she had a minute. He didn't look at Nina.",
+    "Twenty minutes later, Grant stood in front of the rest of them. He hadn't shaved. \"Today we laid off Hannah, and Luis from sales,\" he said. \"The investor needs two more months, and we don't have two more months at this speed. I had to cut costs. It has nothing to do with their performance. It's my job to make sure this doesn't happen, and it happened. I'm sorry.\"",
+    "He didn't say \"family,\" and he didn't say \"exciting new chapter.\" Nina was glad about that later.",
+    "\"Are there going to be more?\" Omar asked. \"Not this year, if the deal goes through. I've stopped paying myself. If anything changes, you'll hear it from me, not from a rumor.\"",
+    "Hannah was putting her things in a cardboard box. There was a spoon, a rubber duck, and a sticker that said \"I broke it.\" Everybody stood around her, and nobody knew what to do with their hands.",
+    "\"You can talk, you know,\" she said. \"I'm not dead. I got ten weeks of severance, and I get to sleep in tomorrow.\" Then her chin started to shake, and Tess hugged her so hard that the duck fell out.",
+    "Nina carried the box down to the car. \"I feel so guilty,\" she said. \"They hired Felix three months ago. And I'm still here.\" \"Stop it,\" Hannah said. \"You didn't do this. But you can do something for me, if you want.\"",
+    "\"Anything.\" \"Don't write me 'let me know if you need anything.' Everybody writes that. Write me a reference, today, while you still remember what I did.\"",
+    "So that evening, Nina sat down to write it. She wanted to put in some numbers, so she searched for Hannah's name in the old tickets. There were six hundred and forty of them. The Florida bug. The tomatoes. A payment problem that could've charged every customer twice, which Hannah had caught on a Thursday at 8 p.m.",
+    "Nina wrote a full page. Then she sent a copy to Grant, with one more line at the end: \"I think we should know what we lost.\"",
+    "The next weeks were strange. There was more work and less laughing. Without Hannah, the engineers tested each other's code, and they missed things that she would've found before breakfast. Omar stopped making jokes. One night, Marcus took his laptop out of his hands at nine and said, \"Go home. We won't survive if you burn out.\"",
+    "But people did small things too. Tess went through her whole network and found three companies that needed a tester. Maya fixed Luis's resume for free. Felix watered the spot where the plant used to be, because he didn't know that she'd really taken it.",
+    "On a Friday in the sixth week, Nina's phone buzzed. It was a photo of the plant on a new windowsill, with a new coffee cup next to it, full of cereal. \"Got a job!\" Hannah wrote. \"Found a bug on my first day. They look scared.\"",
+    "Nina showed it to Omar. He looked at it for a long time, and then he laughed for the first time in a month. \"Poor people,\" he said. \"They have no idea.\""
+  ],
+  "glossary": [
+    {
+      "text": "cut costs",
+      "lemma": "cut costs",
+      "meaning": "spend less money",
+      "ru": "сократить расходы"
+    },
+    {
+      "text": "laid off",
+      "lemma": "lay off",
+      "meaning": "end somebody's job because there's no money or work",
+      "ru": "уволить по сокращению"
+    },
+    {
+      "text": "performance",
+      "lemma": "performance",
+      "meaning": "how well you do your job",
+      "ru": "результаты работы"
+    },
+    {
+      "text": "severance",
+      "lemma": "severance",
+      "meaning": "money you get when you lose your job",
+      "ru": "выходное пособие"
+    },
+    {
+      "text": "guilty",
+      "lemma": "guilty",
+      "meaning": "feeling bad because you think you did something wrong",
+      "ru": "виноватый"
+    },
+    {
+      "text": "rumor",
+      "lemma": "rumor",
+      "meaning": "a story people tell that may not be true",
+      "ru": "слух"
+    },
+    {
+      "text": "reference",
+      "lemma": "reference",
+      "meaning": "a good word about you for a new job",
+      "ru": "рекомендация"
+    },
+    {
+      "text": "survive",
+      "lemma": "survive",
+      "meaning": "stay alive",
+      "ru": "выжить"
+    },
+    {
+      "text": "network",
+      "lemma": "network",
+      "meaning": "the people you know through work",
+      "ru": "связи, круг знакомств"
+    },
+    {
+      "text": "burn out",
+      "lemma": "burn out",
+      "meaning": "get so tired from work that you can't go on",
+      "ru": "выгореть"
+    }
+  ],
+  "retell_points": [
+    "There's a strange meeting on the calendar, and people are nervous",
+    "Grant lays off two people, and one of them is Hannah",
+    "The team helps Hannah, and Nina feels guilty",
+    "Nina finds out how much Hannah really did and tells Grant"
+  ],
+  "questions": [
+    "Have you or somebody you know ever been laid off? What helped?",
+    "What's the right way to tell somebody that they're losing their job?",
+    "What would you say to a coworker on their last day?"
+  ]
+}

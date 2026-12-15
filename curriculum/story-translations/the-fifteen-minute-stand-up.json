@@ -1,0 +1,1000 @@
+{
+ "id": "the-fifteen-minute-stand-up",
+ "paragraphs": [
+  [
+   {
+    "text": "Every morning at ten, the Stockpot team had a stand-up.",
+    "ru": "Каждое утро в десять у команды Stockpot был стендап.",
+    "words": {
+     "every": "каждое",
+     "morning": "утро",
+     "at": "в",
+     "ten": "десять",
+     "stockpot": "Stockpot (название компании)",
+     "team": "команды",
+     "had": "был",
+     "stand-up": "стендап (короткая ежедневная встреча)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was supposed to take fifteen minutes.",
+    "ru": "Он должен был занимать пятнадцать минут.",
+    "words": {
+     "it": "он",
+     "was": "был",
+     "supposed": "должен",
+     "to": "(частица)",
+     "take": "занимать",
+     "fifteen": "пятнадцать",
+     "minutes": "минут"
+    },
+    "phrases": [
+     {
+      "text": "was supposed to",
+      "ru": "должен был (по плану)"
+     }
+    ]
+   },
+   {
+    "text": "On Nina's second Tuesday, it was already ten thirty-five, and only three people had talked.",
+    "ru": "Во второй вторник Нины было уже десять тридцать пять, а высказались только трое.",
+    "words": {
+     "on": "во",
+     "nina's": "Нины",
+     "second": "второй",
+     "tuesday": "вторник",
+     "it": "это",
+     "was": "было",
+     "already": "уже",
+     "ten": "десять",
+     "thirty-five": "тридцать пять",
+     "and": "а",
+     "only": "только",
+     "three": "трое",
+     "people": "люди",
+     "had": "было",
+     "talked": "высказались"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"So the customer said the button was blue,\" Tess was saying, \"and I said it was green, and then we figured out he was looking at a different app.\"",
+    "ru": "«И вот клиент говорит, что кнопка синяя, — рассказывала Тесс, — а я говорю, что зелёная, и тут мы понимаем, что он смотрит вообще в другое приложение».",
+    "words": {
+     "so": "так",
+     "customer": "клиент",
+     "said": "говорит",
+     "button": "кнопка",
+     "was": "смотрит",
+     "blue": "синяя",
+     "tess": "Тесс",
+     "saying": "говорю",
+     "and": "и",
+     "i": "я",
+     "it": "он",
+     "green": "зелёная",
+     "then": "тут",
+     "we": "мы",
+     "figured": "поняли",
+     "out": "(частица)",
+     "he": "он",
+     "looking": "смотрит",
+     "at": "в",
+     "different": "другое",
+     "app": "приложение"
+    },
+    "phrases": [
+     {
+      "text": "figured out",
+      "ru": "поняли, разобрались"
+     }
+    ]
+   },
+   {
+    "text": "Tess was the product manager.",
+    "ru": "Тесс была продакт-менеджером.",
+    "words": {
+     "tess": "Тесс",
+     "was": "была",
+     "product": "продукт",
+     "manager": "менеджер"
+    },
+    "phrases": [
+     {
+      "text": "product manager",
+      "ru": "продакт-менеджер"
+     }
+    ]
+   },
+   {
+    "text": "She was smart and friendly, and she loved a good story.",
+    "ru": "Она была умной, дружелюбной и обожала хорошие истории.",
+    "words": {
+     "she": "она",
+     "was": "была",
+     "smart": "умная",
+     "and": "и",
+     "friendly": "дружелюбной",
+     "loved": "обожала",
+     "good": "хорошие",
+     "story": "истории"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Omar was next.",
+    "ru": "Следующим был Омар.",
+    "words": {
+     "omar": "Омар",
+     "was": "был",
+     "next": "следующий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Yesterday I worked on payments.",
+    "ru": "«Вчера я занимался оплатой.",
+    "words": {
+     "yesterday": "вчера",
+     "i": "я",
+     "worked": "работал",
+     "on": "занимался",
+     "payments": "оплата"
+    },
+    "phrases": [
+     {
+      "text": "worked on",
+      "ru": "занимался, работал над"
+     }
+    ]
+   },
+   {
+    "text": "Today I'm working on payments.",
+    "ru": "Сегодня занимаюсь оплатой.",
+    "words": {
+     "today": "сегодня",
+     "i'm": "я",
+     "working": "работаю",
+     "on": "занимаюсь",
+     "payments": "оплата"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's it.\"",
+    "ru": "Всё».",
+    "words": {
+     "that's": "всё",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "That's it",
+      "ru": "всё, это всё"
+     }
+    ]
+   },
+   {
+    "text": "\"Oh, about payments!\" Tess said.",
+    "ru": "«О, кстати про оплату! — сказала Тесс.",
+    "words": {
+     "oh": "о",
+     "about": "о",
+     "payments": "оплата",
+     "tess": "Тесс",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Can we talk about the new screen for a second?\"",
+    "ru": "Можем на секунду обсудить новый экран?»",
+    "words": {
+     "can": "можем",
+     "we": "мы",
+     "talk": "обсудить",
+     "about": "о",
+     "new": "новый",
+     "screen": "экран",
+     "for": "на",
+     "second": "секунду"
+    },
+    "phrases": [
+     {
+      "text": "for a second",
+      "ru": "на секунду"
+     }
+    ]
+   },
+   {
+    "text": "It was not a second.",
+    "ru": "Секундой не обошлось.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "not": "не",
+     "second": "секундой"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina shifted from one foot to the other.",
+    "ru": "Нина переминалась с ноги на ногу.",
+    "words": {
+     "nina": "Нина",
+     "shifted": "переминалась",
+     "from": "с",
+     "one": "одной",
+     "foot": "ногу",
+     "to": "на",
+     "other": "другую"
+    },
+    "phrases": [
+     {
+      "text": "from one foot to the other",
+      "ru": "с ноги на ногу"
+     }
+    ]
+   },
+   {
+    "text": "She was actually stuck, and she needed help with the login page.",
+    "ru": "Она вообще-то застряла, и ей нужна была помощь со страницей входа.",
+    "words": {
+     "she": "она",
+     "was": "была",
+     "actually": "вообще-то",
+     "stuck": "застряла",
+     "and": "и",
+     "needed": "нужна",
+     "help": "помощь",
+     "with": "со",
+     "login": "вход",
+     "page": "страницей"
+    },
+    "phrases": [
+     {
+      "text": "login page",
+      "ru": "страница входа"
+     }
+    ]
+   },
+   {
+    "text": "But by the time it was her turn, half the team was looking at their phones.",
+    "ru": "Но к тому времени, как до неё дошла очередь, половина команды уже смотрела в телефоны.",
+    "words": {
+     "but": "но",
+     "by": "к",
+     "time": "времени",
+     "it": "неё",
+     "was": "был",
+     "her": "неё",
+     "turn": "очередь",
+     "half": "половина",
+     "team": "команды",
+     "looking": "смотрела",
+     "at": "в",
+     "their": "их",
+     "phones": "телефоны"
+    },
+    "phrases": [
+     {
+      "text": "by the time",
+      "ru": "к тому времени, как"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm blocked on the login,\" she said quickly.",
+    "ru": "«Я застряла на входе в систему», — быстро сказала она.",
+    "words": {
+     "i'm": "я",
+     "blocked": "застряла",
+     "on": "на",
+     "login": "вход",
+     "she": "она",
+     "said": "сказала",
+     "quickly": "быстро"
+    },
+    "phrases": [
+     {
+      "text": "blocked on",
+      "ru": "застряла на"
+     }
+    ]
+   },
+   {
+    "text": "\"Great, thanks, everybody!\" Marcus said.",
+    "ru": "«Отлично, всем спасибо! — сказал Маркус.",
+    "words": {
+     "great": "отлично",
+     "thanks": "спасибо",
+     "everybody": "всем",
+     "marcus": "Маркус",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Have a good day!\"",
+    "ru": "Хорошего дня!»",
+    "words": {
+     "have": "хорошего (пожелание)",
+     "good": "хорошего",
+     "day": "дня"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She walked back to her desk.",
+    "ru": "Она вернулась к своему столу.",
+    "words": {
+     "she": "она",
+     "walked": "пошла",
+     "back": "вернулась",
+     "to": "к",
+     "her": "своему",
+     "desk": "столу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody had heard her.",
+    "ru": "Никто её не услышал.",
+    "words": {
+     "nobody": "никто",
+     "had": "(вспом. глагол)",
+     "heard": "услышал",
+     "her": "её"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Hannah, the tester, rolled her chair over.",
+    "ru": "Ханна, тестировщица, подкатилась к ней на стуле.",
+    "words": {
+     "hannah": "Ханна",
+     "tester": "тестировщица",
+     "rolled": "подкатила",
+     "her": "ней",
+     "chair": "стуле",
+     "over": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "rolled her chair over",
+      "ru": "подкатилась на стуле"
+     }
+    ]
+   },
+   {
+    "text": "\"I heard you,\" she said.",
+    "ru": "«Я тебя слышала, — сказала она.",
+    "words": {
+     "i": "я",
+     "heard": "слышала",
+     "you": "тебя",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I was hungry, so I didn't say anything.",
+    "ru": "Но хотела есть, поэтому промолчала.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "was": "был",
+     "hungry": "голодная",
+     "so": "поэтому",
+     "didn't": "не",
+     "say": "сказать",
+     "anything": "ничего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sorry.\"",
+    "ru": "Прости».",
+    "words": {
+     "sorry": "прости"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Is it always like this?\" Nina asked.",
+    "ru": "«Тут всегда так?» — спросила Нина.",
+    "words": {
+     "is": "(вспом. глагол)",
+     "it": "это",
+     "always": "всегда",
+     "like": "так",
+     "this": "это",
+     "nina": "Нина",
+     "asked": "спросила"
+    },
+    "phrases": [
+     {
+      "text": "like this",
+      "ru": "так, вот так"
+     }
+    ]
+   },
+   {
+    "text": "\"Last week Omar ate a whole sandwich during Tess's update.\"",
+    "ru": "«На прошлой неделе Омар съел целый сэндвич, пока Тесс рассказывала новости».",
+    "words": {
+     "last": "на прошлой",
+     "week": "неделе",
+     "omar": "Омар",
+     "ate": "съел",
+     "whole": "целый",
+     "sandwich": "сэндвич",
+     "during": "во время",
+     "tess's": "Тесс",
+     "update": "новости"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It was a good sandwich,\" Omar said without turning around.",
+    "ru": "«Сэндвич был хороший», — сказал Омар, не оборачиваясь.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "good": "хороший",
+     "sandwich": "сэндвич",
+     "omar": "Омар",
+     "said": "сказал",
+     "without": "не",
+     "turning": "оборачиваясь",
+     "around": "оборачиваясь"
+    },
+    "phrases": [
+     {
+      "text": "turning around",
+      "ru": "оборачиваясь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The next morning, Nina raised her hand before anyone could start.",
+    "ru": "На следующее утро Нина подняла руку, пока никто не успел начать.",
+    "words": {
+     "next": "следующее",
+     "morning": "утро",
+     "nina": "Нина",
+     "raised": "подняла",
+     "her": "её",
+     "hand": "руку",
+     "before": "пока не",
+     "anyone": "кто-либо",
+     "could": "успел",
+     "start": "начать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Her heart was beating fast.",
+    "ru": "Сердце у неё колотилось.",
+    "words": {
+     "her": "неё",
+     "heart": "сердце",
+     "was": "(вспом. глагол)",
+     "beating": "билось",
+     "fast": "быстро"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was still the new person.",
+    "ru": "Она всё ещё была новенькой.",
+    "words": {
+     "she": "она",
+     "was": "была",
+     "still": "всё ещё",
+     "new": "новый",
+     "person": "человек"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I have a suggestion,\" she said.",
+    "ru": "«У меня есть предложение, — сказала она.",
+    "words": {
+     "i": "у меня",
+     "have": "есть",
+     "suggestion": "предложение",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Everybody answers three questions.",
+    "ru": "Каждый отвечает на три вопроса.",
+    "words": {
+     "everybody": "Каждый",
+     "answers": "отвечает",
+     "three": "три",
+     "questions": "вопроса"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What did you do, what's next, and are you blocked?",
+    "ru": "Что сделал, что дальше и не застрял ли?",
+    "words": {
+     "what": "что",
+     "did": "сделал",
+     "you": "ты",
+     "do": "сделал",
+     "what's": "что",
+     "next": "дальше",
+     "and": "и",
+     "are": "(вспом. глагол)",
+     "blocked": "застрял"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If you want to talk about details, do it after, with the people who need it.\"",
+    "ru": "Если хочется обсудить детали, делаем это после, с теми, кому это нужно».",
+    "words": {
+     "if": "если",
+     "you": "ты",
+     "want": "хочется",
+     "to": "(частица)",
+     "talk": "обсудить",
+     "about": "с",
+     "details": "детали",
+     "do": "делаем",
+     "it": "это",
+     "after": "после",
+     "with": "с",
+     "people": "люди",
+     "who": "кто",
+     "need": "нужно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"We tried that,\" Marcus said.",
+    "ru": "«Мы пробовали, — сказал Маркус.",
+    "words": {
+     "we": "мы",
+     "tried": "пробовали",
+     "that": "это",
+     "marcus": "Маркус",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We always forget.\"",
+    "ru": "Вечно забываем».",
+    "words": {
+     "we": "мы",
+     "always": "вечно",
+     "forget": "забываем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Right.",
+    "ru": "«Ага.",
+    "words": {
+     "right": "верно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So there's one more rule,\" Nina said.",
+    "ru": "Поэтому есть ещё одно правило, — сказала Нина.",
+    "words": {
+     "so": "поэтому",
+     "there's": "есть",
+     "one": "одно",
+     "more": "ещё",
+     "rule": "правило",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "one more",
+      "ru": "ещё одно"
+     }
+    ]
+   },
+   {
+    "text": "\"You have to stand on one leg while you talk.\"",
+    "ru": "Пока говоришь, стоишь на одной ноге».",
+    "words": {
+     "you": "ты",
+     "have": "должны",
+     "to": "на",
+     "stand": "стоять",
+     "on": "на",
+     "one": "одной",
+     "leg": "ноге",
+     "while": "пока",
+     "talk": "говоришь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "For a second, nobody said a word.",
+    "ru": "Секунду все молчали.",
+    "words": {
+     "for": "в течение",
+     "second": "секунду",
+     "nobody": "никто",
+     "said": "сказал",
+     "word": "слово"
+    },
+    "phrases": [
+     {
+      "text": "nobody said a word",
+      "ru": "никто не сказал ни слова"
+     }
+    ]
+   },
+   {
+    "text": "Then Omar put down his coffee and lifted one foot.",
+    "ru": "Потом Омар поставил кофе и поднял одну ногу.",
+    "words": {
+     "then": "потом",
+     "omar": "Омар",
+     "put": "поставил",
+     "down": "поставил",
+     "his": "его",
+     "coffee": "кофе",
+     "and": "и",
+     "lifted": "поднял",
+     "one": "одну",
+     "foot": "ногу"
+    },
+    "phrases": [
+     {
+      "text": "put down",
+      "ru": "поставил"
+     }
+    ]
+   },
+   {
+    "text": "\"Yesterday, payments.",
+    "ru": "«Вчера оплата.",
+    "words": {
+     "yesterday": "вчера",
+     "payments": "оплата"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Today, payments.",
+    "ru": "Сегодня оплата.",
+    "words": {
+     "today": "сегодня",
+     "payments": "оплата"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Not blocked.\"",
+    "ru": "Не застрял».",
+    "words": {
+     "not": "не",
+     "blocked": "застрял"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He put his foot down.",
+    "ru": "Он опустил ногу.",
+    "words": {
+     "he": "он",
+     "put": "опустил",
+     "his": "свою",
+     "foot": "ногу",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "put his foot down",
+      "ru": "опустил ногу"
+     }
+    ]
+   },
+   {
+    "text": "\"I love this rule.\"",
+    "ru": "«Обожаю это правило».",
+    "words": {
+     "i": "я",
+     "love": "обожаю",
+     "this": "это",
+     "rule": "правило"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Tess lasted forty seconds.",
+    "ru": "Тесс продержалась сорок секунд.",
+    "words": {
+     "tess": "Тесс",
+     "lasted": "продержалась",
+     "forty": "сорок",
+     "seconds": "секунд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So, this customer called me, and it's actually a really funny...\"",
+    "ru": "«Короче, звонит мне клиент, и это реально очень смешная...»",
+    "words": {
+     "so": "так",
+     "this": "это",
+     "customer": "клиент",
+     "called": "звонит",
+     "me": "мне",
+     "and": "и",
+     "it's": "это",
+     "actually": "реально",
+     "really": "очень",
+     "funny": "смешная"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She started to fall and grabbed Marcus's arm.",
+    "ru": "Она начала падать и схватила Маркуса за руку.",
+    "words": {
+     "she": "она",
+     "started": "начала",
+     "to": "(частица)",
+     "fall": "падать",
+     "and": "и",
+     "grabbed": "схватила",
+     "marcus's": "Маркуса",
+     "arm": "руку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, okay!",
+    "ru": "«Ладно, ладно!",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "New payment screen today.",
+    "ru": "Сегодня новый экран оплаты.",
+    "words": {
+     "new": "новый",
+     "payment": "оплаты",
+     "screen": "экран",
+     "today": "сегодня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Not blocked!\"",
+    "ru": "Не застряла!»",
+    "words": {
+     "not": "не",
+     "blocked": "застряла"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then it was Nina's turn.",
+    "ru": "Потом настала очередь Нины.",
+    "words": {
+     "then": "потом",
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "nina's": "Нины",
+     "turn": "очередь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'm blocked on the login page.",
+    "ru": "«Я застряла на странице входа.",
+    "words": {
+     "i'm": "я",
+     "blocked": "застряла",
+     "on": "на",
+     "login": "вход",
+     "page": "странице"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I need somebody who knows the old code.\"",
+    "ru": "Мне нужен кто-то, кто знает старый код».",
+    "words": {
+     "i": "мне",
+     "need": "нужен",
+     "somebody": "кто-то",
+     "who": "кто",
+     "knows": "знает",
+     "old": "старый",
+     "code": "код"
+    },
+    "phrases": []
+   },
+   {
+    "text": "This time, everybody heard it.",
+    "ru": "На этот раз услышали все.",
+    "words": {
+     "this": "этот",
+     "time": "раз",
+     "everybody": "все",
+     "heard": "услышали",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "this time",
+      "ru": "на этот раз"
+     }
+    ]
+   },
+   {
+    "text": "\"That's me,\" Omar said.",
+    "ru": "«Это ко мне, — сказал Омар.",
+    "words": {
+     "that's": "это",
+     "me": "мне",
+     "omar": "Омар",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I'll come by right after this.\"",
+    "ru": "Подойду сразу после».",
+    "words": {
+     "i'll": "я",
+     "come": "подойду",
+     "by": "подойду",
+     "right": "сразу",
+     "after": "после",
+     "this": "это"
+    },
+    "phrases": [
+     {
+      "text": "come by",
+      "ru": "подойти, зайти"
+     },
+     {
+      "text": "right after",
+      "ru": "сразу после"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Marcus looked at the timer on his phone.",
+    "ru": "Маркус посмотрел на таймер в телефоне.",
+    "words": {
+     "marcus": "Маркус",
+     "looked": "посмотрел",
+     "at": "на",
+     "timer": "таймер",
+     "on": "на",
+     "his": "его",
+     "phone": "телефоне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Nine minutes,\" he said.",
+    "ru": "«Девять минут, — сказал он.",
+    "words": {
+     "nine": "девять",
+     "minutes": "минут",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's a new record.\"",
+    "ru": "Это новый рекорд».",
+    "words": {
+     "that's": "это",
+     "new": "новый",
+     "record": "рекорд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So what do we do with the rest of the hour?\" Tess asked.",
+    "ru": "«И что нам делать с остатком часа?» — спросила Тесс.",
+    "words": {
+     "so": "так",
+     "what": "что",
+     "do": "делать",
+     "we": "нам",
+     "with": "с",
+     "rest": "остатком",
+     "of": "(частица)",
+     "hour": "часа",
+     "tess": "Тесс",
+     "asked": "спросила"
+    },
+    "phrases": [
+     {
+      "text": "the rest of",
+      "ru": "остаток"
+     }
+    ]
+   },
+   {
+    "text": "Hannah was already at the door.",
+    "ru": "Ханна уже стояла у двери.",
+    "words": {
+     "hannah": "Ханна",
+     "was": "стояла",
+     "already": "уже",
+     "at": "у",
+     "door": "двери"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Breakfast,\" she said.",
+    "ru": "«Завтракать, — сказала она.",
+    "words": {
+     "breakfast": "завтракать",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And Tess, I want to hear the rest of that story.\"",
+    "ru": "И, Тесс, я хочу дослушать ту историю».",
+    "words": {
+     "and": "и",
+     "tess": "Тесс",
+     "i": "я",
+     "want": "хочу",
+     "to": "(частица)",
+     "hear": "услышать",
+     "rest": "остаток, конец",
+     "of": "(частица)",
+     "that": "ту",
+     "story": "историю"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1016 @@
+{
+ "id": "youre-on-mute",
+ "paragraphs": [
+  [
+   {
+    "text": "On rainy days, half the Stockpot team worked from home.",
+    "ru": "В дождливые дни половина команды Stockpot работала из дома.",
+    "words": {
+     "on": "в",
+     "rainy": "дождливые",
+     "days": "дни",
+     "half": "половина",
+     "stockpot": "Stockpot (название компании)",
+     "team": "команды",
+     "worked": "работала",
+     "from": "из",
+     "home": "дома"
+    },
+    "phrases": [
+     {
+      "text": "worked from home",
+      "ru": "работала из дома"
+     }
+    ]
+   },
+   {
+    "text": "That Tuesday, Nina had an important call at eleven.",
+    "ru": "В тот вторник в одиннадцать у Нины был важный созвон.",
+    "words": {
+     "that": "тот",
+     "tuesday": "вторник",
+     "nina": "Нина",
+     "had": "был",
+     "important": "важный",
+     "call": "созвон",
+     "at": "в",
+     "eleven": "одиннадцать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mrs. Alvarez, who owned three bakeries, wanted to see the new menu feature.",
+    "ru": "Миссис Альварес, хозяйка трёх пекарен, хотела посмотреть новую функцию меню.",
+    "words": {
+     "mrs": "миссис",
+     "alvarez": "Альварес",
+     "who": "кто",
+     "owned": "хозяйка",
+     "three": "трёх",
+     "bakeries": "пекарни",
+     "wanted": "хотела",
+     "to": "(частица)",
+     "see": "посмотреть",
+     "new": "новую",
+     "menu": "меню",
+     "feature": "функцию"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina cleaned the wall behind her, put on a nice shirt, and kept her pajama pants on.",
+    "ru": "Нина прибрала стену у себя за спиной, надела красивую рубашку и осталась в пижамных штанах.",
+    "words": {
+     "nina": "Нина",
+     "cleaned": "прибрала",
+     "wall": "стену",
+     "behind": "за",
+     "her": "её",
+     "put": "надела",
+     "on": "в",
+     "nice": "красивую",
+     "shirt": "рубашку",
+     "and": "и",
+     "kept": "осталась",
+     "pajama": "пижамные",
+     "pants": "штанах"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "надела"
+     },
+     {
+      "text": "pajama pants",
+      "ru": "пижамные штаны"
+     }
+    ]
+   },
+   {
+    "text": "She put her cat, Taco, in the bedroom and closed the door.",
+    "ru": "Своего кота Тако она отнесла в спальню и закрыла дверь.",
+    "words": {
+     "she": "она",
+     "put": "посадила",
+     "her": "своего",
+     "cat": "кота",
+     "taco": "тако",
+     "in": "в",
+     "bedroom": "спальню",
+     "and": "и",
+     "closed": "закрыла",
+     "door": "дверь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Not today,\" she told him.",
+    "ru": "«Не сегодня», — сказала она ему.",
+    "words": {
+     "not": "не",
+     "today": "сегодня",
+     "she": "она",
+     "told": "сказала",
+     "him": "ему"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "At eleven, three faces came up on the screen: Tess, Marcus, and Mrs. Alvarez, who was sitting very close to her camera.",
+    "ru": "В одиннадцать на экране появились три лица: Тесс, Маркус и миссис Альварес, которая сидела очень близко к камере.",
+    "words": {
+     "at": "на",
+     "eleven": "одиннадцать",
+     "three": "три",
+     "faces": "лица",
+     "came": "появились",
+     "up": "(частица)",
+     "on": "на",
+     "screen": "экране",
+     "tess": "Тесс",
+     "marcus": "Маркус",
+     "and": "и",
+     "mrs": "миссис",
+     "alvarez": "Альварес",
+     "who": "которая",
+     "was": "сидела",
+     "sitting": "сидела",
+     "very": "очень",
+     "close": "близко",
+     "to": "к",
+     "her": "её",
+     "camera": "камере"
+    },
+    "phrases": [
+     {
+      "text": "came up",
+      "ru": "появились"
+     },
+     {
+      "text": "close to",
+      "ru": "близко к"
+     }
+    ]
+   },
+   {
+    "text": "\"Good morning, everybody!\" Tess said.",
+    "ru": "«Всем доброе утро! — сказала Тесс.",
+    "words": {
+     "good": "доброе",
+     "morning": "утро",
+     "everybody": "всем",
+     "tess": "Тесс",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We have a short agenda today.",
+    "ru": "Сегодня у нас короткая повестка.",
+    "words": {
+     "we": "у нас",
+     "have": "у",
+     "short": "короткая",
+     "agenda": "повестка",
+     "today": "сегодня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nina will show you the new menu, and then we'll take your questions.",
+    "ru": "Нина покажет новое меню, а потом мы ответим на ваши вопросы.",
+    "words": {
+     "nina": "Нина",
+     "will": "(вспом. глагол)",
+     "show": "покажет",
+     "you": "ты",
+     "new": "новое",
+     "menu": "меню",
+     "and": "а",
+     "then": "потом",
+     "we'll": "мы",
+     "take": "примем",
+     "your": "ваши",
+     "questions": "вопросы"
+    },
+    "phrases": [
+     {
+      "text": "take your questions",
+      "ru": "ответим на ваши вопросы"
+     }
+    ]
+   },
+   {
+    "text": "Nina?\"",
+    "ru": "Нина?»",
+    "words": {
+     "nina": "Нина"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina smiled and started.",
+    "ru": "Нина улыбнулась и начала.",
+    "words": {
+     "nina": "Нина",
+     "smiled": "улыбнулась",
+     "and": "и",
+     "started": "начала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She explained how the old menu worked, why people didn't like it, and what the team had changed.",
+    "ru": "Она объяснила, как работало старое меню, почему оно людям не нравилось и что команда изменила.",
+    "words": {
+     "she": "она",
+     "explained": "объяснила",
+     "how": "как",
+     "old": "старое",
+     "menu": "меню",
+     "worked": "работало",
+     "why": "почему",
+     "people": "людям",
+     "didn't": "не",
+     "like": "нравилось",
+     "it": "она",
+     "and": "и",
+     "what": "что",
+     "team": "команда",
+     "had": "работало",
+     "changed": "изменила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was the best introduction of her life.",
+    "ru": "Это было лучшее вступление в её жизни.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "best": "лучшее",
+     "introduction": "вступление",
+     "of": "(частица)",
+     "her": "её",
+     "life": "жизни"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Mrs. Alvarez moved even closer to her camera.",
+    "ru": "Миссис Альварес придвинулась к камере ещё ближе.",
+    "words": {
+     "mrs": "миссис",
+     "alvarez": "Альварес",
+     "moved": "придвинулась",
+     "even": "ещё",
+     "closer": "ближе",
+     "to": "к",
+     "her": "её",
+     "camera": "камере"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Is she talking?",
+    "ru": "«Она говорит?",
+    "words": {
+     "is": "(вспом. глагол)",
+     "she": "она",
+     "talking": "говорит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I see her mouth.\"",
+    "ru": "Я вижу, что рот двигается».",
+    "words": {
+     "i": "я",
+     "see": "вижу",
+     "her": "её",
+     "mouth": "рот"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Nina, you're on mute,\" Marcus said.",
+    "ru": "«Нина, у тебя выключен микрофон», — сказал Маркус.",
+    "words": {
+     "nina": "Нина",
+     "you're": "ты",
+     "on": "на",
+     "mute": "без звука",
+     "marcus": "Маркус",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "on mute",
+      "ru": "с выключенным микрофоном"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Nina clicked the button.",
+    "ru": "Нина нажала кнопку.",
+    "words": {
+     "nina": "Нина",
+     "clicked": "нажала",
+     "button": "кнопку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sorry!",
+    "ru": "«Простите!",
+    "words": {
+     "sorry": "простите"
+    },
+    "phrases": []
+   },
+   {
+    "text": "How much of that did you hear?\"",
+    "ru": "Сколько вы из этого услышали?»",
+    "words": {
+     "how": "сколько",
+     "much": "сколько",
+     "of": "из",
+     "that": "этого",
+     "did": "(вспом. глагол)",
+     "you": "вы",
+     "hear": "услышали"
+    },
+    "phrases": [
+     {
+      "text": "how much of that",
+      "ru": "сколько из этого"
+     }
+    ]
+   },
+   {
+    "text": "\"None of it,\" Tess said.",
+    "ru": "«Ничего, — сказала Тесс.",
+    "words": {
+     "none": "ничего",
+     "of": "(частица)",
+     "it": "это",
+     "tess": "Тесс",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "none of it",
+      "ru": "ничего из этого"
+     }
+    ]
+   },
+   {
+    "text": "\"But your hands were great.\"",
+    "ru": "Но руками ты махала отлично».",
+    "words": {
+     "but": "но",
+     "your": "твой",
+     "hands": "руками",
+     "were": "были",
+     "great": "отлично"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She started again, a little faster.",
+    "ru": "Она начала заново, чуть быстрее.",
+    "words": {
+     "she": "она",
+     "started": "начала",
+     "again": "заново",
+     "little": "чуть",
+     "faster": "быстрее"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then her neighbor upstairs started too, with a drill.",
+    "ru": "Тут начал и сосед сверху — с дрелью.",
+    "words": {
+     "then": "тут",
+     "her": "её",
+     "neighbor": "сосед",
+     "upstairs": "сверху",
+     "started": "начал",
+     "too": "тоже",
+     "with": "с",
+     "drill": "дрель"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then the picture froze with Nina's eyes half closed.",
+    "ru": "Потом картинка зависла, причём глаза у Нины были полузакрыты.",
+    "words": {
+     "then": "потом",
+     "picture": "картинка",
+     "froze": "зависла",
+     "with": "с",
+     "nina's": "Нины",
+     "eyes": "глаза",
+     "half": "полузакрыты",
+     "closed": "закрыты"
+    },
+    "phrases": [
+     {
+      "text": "half closed",
+      "ru": "полузакрыты"
+     }
+    ]
+   },
+   {
+    "text": "\"You're breaking up,\" Tess said.",
+    "ru": "«Ты пропадаешь, — сказала Тесс.",
+    "words": {
+     "you're": "ты",
+     "breaking": "пропадаешь (о связи)",
+     "up": "(частица)",
+     "tess": "Тесс",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "breaking up",
+      "ru": "пропадаешь (связь прерывается)"
+     }
+    ]
+   },
+   {
+    "text": "\"Maybe turn off your camera?\"",
+    "ru": "Может, выключишь камеру?»",
+    "words": {
+     "maybe": "может",
+     "turn": "выключить",
+     "off": "выключишь",
+     "your": "свою",
+     "camera": "камеру"
+    },
+    "phrases": [
+     {
+      "text": "turn off",
+      "ru": "выключить"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That helped.",
+    "ru": "Это помогло.",
+    "words": {
+     "that": "это",
+     "helped": "помогло"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay, let me just share my screen,\" Nina said.",
+    "ru": "«Так, сейчас я покажу свой экран», — сказала Нина.",
+    "words": {
+     "okay": "так",
+     "let": "дай",
+     "me": "мне",
+     "just": "просто",
+     "share": "поделюсь",
+     "my": "свой",
+     "screen": "экран",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "share my screen",
+      "ru": "показать свой экран"
+     },
+     {
+      "text": "let me just",
+      "ru": "сейчас я"
+     }
+    ]
+   },
+   {
+    "text": "She clicked, and for a moment it was very quiet.",
+    "ru": "Она кликнула, и на мгновение стало очень тихо.",
+    "words": {
+     "she": "она",
+     "clicked": "кликнула",
+     "and": "и",
+     "for": "на",
+     "moment": "мгновение",
+     "it": "она",
+     "was": "стало",
+     "very": "очень",
+     "quiet": "тихо"
+    },
+    "phrases": [
+     {
+      "text": "for a moment",
+      "ru": "на мгновение"
+     }
+    ]
+   },
+   {
+    "text": "\"Can everybody see the menu?\"",
+    "ru": "«Всем видно меню?»",
+    "words": {
+     "can": "могут",
+     "everybody": "всем",
+     "see": "видят",
+     "menu": "меню"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"No,\" said Mrs. Alvarez slowly.",
+    "ru": "«Нет, — медленно сказала миссис Альварес.",
+    "words": {
+     "no": "нет",
+     "said": "сказала",
+     "mrs": "миссис",
+     "alvarez": "Альварес",
+     "slowly": "медленно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I see a chat with Hannah.",
+    "ru": "Я вижу переписку с Ханной.",
+    "words": {
+     "i": "я",
+     "see": "вижу",
+     "chat": "переписка",
+     "with": "с",
+     "hannah": "Ханна"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It says, 'Wish me luck, I'm so nervous, what if she hates it?'\"",
+    "ru": "Тут написано: „Пожелай мне удачи, я так нервничаю, а вдруг ей не понравится?“»",
+    "words": {
+     "it": "это",
+     "says": "написано",
+     "wish": "пожелай",
+     "me": "мне",
+     "luck": "удачи",
+     "i'm": "я",
+     "so": "так",
+     "nervous": "нервничаю",
+     "what": "что",
+     "if": "вдруг",
+     "she": "ей",
+     "hates": "возненавидит"
+    },
+    "phrases": [
+     {
+      "text": "wish me luck",
+      "ru": "пожелай мне удачи"
+     },
+     {
+      "text": "what if",
+      "ru": "а вдруг"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Nina wanted to turn off the internet forever.",
+    "ru": "Нине захотелось навсегда отключить интернет.",
+    "words": {
+     "nina": "Нина",
+     "wanted": "захотелось",
+     "to": "(частица)",
+     "turn": "выключить",
+     "off": "(частица)",
+     "internet": "интернет",
+     "forever": "навсегда"
+    },
+    "phrases": [
+     {
+      "text": "turn off",
+      "ru": "отключить"
+     }
+    ]
+   },
+   {
+    "text": "Wrong tab.",
+    "ru": "Не та вкладка.",
+    "words": {
+     "wrong": "не та",
+     "tab": "вкладка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She closed it so fast that she almost broke the trackpad.",
+    "ru": "Она закрыла её так быстро, что чуть не сломала тачпад.",
+    "words": {
+     "she": "она",
+     "closed": "закрыла",
+     "it": "её",
+     "so": "так",
+     "fast": "быстро",
+     "that": "что",
+     "almost": "чуть не",
+     "broke": "сломала",
+     "trackpad": "тачпад"
+    },
+    "phrases": [
+     {
+      "text": "so fast that",
+      "ru": "так быстро, что"
+     }
+    ]
+   },
+   {
+    "text": "\"I am so, so sorry,\" she said.",
+    "ru": "«Мне ужасно, ужасно стыдно, — сказала она.",
+    "words": {
+     "i": "мне",
+     "am": "(вспом. глагол)",
+     "so": "ужасно",
+     "sorry": "простите",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That was really awkward.\"",
+    "ru": "Очень неловко вышло».",
+    "words": {
+     "that": "это",
+     "was": "был",
+     "really": "очень",
+     "awkward": "неловко"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "But Mrs. Alvarez was laughing.",
+    "ru": "Но миссис Альварес смеялась.",
+    "words": {
+     "but": "но",
+     "mrs": "миссис",
+     "alvarez": "Альварес",
+     "was": "(вспом. глагол)",
+     "laughing": "смеялась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Honey, yesterday I sent a photo of my feet to my bank.",
+    "ru": "«Милая, я вчера отправила в банк фотографию своих ног.",
+    "words": {
+     "honey": "милая",
+     "yesterday": "вчера",
+     "i": "я",
+     "sent": "отправила",
+     "photo": "фотографию",
+     "of": "(частица)",
+     "my": "своих",
+     "feet": "ног",
+     "to": "в",
+     "bank": "банк"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Show me the menu.\"",
+    "ru": "Показывайте меню».",
+    "words": {
+     "show": "показывайте",
+     "me": "мне",
+     "menu": "меню"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So Nina showed her.",
+    "ru": "И Нина показала.",
+    "words": {
+     "so": "так",
+     "nina": "Нина",
+     "showed": "показала",
+     "her": "её"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She changed the price of a chocolate cake once, and it changed in all three bakeries.",
+    "ru": "Она один раз поменяла цену шоколадного торта, и та изменилась во всех трёх пекарнях.",
+    "words": {
+     "she": "она",
+     "changed": "поменяла",
+     "price": "цену",
+     "of": "(частица)",
+     "chocolate": "шоколадного",
+     "cake": "торта",
+     "once": "один раз",
+     "and": "и",
+     "it": "она",
+     "in": "во",
+     "all": "всех",
+     "three": "трёх",
+     "bakeries": "пекарни"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mrs. Alvarez stopped laughing and put on her glasses.",
+    "ru": "Миссис Альварес перестала смеяться и надела очки.",
+    "words": {
+     "mrs": "миссис",
+     "alvarez": "Альварес",
+     "stopped": "перестала",
+     "laughing": "смеяться",
+     "and": "и",
+     "put": "надела",
+     "on": "надела",
+     "her": "её",
+     "glasses": "очки"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "надела"
+     }
+    ]
+   },
+   {
+    "text": "\"Do that again,\" she said.",
+    "ru": "«Ещё раз», — сказала она.",
+    "words": {
+     "do": "делать",
+     "that": "это",
+     "again": "ещё раз",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Every Monday, I spend two hours on that.",
+    "ru": "«Каждый понедельник я трачу на это два часа.",
+    "words": {
+     "every": "каждый",
+     "monday": "понедельник",
+     "i": "я",
+     "spend": "трачу",
+     "two": "два",
+     "hours": "часа",
+     "on": "на",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Two hours!",
+    "ru": "Два часа!",
+    "words": {
+     "two": "два",
+     "hours": "часа"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When can I have it?\"",
+    "ru": "Когда я смогу это получить?»",
+    "words": {
+     "when": "когда",
+     "can": "смогу",
+     "i": "я",
+     "have": "получить",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"We can turn it on for you this week,\" Tess said.",
+    "ru": "«Включим вам на этой неделе», — сказала Тесс.",
+    "words": {
+     "we": "мы",
+     "can": "можно",
+     "turn": "включить",
+     "it": "это",
+     "on": "на",
+     "for": "на",
+     "you": "вам",
+     "this": "этой",
+     "week": "неделе",
+     "tess": "Тесс",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "turn it on",
+      "ru": "включить это"
+     }
+    ]
+   },
+   {
+    "text": "Just then, the bedroom door opened.",
+    "ru": "В этот момент дверь спальни открылась.",
+    "words": {
+     "just": "просто",
+     "then": "в этот момент",
+     "bedroom": "спальни",
+     "door": "дверь",
+     "opened": "открылась"
+    },
+    "phrases": [
+     {
+      "text": "just then",
+      "ru": "в этот момент"
+     }
+    ]
+   },
+   {
+    "text": "Taco walked across the keyboard and sat down in front of the camera, which somehow came back on.",
+    "ru": "Тако прошёл по клавиатуре и уселся перед камерой, которая почему-то снова включилась.",
+    "words": {
+     "taco": "тако",
+     "walked": "прошёл",
+     "across": "по",
+     "keyboard": "клавиатуре",
+     "and": "и",
+     "sat": "уселся",
+     "down": "(частица)",
+     "in": "перед",
+     "front": "перед",
+     "of": "(частица)",
+     "camera": "камерой",
+     "which": "которая",
+     "somehow": "почему-то",
+     "came": "включилась",
+     "back": "снова",
+     "on": "по"
+    },
+    "phrases": [
+     {
+      "text": "in front of",
+      "ru": "перед"
+     },
+     {
+      "text": "came back on",
+      "ru": "снова включилась"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"And who's this?\" asked Mrs. Alvarez.",
+    "ru": "«А это кто?» — спросила миссис Альварес.",
+    "words": {
+     "and": "а",
+     "who's": "кто",
+     "this": "это",
+     "asked": "спросила",
+     "mrs": "миссис",
+     "alvarez": "Альварес"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's our head of sales,\" Marcus said.",
+    "ru": "«Это наш директор по продажам», — сказал Маркус.",
+    "words": {
+     "that's": "это",
+     "our": "наш",
+     "head": "глава",
+     "of": "(частица)",
+     "sales": "продажи",
+     "marcus": "Маркус",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "head of sales",
+      "ru": "директор по продажам"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "After the call, Nina sent everybody a recap: what they'd agreed on, who was doing what, and when.",
+    "ru": "После созвона Нина отправила всем краткий итог: о чём договорились, кто что делает и когда.",
+    "words": {
+     "after": "после",
+     "call": "созвон",
+     "nina": "Нина",
+     "sent": "отправила",
+     "everybody": "всем",
+     "recap": "краткий итог",
+     "what": "что",
+     "they'd": "что",
+     "agreed": "договорились",
+     "on": "о",
+     "who": "кто",
+     "was": "был",
+     "doing": "делает",
+     "and": "и",
+     "when": "когда"
+    },
+    "phrases": [
+     {
+      "text": "agreed on",
+      "ru": "договорились о"
+     }
+    ]
+   },
+   {
+    "text": "There were three action items.",
+    "ru": "Там было три задачи.",
+    "words": {
+     "there": "там",
+     "were": "было",
+     "three": "три",
+     "action": "действие",
+     "items": "пункты"
+    },
+    "phrases": [
+     {
+      "text": "action items",
+      "ru": "задачи по итогам"
+     }
+    ]
+   },
+   {
+    "text": "Tess turns on the feature by Thursday.",
+    "ru": "Тесс включает функцию до четверга.",
+    "words": {
+     "tess": "Тесс",
+     "turns": "включает",
+     "on": "до",
+     "feature": "функцию",
+     "by": "до",
+     "thursday": "четверга"
+    },
+    "phrases": [
+     {
+      "text": "turns on",
+      "ru": "включает"
+     }
+    ]
+   },
+   {
+    "text": "Nina sends a short guide.",
+    "ru": "Нина присылает короткую инструкцию.",
+    "words": {
+     "nina": "Нина",
+     "sends": "присылает",
+     "short": "короткую",
+     "guide": "инструкция"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The last one was from Mrs. Alvarez herself: \"Please send one photo of the cat.\"",
+    "ru": "Последнюю добавила сама миссис Альварес: «Пришлите, пожалуйста, одну фотографию кота».",
+    "words": {
+     "last": "последнюю",
+     "one": "одну",
+     "was": "был",
+     "from": "из",
+     "mrs": "миссис",
+     "alvarez": "Альварес",
+     "herself": "сама",
+     "please": "пожалуйста",
+     "send": "пришлите",
+     "photo": "фотографию",
+     "of": "(частица)",
+     "cat": "кота"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

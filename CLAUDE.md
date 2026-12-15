@@ -105,7 +105,8 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
 - **Pages** (`.github/workflows/pages.yml`, `BASE_PATH=/english/`): `404.html` is a copy of
   `index.html` so deep links work; the router uses `import.meta.env.BASE_URL` as basename.
 - **Web**: three tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,
-  then 4 topic blocks, each sorted by `priorityRank`; "next up" = first story not marked read; marks in
+  then 5 topic blocks sorted by `priorityRank`; the tech company serial,
+  unit 21, comes first and is sorted by `order`; "next up" = first story not marked read; marks in
   localStorage via `features/stories/read-marks.ts`). Words and Grammar share
   `features/library` (filters, story references with the highlighted part).
 - **Profiles** (`modules/profiles/profiles.ts`, `loadProfiles`): `data/profiles` holds the

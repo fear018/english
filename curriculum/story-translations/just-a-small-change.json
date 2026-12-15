@@ -1,0 +1,1123 @@
+{
+ "id": "just-a-small-change",
+ "paragraphs": [
+  [
+   {
+    "text": "\"Nina, do you have a second?\" Tess asked on Tuesday.",
+    "ru": "«Нина, есть секунда? — спросила Тесс во вторник.",
+    "words": {
+     "nina": "Нина",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "have": "есть",
+     "second": "секунда",
+     "tess": "Тесс",
+     "asked": "спросила",
+     "on": "во",
+     "tuesday": "вторник"
+    },
+    "phrases": [
+     {
+      "text": "have a second",
+      "ru": "есть секунда"
+     }
+    ]
+   },
+   {
+    "text": "\"It's just a small change.\"",
+    "ru": "Там совсем маленькое изменение».",
+    "words": {
+     "it's": "там",
+     "just": "просто",
+     "small": "маленькое",
+     "change": "изменение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Behind her, Omar shook his head very slowly.",
+    "ru": "У неё за спиной Омар очень медленно покачал головой.",
+    "words": {
+     "behind": "за",
+     "her": "неё",
+     "omar": "Омар",
+     "shook": "покачал",
+     "his": "своей",
+     "head": "головой",
+     "very": "очень",
+     "slowly": "медленно"
+    },
+    "phrases": [
+     {
+      "text": "shook his head",
+      "ru": "покачал головой"
+     }
+    ]
+   },
+   {
+    "text": "Nina didn't notice.",
+    "ru": "Нина не заметила.",
+    "words": {
+     "nina": "Нина",
+     "didn't": "не",
+     "notice": "заметить"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sure!",
+    "ru": "«Конечно!",
+    "words": {
+     "sure": "конечно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What is it?\"",
+    "ru": "Какое?»",
+    "words": {
+     "what": "какое",
+     "is": "(вспом. глагол)",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"People want to leave a tip in the app.",
+    "ru": "«Люди хотят оставлять чаевые в приложении.",
+    "words": {
+     "people": "люди",
+     "want": "хотят",
+     "to": "в",
+     "leave": "оставлять",
+     "tip": "чаевые",
+     "in": "в",
+     "app": "приложении"
+    },
+    "phrases": [
+     {
+      "text": "leave a tip",
+      "ru": "оставить чаевые"
+     }
+    ]
+   },
+   {
+    "text": "So we need a button that says 'Add a tip.'",
+    "ru": "Нам нужна кнопка „Добавить чаевые“.",
+    "words": {
+     "so": "так",
+     "we": "нам",
+     "need": "нужна",
+     "button": "кнопка",
+     "that": "это",
+     "says": "гласит",
+     "add": "добавить",
+     "tip": "чаевые"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's all.",
+    "ru": "Всё.",
+    "words": {
+     "that's": "всё",
+     "all": "все"
+    },
+    "phrases": [
+     {
+      "text": "that's all",
+      "ru": "это всё"
+     }
+    ]
+   },
+   {
+    "text": "Can you do it by Friday?\"",
+    "ru": "Сможешь к пятнице?»",
+    "words": {
+     "can": "сможешь",
+     "you": "ты",
+     "do": "(вспом. глагол)",
+     "it": "это",
+     "by": "к",
+     "friday": "пятнице"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"One button?",
+    "ru": "«Одна кнопка?",
+    "words": {
+     "one": "одна",
+     "button": "кнопка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "No problem,\" Nina said.",
+    "ru": "Без проблем», — сказала Нина.",
+    "words": {
+     "no": "без",
+     "problem": "проблем",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "no problem",
+      "ru": "без проблем"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Tess gave her two thumbs up and ran to her next meeting.",
+    "ru": "Тесс показала ей два больших пальца и убежала на следующую встречу.",
+    "words": {
+     "tess": "Тесс",
+     "gave": "показала",
+     "her": "ей",
+     "two": "два",
+     "thumbs": "большие пальцы",
+     "up": "(частица)",
+     "and": "и",
+     "ran": "убежала",
+     "to": "на",
+     "next": "следующую",
+     "meeting": "встречу"
+    },
+    "phrases": [
+     {
+      "text": "gave her two thumbs up",
+      "ru": "показала ей два больших пальца"
+     }
+    ]
+   },
+   {
+    "text": "\"You shouldn't have said that,\" Omar said.",
+    "ru": "«Зря ты это сказала», — сказал Омар.",
+    "words": {
+     "you": "ты",
+     "shouldn't": "не стоило",
+     "have": "есть",
+     "said": "сказал",
+     "that": "это",
+     "omar": "Омар"
+    },
+    "phrases": [
+     {
+      "text": "shouldn't have said",
+      "ru": "зря сказала"
+     }
+    ]
+   },
+   {
+    "text": "\"It's a button, Omar.\"",
+    "ru": "«Это кнопка, Омар».",
+    "words": {
+     "it's": "это",
+     "button": "кнопка",
+     "omar": "Омар"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's never a button.\"",
+    "ru": "«Это никогда не просто кнопка».",
+    "words": {
+     "it's": "это",
+     "never": "никогда",
+     "button": "кнопка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "By Tuesday night, the button was done.",
+    "ru": "Ко вторнику вечером кнопка была готова.",
+    "words": {
+     "by": "к",
+     "tuesday": "вторнику",
+     "night": "вечером",
+     "button": "кнопка",
+     "was": "была",
+     "done": "готова"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On Wednesday morning, Tess came back.",
+    "ru": "В среду утром Тесс вернулась.",
+    "words": {
+     "on": "в",
+     "wednesday": "среду",
+     "morning": "утром",
+     "tess": "Тесс",
+     "came": "вернулась",
+     "back": "обратно"
+    },
+    "phrases": [
+     {
+      "text": "came back",
+      "ru": "вернулась"
+     }
+    ]
+   },
+   {
+    "text": "\"I love it!",
+    "ru": "«Обожаю!",
+    "words": {
+     "i": "я",
+     "love": "обожаю",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "One tiny thing.",
+    "ru": "Одна мелочь.",
+    "words": {
+     "one": "одна",
+     "tiny": "крошечная",
+     "thing": "вещь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "How much is the tip?",
+    "ru": "А сколько чаевых?",
+    "words": {
+     "how": "сколько",
+     "much": "сколько",
+     "is": "(вспом. глагол)",
+     "tip": "чаевые"
+    },
+    "phrases": []
+   },
+   {
+    "text": "People should be able to pick fifteen, eighteen, or twenty percent.\"",
+    "ru": "Надо, чтобы можно было выбрать пятнадцать, восемнадцать или двадцать процентов».",
+    "words": {
+     "people": "люди",
+     "should": "надо",
+     "be": "было",
+     "able": "возможность",
+     "to": "чтобы",
+     "pick": "выбрать",
+     "fifteen": "пятнадцать",
+     "eighteen": "восемнадцать",
+     "or": "или",
+     "twenty": "двадцать",
+     "percent": "процентов"
+    },
+    "phrases": [
+     {
+      "text": "be able to",
+      "ru": "иметь возможность"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Right, that makes sense,\" Nina said, and she added it.",
+    "ru": "«Да, логично», — сказала Нина и добавила.",
+    "words": {
+     "right": "да",
+     "that": "это",
+     "makes": "имеет",
+     "sense": "смысл",
+     "nina": "Нина",
+     "said": "сказала",
+     "and": "и",
+     "she": "она",
+     "added": "добавила",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "that makes sense",
+      "ru": "логично"
+     }
+    ]
+   },
+   {
+    "text": "At noon, there was a message.",
+    "ru": "В полдень пришло сообщение.",
+    "words": {
+     "at": "в",
+     "noon": "полдень",
+     "there": "пришло",
+     "was": "пришло",
+     "message": "сообщение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Can they also type their own number?\"",
+    "ru": "«А можно ещё вводить свою сумму?»",
+    "words": {
+     "can": "можно",
+     "they": "они",
+     "also": "ещё",
+     "type": "вводить",
+     "their": "свою",
+     "own": "свою",
+     "number": "сумму"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At two, there was another one.",
+    "ru": "В два — ещё одно.",
+    "words": {
+     "at": "в",
+     "two": "два",
+     "there": "там",
+     "was": "(вспом. глагол)",
+     "another": "ещё",
+     "one": "одно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The tip has to be on the receipt too, right?\"",
+    "ru": "«Чаевые ведь должны быть и в чеке, да?»",
+    "words": {
+     "tip": "чаевые",
+     "has": "должны",
+     "to": "в",
+     "be": "быть",
+     "on": "в",
+     "receipt": "чек",
+     "too": "тоже",
+     "right": "да"
+    },
+    "phrases": [
+     {
+      "text": "has to be",
+      "ru": "должны быть"
+     }
+    ]
+   },
+   {
+    "text": "At four, Grant walked by.",
+    "ru": "В четыре мимо прошёл Грант.",
+    "words": {
+     "at": "в",
+     "four": "четыре",
+     "grant": "грант",
+     "walked": "прошёл",
+     "by": "мимо"
+    },
+    "phrases": [
+     {
+      "text": "walked by",
+      "ru": "прошёл мимо"
+     }
+    ]
+   },
+   {
+    "text": "\"What if three friends want to split the tip?\"",
+    "ru": "«А если трое друзей захотят разделить чаевые?»",
+    "words": {
+     "what": "что",
+     "if": "если",
+     "three": "трое",
+     "friends": "друзей",
+     "want": "захотят",
+     "to": "(частица)",
+     "split": "разделить",
+     "tip": "чаевые"
+    },
+    "phrases": [
+     {
+      "text": "what if",
+      "ru": "а что если"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Thursday, Nina was still at her desk at seven.",
+    "ru": "В четверг в семь вечера Нина всё ещё сидела за столом.",
+    "words": {
+     "on": "в",
+     "thursday": "четверг",
+     "nina": "Нина",
+     "was": "сидела",
+     "still": "всё ещё",
+     "at": "в",
+     "her": "её",
+     "desk": "столом",
+     "seven": "семь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She had fixed the receipt and broken the total.",
+    "ru": "Она починила чек и сломала итог.",
+    "words": {
+     "she": "она",
+     "had": "(вспом. глагол)",
+     "fixed": "починила",
+     "receipt": "чек",
+     "and": "и",
+     "broken": "сломала",
+     "total": "итог"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She'd told her sister she'd be home for dinner, and now she was eating crackers from Hannah's drawer.",
+    "ru": "Сестре она обещала быть дома к ужину, а теперь ела крекеры из ящика Ханны.",
+    "words": {
+     "she'd": "она",
+     "told": "сказала",
+     "her": "её",
+     "sister": "сестре",
+     "be": "быть",
+     "home": "дома",
+     "for": "к",
+     "dinner": "ужину",
+     "and": "а",
+     "now": "теперь",
+     "she": "она",
+     "was": "был",
+     "eating": "ела",
+     "crackers": "крекеры",
+     "from": "из",
+     "hannah's": "Ханны",
+     "drawer": "ящика"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Marcus was putting on his jacket when he saw her.",
+    "ru": "Маркус надевал куртку, когда увидел её.",
+    "words": {
+     "marcus": "Маркус",
+     "was": "(вспом. глагол)",
+     "putting": "надевал",
+     "on": "надевал",
+     "his": "его",
+     "jacket": "куртку",
+     "when": "когда",
+     "he": "он",
+     "saw": "увидел",
+     "her": "её"
+    },
+    "phrases": [
+     {
+      "text": "putting on",
+      "ru": "надевал"
+     }
+    ]
+   },
+   {
+    "text": "\"Is something on fire?\"",
+    "ru": "«Что-то горит?»",
+    "words": {
+     "is": "(вспом. глагол)",
+     "something": "что-то",
+     "on": "в",
+     "fire": "огонь"
+    },
+    "phrases": [
+     {
+      "text": "on fire",
+      "ru": "в огне, горит"
+     }
+    ]
+   },
+   {
+    "text": "\"No, I'm just working on the tip button.\"",
+    "ru": "«Нет, просто делаю кнопку для чаевых».",
+    "words": {
+     "no": "нет",
+     "i'm": "просто",
+     "just": "просто",
+     "working": "работаю",
+     "on": "над",
+     "tip": "чаевые",
+     "button": "кнопку"
+    },
+    "phrases": [
+     {
+      "text": "working on",
+      "ru": "работаю над"
+     }
+    ]
+   },
+   {
+    "text": "\"The small one?\"",
+    "ru": "«Ту, маленькую?»",
+    "words": {
+     "small": "маленькую",
+     "one": "один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nina put down her cracker.",
+    "ru": "Нина положила крекер.",
+    "words": {
+     "nina": "Нина",
+     "put": "положила",
+     "down": "(частица)",
+     "her": "её",
+     "cracker": "крекер"
+    },
+    "phrases": [
+     {
+      "text": "put down",
+      "ru": "положила"
+     }
+    ]
+   },
+   {
+    "text": "\"It used to be small.\"",
+    "ru": "«Раньше она была маленькой».",
+    "words": {
+     "it": "она",
+     "used": "раньше",
+     "to": "(частица)",
+     "be": "была",
+     "small": "маленькой"
+    },
+    "phrases": [
+     {
+      "text": "used to be",
+      "ru": "раньше была"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Marcus sat on the edge of the desk.",
+    "ru": "Маркус присел на край стола.",
+    "words": {
+     "marcus": "Маркус",
+     "sat": "сел",
+     "on": "на",
+     "edge": "край",
+     "of": "(частица)",
+     "desk": "стола"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Did you give Tess an estimate?\"",
+    "ru": "«Ты дала Тесс оценку сроков?»",
+    "words": {
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "give": "дала",
+     "tess": "Тесс",
+     "estimate": "оценка (сроков)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I said Friday.\"",
+    "ru": "«Я сказала — к пятнице».",
+    "words": {
+     "i": "я",
+     "said": "сказала",
+     "friday": "пятнице"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's not an estimate.",
+    "ru": "«Это не оценка.",
+    "words": {
+     "that's": "это",
+     "not": "не",
+     "estimate": "оценка (сроков)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's her deadline with your name on it,\" he said.",
+    "ru": "Это её дедлайн с твоим именем», — сказал он.",
+    "words": {
+     "that's": "это",
+     "her": "её",
+     "deadline": "дедлайн",
+     "with": "с",
+     "your": "твоим",
+     "name": "именем",
+     "on": "на",
+     "it": "это",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"When the work changes, you have to say it out loud.",
+    "ru": "«Когда объём работы меняется, об этом надо говорить вслух.",
+    "words": {
+     "when": "когда",
+     "work": "работы",
+     "changes": "меняется",
+     "you": "ты",
+     "have": "надо",
+     "to": "(частица)",
+     "say": "говорить",
+     "it": "этом",
+     "out": "вслух",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "She can't see it.",
+    "ru": "Она этого не видит.",
+    "words": {
+     "she": "она",
+     "can't": "не",
+     "see": "видит",
+     "it": "она"
+    },
+    "phrases": []
+   },
+   {
+    "text": "From her side, it's still one button.\"",
+    "ru": "С её стороны это всё ещё одна кнопка».",
+    "words": {
+     "from": "с",
+     "her": "её",
+     "side": "стороны",
+     "it's": "это",
+     "still": "всё ещё",
+     "one": "одна",
+     "button": "кнопка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Friday morning, Nina wrote every request on a sticky note and put them all on the wall.",
+    "ru": "В пятницу утром Нина записала каждую просьбу на стикер и повесила все на стену.",
+    "words": {
+     "on": "на",
+     "friday": "пятницу",
+     "morning": "утром",
+     "nina": "Нина",
+     "wrote": "записала",
+     "every": "каждую",
+     "request": "просьбу",
+     "sticky": "стикер",
+     "note": "стикер",
+     "and": "и",
+     "put": "повесила",
+     "them": "их",
+     "all": "все",
+     "wall": "стену"
+    },
+    "phrases": [
+     {
+      "text": "sticky note",
+      "ru": "стикер"
+     }
+    ]
+   },
+   {
+    "text": "There were nine of them.",
+    "ru": "Их было девять.",
+    "words": {
+     "there": "было",
+     "were": "было",
+     "nine": "девять",
+     "of": "(частица)",
+     "them": "их"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she asked Tess to come over.",
+    "ru": "Потом она позвала Тесс.",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "asked": "попросила",
+     "tess": "Тесс",
+     "to": "(частица)",
+     "come": "подойти",
+     "over": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "come over",
+      "ru": "подойти"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Tess looked at the wall, and her mouth opened.",
+    "ru": "Тесс посмотрела на стену и открыла рот.",
+    "words": {
+     "tess": "Тесс",
+     "looked": "посмотрела",
+     "at": "на",
+     "wall": "стену",
+     "and": "и",
+     "her": "её",
+     "mouth": "рот",
+     "opened": "открыла"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I asked for all of that?\"",
+    "ru": "«Я всё это просила?»",
+    "words": {
+     "i": "я",
+     "asked": "просила",
+     "for": "для",
+     "all": "все",
+     "of": "(частица)",
+     "that": "это"
+    },
+    "phrases": [
+     {
+      "text": "asked for",
+      "ru": "просила"
+     }
+    ]
+   },
+   {
+    "text": "\"You asked for seven.",
+    "ru": "«Ты просила семь.",
+    "words": {
+     "you": "ты",
+     "asked": "просила",
+     "for": "для",
+     "seven": "семь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Grant asked for two.\"",
+    "ru": "Грант — два».",
+    "words": {
+     "grant": "грант",
+     "asked": "спросил",
+     "for": "для",
+     "two": "два"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh, Nina.",
+    "ru": "«Ох, Нина.",
+    "words": {
+     "oh": "ох",
+     "nina": "Нина"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Why didn't you tell me?\"",
+    "ru": "Почему ты мне не сказала?»",
+    "words": {
+     "why": "почему",
+     "didn't": "не",
+     "you": "ты",
+     "tell": "сказала",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I didn't want to say no in my first month,\" Nina said.",
+    "ru": "«Не хотелось говорить „нет“ в первый же месяц, — сказала Нина.",
+    "words": {
+     "i": "я",
+     "didn't": "не",
+     "want": "хотелось",
+     "to": "в",
+     "say": "говорить",
+     "no": "нет",
+     "in": "в",
+     "my": "мой",
+     "first": "первый",
+     "month": "месяц",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I can't finish all of this today.",
+    "ru": "Но всё это я сегодня не закончу.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "can't": "не",
+     "finish": "закончу",
+     "all": "все",
+     "of": "(частица)",
+     "this": "это",
+     "today": "сегодня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I can finish two, and they'll work well.",
+    "ru": "Могу закончить две вещи, и они будут работать хорошо.",
+    "words": {
+     "i": "я",
+     "can": "могу",
+     "finish": "закончить",
+     "two": "две",
+     "and": "и",
+     "they'll": "они",
+     "work": "работать",
+     "well": "хорошо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Which two matter the most?\"",
+    "ru": "Какие две важнее всего?»",
+    "words": {
+     "which": "какие",
+     "two": "две",
+     "matter": "важны",
+     "most": "больше всего"
+    },
+    "phrases": [
+     {
+      "text": "the most",
+      "ru": "больше всего"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Tess didn't even need a minute.",
+    "ru": "Тесс даже минута не понадобилась.",
+    "words": {
+     "tess": "Тесс",
+     "didn't": "не",
+     "even": "даже",
+     "need": "понадобилась",
+     "minute": "минута"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She took two notes off the wall.",
+    "ru": "Она сняла со стены два стикера.",
+    "words": {
+     "she": "она",
+     "took": "сняла",
+     "two": "два",
+     "notes": "стикера",
+     "off": "со",
+     "wall": "стены"
+    },
+    "phrases": [
+     {
+      "text": "took two notes off",
+      "ru": "сняла"
+     }
+    ]
+   },
+   {
+    "text": "\"Three choices and the receipt.",
+    "ru": "«Три варианта и чек.",
+    "words": {
+     "three": "три",
+     "choices": "варианты",
+     "and": "и",
+     "receipt": "чек"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The rest can wait.\"",
+    "ru": "Остальное подождёт».",
+    "words": {
+     "rest": "остальное",
+     "can": "можно",
+     "wait": "подождёт"
+    },
+    "phrases": [
+     {
+      "text": "the rest",
+      "ru": "остальное"
+     }
+    ]
+   },
+   {
+    "text": "She put the other notes in a folder called \"Backlog.\"",
+    "ru": "Остальные стикеры она убрала в папку «Бэклог».",
+    "words": {
+     "she": "она",
+     "put": "убрала",
+     "other": "остальные",
+     "notes": "стикеры",
+     "in": "в",
+     "folder": "папку",
+     "called": "под названием",
+     "backlog": "бэклог (список дел на потом)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Is that where ideas go to die?\" Omar asked.",
+    "ru": "«Это там, куда идеи уходят умирать?» — спросил Омар.",
+    "words": {
+     "is": "это",
+     "that": "это",
+     "where": "куда",
+     "ideas": "идеи",
+     "go": "уходят",
+     "to": "(частица)",
+     "die": "умирать",
+     "omar": "Омар",
+     "asked": "спросил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's version two,\" Tess said.",
+    "ru": "«Это вторая версия», — сказала Тесс.",
+    "words": {
+     "it's": "это",
+     "version": "версия",
+     "two": "вторая",
+     "tess": "Тесс",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They launched at three, and by five, a waiter in Houston had gotten the first tip.",
+    "ru": "Они запустились в три, а к пяти официант в Хьюстоне получил первые чаевые.",
+    "words": {
+     "they": "они",
+     "launched": "запустились",
+     "at": "в",
+     "three": "три",
+     "and": "а",
+     "by": "к",
+     "five": "пяти",
+     "waiter": "официант",
+     "in": "в",
+     "houston": "Хьюстоне",
+     "had": "получил",
+     "gotten": "получил",
+     "first": "первые",
+     "tip": "чаевые"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was four dollars.",
+    "ru": "Четыре доллара.",
+    "words": {
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "four": "четыре",
+     "dollars": "доллара"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Tess put her coat on and stopped at Nina's desk.",
+    "ru": "Тесс надела пальто и остановилась у стола Нины.",
+    "words": {
+     "tess": "Тесс",
+     "put": "надела",
+     "her": "её",
+     "coat": "пальто",
+     "on": "на",
+     "and": "и",
+     "stopped": "остановилась",
+     "at": "у",
+     "nina's": "Нины",
+     "desk": "стола"
+    },
+    "phrases": [
+     {
+      "text": "put her coat on",
+      "ru": "надела пальто"
+     }
+    ]
+   },
+   {
+    "text": "\"So, for Monday, I have a very small...\"",
+    "ru": "«Слушай, на понедельник у меня есть совсем маленькое...»",
+    "words": {
+     "so": "так",
+     "for": "на",
+     "monday": "понедельник",
+     "i": "у меня",
+     "have": "есть",
+     "very": "очень",
+     "small": "маленькое"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nina handed her a sticky note and a pen.",
+    "ru": "Нина протянула ей стикер и ручку.",
+    "words": {
+     "nina": "Нина",
+     "handed": "протянула",
+     "her": "ей",
+     "sticky": "стикер",
+     "note": "стикер",
+     "and": "и",
+     "pen": "ручку"
+    },
+    "phrases": [
+     {
+      "text": "sticky note",
+      "ru": "стикер"
+     }
+    ]
+   },
+   {
+    "text": "\"Write it down,\" she said.",
+    "ru": "«Запиши», — сказала она.",
+    "words": {
+     "write": "запиши",
+     "it": "она",
+     "down": "(частица)",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "write it down",
+      "ru": "запиши"
+     }
+    ]
+   }
+  ]
+ ]
+}

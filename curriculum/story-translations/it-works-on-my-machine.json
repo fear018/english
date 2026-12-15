@@ -1,0 +1,997 @@
+{
+ "id": "it-works-on-my-machine",
+ "paragraphs": [
+  [
+   {
+    "text": "Nina was having a great Wednesday until Hannah stopped at her desk.",
+    "ru": "У Нины была отличная среда, пока у её стола не остановилась Ханна.",
+    "words": {
+     "nina": "Нина",
+     "was": "была",
+     "having": "проводила",
+     "great": "отличная",
+     "wednesday": "среда",
+     "until": "пока",
+     "hannah": "Ханна",
+     "stopped": "остановилась",
+     "at": "у",
+     "her": "её",
+     "desk": "стола"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I broke your report page,\" Hannah said.",
+    "ru": "«Я сломала твою страницу отчётов», — сказала Ханна.",
+    "words": {
+     "i": "я",
+     "broke": "сломала",
+     "your": "твою",
+     "report": "отчётов",
+     "page": "страницу",
+     "hannah": "Ханна",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She looked very happy about it.",
+    "ru": "Вид у неё был очень довольный.",
+    "words": {
+     "she": "у неё",
+     "looked": "выглядела",
+     "very": "очень",
+     "happy": "довольный",
+     "about": "этим",
+     "it": "неё"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Hannah's job was to break things before customers did.",
+    "ru": "Работа Ханны была ломать всё раньше, чем это сделают клиенты.",
+    "words": {
+     "hannah's": "Ханны",
+     "job": "работа",
+     "was": "была",
+     "to": "(частица)",
+     "break": "ломать",
+     "things": "вещи",
+     "before": "раньше",
+     "customers": "клиенты",
+     "did": "сделают"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She had already opened a ticket with a picture.",
+    "ru": "Она уже завела тикет с картинкой.",
+    "words": {
+     "she": "она",
+     "had": "уже",
+     "already": "уже",
+     "opened": "завела",
+     "ticket": "тикет (заявка)",
+     "with": "с",
+     "picture": "картинкой"
+    },
+    "phrases": [
+     {
+      "text": "opened a ticket",
+      "ru": "завела тикет"
+     }
+    ]
+   },
+   {
+    "text": "\"See?",
+    "ru": "«Видишь?",
+    "words": {
+     "see": "видишь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The total for yesterday is wrong.",
+    "ru": "Итог за вчера неправильный.",
+    "words": {
+     "total": "итог",
+     "for": "за",
+     "yesterday": "вчера",
+     "is": "(вспом. глагол)",
+     "wrong": "неправильный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's missing three orders.\"",
+    "ru": "Не хватает трёх заказов».",
+    "words": {
+     "it's": "это",
+     "missing": "не хватает",
+     "three": "трёх",
+     "orders": "заказов"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina opened the same page on her laptop, which had finally arrived from Dallas.",
+    "ru": "Нина открыла ту же страницу на своём ноутбуке, который наконец приехал из Далласа.",
+    "words": {
+     "nina": "Нина",
+     "opened": "открыла",
+     "same": "ту же",
+     "page": "страницу",
+     "on": "на",
+     "her": "своём",
+     "laptop": "ноутбуке",
+     "which": "который",
+     "had": "(вспом. глагол)",
+     "finally": "наконец",
+     "arrived": "приехал",
+     "from": "из",
+     "dallas": "Далласа"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The total was right.",
+    "ru": "Итог был верный.",
+    "words": {
+     "total": "итог",
+     "was": "был",
+     "right": "верный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She tried again.",
+    "ru": "Она попробовала ещё раз.",
+    "words": {
+     "she": "она",
+     "tried": "попробовала",
+     "again": "ещё раз"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Still right.",
+    "ru": "Всё равно верный.",
+    "words": {
+     "still": "всё равно",
+     "right": "верный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It works on my machine,\" she said.",
+    "ru": "«У меня на компьютере работает», — сказала она.",
+    "words": {
+     "it": "она",
+     "works": "работает",
+     "on": "на",
+     "my": "мой",
+     "machine": "компьютер",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "on my machine",
+      "ru": "на моём компьютере"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Omar laughed from across the room.",
+    "ru": "Омар засмеялся с другого конца комнаты.",
+    "words": {
+     "omar": "Омар",
+     "laughed": "засмеялся",
+     "from": "с",
+     "across": "с другого конца",
+     "room": "комнаты"
+    },
+    "phrases": [
+     {
+      "text": "from across the room",
+      "ru": "с другого конца комнаты"
+     }
+    ]
+   },
+   {
+    "text": "\"Are we going to send your machine to every restaurant?\"",
+    "ru": "«Мы что, разошлём твой компьютер по всем ресторанам?»",
+    "words": {
+     "are": "(вспом. глагол)",
+     "we": "мы",
+     "going": "(вспом. глагол)",
+     "to": "по",
+     "send": "отправить",
+     "your": "твой",
+     "machine": "компьютер",
+     "every": "каждый",
+     "restaurant": "ресторанам"
+    },
+    "phrases": [
+     {
+      "text": "are we going to",
+      "ru": "мы что, собираемся"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, okay,\" Nina said.",
+    "ru": "«Ладно, ладно, — сказала Нина.",
+    "words": {
+     "okay": "ладно",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Hannah, can you show me the exact steps?\"",
+    "ru": "Ханна, покажешь точные шаги?»",
+    "words": {
+     "hannah": "Ханна",
+     "can": "можешь",
+     "you": "ты",
+     "show": "покажешь",
+     "me": "мне",
+     "exact": "точные",
+     "steps": "шаги"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Hannah sat down next to her.",
+    "ru": "Ханна села рядом.",
+    "words": {
+     "hannah": "Ханна",
+     "sat": "села",
+     "down": "(частица)",
+     "next": "рядом",
+     "to": "(частица)",
+     "her": "ней"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   },
+   {
+    "text": "\"I open the page, I pick yesterday, and I look at the total.\"",
+    "ru": "«Открываю страницу, выбираю вчера и смотрю на итог».",
+    "words": {
+     "i": "я",
+     "open": "открываю",
+     "page": "страницу",
+     "pick": "выбираю",
+     "yesterday": "вчера",
+     "and": "и",
+     "look": "смотрю",
+     "at": "на",
+     "total": "итог"
+    },
+    "phrases": []
+   },
+   {
+    "text": "This time, it was right on Hannah's computer too.",
+    "ru": "На этот раз и на компьютере Ханны всё было верно.",
+    "words": {
+     "this": "этот",
+     "time": "раз",
+     "it": "это",
+     "was": "было",
+     "right": "верно",
+     "on": "на",
+     "hannah's": "Ханны",
+     "computer": "компьютере",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "this time",
+      "ru": "на этот раз"
+     }
+    ]
+   },
+   {
+    "text": "\"No!\" Hannah said.",
+    "ru": "«Нет! — сказала Ханна.",
+    "words": {
+     "no": "нет",
+     "hannah": "Ханна",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It was wrong ten minutes ago, I swear.\"",
+    "ru": "Десять минут назад было неправильно, клянусь».",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "wrong": "неправильно",
+     "ten": "десять",
+     "minutes": "минут",
+     "ago": "назад",
+     "i": "я",
+     "swear": "клянусь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "A bug you can't reproduce is the worst kind.",
+    "ru": "Баг, который не можешь воспроизвести, — самый противный.",
+    "words": {
+     "bug": "баг",
+     "you": "ты",
+     "can't": "не",
+     "reproduce": "воспроизвести",
+     "is": "(вспом. глагол)",
+     "worst": "худший",
+     "kind": "вид"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They tried three browsers, two phones, and Grant's old tablet, which still had soup on it.",
+    "ru": "Они попробовали три браузера, два телефона и старый планшет Гранта, на котором до сих пор был засохший суп.",
+    "words": {
+     "they": "они",
+     "tried": "попробовали",
+     "three": "три",
+     "browsers": "браузеры",
+     "two": "два",
+     "phones": "телефона",
+     "and": "и",
+     "grant's": "гранта",
+     "old": "старый",
+     "tablet": "планшет",
+     "which": "котором",
+     "still": "до сих пор",
+     "had": "был",
+     "soup": "суп",
+     "on": "на",
+     "it": "они"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nothing.",
+    "ru": "Ничего.",
+    "words": {
+     "nothing": "ничего"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Maybe it's random,\" Nina said after lunch.",
+    "ru": "«Может, это случайность», — сказала Нина после обеда.",
+    "words": {
+     "maybe": "может",
+     "it's": "это",
+     "random": "случайность",
+     "nina": "Нина",
+     "said": "сказала",
+     "after": "после",
+     "lunch": "обеда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's never random,\" Omar said.",
+    "ru": "«Случайностей не бывает, — сказал Омар.",
+    "words": {
+     "it's": "это",
+     "never": "не",
+     "random": "случайностей",
+     "omar": "Омар",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We call it random when we don't understand it yet.",
+    "ru": "Мы говорим «случайность», когда ещё не поняли, в чём дело.",
+    "words": {
+     "we": "мы",
+     "call": "называем",
+     "it": "дело",
+     "random": "случайность",
+     "when": "когда",
+     "don't": "не",
+     "understand": "понимаю",
+     "yet": "ещё"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Don't guess.",
+    "ru": "Не гадай.",
+    "words": {
+     "don't": "не",
+     "guess": "гадай"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Look at the logs.\"",
+    "ru": "Смотри логи».",
+    "words": {
+     "look": "смотри",
+     "at": "на",
+     "logs": "логи (записи о работе программы)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So Nina and Hannah made a list of every restaurant with a wrong total.",
+    "ru": "Тогда Нина с Ханной составили список всех ресторанов с неправильным итогом.",
+    "words": {
+     "so": "тогда",
+     "nina": "Нина",
+     "and": "и",
+     "hannah": "Ханна",
+     "made": "составили",
+     "list": "список",
+     "of": "(частица)",
+     "every": "всех",
+     "restaurant": "ресторанов",
+     "with": "с",
+     "wrong": "неправильным",
+     "total": "итогом"
+    },
+    "phrases": [
+     {
+      "text": "made a list",
+      "ru": "составили список"
+     }
+    ]
+   },
+   {
+    "text": "There were six of them.",
+    "ru": "Их было шесть.",
+    "words": {
+     "there": "было",
+     "were": "было",
+     "six": "шесть",
+     "of": "(частица)",
+     "them": "их"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Hannah read the names out loud.",
+    "ru": "Ханна прочитала названия вслух.",
+    "words": {
+     "hannah": "Ханна",
+     "read": "прочитала",
+     "names": "названия",
+     "out": "вслух",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "\"Joe's Crab Shack, Miami Beans, Sunny Side, Tampa Grill...\"",
+    "ru": "«Joe's Crab Shack, Miami Beans, Sunny Side, Tampa Grill...»",
+    "words": {
+     "joe's": "Joe's (название)",
+     "crab": "краб",
+     "shack": "хижина",
+     "miami": "Майами",
+     "beans": "бобы",
+     "sunny": "солнечная",
+     "side": "сторона",
+     "tampa": "Тампа",
+     "grill": "гриль"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She stopped.",
+    "ru": "Она остановилась.",
+    "words": {
+     "she": "она",
+     "stopped": "остановилась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Wait a minute.",
+    "ru": "«Погоди-ка.",
+    "words": {
+     "wait": "погоди-ка",
+     "minute": "минутку"
+    },
+    "phrases": [
+     {
+      "text": "wait a minute",
+      "ru": "погоди-ка"
+     }
+    ]
+   },
+   {
+    "text": "They're all in Florida!\"",
+    "ru": "Они все во Флориде!»",
+    "words": {
+     "they're": "они",
+     "all": "все",
+     "in": "во",
+     "florida": "Флориде"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina stared at the screen.",
+    "ru": "Нина уставилась на экран.",
+    "words": {
+     "nina": "Нина",
+     "stared": "уставилась",
+     "at": "на",
+     "screen": "экран"
+    },
+    "phrases": [
+     {
+      "text": "stared at",
+      "ru": "уставилась на"
+     }
+    ]
+   },
+   {
+    "text": "\"What's different about Florida?\"",
+    "ru": "«А чем Флорида отличается?»",
+    "words": {
+     "what's": "что",
+     "different": "отличается",
+     "about": "во",
+     "florida": "Флорида"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Alligators,\" Omar said.",
+    "ru": "«Аллигаторами», — сказал Омар.",
+    "words": {
+     "alligators": "аллигаторы",
+     "omar": "Омар",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Be serious.\"",
+    "ru": "«Давай серьёзно».",
+    "words": {
+     "be": "быть",
+     "serious": "серьёзно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Okay.",
+    "ru": "«Ладно.",
+    "words": {
+     "okay": "ладно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What time is it in Miami right now?\"",
+    "ru": "Который сейчас час в Майами?»",
+    "words": {
+     "what": "что",
+     "time": "час",
+     "is": "(вспом. глагол)",
+     "it": "это",
+     "in": "в",
+     "miami": "Майами",
+     "right": "прямо",
+     "now": "сейчас"
+    },
+    "phrases": [
+     {
+      "text": "what time is it",
+      "ru": "который час"
+     },
+     {
+      "text": "right now",
+      "ru": "прямо сейчас"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Nina looked at the clock.",
+    "ru": "Нина посмотрела на часы.",
+    "words": {
+     "nina": "Нина",
+     "looked": "посмотрела",
+     "at": "на",
+     "clock": "часы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was two in Austin, so it was three in Miami.",
+    "ru": "В Остине было два, значит, в Майами три.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "two": "два",
+     "in": "в",
+     "austin": "Остине",
+     "so": "значит",
+     "three": "три",
+     "miami": "Майами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh no,\" she said.",
+    "ru": "«О нет, — сказала она.",
+    "words": {
+     "oh": "о",
+     "no": "нет",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"It's the time zone.\"",
+    "ru": "Это часовой пояс».",
+    "words": {
+     "it's": "это",
+     "time": "часовой",
+     "zone": "пояс"
+    },
+    "phrases": [
+     {
+      "text": "time zone",
+      "ru": "часовой пояс"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It all made sense now.",
+    "ru": "Теперь всё сходилось.",
+    "words": {
+     "it": "это",
+     "all": "все",
+     "made": "имело",
+     "sense": "смысл",
+     "now": "теперь"
+    },
+    "phrases": [
+     {
+      "text": "made sense",
+      "ru": "сходилось, стало понятно"
+     }
+    ]
+   },
+   {
+    "text": "The server thought every restaurant was in Texas.",
+    "ru": "Сервер думал, что все рестораны в Техасе.",
+    "words": {
+     "server": "сервер",
+     "thought": "думал",
+     "every": "каждый",
+     "restaurant": "рестораны",
+     "was": "(вспом. глагол)",
+     "in": "в",
+     "texas": "Техасе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When it was midnight in Miami, it was still eleven at night in Austin.",
+    "ru": "Когда в Майами была полночь, в Остине было ещё одиннадцать вечера.",
+    "words": {
+     "when": "когда",
+     "it": "это",
+     "was": "была",
+     "midnight": "полночь",
+     "in": "в",
+     "miami": "Майами",
+     "still": "ещё",
+     "eleven": "одиннадцать",
+     "at": "в",
+     "night": "вечера",
+     "austin": "Остине"
+    },
+    "phrases": [
+     {
+      "text": "at night",
+      "ru": "вечера, ночи"
+     }
+    ]
+   },
+   {
+    "text": "So orders from the last hour went into the wrong day, and the total looked right or wrong depending on when you checked.",
+    "ru": "Поэтому заказы за последний час попадали не в тот день, и итог казался верным или неверным в зависимости от того, когда смотришь.",
+    "words": {
+     "so": "поэтому",
+     "orders": "заказы",
+     "from": "от",
+     "last": "последний",
+     "hour": "час",
+     "went": "попадали",
+     "into": "в",
+     "wrong": "не тот",
+     "day": "день",
+     "and": "и",
+     "total": "итог",
+     "looked": "смотришь",
+     "right": "верным",
+     "or": "или",
+     "depending": "в зависимости",
+     "on": "в",
+     "when": "когда",
+     "you": "ты",
+     "checked": "проверяешь"
+    },
+    "phrases": [
+     {
+      "text": "depending on",
+      "ru": "в зависимости от"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I just assumed everybody was in the same time zone,\" Nina said.",
+    "ru": "«Я просто решила, что все в одном часовом поясе, — сказала Нина.",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "assumed": "предположила",
+     "everybody": "все",
+     "was": "(вспом. глагол)",
+     "in": "в",
+     "same": "одном",
+     "time": "часовой",
+     "zone": "пояс",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "time zone",
+      "ru": "часовой пояс"
+     }
+    ]
+   },
+   {
+    "text": "\"That's so dumb.\"",
+    "ru": "Как глупо».",
+    "words": {
+     "that's": "это",
+     "so": "как",
+     "dumb": "глупо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Everybody makes that mistake once,\" Omar said.",
+    "ru": "«Эту ошибку каждый делает один раз, — сказал Омар.",
+    "words": {
+     "everybody": "Каждый",
+     "makes": "делает",
+     "that": "эту",
+     "mistake": "ошибку",
+     "once": "один раз",
+     "omar": "Омар",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "makes that mistake",
+      "ru": "делает эту ошибку"
+     }
+    ]
+   },
+   {
+    "text": "\"I made it with Australia.\"",
+    "ru": "Я её сделал с Австралией».",
+    "words": {
+     "i": "я",
+     "made": "сделал",
+     "it": "её",
+     "with": "с",
+     "australia": "Австралия"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The fix was only four lines.",
+    "ru": "Исправление заняло всего четыре строчки.",
+    "words": {
+     "fix": "исправление",
+     "was": "(вспом. глагол)",
+     "only": "всего",
+     "four": "четыре",
+     "lines": "строчки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then Nina wrote a test with a fake restaurant in Florida, so it would never happen again.",
+    "ru": "Потом Нина написала тест с выдуманным рестораном во Флориде, чтобы такое больше не повторилось.",
+    "words": {
+     "then": "потом",
+     "nina": "Нина",
+     "wrote": "написала",
+     "test": "тест",
+     "with": "с",
+     "fake": "ненастоящий",
+     "restaurant": "рестораном",
+     "in": "во",
+     "florida": "Флориде",
+     "so": "чтобы",
+     "it": "это",
+     "would": "(вспом. глагол)",
+     "never": "не",
+     "happen": "случилось",
+     "again": "больше"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She named it Alligator Cafe.",
+    "ru": "Она назвала его «Кафе „Аллигатор“».",
+    "words": {
+     "she": "она",
+     "named": "назвала",
+     "it": "его",
+     "alligator": "аллигатор",
+     "cafe": "кафе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Hannah checked all six restaurants one more time and closed the ticket.",
+    "ru": "Ханна ещё раз проверила все шесть ресторанов и закрыла тикет.",
+    "words": {
+     "hannah": "Ханна",
+     "checked": "проверила",
+     "all": "все",
+     "six": "шесть",
+     "restaurants": "рестораны",
+     "one": "один",
+     "more": "ещё",
+     "time": "раз",
+     "and": "и",
+     "closed": "закрыла",
+     "ticket": "тикет (заявка)"
+    },
+    "phrases": [
+     {
+      "text": "one more time",
+      "ru": "ещё раз"
+     }
+    ]
+   },
+   {
+    "text": "\"Good job,\" she said.",
+    "ru": "«Отличная работа, — сказала она.",
+    "words": {
+     "good": "отличная",
+     "job": "работа",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "good job",
+      "ru": "отличная работа"
+     }
+    ]
+   },
+   {
+    "text": "\"So, I found something weird on the menu page.\"",
+    "ru": "Слушай, я тут нашла кое-что странное на странице меню».",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "found": "нашла",
+     "something": "кое-что",
+     "weird": "странное",
+     "on": "на",
+     "menu": "меню",
+     "page": "странице"
+    },
+    "phrases": [
+     {
+      "text": "menu page",
+      "ru": "страница меню"
+     }
+    ]
+   },
+   {
+    "text": "Nina put her head on the desk.",
+    "ru": "Нина уронила голову на стол.",
+    "words": {
+     "nina": "Нина",
+     "put": "уронила",
+     "her": "её",
+     "head": "голову",
+     "on": "на",
+     "desk": "стол"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Does it work on my machine?\"",
+    "ru": "«А у меня на компьютере это работает?»",
+    "words": {
+     "does": "(вспом. глагол)",
+     "it": "это",
+     "work": "работает",
+     "on": "на",
+     "my": "мой",
+     "machine": "компьютер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Hannah smiled.",
+    "ru": "Ханна улыбнулась.",
+    "words": {
+     "hannah": "Ханна",
+     "smiled": "улыбнулась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Not even on yours.\"",
+    "ru": "«Даже у тебя нет».",
+    "words": {
+     "not": "нет",
+     "even": "даже",
+     "on": "на",
+     "yours": "твоём"
+    },
+    "phrases": [
+     {
+      "text": "not even",
+      "ru": "даже не"
+     }
+    ]
+   }
+  ]
+ ]
+}

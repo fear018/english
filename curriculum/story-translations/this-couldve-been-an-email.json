@@ -1,0 +1,1213 @@
+{
+ "id": "this-couldve-been-an-email",
+ "paragraphs": [
+  [
+   {
+    "text": "Nina looked at her calendar on Monday and tried to find two free hours in a row.",
+    "ru": "В понедельник Нина посмотрела в календарь и попыталась найти два свободных часа подряд.",
+    "words": {
+     "nina": "Нина",
+     "looked": "посмотрела",
+     "at": "в",
+     "her": "её",
+     "calendar": "календарь",
+     "on": "в",
+     "monday": "понедельник",
+     "and": "и",
+     "tried": "попыталась",
+     "to": "в",
+     "find": "найти",
+     "two": "два",
+     "free": "свободных",
+     "hours": "часа",
+     "in": "в",
+     "row": "подряд"
+    },
+    "phrases": [
+     {
+      "text": "in a row",
+      "ru": "подряд"
+     }
+    ]
+   },
+   {
+    "text": "There weren't any.",
+    "ru": "Их не было.",
+    "words": {
+     "there": "было",
+     "weren't": "не было",
+     "any": "никаких"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The week looked like a wall of little colored bricks, and every brick was a meeting.",
+    "ru": "Неделя выглядела как стена из разноцветных кирпичиков, и каждый кирпичик был встречей.",
+    "words": {
+     "week": "неделя",
+     "looked": "выглядела",
+     "like": "как",
+     "wall": "стена",
+     "of": "из",
+     "little": "маленькие",
+     "colored": "разноцветные",
+     "bricks": "кирпичики",
+     "and": "и",
+     "every": "каждый",
+     "brick": "кирпичиков",
+     "was": "был",
+     "meeting": "встречей"
+    },
+    "phrases": [
+     {
+      "text": "looked like",
+      "ru": "выглядела как"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "There was the Big Lou's sync, the design sync, and a meeting to plan the next meeting.",
+    "ru": "Был синк по Big Lou's, дизайн-синк и встреча, чтобы запланировать следующую встречу.",
+    "words": {
+     "there": "был",
+     "was": "был",
+     "big": "большой",
+     "lou's": "Big Lou's (название сети)",
+     "sync": "синк (регулярная встреча)",
+     "design": "дизайн-синк",
+     "and": "и",
+     "meeting": "встречу",
+     "to": "чтобы",
+     "plan": "спланировать",
+     "next": "следующую"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There was one just called \"Quick chat,\" with nine people in it.",
+    "ru": "Была одна под названием просто «Быстро поболтать», на девять человек.",
+    "words": {
+     "there": "была",
+     "was": "была",
+     "one": "одна",
+     "just": "просто",
+     "called": "под названием",
+     "quick": "быстро",
+     "chat": "разговор",
+     "with": "с",
+     "nine": "девять",
+     "people": "человек",
+     "in": "на",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "quick chat",
+      "ru": "быстро поболтать"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"When do you write code?\" she asked Omar.",
+    "ru": "«А когда ты пишешь код?» — спросила она Омара.",
+    "words": {
+     "when": "когда",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "write": "пишешь",
+     "code": "код",
+     "she": "она",
+     "asked": "спросила",
+     "omar": "Омар"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Between 6:40 and 8:15 in the morning,\" he said.",
+    "ru": "«С 6:40 до 8:15 утра, — сказал он.",
+    "words": {
+     "between": "между",
+     "and": "и",
+     "in": "в",
+     "morning": "утра",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "in the morning",
+      "ru": "утра"
+     }
+    ]
+   },
+   {
+    "text": "\"Before anybody finds me.\"",
+    "ru": "Пока меня никто не нашёл».",
+    "words": {
+     "before": "пока не",
+     "anybody": "кто-нибудь",
+     "finds": "найдёт",
+     "me": "меня"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It wasn't only the hours.",
+    "ru": "Дело было не только в часах.",
+    "words": {
+     "it": "это",
+     "wasn't": "не",
+     "only": "только",
+     "hours": "часы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was the holes between them.",
+    "ru": "Дело было в дырах между ними.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "holes": "дыры",
+     "between": "между",
+     "them": "ними"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every time she got deep into the search code, a reminder popped up, and it took her twenty minutes to find her way back.",
+    "ru": "Каждый раз, когда она погружалась в код поиска, выскакивало напоминание, и потом двадцать минут уходило на то, чтобы вернуться в мысль.",
+    "words": {
+     "every": "каждый",
+     "time": "раз",
+     "she": "она",
+     "got": "погружалась",
+     "deep": "глубоко",
+     "into": "в",
+     "search": "поиска",
+     "code": "код",
+     "reminder": "напоминание",
+     "popped": "выскакивало",
+     "up": "(частица)",
+     "and": "и",
+     "it": "она",
+     "took": "занимало",
+     "her": "её",
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "to": "в",
+     "find": "найти",
+     "way": "путь",
+     "back": "обратно"
+    },
+    "phrases": [
+     {
+      "text": "every time",
+      "ru": "каждый раз, когда"
+     },
+     {
+      "text": "got deep into",
+      "ru": "погружалась в"
+     },
+     {
+      "text": "popped up",
+      "ru": "выскакивало"
+     },
+     {
+      "text": "find her way back",
+      "ru": "вернуться к тому, где была"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "At the Big Lou's sync, she did an experiment.",
+    "ru": "На синке по Big Lou's она провела эксперимент.",
+    "words": {
+     "at": "на",
+     "big": "большой",
+     "lou's": "Big Lou's (название сети)",
+     "sync": "синк (регулярная встреча)",
+     "she": "она",
+     "did": "провела",
+     "experiment": "эксперимент"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She counted.",
+    "ru": "Она посчитала.",
+    "words": {
+     "she": "она",
+     "counted": "посчитала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Eight people attended.",
+    "ru": "Присутствовали восемь человек.",
+    "words": {
+     "eight": "восемь",
+     "people": "человек",
+     "attended": "присутствовали"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Three people talked.",
+    "ru": "Говорили трое.",
+    "words": {
+     "three": "трое",
+     "people": "люди",
+     "talked": "говорили"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Two people were clearly buying shoes.",
+    "ru": "Двое явно покупали обувь.",
+    "words": {
+     "two": "двое",
+     "people": "люди",
+     "were": "были",
+     "clearly": "явно",
+     "buying": "покупали",
+     "shoes": "обувь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That night, she opened a spreadsheet, and the next morning she showed it to Marcus.",
+    "ru": "Вечером она открыла таблицу, а на следующее утро показала её Маркусу.",
+    "words": {
+     "that": "это",
+     "night": "вечером",
+     "she": "она",
+     "opened": "открыла",
+     "spreadsheet": "таблицу",
+     "and": "а",
+     "next": "следующее",
+     "morning": "утро",
+     "showed": "показала",
+     "it": "её",
+     "to": "на",
+     "marcus": "Маркусу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Last week, the eight of us spent a hundred and twelve hours in meetings,\" she said.",
+    "ru": "«На прошлой неделе мы ввосьмером провели на встречах сто двенадцать часов, — сказала она.",
+    "words": {
+     "last": "на прошлой",
+     "week": "неделе",
+     "eight": "восемь",
+     "of": "(частица)",
+     "us": "нас",
+     "spent": "потратили",
+     "hundred": "сто",
+     "and": "и",
+     "twelve": "двенадцать",
+     "hours": "часов",
+     "in": "на",
+     "meetings": "встречи",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "the eight of us",
+      "ru": "мы ввосьмером"
+     }
+    ]
+   },
+   {
+    "text": "\"That's almost three full-time people.",
+    "ru": "Это почти три человека на полную ставку.",
+    "words": {
+     "that's": "это",
+     "almost": "почти",
+     "three": "три",
+     "full-time": "на полную ставку",
+     "people": "человека"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We basically hired three people to sit in meetings.\"",
+    "ru": "Мы, по сути, наняли троих, чтобы они сидели на встречах».",
+    "words": {
+     "we": "мы",
+     "basically": "по сути",
+     "hired": "наняли",
+     "three": "три",
+     "people": "люди",
+     "to": "на",
+     "sit": "сидели",
+     "in": "на",
+     "meetings": "встречи"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Marcus looked at the number for a long time.",
+    "ru": "Маркус долго смотрел на цифру.",
+    "words": {
+     "marcus": "Маркус",
+     "looked": "смотрел",
+     "at": "на",
+     "number": "цифру",
+     "for": "на",
+     "long": "долго",
+     "time": "долго"
+    },
+    "phrases": [
+     {
+      "text": "for a long time",
+      "ru": "долго"
+     }
+    ]
+   },
+   {
+    "text": "\"Can you send me an invitation so we can talk about this?\"",
+    "ru": "«Пришлёшь мне приглашение, чтобы мы это обсудили?»",
+    "words": {
+     "can": "можно",
+     "you": "ты",
+     "send": "пришлёшь",
+     "me": "мне",
+     "invitation": "приглашение",
+     "so": "чтобы",
+     "we": "мы",
+     "talk": "обсудили",
+     "about": "о",
+     "this": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then he heard himself and put his head in his hands.",
+    "ru": "Потом он услышал сам себя и обхватил голову руками.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "heard": "услышал",
+     "himself": "сам",
+     "and": "и",
+     "put": "поставил",
+     "his": "его",
+     "head": "голову",
+     "in": "в",
+     "hands": "руками"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Tess was the hard part.",
+    "ru": "Сложнее всего было с Тесс.",
+    "words": {
+     "tess": "Тесс",
+     "was": "было",
+     "hard": "сложная",
+     "part": "часть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She had made most of those meetings herself.",
+    "ru": "Большую часть этих встреч создала она сама.",
+    "words": {
+     "she": "она",
+     "had": "(вспом. глагол)",
+     "made": "создала",
+     "most": "большую",
+     "of": "(частица)",
+     "those": "эти",
+     "meetings": "встречи",
+     "herself": "сама"
+    },
+    "phrases": [
+     {
+      "text": "most of",
+      "ru": "большая часть"
+     }
+    ]
+   },
+   {
+    "text": "\"But how will people know what's going on?\" she asked.",
+    "ru": "«Но как люди узнают, что происходит? — спросила она.",
+    "words": {
+     "but": "но",
+     "how": "как",
+     "will": "(вспом. глагол)",
+     "people": "люди",
+     "know": "узнают",
+     "what's": "что",
+     "going": "происходит",
+     "on": "на",
+     "she": "она",
+     "asked": "спросила"
+    },
+    "phrases": [
+     {
+      "text": "going on",
+      "ru": "происходит"
+     }
+    ]
+   },
+   {
+    "text": "\"Last time I skipped a sync, design and engineering built two different screens.\"",
+    "ru": "В прошлый раз, когда я пропустила синк, дизайн и разработка сделали два разных экрана».",
+    "words": {
+     "last": "прошлый",
+     "time": "раз",
+     "i": "я",
+     "skipped": "пропустила",
+     "sync": "синк (регулярная встреча)",
+     "design": "дизайн",
+     "and": "и",
+     "engineering": "разработка",
+     "built": "сделали",
+     "two": "два",
+     "different": "разных",
+     "screens": "экрана"
+    },
+    "phrases": [
+     {
+      "text": "last time",
+      "ru": "в прошлый раз, когда"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It was a fair point, and Nina didn't have a smart answer.",
+    "ru": "Замечание было справедливое, и умного ответа у Нины не нашлось.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "fair": "справедливое",
+     "point": "замечание",
+     "and": "и",
+     "nina": "Нина",
+     "didn't": "не",
+     "have": "было",
+     "smart": "умный",
+     "answer": "ответа"
+    },
+    "phrases": [
+     {
+      "text": "fair point",
+      "ru": "справедливое замечание"
+     }
+    ]
+   },
+   {
+    "text": "\"Let's just try it for one week,\" she said.",
+    "ru": "«Давайте просто попробуем одну неделю, — сказала она.",
+    "words": {
+     "let's": "давайте",
+     "just": "просто",
+     "try": "попробуем",
+     "it": "она",
+     "for": "для",
+     "one": "одну",
+     "week": "неделю",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No meetings on Wednesday at all.",
+    "ru": "В среду вообще никаких встреч.",
+    "words": {
+     "no": "никаких",
+     "meetings": "встречи",
+     "on": "в",
+     "wednesday": "среду",
+     "at": "в",
+     "all": "вообще"
+    },
+    "phrases": [
+     {
+      "text": "at all",
+      "ru": "вообще"
+     }
+    ]
+   },
+   {
+    "text": "For the rest, there are two rules.",
+    "ru": "Для остальных два правила.",
+    "words": {
+     "for": "для",
+     "rest": "остальных",
+     "there": "там",
+     "are": "(вспом. глагол)",
+     "two": "два",
+     "rules": "правила"
+    },
+    "phrases": [
+     {
+      "text": "the rest",
+      "ru": "остальные"
+     }
+    ]
+   },
+   {
+    "text": "No agenda, no meeting.",
+    "ru": "Нет повестки — нет встречи.",
+    "words": {
+     "no": "нет",
+     "agenda": "повестка",
+     "meeting": "встречи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And if you're not going to talk, you don't have to come.\"",
+    "ru": "И если не собираешься говорить, можно не приходить».",
+    "words": {
+     "and": "и",
+     "if": "если",
+     "you're": "ты",
+     "not": "не",
+     "going": "собираешься",
+     "to": "(частица)",
+     "talk": "говорить",
+     "you": "ты",
+     "don't": "не",
+     "have": "приходить",
+     "come": "приходить"
+    },
+    "phrases": [
+     {
+      "text": "don't have to",
+      "ru": "не обязан"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"And if nobody comes?\" asked Tess.",
+    "ru": "«А если никто не придёт?» — спросила Тесс.",
+    "words": {
+     "and": "а",
+     "if": "если",
+     "nobody": "никто",
+     "comes": "придёт",
+     "asked": "спросила",
+     "tess": "Тесс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Then it could've been an email,\" said Omar.",
+    "ru": "«Значит, это могло быть письмом», — сказал Омар.",
+    "words": {
+     "then": "значит",
+     "it": "это",
+     "could've": "мог бы",
+     "been": "(вспом. глагол)",
+     "email": "письмом",
+     "said": "сказал",
+     "omar": "Омар"
+    },
+    "phrases": [
+     {
+      "text": "could've been",
+      "ru": "могло быть"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Wednesday, the office was so quiet that Grant came out of his room to check if everybody was okay.",
+    "ru": "В среду в офисе было так тихо, что Грант вышел из кабинета проверить, всё ли у всех в порядке.",
+    "words": {
+     "on": "в",
+     "wednesday": "среду",
+     "office": "офисе",
+     "was": "было",
+     "so": "так",
+     "quiet": "тихо",
+     "that": "что",
+     "grant": "грант",
+     "came": "вышел",
+     "out": "из",
+     "of": "из",
+     "his": "его",
+     "room": "кабинет",
+     "to": "в",
+     "check": "проверить",
+     "if": "ли",
+     "everybody": "все",
+     "okay": "в порядке"
+    },
+    "phrases": [
+     {
+      "text": "so quiet that",
+      "ru": "так тихо, что"
+     },
+     {
+      "text": "came out of",
+      "ru": "вышел из"
+     }
+    ]
+   },
+   {
+    "text": "Nina put on her headphones at nine.",
+    "ru": "В девять Нина надела наушники.",
+    "words": {
+     "nina": "Нина",
+     "put": "надела",
+     "on": "в",
+     "her": "её",
+     "headphones": "наушники",
+     "at": "в",
+     "nine": "девять"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "надела"
+     }
+    ]
+   },
+   {
+    "text": "When she looked up, it was one thirty, the search was three times faster, and she was starving.",
+    "ru": "Когда она подняла голову, было полвторого, поиск стал в три раза быстрее, а она умирала с голоду.",
+    "words": {
+     "when": "когда",
+     "she": "она",
+     "looked": "подняла",
+     "up": "(частица)",
+     "it": "она",
+     "was": "было",
+     "one": "она",
+     "thirty": "тридцать",
+     "search": "поиск",
+     "three": "три",
+     "times": "раза",
+     "faster": "быстрее",
+     "and": "а",
+     "starving": "очень голодна"
+    },
+    "phrases": [
+     {
+      "text": "looked up",
+      "ru": "подняла голову"
+     },
+     {
+      "text": "three times faster",
+      "ru": "в три раза быстрее"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"I forgot my job was fun,\" said Omar, eating standing up by the window.",
+    "ru": "«Я и забыл, что моя работа — это весело», — сказал Омар, жуя стоя у окна.",
+    "words": {
+     "i": "я",
+     "forgot": "забыл",
+     "my": "моя",
+     "job": "работа",
+     "was": "был",
+     "fun": "весело",
+     "said": "сказал",
+     "omar": "Омар",
+     "eating": "поедая",
+     "standing": "стоя",
+     "up": "(частица)",
+     "by": "у",
+     "window": "окна"
+    },
+    "phrases": [
+     {
+      "text": "standing up",
+      "ru": "стоя"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Tess had a harder week.",
+    "ru": "Тесс пришлось сложнее.",
+    "words": {
+     "tess": "Тесс",
+     "had": "пришлось",
+     "harder": "труднее",
+     "week": "неделя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She wrote short updates instead of calling people.",
+    "ru": "Вместо звонков она писала короткие апдейты.",
+    "words": {
+     "she": "она",
+     "wrote": "писала",
+     "short": "короткие",
+     "updates": "апдейты, короткие новости",
+     "instead": "вместо",
+     "of": "(частица)",
+     "calling": "звонков",
+     "people": "людям"
+    },
+    "phrases": [
+     {
+      "text": "instead of",
+      "ru": "вместо"
+     }
+    ]
+   },
+   {
+    "text": "What we decided, why, and who's doing what.",
+    "ru": "Что решили, почему и кто что делает.",
+    "words": {
+     "what": "что",
+     "we": "мы",
+     "decided": "решили",
+     "why": "почему",
+     "and": "и",
+     "who's": "кто",
+     "doing": "делает"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Five lines, every day at four.",
+    "ru": "Пять строк, каждый день в четыре.",
+    "words": {
+     "five": "пять",
+     "lines": "строк",
+     "every": "каждый",
+     "day": "день",
+     "at": "в",
+     "four": "четыре"
+    },
+    "phrases": []
+   },
+   {
+    "text": "By Friday, she noticed something strange: people were answering with better questions than they'd ever asked out loud.",
+    "ru": "К пятнице она заметила странное: люди отвечали вопросами получше тех, что когда-либо задавали вслух.",
+    "words": {
+     "by": "к",
+     "friday": "пятнице",
+     "she": "она",
+     "noticed": "заметила",
+     "something": "кое-что",
+     "strange": "странное",
+     "people": "люди",
+     "were": "были",
+     "answering": "отвечали",
+     "with": "с",
+     "better": "получше",
+     "questions": "вопросами",
+     "than": "чем",
+     "they'd": "что",
+     "ever": "когда-либо",
+     "asked": "задавали",
+     "out": "вслух",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "But not everything went well.",
+    "ru": "Но не всё прошло гладко.",
+    "words": {
+     "but": "но",
+     "not": "не",
+     "everything": "всё",
+     "went": "прошло",
+     "well": "хорошо"
+    },
+    "phrases": [
+     {
+      "text": "went well",
+      "ru": "прошло хорошо"
+     }
+    ]
+   },
+   {
+    "text": "On Friday afternoon, Maya called.",
+    "ru": "В пятницу днём позвонила Мая.",
+    "words": {
+     "on": "в",
+     "friday": "пятницу",
+     "afternoon": "днём",
+     "maya": "Мая",
+     "called": "позвонила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So, did anybody see my message about the new colors?",
+    "ru": "«Слушайте, кто-нибудь видел моё сообщение про новые цвета?",
+    "words": {
+     "so": "итак",
+     "did": "(вспом. глагол)",
+     "anybody": "кто-нибудь",
+     "see": "видел",
+     "my": "моё",
+     "message": "сообщение",
+     "about": "про",
+     "new": "новые",
+     "colors": "цвета"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I've been waiting since Tuesday.\"",
+    "ru": "Я жду со вторника».",
+    "words": {
+     "i've": "я",
+     "been": "(вспом. глагол)",
+     "waiting": "жду",
+     "since": "со",
+     "tuesday": "вторника"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody had.",
+    "ru": "Никто.",
+    "words": {
+     "nobody": "никто",
+     "had": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was the thirty-seventh message in a very long thread.",
+    "ru": "Это было тридцать седьмое сообщение в очень длинной ветке.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "thirty-seventh": "тридцать седьмое",
+     "message": "сообщение",
+     "in": "в",
+     "very": "очень",
+     "long": "длинной",
+     "thread": "ветка сообщений"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"We lost three days on that,\" said Tess.",
+    "ru": "«Мы потеряли на этом три дня, — сказала Тесс.",
+    "words": {
+     "we": "мы",
+     "lost": "потеряли",
+     "three": "три",
+     "days": "дня",
+     "on": "на",
+     "that": "этом",
+     "said": "сказала",
+     "tess": "Тесс"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"In the design sync, it would've taken five minutes.\"",
+    "ru": "На дизайн-синке это заняло бы пять минут».",
+    "words": {
+     "in": "на",
+     "design": "дизайн-синке",
+     "sync": "синк (регулярная встреча)",
+     "it": "это",
+     "would've": "бы",
+     "taken": "заняло",
+     "five": "пять",
+     "minutes": "минут"
+    },
+    "phrases": [
+     {
+      "text": "would've taken",
+      "ru": "заняло бы"
+     }
+    ]
+   },
+   {
+    "text": "Nina had to admit it.",
+    "ru": "Нине пришлось это признать.",
+    "words": {
+     "nina": "Нина",
+     "had": "пришлось",
+     "to": "(частица)",
+     "admit": "признать",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     }
+    ]
+   },
+   {
+    "text": "\"Okay, you're right.",
+    "ru": "«Ладно, ты права.",
+    "words": {
+     "okay": "ладно",
+     "you're": "ты",
+     "right": "права"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That one wasn't an email.\"",
+    "ru": "Вот это было не письмо».",
+    "words": {
+     "that": "это",
+     "one": "это",
+     "wasn't": "не",
+     "email": "письмо"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So they went through the calendar together and looked at every recurring meeting, one at a time.",
+    "ru": "Поэтому они вместе прошлись по календарю и посмотрели на каждую регулярную встречу, по одной.",
+    "words": {
+     "so": "поэтому",
+     "they": "они",
+     "went": "прошлись",
+     "through": "по",
+     "calendar": "календарю",
+     "together": "вместе",
+     "and": "и",
+     "looked": "посмотрели",
+     "at": "на",
+     "every": "каждую",
+     "recurring": "регулярная",
+     "meeting": "встречу",
+     "one": "одной",
+     "time": "раз"
+    },
+    "phrases": [
+     {
+      "text": "went through",
+      "ru": "прошлись по"
+     },
+     {
+      "text": "one at a time",
+      "ru": "по одной"
+     }
+    ]
+   },
+   {
+    "text": "The design sync stayed.",
+    "ru": "Дизайн-синк остался.",
+    "words": {
+     "design": "дизайн-синк",
+     "sync": "синк (регулярная встреча)",
+     "stayed": "остался"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The stand-up stayed.",
+    "ru": "Стендап остался.",
+    "words": {
+     "stand-up": "стендап (короткая ежедневная встреча)",
+     "stayed": "остался"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If you needed a decision or an argument, you got a meeting.",
+    "ru": "Если нужно решение или спор — вот тебе встреча.",
+    "words": {
+     "if": "если",
+     "you": "тебе",
+     "needed": "нужно",
+     "decision": "решение",
+     "or": "или",
+     "argument": "спор",
+     "got": "получал",
+     "meeting": "встреча"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If you only needed news, you got five lines at four o'clock.",
+    "ru": "Если только новости — пять строк в четыре часа.",
+    "words": {
+     "if": "если",
+     "you": "ты",
+     "only": "только",
+     "needed": "нужны",
+     "news": "новости",
+     "got": "получал",
+     "five": "пять",
+     "lines": "строк",
+     "at": "в",
+     "four": "четыре",
+     "o'clock": "часа"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They deleted eleven meetings.",
+    "ru": "Они удалили одиннадцать встреч.",
+    "words": {
+     "they": "они",
+     "deleted": "удалили",
+     "eleven": "одиннадцать",
+     "meetings": "встречи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Tess clicked the last one herself and made a small sad noise.",
+    "ru": "По последней Тесс кликнула сама и издала тихий грустный звук.",
+    "words": {
+     "tess": "Тесс",
+     "clicked": "кликнула",
+     "last": "последней",
+     "one": "один",
+     "herself": "сама",
+     "and": "и",
+     "made": "издала",
+     "small": "тихий",
+     "sad": "грустный",
+     "noise": "звук"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That was Quick Chat,\" she said.",
+    "ru": "«Это была „Быстро поболтать“, — сказала она.",
+    "words": {
+     "that": "это",
+     "was": "была",
+     "quick": "быстрый",
+     "chat": "разговор",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "quick chat",
+      "ru": "быстро поболтать"
+     }
+    ]
+   },
+   {
+    "text": "\"I started it in my first week.",
+    "ru": "Я создала её в первую же неделю.",
+    "words": {
+     "i": "я",
+     "started": "завела",
+     "it": "её",
+     "in": "в",
+     "my": "мой",
+     "first": "первую",
+     "week": "неделю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't even know what it was for.\"",
+    "ru": "Даже не знаю, для чего она была».",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "even": "даже",
+     "know": "знаю",
+     "what": "чего",
+     "it": "она",
+     "was": "была",
+     "for": "для"
+    },
+    "phrases": [
+     {
+      "text": "what it was for",
+      "ru": "для чего она была"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "At four, a new invitation landed in everybody's calendar: \"Friday, 4:30.",
+    "ru": "В четыре всем в календарь упало новое приглашение: «Пятница, 16:30.",
+    "words": {
+     "at": "в",
+     "four": "четыре",
+     "new": "новое",
+     "invitation": "приглашение",
+     "landed": "упало",
+     "in": "в",
+     "everybody's": "у всех",
+     "calendar": "календарь",
+     "friday": "пятница"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Attendance optional.",
+    "ru": "Присутствие необязательно.",
+    "words": {
+     "attendance": "присутствие",
+     "optional": "необязательное"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Agenda: tacos.\"",
+    "ru": "Повестка: тако».",
+    "words": {
+     "agenda": "повестка",
+     "tacos": "тако"
+    },
+    "phrases": []
+   },
+   {
+    "text": "All eight people came.",
+    "ru": "Пришли все восемь.",
+    "words": {
+     "all": "все",
+     "eight": "восемь",
+     "people": "люди",
+     "came": "пришли"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

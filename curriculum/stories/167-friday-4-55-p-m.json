@@ -1,0 +1,89 @@
+{
+  "id": "friday-4-55-p-m",
+  "order": 167,
+  "title": "Friday, 4:55 P.M.",
+  "level": "B1",
+  "unit_id": "tech-company",
+  "summary": "Everybody knows you don't release new code on a Friday evening. Nina does it anyway, and restaurants all over Texas stop getting their orders.",
+  "paragraphs": [
+    "There was one rule on the whiteboard at Stockpot, in big red letters: NO FRIDAY DEPLOYS. Nina walked past it every day.",
+    "It was 4:55 p.m. on Friday. Most of the team had already left, and Nina was meeting friends at six. She had one little change that made order tickets easier to read. It was ready, it was tested, and she didn't want to think about it all weekend.",
+    "\"It's only text,\" she told herself. \"What could go wrong?\" She released it, grabbed her bag, and ran to catch the bus.",
+    "At 6:20, she was sitting on a patio with a plate of nachos when her phone buzzed. It was Hannah. \"Are you near a computer?\" Then it buzzed again. \"The kitchen printers are down. All of them.\"",
+    "Nina's stomach dropped. It was the Friday dinner rush, and forty restaurants were taking orders that never got to the kitchen. \"I have to go,\" she told her friends. \"I think I ruined dinner for half of Texas.\"",
+    "She sat down on the sidewalk, opened her laptop, and looked at her change. Where was the mistake? She read the same ten lines over and over, but her hands were shaking and she couldn't think. Finally, she called Marcus.",
+    "\"I released something, and the printers are dead,\" she said. \"It's my fault. I'm trying to find the bug, but...\" \"Stop looking for the bug,\" Marcus said. His voice was very calm. She could hear kids playing in the background. \"What worked an hour and a half ago?\" \"The old version.\" \"So go back to the old version. First, stop the pain. Then look for the reason.\"",
+    "Of course. Why hadn't she thought of that? She rolled back the change. It took ninety seconds. \"The printers are back!\" Hannah wrote. \"One kitchen just got thirty-four orders at once.\"",
+    "On Monday, Nina came in early and found the bug. Her new text had a tiny picture of a chili pepper for spicy food. It looked great on a screen, but the old kitchen printers didn't know what to do with it, so they just stopped.",
+    "Then she did something harder. She called Rosie, who owned a barbecue place in Waco, to apologize. \"That was you?\" Rosie said. \"Honey, I had to run to the kitchen and yell every order like it was 1985.\" \"I'm so sorry.\" \"Well, the cooks said it was kind of fun. Just don't do it again.\"",
+    "At the stand-up, Nina lifted one foot. \"On Friday, I broke the printers. It was my mistake. Today I'm getting a real kitchen printer, so we can test on it.\" Nobody blamed her. Omar just walked over to the whiteboard.",
+    "Under NO FRIDAY DEPLOYS, there was a list of names in small letters. Nina had never looked at it closely. Marcus, Kevin, Omar, Omar again. He wrote \"Nina\" at the bottom and handed her the marker. \"Welcome to the team,\" he said. \"Now it's official.\""
+  ],
+  "glossary": [
+    {
+      "text": "tested",
+      "lemma": "test",
+      "meaning": "check that something works",
+      "ru": "проверить, протестировать"
+    },
+    {
+      "text": "printer",
+      "lemma": "printer",
+      "meaning": "a machine that puts text on paper",
+      "ru": "принтер"
+    },
+    {
+      "text": "rush",
+      "lemma": "rush",
+      "meaning": "the busiest time in a restaurant",
+      "ru": "час пик, наплыв"
+    },
+    {
+      "text": "apologize",
+      "lemma": "apologize",
+      "meaning": "say that you're sorry",
+      "ru": "извиниться"
+    },
+    {
+      "text": "calm",
+      "lemma": "calm",
+      "meaning": "not worried or excited",
+      "ru": "спокойный"
+    },
+    {
+      "text": "rolled back",
+      "lemma": "roll back",
+      "meaning": "go back to the older version",
+      "ru": "откатить"
+    },
+    {
+      "text": "fault",
+      "lemma": "fault",
+      "meaning": "being the reason for something bad",
+      "ru": "вина"
+    },
+    {
+      "text": "buzzed",
+      "lemma": "buzz",
+      "meaning": "make a low sound, like a phone",
+      "ru": "завибрировать"
+    },
+    {
+      "text": "blamed",
+      "lemma": "blame",
+      "meaning": "say that someone did something bad",
+      "ru": "винить"
+    }
+  ],
+  "retell_points": [
+    "Nina releases a small change on Friday right before she leaves",
+    "Kitchen printers stop working during the dinner rush",
+    "Nina calls Marcus, and they roll back to the old version",
+    "She calls a restaurant to apologize, and the team makes a new rule"
+  ],
+  "questions": [
+    "Have you ever rushed to finish something and then regretted it?",
+    "Who do you call when something goes really wrong at work?",
+    "Is it hard for you to say \"It was my mistake\"?"
+  ]
+}

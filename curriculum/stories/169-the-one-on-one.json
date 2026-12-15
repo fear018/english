@@ -1,0 +1,111 @@
+{
+  "id": "the-one-on-one",
+  "order": 169,
+  "title": "The One-on-One",
+  "level": "B1",
+  "unit_id": "tech-company",
+  "summary": "After two months at Stockpot, Nina is sure that she's the weakest person on the team. She tells her manager, and his answer isn't what she expects.",
+  "paragraphs": [
+    "Every second Thursday, Nina had a one-on-one with Marcus. Usually they talked about work for ten minutes and about his kids for twenty. But this time, the invitation said, \"Two months! Let's talk about how it's going.\"",
+    "Nina read that sentence about fifteen times. \"He's going to fire me,\" she told Hannah at lunch. \"He wrote 'two months' with an exclamation point,\" Hannah said. \"Nobody fires you with an exclamation point.\"",
+    "It was a warm day, so Marcus said, \"Let's walk.\" They got iced coffee and went down to the river. A dog was swimming after a stick.",
+    "\"So,\" Marcus said. \"How are you feeling about everything?\" \"Good! Great,\" Nina said. He waited. He was very good at waiting.",
+    "\"Okay, not great,\" she said. \"I feel like a fake. Omar looks at a problem and sees the answer in five minutes. It takes me a day. Everybody's really nice about it, and I keep thinking that one day you'll all figure out that you hired the wrong person.\"",
+    "Marcus didn't laugh. \"How long has Omar worked with this code?\" \"I don't know. Four years?\" \"Five. He wrote half of it. He also wrote half of the bugs. You're comparing your second month to his fifth year.\"",
+    "They sat down on a bench, and he took out his phone. \"I write things down before these talks, because I forget everything. Can I read you something?\" Nina nodded.",
+    "\"Rewrote the setup guide on day one. Made our stand-up nine minutes long. Found the Florida bug with Hannah. Broke the printers, told everybody right away, and called the customer herself.\" He looked up. \"That last one is my favorite.\"",
+    "\"The printers are your favorite?\" \"I've worked with really senior people who hide their mistakes. That's much more expensive than a broken printer.\"",
+    "Nina drank her coffee and didn't say anything for a while. Her eyes felt a little hot. It was probably the sun.",
+    "\"Do you want to hear something to work on?\" Marcus asked. \"Yes, please.\" \"You wait too long to ask for help. On the login page, you were stuck for two days. Next time, give yourself an hour and then go bother somebody. Bother Omar. He likes it, he just has a strange way of showing it.\"",
+    "\"An hour. Got it,\" she said and wrote it down. \"Now my last question. What do you want? Not the company. You.\"",
+    "Nobody had ever asked her that at work. She watched the dog, who had finally caught his stick and didn't want to give it back. \"I want to own something,\" she said. \"Not just small tasks. Something that's mine from start to finish.\"",
+    "\"Like what?\" \"Search. It's terrible. If you type 'tomatos' with a mistake, it says we have no tomatoes.\"",
+    "Marcus smiled and stood up. \"Tess has been asking me for months who could fix the search. Write me one page: what's wrong, what you'd do, and how long it'll take.\"",
+    "\"By when?\" \"You tell me,\" he said. \"It's yours.\" Nina thought for a second. Last time, she'd said yes too fast. \"Let me look at the code first,\" she said. \"See?\" said Marcus. \"That's what progress looks like.\""
+  ],
+  "glossary": [
+    {
+      "text": "one-on-one",
+      "lemma": "one-on-one",
+      "meaning": "a regular private meeting with your manager",
+      "ru": "встреча один на один с менеджером"
+    },
+    {
+      "text": "progress",
+      "lemma": "progress",
+      "meaning": "getting better or moving forward",
+      "ru": "прогресс"
+    },
+    {
+      "text": "senior",
+      "lemma": "senior",
+      "meaning": "with a lot of experience at work",
+      "ru": "старший, опытный"
+    },
+    {
+      "text": "fake",
+      "lemma": "fake",
+      "meaning": "a person who isn't what they seem",
+      "ru": "притворщик, самозванец"
+    },
+    {
+      "text": "own",
+      "lemma": "own",
+      "meaning": "be the person who is responsible for something",
+      "ru": "отвечать за что-то, вести"
+    },
+    {
+      "text": "Search",
+      "lemma": "search",
+      "meaning": "the part of an app that helps you find things",
+      "ru": "поиск"
+    },
+    {
+      "text": "comparing",
+      "lemma": "compare",
+      "meaning": "look at how two things are different",
+      "ru": "сравнивать"
+    },
+    {
+      "text": "mistakes",
+      "lemma": "mistake",
+      "meaning": "something you did wrong",
+      "ru": "ошибка"
+    },
+    {
+      "text": "figure out",
+      "lemma": "figure out",
+      "meaning": "understand after thinking",
+      "ru": "понять"
+    },
+    {
+      "text": "stuck",
+      "lemma": "stuck",
+      "meaning": "not able to go on",
+      "ru": "застрявший"
+    },
+    {
+      "text": "bother",
+      "lemma": "bother",
+      "meaning": "interrupt someone to ask for something",
+      "ru": "беспокоить, доставать"
+    },
+    {
+      "text": "tasks",
+      "lemma": "task",
+      "meaning": "a piece of work to do",
+      "ru": "задача"
+    }
+  ],
+  "retell_points": [
+    "Nina worries before her one-on-one with Marcus",
+    "They take a walk, and she says she feels like a fake",
+    "Marcus shows her a list of things she's done in two months",
+    "He asks what she wants, and she asks to own a project"
+  ],
+  "questions": [
+    "Have you ever felt like everybody at work knew more than you?",
+    "What would you like to ask your manager, but never do?",
+    "How do you keep track of the good things you've done?"
+  ]
+}

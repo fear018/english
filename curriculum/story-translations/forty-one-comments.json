@@ -1,0 +1,1143 @@
+{
+ "id": "forty-one-comments",
+ "paragraphs": [
+  [
+   {
+    "text": "Nina had worked on the new menu feature for two weeks.",
+    "ru": "Нина работала над новой функцией меню две недели.",
+    "words": {
+     "nina": "Нина",
+     "had": "работала",
+     "worked": "работала",
+     "on": "над",
+     "new": "новой",
+     "menu": "меню",
+     "feature": "функцией",
+     "for": "для",
+     "two": "две",
+     "weeks": "недели"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Now restaurants could change a price once, and it changed everywhere.",
+    "ru": "Теперь ресторан мог поменять цену один раз, и она менялась везде.",
+    "words": {
+     "now": "теперь",
+     "restaurants": "рестораны",
+     "could": "мог",
+     "change": "поменять",
+     "price": "цену",
+     "once": "один раз",
+     "and": "и",
+     "it": "она",
+     "changed": "менялось",
+     "everywhere": "везде"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On Thursday afternoon, she sent her code for review and leaned back in her chair.",
+    "ru": "В четверг днём она отправила код на ревью и откинулась на спинку стула.",
+    "words": {
+     "on": "на",
+     "thursday": "четверг",
+     "afternoon": "днём",
+     "she": "она",
+     "sent": "отправила",
+     "her": "её",
+     "code": "код",
+     "for": "на",
+     "review": "ревью",
+     "and": "и",
+     "leaned": "откинулась",
+     "back": "назад",
+     "in": "в",
+     "chair": "стула"
+    },
+    "phrases": [
+     {
+      "text": "leaned back",
+      "ru": "откинулась назад"
+     }
+    ]
+   },
+   {
+    "text": "She felt pretty proud of it.",
+    "ru": "Она им очень гордилась.",
+    "words": {
+     "she": "она",
+     "felt": "чувствовала",
+     "pretty": "довольно",
+     "proud": "гордилась",
+     "of": "(частица)",
+     "it": "она"
+    },
+    "phrases": [
+     {
+      "text": "proud of",
+      "ru": "гордиться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "An hour later, she checked the page.",
+    "ru": "Через час она проверила страницу.",
+    "words": {
+     "hour": "час",
+     "later": "через",
+     "she": "она",
+     "checked": "проверила",
+     "page": "страницу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Omar had left one comment.",
+    "ru": "Омар оставил один комментарий.",
+    "words": {
+     "omar": "Омар",
+     "had": "(вспом. глагол)",
+     "left": "оставил",
+     "one": "один",
+     "comment": "комментарий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Not bad,\" she thought, and went to get a coffee.",
+    "ru": "«Неплохо», — подумала она и пошла за кофе.",
+    "words": {
+     "not": "неплохо",
+     "bad": "плохо",
+     "she": "она",
+     "thought": "подумала",
+     "and": "и",
+     "went": "пошла",
+     "to": "(частица)",
+     "get": "взять",
+     "coffee": "кофе"
+    },
+    "phrases": [
+     {
+      "text": "not bad",
+      "ru": "неплохо"
+     }
+    ]
+   },
+   {
+    "text": "When she got back, there were nineteen.",
+    "ru": "Когда она вернулась, их было девятнадцать.",
+    "words": {
+     "when": "когда",
+     "she": "она",
+     "got": "вернулась",
+     "back": "обратно",
+     "there": "было",
+     "were": "было",
+     "nineteen": "Девятнадцать"
+    },
+    "phrases": [
+     {
+      "text": "got back",
+      "ru": "вернулась"
+     }
+    ]
+   },
+   {
+    "text": "She hit refresh.",
+    "ru": "Она обновила страницу.",
+    "words": {
+     "she": "она",
+     "hit": "нажала",
+     "refresh": "обновить"
+    },
+    "phrases": [
+     {
+      "text": "hit refresh",
+      "ru": "обновила страницу"
+     }
+    ]
+   },
+   {
+    "text": "Forty-one.",
+    "ru": "Сорок один.",
+    "words": {
+     "forty-one": "сорок один"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Why?\" said the first one.",
+    "ru": "«Зачем?» — говорилось в первом.",
+    "words": {
+     "why": "зачем",
+     "said": "говорилось",
+     "first": "первом",
+     "one": "первом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"This name is confusing,\" said the second.",
+    "ru": "«Запутанное название», — говорилось во втором.",
+    "words": {
+     "this": "это",
+     "name": "название",
+     "is": "(вспом. глагол)",
+     "confusing": "запутанное",
+     "said": "говорилось",
+     "second": "втором"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"No,\" said number twelve.",
+    "ru": "«Нет», — говорилось в двенадцатом.",
+    "words": {
+     "no": "нет",
+     "said": "говорилось",
+     "number": "номер",
+     "twelve": "двенадцатом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Just \"no.\"",
+    "ru": "Просто «нет».",
+    "words": {
+     "just": "просто",
+     "no": "нет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina's face got hot.",
+    "ru": "Лицо у Нины загорелось.",
+    "words": {
+     "nina's": "Нины",
+     "face": "лицо",
+     "got": "стало",
+     "hot": "горячим"
+    },
+    "phrases": [
+     {
+      "text": "got hot",
+      "ru": "загорелось"
+     }
+    ]
+   },
+   {
+    "text": "She closed her laptop and walked to the kitchen, where Hannah was eating cereal out of a coffee cup.",
+    "ru": "Она закрыла ноутбук и пошла на кухню, где Ханна ела хлопья из кофейной кружки.",
+    "words": {
+     "she": "она",
+     "closed": "закрыла",
+     "her": "её",
+     "laptop": "ноутбук",
+     "and": "и",
+     "walked": "пошла",
+     "to": "на",
+     "kitchen": "кухню",
+     "where": "где",
+     "hannah": "Ханна",
+     "was": "был",
+     "eating": "ела",
+     "cereal": "хлопья",
+     "out": "из",
+     "of": "из",
+     "coffee": "кофейной",
+     "cup": "кружки"
+    },
+    "phrases": [
+     {
+      "text": "out of",
+      "ru": "из"
+     }
+    ]
+   },
+   {
+    "text": "\"Omar hates me,\" Nina said.",
+    "ru": "«Омар меня ненавидит», — сказала Нина.",
+    "words": {
+     "omar": "Омар",
+     "hates": "ненавидит",
+     "me": "меня",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"How many comments?\"",
+    "ru": "«Сколько комментариев?»",
+    "words": {
+     "how": "сколько",
+     "many": "много",
+     "comments": "комментариев"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Forty-one.\"",
+    "ru": "«Сорок один».",
+    "words": {
+     "forty-one": "сорок один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Hannah almost dropped her spoon.",
+    "ru": "Ханна чуть не уронила ложку.",
+    "words": {
+     "hannah": "Ханна",
+     "almost": "чуть не",
+     "dropped": "уронила",
+     "her": "её",
+     "spoon": "ложку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Forty-one?",
+    "ru": "«Сорок один?",
+    "words": {
+     "forty-one": "сорок один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Wow.",
+    "ru": "Ничего себе.",
+    "words": {
+     "wow": "ого, ничего себе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He must really like you.\"",
+    "ru": "Похоже, ты ему правда нравишься».",
+    "words": {
+     "he": "ему",
+     "must": "должно быть",
+     "really": "правда",
+     "like": "похоже",
+     "you": "ты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"How is that good?\"",
+    "ru": "«И что тут хорошего?»",
+    "words": {
+     "how": "как",
+     "is": "(вспом. глагол)",
+     "that": "что",
+     "good": "хорошего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"When he thinks the code is hopeless, he writes one comment.",
+    "ru": "«Когда он считает, что код безнадёжен, он пишет один комментарий.",
+    "words": {
+     "when": "когда",
+     "he": "он",
+     "thinks": "считает",
+     "code": "код",
+     "is": "(вспом. глагол)",
+     "hopeless": "безнадёжный",
+     "writes": "пишет",
+     "one": "один",
+     "comment": "комментарий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It says, 'Let's talk.'\"",
+    "ru": "Там написано: „Давай поговорим“».",
+    "words": {
+     "it": "там",
+     "says": "написано",
+     "let's": "давай",
+     "talk": "поговорим"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina laughed a little, but she was still upset.",
+    "ru": "Нина немного посмеялась, но всё равно была расстроена.",
+    "words": {
+     "nina": "Нина",
+     "laughed": "посмеялась",
+     "little": "немного",
+     "but": "но",
+     "she": "она",
+     "was": "была",
+     "still": "всё равно",
+     "upset": "расстроена"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I worked so hard on this.",
+    "ru": "«Я так старалась.",
+    "words": {
+     "i": "я",
+     "worked": "работала",
+     "so": "так",
+     "hard": "усердно",
+     "on": "над",
+     "this": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maybe I'm just not good enough for this job.\"",
+    "ru": "Может, я просто не тяну эту работу».",
+    "words": {
+     "maybe": "может",
+     "i'm": "я",
+     "just": "просто",
+     "not": "не",
+     "good": "хороша",
+     "enough": "достаточно",
+     "for": "для",
+     "this": "эту",
+     "job": "работу"
+    },
+    "phrases": [
+     {
+      "text": "not good enough",
+      "ru": "недостаточно хороша"
+     }
+    ]
+   },
+   {
+    "text": "\"Or maybe you should go ask him,\" Hannah said.",
+    "ru": "«А может, тебе пойти и спросить его, — сказала Ханна.",
+    "words": {
+     "or": "или",
+     "maybe": "может",
+     "you": "тебе",
+     "should": "стоит",
+     "go": "пойти",
+     "ask": "спросить",
+     "him": "его",
+     "hannah": "Ханна",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Messages always sound worse than people.\"",
+    "ru": "Сообщения всегда звучат хуже, чем люди».",
+    "words": {
+     "messages": "сообщения",
+     "always": "всегда",
+     "sound": "звучат",
+     "worse": "хуже",
+     "than": "чем",
+     "people": "люди"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Omar was at his desk, in his headphones, of course.",
+    "ru": "Омар сидел за своим столом, конечно же, в наушниках.",
+    "words": {
+     "omar": "Омар",
+     "was": "сидел",
+     "at": "в",
+     "his": "своим",
+     "desk": "столом",
+     "in": "в",
+     "headphones": "наушники",
+     "of": "(частица)",
+     "course": "конечно"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "Nina pulled up a chair.",
+    "ru": "Нина придвинула стул.",
+    "words": {
+     "nina": "Нина",
+     "pulled": "придвинула",
+     "up": "(частица)",
+     "chair": "стул"
+    },
+    "phrases": [
+     {
+      "text": "pulled up a chair",
+      "ru": "придвинула стул"
+     }
+    ]
+   },
+   {
+    "text": "\"Hey, do you have ten minutes?",
+    "ru": "«Привет, есть десять минут?",
+    "words": {
+     "hey": "привет",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "have": "есть",
+     "ten": "десять",
+     "minutes": "минут"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd like to go over your comments.\"",
+    "ru": "Хочу пройтись по твоим комментариям».",
+    "words": {
+     "i'd": "хочу",
+     "like": "хочу",
+     "to": "по",
+     "go": "пройтись",
+     "over": "по",
+     "your": "твоим",
+     "comments": "комментариям"
+    },
+    "phrases": [
+     {
+      "text": "go over",
+      "ru": "пройтись по, разобрать"
+     }
+    ]
+   },
+   {
+    "text": "\"Sure.",
+    "ru": "«Конечно.",
+    "words": {
+     "sure": "конечно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Did I miss something?\"",
+    "ru": "Я что-то пропустил?»",
+    "words": {
+     "did": "(вспом. глагол)",
+     "i": "я",
+     "miss": "пропустил",
+     "something": "что-то"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She took a breath.",
+    "ru": "Она вдохнула.",
+    "words": {
+     "she": "она",
+     "took": "сделала",
+     "breath": "вдох"
+    },
+    "phrases": [
+     {
+      "text": "took a breath",
+      "ru": "вдохнула"
+     }
+    ]
+   },
+   {
+    "text": "\"No.",
+    "ru": "«Нет.",
+    "words": {
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's just, there are forty-one of them, and one of them says 'no.'",
+    "ru": "Просто их сорок один, и в одном написано „нет“.",
+    "words": {
+     "it's": "просто",
+     "just": "просто",
+     "there": "там",
+     "are": "(вспом. глагол)",
+     "forty-one": "сорок один",
+     "of": "(частица)",
+     "them": "их",
+     "and": "и",
+     "one": "один",
+     "says": "написано",
+     "no": "нет"
+    },
+    "phrases": [
+     {
+      "text": "it's just",
+      "ru": "просто"
+     }
+    ]
+   },
+   {
+    "text": "I felt pretty bad.\"",
+    "ru": "Мне стало довольно паршиво».",
+    "words": {
+     "i": "мне",
+     "felt": "чувствовала себя",
+     "pretty": "довольно",
+     "bad": "паршиво"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Omar looked really surprised.",
+    "ru": "Омар искренне удивился.",
+    "words": {
+     "omar": "Омар",
+     "looked": "выглядел",
+     "really": "действительно",
+     "surprised": "удивился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Oh.",
+    "ru": "«А.",
+    "words": {
+     "oh": "а"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Number twelve?",
+    "ru": "Двенадцатый?",
+    "words": {
+     "number": "номер",
+     "twelve": "двенадцатый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was answering your question.",
+    "ru": "Я отвечал на твой вопрос.",
+    "words": {
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "answering": "отвечал",
+     "your": "твой",
+     "question": "вопрос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You wrote, 'Is this too slow?'",
+    "ru": "Ты написала: „Это не слишком медленно?“",
+    "words": {
+     "you": "ты",
+     "wrote": "написала",
+     "is": "это",
+     "this": "это",
+     "too": "слишком",
+     "slow": "медленно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And it's not.",
+    "ru": "А это не медленно.",
+    "words": {
+     "and": "а",
+     "it's": "это",
+     "not": "не"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So, no.\"",
+    "ru": "Вот и „нет“».",
+    "words": {
+     "so": "так",
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nina opened the page and read it again.",
+    "ru": "Нина открыла страницу и перечитала.",
+    "words": {
+     "nina": "Нина",
+     "opened": "открыла",
+     "page": "страницу",
+     "and": "и",
+     "read": "перечитала",
+     "it": "это",
+     "again": "ещё раз"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He was right.",
+    "ru": "Он был прав.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "right": "прав"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"And 'why'?\" she asked.",
+    "ru": "«А „зачем“?» — спросила она.",
+    "words": {
+     "and": "а",
+     "why": "зачем",
+     "she": "она",
+     "asked": "спросила"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"I really wanted to know why.",
+    "ru": "«Мне правда было интересно зачем.",
+    "words": {
+     "i": "мне",
+     "really": "правда",
+     "wanted": "хотел",
+     "to": "(частица)",
+     "know": "знать",
+     "why": "зачем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's a smart idea.",
+    "ru": "Это умная идея.",
+    "words": {
+     "it's": "это",
+     "smart": "умная",
+     "idea": "идея"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I've never seen anybody do it that way.\"",
+    "ru": "Никогда не видел, чтобы так делали».",
+    "words": {
+     "i've": "я",
+     "never": "никогда",
+     "seen": "видел",
+     "anybody": "кто-либо",
+     "do": "делали",
+     "it": "это",
+     "that": "так",
+     "way": "способ"
+    },
+    "phrases": [
+     {
+      "text": "that way",
+      "ru": "так, таким образом"
+     }
+    ]
+   },
+   {
+    "text": "\"You could've written that!\"",
+    "ru": "«Ты мог бы так и написать!»",
+    "words": {
+     "you": "ты",
+     "could've": "мог бы",
+     "written": "написать",
+     "that": "так"
+    },
+    "phrases": [
+     {
+      "text": "could've written",
+      "ru": "мог бы написать"
+     }
+    ]
+   },
+   {
+    "text": "Omar thought about it.",
+    "ru": "Омар задумался.",
+    "words": {
+     "omar": "Омар",
+     "thought": "задумался",
+     "about": "над",
+     "it": "этим"
+    },
+    "phrases": [
+     {
+      "text": "thought about",
+      "ru": "подумал о"
+     }
+    ]
+   },
+   {
+    "text": "\"Yeah.",
+    "ru": "«Да.",
+    "words": {
+     "yeah": "да"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I guess I could.\"",
+    "ru": "Наверное, мог бы».",
+    "words": {
+     "i": "я",
+     "guess": "наверное",
+     "could": "мог"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They went through the whole list together.",
+    "ru": "Они вместе прошлись по всему списку.",
+    "words": {
+     "they": "они",
+     "went": "прошлись",
+     "through": "по",
+     "whole": "всему",
+     "list": "списку",
+     "together": "вместе"
+    },
+    "phrases": [
+     {
+      "text": "went through",
+      "ru": "прошлись по"
+     }
+    ]
+   },
+   {
+    "text": "About thirty comments were tiny things, like a space or the name of a variable.",
+    "ru": "Штук тридцать комментариев были про мелочи вроде пробела или имени переменной.",
+    "words": {
+     "about": "про",
+     "thirty": "тридцать",
+     "comments": "комментариев",
+     "were": "были",
+     "tiny": "крошечные",
+     "things": "вещи",
+     "like": "вроде",
+     "space": "пробел",
+     "or": "или",
+     "name": "имя",
+     "of": "про",
+     "variable": "переменная"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Five were good questions.",
+    "ru": "Пять были хорошими вопросами.",
+    "words": {
+     "five": "пять",
+     "were": "были",
+     "good": "хорошими",
+     "questions": "вопросами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Six were real problems, and one of them was big: if two people changed a price at the same time, the app got confused.",
+    "ru": "Шесть — настоящими проблемами, и одна из них серьёзная: если два человека меняли цену одновременно, приложение путалось.",
+    "words": {
+     "six": "шесть",
+     "were": "были",
+     "real": "настоящими",
+     "problems": "проблемы",
+     "and": "и",
+     "one": "одна",
+     "of": "из",
+     "them": "них",
+     "was": "(вспом. глагол)",
+     "big": "серьёзная",
+     "if": "если",
+     "two": "два",
+     "people": "человека",
+     "changed": "меняли",
+     "price": "цену",
+     "at": "в",
+     "same": "одновременно",
+     "time": "одновременно",
+     "app": "приложение",
+     "got": "становилось",
+     "confused": "сбито с толку"
+    },
+    "phrases": [
+     {
+      "text": "at the same time",
+      "ru": "одновременно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Okay, I'm really glad you caught that one,\" Nina said.",
+    "ru": "«Так, вот эту очень хорошо, что ты поймал», — сказала Нина.",
+    "words": {
+     "okay": "так",
+     "i'm": "я",
+     "really": "очень",
+     "glad": "рада",
+     "you": "ты",
+     "caught": "поймал",
+     "that": "что",
+     "one": "эту",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's why we do reviews.",
+    "ru": "«Для того мы и делаем ревью.",
+    "words": {
+     "that's": "и",
+     "why": "почему",
+     "we": "мы",
+     "do": "делаем",
+     "reviews": "ревью"
+    },
+    "phrases": [
+     {
+      "text": "that's why",
+      "ru": "вот почему"
+     }
+    ]
+   },
+   {
+    "text": "It's not personal.",
+    "ru": "Ничего личного.",
+    "words": {
+     "it's": "ничего",
+     "not": "не",
+     "personal": "личное"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Last month, Marcus left me fifty-two.\"",
+    "ru": "В прошлом месяце Маркус оставил мне пятьдесят два».",
+    "words": {
+     "last": "в прошлом",
+     "month": "месяце",
+     "marcus": "Маркус",
+     "left": "оставил",
+     "me": "мне",
+     "fifty-two": "пятьдесят два"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Can we agree on something?\" Nina asked.",
+    "ru": "«Давай договоримся? — сказала Нина.",
+    "words": {
+     "can": "можно",
+     "we": "мы",
+     "agree": "договориться",
+     "on": "на",
+     "something": "что-то",
+     "nina": "Нина",
+     "asked": "спросил"
+    },
+    "phrases": [
+     {
+      "text": "agree on",
+      "ru": "договориться о"
+     }
+    ]
+   },
+   {
+    "text": "\"If it's a tiny thing, write 'nit' in front of it.",
+    "ru": "Если это мелочь, пиши перед ней „nit“.",
+    "words": {
+     "if": "если",
+     "it's": "это",
+     "tiny": "мелкая",
+     "thing": "вещь",
+     "write": "пиши",
+     "nit": "мелкая придирка",
+     "in": "перед",
+     "front": "перед",
+     "of": "(частица)",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "in front of",
+      "ru": "перед"
+     }
+    ]
+   },
+   {
+    "text": "And if you like something, say so.\"",
+    "ru": "А если что-то нравится, так и скажи».",
+    "words": {
+     "and": "и",
+     "if": "если",
+     "you": "ты",
+     "like": "нравится",
+     "something": "что-то",
+     "say": "Скажи",
+     "so": "так"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Say that I like it?",
+    "ru": "«Сказать, что мне нравится?",
+    "words": {
+     "say": "сказать",
+     "that": "что",
+     "i": "мне",
+     "like": "нравится",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In writing?\"",
+    "ru": "Письменно?»",
+    "words": {
+     "in": "в",
+     "writing": "письменном виде"
+    },
+    "phrases": [
+     {
+      "text": "in writing",
+      "ru": "письменно"
+     }
+    ]
+   },
+   {
+    "text": "\"Just try it.\"",
+    "ru": "«Просто попробуй».",
+    "words": {
+     "just": "просто",
+     "try": "попробуй",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina fixed everything the next day and sent the code again.",
+    "ru": "На следующий день Нина всё исправила и снова отправила код.",
+    "words": {
+     "nina": "Нина",
+     "fixed": "исправила",
+     "everything": "всё",
+     "next": "следующий",
+     "day": "день",
+     "and": "и",
+     "sent": "отправила",
+     "code": "код",
+     "again": "снова"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Omar's review came back with two comments.",
+    "ru": "Ревью Омара вернулось с двумя комментариями.",
+    "words": {
+     "omar's": "Омара",
+     "review": "ревью",
+     "came": "вернулось",
+     "back": "вернулось",
+     "with": "с",
+     "two": "двумя",
+     "comments": "комментариями"
+    },
+    "phrases": [
+     {
+      "text": "came back",
+      "ru": "вернулось"
+     }
+    ]
+   },
+   {
+    "text": "The first one said, \"Nit: extra space.\"",
+    "ru": "В первом было: «Nit: лишний пробел».",
+    "words": {
+     "first": "первом",
+     "one": "первом",
+     "said": "говорил",
+     "nit": "мелкая придирка",
+     "extra": "лишний",
+     "space": "пробел"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nina fixed it.",
+    "ru": "Нина исправила.",
+    "words": {
+     "nina": "Нина",
+     "fixed": "исправила",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The second one was better.",
+    "ru": "Второй был получше.",
+    "words": {
+     "second": "второй",
+     "one": "комментарий",
+     "was": "был",
+     "better": "получше"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"This part is really nice.\"",
+    "ru": "«Вот эта часть очень классная».",
+    "words": {
+     "this": "эта",
+     "part": "часть",
+     "is": "(вспом. глагол)",
+     "really": "очень",
+     "nice": "классная"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She took a picture of it.",
+    "ru": "Она его сфотографировала.",
+    "words": {
+     "she": "она",
+     "took": "сделала",
+     "picture": "фото",
+     "of": "(частица)",
+     "it": "его"
+    },
+    "phrases": [
+     {
+      "text": "took a picture",
+      "ru": "сфотографировала"
+     }
+    ]
+   }
+  ]
+ ]
+}

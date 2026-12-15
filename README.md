@@ -1,12 +1,13 @@
 # English Stories
 
-A small local web app for reading English: **161 short everyday stories** (B1 → C1, casual
-American English) written to cover the Oxford 5000 words, with an instant Russian translation of
+A small local web app for reading English: **179 short stories** (B1 → C1, casual
+American English): 161 everyday ones written to cover the Oxford 5000 words and an 18-part serial
+about life at a tech startup, with an instant Russian translation of
 any word or sentence, plus two reference tabs:
 
 - **Stories** — tap any word to see it in Russian as it's meant in that sentence (with the phrase
   it belongs to, like "figure out"); select a sentence to translate it. The stories are laid out
-  as a path (B1, then B2, then C1; four topic blocks per level). Mark a story as read and
+  as a path (B1, then B2, then C1; topic blocks inside each level, the tech serial first). Mark a story as read and
   "Next up" moves on.
 - **Words** — every Oxford 5000 word with its level, its Russian meaning and the stories it
   appears in (the sentence with the word highlighted). Search, filter by level, or show the words

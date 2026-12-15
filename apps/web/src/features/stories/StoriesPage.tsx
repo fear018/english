@@ -115,8 +115,9 @@ export function StoriesPage() {
       {path.steps.length > 0 ? (
         <p className="mb-4 text-sm text-slate-500">
           Go step by step: B1 first, then B2, then C1. Inside each step the most useful stories come
-          first: likely real-life situations and words you have not met yet. Mark a story as read at
-          the end of it.
+          first: likely real-life situations and words you have not met yet. &ldquo;Life at a tech
+          company&rdquo; is one continuing story, so read it in order. Mark a story as read at the
+          end of it.
         </p>
       ) : null}
 

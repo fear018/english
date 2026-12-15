@@ -1,0 +1,100 @@
+{
+  "id": "five-months-of-runway",
+  "order": 177,
+  "title": "Five Months of Runway",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "Grant tells the team that the company has money for only five more months. He needs to convince investors, and his pitch is terrible until Nina and Tess help him fix it.",
+  "paragraphs": [
+    "Grant called everybody into the kitchen, and he didn't have his spoon. That's how they knew it was serious.",
+    "\"I'm going to be transparent with you,\" he said. \"We have money for five months.\" The refrigerator hummed. Felix, who had started on Monday, slowly put down his bagel.",
+    "\"I thought we were growing,\" said Hannah. \"We are. Revenue doubled this year. But we spend more than we make, and it's been like that since the beginning. That's normal for a startup, until it isn't.\"",
+    "\"So what's the plan?\" asked Marcus. Nina could tell by his voice that he already knew. \"I have to raise money. I'm meeting three investors in two weeks. If anybody wants to leave before that, I'll write you the best letter you've ever read. No hard feelings.\"",
+    "Nobody left. But that night, Nina looked at her bank account and then at some job ads, and she didn't feel good about either one.",
+    "A few days later, Grant practiced his pitch in front of the team. He was wearing a jacket that was too small. \"Stockpot is a next-generation platform,\" he read from the slide, \"that empowers the restaurant ecosystem with smart solutions.\" He stopped. \"How was that?\"",
+    "Everybody looked at somebody else. \"What does it mean?\" Felix asked. \"I have no idea,\" said Grant, and he sat down on the floor, jacket and all. \"I found it online. I'm a cook. I don't know how to talk to venture capital people.\"",
+    "Nina sat down next to him. \"Why did you start this company?\" \"You know why.\" \"Tell me like I don't.\"",
+    "Grant looked at the old pot by the window. \"I had a restaurant for nine years. The food was good, and people came. But I was doing the orders on paper at two in the morning, and I bought too much, and every week I threw a little bit of my money in the trash. By the time I understood the numbers, it was over.\"",
+    "It was quiet for a moment. \"That,\" said Tess, \"is your first slide.\"",
+    "They threw away everything else and worked on it all weekend. Tess found the numbers. A normal small restaurant makes about four cents of profit on every dollar, and it loses almost the same amount in the trash. Omar wrote down exactly how much money they burned each month, even the part about tacos. And Nina called Rosie in Waco.",
+    "Two weeks later, Nina was sitting next to Grant in a very cold office with very soft chairs. The first investor had looked at his phone the whole time. The second one had asked if they could do something with robots.",
+    "The third was a woman named Carol, who read every number twice. \"You told me about Rosie's barbecue place,\" she said. \"She saves eleven hundred dollars a month with you. How much does she pay you?\" \"Ninety-nine,\" said Grant.",
+    "Carol took off her glasses. \"Then you're either very nice or very bad at math.\" Grant turned pink. \"Both,\" he said.",
+    "\"What happens if I say no?\" Nina expected him to say something brave and empty. \"Then I raise the price, I stop paying myself, and I have four months to find another way,\" said Grant. \"I closed a restaurant once because I looked at the numbers too late. I look at them every morning now.\"",
+    "Carol wrote something down, and this time, she smiled a little. \"I'm not saying yes,\" she said. \"Your valuation is too high, and your prices are too low. But I'd like to talk to Rosie. And I want to see your books.\"",
+    "In the elevator, Grant took off the small jacket and breathed out. \"Is that good?\" asked Nina. \"That sounded good.\" \"It's not a term sheet,\" he said. \"But nobody ever asked to see my books before. Let's go get a taco.\""
+  ],
+  "glossary": [
+    {
+      "text": "investor",
+      "lemma": "investor",
+      "meaning": "a person who gives a company money to make more later",
+      "ru": "инвестор"
+    },
+    {
+      "text": "pitch",
+      "lemma": "pitch",
+      "meaning": "a short talk to convince people to give you money",
+      "ru": "питч, презентация для инвесторов"
+    },
+    {
+      "text": "raise",
+      "lemma": "raise money",
+      "meaning": "get money from investors",
+      "ru": "привлечь деньги"
+    },
+    {
+      "text": "Revenue",
+      "lemma": "revenue",
+      "meaning": "all the money that comes into a company",
+      "ru": "выручка"
+    },
+    {
+      "text": "profit",
+      "lemma": "profit",
+      "meaning": "the money left after you pay for everything",
+      "ru": "прибыль"
+    },
+    {
+      "text": "valuation",
+      "lemma": "valuation",
+      "meaning": "how much people think the company is worth",
+      "ru": "оценка стоимости компании"
+    },
+    {
+      "text": "venture capital",
+      "lemma": "venture capital",
+      "meaning": "money for young companies that may grow fast",
+      "ru": "венчурный капитал"
+    },
+    {
+      "text": "transparent",
+      "lemma": "transparent",
+      "meaning": "open and honest about information",
+      "ru": "прозрачный, открытый"
+    },
+    {
+      "text": "term sheet",
+      "lemma": "term sheet",
+      "meaning": "a short paper with the main points of an investment deal",
+      "ru": "терм-шит, основные условия сделки"
+    },
+    {
+      "text": "No hard feelings",
+      "lemma": "no hard feelings",
+      "meaning": "nobody is angry",
+      "ru": "без обид"
+    }
+  ],
+  "retell_points": [
+    "Grant tells everybody that there's money for five months",
+    "He practices his pitch, and it's full of big empty words",
+    "The team helps him tell the story of Rosie's restaurant",
+    "One investor asks hard questions and wants to talk more"
+  ],
+  "questions": [
+    "Would you want your boss to tell you that the company is running out of money?",
+    "How would you explain your company or project in thirty seconds?",
+    "Would you rather have a higher salary or a small part of the company?"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "the-rewrite",
+  "order": 175,
+  "title": "The Rewrite",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "Omar is tired of the old code and wants to throw it all away and start over. Nina loves the idea until she finds out why the ugly parts are there.",
+  "paragraphs": [
+    "Omar put a photo of a burning house on the big screen. \"This is our order system,\" he said.",
+    "It was cleaning Friday, and he had made slides, which had never happened before. \"It's six years old. Three different people wrote it, and two of them were Kevin. Every time we touch it, something breaks. I want three months to throw it out and write it from scratch.\"",
+    "\"Three months,\" Grant repeated. \"And what will customers get?\" \"The same thing they have now,\" Omar said honestly.",
+    "Grant closed his eyes. \"Let me look into it,\" said Marcus. \"Nina, can you help Omar figure out what a rewrite would really mean? Take a week.\"",
+    "Nina was on Omar's side. She had spent enough nights with that code. It was a mess, and starting over sounded like clean sheets and fresh air.",
+    "On Monday, she opened the biggest file and almost laughed. \"Look at this,\" she said. \"If the order is for exactly eleven pizzas, wait two seconds. Eleven! Why?\" \"See?\" said Omar. \"It's a haunted house. Delete it.\"",
+    "She almost did. But after the night with Kevin's folder, she didn't delete things so easily anymore. \"Is there a way to ask him?\" she said. \"Kevin? He has a goat farm now.\"",
+    "Kevin answered her message in ten minutes. \"Ha! The eleven pizzas!\" he wrote. \"There's a place in El Paso with a really old printer. More than ten lines and it skips the last one. Two seconds fixes it. Are they still open?\"",
+    "They were. They had ordered new napkins through Stockpot that morning.",
+    "Nina looked at the file again, and it felt different now. She made a list of every strange line, and for three days, she and Omar looked for the story behind each one. One was for a food truck that closes at 2 a.m., so its day ends later than for everybody else. One was for a law in one small town about selling beer on Sunday. One was for Mrs. Alvarez, who always typed her prices with a comma.",
+    "By Thursday, there were sixty-two of them. \"So it's not a burning house,\" Nina said. \"It's more like a house where somebody fixed every problem with tape.\"",
+    "Omar was stubborn, but he wasn't stupid. He scrolled through the list for a long time. \"If we'd started from scratch,\" he said, \"we would've broken sixty-two restaurants. And we would've found out one angry phone call at a time.\"",
+    "\"But you're not wrong either,\" said Nina. \"We can't live like this. It takes a week to change one line.\"",
+    "They ordered Thai food and stayed late, drawing boxes on the whiteboard. What if they didn't burn the house down? What if they fixed it one room at a time, while people still lived in it?",
+    "On Friday, Omar stood up again, this time with only one slide. It was a drawing of a house with six rooms. \"We start with the kitchen, meaning the printers,\" he said. \"We write tests first, then we replace that part, and everything else keeps working. Two weeks per room. If you need us for something urgent, we can stop after any room.\"",
+    "Grant opened his eyes. \"And customers won't notice?\" \"That's the goal,\" said Omar. \"If we do it right, nobody will ever thank us.\"",
+    "\"I'll thank you,\" said Marcus, and he put \"Room 1\" on the calendar.",
+    "Before she went home, Nina opened the pizza file one more time. She didn't change the code. She just added a comment above it: \"Old printer in El Paso skips line 11. Please don't delete. Ask Nina, or the guy with the goats.\""
+  ],
+  "glossary": [
+    {
+      "text": "rewrite",
+      "lemma": "rewrite",
+      "meaning": "write something again from the beginning",
+      "ru": "переписать"
+    },
+    {
+      "text": "mess",
+      "lemma": "mess",
+      "meaning": "something in a bad, confusing state",
+      "ru": "бардак"
+    },
+    {
+      "text": "scratch",
+      "lemma": "from scratch",
+      "meaning": "from zero",
+      "ru": "с нуля"
+    },
+    {
+      "text": "comment",
+      "lemma": "comment",
+      "meaning": "a note inside the code that explains it",
+      "ru": "комментарий (в коде)"
+    },
+    {
+      "text": "replace",
+      "lemma": "replace",
+      "meaning": "put a new thing in place of the old one",
+      "ru": "заменить"
+    },
+    {
+      "text": "stubborn",
+      "lemma": "stubborn",
+      "meaning": "not wanting to change your mind",
+      "ru": "упрямый"
+    },
+    {
+      "text": "urgent",
+      "lemma": "urgent",
+      "meaning": "needing attention right now",
+      "ru": "срочный"
+    },
+    {
+      "text": "figure out",
+      "lemma": "figure out",
+      "meaning": "understand after thinking",
+      "ru": "разобраться"
+    },
+    {
+      "text": "skips",
+      "lemma": "skip",
+      "meaning": "jump over, leave out",
+      "ru": "пропускать"
+    },
+    {
+      "text": "goal",
+      "lemma": "goal",
+      "meaning": "what you want to reach",
+      "ru": "цель"
+    }
+  ],
+  "retell_points": [
+    "Omar wants three months to rewrite the order system",
+    "Nina finds strange code and wants to delete it",
+    "They learn that every strange line has a story behind it",
+    "They decide to replace the old code piece by piece"
+  ],
+  "questions": [
+    "Do you prefer to fix old things or start from scratch?",
+    "Have you ever changed something and then found out why it was like that?",
+    "How would you convince your boss to spend time on something customers can't see?"
+  ]
+}

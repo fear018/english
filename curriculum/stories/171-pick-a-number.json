@@ -1,0 +1,94 @@
+{
+  "id": "pick-a-number",
+  "order": 171,
+  "title": "Pick a Number",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "Grant promised Big Lou's a feature in two weeks without asking the engineers. Now the team has to tell him how long it'll really take.",
+  "paragraphs": [
+    "\"Good news!\" Grant said on Monday morning, and everybody got nervous. \"Denise wants different permissions for different people. A waiter shouldn't be able to change prices, a manager should, that kind of thing. I told her we'd have it in two weeks.\"",
+    "Omar took off his headphones, which was never a good sign. \"Two weeks. Where did that number come from?\" \"It felt right,\" said Grant.",
+    "Marcus stepped in before it got ugly. \"Let's do this properly. Nina, can you get the cards?\" It was the team's favorite game. Everybody thinks about the work, picks a card with a number of days on it, and they all turn them over at the same time. That way, nobody just copies the loudest person in the room.",
+    "\"One, two, three,\" said Marcus. Nina had eight. Hannah had twenty. Omar had forty. Grant, who wasn't supposed to play, had three.",
+    "\"Forty?\" Grant said. \"Are you building it by hand?\" \"Three?\" Omar said. \"Are you going to do it with a spoon?\"",
+    "\"Hold on,\" Nina said. \"I don't think we're all talking about the same thing. I picked eight because I was thinking about two roles, a waiter and a manager. What were you thinking of?\"",
+    "\"All of it,\" said Omar. \"Sixty restaurants, each one wants its own roles. Somebody quits, and you have to block them that same minute. Plus there are three hundred places in the old code where we never check who you are.\" \"Plus I have to test every role on every screen,\" Hannah added.",
+    "Grant looked at the three in his hand and quietly put it back in the box.",
+    "\"So what do I tell Denise?\" he asked. \"I gave her my word. Can't we just work a few weekends?\" \"We could,\" Marcus said. \"We'd cut corners, everybody would be exhausted, and somebody would deploy something on a Friday.\" Everyone looked at Nina. \"That was one time!\" she said.",
+    "Tess had been quiet until now. She opened a spreadsheet and shared it on the big screen. \"Let's write down every piece, and next to each one, how long it takes. Then we'll ask Denise what hurts the most.\"",
+    "It took an hour, and the list had fourteen lines. Some were must-haves, and some were just nice ideas that somebody had once said out loud.",
+    "That afternoon, Nina and Tess called Denise. Grant sat next to them and promised not to speak. \"We want to be honest with you,\" Tess said. \"The full thing will take about two months. But before we talk about dates, what's the problem you're trying to fix? What happened?\"",
+    "Denise sighed. \"A kid in our Dallas store gave his friends ninety percent off. Forty-two burgers.\" Omar, who was listening from his desk, laughed into his coffee.",
+    "\"So the must-have is that only managers can change prices and give discounts,\" Nina said. \"Right. I don't care about the rest yet.\"",
+    "Nina looked at line four. \"Then we can commit to that in three weeks. Not two. I want one extra week, because I don't know yet how messy the old code is.\" \"Three weeks is fine,\" said Denise. \"You know what's funny? Grant said two, so in my plan I wrote down four.\"",
+    "When the call was over, Grant was still holding his hand over his mouth. \"Can I talk now?\" \"You can,\" said Marcus. \"And next time somebody asks you for a date, what do you say?\"",
+    "Grant thought hard. \"I say, 'Let me check with the team.'\" Omar pulled a card out of the box and gave it to him. It was the number three. \"Keep it,\" he said. \"So you remember.\""
+  ],
+  "glossary": [
+    {
+      "text": "commit",
+      "lemma": "commit",
+      "meaning": "promise to do something",
+      "ru": "взять на себя обязательство"
+    },
+    {
+      "text": "cut corners",
+      "lemma": "cut corners",
+      "meaning": "do something badly to save time",
+      "ru": "халтурить, срезать углы"
+    },
+    {
+      "text": "must-have",
+      "lemma": "must-have",
+      "meaning": "something you really can't go without",
+      "ru": "обязательная вещь"
+    },
+    {
+      "text": "spreadsheet",
+      "lemma": "spreadsheet",
+      "meaning": "a table with numbers on a computer",
+      "ru": "таблица"
+    },
+    {
+      "text": "permissions",
+      "lemma": "permission",
+      "meaning": "what a user is allowed to do in a program",
+      "ru": "права доступа"
+    },
+    {
+      "text": "roles",
+      "lemma": "role",
+      "meaning": "a type of user with certain permissions",
+      "ru": "роль"
+    },
+    {
+      "text": "exhausted",
+      "lemma": "exhausted",
+      "meaning": "extremely tired",
+      "ru": "вымотанный"
+    },
+    {
+      "text": "messy",
+      "lemma": "messy",
+      "meaning": "not clean or organized",
+      "ru": "запутанный, неряшливый"
+    },
+    {
+      "text": "deploy",
+      "lemma": "deploy",
+      "meaning": "send new code to the users",
+      "ru": "выкладывать, деплоить"
+    }
+  ],
+  "retell_points": [
+    "Grant tells the team he promised user permissions in two weeks",
+    "Everyone picks a number, and the numbers are very different",
+    "They list the work and find the one thing Big Lou's really needs",
+    "Nina and Tess call Denise and agree on a smaller first step"
+  ],
+  "questions": [
+    "What do you do when somebody promises your time without asking you?",
+    "Are your own estimates usually too optimistic or too careful?",
+    "When is it okay to do less, and when is it cutting corners?"
+  ]
+}

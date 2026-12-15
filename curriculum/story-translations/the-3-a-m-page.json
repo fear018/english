@@ -1,0 +1,1258 @@
+{
+ "id": "the-3-a-m-page",
+ "paragraphs": [
+  [
+   {
+    "text": "At Stockpot, every engineer was on call for one week out of four.",
+    "ru": "В Stockpot каждый инженер дежурил одну неделю из четырёх.",
+    "words": {
+     "at": "в",
+     "stockpot": "Stockpot (название компании)",
+     "every": "каждый",
+     "engineer": "инженер",
+     "was": "(вспом. глагол)",
+     "on": "в",
+     "call": "дежурство",
+     "for": "в",
+     "one": "одну",
+     "week": "неделю",
+     "out": "из",
+     "of": "из",
+     "four": "четырёх"
+    },
+    "phrases": [
+     {
+      "text": "on call",
+      "ru": "на дежурстве"
+     },
+     {
+      "text": "out of",
+      "ru": "из"
+     }
+    ]
+   },
+   {
+    "text": "\"It's easy,\" Omar had told Nina.",
+    "ru": "«Это просто, — говорил Омар Нине.",
+    "words": {
+     "it's": "это",
+     "easy": "просто",
+     "omar": "Омар",
+     "had": "(вспом. глагол)",
+     "told": "говорил",
+     "nina": "Нина"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"You keep your laptop close, and you sleep badly for seven days.\"",
+    "ru": "Держишь ноутбук рядом и семь дней плохо спишь».",
+    "words": {
+     "you": "ты",
+     "keep": "держишь",
+     "your": "твой",
+     "laptop": "ноутбук",
+     "close": "рядом",
+     "and": "и",
+     "sleep": "спишь",
+     "badly": "плохо",
+     "for": "для",
+     "seven": "семь",
+     "days": "дней"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On the third night, at 3:07, her phone screamed.",
+    "ru": "На третью ночь, в 3:07, её телефон заорал.",
+    "words": {
+     "on": "на",
+     "third": "третью",
+     "night": "ночь",
+     "at": "на",
+     "her": "её",
+     "phone": "телефон",
+     "screamed": "заорал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It wasn't a normal ring.",
+    "ru": "Это был не обычный звонок.",
+    "words": {
+     "it": "это",
+     "wasn't": "не",
+     "normal": "обычный",
+     "ring": "звонок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was the alert sound, and she had picked the most horrible one on purpose.",
+    "ru": "Это был сигнал тревоги, и она нарочно выбрала самый ужасный.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "alert": "сигнал тревоги",
+     "sound": "звук",
+     "and": "и",
+     "she": "она",
+     "had": "был",
+     "picked": "выбрала",
+     "most": "самый",
+     "horrible": "ужасный",
+     "one": "один",
+     "on": "на",
+     "purpose": "нарочно"
+    },
+    "phrases": [
+     {
+      "text": "on purpose",
+      "ru": "нарочно"
+     }
+    ]
+   },
+   {
+    "text": "Taco flew off the bed.",
+    "ru": "Тако слетел с кровати.",
+    "words": {
+     "taco": "тако",
+     "flew": "слетел",
+     "off": "с",
+     "bed": "кровати"
+    },
+    "phrases": [
+     {
+      "text": "flew off",
+      "ru": "слетел с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Nina sat up and read the screen with one eye.",
+    "ru": "Нина села в кровати и одним глазом прочитала, что на экране.",
+    "words": {
+     "nina": "Нина",
+     "sat": "села",
+     "up": "(частица)",
+     "and": "и",
+     "read": "прочитала",
+     "screen": "экране",
+     "with": "с",
+     "one": "одним",
+     "eye": "глаз"
+    },
+    "phrases": [
+     {
+      "text": "sat up",
+      "ru": "села (в постели)"
+     }
+    ]
+   },
+   {
+    "text": "SYSTEM DOWN.",
+    "ru": "СИСТЕМА НЕ РАБОТАЕТ.",
+    "words": {
+     "system": "система",
+     "down": "не работает"
+    },
+    "phrases": [
+     {
+      "text": "system down",
+      "ru": "система не работает"
+     }
+    ]
+   },
+   {
+    "text": "She was wide awake in a second.",
+    "ru": "Через секунду сна не было ни в одном глазу.",
+    "words": {
+     "she": "она",
+     "was": "было",
+     "wide": "совсем",
+     "awake": "не спала",
+     "in": "в",
+     "second": "секунду"
+    },
+    "phrases": [
+     {
+      "text": "wide awake",
+      "ru": "совсем без сна"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "She opened her laptop on the kitchen floor, because that was where the charger was.",
+    "ru": "Она открыла ноутбук на полу в кухне, потому что там была зарядка.",
+    "words": {
+     "she": "она",
+     "opened": "открыла",
+     "her": "её",
+     "laptop": "ноутбук",
+     "on": "на",
+     "kitchen": "кухне",
+     "floor": "полу",
+     "because": "потому что",
+     "that": "что",
+     "was": "была",
+     "where": "где",
+     "charger": "зарядка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The dashboard was a wall of red.",
+    "ru": "Дашборд был сплошь красным.",
+    "words": {
+     "dashboard": "дашборд (панель с показателями)",
+     "was": "был",
+     "wall": "стена",
+     "of": "(частица)",
+     "red": "красным"
+    },
+    "phrases": [
+     {
+      "text": "a wall of red",
+      "ru": "сплошь красный"
+     }
+    ]
+   },
+   {
+    "text": "Nobody could log in, nobody could order, nothing worked anywhere.",
+    "ru": "Никто не мог войти, никто не мог заказать, нигде ничего не работало.",
+    "words": {
+     "nobody": "никто",
+     "could": "мог",
+     "log": "войти",
+     "in": "в",
+     "order": "заказать",
+     "nothing": "ничего",
+     "worked": "работало",
+     "anywhere": "нигде"
+    },
+    "phrases": [
+     {
+      "text": "log in",
+      "ru": "войти в систему"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Okay,\" she told the cat.",
+    "ru": "«Так, — сказала она коту.",
+    "words": {
+     "okay": "так",
+     "she": "она",
+     "told": "сказала",
+     "cat": "кот"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Don't panic.",
+    "ru": "Без паники.",
+    "words": {
+     "don't": "не",
+     "panic": "паники"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What changed?\"",
+    "ru": "Что поменялось?»",
+    "words": {
+     "what": "что",
+     "changed": "поменялось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nothing had changed.",
+    "ru": "Ничего не поменялось.",
+    "words": {
+     "nothing": "ничего",
+     "had": "(вспом. глагол)",
+     "changed": "поменялось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There hadn't been a release since Tuesday, so there was nothing to roll back.",
+    "ru": "Релизов не было со вторника, так что откатывать было нечего.",
+    "words": {
+     "there": "было",
+     "hadn't": "не",
+     "been": "было",
+     "release": "релизов",
+     "since": "со",
+     "tuesday": "вторника",
+     "so": "так",
+     "was": "было",
+     "nothing": "нечего",
+     "to": "(частица)",
+     "roll": "откатывать",
+     "back": "назад"
+    },
+    "phrases": [
+     {
+      "text": "roll back",
+      "ru": "откатить"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "She restarted the app.",
+    "ru": "Она перезапустила приложение.",
+    "words": {
+     "she": "она",
+     "restarted": "перезапустила",
+     "app": "приложение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It came up for ten seconds and died again.",
+    "ru": "Оно поднялось на десять секунд и снова умерло.",
+    "words": {
+     "it": "оно",
+     "came": "поднялось",
+     "up": "(частица)",
+     "for": "на",
+     "ten": "десять",
+     "seconds": "секунд",
+     "and": "и",
+     "died": "умерло",
+     "again": "снова"
+    },
+    "phrases": [
+     {
+      "text": "came up",
+      "ru": "поднялось, запустилось"
+     }
+    ]
+   },
+   {
+    "text": "She went through the logs, line after line, trying not to rush.",
+    "ru": "Она просматривала логи, строчка за строчкой, стараясь не спешить.",
+    "words": {
+     "she": "она",
+     "went": "просматривала",
+     "through": "через",
+     "logs": "логи (записи о работе программы)",
+     "line": "строчка",
+     "after": "за",
+     "trying": "стараясь",
+     "not": "не",
+     "to": "(частица)",
+     "rush": "спешить"
+    },
+    "phrases": [
+     {
+      "text": "went through",
+      "ru": "просматривала"
+     },
+     {
+      "text": "line after line",
+      "ru": "строчка за строчкой"
+     }
+    ]
+   },
+   {
+    "text": "And there it was, the same message a thousand times: \"No space left on disk.\"",
+    "ru": "И вот оно, одно и то же сообщение тысячу раз: «На диске не осталось места».",
+    "words": {
+     "and": "и",
+     "there": "там",
+     "it": "оно",
+     "was": "был",
+     "same": "одно и то же",
+     "message": "сообщение",
+     "thousand": "тысячу",
+     "times": "раз",
+     "no": "не",
+     "space": "место",
+     "left": "осталось",
+     "on": "на",
+     "disk": "диск"
+    },
+    "phrases": [
+     {
+      "text": "there it was",
+      "ru": "вот оно"
+     },
+     {
+      "text": "space left",
+      "ru": "осталось места"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The database was full.",
+    "ru": "База данных была заполнена.",
+    "words": {
+     "database": "база данных",
+     "was": "была",
+     "full": "заполнена"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was like a kitchen with dirty plates on every surface.",
+    "ru": "Это как кухня, где на каждой поверхности грязные тарелки.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "like": "как",
+     "kitchen": "кухня",
+     "with": "с",
+     "dirty": "грязные",
+     "plates": "тарелки",
+     "on": "на",
+     "every": "каждой",
+     "surface": "поверхности"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can't cook anything, even if the stove works fine.",
+    "ru": "Ничего не приготовишь, даже если плита в порядке.",
+    "words": {
+     "you": "ты",
+     "can't": "не",
+     "cook": "приготовишь",
+     "anything": "ничего",
+     "even": "даже",
+     "if": "если",
+     "stove": "плита",
+     "works": "работает",
+     "fine": "в порядке"
+    },
+    "phrases": [
+     {
+      "text": "even if",
+      "ru": "даже если"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Nina checked the folders.",
+    "ru": "Нина проверила папки.",
+    "words": {
+     "nina": "Нина",
+     "checked": "проверила",
+     "folders": "папки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "One of them was enormous, and it was called \"old_backup_kevin.\"",
+    "ru": "Одна из них была огромной и называлась «old_backup_kevin».",
+    "words": {
+     "one": "одна",
+     "of": "из",
+     "them": "них",
+     "was": "была",
+     "enormous": "огромной",
+     "and": "и",
+     "it": "это",
+     "called": "называлась",
+     "old": "старый",
+     "backup": "бэкап (резервная копия)",
+     "kevin": "Кевин"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Kevin again.",
+    "ru": "Опять Кевин.",
+    "words": {
+     "kevin": "Кевин",
+     "again": "опять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She could delete it, and the whole thing would probably be over in a minute.",
+    "ru": "Она могла бы её удалить, и, наверное, всё закончилось бы через минуту.",
+    "words": {
+     "she": "она",
+     "could": "могла",
+     "delete": "удалить",
+     "it": "её",
+     "and": "и",
+     "whole": "всё",
+     "thing": "дело",
+     "would": "бы",
+     "probably": "наверное",
+     "be": "быть",
+     "over": "(частица)",
+     "in": "через",
+     "minute": "минуту"
+    },
+    "phrases": [
+     {
+      "text": "the whole thing",
+      "ru": "всё это"
+     },
+     {
+      "text": "be over",
+      "ru": "закончиться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Her finger was already over the key.",
+    "ru": "Палец уже завис над клавишей.",
+    "words": {
+     "her": "её",
+     "finger": "палец",
+     "was": "был",
+     "already": "уже",
+     "over": "над",
+     "key": "клавишей"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Probably.",
+    "ru": "Наверное.",
+    "words": {
+     "probably": "наверное"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was 3:20 in the morning, she was barefoot, and \"probably\" suddenly didn't sound good enough.",
+    "ru": "Было 3:20 ночи, она сидела босиком, и «наверное» вдруг показалось недостаточно убедительным.",
+    "words": {
+     "it": "она",
+     "was": "было",
+     "in": "в",
+     "morning": "ночи",
+     "she": "она",
+     "barefoot": "босиком",
+     "and": "и",
+     "probably": "наверное",
+     "suddenly": "вдруг",
+     "didn't": "не",
+     "sound": "звучало",
+     "good": "хорошо",
+     "enough": "достаточно"
+    },
+    "phrases": [
+     {
+      "text": "in the morning",
+      "ru": "утра (ночи)"
+     },
+     {
+      "text": "good enough",
+      "ru": "достаточно хорошо"
+     }
+    ]
+   },
+   {
+    "text": "Give yourself an hour and then go bother somebody, Marcus had said.",
+    "ru": "Дай себе час, а потом иди доставать кого-нибудь, говорил Маркус.",
+    "words": {
+     "give": "дай",
+     "yourself": "себе",
+     "hour": "час",
+     "and": "а",
+     "then": "потом",
+     "go": "иди",
+     "bother": "доставай",
+     "somebody": "кого-нибудь",
+     "marcus": "Маркус",
+     "had": "(вспом. глагол)",
+     "said": "говорил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She had a feeling that tonight an hour was too long.",
+    "ru": "Что-то ей подсказывало, что сегодня час — это слишком долго.",
+    "words": {
+     "she": "ей",
+     "had": "(вспом. глагол)",
+     "feeling": "ощущение",
+     "that": "это",
+     "tonight": "сегодня",
+     "hour": "час",
+     "was": "был",
+     "too": "слишком",
+     "long": "долго"
+    },
+    "phrases": [
+     {
+      "text": "had a feeling",
+      "ru": "было чувство"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Omar answered on the fifth ring.",
+    "ru": "Омар ответил на пятом гудке.",
+    "words": {
+     "omar": "Омар",
+     "answered": "ответил",
+     "on": "на",
+     "fifth": "пятый",
+     "ring": "гудке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Who died?\"",
+    "ru": "«Кто умер?»",
+    "words": {
+     "who": "кто",
+     "died": "умер"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The database.",
+    "ru": "«База данных.",
+    "words": {
+     "database": "база данных"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The disk is full.",
+    "ru": "Диск заполнен.",
+    "words": {
+     "disk": "диск",
+     "is": "(вспом. глагол)",
+     "full": "заполнен"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's a huge folder called 'old backup Kevin.'",
+    "ru": "Тут огромная папка „old backup Kevin“.",
+    "words": {
+     "there's": "тут",
+     "huge": "огромная",
+     "folder": "папка",
+     "called": "под названием",
+     "old": "старый",
+     "backup": "бэкап (резервная копия)",
+     "kevin": "Кевин"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Can I delete it?\"",
+    "ru": "Можно её удалить?»",
+    "words": {
+     "can": "можно",
+     "i": "я",
+     "delete": "удалить",
+     "it": "её"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Suddenly he sounded awake too.",
+    "ru": "Он сразу как будто тоже проснулся.",
+    "words": {
+     "suddenly": "внезапно",
+     "he": "он",
+     "sounded": "звучал",
+     "awake": "проснувшимся",
+     "too": "тоже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Do not touch that folder.\"",
+    "ru": "«Не трогай эту папку».",
+    "words": {
+     "do": "(вспом. глагол)",
+     "not": "не",
+     "touch": "трогай",
+     "that": "эту",
+     "folder": "папку"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "\"Why?",
+    "ru": "«Почему?",
+    "words": {
+     "why": "почему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It says 'old.'\"",
+    "ru": "Там же написано „old“».",
+    "words": {
+     "it": "там",
+     "says": "написано",
+     "old": "старый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Kevin was terrible at names.",
+    "ru": "«Кевин ужасно называл вещи.",
+    "words": {
+     "kevin": "Кевин",
+     "was": "(вспом. глагол)",
+     "terrible": "ужасен",
+     "at": "в",
+     "names": "названия"
+    },
+    "phrases": [
+     {
+      "text": "terrible at",
+      "ru": "ужасно справлялся с"
+     }
+    ]
+   },
+   {
+    "text": "That's not old, and it's not a backup.",
+    "ru": "Она не старая, и это не бэкап.",
+    "words": {
+     "that's": "это",
+     "not": "не",
+     "old": "старая",
+     "and": "и",
+     "it's": "это",
+     "backup": "бэкап (резервная копия)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's where every receipt from the last four years is.\"",
+    "ru": "Там все чеки за последние четыре года».",
+    "words": {
+     "that's": "всё",
+     "where": "где",
+     "every": "каждый",
+     "receipt": "чек",
+     "from": "за",
+     "last": "последние",
+     "four": "четыре",
+     "years": "года",
+     "is": "(вспом. глагол)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Nina slowly took her hand off the keyboard and put it in her lap.",
+    "ru": "Нина медленно убрала руку с клавиатуры и положила на колени.",
+    "words": {
+     "nina": "Нина",
+     "slowly": "медленно",
+     "took": "убрала",
+     "her": "её",
+     "hand": "руку",
+     "off": "с",
+     "keyboard": "клавиатуры",
+     "and": "и",
+     "put": "положила",
+     "it": "это",
+     "in": "на",
+     "lap": "колени"
+    },
+    "phrases": [
+     {
+      "text": "took her hand off",
+      "ru": "убрала руку с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"Okay,\" said Omar, and she could hear him walking to his own laptop.",
+    "ru": "«Так, — сказал Омар, и она услышала, как он идёт к своему ноутбуку.",
+    "words": {
+     "okay": "так",
+     "said": "сказал",
+     "omar": "Омар",
+     "and": "и",
+     "she": "она",
+     "could": "могла",
+     "hear": "услышала",
+     "him": "ему",
+     "walking": "идёт",
+     "to": "к",
+     "his": "своему",
+     "own": "своему",
+     "laptop": "ноутбуку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Update the status page first, so people know that we know.",
+    "ru": "Сначала обнови страницу статуса, чтобы люди знали, что мы знаем.",
+    "words": {
+     "update": "обнови",
+     "status": "статуса",
+     "page": "страницу",
+     "first": "сначала",
+     "so": "чтобы",
+     "people": "люди",
+     "know": "знаем",
+     "that": "что",
+     "we": "мы"
+    },
+    "phrases": [
+     {
+      "text": "status page",
+      "ru": "страница статуса"
+     }
+    ]
+   },
+   {
+    "text": "Then we'll make some room.\"",
+    "ru": "Потом освободим место».",
+    "words": {
+     "then": "потом",
+     "we'll": "мы",
+     "make": "сделаем",
+     "some": "немного",
+     "room": "место"
+    },
+    "phrases": [
+     {
+      "text": "make some room",
+      "ru": "освободим место"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "She typed: \"We're having problems and we're working on it.",
+    "ru": "Она написала: «У нас неполадки, мы работаем над ними.",
+    "words": {
+     "she": "она",
+     "typed": "набрала",
+     "we're": "мы",
+     "having": "испытываем",
+     "problems": "проблемы",
+     "and": "и",
+     "working": "работаем",
+     "on": "над",
+     "it": "она"
+    },
+    "phrases": [
+     {
+      "text": "working on it",
+      "ru": "работаем над этим"
+     }
+    ]
+   },
+   {
+    "text": "Next update in thirty minutes.\"",
+    "ru": "Следующее обновление через тридцать минут».",
+    "words": {
+     "next": "следующее",
+     "update": "обновление",
+     "in": "через",
+     "thirty": "тридцать",
+     "minutes": "минут"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then Omar talked her through it, step by step.",
+    "ru": "Потом Омар провёл её через всё, шаг за шагом.",
+    "words": {
+     "then": "потом",
+     "omar": "Омар",
+     "talked": "провёл (подсказывая)",
+     "her": "её",
+     "through": "через",
+     "it": "её",
+     "step": "шаг",
+     "by": "за"
+    },
+    "phrases": [
+     {
+      "text": "talked her through it",
+      "ru": "провёл её через это на словах"
+     },
+     {
+      "text": "step by step",
+      "ru": "шаг за шагом"
+     }
+    ]
+   },
+   {
+    "text": "The real problem was the log files.",
+    "ru": "Настоящей проблемой были файлы логов.",
+    "words": {
+     "real": "настоящей",
+     "problem": "проблемой",
+     "was": "были",
+     "log": "лог",
+     "files": "файлы"
+    },
+    "phrases": [
+     {
+      "text": "log files",
+      "ru": "файлы логов"
+     }
+    ]
+   },
+   {
+    "text": "The app had been writing down every tiny thing since March, and nobody had ever cleaned them up.",
+    "ru": "Приложение с марта записывало каждую мелочь, и никто их ни разу не чистил.",
+    "words": {
+     "app": "приложение",
+     "had": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "writing": "записывало",
+     "down": "(частица)",
+     "every": "каждую",
+     "tiny": "крошечный",
+     "thing": "вещь",
+     "since": "с",
+     "march": "марта",
+     "and": "и",
+     "nobody": "никто",
+     "ever": "когда-либо",
+     "cleaned": "чистил",
+     "them": "их",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "writing down",
+      "ru": "записывало"
+     },
+     {
+      "text": "cleaned them up",
+      "ru": "чистил их"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They moved the old logs to another server, and at 3:58, one little square on the dashboard turned green.",
+    "ru": "Они перенесли старые логи на другой сервер, и в 3:58 один маленький квадратик на дашборде стал зелёным.",
+    "words": {
+     "they": "они",
+     "moved": "перенесли",
+     "old": "старые",
+     "logs": "логи (записи о работе программы)",
+     "to": "в",
+     "another": "другой",
+     "server": "сервер",
+     "and": "и",
+     "at": "на",
+     "one": "один",
+     "little": "маленький",
+     "square": "квадратик",
+     "on": "на",
+     "dashboard": "дашборд (панель с показателями)",
+     "turned": "стал",
+     "green": "зелёным"
+    },
+    "phrases": [
+     {
+      "text": "turned green",
+      "ru": "стал зелёным"
+     }
+    ]
+   },
+   {
+    "text": "Then another one.",
+    "ru": "Потом ещё один.",
+    "words": {
+     "then": "потом",
+     "another": "ещё",
+     "one": "один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then all of them.",
+    "ru": "Потом все.",
+    "words": {
+     "then": "потом",
+     "all": "все",
+     "of": "(частица)",
+     "them": "их"
+    },
+    "phrases": [
+     {
+      "text": "all of them",
+      "ru": "все"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "\"We're back,\" Nina said.",
+    "ru": "«Работаем», — сказала Нина.",
+    "words": {
+     "we're": "мы",
+     "back": "снова работаем",
+     "nina": "Нина",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "we're back",
+      "ru": "мы снова работаем"
+     }
+    ]
+   },
+   {
+    "text": "Her voice came out funny.",
+    "ru": "Голос прозвучал странно.",
+    "words": {
+     "her": "её",
+     "voice": "голос",
+     "came": "прозвучал",
+     "out": "(частица)",
+     "funny": "странно"
+    },
+    "phrases": [
+     {
+      "text": "came out funny",
+      "ru": "прозвучал странно"
+     }
+    ]
+   },
+   {
+    "text": "\"Who's awake at four in the morning anyway?\" Omar asked.",
+    "ru": "«Да кто вообще не спит в четыре утра? — спросил Омар.",
+    "words": {
+     "who's": "кто",
+     "awake": "не спит",
+     "at": "в",
+     "four": "четыре",
+     "in": "в",
+     "morning": "утра",
+     "anyway": "вообще",
+     "omar": "Омар",
+     "asked": "спросил"
+    },
+    "phrases": [
+     {
+      "text": "in the morning",
+      "ru": "утра"
+     }
+    ]
+   },
+   {
+    "text": "\"Did anybody even notice?\"",
+    "ru": "Хоть кто-нибудь заметил?»",
+    "words": {
+     "did": "(вспом. глагол)",
+     "anybody": "кто-нибудь",
+     "even": "вообще",
+     "notice": "заметить"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "A new message popped up from Mrs. Alvarez.",
+    "ru": "Выскочило новое сообщение от миссис Альварес.",
+    "words": {
+     "new": "новое",
+     "message": "сообщение",
+     "popped": "выскочило",
+     "up": "(частица)",
+     "from": "от",
+     "mrs": "миссис",
+     "alvarez": "Альварес"
+    },
+    "phrases": [
+     {
+      "text": "popped up",
+      "ru": "выскочило"
+     }
+    ]
+   },
+   {
+    "text": "\"The bread doesn't care if your app is sleeping.",
+    "ru": "«Хлебу всё равно, что ваше приложение спит.",
+    "words": {
+     "bread": "хлебу",
+     "doesn't": "не",
+     "care": "волнует",
+     "if": "если",
+     "your": "ваше",
+     "app": "приложение",
+     "is": "(вспом. глагол)",
+     "sleeping": "спит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "All good now.",
+    "ru": "Сейчас всё хорошо.",
+    "words": {
+     "all": "все",
+     "good": "хорошо",
+     "now": "сейчас"
+    },
+    "phrases": [
+     {
+      "text": "all good",
+      "ru": "всё хорошо"
+     }
+    ]
+   },
+   {
+    "text": "Why are you up, honey?",
+    "ru": "А вы почему не спите, милая?",
+    "words": {
+     "why": "почему",
+     "are": "(вспом. глагол)",
+     "you": "вы",
+     "up": "(частица)",
+     "honey": "милая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Go to bed.\"",
+    "ru": "Идите в кровать».",
+    "words": {
+     "go": "идите",
+     "to": "в",
+     "bed": "кровать"
+    },
+    "phrases": [
+     {
+      "text": "go to bed",
+      "ru": "идите спать"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Nina laughed until Taco came back to see what was wrong.",
+    "ru": "Нина смеялась, пока Тако не пришёл проверить, что случилось.",
+    "words": {
+     "nina": "Нина",
+     "laughed": "смеялась",
+     "until": "пока",
+     "taco": "тако",
+     "came": "пришёл",
+     "back": "обратно",
+     "to": "(частица)",
+     "see": "посмотреть",
+     "what": "что",
+     "was": "был",
+     "wrong": "случилось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Thanks for picking up,\" she told Omar.",
+    "ru": "«Спасибо, что взял трубку, — сказала она Омару.",
+    "words": {
+     "thanks": "спасибо",
+     "for": "для",
+     "picking": "взял (трубку)",
+     "up": "(частица)",
+     "she": "она",
+     "told": "сказала",
+     "omar": "Омар"
+    },
+    "phrases": [
+     {
+      "text": "picking up",
+      "ru": "что взял трубку"
+     }
+    ]
+   },
+   {
+    "text": "\"I almost deleted four years of receipts.\"",
+    "ru": "Я чуть не удалила чеки за четыре года».",
+    "words": {
+     "i": "я",
+     "almost": "чуть не",
+     "deleted": "удалила",
+     "four": "четыре",
+     "years": "года",
+     "of": "(частица)",
+     "receipts": "чеки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But you called first,\" he said.",
+    "ru": "«Но сначала ты позвонила, — сказал он.",
+    "words": {
+     "but": "но",
+     "you": "ты",
+     "called": "позвонила",
+     "first": "сначала",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's the whole job.",
+    "ru": "В этом и вся работа.",
+    "words": {
+     "that's": "в этом",
+     "whole": "вся",
+     "job": "работа"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Now rename that stupid folder and get some sleep.\"",
+    "ru": "Теперь переименуй эту дурацкую папку и поспи».",
+    "words": {
+     "now": "теперь",
+     "rename": "переименуй",
+     "that": "эту",
+     "stupid": "дурацкую",
+     "folder": "папку",
+     "and": "и",
+     "get": "поспи",
+     "some": "немного",
+     "sleep": "поспи"
+    },
+    "phrases": [
+     {
+      "text": "get some sleep",
+      "ru": "поспи"
+     }
+    ]
+   }
+  ]
+ ]
+}

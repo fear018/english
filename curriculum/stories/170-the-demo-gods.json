@@ -1,0 +1,106 @@
+{
+  "id": "the-demo-gods",
+  "order": 170,
+  "title": "The Demo Gods",
+  "level": "B2",
+  "unit_id": "tech-company",
+  "summary": "Stockpot has one chance to impress a chain of sixty restaurants. Grant wants to show a feature that only works half the time, and Nina has to decide what to say.",
+  "paragraphs": [
+    "\"Sixty restaurants,\" Grant said, walking in circles around the metal pot. \"Sixty! If Big Lou's signs with us, everything changes.\" Big Lou's was a chain of burger places, and their team was coming on Thursday for a demo.",
+    "\"We'll show them the menu, the payments, and the search,\" said Tess. \"All solid stuff.\" \"And the forecast,\" said Grant. The room went quiet.",
+    "The forecast was Nina and Omar's side project. It looked at old orders and told a restaurant how much food to buy for the next day. When it worked, it felt like magic. When it didn't, it told people to order nine hundred onions.",
+    "\"It's a prototype, Grant,\" Omar said. \"It crashes about half the time.\" \"So half the time it doesn't! Come on, our competitors have had menus and payments for years. This is the thing nobody else has.\"",
+    "Nina could see his point, and that was the annoying part. \"If we show it, we have to say that it's not finished,\" she said. \"Sure, sure,\" said Grant, already dialing somebody.",
+    "On Wednesday, Maya came in to help with the slides. She did freelance design for Stockpot a couple of days a week. They rehearsed five times. The forecast crashed twice. \"You need a backup,\" Maya said. \"I always take screenshots of everything. I've been burned before.\"",
+    "So they saved pictures of every step, just in case.",
+    "On Thursday, three people from Big Lou's sat down at the long table. The one in charge was a woman named Denise. She had run kitchens for twenty years, and she looked skeptical before anyone said a word.",
+    "The menu went well. The payments went well. When Nina typed \"tomatos\" and the search found tomatoes anyway, one of the men even smiled.",
+    "\"And now,\" Grant said, \"the future. Our app tells you exactly what to buy for tomorrow. No more waste!\" Nina looked at Omar. Omar looked at the ceiling. She clicked the button.",
+    "The little circle went around and around. Then the screen turned white. \"Interesting,\" Denise said. \"What should I buy? Snow?\"",
+    "Grant opened his mouth, and Nina knew that he was about to say something about the Wi-Fi. \"That's not the Wi-Fi,\" she said before he could start. \"That's us. This part isn't ready yet. It crashes about half the time, and you just saw the wrong half.\"",
+    "Nobody moved. Nina opened Maya's pictures and kept going. \"This is what it looks like when it works. Last month, a place in Waco used it for two weeks and threw away thirty percent less meat. It also told them to buy nine hundred onions, so we're fixing that.\"",
+    "Denise leaned forward. \"When will it be ready?\" \"I don't know yet,\" Nina said. \"I'd say three months, but I'd rather tell you after we test it in more kitchens.\"",
+    "After the meeting, Grant didn't talk for a full five minutes, which was probably another record. \"Well,\" he finally said, \"there go our sixty restaurants.\"",
+    "The phone rang at five. He put it on speaker. \"I've seen four demos this month,\" Denise said. \"Everything was perfect in all of them, and I didn't believe a single one. You're the first people who told me what's broken. Let's start with a pilot in five restaurants. If that works, we'll talk about the other fifty-five.\"",
+    "Grant picked up the big spoon and then held it out to Nina. \"Your deal,\" he said. BONG."
+  ],
+  "glossary": [
+    {
+      "text": "demo",
+      "lemma": "demo",
+      "meaning": "a short show of how a product works",
+      "ru": "демо, показ продукта"
+    },
+    {
+      "text": "chain",
+      "lemma": "chain",
+      "meaning": "a group of restaurants or stores with the same owner",
+      "ru": "сеть"
+    },
+    {
+      "text": "prototype",
+      "lemma": "prototype",
+      "meaning": "an early version made to test an idea",
+      "ru": "прототип"
+    },
+    {
+      "text": "backup",
+      "lemma": "backup",
+      "meaning": "something ready in case the first plan fails",
+      "ru": "запасной вариант"
+    },
+    {
+      "text": "skeptical",
+      "lemma": "skeptical",
+      "meaning": "not easily convinced",
+      "ru": "скептический"
+    },
+    {
+      "text": "deal",
+      "lemma": "deal",
+      "meaning": "a business agreement",
+      "ru": "сделка"
+    },
+    {
+      "text": "pilot",
+      "lemma": "pilot",
+      "meaning": "a small test before the full launch",
+      "ru": "пилотный запуск"
+    },
+    {
+      "text": "competitors",
+      "lemma": "competitor",
+      "meaning": "a company that sells the same kind of thing",
+      "ru": "конкурент"
+    },
+    {
+      "text": "rehearsed",
+      "lemma": "rehearse",
+      "meaning": "practice before you show something",
+      "ru": "репетировать"
+    },
+    {
+      "text": "screenshots",
+      "lemma": "screenshot",
+      "meaning": "a picture of what's on your screen",
+      "ru": "скриншот"
+    },
+    {
+      "text": "in charge",
+      "lemma": "in charge",
+      "meaning": "being the boss of something",
+      "ru": "главный, ответственный"
+    }
+  ],
+  "retell_points": [
+    "Grant wants to show an unfinished feature to a big chain",
+    "Nina and Maya prepare a backup in case it fails",
+    "The demo crashes in front of everybody",
+    "Nina tells the truth, and the customer offers a small pilot"
+  ],
+  "questions": [
+    "Would you tell a big customer that a feature isn't finished?",
+    "How do you prepare for an important presentation?",
+    "When did honesty help you more than looking perfect?"
+  ]
+}
