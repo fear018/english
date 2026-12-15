@@ -10,12 +10,14 @@ import {
   type StoryListResponse,
   type StorySummary,
   type StoryTranslation,
+  type StoryUsefulnessFile,
   type UnitFile,
   type WordListResponse,
   type WordShard,
 } from '@engt/shared';
 import type { GrammarProfileItem } from '../profiles/grammar.js';
 import { storyWordCount } from '../stories/coverage.js';
+import { rankStories } from '../stories/priority.js';
 import { oxfordIndex, storyWordOccurrences } from '../stories/words.js';
 import { cefrIndex, type CefrLevel, type WordlistRow } from '../wordlist/wordlist.js';
 
@@ -26,6 +28,8 @@ export interface StaticInput {
   translations: Map<string, StoryTranslation>;
   /** Story id → current grammar items. */
   grammar: Map<string, StoryGrammarFile['items']>;
+  /** Story id → situation rating 1–3 (stories without one count as 2). */
+  usefulness: StoryUsefulnessFile;
   /** Oxford 5000 rows (their levels win). */
   oxford: WordlistRow[];
   /** CEFR-J / Octanove rows (levels of the other words). */
@@ -46,7 +50,7 @@ function levelMap(rows: WordlistRow[]): Map<string, CefrLevel> {
 /**
  * Every JSON file the web app reads (path under `data/` → content): the story list, each story
  * with its translation, the Words list with a file per first letter, the Grammar list with a file
- * per item. Pure: the same data the API used to serve from the database.
+ * per item. Pure.
  */
 export function buildStaticData(input: StaticInput): Map<string, unknown> {
   const files = new Map<string, unknown>();
@@ -56,9 +60,28 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
   const summaries: StorySummary[] = [];
   const oxfordLevels = levelMap(input.oxford);
   const profileLevels = levelMap(input.profile);
+  const index = oxfordIndex([...oxfordLevels.keys()]);
+  const occurrences = new Map(
+    input.stories.map((story) => [
+      story.id,
+      storyWordOccurrences(story.paragraphs, input.translations.get(story.id) ?? null, index),
+    ]),
+  );
+  const ranks = rankStories(
+    input.stories.map((story) => ({
+      id: story.id,
+      order: story.order,
+      level: story.level,
+      usefulness: input.usefulness[story.id] ?? 2,
+      words: (occurrences.get(story.id) ?? []).map((o) => o.word),
+    })),
+    oxfordLevels,
+  );
   for (const story of input.stories) {
     const unit = units.get(story.unit_id);
     if (!unit) throw new Error(`Story "${story.id}" has an unknown unit "${story.unit_id}"`);
+    const ranked = ranks.get(story.id);
+    if (!ranked) throw new Error(`Story "${story.id}" was not ranked`);
     const summary: StorySummary = {
       id: story.id,
       order: story.order,
@@ -70,6 +93,8 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
       summary: story.summary,
       wordCount: storyWordCount(story.paragraphs),
       glossaryCount: story.glossary.length,
+      priority: ranked.priority,
+      priorityRank: ranked.rank,
       readAt: null,
     };
     summaries.push(summary);
@@ -102,15 +127,9 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
       if (row.pos) current.pos.add(row.pos);
     }
   }
-  const index = oxfordIndex([...byWord.keys()]);
   const refs = new Map<string, LibraryStoryRef[]>();
   for (const story of pathOrder) {
-    const occurrences = storyWordOccurrences(
-      story.paragraphs,
-      input.translations.get(story.id) ?? null,
-      index,
-    );
-    for (const o of occurrences) {
+    for (const o of occurrences.get(story.id) ?? []) {
       const ref: LibraryStoryRef = {
         id: story.id,
         title: story.title,

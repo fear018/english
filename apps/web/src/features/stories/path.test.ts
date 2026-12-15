@@ -14,12 +14,14 @@ function story(id: string, level: StoryLevel, unitOrder: number, order: number, 
     summary: '',
     wordCount: 500,
     glossaryCount: 20,
+    priority: 'medium' as const,
+    priorityRank: order,
     readAt: read ? '2026-12-01T10:00:00.000Z' : null,
   } satisfies StorySummary;
 }
 
 describe('buildReadingPath', () => {
-  it('goes level by level, then by topic block in unit order', () => {
+  it('goes level by level, then by topic block, most useful first', () => {
     const path = buildReadingPath([
       story('c1-food', 'C1', 11, 1),
       story('b2-routine', 'B2', 1, 2),
@@ -30,7 +32,7 @@ describe('buildReadingPath', () => {
     ]);
     expect(path.steps.map((s) => [s.number, s.level, s.block, s.stories.map((x) => x.id)])).toEqual(
       [
-        [1, 'B1', 'Everyday life', ['b1-routine', 'b1-work']],
+        [1, 'B1', 'Everyday life', ['b1-work', 'b1-routine']],
         [2, 'B1', 'People, travel and goals', ['b1-travel']],
         [3, 'B1', 'Memories and the bigger picture', ['b1-future']],
         [4, 'B2', 'Everyday life', ['b2-routine']],

@@ -33,7 +33,7 @@ function blockIndex(unitOrder: number): number {
 
 /**
  * Orders stories into a reading path: level by level (A2 → C1), and inside a level by topic
- * block following the unit order. Empty steps are left out.
+ * block. Inside a block the most useful stories come first. Empty steps are left out.
  */
 export function buildReadingPath(stories: StorySummary[]): ReadingPath {
   const steps: PathStep[] = [];
@@ -41,7 +41,7 @@ export function buildReadingPath(stories: StorySummary[]): ReadingPath {
     TOPIC_BLOCKS.forEach((block, index) => {
       const items = stories
         .filter((s) => s.level === level && blockIndex(s.unitOrder) === index)
-        .sort((a, b) => a.unitOrder - b.unitOrder || a.order - b.order);
+        .sort((a, b) => a.priorityRank - b.priorityRank);
       if (items.length === 0) return;
       steps.push({
         number: steps.length + 1,

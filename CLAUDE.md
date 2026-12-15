@@ -99,10 +99,13 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
   (Oxford words found in each story via `stories/words.ts`: every inflection through
   `lemmaCandidates`, first sentence, token, Russian), `grammar.json` + `grammar/<code>.json`.
   Paths in shared `STATIC_PATHS`; the web app loads them with `api/data.ts` (zod-validated).
+- **Story priority** (pure `stories/priority.ts`, computed by the export): ranks the stories of a
+  level by situation (`curriculum/story-usefulness.json`, 1–3, by hand) and by useful Oxford words
+  not met in higher-ranked stories; thirds of the level = high / medium / low badge.
 - **Pages** (`.github/workflows/pages.yml`, `BASE_PATH=/english/`): `404.html` is a copy of
   `index.html` so deep links work; the router uses `import.meta.env.BASE_URL` as basename.
 - **Web**: three tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,
-  then 4 topic blocks in unit order; "next up" = first story not marked read; marks in
+  then 4 topic blocks, each sorted by `priorityRank`; "next up" = first story not marked read; marks in
   localStorage via `features/stories/read-marks.ts`). Words and Grammar share
   `features/library` (filters, story references with the highlighted part).
 - **Profiles** (`modules/profiles/profiles.ts`, `loadProfiles`): `data/profiles` holds the

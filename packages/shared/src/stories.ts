@@ -68,6 +68,20 @@ export const storyTranslationFileSchema = z
   .strict();
 export type StoryTranslationFile = z.infer<typeof storyTranslationFileSchema>;
 
+/**
+ * File `curriculum/story-usefulness.json`: story id → how likely the reader is to be in such a
+ * situation and talk about it (3 = often: work, money, plans; 1 = rarely). Rated by hand.
+ */
+export const storyUsefulnessFileSchema = z.record(
+  slug,
+  z.union([z.literal(1), z.literal(2), z.literal(3)]),
+);
+export type StoryUsefulnessFile = z.infer<typeof storyUsefulnessFileSchema>;
+
+export const STORY_PRIORITIES = ['high', 'medium', 'low'] as const;
+export const storyPrioritySchema = z.enum(STORY_PRIORITIES);
+export type StoryPriority = z.infer<typeof storyPrioritySchema>;
+
 /* ---------- API ---------- */
 
 export const storySummarySchema = z.object({
@@ -82,6 +96,10 @@ export const storySummarySchema = z.object({
   summary: z.string(),
   wordCount: z.number().int(),
   glossaryCount: z.number().int(),
+  /** How useful the story is compared with the others of its level. */
+  priority: storyPrioritySchema,
+  /** Place by usefulness inside the level (1 = read first). */
+  priorityRank: z.number().int().min(1),
   /** When the reader marked the story as read in this browser (null: not read yet). */
   readAt: z.string().nullable(),
 });

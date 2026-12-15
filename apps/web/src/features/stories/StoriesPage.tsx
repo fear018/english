@@ -1,4 +1,4 @@
-import type { StoryLevel, StorySummary } from '@engt/shared';
+import type { StoryLevel, StoryPriority, StorySummary } from '@engt/shared';
 import { Link } from 'react-router';
 import { useStories } from '../../api/stories';
 import { Button, Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
@@ -19,12 +19,43 @@ export function LevelBadge({ level }: { level: StoryLevel }) {
   );
 }
 
+const PRIORITY_BADGE: Record<StoryPriority, { label: string; style: string; hint: string }> = {
+  high: {
+    label: 'High priority',
+    style: 'bg-rose-100 text-rose-700',
+    hint: 'Read first: common real-life situations and many useful new words',
+  },
+  medium: {
+    label: 'Medium priority',
+    style: 'bg-amber-100 text-amber-800',
+    hint: 'Useful, but less urgent',
+  },
+  low: {
+    label: 'Low priority',
+    style: 'bg-slate-100 text-slate-600',
+    hint: 'Read later: rarer situations, or words you meet in other stories',
+  },
+};
+
+export function PriorityBadge({ priority }: { priority: StoryPriority }) {
+  const badge = PRIORITY_BADGE[priority];
+  return (
+    <span
+      title={badge.hint}
+      className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-semibold ${badge.style}`}
+    >
+      {badge.label}
+    </span>
+  );
+}
+
 function StoryCard({ story }: { story: StorySummary }) {
   return (
     <Link to={`/stories/${story.id}`} className="block">
       <Card className="h-full transition-colors hover:border-indigo-300">
         <div className="flex items-center gap-2 text-xs text-slate-500">
           <LevelBadge level={story.level} />
+          <PriorityBadge priority={story.priority} />
           <span>{story.unitTitle}</span>
           {story.readAt ? <span className="ml-auto text-emerald-700">read ✓</span> : null}
         </div>
@@ -39,8 +70,8 @@ function StoryCard({ story }: { story: StorySummary }) {
 }
 
 /**
- * Graded reading stories as a path: B1, then B2, then C1; inside each level the topics follow
- * the unit order. "Next up" is the first story not marked as read.
+ * Graded reading stories as a path: B1, then B2, then C1; inside each topic block the most
+ * useful stories come first. "Next up" is the first story not marked as read.
  */
 export function StoriesPage() {
   const stories = useStories();
@@ -67,6 +98,7 @@ export function StoriesPage() {
           </div>
           <div className="mt-2 flex items-center gap-2">
             <LevelBadge level={path.next.level} />
+            <PriorityBadge priority={path.next.priority} />
             <h2 className="text-lg font-semibold">{path.next.title}</h2>
           </div>
           <p className="mt-1 text-sm text-slate-600">{path.next.summary}</p>
@@ -82,8 +114,9 @@ export function StoriesPage() {
 
       {path.steps.length > 0 ? (
         <p className="mb-4 text-sm text-slate-500">
-          Go step by step: B1 first, then B2, then C1. Inside each level the topics follow your
-          topic units. Mark a story as read at the end of it.
+          Go step by step: B1 first, then B2, then C1. Inside each step the most useful stories come
+          first: likely real-life situations and words you have not met yet. Mark a story as read at
+          the end of it.
         </p>
       ) : null}
 

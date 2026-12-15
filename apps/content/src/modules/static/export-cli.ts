@@ -3,7 +3,12 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CurriculumError, loadCurriculum } from '../curriculum/loader.js';
 import { loadProfiles } from '../profiles/profiles.js';
-import { loadStories, loadStoryGrammar, loadStoryTranslations } from '../stories/loader.js';
+import {
+  loadStories,
+  loadStoryGrammar,
+  loadStoryTranslations,
+  loadStoryUsefulness,
+} from '../stories/loader.js';
 import { buildStaticData } from './build.js';
 
 const DEFAULT_OUT_DIR = fileURLToPath(new URL('../../../../web/public/data', import.meta.url));
@@ -20,11 +25,13 @@ async function main(): Promise<void> {
   const stories = await loadStories(undefined, new Set(units.map((u) => u.id)));
   const translations = await loadStoryTranslations(stories);
   const grammar = await loadStoryGrammar(stories);
+  const usefulness = await loadStoryUsefulness(stories);
   const files = buildStaticData({
     units,
     stories,
     translations: translations.byId,
     grammar: grammar.byId,
+    usefulness,
     ...(await loadProfiles()),
   });
   await rm(outDir, { recursive: true, force: true });
@@ -37,6 +44,10 @@ async function main(): Promise<void> {
     `[static] ${files.size} files in ${outDir} (${stories.length} stories, ` +
       `${translations.byId.size} translated, ${grammar.byId.size} with grammar)`,
   );
+  const unrated = stories.filter((s) => !(s.id in usefulness)).map((s) => s.id);
+  if (unrated.length > 0) {
+    console.log(`[static] no rating in story-usefulness.json (2 is used): ${unrated.join(', ')}`);
+  }
   for (const [what, ids] of [
     ['translations', translations.stale],
     ['grammar', grammar.stale],

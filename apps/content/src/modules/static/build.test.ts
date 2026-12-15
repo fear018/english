@@ -54,6 +54,7 @@ function build() {
     grammar: new Map([
       ['late', [{ code: 'PAST.simple', sentence: 'She spotted a dog.', match: 'spotted' }]],
     ]),
+    usefulness: { late: 3 },
     oxford: [
       { word: 'spot', pos: 'verb', level: 'B1' },
       { word: 'spot', pos: 'noun', level: 'B2' },
@@ -69,7 +70,14 @@ describe('buildStaticData', () => {
     const files = build();
     expect(files.get('stories.json')).toMatchObject({
       stories: [
-        { id: 'late', unitTitle: 'My day', unitOrder: 1, wordCount: 4, readAt: null },
+        {
+          id: 'late',
+          unitTitle: 'My day',
+          unitOrder: 1,
+          wordCount: 4,
+          priorityRank: 1,
+          readAt: null,
+        },
         { id: 'hard' },
       ],
     });

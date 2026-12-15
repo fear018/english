@@ -1,11 +1,12 @@
 # Curriculum
 
-| Folder                | What                                                                    | Made by                  |
-| --------------------- | ----------------------------------------------------------------------- | ------------------------ |
-| `units/`              | 20 topic units: `id`, `order`, `title`, `level`, `conversation_topics`  | by hand                  |
-| `stories/`            | Reading stories (`storyFileSchema` in `packages/shared/src/stories.ts`) | `pnpm stories:generate`  |
-| `story-translations/` | Russian for every sentence and word of each story, in context           | `pnpm stories:translate` |
-| `story-grammar/`      | Grammar profile items each story uses, with the example sentence        | `pnpm stories:grammar`   |
+| Folder                  | What                                                                    | Made by                  |
+| ----------------------- | ----------------------------------------------------------------------- | ------------------------ |
+| `units/`                | 20 topic units: `id`, `order`, `title`, `level`, `conversation_topics`  | by hand                  |
+| `stories/`              | Reading stories (`storyFileSchema` in `packages/shared/src/stories.ts`) | `pnpm stories:generate`  |
+| `story-translations/`   | Russian for every sentence and word of each story, in context           | `pnpm stories:translate` |
+| `story-grammar/`        | Grammar profile items each story uses, with the example sentence        | `pnpm stories:grammar`   |
+| `story-usefulness.json` | Story id → 1–3: how likely you are to be in that situation              | by hand                  |
 
 `pnpm static:export` (run by `pnpm dev` and `pnpm build`) turns everything into the JSON the site
 reads. The three content scripts call Claude and need `ANTHROPIC_API_KEY` in `.env`; nothing
@@ -18,3 +19,5 @@ else does.
   right away.
 - **Translations and grammar** are tied to the story text. After a story is edited its old files
   are ignored (stale) until `pnpm stories:translate` / `pnpm stories:grammar` run again.
+- **Usefulness** ratings give half of a story's priority badge; the other half is computed from the
+  useful words no higher-ranked story has had. Stories without a rating count as 2.

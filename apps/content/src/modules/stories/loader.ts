@@ -5,9 +5,11 @@ import {
   storyFileSchema,
   storyGrammarFileSchema,
   storyTranslationFileSchema,
+  storyUsefulnessFileSchema,
   type StoryFile,
   type StoryGrammarFile,
   type StoryTranslation,
+  type StoryUsefulnessFile,
 } from '@engt/shared';
 import { CurriculumError } from '../curriculum/loader.js';
 import { storyTextHash } from './grammar.js';
@@ -155,4 +157,35 @@ export async function loadStoryGrammar(
   }
   if (problems.length > 0) throw new CurriculumError(problems);
   return { byId, stale };
+}
+
+export const DEFAULT_USEFULNESS_FILE = fileURLToPath(
+  new URL('../../../../../curriculum/story-usefulness.json', import.meta.url),
+);
+
+/** Reads the hand-made usefulness ratings. Ratings of unknown stories are an error. */
+export async function loadStoryUsefulness(
+  stories: StoryFile[],
+  path: string = DEFAULT_USEFULNESS_FILE,
+): Promise<StoryUsefulnessFile> {
+  const name = 'story-usefulness.json';
+  let raw: unknown;
+  try {
+    raw = JSON.parse(await readFile(path, 'utf8'));
+  } catch (error) {
+    throw new CurriculumError([
+      `${name}: ${error instanceof Error ? error.message : 'could not be read'}`,
+    ]);
+  }
+  const parsed = storyUsefulnessFileSchema.safeParse(raw);
+  if (!parsed.success) {
+    throw new CurriculumError(
+      parsed.error.issues.map((i) => `${name}: ${i.path.join('.') || '(root)'}: ${i.message}`),
+    );
+  }
+  const ids = new Set(stories.map((s) => s.id));
+  const unknown = Object.keys(parsed.data).filter((id) => !ids.has(id));
+  if (unknown.length > 0)
+    throw new CurriculumError(unknown.map((id) => `${name}: no story "${id}"`));
+  return parsed.data;
 }
