@@ -1,16 +1,32 @@
 import { STORY_LEVELS, type StoryLevel, type StorySummary } from '@engt/shared';
 
-/**
- * Topic blocks of the reading path, in path order. A block holds the units from `firstUnit` to
- * `lastUnit`. A serial (one ongoing story with the same characters) is read in story order.
- */
+/** The two story tabs: separate everyday stories, and the serial about a tech company. */
+export type StoryCollection = 'everyday' | 'it';
+
+/** Unit of the tech company serial. */
+const IT_UNIT_ID = 'tech-company';
+
+/** Topic blocks of the everyday path, in the same order as the topic units. */
 export const TOPIC_BLOCKS = [
-  { title: 'Life at a tech company', firstUnit: 21, lastUnit: 21, serial: true },
-  { title: 'Everyday life', firstUnit: 1, lastUnit: 5, serial: false },
-  { title: 'People, travel and goals', firstUnit: 6, lastUnit: 10, serial: false },
-  { title: 'Free time and interests', firstUnit: 11, lastUnit: 16, serial: false },
-  { title: 'Memories and the bigger picture', firstUnit: 17, lastUnit: 20, serial: false },
+  { title: 'Everyday life', lastUnit: 5 },
+  { title: 'People, travel and goals', lastUnit: 10 },
+  { title: 'Free time and interests', lastUnit: 16 },
+  { title: 'Memories and the bigger picture', lastUnit: Number.POSITIVE_INFINITY },
 ] as const;
+
+export function storyCollection(story: Pick<StorySummary, 'unitId'>): StoryCollection {
+  return story.unitId === IT_UNIT_ID ? 'it' : 'everyday';
+}
+
+/** Page (menu tab) that lists the stories of a collection. */
+export const COLLECTION_PATH: Record<StoryCollection, string> = {
+  everyday: '/stories',
+  it: '/it-stories',
+};
+
+export function storyPath(story: Pick<StorySummary, 'id' | 'unitId'>): string {
+  return `${COLLECTION_PATH[storyCollection(story)]}/${story.id}`;
+}
 
 export interface PathStep {
   /** 1-based step number along the whole path. */
@@ -31,30 +47,53 @@ export interface ReadingPath {
 }
 
 function blockIndex(unitOrder: number): number {
-  const index = TOPIC_BLOCKS.findIndex((b) => unitOrder >= b.firstUnit && unitOrder <= b.lastUnit);
-  return index === -1 ? TOPIC_BLOCKS.length - 1 : index;
+  return TOPIC_BLOCKS.findIndex((b) => unitOrder <= b.lastUnit);
+}
+
+/** Groups the stories of one level into the blocks of their collection, in reading order. */
+function levelBlocks(
+  stories: StorySummary[],
+  collection: StoryCollection,
+): { title: string; stories: StorySummary[] }[] {
+  if (collection === 'it') {
+    return [
+      { title: 'Life at a tech company', stories: [...stories].sort((a, b) => a.order - b.order) },
+    ];
+  }
+  return TOPIC_BLOCKS.map((block, index) => ({
+    title: block.title,
+    stories: stories
+      .filter((s) => blockIndex(s.unitOrder) === index)
+      .sort((a, b) => a.priorityRank - b.priorityRank),
+  }));
 }
 
 /**
- * Orders stories into a reading path: level by level (A2 → C1), and inside a level by topic
- * block. Inside a block the most useful stories come first, except in a serial. Empty steps are left out.
+ * Orders the stories of a collection into a reading path, level by level (A2 → C1). Everyday
+ * stories go by topic block, the most useful first; the IT serial goes in story order. Empty
+ * steps are left out.
  */
-export function buildReadingPath(stories: StorySummary[]): ReadingPath {
+export function buildReadingPath(
+  stories: StorySummary[],
+  collection: StoryCollection,
+): ReadingPath {
   const steps: PathStep[] = [];
+  const own = stories.filter((s) => storyCollection(s) === collection);
   for (const level of STORY_LEVELS) {
-    TOPIC_BLOCKS.forEach((block, index) => {
-      const items = stories
-        .filter((s) => s.level === level && blockIndex(s.unitOrder) === index)
-        .sort((a, b) => (block.serial ? a.order - b.order : a.priorityRank - b.priorityRank));
-      if (items.length === 0) return;
+    const blocks = levelBlocks(
+      own.filter((s) => s.level === level),
+      collection,
+    );
+    for (const block of blocks) {
+      if (block.stories.length === 0) continue;
       steps.push({
         number: steps.length + 1,
         level,
         block: block.title,
-        stories: items,
-        read: items.filter((s) => s.readAt !== null).length,
+        stories: block.stories,
+        read: block.stories.filter((s) => s.readAt !== null).length,
       });
-    });
+    }
   }
   for (const step of steps) {
     const next = step.stories.find((s) => s.readAt === null);

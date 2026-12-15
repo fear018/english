@@ -2,7 +2,7 @@ import type { StoryLevel, StoryPriority, StorySummary } from '@engt/shared';
 import { Link } from 'react-router';
 import { useStories } from '../../api/stories';
 import { Button, Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
-import { buildReadingPath } from './path';
+import { buildReadingPath, storyPath, type StoryCollection } from './path';
 
 const LEVEL_STYLE: Record<StoryLevel, string> = {
   A2: 'bg-emerald-100 text-emerald-700',
@@ -51,7 +51,7 @@ export function PriorityBadge({ priority }: { priority: StoryPriority }) {
 
 function StoryCard({ story }: { story: StorySummary }) {
   return (
-    <Link to={`/stories/${story.id}`} className="block">
+    <Link to={storyPath(story)} className="block">
       <Card className="h-full transition-colors hover:border-indigo-300">
         <div className="flex items-center gap-2 text-xs text-slate-500">
           <LevelBadge level={story.level} />
@@ -69,23 +69,41 @@ function StoryCard({ story }: { story: StorySummary }) {
   );
 }
 
+const COLLECTION_TEXT: Record<
+  StoryCollection,
+  { title: string; subtitle: string; howToRead: string }
+> = {
+  everyday: {
+    title: 'Stories',
+    subtitle:
+      'Short everyday stories with the Oxford 5000 words. Tap any word to see it in Russian.',
+    howToRead:
+      'Go step by step: B1 first, then B2, then C1. Inside each step the most useful stories come first: likely real-life situations and words you have not met yet. Mark a story as read at the end of it.',
+  },
+  it: {
+    title: 'IT Stories',
+    subtitle:
+      'One year at a small tech startup: engineers, managers, meetings and things that break. Tap any word to see it in Russian.',
+    howToRead:
+      'This is one continuing story with the same people, so read it in order: B1 first, then B2. Mark a story as read at the end of it.',
+  },
+};
+
 /**
- * Graded reading stories as a path: B1, then B2, then C1; inside each topic block the most
- * useful stories come first. "Next up" is the first story not marked as read.
+ * Graded reading stories of one collection as a path, level by level (see `buildReadingPath`).
+ * "Next up" is the first story not marked as read.
  */
-export function StoriesPage() {
+export function StoriesPage({ collection }: { collection: StoryCollection }) {
   const stories = useStories();
-  const path = buildReadingPath(stories.data?.stories ?? []);
+  const path = buildReadingPath(stories.data?.stories ?? [], collection);
+  const text = COLLECTION_TEXT[collection];
 
   return (
     <>
-      <PageHeader
-        title="Stories"
-        subtitle="Short everyday stories with the Oxford 5000 words. Tap any word to see it in Russian."
-      />
+      <PageHeader title={text.title} subtitle={text.subtitle} />
       {stories.isLoading ? <Spinner /> : null}
       {stories.error ? <ErrorMessage error={stories.error} /> : null}
-      {stories.data && stories.data.stories.length === 0 ? (
+      {stories.data && path.steps.length === 0 ? (
         <EmptyState title="No stories yet">
           Generate some with pnpm stories:generate, then run pnpm static:export.
         </EmptyState>
@@ -102,23 +120,18 @@ export function StoriesPage() {
             <h2 className="text-lg font-semibold">{path.next.title}</h2>
           </div>
           <p className="mt-1 text-sm text-slate-600">{path.next.summary}</p>
-          <Link to={`/stories/${path.next.id}`} className="mt-3 inline-block">
+          <Link to={storyPath(path.next)} className="mt-3 inline-block">
             <Button>Read it</Button>
           </Link>
         </Card>
-      ) : stories.data && stories.data.stories.length > 0 ? (
+      ) : path.steps.length > 0 ? (
         <Card className="mb-6 text-sm text-emerald-700">
           You read every story. Nice work! Pick any one to read again.
         </Card>
       ) : null}
 
       {path.steps.length > 0 ? (
-        <p className="mb-4 text-sm text-slate-500">
-          Go step by step: B1 first, then B2, then C1. Inside each step the most useful stories come
-          first: likely real-life situations and words you have not met yet. &ldquo;Life at a tech
-          company&rdquo; is one continuing story, so read it in order. Mark a story as read at the
-          end of it.
-        </p>
+        <p className="mb-4 text-sm text-slate-500">{text.howToRead}</p>
       ) : null}
 
       <div className="space-y-3">

@@ -2,6 +2,7 @@ import { NavLink, Outlet } from 'react-router';
 
 const NAV_ITEMS = [
   { to: '/stories', label: 'Stories', end: false },
+  { to: '/it-stories', label: 'IT Stories', end: false },
   { to: '/words', label: 'Words', end: false },
   { to: '/grammar', label: 'Grammar', end: false },
 ] as const;
@@ -12,7 +13,7 @@ export function Layout() {
       <aside className="flex w-56 shrink-0 flex-col border-r border-slate-200 bg-white px-4 py-6">
         <div className="mb-8 px-2">
           <div className="text-lg font-semibold tracking-tight">English Stories</div>
-          <div className="text-xs text-slate-500">Stories · Words · Grammar</div>
+          <div className="text-xs text-slate-500">Stories · IT Stories · Words · Grammar</div>
         </div>
         <nav className="flex flex-1 flex-col gap-1">
           {NAV_ITEMS.map((item) => (

@@ -7,8 +7,9 @@ any word or sentence, plus two reference tabs:
 
 - **Stories** — tap any word to see it in Russian as it's meant in that sentence (with the phrase
   it belongs to, like "figure out"); select a sentence to translate it. The stories are laid out
-  as a path (B1, then B2, then C1; topic blocks inside each level, the tech serial first). Mark a story as read and
+  as a path (B1, then B2, then C1; four topic blocks per level). Mark a story as read and
   "Next up" moves on.
+- **IT Stories** — the serial about a tech startup, read in order, in the same reader.
 - **Words** — every Oxford 5000 word with its level, its Russian meaning and the stories it
   appears in (the sentence with the word highlighted). Search, filter by level, or show the words
   that are not in any story yet.

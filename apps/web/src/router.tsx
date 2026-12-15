@@ -13,8 +13,10 @@ export const router = createBrowserRouter(
       element: <Layout />,
       children: [
         { index: true, element: <Navigate to="/stories" replace /> },
-        { path: 'stories', element: <StoriesPage /> },
+        { path: 'stories', element: <StoriesPage key="everyday" collection="everyday" /> },
         { path: 'stories/:storyId', element: <StoryReaderPage /> },
+        { path: 'it-stories', element: <StoriesPage key="it" collection="it" /> },
+        { path: 'it-stories/:storyId', element: <StoryReaderPage /> },
         { path: 'words', element: <WordsPage /> },
         { path: 'grammar', element: <GrammarPage /> },
         { path: '*', element: <NotFoundPage /> },
