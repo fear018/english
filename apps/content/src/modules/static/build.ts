@@ -9,6 +9,7 @@ import {
   type StoryGrammarFile,
   type StoryListResponse,
   type StorySummary,
+  type StoryTopicsFile,
   type StoryTranslation,
   type StoryUsefulnessFile,
   type UnitFile,
@@ -30,6 +31,8 @@ export interface StaticInput {
   grammar: Map<string, StoryGrammarFile['items']>;
   /** Story id → situation rating 1–3 (stories without one count as 2). */
   usefulness: StoryUsefulnessFile;
+  /** Story id → main topic (stories without one get no topic badge). */
+  topics: StoryTopicsFile;
   /** Oxford 5000 rows (their levels win). */
   oxford: WordlistRow[];
   /** CEFR-J / Octanove rows (levels of the other words). */
@@ -91,6 +94,7 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
       unitTitle: unit.title,
       unitOrder: unit.order,
       summary: story.summary,
+      topic: input.topics[story.id] ?? null,
       wordCount: storyWordCount(story.paragraphs),
       glossaryCount: story.glossary.length,
       priority: ranked.priority,

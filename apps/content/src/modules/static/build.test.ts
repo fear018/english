@@ -55,6 +55,7 @@ function build() {
       ['late', [{ code: 'PAST.simple', sentence: 'She spotted a dog.', match: 'spotted' }]],
     ]),
     usefulness: { late: 3 },
+    topics: { late: 'nature' },
     oxford: [
       { word: 'spot', pos: 'verb', level: 'B1' },
       { word: 'spot', pos: 'noun', level: 'B2' },
@@ -74,11 +75,12 @@ describe('buildStaticData', () => {
           id: 'late',
           unitTitle: 'My day',
           unitOrder: 1,
+          topic: 'nature',
           wordCount: 4,
           priorityRank: 1,
           readAt: null,
         },
-        { id: 'hard' },
+        { id: 'hard', topic: null },
       ],
     });
     expect(files.get('stories/late.json')).toMatchObject({

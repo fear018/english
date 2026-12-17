@@ -82,6 +82,39 @@ export const STORY_PRIORITIES = ['high', 'medium', 'low'] as const;
 export const storyPrioritySchema = z.enum(STORY_PRIORITIES);
 export type StoryPriority = z.infer<typeof storyPrioritySchema>;
 
+/** What a story is about (the topic badge). */
+export const STORY_TOPICS = [
+  'work',
+  'business',
+  'money',
+  'technology',
+  'learning',
+  'communication',
+  'life',
+  'habits',
+  'health',
+  'family',
+  'people',
+  'childhood',
+  'home',
+  'food',
+  'things',
+  'travel',
+  'leisure',
+  'art',
+  'sports',
+  'holidays',
+  'nature',
+  'media',
+  'society',
+] as const;
+export const storyTopicSchema = z.enum(STORY_TOPICS);
+export type StoryTopic = z.infer<typeof storyTopicSchema>;
+
+/** File `curriculum/story-topics.json`: story id → its main topic, chosen by hand. */
+export const storyTopicsFileSchema = z.record(slug, storyTopicSchema);
+export type StoryTopicsFile = z.infer<typeof storyTopicsFileSchema>;
+
 /* ---------- API ---------- */
 
 export const storySummarySchema = z.object({
@@ -94,6 +127,8 @@ export const storySummarySchema = z.object({
   /** Order of the story's unit (topic order of the reading path). */
   unitOrder: z.number().int(),
   summary: z.string(),
+  /** Main topic; null when `story-topics.json` has none for the story yet. */
+  topic: storyTopicSchema.nullable(),
   wordCount: z.number().int(),
   glossaryCount: z.number().int(),
   /** How useful the story is compared with the others of its level. */

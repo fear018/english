@@ -1,4 +1,4 @@
-import type { StoryLevel, StoryPriority, StorySummary } from '@engt/shared';
+import type { StoryLevel, StoryPriority, StorySummary, StoryTopic } from '@engt/shared';
 import { Link } from 'react-router';
 import { useStories } from '../../api/stories';
 import { Button, Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
@@ -49,6 +49,42 @@ export function PriorityBadge({ priority }: { priority: StoryPriority }) {
   );
 }
 
+const TOPIC_LABEL: Record<StoryTopic, string> = {
+  work: 'Work',
+  business: 'Business',
+  money: 'Money & shopping',
+  technology: 'Technology',
+  learning: 'Learning',
+  communication: 'Communication',
+  life: 'Life & choices',
+  habits: 'Habits & time',
+  health: 'Health',
+  family: 'Family',
+  people: 'Friends & neighbors',
+  childhood: 'Childhood',
+  home: 'Home & city',
+  food: 'Food',
+  things: 'Things & gifts',
+  travel: 'Travel',
+  leisure: 'Free time',
+  art: 'Art & culture',
+  sports: 'Sports',
+  holidays: 'Holidays & parties',
+  nature: 'Nature & animals',
+  media: 'News & media',
+  society: 'Society',
+};
+
+/** What the story is about; nothing when the story has no topic yet. */
+export function TopicBadge({ topic }: { topic: StoryTopic | null }) {
+  if (!topic) return null;
+  return (
+    <span className="shrink-0 rounded-full bg-teal-100 px-2 py-0.5 text-xs font-semibold text-teal-800">
+      {TOPIC_LABEL[topic]}
+    </span>
+  );
+}
+
 function StoryCard({ story }: { story: StorySummary }) {
   return (
     <Link to={storyPath(story)} className="block">
@@ -56,8 +92,8 @@ function StoryCard({ story }: { story: StorySummary }) {
         <div className="flex items-center gap-2 text-xs text-slate-500">
           <LevelBadge level={story.level} />
           <PriorityBadge priority={story.priority} />
-          <span>{story.unitTitle}</span>
-          {story.readAt ? <span className="ml-auto text-emerald-700">read ✓</span> : null}
+          <TopicBadge topic={story.topic} />
+          {story.readAt ? <span className="ml-auto shrink-0 text-emerald-700">read ✓</span> : null}
         </div>
         <h2 className="mt-2 text-lg font-semibold">{story.title}</h2>
         <p className="mt-1 text-sm text-slate-500">{story.summary}</p>
@@ -124,6 +160,7 @@ export function StoriesPage({ collection }: { collection: StoryCollection }) {
           <div className="mt-2 flex items-center gap-2">
             <LevelBadge level={path.next.level} />
             <PriorityBadge priority={path.next.priority} />
+            <TopicBadge topic={path.next.topic} />
             <h2 className="text-lg font-semibold">{path.next.title}</h2>
           </div>
           <p className="mt-1 text-sm text-slate-600">{path.next.summary}</p>

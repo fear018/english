@@ -102,6 +102,8 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
 - **Story priority** (pure `stories/priority.ts`, computed by the export): ranks the stories of a
   level by situation (`curriculum/story-usefulness.json`, 1–3, by hand) and by useful Oxford words
   not met in higher-ranked stories; thirds of the level = high / medium / low badge.
+- **Story topic** (`curriculum/story-topics.json`, one of shared `STORY_TOPICS`, by hand): the topic
+  badge of a story. A new story needs an entry there; without one the export warns, no badge.
 - **Pages** (`.github/workflows/pages.yml`, `BASE_PATH=/english/`): `404.html` is a copy of
   `index.html` so deep links work; the router uses `import.meta.env.BASE_URL` as basename.
 - **Web**: five tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,

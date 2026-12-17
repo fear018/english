@@ -4,13 +4,16 @@ import { fileURLToPath } from 'node:url';
 import {
   storyFileSchema,
   storyGrammarFileSchema,
+  storyTopicsFileSchema,
   storyTranslationFileSchema,
   storyUsefulnessFileSchema,
   type StoryFile,
   type StoryGrammarFile,
+  type StoryTopicsFile,
   type StoryTranslation,
   type StoryUsefulnessFile,
 } from '@engt/shared';
+import type { z } from 'zod';
 import { CurriculumError } from '../curriculum/loader.js';
 import { storyTextHash } from './grammar.js';
 import { isTranslationCurrent } from './translation.js';
@@ -159,25 +162,23 @@ export async function loadStoryGrammar(
   return { byId, stale };
 }
 
-export const DEFAULT_USEFULNESS_FILE = fileURLToPath(
-  new URL('../../../../../curriculum/story-usefulness.json', import.meta.url),
-);
+const CURRICULUM_DIR = fileURLToPath(new URL('../../../../../curriculum', import.meta.url));
 
-/** Reads the hand-made usefulness ratings. Ratings of unknown stories are an error. */
-export async function loadStoryUsefulness(
+/** Reads a hand-made `story id → value` file. Entries of unknown stories are an error. */
+async function loadByStoryId<T>(
+  name: string,
+  schema: z.ZodType<Record<string, T>>,
   stories: StoryFile[],
-  path: string = DEFAULT_USEFULNESS_FILE,
-): Promise<StoryUsefulnessFile> {
-  const name = 'story-usefulness.json';
+): Promise<Record<string, T>> {
   let raw: unknown;
   try {
-    raw = JSON.parse(await readFile(path, 'utf8'));
+    raw = JSON.parse(await readFile(join(CURRICULUM_DIR, name), 'utf8'));
   } catch (error) {
     throw new CurriculumError([
       `${name}: ${error instanceof Error ? error.message : 'could not be read'}`,
     ]);
   }
-  const parsed = storyUsefulnessFileSchema.safeParse(raw);
+  const parsed = schema.safeParse(raw);
   if (!parsed.success) {
     throw new CurriculumError(
       parsed.error.issues.map((i) => `${name}: ${i.path.join('.') || '(root)'}: ${i.message}`),
@@ -188,4 +189,14 @@ export async function loadStoryUsefulness(
   if (unknown.length > 0)
     throw new CurriculumError(unknown.map((id) => `${name}: no story "${id}"`));
   return parsed.data;
+}
+
+/** The hand-made usefulness ratings. */
+export function loadStoryUsefulness(stories: StoryFile[]): Promise<StoryUsefulnessFile> {
+  return loadByStoryId('story-usefulness.json', storyUsefulnessFileSchema, stories);
+}
+
+/** The hand-made main topic of each story. */
+export function loadStoryTopics(stories: StoryFile[]): Promise<StoryTopicsFile> {
+  return loadByStoryId('story-topics.json', storyTopicsFileSchema, stories);
 }
