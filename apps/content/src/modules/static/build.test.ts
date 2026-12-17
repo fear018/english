@@ -85,6 +85,8 @@ describe('buildStaticData', () => {
       paragraphs: ['She spotted a dog.'],
       glossary: [{ lemma: 'spot', level: 'B1' }],
       translation: [[{ ru: 'Она заметила собаку.' }]],
+      retellPoints: ['a', 'b', 'c'],
+      questions: ['q1', 'q2'],
     });
     expect(files.get('stories/hard.json')).toMatchObject({ translation: null });
   });

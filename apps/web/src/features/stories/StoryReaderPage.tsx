@@ -37,6 +37,29 @@ function MarkRead({
   );
 }
 
+/** Plan for retelling the story out loud, and questions to answer about your own life. */
+function SpeakingCard({ points, questions }: { points: string[]; questions: string[] }) {
+  return (
+    <Card className="mt-6">
+      <h2 className="font-semibold">Retell it out loud</h2>
+      <p className="mt-1 text-sm text-slate-500">
+        Don&apos;t look at the text. Say two or three sentences for each point.
+      </p>
+      <ol className="mt-3 list-decimal space-y-1.5 pl-5">
+        {points.map((point) => (
+          <li key={point}>{point}</li>
+        ))}
+      </ol>
+      <h2 className="mt-6 font-semibold">Now talk about yourself</h2>
+      <ul className="mt-3 list-disc space-y-1.5 pl-5">
+        {questions.map((question) => (
+          <li key={question}>{question}</li>
+        ))}
+      </ul>
+    </Card>
+  );
+}
+
 /** Read a story: tap a word or select text to see it in Russian, then mark it as read. */
 export function StoryReaderPage() {
   const { storyId } = useParams();
@@ -73,6 +96,8 @@ export function StoryReaderPage() {
       <Card>
         <StoryText paragraphs={data.paragraphs} translation={data.translation} />
       </Card>
+
+      <SpeakingCard points={data.retellPoints} questions={data.questions} />
 
       <MarkRead storyId={data.id} readAt={data.readAt} listPath={listPath} />
 

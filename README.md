@@ -8,7 +8,8 @@ any word or sentence, plus two reference tabs:
 - **Stories** — tap any word to see it in Russian as it's meant in that sentence (with the phrase
   it belongs to, like "figure out"); select a sentence to translate it. The stories are laid out
   as a path (B1, then B2, then C1; four topic blocks per level). Mark a story as read and
-  "Next up" moves on.
+  "Next up" moves on. Under every text there is a plan for retelling it out loud and questions to
+  answer.
 - **Storytelling** — first-person talks about work, moving, money, people and habits, with an
   opinion in each: models for telling your own story out loud. Same reader.
 - **IT Stories** — the serial about a tech startup, read in order, in the same reader.

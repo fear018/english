@@ -106,6 +106,8 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
         return { ...g, level: oxfordLevels.get(lemma) ?? profileLevels.get(lemma) ?? null };
       }),
       translation: input.translations.get(story.id) ?? null,
+      retellPoints: story.retell_points,
+      questions: story.questions,
     };
     files.set(STATIC_PATHS.story(story.id), detail);
   }

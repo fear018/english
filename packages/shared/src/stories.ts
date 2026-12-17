@@ -113,5 +113,9 @@ export const storyDetailSchema = storySummarySchema.extend({
   glossary: z.array(storyGlossEntrySchema.extend({ level: cefrLevelSchema.nullable() })),
   /** Precomputed reader translation; null until `pnpm stories:translate` ran for this story. */
   translation: storyTranslationSchema.nullable(),
+  /** Main points for retelling the story out loud. */
+  retellPoints: z.array(z.string()),
+  /** Questions to answer out loud after the retelling. */
+  questions: z.array(z.string()),
 });
 export type StoryDetail = z.infer<typeof storyDetailSchema>;
