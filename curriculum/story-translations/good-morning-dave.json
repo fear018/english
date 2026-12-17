@@ -1,0 +1,822 @@
+{
+ "id": "good-morning-dave",
+ "paragraphs": [
+  [
+   {
+    "text": "For about a year my apartment was smarter than me.",
+    "ru": "Около года моя квартира была умнее меня.",
+    "words": {
+     "for": "для",
+     "about": "около",
+     "year": "года",
+     "my": "моя",
+     "apartment": "квартира",
+     "was": "была",
+     "smarter": "умнее",
+     "than": "чем",
+     "me": "меня"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It began with one light bulb.",
+    "ru": "Началось всё с одной лампочки.",
+    "words": {
+     "it": "это",
+     "began": "начал",
+     "with": "с",
+     "one": "одной",
+     "light": "лампочки",
+     "bulb": "лампочки"
+    },
+    "phrases": [
+     {
+      "text": "light bulb",
+      "ru": "лампочка"
+     },
+     {
+      "text": "began with",
+      "ru": "началось с"
+     }
+    ]
+   },
+   {
+    "text": "You could turn it on from your phone, and I showed it to everybody who came in, and they all asked what was wrong with the switch.",
+    "ru": "Её можно было включить с телефона, я показывал её всем гостям, и все спрашивали, чем плох выключатель.",
+    "words": {
+     "you": "ты",
+     "could": "могла",
+     "turn": "включить",
+     "it": "её",
+     "on": "на",
+     "from": "с",
+     "your": "твой",
+     "phone": "телефона",
+     "and": "и",
+     "i": "я",
+     "showed": "показывал",
+     "to": "(частица)",
+     "everybody": "все",
+     "who": "кто",
+     "came": "входил",
+     "in": "в",
+     "they": "они",
+     "all": "все",
+     "asked": "спрашивали",
+     "what": "что",
+     "was": "было",
+     "wrong": "плох",
+     "with": "с",
+     "switch": "выключатель"
+    },
+    "phrases": [
+     {
+      "text": "turn it on",
+      "ru": "включить её"
+     },
+     {
+      "text": "came in",
+      "ru": "входили"
+     },
+     {
+      "text": "wrong with",
+      "ru": "не так с"
+     }
+    ]
+   },
+   {
+    "text": "After that I got a smart lock, a smart thermostat, and a kettle with its own password.",
+    "ru": "Потом появились умный замок, умный термостат и чайник с собственным паролем.",
+    "words": {
+     "after": "потом",
+     "that": "это",
+     "i": "я",
+     "got": "появились",
+     "smart": "умный",
+     "lock": "замок",
+     "thermostat": "термостат",
+     "and": "и",
+     "kettle": "чайник",
+     "with": "с",
+     "its": "свою",
+     "own": "собственным",
+     "password": "паролем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The whole set-up had one elegant interface, and a voice that said good morning to me.",
+    "ru": "У всего этого был один элегантный интерфейс и голос, который желал мне доброго утра.",
+    "words": {
+     "whole": "всего",
+     "set-up": "устройство",
+     "had": "был",
+     "one": "один",
+     "elegant": "элегантный",
+     "interface": "интерфейс",
+     "and": "и",
+     "voice": "голос",
+     "that": "этого",
+     "said": "говорил",
+     "good": "доброго",
+     "morning": "утра",
+     "to": "(частица)",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "good morning",
+      "ru": "доброе утро"
+     }
+    ]
+   },
+   {
+    "text": "I'd spent nine hundred dollars to avoid getting off the couch.",
+    "ru": "Я потратил девятьсот долларов, чтобы не вставать с дивана.",
+    "words": {
+     "i'd": "я",
+     "spent": "потратил",
+     "nine": "девятьсот",
+     "hundred": "сот",
+     "dollars": "долларов",
+     "to": "(частица)",
+     "avoid": "не",
+     "getting": "вставать",
+     "off": "с",
+     "couch": "дивана"
+    },
+    "phrases": [
+     {
+      "text": "getting off",
+      "ru": "вставать с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then one night in January there was an update.",
+    "ru": "А потом однажды ночью в январе вышло обновление.",
+    "words": {
+     "then": "потом",
+     "one": "однажды",
+     "night": "ночью",
+     "in": "в",
+     "january": "январе",
+     "there": "там",
+     "was": "был",
+     "update": "обновление"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I woke up at three because I was cold, and I said, \"Turn on the heat.\" And the voice said, \"Good morning, Dave.\"",
+    "ru": "В три часа я проснулся от холода и сказал: «Включи отопление». А голос сказал: «Доброе утро, Дэйв».",
+    "words": {
+     "i": "я",
+     "woke": "проснулся",
+     "up": "(частица)",
+     "at": "в",
+     "three": "три",
+     "because": "потому что",
+     "was": "(вспом. глагол)",
+     "cold": "холода",
+     "and": "и",
+     "said": "сказал",
+     "turn": "включи",
+     "on": "в",
+     "heat": "отопление",
+     "voice": "голос",
+     "good": "доброе",
+     "morning": "утро",
+     "dave": "Дэйв"
+    },
+    "phrases": [
+     {
+      "text": "woke up",
+      "ru": "проснулся"
+     },
+     {
+      "text": "turn on",
+      "ru": "включи"
+     },
+     {
+      "text": "good morning",
+      "ru": "доброе утро"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "My name isn't Dave.",
+    "ru": "Меня зовут не Дэйв.",
+    "words": {
+     "my": "мой",
+     "name": "зовут",
+     "isn't": "не",
+     "dave": "Дэйв"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I've never met a Dave.",
+    "ru": "У меня нет ни одного знакомого Дэйва.",
+    "words": {
+     "i've": "у меня",
+     "never": "никогда не",
+     "met": "встретил",
+     "dave": "Дэйва"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I explained this, very explicitly, and it told me that it didn't recognize my voice and that the activation of night security was complete.",
+    "ru": "Я объяснил это предельно ясно, а он сообщил, что не узнаёт мой голос и что активация ночной охраны завершена.",
+    "words": {
+     "i": "я",
+     "explained": "объяснил",
+     "this": "это",
+     "very": "очень",
+     "explicitly": "прямо, явно",
+     "and": "и",
+     "it": "это",
+     "told": "сообщил",
+     "me": "мне",
+     "that": "это",
+     "didn't": "не",
+     "recognize": "узнаёт",
+     "my": "мой",
+     "voice": "голос",
+     "activation": "включение",
+     "of": "(частица)",
+     "night": "ночной",
+     "security": "охраны",
+     "was": "был",
+     "complete": "завершена"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The lights went out.",
+    "ru": "Свет погас.",
+    "words": {
+     "lights": "свет",
+     "went": "погас",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "went out",
+      "ru": "погас"
+     }
+    ]
+   },
+   {
+    "text": "The door locked.",
+    "ru": "Дверь заперлась.",
+    "words": {
+     "door": "дверь",
+     "locked": "заперлась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The kettle, for some reason, began to boil.",
+    "ru": "Чайник почему-то начал кипеть.",
+    "words": {
+     "kettle": "чайник",
+     "for": "для",
+     "some": "какой-то",
+     "reason": "причине",
+     "began": "начал",
+     "to": "(частица)",
+     "boil": "кипеть"
+    },
+    "phrases": [
+     {
+      "text": "for some reason",
+      "ru": "почему-то"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So there I was, in my underwear, under two blankets, sending a query to the help center with my last nine percent of battery.",
+    "ru": "И вот я в трусах, под двумя одеялами, на последних девяти процентах заряда отправляю запрос в поддержку.",
+    "words": {
+     "so": "так",
+     "there": "там",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "in": "в",
+     "my": "мой",
+     "underwear": "трусах",
+     "under": "под",
+     "two": "двумя",
+     "blankets": "одеяла",
+     "sending": "отправляю",
+     "query": "запрос",
+     "to": "в",
+     "help": "поддержки",
+     "center": "центр",
+     "with": "с",
+     "last": "в",
+     "nine": "девяти",
+     "percent": "процентах",
+     "of": "(частица)",
+     "battery": "заряда"
+    },
+    "phrases": [
+     {
+      "text": "there i was",
+      "ru": "вот он я"
+     },
+     {
+      "text": "help center",
+      "ru": "служба поддержки"
+     }
+    ]
+   },
+   {
+    "text": "They answered right away.",
+    "ru": "Ответили сразу.",
+    "words": {
+     "they": "они",
+     "answered": "ответили",
+     "right": "сразу",
+     "away": "сразу"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу"
+     }
+    ]
+   },
+   {
+    "text": "They said it was probably interference from a neighbor's device, and could I please try saying it more like Dave.",
+    "ru": "Написали, что, вероятно, это помехи от соседского устройства и не мог бы я попробовать говорить больше как Дэйв.",
+    "words": {
+     "they": "они",
+     "said": "говорить",
+     "it": "это",
+     "was": "был",
+     "probably": "вероятно",
+     "interference": "помехи",
+     "from": "от",
+     "neighbor's": "соседского",
+     "device": "устройства",
+     "and": "и",
+     "could": "мог",
+     "i": "я",
+     "please": "пожалуйста",
+     "try": "попробовать",
+     "saying": "говорить",
+     "more": "больше",
+     "like": "как",
+     "dave": "Дэйв"
+    },
+    "phrases": [
+     {
+      "text": "more like",
+      "ru": "больше как"
+     }
+    ]
+   },
+   {
+    "text": "I want you to imagine a grown man, at three in the morning, talking to a lamp in a deep voice.",
+    "ru": "Представьте взрослого мужчину, который в три часа ночи низким голосом разговаривает с лампой.",
+    "words": {
+     "i": "я",
+     "want": "хочу",
+     "you": "ты",
+     "to": "в",
+     "imagine": "представить",
+     "grown": "вырос",
+     "man": "мужчину",
+     "at": "в",
+     "three": "три",
+     "in": "в",
+     "morning": "ночи",
+     "talking": "разговаривает",
+     "lamp": "лампой",
+     "deep": "низким",
+     "voice": "голосом"
+    },
+    "phrases": [
+     {
+      "text": "three in the morning",
+      "ru": "три часа ночи"
+     },
+     {
+      "text": "grown man",
+      "ru": "взрослый мужчина"
+     }
+    ]
+   },
+   {
+    "text": "It worked, and that's what hurts the most.",
+    "ru": "Сработало, и это обиднее всего.",
+    "words": {
+     "it": "это",
+     "worked": "сработало",
+     "and": "и",
+     "that's": "это",
+     "what": "что",
+     "hurts": "обидно",
+     "most": "больше всего"
+    },
+    "phrases": [
+     {
+      "text": "the most",
+      "ru": "больше всего"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Around five, when the heat came back, I thought about my grandmother's kitchen.",
+    "ru": "Часов в пять, когда тепло вернулось, я вспомнил бабушкину кухню.",
+    "words": {
+     "around": "в",
+     "five": "пять",
+     "when": "когда",
+     "heat": "тепло",
+     "came": "вернулось",
+     "back": "вернулось",
+     "i": "я",
+     "thought": "подумал",
+     "about": "о",
+     "my": "мой",
+     "grandmother's": "бабушкину",
+     "kitchen": "кухню"
+    },
+    "phrases": [
+     {
+      "text": "came back",
+      "ru": "вернулось"
+     },
+     {
+      "text": "thought about",
+      "ru": "подумал о"
+     }
+    ]
+   },
+   {
+    "text": "She's got a light switch by the door, it's yellow now, and it's been operational since 1961.",
+    "ru": "У двери там выключатель, он уже пожелтел и работает с 1961 года.",
+    "words": {
+     "she's": "у неё",
+     "got": "есть",
+     "light": "света",
+     "switch": "выключатель",
+     "by": "у",
+     "door": "двери",
+     "it's": "он",
+     "yellow": "жёлтый",
+     "now": "уже",
+     "and": "и",
+     "been": "(вспом. глагол)",
+     "operational": "работающий",
+     "since": "с"
+    },
+    "phrases": [
+     {
+      "text": "light switch",
+      "ru": "выключатель"
+     }
+    ]
+   },
+   {
+    "text": "It has never asked her for a password.",
+    "ru": "Он ни разу не спросил у неё пароль.",
+    "words": {
+     "it": "он",
+     "has": "у",
+     "never": "не",
+     "asked": "спросил",
+     "her": "неё",
+     "for": "у",
+     "password": "пароль"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every modification she's made to it was with a damp cloth.",
+    "ru": "Единственное, что она с ним делала, — протирала влажной тряпкой.",
+    "words": {
+     "every": "каждый",
+     "modification": "изменение",
+     "she's": "она",
+     "made": "делала",
+     "to": "(частица)",
+     "it": "она",
+     "was": "был",
+     "with": "с",
+     "damp": "влажная",
+     "cloth": "тряпкой"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I build software for a living, so you might think that I'd be on the lamp's side.",
+    "ru": "Я зарабатываю тем, что делаю программы, так что вы могли бы подумать, что я на стороне лампы.",
+    "words": {
+     "i": "я",
+     "build": "создаю",
+     "software": "программы",
+     "for": "на",
+     "living": "жизнь",
+     "so": "так",
+     "you": "вы",
+     "might": "могли бы",
+     "think": "подумать",
+     "that": "что",
+     "i'd": "я бы",
+     "be": "быть",
+     "on": "на",
+     "lamp's": "лампы",
+     "side": "стороне"
+    },
+    "phrases": [
+     {
+      "text": "for a living",
+      "ru": "на жизнь"
+     }
+    ]
+   },
+   {
+    "text": "But I know how these things are made.",
+    "ru": "Но я знаю, как такие вещи делаются.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "know": "знаю",
+     "how": "как",
+     "these": "такие",
+     "things": "вещи",
+     "are": "(вспом. глагол)",
+     "made": "делаются"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Somebody has a meeting and asks, \"What else can we connect?\" and no one asks, \"Who wanted this?\"",
+    "ru": "Кто-то на совещании спрашивает: «Что ещё можно подключить?» — и никто не спрашивает: «А кому это было нужно?»",
+    "words": {
+     "somebody": "кто-то",
+     "has": "нужно",
+     "meeting": "совещании",
+     "and": "и",
+     "asks": "спрашивает",
+     "what": "что",
+     "else": "ещё",
+     "can": "можно",
+     "we": "мы",
+     "connect": "подключить",
+     "no": "не",
+     "one": "один",
+     "who": "кто",
+     "wanted": "хотел",
+     "this": "это"
+    },
+    "phrases": [
+     {
+      "text": "what else",
+      "ru": "что ещё"
+     },
+     {
+      "text": "no one",
+      "ru": "никто"
+     }
+    ]
+   },
+   {
+    "text": "We utilize technology because it's there, not because something was broken.",
+    "ru": "Мы используем технологии потому, что они есть, а не потому, что что-то сломалось.",
+    "words": {
+     "we": "мы",
+     "utilize": "использовать",
+     "technology": "технологии",
+     "because": "потому что",
+     "it's": "что",
+     "there": "есть",
+     "not": "не",
+     "something": "что-то",
+     "was": "был",
+     "broken": "сломалось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And every clever thing you bring into your home is one more thing that can wake up as somebody else.",
+    "ru": "И каждая умная вещь в доме — это ещё одна вещь, которая может проснуться кем-то другим.",
+    "words": {
+     "and": "и",
+     "every": "каждая",
+     "clever": "умная",
+     "thing": "вещь",
+     "you": "ты",
+     "bring": "приносишь",
+     "into": "в",
+     "your": "твой",
+     "home": "дом",
+     "is": "это",
+     "one": "одна",
+     "more": "ещё",
+     "that": "это",
+     "can": "может",
+     "wake": "проснуться",
+     "up": "(частица)",
+     "as": "и",
+     "somebody": "кто-то",
+     "else": "ещё"
+    },
+    "phrases": [
+     {
+      "text": "somebody else",
+      "ru": "кто-то другой"
+     },
+     {
+      "text": "wake up",
+      "ru": "проснуться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not throwing my phone in the river.",
+    "ru": "Выбрасывать телефон в реку я не собираюсь.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "throwing": "выбрасываю",
+     "my": "мой",
+     "phone": "телефон",
+     "in": "в",
+     "river": "реку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I just have a new default now.",
+    "ru": "Просто теперь у меня новая настройка по умолчанию.",
+    "words": {
+     "i": "у меня",
+     "just": "просто",
+     "have": "у",
+     "new": "новая",
+     "default": "настройка по умолчанию",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If a thing is purely functional, like a door, or a spoon, or a toilet, it gets to stay stupid.",
+    "ru": "Если вещь чисто функциональная, как дверь, ложка или унитаз, она имеет право остаться глупой.",
+    "words": {
+     "if": "если",
+     "thing": "вещь",
+     "is": "(вспом. глагол)",
+     "purely": "чисто",
+     "functional": "функциональный",
+     "like": "как",
+     "door": "дверь",
+     "or": "или",
+     "spoon": "ложка",
+     "toilet": "унитаз",
+     "it": "она",
+     "gets": "имеет право",
+     "to": "(частица)",
+     "stay": "остаться",
+     "stupid": "глупой"
+    },
+    "phrases": [
+     {
+      "text": "gets to",
+      "ru": "имеет право"
+     }
+    ]
+   },
+   {
+    "text": "When a company offers me the smart version, I opt for the one my grandmother would understand.",
+    "ru": "Когда компания предлагает умную версию, я выбираю ту, которую поняла бы моя бабушка.",
+    "words": {
+     "when": "когда",
+     "company": "компания",
+     "offers": "предлагает",
+     "me": "мне",
+     "smart": "умную",
+     "version": "версию",
+     "i": "я",
+     "opt": "сделать выбор",
+     "for": "для",
+     "one": "ту",
+     "my": "моя",
+     "grandmother": "бабушка",
+     "would": "бы",
+     "understand": "поняла"
+    },
+    "phrases": [
+     {
+      "text": "opt for",
+      "ru": "выбираю"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I took everything down except that first light bulb, because I'm sentimental.",
+    "ru": "Я снял всё, кроме той первой лампочки, потому что я сентиментален.",
+    "words": {
+     "i": "я",
+     "took": "снял",
+     "everything": "всё",
+     "down": "(частица)",
+     "except": "кроме",
+     "that": "что",
+     "first": "первой",
+     "light": "лампочки",
+     "bulb": "лампочки",
+     "because": "потому что",
+     "i'm": "я",
+     "sentimental": "сентиментальный"
+    },
+    "phrases": [
+     {
+      "text": "took everything down",
+      "ru": "снял всё"
+     },
+     {
+      "text": "light bulb",
+      "ru": "лампочка"
+     }
+    ]
+   },
+   {
+    "text": "It's in the hall, and it's the only one who still talks to me.",
+    "ru": "Она в коридоре, и только она ещё со мной разговаривает.",
+    "words": {
+     "it's": "она",
+     "in": "в",
+     "hall": "коридоре",
+     "and": "и",
+     "only": "только",
+     "one": "один",
+     "who": "кто",
+     "still": "ещё",
+     "talks": "разговаривает",
+     "to": "в",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every evening I come home, and it says, \"Welcome back, Dave.\"",
+    "ru": "Каждый вечер я прихожу домой, и она говорит: «С возвращением, Дэйв».",
+    "words": {
+     "every": "каждый",
+     "evening": "вечер",
+     "i": "я",
+     "come": "с",
+     "home": "домой",
+     "and": "и",
+     "it": "она",
+     "says": "говорит",
+     "welcome": "с возвращением",
+     "back": "назад",
+     "dave": "Дэйв"
+    },
+    "phrases": [
+     {
+      "text": "come home",
+      "ru": "прихожу домой"
+     },
+     {
+      "text": "welcome back",
+      "ru": "с возвращением"
+     }
+    ]
+   },
+   {
+    "text": "I've stopped arguing.",
+    "ru": "Спорить я перестал.",
+    "words": {
+     "i've": "я",
+     "stopped": "перестал",
+     "arguing": "спорить"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "good-morning-dave",
+  "order": 230,
+  "title": "Good Morning, Dave",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Technology at home. I made my apartment smart, and one night in January it decided that I was an intruder.",
+  "paragraphs": [
+    "For about a year my apartment was smarter than me.",
+    "It began with one light bulb. You could turn it on from your phone, and I showed it to everybody who came in, and they all asked what was wrong with the switch. After that I got a smart lock, a smart thermostat, and a kettle with its own password. The whole set-up had one elegant interface, and a voice that said good morning to me. I'd spent nine hundred dollars to avoid getting off the couch.",
+    "Then one night in January there was an update. I woke up at three because I was cold, and I said, \"Turn on the heat.\" And the voice said, \"Good morning, Dave.\"",
+    "My name isn't Dave. I've never met a Dave. I explained this, very explicitly, and it told me that it didn't recognize my voice and that the activation of night security was complete. The lights went out. The door locked. The kettle, for some reason, began to boil.",
+    "So there I was, in my underwear, under two blankets, sending a query to the help center with my last nine percent of battery. They answered right away. They said it was probably interference from a neighbor's device, and could I please try saying it more like Dave. I want you to imagine a grown man, at three in the morning, talking to a lamp in a deep voice. It worked, and that's what hurts the most.",
+    "Around five, when the heat came back, I thought about my grandmother's kitchen. She's got a light switch by the door, it's yellow now, and it's been operational since 1961. It has never asked her for a password. Every modification she's made to it was with a damp cloth.",
+    "I build software for a living, so you might think that I'd be on the lamp's side. But I know how these things are made. Somebody has a meeting and asks, \"What else can we connect?\" and no one asks, \"Who wanted this?\" We utilize technology because it's there, not because something was broken. And every clever thing you bring into your home is one more thing that can wake up as somebody else.",
+    "I'm not throwing my phone in the river. I just have a new default now. If a thing is purely functional, like a door, or a spoon, or a toilet, it gets to stay stupid. When a company offers me the smart version, I opt for the one my grandmother would understand.",
+    "I took everything down except that first light bulb, because I'm sentimental. It's in the hall, and it's the only one who still talks to me. Every evening I come home, and it says, \"Welcome back, Dave.\" I've stopped arguing."
+  ],
+  "glossary": [
+    {
+      "text": "default",
+      "lemma": "default",
+      "meaning": "the setting a machine uses if you don't change it",
+      "ru": "настройка по умолчанию"
+    },
+    {
+      "text": "activation",
+      "lemma": "activation",
+      "meaning": "turning something on",
+      "ru": "включение"
+    },
+    {
+      "text": "query",
+      "lemma": "query",
+      "meaning": "a question",
+      "ru": "запрос"
+    },
+    {
+      "text": "interface",
+      "lemma": "interface",
+      "meaning": "the part of a system you see and use",
+      "ru": "интерфейс"
+    },
+    {
+      "text": "functional",
+      "lemma": "functional",
+      "meaning": "working and useful",
+      "ru": "функциональный"
+    },
+    {
+      "text": "utilize",
+      "lemma": "utilize",
+      "meaning": "use",
+      "ru": "использовать"
+    },
+    {
+      "text": "modification",
+      "lemma": "modification",
+      "meaning": "a small change",
+      "ru": "изменение"
+    },
+    {
+      "text": "explicitly",
+      "lemma": "explicitly",
+      "meaning": "in clear, direct words",
+      "ru": "прямо, явно"
+    },
+    {
+      "text": "interference",
+      "lemma": "interference",
+      "meaning": "something that blocks a signal",
+      "ru": "помехи"
+    },
+    {
+      "text": "operational",
+      "lemma": "operational",
+      "meaning": "working and ready",
+      "ru": "работающий"
+    },
+    {
+      "text": "opt",
+      "lemma": "opt",
+      "meaning": "choose",
+      "ru": "сделать выбор"
+    },
+    {
+      "text": "thermostat",
+      "lemma": "thermostat",
+      "meaning": "a thing that controls the heat",
+      "ru": "термостат"
+    },
+    {
+      "text": "light bulb",
+      "lemma": "light bulb",
+      "meaning": "the glass part of a lamp that gives light",
+      "ru": "лампочка"
+    }
+  ],
+  "retell_points": [
+    "I connected everything in my apartment",
+    "An update changed my name to Dave",
+    "I sat in the dark and cold, talking to a lamp",
+    "My grandmother's light switch has worked since 1961"
+  ],
+  "questions": [
+    "What piece of technology makes your life harder?",
+    "Which things at home should never be \"smart\"?",
+    "Tell about a time a machine refused to listen to you."
+  ]
+}

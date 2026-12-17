@@ -1,0 +1,968 @@
+{
+ "id": "a-red-square",
+ "paragraphs": [
+  [
+   {
+    "text": "I went to the museum of modern art to impress a woman, so I deserved everything that happened.",
+    "ru": "Я пошёл в музей современного искусства, чтобы произвести впечатление на женщину, так что всё случившееся заслужил.",
+    "words": {
+     "i": "я",
+     "went": "пошёл",
+     "to": "в",
+     "museum": "музей",
+     "of": "(частица)",
+     "modern": "современного",
+     "art": "искусства",
+     "impress": "произвести впечатление",
+     "woman": "женщину",
+     "so": "так",
+     "deserved": "заслуживал",
+     "everything": "всё",
+     "that": "что",
+     "happened": "случилось"
+    },
+    "phrases": [
+     {
+      "text": "modern art",
+      "ru": "современное искусство"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Her name was Clara, she knew a lot about painting, and I'd told her that I did, too.",
+    "ru": "Её звали Клара, она хорошо разбиралась в живописи, и я сказал, что тоже.",
+    "words": {
+     "her": "её",
+     "name": "имя",
+     "was": "был",
+     "clara": "Клара",
+     "she": "она",
+     "knew": "знала",
+     "lot": "много",
+     "about": "о",
+     "painting": "живописи",
+     "and": "и",
+     "i'd": "я",
+     "told": "сказал",
+     "that": "что",
+     "i": "я",
+     "did": "(вспом. глагол)",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "много"
+     },
+     {
+      "text": "knew a lot about",
+      "ru": "хорошо разбиралась в"
+     }
+    ]
+   },
+   {
+    "text": "I'd even prepared.",
+    "ru": "Я даже подготовился.",
+    "words": {
+     "i'd": "я",
+     "even": "даже",
+     "prepared": "подготовился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd read three articles about a prominent artist whose exhibition was on, and I had two sentences ready, and both of them had the word \"space\" in them.",
+    "ru": "Я прочитал три статьи о видном художнике, чья выставка тогда шла, и держал наготове две фразы, в обеих было слово «пространство».",
+    "words": {
+     "i'd": "я",
+     "read": "прочитал",
+     "three": "три",
+     "articles": "артикли",
+     "about": "о",
+     "prominent": "видный",
+     "artist": "художнике",
+     "whose": "чья",
+     "exhibition": "выставка",
+     "was": "было",
+     "on": "в",
+     "and": "и",
+     "i": "я",
+     "had": "было",
+     "two": "две",
+     "sentences": "предложения",
+     "ready": "наготове",
+     "both": "обеих",
+     "of": "о",
+     "them": "их",
+     "word": "слово",
+     "space": "пространство",
+     "in": "в"
+    },
+    "phrases": [
+     {
+      "text": "both of them",
+      "ru": "обе"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The last room had one painting in it.",
+    "ru": "В последнем зале была одна картина.",
+    "words": {
+     "last": "последнем",
+     "room": "зале",
+     "had": "была",
+     "one": "одна",
+     "painting": "картина",
+     "in": "в",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was a red square.",
+    "ru": "Красный квадрат.",
+    "words": {
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "red": "красный",
+     "square": "квадрат"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't mean a picture of something red, I mean it was red, and it was square, and that was the end of it.",
+    "ru": "Не изображение чего-то красного, а просто красный, просто квадрат, и всё.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "mean": "иметь в виду",
+     "picture": "изображение",
+     "of": "(частица)",
+     "something": "чего-то",
+     "red": "красный",
+     "it": "это",
+     "was": "был",
+     "and": "и",
+     "square": "квадрат",
+     "that": "это",
+     "end": "конец"
+    },
+    "phrases": [
+     {
+      "text": "the end of it",
+      "ru": "конец"
+     }
+    ]
+   },
+   {
+    "text": "People stood in front of it as if it were something sacred.",
+    "ru": "Люди стояли перед ним, как перед святыней.",
+    "words": {
+     "people": "люди",
+     "stood": "стояли",
+     "in": "перед",
+     "front": "перед",
+     "of": "(частица)",
+     "it": "это",
+     "as": "как",
+     "if": "если",
+     "were": "были",
+     "something": "что-то",
+     "sacred": "священный"
+    },
+    "phrases": [
+     {
+      "text": "in front of",
+      "ru": "перед"
+     },
+     {
+      "text": "as if",
+      "ru": "будто"
+     }
+    ]
+   },
+   {
+    "text": "A man was nodding.",
+    "ru": "Один мужчина кивал.",
+    "words": {
+     "man": "мужчина",
+     "was": "(вспом. глагол)",
+     "nodding": "кивал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I looked at the price of the ticket, namely twenty-two dollars, and I said, a little too loudly, \"My nephew could do that.\"",
+    "ru": "Я посмотрел на цену билета, а именно двадцать два доллара, и сказал чуть громче, чем надо: «Мой племянник так может».",
+    "words": {
+     "i": "я",
+     "looked": "посмотрел",
+     "at": "на",
+     "price": "цену",
+     "of": "(частица)",
+     "ticket": "билета",
+     "namely": "а именно",
+     "twenty-two": "двадцать два",
+     "dollars": "доллара",
+     "and": "и",
+     "said": "сказал",
+     "little": "чуть",
+     "too": "так",
+     "loudly": "громче",
+     "my": "мой",
+     "nephew": "племянник",
+     "could": "может",
+     "do": "делать",
+     "that": "так"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     },
+     {
+      "text": "a little",
+      "ru": "немного"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Clara went to get some coffee.",
+    "ru": "Клара ушла за кофе.",
+    "words": {
+     "clara": "Клара",
+     "went": "ушла",
+     "to": "(частица)",
+     "get": "за",
+     "some": "немного",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't think she was thirsty.",
+    "ru": "Не думаю, что она хотела пить.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "think": "думаю",
+     "she": "она",
+     "was": "был",
+     "thirsty": "пить"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So it was just me, the square, and the guard, a big guy with tired feet, around sixty.",
+    "ru": "Так что остались я, квадрат и охранник, крупный мужчина лет шестидесяти, с усталыми ногами.",
+    "words": {
+     "so": "так",
+     "it": "это",
+     "was": "был",
+     "just": "просто",
+     "me": "мне",
+     "square": "квадрат",
+     "and": "и",
+     "guard": "охранник",
+     "big": "крупный",
+     "guy": "мужчина",
+     "with": "с",
+     "tired": "усталыми",
+     "feet": "ногами",
+     "around": "около",
+     "sixty": "шестидесяти"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He said, without turning his head, \"You gave it nine seconds.\" I said, \"What?\" He said, \"I count.",
+    "ru": "Не поворачивая головы, он сказал: «Вы дали ему девять секунд». Я сказал: «Что?» Он сказал: «Я считаю.",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "without": "не",
+     "turning": "поворачивая",
+     "his": "его",
+     "head": "головы",
+     "you": "вы",
+     "gave": "дали",
+     "it": "он",
+     "nine": "девять",
+     "seconds": "секунд",
+     "i": "я",
+     "what": "что",
+     "count": "считаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Most people give it six.\"",
+    "ru": "Большинство даёт шесть».",
+    "words": {
+     "most": "большинство",
+     "people": "людей",
+     "give": "дает",
+     "it": "это",
+     "six": "шесть"
+    },
+    "phrases": [
+     {
+      "text": "most people",
+      "ru": "большинство людей"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "He'd been an insider, so to speak, for eleven years.",
+    "ru": "Он был тут, так сказать, своим уже одиннадцать лет.",
+    "words": {
+     "he'd": "он",
+     "been": "был",
+     "insider": "свой человек",
+     "so": "так",
+     "to": "(частица)",
+     "speak": "говорить",
+     "for": "для",
+     "eleven": "одиннадцать",
+     "years": "лет"
+    },
+    "phrases": [
+     {
+      "text": "so to speak",
+      "ru": "так сказать"
+     }
+    ]
+   },
+   {
+    "text": "He told me that at first he'd been sure it was a fraud, and that he'd complained to his wife about it every night.",
+    "ru": "Он рассказал, что сначала был уверен, что это обман, и каждый вечер жаловался на картину жене.",
+    "words": {
+     "he": "он",
+     "told": "рассказал",
+     "me": "мне",
+     "that": "это",
+     "at": "на",
+     "first": "сначала",
+     "he'd": "он",
+     "been": "был",
+     "sure": "уверен",
+     "it": "это",
+     "was": "был",
+     "fraud": "обман",
+     "and": "и",
+     "complained": "жаловался",
+     "to": "на",
+     "his": "его",
+     "wife": "жене",
+     "about": "о",
+     "every": "каждый",
+     "night": "вечер"
+    },
+    "phrases": [
+     {
+      "text": "at first",
+      "ru": "сначала"
+     },
+     {
+      "text": "complained to",
+      "ru": "жаловался"
+     }
+    ]
+   },
+   {
+    "text": "\"But I had to stand here anyway,\" he said, \"so one day I looked.\"",
+    "ru": "«Но стоять-то тут всё равно надо, — сказал он, — так что однажды я посмотрел».",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "had": "было",
+     "to": "(частица)",
+     "stand": "стоять-то",
+     "here": "тут",
+     "anyway": "всё равно",
+     "he": "он",
+     "said": "сказал",
+     "so": "так",
+     "one": "однажды",
+     "day": "однажды",
+     "looked": "посмотрел"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "должен был"
+     },
+     {
+      "text": "one day",
+      "ru": "однажды"
+     }
+    ]
+   },
+   {
+    "text": "And then he gave me the best lesson in art I've ever had, and it was five words long.",
+    "ru": "А потом он дал мне лучший в моей жизни урок искусства, длиной в четыре слова.",
+    "words": {
+     "and": "а",
+     "then": "потом",
+     "he": "он",
+     "gave": "дал",
+     "me": "мне",
+     "best": "лучший",
+     "lesson": "урок",
+     "in": "в",
+     "art": "искусства",
+     "i've": "мне",
+     "ever": "в моей жизни",
+     "had": "было",
+     "it": "он",
+     "was": "(вспом. глагол)",
+     "five": "пять",
+     "words": "слова",
+     "long": "длиной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Sit down and shut up.\"",
+    "ru": "«Сядьте и помолчите немного».",
+    "words": {
+     "sit": "сядьте",
+     "down": "(частица)",
+     "and": "и",
+     "shut": "замолчите",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "sit down",
+      "ru": "сядьте"
+     },
+     {
+      "text": "shut up",
+      "ru": "замолчите"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "There was a bench, so I sat.",
+    "ru": "Там была скамейка, и я сел.",
+    "words": {
+     "there": "там",
+     "was": "была",
+     "bench": "скамейка",
+     "so": "так",
+     "i": "я",
+     "sat": "сел"
+    },
+    "phrases": []
+   },
+   {
+    "text": "For the first few minutes I contemplated my email.",
+    "ru": "Первые несколько минут я созерцал мысли о почте.",
+    "words": {
+     "for": "о",
+     "first": "первые",
+     "few": "несколько",
+     "minutes": "минут",
+     "i": "я",
+     "contemplated": "созерцал",
+     "my": "мой",
+     "email": "почте"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then I was bored, and then I was angry again, and then, I swear, the thing started to move.",
+    "ru": "Потом мне стало скучно, потом я опять разозлился, а потом, клянусь, эта штука начала двигаться.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "was": "стало",
+     "bored": "скучно",
+     "and": "а",
+     "angry": "злой",
+     "again": "опять",
+     "swear": "клянусь",
+     "thing": "штука",
+     "started": "начала",
+     "to": "(частица)",
+     "move": "двигаться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It wasn't one red at all.",
+    "ru": "Красный там был вовсе не один.",
+    "words": {
+     "it": "там",
+     "wasn't": "не",
+     "one": "один",
+     "red": "красный",
+     "at": "на",
+     "all": "все"
+    },
+    "phrases": [
+     {
+      "text": "at all",
+      "ru": "вовсе"
+     }
+    ]
+   },
+   {
+    "text": "There was a whole spectrum in there, dark at the bottom, almost orange on one side, and you could see where he'd changed his mind and painted over it.",
+    "ru": "Там был целый спектр: внизу тёмный, с одной стороны почти оранжевый, и было видно, где он передумал и закрасил.",
+    "words": {
+     "there": "там",
+     "was": "был",
+     "whole": "целый",
+     "spectrum": "спектр",
+     "in": "в",
+     "dark": "тёмный",
+     "at": "внизу",
+     "bottom": "внизу",
+     "almost": "почти",
+     "orange": "оранжевый",
+     "on": "на",
+     "one": "одной",
+     "side": "стороны",
+     "and": "и",
+     "you": "ты",
+     "could": "могла",
+     "see": "увидеть",
+     "where": "где",
+     "he'd": "он",
+     "changed": "передумал",
+     "his": "его",
+     "mind": "мнение",
+     "painted": "закрасил",
+     "over": "(частица)",
+     "it": "он"
+    },
+    "phrases": [
+     {
+      "text": "changed his mind",
+      "ru": "передумал"
+     },
+     {
+      "text": "painted over",
+      "ru": "закрасил"
+     },
+     {
+      "text": "at the bottom",
+      "ru": "внизу"
+     }
+    ]
+   },
+   {
+    "text": "And out of nowhere I thought of my grandfather's workshop, the inside of my eyelids when I slept there in the sun as a boy.",
+    "ru": "И вдруг я вспомнил дедушкину мастерскую и изнанку собственных век, когда мальчишкой спал там на солнце.",
+    "words": {
+     "and": "и",
+     "out": "(частица)",
+     "of": "(частица)",
+     "nowhere": "ниоткуда",
+     "i": "я",
+     "thought": "вспомнил",
+     "my": "мой",
+     "grandfather's": "дедушкин",
+     "workshop": "мастерскую",
+     "inside": "изнанку",
+     "eyelids": "веки",
+     "when": "когда",
+     "slept": "спал",
+     "there": "там",
+     "in": "на",
+     "sun": "солнце",
+     "as": "когда",
+     "boy": "мальчишкой"
+    },
+    "phrases": [
+     {
+      "text": "out of nowhere",
+      "ru": "ни с того ни с сего"
+     },
+     {
+      "text": "in the sun",
+      "ru": "на солнце"
+     },
+     {
+      "text": "thought of",
+      "ru": "вспомнил"
+     }
+    ]
+   },
+   {
+    "text": "I hadn't thought about that in twenty-five years.",
+    "ru": "Я не вспоминал об этом двадцать пять лет.",
+    "words": {
+     "i": "я",
+     "hadn't": "не",
+     "thought": "думал",
+     "about": "об",
+     "that": "этом",
+     "in": "в",
+     "twenty-five": "двадцать пять",
+     "years": "лет"
+    },
+    "phrases": [
+     {
+      "text": "thought about",
+      "ru": "думал о"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not going to tell you it's a masterpiece.",
+    "ru": "Не стану говорить, что это шедевр.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "going": "стану",
+     "to": "(частица)",
+     "tell": "говорить",
+     "you": "ты",
+     "it's": "это",
+     "masterpiece": "шедевр"
+    },
+    "phrases": [
+     {
+      "text": "going to",
+      "ru": "собираюсь"
+     }
+    ]
+   },
+   {
+    "text": "Some of the stuff in that building really is nonsense, in my view, and there was an array of empty bottles on the second floor that should be recycled.",
+    "ru": "Кое-что в том здании, на мой взгляд, и правда чушь, а набор пустых бутылок на втором этаже надо бы сдать.",
+    "words": {
+     "some": "кое-что",
+     "of": "(частица)",
+     "stuff": "вещей",
+     "in": "в",
+     "that": "это",
+     "building": "здании",
+     "really": "правда",
+     "is": "(вспом. глагол)",
+     "nonsense": "чушь",
+     "my": "мой",
+     "view": "взгляд",
+     "and": "и",
+     "there": "там",
+     "was": "(вспом. глагол)",
+     "array": "набор",
+     "empty": "пустых",
+     "bottles": "бутылок",
+     "on": "на",
+     "second": "втором",
+     "floor": "этаже",
+     "should": "надо",
+     "be": "быть",
+     "recycled": "переработаны"
+    },
+    "phrases": [
+     {
+      "text": "in my view",
+      "ru": "на мой взгляд"
+     }
+    ]
+   },
+   {
+    "text": "But I noticed what I'd been doing.",
+    "ru": "Но я заметил, что делал.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "noticed": "заметил",
+     "what": "что",
+     "i'd": "я",
+     "been": "(вспом. глагол)",
+     "doing": "делал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd been asking the painting to prove something to me, quickly, the way you'd ask a salesman.",
+    "ru": "Я требовал, чтобы картина мне что-то доказала, и побыстрее, как требуют от продавца.",
+    "words": {
+     "i'd": "я",
+     "been": "(вспом. глагол)",
+     "asking": "прося",
+     "painting": "картина",
+     "to": "чтобы",
+     "prove": "доказала",
+     "something": "что-то",
+     "me": "мне",
+     "quickly": "быстро",
+     "way": "как",
+     "you'd": "ты",
+     "ask": "требуешь",
+     "salesman": "продавец"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The best analogy I've got is a person.",
+    "ru": "Лучшая аналогия, какая у меня есть, — человек.",
+    "words": {
+     "best": "лучшая",
+     "analogy": "аналогия",
+     "i've": "у меня",
+     "got": "есть",
+     "is": "есть",
+     "person": "человек"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If you meet somebody and give them nine seconds, you'll see a jacket and a nose.",
+    "ru": "Если дать новому знакомому девять секунд, увидишь пиджак и нос.",
+    "words": {
+     "if": "если",
+     "you": "ты",
+     "meet": "встречаешь",
+     "somebody": "кто-то",
+     "and": "и",
+     "give": "дать",
+     "them": "их",
+     "nine": "девять",
+     "seconds": "секунд",
+     "you'll": "увидишь",
+     "see": "увидишь",
+     "jacket": "пиджак",
+     "nose": "нос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We do that with everything now, with songs, with books, with faces on an app.",
+    "ru": "Мы теперь так делаем со всем: с песнями, с книгами, с лицами в приложении.",
+    "words": {
+     "we": "мы",
+     "do": "делаем",
+     "that": "так",
+     "with": "с",
+     "everything": "всем",
+     "now": "теперь",
+     "songs": "песнями",
+     "books": "книгами",
+     "faces": "лицами",
+     "on": "в",
+     "app": "приложении"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We say it's boring, and what we mean is that it didn't hurry for us.",
+    "ru": "Мы говорим, что это скучно, а имеем в виду, что оно ради нас не поторопилось.",
+    "words": {
+     "we": "мы",
+     "say": "говорим",
+     "it's": "это",
+     "boring": "скучно",
+     "and": "а",
+     "what": "что",
+     "mean": "имеем в виду",
+     "is": "это",
+     "that": "это",
+     "it": "это",
+     "didn't": "не",
+     "hurry": "поторопилось",
+     "for": "для",
+     "us": "нас"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "When Clara came back, I still hadn't moved.",
+    "ru": "Когда Клара вернулась, я так и сидел не шевелясь.",
+    "words": {
+     "when": "когда",
+     "clara": "Клара",
+     "came": "вернулась",
+     "back": "вернулась",
+     "i": "я",
+     "still": "всё ещё",
+     "hadn't": "не",
+     "moved": "пошевелился"
+    },
+    "phrases": [
+     {
+      "text": "came back",
+      "ru": "вернулась"
+     }
+    ]
+   },
+   {
+    "text": "She sat down next to me with two coffees, and I didn't use either of my sentences.",
+    "ru": "Она села рядом с двумя кофе, и я не использовал ни одну из своих фраз.",
+    "words": {
+     "she": "она",
+     "sat": "села",
+     "down": "(частица)",
+     "next": "рядом",
+     "to": "(частица)",
+     "me": "мне",
+     "with": "с",
+     "two": "двумя",
+     "coffees": "кофе",
+     "and": "и",
+     "i": "я",
+     "didn't": "не",
+     "use": "использовал",
+     "either": "ни",
+     "of": "из",
+     "my": "своих",
+     "sentences": "предложения"
+    },
+    "phrases": [
+     {
+      "text": "sat down",
+      "ru": "села"
+     },
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   },
+   {
+    "text": "I had no wit left, either.",
+    "ru": "Остроумия у меня тоже не осталось.",
+    "words": {
+     "i": "у меня",
+     "had": "у",
+     "no": "не",
+     "wit": "остроумие",
+     "left": "осталось",
+     "either": "тоже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I said, \"I don't know anything about art.",
+    "ru": "Я сказал: «Я ничего не понимаю в искусстве.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "don't": "не",
+     "know": "понимаю",
+     "anything": "ничего",
+     "about": "о",
+     "art": "искусстве"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I lied.",
+    "ru": "Я соврал.",
+    "words": {
+     "i": "я",
+     "lied": "соврал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But look at the bottom corner.\"",
+    "ru": "Но посмотри на нижний угол».",
+    "words": {
+     "but": "но",
+     "look": "посмотри",
+     "at": "на",
+     "bottom": "нижний",
+     "corner": "угол"
+    },
+    "phrases": [
+     {
+      "text": "look at",
+      "ru": "посмотри на"
+     }
+    ]
+   },
+   {
+    "text": "I think it was the first authentic thing I'd told her.",
+    "ru": "Кажется, это было первое подлинное, что я ей сказал.",
+    "words": {
+     "i": "я",
+     "think": "кажется",
+     "it": "это",
+     "was": "было",
+     "first": "первое",
+     "authentic": "подлинный",
+     "thing": "что",
+     "i'd": "я",
+     "told": "сказал",
+     "her": "ей"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She looked at the corner for a long time.",
+    "ru": "Она долго смотрела на угол.",
+    "words": {
+     "she": "она",
+     "looked": "смотрела",
+     "at": "на",
+     "corner": "угол",
+     "for": "на",
+     "long": "долго",
+     "time": "долго"
+    },
+    "phrases": [
+     {
+      "text": "for a long time",
+      "ru": "долго"
+     },
+     {
+      "text": "looked at",
+      "ru": "смотрела на"
+     }
+    ]
+   },
+   {
+    "text": "Behind us, very quietly, the guard said, \"Four minutes.",
+    "ru": "Позади нас охранник очень тихо сказал: «Четыре минуты.",
+    "words": {
+     "behind": "позади",
+     "us": "нас",
+     "very": "очень",
+     "quietly": "тихо",
+     "guard": "охранник",
+     "said": "сказал",
+     "four": "четыре",
+     "minutes": "минуты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Marry her.\"",
+    "ru": "Женитесь».",
+    "words": {
+     "marry": "женитесь",
+     "her": "её"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

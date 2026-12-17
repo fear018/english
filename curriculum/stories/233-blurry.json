@@ -1,0 +1,104 @@
+{
+  "id": "blurry",
+  "order": 233,
+  "title": "Blurry",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Health and asking for help. I had an eye operation, and for five days I couldn't even read a milk carton.",
+  "paragraphs": [
+    "At the consultation the doctor asked me one question I couldn't answer. It wasn't about my eyes. She said, \"Who's going to take you home?\" I said, \"A taxi.\" She wrote that down, and I didn't like how long it took her.",
+    "It was a small operation, nothing dramatic. They'd fix one eye, cover both for a while, and unless there was some complication, I'd be back at work in a week. I signed all the papers to authorize it without reading them, which was pretty funny, considering. A friend offered to stay with me, and I told him what I always tell people. \"No, no, I'm fine.\"",
+    "I was fine for about forty minutes. Then I was standing in my own kitchen, with a bandage and a blurry gray hole where the world used to be, and I'd completely lost my orientation. I've lived there for six years! I poured orange juice into my coffee. I put my phone in the fridge, and I found out when it rang.",
+    "It was Walter, the guy who'd once called me an idiot on the Internet. He said, \"You sound strange.\" I said I was fine. He said, \"Why does it echo?\" Twenty minutes later he was at my door with soup, tape, and a list.",
+    "I have to tell you, I was terrible at being helped. I apologized for everything. I apologized for the stairs. I kept offering him things, like tea, money, my good umbrella, because I couldn't stand being the one who owed somebody. On day two he put down the spoon and said, \"You helped me when I was a mess, and you enjoyed it. Why won't you let me enjoy it?\"",
+    "I'd never looked at it like that. I'd always thought that being independent was a gift to other people, that I was saving them trouble. But if you never need anybody, you're basically telling them they're not needed, and that's kind of an insult. People don't love you for your strong side. They love you for the orange juice in the coffee.",
+    "After that I gave up and put myself under his supervision. People came by. Sam read me his homework, with mistakes. My sister described the faces Oscar was making. And a strange thing happened, because I couldn't see anybody's face, they started telling me things. Leo told me he was thinking about leaving the city. My dad told me, on the phone, that he'd been scared before my operation, and I've known him for thirty-six years and had never heard that word from him. My vulnerability made some kind of room for theirs.",
+    "Now, I don't want to make it sound like a spa. It was boring, it hurt, and the adjustment took longer than they'd promised. But I came out of it with a different idea of what a strong person is. A strong person isn't somebody who can carry everything. It's somebody who can say, \"Can you take the other end?\"",
+    "On day six they took the bandage off. The doctor did some optical tests and asked me what I saw. I could see every letter on the wall, every hair, every brush stroke on a really bad painting of a boat. She asked, \"And who's taking you home today?\" I looked into the waiting room. There were four of them, and they were arguing about parking."
+  ],
+  "glossary": [
+    {
+      "text": "optical",
+      "lemma": "optical",
+      "meaning": "connected with eyes and seeing",
+      "ru": "оптический"
+    },
+    {
+      "text": "vulnerability",
+      "lemma": "vulnerability",
+      "meaning": "being easy to hurt",
+      "ru": "уязвимость"
+    },
+    {
+      "text": "complication",
+      "lemma": "complication",
+      "meaning": "a new problem during an illness",
+      "ru": "осложнение"
+    },
+    {
+      "text": "consultation",
+      "lemma": "consultation",
+      "meaning": "a meeting with a doctor",
+      "ru": "консультация"
+    },
+    {
+      "text": "authorize",
+      "lemma": "authorize",
+      "meaning": "officially allow something",
+      "ru": "дать разрешение"
+    },
+    {
+      "text": "adjustment",
+      "lemma": "adjustment",
+      "meaning": "a small change to get used to something",
+      "ru": "приспособление"
+    },
+    {
+      "text": "orientation",
+      "lemma": "orientation",
+      "meaning": "knowing where you are",
+      "ru": "ориентация"
+    },
+    {
+      "text": "supervision",
+      "lemma": "supervision",
+      "meaning": "watching over somebody",
+      "ru": "присмотр"
+    },
+    {
+      "text": "independent",
+      "lemma": "independent",
+      "meaning": "not needing help from anybody",
+      "ru": "независимый"
+    },
+    {
+      "text": "blurry",
+      "lemma": "blurry",
+      "meaning": "not clear to see",
+      "ru": "размытый"
+    },
+    {
+      "text": "bandage",
+      "lemma": "bandage",
+      "meaning": "cloth that covers a hurt place",
+      "ru": "повязка"
+    },
+    {
+      "text": "stroke",
+      "lemma": "stroke",
+      "meaning": "one movement of a brush",
+      "ru": "мазок"
+    }
+  ],
+  "retell_points": [
+    "The doctor asked who would pick me up, and I said a taxi",
+    "At home I poured orange juice into my coffee",
+    "Walter came with a list, and I was bad at being helped",
+    "People told me things because I couldn't see their faces"
+  ],
+  "questions": [
+    "Is it hard for you to ask for help? Why?",
+    "Who would you call at two in the morning?",
+    "Tell about a time you were sick and somebody took care of you."
+  ]
+}

@@ -1,0 +1,979 @@
+{
+ "id": "grandma-rosas-fire",
+ "paragraphs": [
+  [
+   {
+    "text": "Never tell a friend with a dream that you're free on weekends.",
+    "ru": "Никогда не говорите другу с мечтой, что у вас свободны выходные.",
+    "words": {
+     "never": "никогда",
+     "tell": "говорите",
+     "friend": "другу",
+     "with": "с",
+     "dream": "мечтой",
+     "that": "что",
+     "you're": "что",
+     "free": "свободны",
+     "on": "на",
+     "weekends": "выходные"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo had just quit his job.",
+    "ru": "Лео только что уволился.",
+    "words": {
+     "leo": "Лео",
+     "had": "(вспом. глагол)",
+     "just": "только что",
+     "quit": "бросил",
+     "his": "его",
+     "job": "работу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He came over with a jar of something red, and he watched me put it on my eggs.",
+    "ru": "Он пришёл с баночкой чего-то красного и смотрел, как я добавляю это в яичницу.",
+    "words": {
+     "he": "он",
+     "came": "пришёл",
+     "over": "(частица)",
+     "with": "с",
+     "jar": "баночкой",
+     "of": "(частица)",
+     "something": "чего-то",
+     "red": "красного",
+     "and": "и",
+     "watched": "смотрел",
+     "me": "мне",
+     "put": "добавляю",
+     "it": "это",
+     "on": "в",
+     "my": "мой",
+     "eggs": "яичницу"
+    },
+    "phrases": [
+     {
+      "text": "came over",
+      "ru": "пришёл"
+     }
+    ]
+   },
+   {
+    "text": "I cried for ten minutes, and then I asked for more.",
+    "ru": "Я плакал десять минут, а потом попросил ещё.",
+    "words": {
+     "i": "я",
+     "cried": "плакал",
+     "for": "для",
+     "ten": "десять",
+     "minutes": "минут",
+     "and": "а",
+     "then": "потом",
+     "asked": "попросил",
+     "more": "ещё"
+    },
+    "phrases": [
+     {
+      "text": "asked for",
+      "ru": "попросил"
+     }
+    ]
+   },
+   {
+    "text": "It was a hot sauce, from a recipe he'd gotten from Rosa, that seventy-one-year-old from my gym class.",
+    "ru": "Это был острый соус по рецепту, который он взял у Розы, той самой семидесятиоднолетней женщины из моей спортивной группы.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "hot": "острый",
+     "sauce": "соус",
+     "from": "из",
+     "recipe": "рецепту",
+     "he'd": "он",
+     "gotten": "взял",
+     "rosa": "Розы",
+     "that": "это",
+     "seventy-one-year-old": "семидесятиоднолетняя",
+     "my": "мой",
+     "gym": "спортивной",
+     "class": "группы"
+    },
+    "phrases": [
+     {
+      "text": "hot sauce",
+      "ru": "острый соус"
+     }
+    ]
+   },
+   {
+    "text": "He said, \"It's going to be huge.",
+    "ru": "Он сказал: «Это будет бомба.",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "it's": "это",
+     "going": "будет",
+     "to": "(частица)",
+     "be": "будет",
+     "huge": "огромным"
+    },
+    "phrases": [
+     {
+      "text": "going to",
+      "ru": "собирается"
+     }
+    ]
+   },
+   {
+    "text": "I just need help with the website.\"",
+    "ru": "Мне только с сайтом помочь».",
+    "words": {
+     "i": "мне",
+     "just": "только",
+     "need": "нужно",
+     "help": "помочь",
+     "with": "с",
+     "website": "сайтом"
+    },
+    "phrases": [
+     {
+      "text": "help with",
+      "ru": "помощь с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I believe that \"just the website\" are the three most dangerous words in business.",
+    "ru": "Я считаю, что «только с сайтом» — три самых опасных слова в бизнесе.",
+    "words": {
+     "i": "я",
+     "believe": "считаю",
+     "that": "что",
+     "just": "только что",
+     "website": "сайтом",
+     "are": "(вспом. глагол)",
+     "three": "три",
+     "most": "самых",
+     "dangerous": "опасных",
+     "words": "слова",
+     "in": "в",
+     "business": "бизнесе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Within a month I was the tech guy, the delivery guy, and the man who put on the labels.",
+    "ru": "Через месяц я был айтишником, курьером и человеком, который клеит этикетки.",
+    "words": {
+     "within": "за",
+     "month": "месяц",
+     "i": "я",
+     "was": "был",
+     "tech": "компьютерным",
+     "guy": "человеком",
+     "delivery": "доставки",
+     "and": "и",
+     "man": "человеком",
+     "who": "который",
+     "put": "клеил",
+     "on": "на",
+     "labels": "этикетки"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "клеил"
+     }
+    ]
+   },
+   {
+    "text": "We had a name, Grandma Rosa's Fire, and a logo with her face on it, looking disappointed.",
+    "ru": "У нас было название, «Огонь бабушки Розы», и логотип с её лицом, разочарованным.",
+    "words": {
+     "we": "у нас",
+     "had": "было",
+     "name": "название",
+     "grandma": "бабушки",
+     "rosa's": "Розы",
+     "fire": "огонь",
+     "and": "и",
+     "logo": "логотип",
+     "with": "с",
+     "her": "её",
+     "face": "лицом",
+     "on": "на",
+     "it": "её",
+     "looking": "выглядящим",
+     "disappointed": "разочарованным"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I built a beautiful site with a moving flame.",
+    "ru": "Я сделал красивый сайт с движущимся пламенем.",
+    "words": {
+     "i": "я",
+     "built": "сделал",
+     "beautiful": "красивый",
+     "site": "сайт",
+     "with": "с",
+     "moving": "движущимся",
+     "flame": "пламенем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On the first day we sold two jars, and one of them was to my aunt.",
+    "ru": "В первый день мы продали две банки, одну из них моей тёте.",
+    "words": {
+     "on": "в",
+     "first": "первый",
+     "day": "день",
+     "we": "мы",
+     "sold": "продали",
+     "two": "две",
+     "jars": "банки",
+     "and": "и",
+     "one": "одну",
+     "of": "из",
+     "them": "них",
+     "was": "(вспом. глагол)",
+     "to": "в",
+     "my": "мой",
+     "aunt": "тёте"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Leo kept talking about our \"pipeline.\"",
+    "ru": "Лео всё говорил о нашей «воронке продаж».",
+    "words": {
+     "leo": "Лео",
+     "kept": "всё",
+     "talking": "говорил",
+     "about": "о",
+     "our": "наш",
+     "pipeline": "план продаж"
+    },
+    "phrases": [
+     {
+      "text": "kept talking",
+      "ru": "всё говорил"
+     }
+    ]
+   },
+   {
+    "text": "There was no pipeline, there were three hundred jars under my bed.",
+    "ru": "Никакой воронки не было, было триста банок у меня под кроватью.",
+    "words": {
+     "there": "было",
+     "was": "было",
+     "no": "не",
+     "pipeline": "план продаж",
+     "were": "было",
+     "three": "триста",
+     "hundred": "сот",
+     "jars": "банок",
+     "under": "под",
+     "my": "мой",
+     "bed": "кроватью"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We'd incurred more costs than I'd like to tell my father, and by summer the deficit had its own page in my notebook.",
+    "ru": "Расходов мы понесли больше, чем я хотел бы рассказывать отцу, и к лету у дефицита была своя страница в моём блокноте.",
+    "words": {
+     "we'd": "мы бы",
+     "incurred": "понесли",
+     "more": "больше",
+     "costs": "расходов",
+     "than": "чем",
+     "i'd": "я бы",
+     "like": "хотел",
+     "to": "к",
+     "tell": "рассказывать",
+     "my": "мой",
+     "father": "отец",
+     "and": "и",
+     "by": "к",
+     "summer": "лету",
+     "deficit": "дефицит",
+     "had": "была",
+     "its": "свою",
+     "own": "своя",
+     "page": "страница",
+     "in": "в",
+     "notebook": "блокноте"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The idea was great.",
+    "ru": "Идея была отличная.",
+    "words": {
+     "idea": "идея",
+     "was": "была",
+     "great": "отличная"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was the execution that was problematic, because we executed everything at once, at night, tired.",
+    "ru": "Проблема была в исполнении, потому что мы исполняли всё сразу, по ночам, уставшие.",
+    "words": {
+     "it": "это",
+     "was": "была",
+     "execution": "исполнение",
+     "that": "что",
+     "problematic": "проблематичный",
+     "because": "потому что",
+     "we": "мы",
+     "executed": "исполняли",
+     "everything": "всё",
+     "at": "в",
+     "once": "сразу",
+     "night": "ночам",
+     "tired": "уставшие"
+    },
+    "phrases": [
+     {
+      "text": "at once",
+      "ru": "сразу"
+     },
+     {
+      "text": "at night",
+      "ru": "по ночам"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then Rosa asked us why we were sitting at a computer.",
+    "ru": "А потом Роза спросила нас, почему мы сидим за компьютером.",
+    "words": {
+     "then": "потом",
+     "rosa": "Роза",
+     "asked": "спросила",
+     "us": "нас",
+     "why": "почему",
+     "we": "мы",
+     "were": "были",
+     "sitting": "сидим",
+     "at": "за",
+     "computer": "компьютером"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She put forty jars in a shopping cart, took them to the Sunday market, gave everybody a spoon, and insulted them if they cried.",
+    "ru": "Она сложила сорок банок в тележку, отвезла на воскресный рынок, раздала всем по ложке и обзывала тех, кто плакал.",
+    "words": {
+     "she": "она",
+     "put": "сложила",
+     "forty": "сорок",
+     "jars": "банок",
+     "in": "в",
+     "shopping": "покупок",
+     "cart": "тележку",
+     "took": "отвезла",
+     "them": "их",
+     "to": "в",
+     "sunday": "воскресный",
+     "market": "рынок",
+     "gave": "дала",
+     "everybody": "всем",
+     "spoon": "ложке",
+     "and": "и",
+     "insulted": "обзывала",
+     "if": "если",
+     "they": "они",
+     "cried": "плакал"
+    },
+    "phrases": [
+     {
+      "text": "shopping cart",
+      "ru": "тележка для покупок"
+     }
+    ]
+   },
+   {
+    "text": "She sold out by eleven.",
+    "ru": "К одиннадцати она всё продала.",
+    "words": {
+     "she": "она",
+     "sold": "продала",
+     "out": "(частица)",
+     "by": "к",
+     "eleven": "одиннадцати"
+    },
+    "phrases": [
+     {
+      "text": "sold out",
+      "ru": "всё продала"
+     }
+    ]
+   },
+   {
+    "text": "I looked at my moving flame, and I felt like a man who'd brought a piano to a picnic.",
+    "ru": "Я посмотрел на своё движущееся пламя и почувствовал себя человеком, который принёс на пикник пианино.",
+    "words": {
+     "i": "я",
+     "looked": "посмотрел",
+     "at": "на",
+     "my": "мой",
+     "moving": "движущееся",
+     "flame": "пламя",
+     "and": "и",
+     "felt": "почувствовал",
+     "like": "на",
+     "man": "человеком",
+     "who'd": "который",
+     "brought": "принёс",
+     "piano": "пианино",
+     "to": "на",
+     "picnic": "пикник"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     },
+     {
+      "text": "felt like",
+      "ru": "почувствовал себя"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "By the next spring we were actually profitable.",
+    "ru": "К следующей весне мы и правда стали прибыльными.",
+    "words": {
+     "by": "к",
+     "next": "следующей",
+     "spring": "весне",
+     "we": "мы",
+     "were": "были",
+     "actually": "и правда",
+     "profitable": "прибыльный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And that's when the investor came.",
+    "ru": "И тут появился инвестор.",
+    "words": {
+     "and": "и",
+     "that's": "и",
+     "when": "когда",
+     "investor": "инвестор",
+     "came": "появился"
+    },
+    "phrases": [
+     {
+      "text": "that's when",
+      "ru": "вот тогда"
+     }
+    ]
+   },
+   {
+    "text": "He was smart, I have to say.",
+    "ru": "Он был умён, надо признать.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "smart": "умён",
+     "i": "я",
+     "have": "надо",
+     "to": "(частица)",
+     "say": "сказать"
+    },
+    "phrases": [
+     {
+      "text": "have to say",
+      "ru": "надо сказать"
+     }
+    ]
+   },
+   {
+    "text": "He called Leo a pioneer.",
+    "ru": "Он назвал Лео первопроходцем.",
+    "words": {
+     "he": "он",
+     "called": "назвал",
+     "leo": "Лео",
+     "pioneer": "первопроходец"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He said the business was viable, but only if we grew, and for that we'd need a cheaper pepper, a factory, and a more tactical name, something international, like \"Blaze.\"",
+    "ru": "Он сказал, что бизнес жизнеспособен, но только если мы вырастем, а для этого нужны перец подешевле, завод и более продуманное название, что-нибудь международное, вроде «Blaze».",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "business": "бизнес",
+     "was": "был",
+     "viable": "жизнеспособный",
+     "but": "но",
+     "only": "только",
+     "if": "если",
+     "we": "мы",
+     "grew": "вырастем",
+     "and": "и",
+     "for": "для",
+     "that": "что",
+     "we'd": "мы бы",
+     "need": "нужны",
+     "cheaper": "более дешёвый",
+     "pepper": "перец",
+     "factory": "завод",
+     "more": "более",
+     "tactical": "тактический",
+     "name": "название",
+     "something": "что-нибудь",
+     "international": "международное",
+     "like": "вроде",
+     "blaze": "пламя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Rosa's face would go, because it tested badly with young people.",
+    "ru": "Лицо Розы уберут, потому что оно плохо показало себя у молодёжи.",
+    "words": {
+     "rosa's": "Розы",
+     "face": "лицо",
+     "would": "(вспом. глагол)",
+     "go": "исчезнет",
+     "because": "потому что",
+     "it": "оно",
+     "tested": "показало себя на тестах",
+     "badly": "плохо",
+     "with": "с",
+     "young": "молодёжи",
+     "people": "люди"
+    },
+    "phrases": [
+     {
+      "text": "young people",
+      "ru": "молодёжь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Leo was shining.",
+    "ru": "Лео сиял.",
+    "words": {
+     "leo": "Лео",
+     "was": "(вспом. глагол)",
+     "shining": "светящая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I looked at Rosa, and she was peeling garlic.",
+    "ru": "Я посмотрел на Розу, а она чистила чеснок.",
+    "words": {
+     "i": "я",
+     "looked": "посмотрел",
+     "at": "на",
+     "rosa": "Розу",
+     "and": "а",
+     "she": "она",
+     "was": "был",
+     "peeling": "чистила",
+     "garlic": "чеснок"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     }
+    ]
+   },
+   {
+    "text": "She said, \"So it will be a different sauce, made by different people, with a different name.\" He said, \"Exactly!\" And she said, \"Then why do you need us?\"",
+    "ru": "Она сказала: «То есть это будет другой соус, который делают другие люди, с другим названием». Он сказал: «Именно!» А она сказала: «Тогда зачем вам мы?»",
+    "words": {
+     "she": "она",
+     "said": "сказал",
+     "so": "тогда",
+     "it": "это",
+     "will": "будет",
+     "be": "будет",
+     "different": "другой",
+     "sauce": "соус",
+     "made": "делают",
+     "by": "к",
+     "people": "люди",
+     "with": "с",
+     "name": "названием",
+     "he": "он",
+     "exactly": "именно",
+     "and": "а",
+     "then": "тогда",
+     "why": "зачем",
+     "do": "делать",
+     "you": "вам",
+     "need": "нужно",
+     "us": "мы"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "We were up until four that night, and it nearly ended our friendship.",
+    "ru": "В ту ночь мы не спали до четырёх, и это чуть не положило конец нашей дружбе.",
+    "words": {
+     "we": "мы",
+     "were": "были",
+     "up": "(частица)",
+     "until": "до",
+     "four": "четырёх",
+     "that": "это",
+     "night": "ночь",
+     "and": "и",
+     "it": "это",
+     "nearly": "чуть не",
+     "ended": "закончило",
+     "our": "наш",
+     "friendship": "в дружбе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I understand why he wanted it.",
+    "ru": "Я понимаю, почему он этого хотел.",
+    "words": {
+     "i": "я",
+     "understand": "понимаю",
+     "why": "почему",
+     "he": "он",
+     "wanted": "хотел",
+     "it": "он"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When somebody offers you big money for your little thing, saying no feels like being afraid.",
+    "ru": "Когда тебе предлагают большие деньги за твоё маленькое дело, отказ похож на трусость.",
+    "words": {
+     "when": "когда",
+     "somebody": "кто-то",
+     "offers": "предлагают",
+     "you": "тебе",
+     "big": "большие",
+     "money": "деньги",
+     "for": "на",
+     "your": "твоё",
+     "little": "маленькое",
+     "thing": "дело",
+     "saying": "говорить",
+     "no": "нет",
+     "feels": "ощущается",
+     "like": "на",
+     "being": "быть",
+     "afraid": "испуганный"
+    },
+    "phrases": [
+     {
+      "text": "big money",
+      "ru": "большие деньги"
+     },
+     {
+      "text": "saying no",
+      "ru": "отказ"
+     },
+     {
+      "text": "feels like",
+      "ru": "похоже на"
+     }
+    ]
+   },
+   {
+    "text": "But I've worked at companies that grew because they couldn't think of anything else to do.",
+    "ru": "Но я работал в компаниях, которые росли, потому что не могли придумать, чем ещё заняться.",
+    "words": {
+     "but": "но",
+     "i've": "я",
+     "worked": "работал",
+     "at": "в",
+     "companies": "компаниях",
+     "that": "что",
+     "grew": "росли",
+     "because": "потому что",
+     "they": "они",
+     "couldn't": "не",
+     "think": "придумать",
+     "of": "(частица)",
+     "anything": "что",
+     "else": "ещё",
+     "to": "в",
+     "do": "делать"
+    },
+    "phrases": [
+     {
+      "text": "think of",
+      "ru": "придумать"
+     },
+     {
+      "text": "anything else",
+      "ru": "что-нибудь ещё"
+     }
+    ]
+   },
+   {
+    "text": "There's this idea that if you're not growing, you're dying, and I think that's true for sharks and babies.",
+    "ru": "Есть такая идея, что если не растёшь, то умираешь, и, по-моему, это верно для акул и младенцев.",
+    "words": {
+     "there's": "есть",
+     "this": "это",
+     "idea": "идея",
+     "that": "это",
+     "if": "если",
+     "you're": "что",
+     "not": "не",
+     "growing": "растёшь",
+     "dying": "умираешь",
+     "and": "и",
+     "i": "я",
+     "think": "думаю",
+     "that's": "это",
+     "true": "есть",
+     "for": "для",
+     "sharks": "акулы",
+     "babies": "младенцы"
+    },
+    "phrases": [
+     {
+      "text": "true for",
+      "ru": "верно для"
+     }
+    ]
+   },
+   {
+    "text": "A sauce can just be good.",
+    "ru": "А соус может быть просто хорошим.",
+    "words": {
+     "sauce": "соус",
+     "can": "может",
+     "just": "просто",
+     "be": "быть",
+     "good": "хорошим"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There are already plenty of generic red bottles in the world, and nobody's grandmother is angry on any of them.",
+    "ru": "В мире и так полно безликих красных бутылок, и ни на одной нет сердитой бабушки.",
+    "words": {
+     "there": "там",
+     "are": "(вспом. глагол)",
+     "already": "и так",
+     "plenty": "полно",
+     "of": "(частица)",
+     "generic": "безликий",
+     "red": "красных",
+     "bottles": "бутылок",
+     "in": "в",
+     "world": "мире",
+     "and": "и",
+     "nobody's": "ничья",
+     "grandmother": "бабушки",
+     "is": "(вспом. глагол)",
+     "angry": "сердитой",
+     "on": "на",
+     "any": "любой",
+     "them": "их"
+    },
+    "phrases": [
+     {
+      "text": "plenty of",
+      "ru": "полно"
+     },
+     {
+      "text": "in the world",
+      "ru": "в мире"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So we sell exclusively at the Sunday market, two hundred jars, and when they're gone, they're gone.",
+    "ru": "Так что мы продаём исключительно на воскресном рынке, двести банок, и когда они кончаются, значит, кончились.",
+    "words": {
+     "so": "так",
+     "we": "мы",
+     "sell": "продаём",
+     "exclusively": "исключительно",
+     "at": "на",
+     "sunday": "воскресном",
+     "market": "рынке",
+     "two": "двести",
+     "hundred": "двести",
+     "jars": "банок",
+     "and": "и",
+     "when": "когда",
+     "they're": "они",
+     "gone": "распроданы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Leo works four days a week somewhere normal.",
+    "ru": "Лео четыре дня в неделю работает в нормальном месте.",
+    "words": {
+     "leo": "Лео",
+     "works": "работает",
+     "four": "четыре",
+     "days": "дня",
+     "week": "неделю",
+     "somewhere": "где-то",
+     "normal": "нормальном"
+    },
+    "phrases": [
+     {
+      "text": "days a week",
+      "ru": "дней в неделю"
+     }
+    ]
+   },
+   {
+    "text": "He isn't rich, and he sings while he cooks.",
+    "ru": "Он не богат и поёт, когда готовит.",
+    "words": {
+     "he": "он",
+     "isn't": "не",
+     "rich": "богат",
+     "and": "и",
+     "sings": "поёт",
+     "while": "пока",
+     "cooks": "готовит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "As a bonus, I've got my weekends back, almost.",
+    "ru": "Бонусом я вернул себе выходные, почти.",
+    "words": {
+     "as": "как",
+     "bonus": "бонус",
+     "i've": "я",
+     "got": "вернул",
+     "my": "мой",
+     "weekends": "выходные",
+     "back": "вернул",
+     "almost": "почти"
+    },
+    "phrases": [
+     {
+      "text": "got my weekends back",
+      "ru": "вернул себе выходные"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Last Sunday the investor showed up at our table.",
+    "ru": "В прошлое воскресенье инвестор появился у нашего прилавка.",
+    "words": {
+     "last": "в",
+     "sunday": "воскресенье",
+     "investor": "инвестор",
+     "showed": "появился",
+     "up": "(частица)",
+     "at": "в",
+     "our": "наш",
+     "table": "прилавка"
+    },
+    "phrases": [
+     {
+      "text": "showed up",
+      "ru": "появился"
+     }
+    ]
+   },
+   {
+    "text": "He didn't say anything about business.",
+    "ru": "О бизнесе он не сказал ни слова.",
+    "words": {
+     "he": "он",
+     "didn't": "не",
+     "say": "сказал",
+     "anything": "ничего",
+     "about": "о",
+     "business": "бизнесе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He bought three jars, tried the sauce right there, and began to cry.",
+    "ru": "Он купил три банки, тут же попробовал соус и заплакал.",
+    "words": {
+     "he": "он",
+     "bought": "купил",
+     "three": "три",
+     "jars": "банки",
+     "tried": "попробовал",
+     "sauce": "соус",
+     "right": "тут же",
+     "there": "там",
+     "and": "и",
+     "began": "начал",
+     "to": "(частица)",
+     "cry": "заплакал"
+    },
+    "phrases": [
+     {
+      "text": "right there",
+      "ru": "тут же"
+     }
+    ]
+   },
+   {
+    "text": "Rosa was so happy.",
+    "ru": "Роза была так счастлива.",
+    "words": {
+     "rosa": "Роза",
+     "was": "была",
+     "so": "так",
+     "happy": "счастлива"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She called him something I can't repeat.",
+    "ru": "Она назвала его словом, которое я повторить не могу.",
+    "words": {
+     "she": "она",
+     "called": "назвала",
+     "him": "его",
+     "something": "словом",
+     "i": "я",
+     "can't": "не могу",
+     "repeat": "повторить"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

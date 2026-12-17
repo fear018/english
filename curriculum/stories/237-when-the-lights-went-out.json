@@ -1,0 +1,112 @@
+{
+  "id": "when-the-lights-went-out",
+  "order": 237,
+  "title": "When the Lights Went Out",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "A disaster and the people next door. A storm took our electricity for four days, and I met everybody I'd been living with.",
+  "paragraphs": [
+    "When the lights went out, my first thought was about my ice cream. I'm not proud of that.",
+    "They'd been talking about the storm all week, and I'd ignored it, because they always talk about a storm. Then one evening there was a surge, every lamp in my apartment got very bright, like it had an idea, and everything went black. The wind took the roof off the school. It was the most destructive storm in forty years, they said later.",
+    "On the first evening everybody stayed behind their own door. I ate the ice cream with a fork by the light of my phone, and then I had no phone. On the second morning I heard a noise in the yard.",
+    "It was my landlord, Mr. Petrov, with a grill the size of a boat. He was shouting up at the windows, \"Your meat is dying! Bring it down!\" And one by one people came, with their bags, kind of shy, in strange sweaters. Forty freezers went on that grill. We had shrimp, and somebody's wedding cake, and a fish nobody would admit to.",
+    "There's a woman on the sixth floor, Mrs. Lang, and I'd been annoyed with her for years because of how she parks. The elevator was dead, of course, so I carried water up to her, six floors, three times a day. It turned out she parked like that because she couldn't turn her neck. She also turned out to have a generator, two hundred candles, and a deck of cards, and she took eleven dollars from me. I'd had an enemy for six years, and it took one broken elevator to make her an ally.",
+    "You know what surprised me the most? Amid all that mess, I was happy. I was cold, I smelled like smoke, and I hadn't laughed that much since college. Somebody had a guitar, and it was me, and they let me play all three of my chords.",
+    "I don't want to be romantic about it. The storm devastated some people, a family on the next street lost everything, and better prevention would have saved that roof. If you need a disaster to talk to your neighbors, something was already wrong. Nonetheless, I keep asking myself why it was so easy.",
+    "I think it's because everybody needed something, and you could see it. On a normal day we're all fine. We've got our own drills, our own ladders, our own everything, forty of each in one building, and that comfort is a kind of separation. Nobody has to knock. People will rally in a disaster, they're amazing at it. What we're bad at is Tuesday.",
+    "On the fifth evening the power came back. There was this huge cheer, and we hugged, and somebody said we should do it every month. And then I heard the doors, one after another, and forty televisions coming on. I stood in the yard, with my guitar, next to a cold grill, and it was the only time in four days that I felt alone.",
+    "So I did something small. I put a piece of paper by the elevator. \"First Friday of the month, the lights go out at seven. Bring something from your freezer.\" I thought maybe five people would come.",
+    "It's been two years of controlled disruption now. Last Friday I counted sixty-one. Mrs. Lang still parks like a criminal. I leave her some space."
+  ],
+  "glossary": [
+    {
+      "text": "devastate",
+      "lemma": "devastate",
+      "meaning": "destroy completely",
+      "ru": "опустошить"
+    },
+    {
+      "text": "destructive",
+      "lemma": "destructive",
+      "meaning": "causing a lot of damage",
+      "ru": "разрушительный"
+    },
+    {
+      "text": "Amid",
+      "lemma": "amid",
+      "meaning": "in the middle of",
+      "ru": "среди"
+    },
+    {
+      "text": "disruption",
+      "lemma": "disruption",
+      "meaning": "when normal life is interrupted",
+      "ru": "сбой"
+    },
+    {
+      "text": "ally",
+      "lemma": "ally",
+      "meaning": "a person who is on your side",
+      "ru": "союзник"
+    },
+    {
+      "text": "rally",
+      "lemma": "rally",
+      "meaning": "come together to help",
+      "ru": "сплотиться"
+    },
+    {
+      "text": "prevention",
+      "lemma": "prevention",
+      "meaning": "stopping something before it happens",
+      "ru": "предотвращение"
+    },
+    {
+      "text": "Nonetheless",
+      "lemma": "nonetheless",
+      "meaning": "but still",
+      "ru": "тем не менее"
+    },
+    {
+      "text": "surge",
+      "lemma": "surge",
+      "meaning": "a sudden strong rise",
+      "ru": "скачок"
+    },
+    {
+      "text": "freezer",
+      "lemma": "freezer",
+      "meaning": "the very cold part of a fridge",
+      "ru": "морозилка"
+    },
+    {
+      "text": "candle",
+      "lemma": "candle",
+      "meaning": "a stick of wax that gives light",
+      "ru": "свеча"
+    },
+    {
+      "text": "generator",
+      "lemma": "generator",
+      "meaning": "a machine that makes electricity",
+      "ru": "генератор"
+    },
+    {
+      "text": "separation",
+      "lemma": "separation",
+      "meaning": "being apart",
+      "ru": "разделение"
+    }
+  ],
+  "retell_points": [
+    "The storm hit at dinner, and everything went black",
+    "Mr. Petrov cooked everybody's freezer in the yard",
+    "I carried water for a woman I'd been annoyed with for years",
+    "On the fifth day the lights came back, and the doors closed"
+  ],
+  "questions": [
+    "Tell about a time when something went wrong and people helped each other.",
+    "How well do you know your neighbors?",
+    "What would you miss first without electricity? What wouldn't you miss at all?"
+  ]
+}

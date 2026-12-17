@@ -1,0 +1,118 @@
+{
+  "id": "grandma-rosas-fire",
+  "order": 236,
+  "title": "Grandma Rosa's Fire",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Business and friendship. My friend Leo quit his job to sell hot sauce, and he asked me to help with \"just the website.\"",
+  "paragraphs": [
+    "Never tell a friend with a dream that you're free on weekends.",
+    "Leo had just quit his job. He came over with a jar of something red, and he watched me put it on my eggs. I cried for ten minutes, and then I asked for more. It was a hot sauce, from a recipe he'd gotten from Rosa, that seventy-one-year-old from my gym class. He said, \"It's going to be huge. I just need help with the website.\"",
+    "I believe that \"just the website\" are the three most dangerous words in business.",
+    "Within a month I was the tech guy, the delivery guy, and the man who put on the labels. We had a name, Grandma Rosa's Fire, and a logo with her face on it, looking disappointed. I built a beautiful site with a moving flame. On the first day we sold two jars, and one of them was to my aunt.",
+    "Leo kept talking about our \"pipeline.\" There was no pipeline, there were three hundred jars under my bed. We'd incurred more costs than I'd like to tell my father, and by summer the deficit had its own page in my notebook. The idea was great. It was the execution that was problematic, because we executed everything at once, at night, tired.",
+    "Then Rosa asked us why we were sitting at a computer. She put forty jars in a shopping cart, took them to the Sunday market, gave everybody a spoon, and insulted them if they cried. She sold out by eleven. I looked at my moving flame, and I felt like a man who'd brought a piano to a picnic.",
+    "By the next spring we were actually profitable. And that's when the investor came. He was smart, I have to say. He called Leo a pioneer. He said the business was viable, but only if we grew, and for that we'd need a cheaper pepper, a factory, and a more tactical name, something international, like \"Blaze.\" Rosa's face would go, because it tested badly with young people.",
+    "Leo was shining. I looked at Rosa, and she was peeling garlic. She said, \"So it will be a different sauce, made by different people, with a different name.\" He said, \"Exactly!\" And she said, \"Then why do you need us?\"",
+    "We were up until four that night, and it nearly ended our friendship. I understand why he wanted it. When somebody offers you big money for your little thing, saying no feels like being afraid. But I've worked at companies that grew because they couldn't think of anything else to do. There's this idea that if you're not growing, you're dying, and I think that's true for sharks and babies. A sauce can just be good. There are already plenty of generic red bottles in the world, and nobody's grandmother is angry on any of them.",
+    "So we sell exclusively at the Sunday market, two hundred jars, and when they're gone, they're gone. Leo works four days a week somewhere normal. He isn't rich, and he sings while he cooks. As a bonus, I've got my weekends back, almost.",
+    "Last Sunday the investor showed up at our table. He didn't say anything about business. He bought three jars, tried the sauce right there, and began to cry. Rosa was so happy. She called him something I can't repeat."
+  ],
+  "glossary": [
+    {
+      "text": "profitable",
+      "lemma": "profitable",
+      "meaning": "making money",
+      "ru": "прибыльный"
+    },
+    {
+      "text": "viable",
+      "lemma": "viable",
+      "meaning": "able to work or succeed",
+      "ru": "жизнеспособный"
+    },
+    {
+      "text": "pipeline",
+      "lemma": "pipeline",
+      "meaning": "things that are being prepared",
+      "ru": "план продаж"
+    },
+    {
+      "text": "pioneer",
+      "lemma": "pioneer",
+      "meaning": "one of the first to do something",
+      "ru": "первопроходец"
+    },
+    {
+      "text": "execution",
+      "lemma": "execution",
+      "meaning": "how well you do what you planned",
+      "ru": "исполнение"
+    },
+    {
+      "text": "execute",
+      "lemma": "execute",
+      "meaning": "carry out a plan",
+      "ru": "выполнить"
+    },
+    {
+      "text": "tactical",
+      "lemma": "tactical",
+      "meaning": "done to win something",
+      "ru": "тактический"
+    },
+    {
+      "text": "problematic",
+      "lemma": "problematic",
+      "meaning": "causing problems",
+      "ru": "проблематичный"
+    },
+    {
+      "text": "deficit",
+      "lemma": "deficit",
+      "meaning": "spending more than you earn",
+      "ru": "дефицит"
+    },
+    {
+      "text": "incur",
+      "lemma": "incur",
+      "meaning": "get something bad, like costs",
+      "ru": "понести"
+    },
+    {
+      "text": "bonus",
+      "lemma": "bonus",
+      "meaning": "something extra and good",
+      "ru": "бонус"
+    },
+    {
+      "text": "generic",
+      "lemma": "generic",
+      "meaning": "with nothing special about it",
+      "ru": "безликий"
+    },
+    {
+      "text": "exclusively",
+      "lemma": "exclusively",
+      "meaning": "only",
+      "ru": "исключительно"
+    },
+    {
+      "text": "investor",
+      "lemma": "investor",
+      "meaning": "a person who puts money in a business",
+      "ru": "инвестор"
+    }
+  ],
+  "retell_points": [
+    "Leo made a sauce from a recipe of Rosa's",
+    "My website was beautiful, and nobody bought anything",
+    "An investor wanted to take Rosa off the label",
+    "We sell exclusively at one market, and it's enough"
+  ],
+  "questions": [
+    "Would you start a business with a friend?",
+    "How much is enough? When should a business stop growing?",
+    "Tell about a project that didn't go the way you planned."
+  ]
+}

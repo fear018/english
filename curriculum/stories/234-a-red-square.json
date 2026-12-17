@@ -1,0 +1,112 @@
+{
+  "id": "a-red-square",
+  "order": 234,
+  "title": "A Red Square",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Art. I paid twenty-two dollars to look at a red square, and I was angry about it until a guard spoke to me.",
+  "paragraphs": [
+    "I went to the museum of modern art to impress a woman, so I deserved everything that happened.",
+    "Her name was Clara, she knew a lot about painting, and I'd told her that I did, too. I'd even prepared. I'd read three articles about a prominent artist whose exhibition was on, and I had two sentences ready, and both of them had the word \"space\" in them.",
+    "The last room had one painting in it. It was a red square. I don't mean a picture of something red, I mean it was red, and it was square, and that was the end of it. People stood in front of it as if it were something sacred. A man was nodding. I looked at the price of the ticket, namely twenty-two dollars, and I said, a little too loudly, \"My nephew could do that.\"",
+    "Clara went to get some coffee. I don't think she was thirsty.",
+    "So it was just me, the square, and the guard, a big guy with tired feet, around sixty. He said, without turning his head, \"You gave it nine seconds.\" I said, \"What?\" He said, \"I count. Most people give it six.\"",
+    "He'd been an insider, so to speak, for eleven years. He told me that at first he'd been sure it was a fraud, and that he'd complained to his wife about it every night. \"But I had to stand here anyway,\" he said, \"so one day I looked.\" And then he gave me the best lesson in art I've ever had, and it was five words long. \"Sit down and shut up.\"",
+    "There was a bench, so I sat. For the first few minutes I contemplated my email. Then I was bored, and then I was angry again, and then, I swear, the thing started to move. It wasn't one red at all. There was a whole spectrum in there, dark at the bottom, almost orange on one side, and you could see where he'd changed his mind and painted over it. And out of nowhere I thought of my grandfather's workshop, the inside of my eyelids when I slept there in the sun as a boy. I hadn't thought about that in twenty-five years.",
+    "I'm not going to tell you it's a masterpiece. Some of the stuff in that building really is nonsense, in my view, and there was an array of empty bottles on the second floor that should be recycled. But I noticed what I'd been doing. I'd been asking the painting to prove something to me, quickly, the way you'd ask a salesman.",
+    "The best analogy I've got is a person. If you meet somebody and give them nine seconds, you'll see a jacket and a nose. We do that with everything now, with songs, with books, with faces on an app. We say it's boring, and what we mean is that it didn't hurry for us.",
+    "When Clara came back, I still hadn't moved. She sat down next to me with two coffees, and I didn't use either of my sentences. I had no wit left, either. I said, \"I don't know anything about art. I lied. But look at the bottom corner.\" I think it was the first authentic thing I'd told her.",
+    "She looked at the corner for a long time. Behind us, very quietly, the guard said, \"Four minutes. Marry her.\""
+  ],
+  "glossary": [
+    {
+      "text": "sacred",
+      "lemma": "sacred",
+      "meaning": "holy, deserving deep respect",
+      "ru": "священный"
+    },
+    {
+      "text": "contemplate",
+      "lemma": "contemplate",
+      "meaning": "look at or think about for a long time",
+      "ru": "созерцать"
+    },
+    {
+      "text": "authentic",
+      "lemma": "authentic",
+      "meaning": "real, not a copy",
+      "ru": "подлинный"
+    },
+    {
+      "text": "analogy",
+      "lemma": "analogy",
+      "meaning": "comparing two things to explain one",
+      "ru": "аналогия"
+    },
+    {
+      "text": "spectrum",
+      "lemma": "spectrum",
+      "meaning": "a whole range of things",
+      "ru": "спектр"
+    },
+    {
+      "text": "prominent",
+      "lemma": "prominent",
+      "meaning": "important and well known",
+      "ru": "видный"
+    },
+    {
+      "text": "insider",
+      "lemma": "insider",
+      "meaning": "a person who knows a place from inside",
+      "ru": "свой человек"
+    },
+    {
+      "text": "namely",
+      "lemma": "namely",
+      "meaning": "that is, to be exact",
+      "ru": "а именно"
+    },
+    {
+      "text": "array",
+      "lemma": "array",
+      "meaning": "a large group of things",
+      "ru": "набор"
+    },
+    {
+      "text": "wit",
+      "lemma": "wit",
+      "meaning": "clever humor",
+      "ru": "остроумие"
+    },
+    {
+      "text": "guard",
+      "lemma": "guard",
+      "meaning": "a person who protects a place",
+      "ru": "охранник"
+    },
+    {
+      "text": "fraud",
+      "lemma": "fraud",
+      "meaning": "a trick to get money",
+      "ru": "обман"
+    },
+    {
+      "text": "exhibition",
+      "lemma": "exhibition",
+      "meaning": "a show of art in a museum",
+      "ru": "выставка"
+    }
+  ],
+  "retell_points": [
+    "I went to a museum to impress a woman",
+    "The red square made me angry",
+    "A guard had been looking at it for eleven years",
+    "I sat there for twenty minutes and saw something"
+  ],
+  "questions": [
+    "Has a work of art ever made you angry, or made you cry?",
+    "Do you need to know about art in order to enjoy it?",
+    "What can you look at for a long time without getting bored?"
+  ]
+}

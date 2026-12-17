@@ -1,0 +1,112 @@
+{
+  "id": "room-twelve",
+  "order": 238,
+  "title": "Room Twelve",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Teaching. I agreed to teach nine kids to code, and the first one asked me if I was a substitute.",
+  "paragraphs": [
+    "Teaching looks easy because you've watched people do it for twelve years.",
+    "Tomas needed somebody for a coding class at the library. Room Twelve, Wednesdays, nine kids. I said yes readily, because I'd seen a lot of movies in which a man walks into a classroom and changes lives. I prepared for three weeks. I had sixty interactive slides, a joke for each one, and something that could simulate a rocket.",
+    "I walked in. A boy in the first row looked me up and down and said, \"Are you the substitute?\" I said, \"No, I'm the teacher.\" He said, \"Of what?\"",
+    "My lecture died in four minutes. I actually saw it go. Somebody was drawing on somebody else, two of them were asleep, and by the window there was a girl named June, about twelve, who was looking at the parking lot as if it were the ocean. I gave her extra encouragement. I said, \"Great job, June!\" She said, \"I didn't do anything.\" Kids can differentiate between praise and noise much better than adults.",
+    "I went home and told Tomas I was quitting. He said, \"Did you ask them anything?\" I said I'd had sixty slides. He just looked at me, whale eyes.",
+    "The next Wednesday I had nothing prepared, because I was tired and a bit offended. So I opened my laptop and showed them something real, a program of mine that had been broken for two days. I said, \"I've tried everything, and I have no idea what's wrong.\" It got very quiet. I don't think an adult had ever told them that before. The boy in the first row said, \"So you're bad at this?\" I said, \"Every day. That's the job.\"",
+    "They all came up to the screen. For half an hour there was shouting, and pointing, and some terrible ideas. And then from the window, without getting up, June said, \"You wrote seven, but up there you count from zero.\"",
+    "I looked. Two days! I said, \"June, I could kiss that window.\" She shrugged, but her ears turned red. Later I learned that at school they'd put her in a separate group, for kids who can't concentrate. It's a polite kind of exclusion. She could concentrate just fine, she'd simply never seen anything worth it.",
+    "I think I had it completely backwards. I thought a teacher is a person who has the answers, and that my job was to enrich these poor kids with them. But answers are free now, they're all on the phone. What a kid almost never gets to see is an adult who's stuck, and who isn't ashamed, and who keeps going. Nobody in my school ever showed me that except Mr. Novak, and he's still the most influential person in my head. I had good grades for ten years, and I was terrified the entire time.",
+    "So that's how we do it now. Everybody brings something broken. We even have a little accountability, because whoever breaks the shared program has to explain how, out loud, and then we clap. It's not mercy. It's just interesting.",
+    "We had a new intake this fall, fourteen of them, and I was late on the first day. When I came in, June was already standing at the board. A little kid in the first row asked her, \"Are you the substitute?\" She thought about it. \"No,\" she said. \"He is.\""
+  ],
+  "glossary": [
+    {
+      "text": "encouragement",
+      "lemma": "encouragement",
+      "meaning": "words that give somebody hope",
+      "ru": "поддержка"
+    },
+    {
+      "text": "interactive",
+      "lemma": "interactive",
+      "meaning": "letting people take part",
+      "ru": "интерактивный"
+    },
+    {
+      "text": "enrich",
+      "lemma": "enrich",
+      "meaning": "make better or fuller",
+      "ru": "обогащать"
+    },
+    {
+      "text": "simulate",
+      "lemma": "simulate",
+      "meaning": "make a copy of a real situation",
+      "ru": "имитировать"
+    },
+    {
+      "text": "influential",
+      "lemma": "influential",
+      "meaning": "having the power to change people",
+      "ru": "влиятельный"
+    },
+    {
+      "text": "readily",
+      "lemma": "readily",
+      "meaning": "quickly and willingly",
+      "ru": "охотно"
+    },
+    {
+      "text": "accountability",
+      "lemma": "accountability",
+      "meaning": "taking responsibility for what you do",
+      "ru": "ответственность"
+    },
+    {
+      "text": "exclusion",
+      "lemma": "exclusion",
+      "meaning": "leaving somebody out",
+      "ru": "исключение из круга"
+    },
+    {
+      "text": "differentiate",
+      "lemma": "differentiate",
+      "meaning": "see the difference",
+      "ru": "различать"
+    },
+    {
+      "text": "intake",
+      "lemma": "intake",
+      "meaning": "the group of people who join at one time",
+      "ru": "набор"
+    },
+    {
+      "text": "lecture",
+      "lemma": "lecture",
+      "meaning": "a long talk to students",
+      "ru": "лекция"
+    },
+    {
+      "text": "shrug",
+      "lemma": "shrug",
+      "meaning": "lift your shoulders to say \"I don't know\"",
+      "ru": "пожать плечами"
+    },
+    {
+      "text": "mercy",
+      "lemma": "mercy",
+      "meaning": "being kind when you could punish",
+      "ru": "милосердие"
+    }
+  ],
+  "retell_points": [
+    "My beautiful presentation died in four minutes",
+    "A girl named June sat by the window and did nothing",
+    "I showed them my own broken program",
+    "June found the mistake, and everything changed"
+  ],
+  "questions": [
+    "Who was the best teacher you ever had, and what did they do?",
+    "Tell about a time you tried to teach somebody something.",
+    "What helps you learn: praise, pressure, or curiosity?"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "the-most-productive-man-in-the-world",
+  "order": 235,
+  "title": "The Most Productive Man in the World",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Time. I planned my life in blocks of fifteen minutes, and my girlfriend found herself in a yellow one.",
+  "paragraphs": [
+    "There was a period when I was possibly the most productive man in the world. I'd like to apologize to everyone who knew me then.",
+    "It started with a book about efficiency, which I read at double speed. After that, every fifteen minutes of my day had a color on the calendar. Work was blue. Sport was green. People were yellow. I was very systematic about it, and I even had a purple block for \"spontaneous fun,\" on Thursdays.",
+    "I optimized everything. I ate the same breakfast to save my decision-making for later. I listened to my friends' voice messages in the shower, fast, so they all sounded like worried mice. I called my mother on Sundays from 6:15 to 6:30, and at 6:29 I'd start making the noises you make when you're hanging up.",
+    "And I felt great. I was getting an excess of things done, and at the end of every day I looked at my little colored wall and thought, \"What a life.\"",
+    "Then Clara saw it. We'd been together for three months, and she'd borrowed my laptop to look up a recipe. She was quiet for a bit, and then she read out loud, \"Clara, forty-five minutes. Ask about her father.\"",
+    "I said, \"That's because I care!\" I really thought it was a good answer. Her dad was in the hospital, and I didn't want to forget to ask. She wasn't even angry. She just said, \"I'm between the gym and the dentist,\" and went home.",
+    "I spent that evening trying to formulate a defense, with bullet points. And somewhere around point four I looked at my week, and I couldn't find one thing in it that I'd remember when I was old.",
+    "What I'd missed was the difference between efficiency and effectiveness. Efficiency is how fast you climb the ladder. Effectiveness is whether it's leaning on the right house. And some of the most integral parts of a life are terribly inefficient. You can't visit a friend efficiently. You can't be in love from 7:15. The good stuff happens in the second hour, when you've both run out of news.",
+    "I'm not against planning, and please don't listen to people who tell you to just go with the flow, because usually somebody else is washing their dishes. A constraint can be a wonderful thing, and without a deadline I'd never finish anything. But I'd gotten overly proud of it. I was living solely to fill in boxes.",
+    "So I narrowed the scope. Work still gets its colors, until six. After six the calendar is white, and the implementation of that was harder than any project I've ever done. The first white evening I cleaned the oven twice.",
+    "It took me two weeks to get up the courage to call Clara. I said, \"I'm not doing anything on Saturday.\" She said, \"From when to when?\" I said, \"That's the thing.\"",
+    "We walked around all day with no plan, got lost, got wet, and ate something terrible from a truck. Her father's better, by the way. I didn't have to ask. She told me in the fourth hour."
+  ],
+  "glossary": [
+    {
+      "text": "efficiency",
+      "lemma": "efficiency",
+      "meaning": "doing a lot with little time",
+      "ru": "эффективность"
+    },
+    {
+      "text": "effectiveness",
+      "lemma": "effectiveness",
+      "meaning": "getting the result you want",
+      "ru": "результативность"
+    },
+    {
+      "text": "systematic",
+      "lemma": "systematic",
+      "meaning": "done by a clear plan",
+      "ru": "систематический"
+    },
+    {
+      "text": "formulate",
+      "lemma": "formulate",
+      "meaning": "express in exact words",
+      "ru": "сформулировать"
+    },
+    {
+      "text": "excess",
+      "lemma": "excess",
+      "meaning": "more than you need",
+      "ru": "избыток"
+    },
+    {
+      "text": "constraint",
+      "lemma": "constraint",
+      "meaning": "a limit on what you can do",
+      "ru": "ограничение"
+    },
+    {
+      "text": "solely",
+      "lemma": "solely",
+      "meaning": "only",
+      "ru": "исключительно"
+    },
+    {
+      "text": "overly",
+      "lemma": "overly",
+      "meaning": "too much",
+      "ru": "чересчур"
+    },
+    {
+      "text": "decision-making",
+      "lemma": "decision-making",
+      "meaning": "the process of choosing",
+      "ru": "принятие решений"
+    },
+    {
+      "text": "integral",
+      "lemma": "integral",
+      "meaning": "a necessary part of something",
+      "ru": "неотъемлемый"
+    },
+    {
+      "text": "scope",
+      "lemma": "scope",
+      "meaning": "how much something covers",
+      "ru": "охват"
+    },
+    {
+      "text": "optimize",
+      "lemma": "optimize",
+      "meaning": "make as good as possible",
+      "ru": "оптимизировать"
+    },
+    {
+      "text": "implementation",
+      "lemma": "implementation",
+      "meaning": "putting a plan into action",
+      "ru": "воплощение"
+    },
+    {
+      "text": "spontaneous",
+      "lemma": "spontaneous",
+      "meaning": "not planned",
+      "ru": "спонтанный"
+    }
+  ],
+  "retell_points": [
+    "Every fifteen minutes of my day had a color",
+    "I planned a phone call with my mother as \"maintenance\"",
+    "My girlfriend found \"Clara, 45 min\" on my calendar",
+    "Now there's a white block that nobody may touch"
+  ],
+  "questions": [
+    "How do you plan your day? Does it work?",
+    "When did you last do nothing for a whole afternoon?",
+    "What's the difference between a busy life and a full one?"
+  ]
+}
