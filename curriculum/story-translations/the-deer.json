@@ -1,0 +1,834 @@
+{
+ "id": "the-deer",
+ "paragraphs": [
+  [
+   {
+    "text": "I can tell you exactly what eight minutes cost.",
+    "ru": "Я могу точно сказать, сколько стоят восемь минут.",
+    "words": {
+     "i": "я",
+     "can": "могу",
+     "tell": "сказать",
+     "you": "ты",
+     "exactly": "точно",
+     "what": "что",
+     "eight": "восемь",
+     "minutes": "минут",
+     "cost": "стоят"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It was November, I was driving to my parents' place for my mother's birthday, and I was late.",
+    "ru": "Был ноябрь, я ехал к родителям на мамин день рождения и опаздывал.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "november": "ноябрь",
+     "i": "я",
+     "driving": "ехал",
+     "to": "к",
+     "my": "мой",
+     "parents": "родителям",
+     "place": "дом",
+     "for": "на",
+     "mother's": "мамин",
+     "birthday": "день рождения",
+     "and": "и",
+     "late": "на"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The map said I'd arrive at 7:08, and dinner was at seven.",
+    "ru": "Навигатор показывал прибытие в 19:08, а ужин был в семь.",
+    "words": {
+     "map": "карта",
+     "said": "показывала",
+     "i'd": "я бы",
+     "arrive": "прибуду",
+     "at": "в",
+     "and": "а",
+     "dinner": "ужин",
+     "was": "был",
+     "seven": "семь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So I decided to win those eight minutes back.",
+    "ru": "И я решил отыграть эти восемь минут.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "decided": "решил",
+     "to": "(частица)",
+     "win": "выиграть",
+     "those": "эти",
+     "eight": "восемь",
+     "minutes": "минут",
+     "back": "назад"
+    },
+    "phrases": [
+     {
+      "text": "win those eight minutes back",
+      "ru": "отыграть эти восемь минут"
+     }
+    ]
+   },
+   {
+    "text": "It had turned into a kind of game, and every time the number went down, I got a little prize in my head.",
+    "ru": "Это превратилось в своего рода игру, и каждый раз, когда цифра уменьшалась, я получал в голове маленький приз.",
+    "words": {
+     "it": "это",
+     "had": "было",
+     "turned": "превратилось",
+     "into": "в",
+     "kind": "своего рода",
+     "of": "(частица)",
+     "game": "игру",
+     "and": "и",
+     "every": "каждый",
+     "time": "раз",
+     "number": "цифра",
+     "went": "уменьшалась",
+     "down": "(частица)",
+     "i": "я",
+     "got": "получал",
+     "little": "маленький",
+     "prize": "приз",
+     "in": "в",
+     "my": "мой",
+     "head": "голове"
+    },
+    "phrases": [
+     {
+      "text": "turned into",
+      "ru": "превратилось в"
+     },
+     {
+      "text": "a kind of",
+      "ru": "своего рода"
+     },
+     {
+      "text": "went down",
+      "ru": "уменьшалась"
+     },
+     {
+      "text": "every time",
+      "ru": "каждый раз"
+     }
+    ]
+   },
+   {
+    "text": "7:06.",
+    "ru": "19:06.",
+    "words": {},
+    "phrases": []
+   },
+   {
+    "text": "7:05.",
+    "ru": "19:05.",
+    "words": {},
+    "phrases": []
+   },
+   {
+    "text": "I remember starting to accelerate on a long dark turn, feeling pretty clever.",
+    "ru": "Помню, как начал разгоняться на длинном тёмном повороте и казался себе очень умным.",
+    "words": {
+     "i": "я",
+     "remember": "помню",
+     "starting": "начал",
+     "to": "на",
+     "accelerate": "ускоряться",
+     "on": "на",
+     "long": "длинном",
+     "dark": "тёмном",
+     "turn": "повороте",
+     "feeling": "чувствуя себя",
+     "pretty": "очень",
+     "clever": "умным"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And there was a deer.",
+    "ru": "И тут олень.",
+    "words": {
+     "and": "и",
+     "there": "там",
+     "was": "(вспом. глагол)",
+     "deer": "олень"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It wasn't running across the road.",
+    "ru": "Он не бежал через дорогу.",
+    "words": {
+     "it": "он",
+     "wasn't": "не",
+     "running": "бежал",
+     "across": "через",
+     "road": "дорогу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was just standing there in my lights, looking at me, as if I were the one in the wrong place.",
+    "ru": "Просто стоял в свете моих фар и смотрел на меня так, будто это я не на своём месте.",
+    "words": {
+     "it": "это",
+     "was": "стоял",
+     "just": "просто",
+     "standing": "стоял",
+     "there": "там",
+     "in": "в",
+     "my": "мой",
+     "lights": "свете",
+     "looking": "смотрел",
+     "at": "на",
+     "me": "меня",
+     "as": "будто",
+     "if": "если",
+     "i": "я",
+     "were": "были",
+     "one": "это",
+     "wrong": "не так",
+     "place": "месте"
+    },
+    "phrases": [
+     {
+      "text": "as if",
+      "ru": "будто"
+     },
+     {
+      "text": "in the wrong place",
+      "ru": "не на своём месте"
+     }
+    ]
+   },
+   {
+    "text": "The whole thing happened in a span of maybe two seconds.",
+    "ru": "Всё произошло за каких-то две секунды.",
+    "words": {
+     "whole": "всё",
+     "thing": "всё",
+     "happened": "произошло",
+     "in": "за",
+     "span": "промежуток",
+     "of": "(частица)",
+     "maybe": "каких-то",
+     "two": "две",
+     "seconds": "секунды"
+    },
+    "phrases": [
+     {
+      "text": "the whole thing",
+      "ru": "всё это"
+     }
+    ]
+   },
+   {
+    "text": "I turned the steering wheel, I heard something shatter, and then everything came to a halt, and it was very, very quiet.",
+    "ru": "Я вывернул руль, услышал, как что-то разбилось, а потом всё остановилось и стало очень, очень тихо.",
+    "words": {
+     "i": "я",
+     "turned": "стало",
+     "steering": "руль",
+     "wheel": "руль",
+     "heard": "услышал",
+     "something": "что-то",
+     "shatter": "разбиться вдребезги",
+     "and": "и",
+     "then": "потом",
+     "everything": "всё",
+     "came": "пришло",
+     "to": "(частица)",
+     "halt": "остановка",
+     "it": "это",
+     "was": "стало",
+     "very": "очень",
+     "quiet": "тихо"
+    },
+    "phrases": [
+     {
+      "text": "steering wheel",
+      "ru": "руль"
+     },
+     {
+      "text": "came to a halt",
+      "ru": "остановилось"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I was in a ditch.",
+    "ru": "Я был в канаве.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "in": "в",
+     "ditch": "канава"
+    },
+    "phrases": []
+   },
+   {
+    "text": "One light was still on, shining at some grass.",
+    "ru": "Одна фара ещё горела и светила в траву.",
+    "words": {
+     "one": "одна",
+     "light": "светила",
+     "was": "был",
+     "still": "ещё",
+     "on": "в",
+     "shining": "светящая",
+     "at": "в",
+     "some": "какую-то",
+     "grass": "траву"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My hands were trembling so hard that I couldn't open the door, and the radio was still playing, some happy song about summer.",
+    "ru": "Руки дрожали так, что я не мог открыть дверь, а радио всё играло, какую-то весёлую песню про лето.",
+    "words": {
+     "my": "мой",
+     "hands": "руки",
+     "were": "были",
+     "trembling": "дрожащий",
+     "so": "так",
+     "hard": "сильно",
+     "that": "что",
+     "i": "я",
+     "couldn't": "не мог",
+     "open": "открыть",
+     "door": "дверь",
+     "and": "а",
+     "radio": "радио",
+     "was": "был",
+     "still": "всё ещё",
+     "playing": "играло",
+     "some": "какую-то",
+     "happy": "весёлую",
+     "song": "песню",
+     "about": "про",
+     "summer": "лето"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The deer looked at the debris, looked at me, and walked off.",
+    "ru": "Олень посмотрел на обломки, посмотрел на меня и ушёл.",
+    "words": {
+     "deer": "олень",
+     "looked": "посмотрел",
+     "at": "на",
+     "debris": "обломки",
+     "me": "меня",
+     "and": "и",
+     "walked": "ушёл",
+     "off": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "walked off",
+      "ru": "ушёл"
+     },
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "A truck driver stopped.",
+    "ru": "Остановился дальнобойщик.",
+    "words": {
+     "truck": "грузовика",
+     "driver": "водитель",
+     "stopped": "остановился"
+    },
+    "phrases": [
+     {
+      "text": "truck driver",
+      "ru": "дальнобойщик"
+     }
+    ]
+   },
+   {
+    "text": "He was huge, and he had a tiny pink cup, his daughter's, I think, and he poured me some tea.",
+    "ru": "Он был огромный, с крошечной розовой чашкой, наверное, дочкиной, и он налил мне чаю.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "huge": "огромный",
+     "and": "и",
+     "had": "был",
+     "tiny": "крошечной",
+     "pink": "розовой",
+     "cup": "чашкой",
+     "his": "его",
+     "daughter's": "дочкиной",
+     "i": "мне",
+     "think": "наверное",
+     "poured": "налил",
+     "me": "мне",
+     "some": "немного",
+     "tea": "чаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He walked around the car with a flashlight and whistled.",
+    "ru": "Обошёл машину с фонариком и присвистнул.",
+    "words": {
+     "he": "он",
+     "walked": "обошёл",
+     "around": "вокруг",
+     "car": "машину",
+     "with": "с",
+     "flashlight": "фонариком",
+     "and": "и",
+     "whistled": "присвистнул"
+    },
+    "phrases": [
+     {
+      "text": "walked around",
+      "ru": "обошёл"
+     }
+    ]
+   },
+   {
+    "text": "Then he said, very calmly, \"Twenty miles an hour faster and it's fatal.",
+    "ru": "Потом очень спокойно сказал: «На тридцать километров в час быстрее, и насмерть.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "said": "сказал",
+     "very": "очень",
+     "calmly": "спокойно",
+     "twenty": "двадцать",
+     "miles": "миль",
+     "hour": "час",
+     "faster": "быстрее",
+     "and": "и",
+     "it's": "в",
+     "fatal": "смертельный"
+    },
+    "phrases": [
+     {
+      "text": "miles an hour",
+      "ru": "миль в час"
+     }
+    ]
+   },
+   {
+    "text": "Where were you hurrying to?\" I said, \"To eat cake.\"",
+    "ru": "Куда торопился-то?» Я сказал: «Есть торт».",
+    "words": {
+     "where": "куда",
+     "were": "были",
+     "you": "ты",
+     "hurrying": "торопился",
+     "to": "(частица)",
+     "i": "я",
+     "said": "сказал",
+     "eat": "есть",
+     "cake": "торт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He didn't laugh, and neither did I.",
+    "ru": "Он не засмеялся, и я тоже.",
+    "words": {
+     "he": "он",
+     "didn't": "не",
+     "laugh": "засмеялся",
+     "and": "и",
+     "neither": "я тоже не",
+     "did": "(вспом. глагол)",
+     "i": "я"
+    },
+    "phrases": [
+     {
+      "text": "neither did i",
+      "ru": "и я тоже"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I don't think I understood the gravity of it until I got to my parents' house.",
+    "ru": "Думаю, всю серьёзность этого я понял, только когда добрался до родителей.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "think": "думаю",
+     "understood": "понял",
+     "gravity": "серьёзность",
+     "of": "(частица)",
+     "it": "этого",
+     "until": "до",
+     "got": "понял",
+     "to": "до",
+     "my": "мой",
+     "parents": "родителей",
+     "house": "дома"
+    },
+    "phrases": [
+     {
+      "text": "got to",
+      "ru": "добрался до"
+     }
+    ]
+   },
+   {
+    "text": "I was an hour and a half late.",
+    "ru": "Я опоздал на полтора часа.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "hour": "часа",
+     "and": "и",
+     "half": "полтора",
+     "late": "на"
+    },
+    "phrases": [
+     {
+      "text": "an hour and a half",
+      "ru": "полтора часа"
+     }
+    ]
+   },
+   {
+    "text": "Nobody had started without me.",
+    "ru": "Без меня никто не начал.",
+    "words": {
+     "nobody": "никто",
+     "had": "было",
+     "started": "начал",
+     "without": "без",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My mother opened the door, said, \"Finally, the potatoes are cold,\" and I hugged her for so long that she asked if I'd lost my job.",
+    "ru": "Мама открыла дверь, сказала: «Наконец-то, картошка остыла», — и я обнимал её так долго, что она спросила, не уволили ли меня.",
+    "words": {
+     "my": "мой",
+     "mother": "мама",
+     "opened": "открыла",
+     "door": "дверь",
+     "said": "сказала",
+     "finally": "наконец-то",
+     "potatoes": "картошка",
+     "are": "(вспом. глагол)",
+     "cold": "остывшая",
+     "and": "и",
+     "i": "я",
+     "hugged": "обнимал",
+     "her": "её",
+     "for": "долго",
+     "so": "так",
+     "long": "долго",
+     "that": "что",
+     "she": "она",
+     "asked": "спросила",
+     "if": "ли",
+     "i'd": "я",
+     "lost": "потерял",
+     "job": "работу"
+    },
+    "phrases": [
+     {
+      "text": "for so long",
+      "ru": "так долго"
+     },
+     {
+      "text": "lost my job",
+      "ru": "потерял работу"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Here's what bothers me.",
+    "ru": "Вот что не даёт мне покоя.",
+    "words": {
+     "here's": "вот",
+     "what": "что",
+     "bothers": "беспокоит",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm a cautious person in every other way.",
+    "ru": "Во всём остальном я человек осторожный.",
+    "words": {
+     "i'm": "я",
+     "cautious": "осторожный",
+     "person": "человек",
+     "in": "во",
+     "every": "любом",
+     "other": "остальном",
+     "way": "отношении"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I read reviews before I buy a spoon!",
+    "ru": "Я читаю отзывы, прежде чем купить ложку!",
+    "words": {
+     "i": "я",
+     "read": "читаю",
+     "reviews": "отзывы",
+     "before": "прежде чем",
+     "buy": "купить",
+     "spoon": "ложку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But behind the wheel I'd put my whole life on the table for eight minutes, and nobody had even asked me to.",
+    "ru": "А за рулём я поставил на кон всю жизнь ради восьми минут, и никто меня об этом даже не просил.",
+    "words": {
+     "but": "а",
+     "behind": "за",
+     "wheel": "рулём",
+     "i'd": "я",
+     "put": "поставил",
+     "my": "мой",
+     "whole": "всю",
+     "life": "жизнь",
+     "on": "на",
+     "table": "стол",
+     "for": "на",
+     "eight": "восьми",
+     "minutes": "минут",
+     "and": "и",
+     "nobody": "никто",
+     "had": "было",
+     "even": "даже",
+     "asked": "просил",
+     "me": "меня",
+     "to": "на"
+    },
+    "phrases": [
+     {
+      "text": "behind the wheel",
+      "ru": "за рулём"
+     },
+     {
+      "text": "on the table",
+      "ru": "на стол"
+     }
+    ]
+   },
+   {
+    "text": "I think hurry does that.",
+    "ru": "По-моему, спешка так и действует.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "hurry": "спешка",
+     "does": "(вспом. глагол)",
+     "that": "так"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It makes the small thing huge and the huge thing invisible, and no radar is going to warn you about it.",
+    "ru": "Она делает мелочь огромной, а огромное невидимым, и никакой радар об этом не предупредит.",
+    "words": {
+     "it": "она",
+     "makes": "делает",
+     "small": "мелочь",
+     "thing": "она",
+     "huge": "огромной",
+     "and": "и",
+     "invisible": "невидимым",
+     "no": "не",
+     "radar": "радар",
+     "is": "(вспом. глагол)",
+     "going": "(вспом. глагол)",
+     "to": "(частица)",
+     "warn": "предупредить",
+     "you": "ты",
+     "about": "об"
+    },
+    "phrases": [
+     {
+      "text": "warn you about",
+      "ru": "предупредит тебя о"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not going to preach caution to anybody, because I know how boring it sounds.",
+    "ru": "Не буду никому проповедовать осторожность, я знаю, как скучно это звучит.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "going": "буду",
+     "to": "(частица)",
+     "preach": "проповедовать",
+     "caution": "осторожность",
+     "anybody": "никому",
+     "because": "потому что",
+     "i": "я",
+     "know": "знаю",
+     "how": "как",
+     "boring": "скучно",
+     "it": "это",
+     "sounds": "звучит"
+    },
+    "phrases": [
+     {
+      "text": "going to",
+      "ru": "собираюсь"
+     }
+    ]
+   },
+   {
+    "text": "I'll just tell you what I do.",
+    "ru": "Просто скажу, что делаю я.",
+    "words": {
+     "i'll": "я",
+     "just": "просто",
+     "tell": "скажу",
+     "you": "ты",
+     "what": "что",
+     "i": "я",
+     "do": "делать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When I'm late now, I call and say three words, \"I'm running late.\"",
+    "ru": "Теперь, когда я опаздываю, я звоню и говорю три слова: «Я немного задерживаюсь».",
+    "words": {
+     "when": "когда",
+     "i'm": "я",
+     "late": "опаздываю",
+     "now": "теперь",
+     "i": "я",
+     "call": "звоню",
+     "and": "и",
+     "say": "говорю",
+     "three": "три",
+     "words": "слова",
+     "running": "опаздываю"
+    },
+    "phrases": [
+     {
+      "text": "running late",
+      "ru": "опаздываю"
+     }
+    ]
+   },
+   {
+    "text": "It's a magic sentence.",
+    "ru": "Волшебная фраза.",
+    "words": {
+     "it's": "это",
+     "magic": "волшебная",
+     "sentence": "фраза"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In three years, not one person has told me, \"Then drive faster.\"",
+    "ru": "За три года мне ни один человек не сказал: «Тогда езжай быстрее».",
+    "words": {
+     "in": "за",
+     "three": "три",
+     "years": "года",
+     "not": "не",
+     "one": "один",
+     "person": "человек",
+     "has": "(вспом. глагол)",
+     "told": "сказал",
+     "me": "мне",
+     "then": "тогда",
+     "drive": "езжай",
+     "faster": "быстрее"
+    },
+    "phrases": [
+     {
+      "text": "not one",
+      "ru": "ни один"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "My mother still doesn't know about the ditch.",
+    "ru": "Мама до сих пор не знает про канаву.",
+    "words": {
+     "my": "мой",
+     "mother": "мама",
+     "still": "до сих пор",
+     "doesn't": "не",
+     "know": "знает",
+     "about": "про",
+     "ditch": "канава"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She thinks I hit a mailbox.",
+    "ru": "Она думает, что я врезался в почтовый ящик.",
+    "words": {
+     "she": "она",
+     "thinks": "думает",
+     "i": "я",
+     "hit": "врезался",
+     "mailbox": "почтовый ящик"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And every year, on her birthday, she looks at the clock at seven and puts the potatoes back in the oven.",
+    "ru": "И каждый год в день рождения она в семь смотрит на часы и ставит картошку обратно в духовку.",
+    "words": {
+     "and": "и",
+     "every": "каждый",
+     "year": "год",
+     "on": "на",
+     "her": "её",
+     "birthday": "день рождения",
+     "she": "она",
+     "looks": "смотрит",
+     "at": "на",
+     "clock": "часы",
+     "seven": "семь",
+     "puts": "ставит",
+     "potatoes": "картошку",
+     "back": "обратно",
+     "in": "в",
+     "oven": "духовку"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

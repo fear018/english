@@ -1,0 +1,942 @@
+{
+ "id": "my-first-tomato",
+ "paragraphs": [
+  [
+   {
+    "text": "I've calculated the price of my first tomato, and it was two hundred and six dollars.",
+    "ru": "Я подсчитал цену своего первого помидора: двести шесть долларов.",
+    "words": {
+     "i've": "я",
+     "calculated": "подсчитал",
+     "price": "цену",
+     "of": "(частица)",
+     "my": "мой",
+     "first": "первого",
+     "tomato": "помидора",
+     "and": "и",
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "two": "двести",
+     "hundred": "двести",
+     "six": "шесть",
+     "dollars": "долларов"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It started in March.",
+    "ru": "Началось это в марте.",
+    "words": {
+     "it": "это",
+     "started": "началось",
+     "in": "в",
+     "march": "марте"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd read an article that said people who grow things are calmer, and I wanted to be calmer as fast as possible.",
+    "ru": "Я прочитал статью, где говорилось, что люди, которые что-то выращивают, спокойнее, а мне хотелось стать спокойнее как можно быстрее.",
+    "words": {
+     "i'd": "я",
+     "read": "прочитал",
+     "article": "статью",
+     "that": "что",
+     "said": "говорилось",
+     "people": "люди",
+     "who": "которые",
+     "grow": "выращивают",
+     "things": "что-то",
+     "are": "(вспом. глагол)",
+     "calmer": "спокойнее",
+     "and": "а",
+     "i": "я",
+     "wanted": "хотелось",
+     "to": "(частица)",
+     "be": "быть",
+     "as": "как",
+     "fast": "быстрее",
+     "possible": "возможно"
+    },
+    "phrases": [
+     {
+      "text": "as fast as possible",
+      "ru": "как можно быстрее"
+     }
+    ]
+   },
+   {
+    "text": "So I bought pots, soil, three kinds of fertilizer, and a tiny metal fork, and I planted twelve seeds on my balcony.",
+    "ru": "И я купил горшки, землю, три вида удобрений и крошечную металлическую вилку и посадил на балконе двенадцать семян.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "bought": "купил",
+     "pots": "горшки",
+     "soil": "почва",
+     "three": "три",
+     "kinds": "вида",
+     "of": "(частица)",
+     "fertilizer": "удобрение",
+     "and": "и",
+     "tiny": "крошечную",
+     "metal": "металлическую",
+     "fork": "вилку",
+     "planted": "посадил",
+     "twelve": "двенадцать",
+     "seeds": "семян",
+     "on": "на",
+     "my": "мой",
+     "balcony": "балкон"
+    },
+    "phrases": [
+     {
+      "text": "kinds of",
+      "ru": "вида"
+     }
+    ]
+   },
+   {
+    "text": "On day two I dug one up to see how it was doing.",
+    "ru": "На второй день я выкопал одно, чтобы посмотреть, как у него дела.",
+    "words": {
+     "on": "на",
+     "day": "день",
+     "two": "второй",
+     "i": "я",
+     "dug": "выкопал",
+     "one": "одно",
+     "up": "(частица)",
+     "to": "на",
+     "see": "посмотреть",
+     "how": "как",
+     "it": "него",
+     "was": "был",
+     "doing": "дела"
+    },
+    "phrases": [
+     {
+      "text": "dug one up",
+      "ru": "выкопал одно"
+     },
+     {
+      "text": "on day two",
+      "ru": "на второй день"
+     },
+     {
+      "text": "how it was doing",
+      "ru": "как у него дела"
+     }
+    ]
+   },
+   {
+    "text": "It was doing nothing.",
+    "ru": "Никак.",
+    "words": {
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "doing": "делало",
+     "nothing": "ничего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On day three I dug it up again.",
+    "ru": "На третий день я выкопал его снова.",
+    "words": {
+     "on": "на",
+     "day": "день",
+     "three": "третий",
+     "i": "я",
+     "dug": "выкопал",
+     "it": "его",
+     "up": "(частица)",
+     "again": "снова"
+    },
+    "phrases": [
+     {
+      "text": "dug it up",
+      "ru": "выкопал его"
+     },
+     {
+      "text": "on day three",
+      "ru": "на третий день"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That's who I am, unfortunately.",
+    "ru": "Такой уж я, к сожалению.",
+    "words": {
+     "that's": "это",
+     "who": "кто",
+     "i": "я",
+     "am": "(вспом. глагол)",
+     "unfortunately": "К сожалению"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In my job, you change one line, press a button, and see the result in four seconds.",
+    "ru": "На моей работе меняешь одну строчку, жмёшь кнопку и через четыре секунды видишь результат.",
+    "words": {
+     "in": "на",
+     "my": "мой",
+     "job": "работе",
+     "you": "ты",
+     "change": "меняешь",
+     "one": "одну",
+     "line": "строчку",
+     "press": "жмёшь",
+     "button": "кнопку",
+     "and": "и",
+     "see": "видишь",
+     "result": "результат",
+     "four": "четыре",
+     "seconds": "секунды"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was trying to do the same with a plant, and the plant had no button.",
+    "ru": "Я пытался проделать то же с растением, а кнопки у растения не было.",
+    "words": {
+     "i": "я",
+     "was": "было",
+     "trying": "пытался",
+     "to": "(частица)",
+     "do": "(вспом. глагол)",
+     "same": "то же",
+     "with": "с",
+     "plant": "растением",
+     "and": "а",
+     "had": "было",
+     "no": "не",
+     "button": "кнопки"
+    },
+    "phrases": [
+     {
+      "text": "the same",
+      "ru": "то же самое"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "When the first green stem finally came up, I was prouder than my sister was of Oscar.",
+    "ru": "Когда наконец показался первый зелёный стебель, я гордился больше, чем сестра Оскаром.",
+    "words": {
+     "when": "когда",
+     "first": "первый",
+     "green": "зелёный",
+     "stem": "стебель",
+     "finally": "наконец",
+     "came": "показался",
+     "up": "(частица)",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "prouder": "более горд",
+     "than": "чем",
+     "my": "мой",
+     "sister": "сестра",
+     "of": "(частица)",
+     "oscar": "Оскар"
+    },
+    "phrases": [
+     {
+      "text": "came up",
+      "ru": "показался"
+     },
+     {
+      "text": "prouder than",
+      "ru": "более горд, чем"
+     }
+    ]
+   },
+   {
+    "text": "I sent a picture to everybody.",
+    "ru": "Я разослал фото всем.",
+    "words": {
+     "i": "я",
+     "sent": "разослал",
+     "picture": "фото",
+     "to": "(частица)",
+     "everybody": "всем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then I went online, where strangers told me it had a deficiency of magnesium, so I gave it magnesium, and then water for the magnesium, and then something for the water.",
+    "ru": "Потом залез в интернет, где незнакомцы сообщили, что у него нехватка магния, и я дал ему магний, потом воду от магния, потом что-то от воды.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "went": "вышел",
+     "online": "интернет",
+     "where": "где",
+     "strangers": "незнакомцы",
+     "told": "сообщили",
+     "me": "мне",
+     "it": "него",
+     "had": "у",
+     "deficiency": "нехватка",
+     "of": "(частица)",
+     "magnesium": "магний",
+     "so": "так",
+     "gave": "дал",
+     "and": "и",
+     "water": "воды",
+     "for": "в",
+     "something": "что-то"
+    },
+    "phrases": [
+     {
+      "text": "went online",
+      "ru": "залез в интернет"
+     },
+     {
+      "text": "deficiency of",
+      "ru": "нехватка"
+     }
+    ]
+   },
+   {
+    "text": "By May I had eleven dead plants and one that looked embarrassed.",
+    "ru": "К маю у меня было одиннадцать мёртвых растений и одно смущённое.",
+    "words": {
+     "by": "к",
+     "may": "маю",
+     "i": "у меня",
+     "had": "было",
+     "eleven": "одиннадцать",
+     "dead": "мёртвых",
+     "plants": "растений",
+     "and": "и",
+     "one": "одно",
+     "that": "это",
+     "looked": "выглядело",
+     "embarrassed": "смущённым"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I called my mother's aunt, Olga.",
+    "ru": "Я позвонил маминой тёте Ольге.",
+    "words": {
+     "i": "я",
+     "called": "позвонил",
+     "my": "мой",
+     "mother's": "маминой",
+     "aunt": "тёте",
+     "olga": "Ольга"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She's a real villager, she's eighty, and her garden could feed an army.",
+    "ru": "Она настоящая деревенская жительница, ей восемьдесят, и её огород прокормит армию.",
+    "words": {
+     "she's": "она",
+     "real": "настоящая",
+     "villager": "деревенский житель",
+     "eighty": "восемьдесят",
+     "and": "и",
+     "her": "её",
+     "garden": "огород",
+     "could": "могла бы",
+     "feed": "прокормить",
+     "army": "армию"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I listed all the things I'd done for the tomato.",
+    "ru": "Я перечислил всё, что сделал для помидора.",
+    "words": {
+     "i": "я",
+     "listed": "перечислил",
+     "all": "все",
+     "things": "всё",
+     "i'd": "я",
+     "done": "Всё",
+     "for": "для",
+     "tomato": "помидора"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was silent for a long time, and then she said, \"Poor thing.",
+    "ru": "Она долго молчала, а потом сказала: «Бедняжка.",
+    "words": {
+     "she": "она",
+     "was": "был",
+     "silent": "молчала",
+     "for": "долго",
+     "long": "долго",
+     "time": "долго",
+     "and": "а",
+     "then": "потом",
+     "said": "сказала",
+     "poor": "бедняжка",
+     "thing": "она"
+    },
+    "phrases": [
+     {
+      "text": "for a long time",
+      "ru": "долго"
+     },
+     {
+      "text": "poor thing",
+      "ru": "бедняжка"
+     }
+    ]
+   },
+   {
+    "text": "Have you tried leaving it alone?\"",
+    "ru": "А оставить его в покое ты не пробовал?»",
+    "words": {
+     "have": "есть",
+     "you": "ты",
+     "tried": "пробовал",
+     "leaving": "оставить",
+     "it": "его",
+     "alone": "в покое"
+    },
+    "phrases": [
+     {
+      "text": "leaving it alone",
+      "ru": "оставить его в покое"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It was the hardest advice I've ever followed.",
+    "ru": "Это был самый трудный совет, какому я когда-либо следовал.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "hardest": "самый трудный",
+     "advice": "совет",
+     "i've": "я",
+     "ever": "когда-либо",
+     "followed": "следовал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was allowed to give it water in the morning, pull out a weed if I saw one, and sit down.",
+    "ru": "Мне разрешалось утром полить его, выдернуть сорняк, если увижу, и сесть.",
+    "words": {
+     "i": "мне",
+     "was": "был",
+     "allowed": "разрешалось",
+     "to": "(частица)",
+     "give": "давать",
+     "it": "его",
+     "water": "полить",
+     "in": "в",
+     "morning": "утром",
+     "pull": "выдёргивать",
+     "out": "(частица)",
+     "weed": "сорняк",
+     "if": "если",
+     "saw": "увижу",
+     "one": "его",
+     "and": "и",
+     "sit": "сесть",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "allowed to",
+      "ru": "разрешалось"
+     },
+     {
+      "text": "pull out",
+      "ru": "выдернуть"
+     },
+     {
+      "text": "sit down",
+      "ru": "сесть"
+     }
+    ]
+   },
+   {
+    "text": "That was it.",
+    "ru": "Вот и всё.",
+    "words": {
+     "that": "это",
+     "was": "(вспом. глагол)",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "that was it",
+      "ru": "вот и всё"
+     }
+    ]
+   },
+   {
+    "text": "So I sat.",
+    "ru": "И я сидел.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "sat": "сидел"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I drank my coffee out there without a phone, because my hands were dirty.",
+    "ru": "Кофе я пил там без телефона, потому что руки были грязные.",
+    "words": {
+     "i": "я",
+     "drank": "пил",
+     "my": "мой",
+     "coffee": "кофе",
+     "out": "(частица)",
+     "there": "там",
+     "without": "без",
+     "phone": "телефона",
+     "because": "потому что",
+     "hands": "руки",
+     "were": "были",
+     "dirty": "грязные"
+    },
+    "phrases": [
+     {
+      "text": "out there",
+      "ru": "там"
+     }
+    ]
+   },
+   {
+    "text": "I watched a spider weave the same web every morning, and every afternoon the wind broke it, and the spider didn't post anything about it.",
+    "ru": "Я смотрел, как паук каждое утро плетёт одну и ту же паутину, каждый день её рвёт ветер, а паук ничего об этом не постит.",
+    "words": {
+     "i": "я",
+     "watched": "смотрел",
+     "spider": "паук",
+     "weave": "плести",
+     "same": "ту же",
+     "web": "паутину",
+     "every": "каждый",
+     "morning": "утро",
+     "and": "и",
+     "afternoon": "день",
+     "wind": "ветер",
+     "broke": "рвал",
+     "it": "её",
+     "didn't": "не",
+     "post": "постит",
+     "anything": "ничего",
+     "about": "об"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And sometime in June, while I was busy doing nothing, the plant began to flourish.",
+    "ru": "И где-то в июне, пока я был занят ничегонеделанием, растение пошло в рост.",
+    "words": {
+     "and": "и",
+     "sometime": "где-то",
+     "in": "в",
+     "june": "июне",
+     "while": "пока",
+     "i": "я",
+     "was": "был",
+     "busy": "занят",
+     "doing": "занят",
+     "nothing": "ничегонеделанием",
+     "plant": "растение",
+     "began": "начал",
+     "to": "в",
+     "flourish": "процветать"
+    },
+    "phrases": [
+     {
+      "text": "busy doing nothing",
+      "ru": "занят ничегонеделанием"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I think about that a lot now, and not only on the balcony.",
+    "ru": "Теперь я часто об этом думаю, и не только на балконе.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "about": "об",
+     "that": "этом",
+     "lot": "часто",
+     "now": "теперь",
+     "and": "и",
+     "not": "не",
+     "only": "только",
+     "on": "на",
+     "balcony": "балкон"
+    },
+    "phrases": [
+     {
+      "text": "think about",
+      "ru": "думаю о"
+     },
+     {
+      "text": "a lot",
+      "ru": "часто"
+     }
+    ]
+   },
+   {
+    "text": "There are things that thrive on effort, like code, or muscles.",
+    "ru": "Есть вещи, которые растут от усилий, например код или мышцы.",
+    "words": {
+     "there": "есть",
+     "are": "(вспом. глагол)",
+     "things": "вещи",
+     "that": "которые",
+     "thrive": "буйно расти",
+     "on": "на",
+     "effort": "усилий",
+     "like": "например",
+     "code": "код",
+     "or": "или",
+     "muscles": "мышцы"
+    },
+    "phrases": [
+     {
+      "text": "thrive on",
+      "ru": "растут от"
+     }
+    ]
+   },
+   {
+    "text": "And then there are things you can only cultivate.",
+    "ru": "А есть то, что можно только выращивать.",
+    "words": {
+     "and": "а",
+     "then": "потом",
+     "there": "есть",
+     "are": "(вспом. глагол)",
+     "things": "то",
+     "you": "ты",
+     "can": "можно",
+     "only": "только",
+     "cultivate": "выращивать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You make a good place for them, you keep the weeds out, and you wait, and if you keep pulling on them to make them grow faster, you kill them.",
+    "ru": "Создаёшь им хорошее место, убираешь сорняки и ждёшь, а если всё время тянуть их, чтобы росли быстрее, ты их убьёшь.",
+    "words": {
+     "you": "ты",
+     "make": "создаёшь",
+     "good": "хорошее",
+     "place": "место",
+     "for": "для",
+     "them": "их",
+     "keep": "всё",
+     "weeds": "сорняки",
+     "out": "(частица)",
+     "and": "и",
+     "wait": "ждёшь",
+     "if": "если",
+     "pulling": "тянуть",
+     "on": "на",
+     "to": "чтобы",
+     "grow": "росли",
+     "faster": "быстрее",
+     "kill": "убьёшь"
+    },
+    "phrases": [
+     {
+      "text": "keep the weeds out",
+      "ru": "не пускаешь сорняки"
+     },
+     {
+      "text": "keep pulling on",
+      "ru": "всё время тянуть"
+     }
+    ]
+   },
+   {
+    "text": "Children are like that.",
+    "ru": "Дети такие.",
+    "words": {
+     "children": "дети",
+     "are": "(вспом. глагол)",
+     "like": "такие",
+     "that": "это"
+    },
+    "phrases": [
+     {
+      "text": "like that",
+      "ru": "такие"
+     }
+    ]
+   },
+   {
+    "text": "Friendship is like that.",
+    "ru": "Дружба такая.",
+    "words": {
+     "friendship": "дружба",
+     "is": "(вспом. глагол)",
+     "like": "такая",
+     "that": "это"
+    },
+    "phrases": [
+     {
+      "text": "like that",
+      "ru": "такая"
+     }
+    ]
+   },
+   {
+    "text": "My English is definitely like that!",
+    "ru": "Мой английский точно такой!",
+    "words": {
+     "my": "мой",
+     "english": "английский",
+     "is": "(вспом. глагол)",
+     "definitely": "точно",
+     "like": "такой",
+     "that": "это"
+    },
+    "phrases": [
+     {
+      "text": "like that",
+      "ru": "такой"
+     }
+    ]
+   },
+   {
+    "text": "I used to check it every day, like that poor seed, and I was angry that it hadn't grown since Tuesday.",
+    "ru": "Раньше я проверял его каждый день, как то бедное семечко, и злился, что он не вырос со вторника.",
+    "words": {
+     "i": "я",
+     "used": "раньше",
+     "to": "(частица)",
+     "check": "проверял",
+     "it": "его",
+     "every": "каждый",
+     "day": "день",
+     "like": "как",
+     "that": "что",
+     "poor": "бедное",
+     "seed": "семечко",
+     "and": "и",
+     "was": "был",
+     "angry": "злился",
+     "hadn't": "не",
+     "grown": "вырос",
+     "since": "со",
+     "tuesday": "вторника"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not against being impatient, by the way.",
+    "ru": "Кстати, я не против нетерпения.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "against": "против",
+     "being": "быть",
+     "impatient": "нетерпеливый",
+     "by": "к",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "Impatient people invented the train.",
+    "ru": "Нетерпеливые люди изобрели поезд.",
+    "words": {
+     "impatient": "нетерпеливый",
+     "people": "люди",
+     "invented": "изобрели",
+     "train": "поезд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But you have to persist and be slow at the same time, and nobody teaches you that, because it looks exactly like sitting on a balcony.",
+    "ru": "Но надо упорствовать и не спешить одновременно, и этому никто не учит, потому что со стороны это выглядит в точности как сидение на балконе.",
+    "words": {
+     "but": "но",
+     "you": "ты",
+     "have": "надо",
+     "to": "в",
+     "persist": "упорствовать",
+     "and": "и",
+     "be": "быть",
+     "slow": "медленным",
+     "at": "на",
+     "same": "одновременно",
+     "time": "одновременно",
+     "nobody": "никто",
+     "teaches": "учит",
+     "that": "это",
+     "because": "потому что",
+     "it": "это",
+     "looks": "выглядит",
+     "exactly": "точности",
+     "like": "как",
+     "sitting": "сидение",
+     "on": "на",
+     "balcony": "балкон"
+    },
+    "phrases": [
+     {
+      "text": "at the same time",
+      "ru": "одновременно"
+     },
+     {
+      "text": "have to",
+      "ru": "надо"
+     },
+     {
+      "text": "looks exactly like",
+      "ru": "выглядит в точности как"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The tomato arrived on August ninth.",
+    "ru": "Помидор созрел девятого августа.",
+    "words": {
+     "tomato": "помидор",
+     "arrived": "прибыл",
+     "on": "на",
+     "august": "августа",
+     "ninth": "девятого"
+    },
+    "phrases": []
+   },
+   {
+    "text": "One.",
+    "ru": "Один.",
+    "words": {
+     "one": "один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was the size of an egg and a bit crooked.",
+    "ru": "Он был размером с яйцо и немного кривой.",
+    "words": {
+     "it": "он",
+     "was": "был",
+     "size": "размером",
+     "of": "(частица)",
+     "egg": "яйцо",
+     "and": "и",
+     "bit": "немного",
+     "crooked": "кривой"
+    },
+    "phrases": [
+     {
+      "text": "the size of",
+      "ru": "размером с"
+     },
+     {
+      "text": "a bit",
+      "ru": "немного"
+     }
+    ]
+   },
+   {
+    "text": "I invited people over, I put it on my best plate, and I cut it into nine pieces, so everybody got something you could hardly see.",
+    "ru": "Я позвал гостей, положил его на лучшую тарелку и разрезал на девять частей, так что каждому досталось что-то едва видимое.",
+    "words": {
+     "i": "я",
+     "invited": "позвал",
+     "people": "люди",
+     "over": "(частица)",
+     "put": "положил",
+     "it": "его",
+     "on": "на",
+     "my": "мой",
+     "best": "лучшую",
+     "plate": "тарелку",
+     "and": "и",
+     "cut": "разрезал",
+     "into": "на",
+     "nine": "девять",
+     "pieces": "частей",
+     "so": "так",
+     "everybody": "каждому",
+     "got": "досталось",
+     "something": "что-то",
+     "you": "ты",
+     "could": "можно было",
+     "hardly": "едва",
+     "see": "видимое"
+    },
+    "phrases": [
+     {
+      "text": "invited people over",
+      "ru": "позвал гостей"
+     },
+     {
+      "text": "cut it into",
+      "ru": "разрезал на"
+     }
+    ]
+   },
+   {
+    "text": "We chewed very slowly.",
+    "ru": "Мы жевали очень медленно.",
+    "words": {
+     "we": "мы",
+     "chewed": "жевали",
+     "very": "очень",
+     "slowly": "медленно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Aunt Olga closed her eyes and said, \"Needs magnesium.\"",
+    "ru": "Тётя Ольга закрыла глаза и сказала: «Магния не хватает».",
+    "words": {
+     "aunt": "тётя",
+     "olga": "Ольга",
+     "closed": "закрыла",
+     "her": "её",
+     "eyes": "глаза",
+     "and": "и",
+     "said": "сказала",
+     "needs": "нужен",
+     "magnesium": "магний"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

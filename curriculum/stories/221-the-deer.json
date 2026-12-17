@@ -1,0 +1,111 @@
+{
+  "id": "the-deer",
+  "order": 221,
+  "title": "The Deer",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "A scary moment. I was late, I was driving too fast, and something was standing in the middle of the road.",
+  "paragraphs": [
+    "I can tell you exactly what eight minutes cost.",
+    "It was November, I was driving to my parents' place for my mother's birthday, and I was late. The map said I'd arrive at 7:08, and dinner was at seven. So I decided to win those eight minutes back. It had turned into a kind of game, and every time the number went down, I got a little prize in my head. 7:06. 7:05. I remember starting to accelerate on a long dark turn, feeling pretty clever.",
+    "And there was a deer.",
+    "It wasn't running across the road. It was just standing there in my lights, looking at me, as if I were the one in the wrong place. The whole thing happened in a span of maybe two seconds. I turned the steering wheel, I heard something shatter, and then everything came to a halt, and it was very, very quiet.",
+    "I was in a ditch. One light was still on, shining at some grass. My hands were trembling so hard that I couldn't open the door, and the radio was still playing, some happy song about summer. The deer looked at the debris, looked at me, and walked off.",
+    "A truck driver stopped. He was huge, and he had a tiny pink cup, his daughter's, I think, and he poured me some tea. He walked around the car with a flashlight and whistled. Then he said, very calmly, \"Twenty miles an hour faster and it's fatal. Where were you hurrying to?\" I said, \"To eat cake.\" He didn't laugh, and neither did I.",
+    "I don't think I understood the gravity of it until I got to my parents' house. I was an hour and a half late. Nobody had started without me. My mother opened the door, said, \"Finally, the potatoes are cold,\" and I hugged her for so long that she asked if I'd lost my job.",
+    "Here's what bothers me. I'm a cautious person in every other way. I read reviews before I buy a spoon! But behind the wheel I'd put my whole life on the table for eight minutes, and nobody had even asked me to. I think hurry does that. It makes the small thing huge and the huge thing invisible, and no radar is going to warn you about it.",
+    "I'm not going to preach caution to anybody, because I know how boring it sounds. I'll just tell you what I do. When I'm late now, I call and say three words, \"I'm running late.\" It's a magic sentence. In three years, not one person has told me, \"Then drive faster.\"",
+    "My mother still doesn't know about the ditch. She thinks I hit a mailbox. And every year, on her birthday, she looks at the clock at seven and puts the potatoes back in the oven."
+  ],
+  "glossary": [
+    {
+      "text": "accelerate",
+      "lemma": "accelerate",
+      "meaning": "go faster",
+      "ru": "ускоряться"
+    },
+    {
+      "text": "halt",
+      "lemma": "halt",
+      "meaning": "a complete stop",
+      "ru": "остановка"
+    },
+    {
+      "text": "debris",
+      "lemma": "debris",
+      "meaning": "broken pieces lying around",
+      "ru": "обломки"
+    },
+    {
+      "text": "fatal",
+      "lemma": "fatal",
+      "meaning": "causing death",
+      "ru": "смертельный"
+    },
+    {
+      "text": "caution",
+      "lemma": "caution",
+      "meaning": "being careful",
+      "ru": "осторожность"
+    },
+    {
+      "text": "cautious",
+      "lemma": "cautious",
+      "meaning": "careful about danger",
+      "ru": "осторожный"
+    },
+    {
+      "text": "gravity",
+      "lemma": "gravity",
+      "meaning": "how serious something is",
+      "ru": "серьёзность"
+    },
+    {
+      "text": "span",
+      "lemma": "span",
+      "meaning": "a length of time",
+      "ru": "промежуток"
+    },
+    {
+      "text": "shatter",
+      "lemma": "shatter",
+      "meaning": "break into small pieces",
+      "ru": "разбиться вдребезги"
+    },
+    {
+      "text": "radar",
+      "lemma": "radar",
+      "meaning": "equipment that shows where things are",
+      "ru": "радар"
+    },
+    {
+      "text": "ditch",
+      "lemma": "ditch",
+      "meaning": "a long hole by the side of a road",
+      "ru": "канава"
+    },
+    {
+      "text": "steering wheel",
+      "lemma": "steering wheel",
+      "meaning": "the wheel you hold when you drive",
+      "ru": "руль"
+    },
+    {
+      "text": "trembling",
+      "lemma": "tremble",
+      "meaning": "shake because of fear",
+      "ru": "дрожащий"
+    }
+  ],
+  "retell_points": [
+    "I was saving eight minutes on a dark road",
+    "I missed the deer and ended up in a ditch",
+    "A truck driver gave me tea and said one thing",
+    "I was an hour late, and nobody minded"
+  ],
+  "questions": [
+    "Tell about a moment when you were really scared.",
+    "What do you usually hurry for? Is it worth it?",
+    "Did a small event ever change one of your habits?"
+  ]
+}

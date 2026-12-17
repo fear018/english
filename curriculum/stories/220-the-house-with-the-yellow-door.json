@@ -1,0 +1,104 @@
+{
+  "id": "the-house-with-the-yellow-door",
+  "order": 220,
+  "title": "The House with the Yellow Door",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Home and big dreams. For five years I had a picture of a house on my fridge, and then it went up for sale.",
+  "paragraphs": [
+    "For five years there was a picture of a house on my fridge. I'd taken it from a bus window. White walls, a big tree, and a yellow door. Every time I got milk, I looked at that door and thought, \"One day.\"",
+    "In my family a house is what proves that you've grown up. An apartment is a sort of substitute, something you do while you're waiting for your real life. So I saved a third of my earnings, I ate a lot of rice, and I waited.",
+    "And last May the yellow door went up for sale. I'm not a man who screams, but I screamed on that bus.",
+    "The real estate agent met me there on Saturday. He told me it was a highly desirable suburban residence, and that I should seize the moment, because four other couples were coming at noon. I stepped over the threshold and waited for the spark. It was lovely. There was a strip of sun on the kitchen floor, exactly where I'd always imagined it. And I felt utterly nothing.",
+    "I asked the owner what she'd miss the most. She thought for a second and said, \"Honestly? The radio. I spend three hours a day in the car, so I know every song.\"",
+    "On the bus home I did some math. Three hours a day is about thirty days a year. I'd be giving a whole month of every year to a highway. I'd never walk to work again. There'd be no Sam with his drum, no soup from Vera, no bakery downstairs. I'd have a very nice lawn and nobody to complain to about it.",
+    "I know how that sounds. Plenty of people would love to have this problem, and if you've got three kids in two rooms, you need walls, not philosophy. But I think we inherit some dreams the way we inherit furniture. It's big, it's good quality, everybody in the family is proud of it, and it just doesn't fit in your life. You're allowed to say thank you and leave it.",
+    "I called the agent and told him no. My dad was quiet on the phone for a while, and then he said, \"So what did you save all that money for?\" It's a fair question. I bought a better bed, I took my parents to the ocean, and the rest is still sitting there, making me feel brave.",
+    "I did take the picture off the fridge. Then I asked my landlord a question, and he said he didn't care as long as I bought the paint. So if you ever come to visit, I'm on the third floor. You can't miss it. It's the only yellow one."
+  ],
+  "glossary": [
+    {
+      "text": "suburban",
+      "lemma": "suburban",
+      "meaning": "in a quiet area outside the city center",
+      "ru": "пригородный"
+    },
+    {
+      "text": "threshold",
+      "lemma": "threshold",
+      "meaning": "the floor under a door, the place where you enter",
+      "ru": "порог"
+    },
+    {
+      "text": "earnings",
+      "lemma": "earnings",
+      "meaning": "the money you make",
+      "ru": "заработок"
+    },
+    {
+      "text": "desirable",
+      "lemma": "desirable",
+      "meaning": "wanted by many people",
+      "ru": "желанный"
+    },
+    {
+      "text": "spark",
+      "lemma": "spark",
+      "meaning": "a small flash, the start of a feeling",
+      "ru": "искра"
+    },
+    {
+      "text": "substitute",
+      "lemma": "substitute",
+      "meaning": "something used instead of another thing",
+      "ru": "замена"
+    },
+    {
+      "text": "strip",
+      "lemma": "strip",
+      "meaning": "a long narrow piece",
+      "ru": "полоса"
+    },
+    {
+      "text": "residence",
+      "lemma": "residence",
+      "meaning": "the place where somebody lives",
+      "ru": "место жительства"
+    },
+    {
+      "text": "seize",
+      "lemma": "seize",
+      "meaning": "take quickly and with force",
+      "ru": "ухватиться за"
+    },
+    {
+      "text": "real estate agent",
+      "lemma": "real estate agent",
+      "meaning": "a person who sells houses",
+      "ru": "риелтор"
+    },
+    {
+      "text": "lawn",
+      "lemma": "lawn",
+      "meaning": "short grass around a house",
+      "ru": "газон"
+    },
+    {
+      "text": "utterly",
+      "lemma": "utterly",
+      "meaning": "completely",
+      "ru": "совершенно"
+    }
+  ],
+  "retell_points": [
+    "I kept a photo of a house on my fridge",
+    "It went up for sale, and I ran to see it",
+    "I counted the hours in the car and the neighbors I'd lose",
+    "I painted my own door yellow"
+  ],
+  "questions": [
+    "What did you dream about for years? Did you still want it when you got close?",
+    "City center or a house outside the city? Defend your choice.",
+    "What makes a place feel like home?"
+  ]
+}

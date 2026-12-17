@@ -1,0 +1,113 @@
+{
+  "id": "the-box-of-pens",
+  "order": 229,
+  "title": "The Box of Pens",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Leaving a job. I quit after seven years, and on my last day I found a letter from the person who'd had my desk before me.",
+  "paragraphs": [
+    "I practiced my resignation for a month, and it took eleven seconds. I said, \"I'm leaving.\" My boss said, \"Oh no,\" and then, \"Is it the chair?\"",
+    "It wasn't the chair. I'd been there seven years, I could do my job in my sleep, and lately I'd noticed that I was. Nothing was wrong, and that was the problem. You can stay for years in a place where nothing is wrong. I wanted to widen my world a little, while I still had the knees for it.",
+    "But I'll confess something. Secretly, I believed the place would fall apart without me. I was the only one who knew why the third server was called Debbie. I wrote forty pages of instructions for my replacement, and I pictured people crying over them.",
+    "The transition took two weeks. My replacement was twenty-six, her name was Lily, and by Wednesday she'd read all forty pages and fixed Debbie. She said, very kindly, \"I think this was the problem since 2017.\"",
+    "On my last day there was a cake with my name spelled almost right. Long-time colleagues said nice things, with real appreciation, and I said I'd visit, and we all knew what that meant. Then everybody went back to work. That's the part nobody warns you about. You're standing there with a paper plate, having this huge moment, and somebody's already asking about the printer.",
+    "I went to clean out my desk. In seven years I'd collected one box of pens, none of which worked. The bottom drawer was stuck, so I pulled it all the way out, and underneath, taped to the wood, there was an envelope.",
+    "It was from my predecessor. \"To whoever has this desk,\" it said. \"My name is Harold, and I sat here for nineteen years. I thought I was irreplaceable. If you're reading this, I wasn't, and I hope you're having a good time. The window opens if you hit it on the left. Go home at five. H.\"",
+    "Seven years I'd been opening that window with a screwdriver.",
+    "I sat on the floor for a while. I'm not usually a man for reflection, but nineteen years, and I'd never even heard his name. My first sentiment was that it was terribly sad. Then I read it again, and it started to feel like a relief.",
+    "Because if you're replaceable, you're free. You can take a vacation. You can go to your kid's play, and the building will stand. I think a lot of us stay late for years because we're afraid to find out that the place is fine without us. But work is the one place where you're supposed to be replaceable. At your mother's table on Sunday, you're not. I'd been getting those two confused.",
+    "I could've kept the letter. I found the only pen in the box that still had a little ink, and I wrote underneath, \"He's right about the window. The good coffee is on the fourth floor. I stayed late about three hundred times, and I can't remember one reason.\" I taped it back, put my badge on the table, and said my farewell to Debbie.",
+    "On the way out I passed Lily. She was hitting the window on the right. I almost said something. It was five o'clock, so I went home."
+  ],
+  "glossary": [
+    {
+      "text": "resignation",
+      "lemma": "resignation",
+      "meaning": "a letter saying you're leaving your job",
+      "ru": "заявление об уходе"
+    },
+    {
+      "text": "predecessor",
+      "lemma": "predecessor",
+      "meaning": "the person who had the job before you",
+      "ru": "предшественник"
+    },
+    {
+      "text": "reflection",
+      "lemma": "reflection",
+      "meaning": "careful thinking",
+      "ru": "размышление"
+    },
+    {
+      "text": "Long-time",
+      "lemma": "long-time",
+      "meaning": "having been something for many years",
+      "ru": "давний"
+    },
+    {
+      "text": "appreciation",
+      "lemma": "appreciation",
+      "meaning": "showing that you value somebody",
+      "ru": "признательность"
+    },
+    {
+      "text": "sentiment",
+      "lemma": "sentiment",
+      "meaning": "a feeling",
+      "ru": "чувство"
+    },
+    {
+      "text": "replacement",
+      "lemma": "replacement",
+      "meaning": "a person who takes somebody's place",
+      "ru": "замена"
+    },
+    {
+      "text": "transition",
+      "lemma": "transition",
+      "meaning": "a change from one thing to another",
+      "ru": "переход"
+    },
+    {
+      "text": "widen",
+      "lemma": "widen",
+      "meaning": "make wider",
+      "ru": "расширить"
+    },
+    {
+      "text": "farewell",
+      "lemma": "farewell",
+      "meaning": "goodbye",
+      "ru": "прощание"
+    },
+    {
+      "text": "drawer",
+      "lemma": "drawer",
+      "meaning": "the part of a desk that slides out",
+      "ru": "ящик"
+    },
+    {
+      "text": "badge",
+      "lemma": "badge",
+      "meaning": "a card that opens the office door",
+      "ru": "пропуск"
+    },
+    {
+      "text": "irreplaceable",
+      "lemma": "irreplaceable",
+      "meaning": "impossible to replace",
+      "ru": "незаменимый"
+    }
+  ],
+  "retell_points": [
+    "I was sure the company would fall apart without me",
+    "I cleaned my desk and found a note under the drawer",
+    "The note was from a man I'd never heard of",
+    "I added my own lines and put it back"
+  ],
+  "questions": [
+    "Tell about your last day somewhere: a job, a school, a city.",
+    "Is anybody irreplaceable at work?",
+    "What would you write to the person who comes after you?"
+  ]
+}

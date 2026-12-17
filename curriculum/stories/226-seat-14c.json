@@ -1,0 +1,112 @@
+{
+  "id": "seat-14c",
+  "order": 226,
+  "title": "Seat 14C",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Fear. I'm an engineer, I know how planes work, and I'm terrified of flying.",
+  "paragraphs": [
+    "I know exactly how a plane stays in the air. I can draw it for you. I know the statistics, I know you're safer up there than in your own bathtub, and I've even flown a simulation and landed it twice. And every time the doors close, I say goodbye to everyone I love.",
+    "For years I kept it a secret, because it's such a stupid fear for an engineer. I had techniques to suppress it. I'd hold a magazine and not read it. I'd watch the flight attendant's face, because if she was still pouring coffee, we were probably alive.",
+    "Then, two years ago, I was in seat 14C, somewhere over the ocean, and we hit real turbulence. The plane dropped. It was probably three seconds, and a cup flew past my ear, and I felt this stab of pure animal fear. When it was over, I noticed that I was holding somebody's hand.",
+    "It belonged to the woman in 14B. She was about sixty, very calm, and my knuckles were completely white. I said, \"I'm so sorry.\" She said, \"You can keep it for a while, I'm only using the other one.\"",
+    "And I don't know why, but I told her everything. I said it out loud for the first time in my life, in a full sentence, \"I'm terrified of flying.\" She nodded and asked good questions, like where I felt it, and what picture I saw. She never once told me the statistics.",
+    "After an hour I asked her what she did for a living. Ironically, she was a pilot. Thirty-one years. I wanted to jump out of the window. But she leaned in and said, \"I haven't taken an elevator since 1998. I live on the ninth floor.\"",
+    "The irony of that made me so happy. There she was, a person who puts three hundred people in the sky, and she walks up nine floors with her groceries because of a little box on a rope. There was no trauma behind it, she said, no story. There's just no correlation between how smart you are and what scares you at night.",
+    "I think we've got the wrong idea about courage. We think there are brave people and scared people, a stark line down the middle. But all the brave people I've met since then turned out to be scared people who bought the ticket.",
+    "And I've noticed something practical, too. A fear you hide gets bigger, because it's alone in the dark with you. The moment you tell somebody, it becomes a slightly funny thing about you, like a strange middle name.",
+    "It hasn't disappeared. I still count the rows to the exit. But now, when I sit down, I turn to the person next to me and say, \"Hi, just so you know, I might grab your hand.\" You'd be amazed how many people say, \"Oh, thank God.\"",
+    "I've fastened my seat belt next to a boxer, a nun, and a man who sells snakes. The nun nearly broke my fingers."
+  ],
+  "glossary": [
+    {
+      "text": "Ironically",
+      "lemma": "ironically",
+      "meaning": "in a way that is the opposite of what you'd expect",
+      "ru": "по иронии судьбы"
+    },
+    {
+      "text": "irony",
+      "lemma": "irony",
+      "meaning": "when things turn out the opposite way",
+      "ru": "ирония"
+    },
+    {
+      "text": "simulation",
+      "lemma": "simulation",
+      "meaning": "a computer copy of a real situation",
+      "ru": "симуляция"
+    },
+    {
+      "text": "suppress",
+      "lemma": "suppress",
+      "meaning": "stop a feeling from showing",
+      "ru": "подавлять"
+    },
+    {
+      "text": "trauma",
+      "lemma": "trauma",
+      "meaning": "a very bad experience that stays with you",
+      "ru": "травма"
+    },
+    {
+      "text": "correlation",
+      "lemma": "correlation",
+      "meaning": "a connection between two facts",
+      "ru": "корреляция"
+    },
+    {
+      "text": "stark",
+      "lemma": "stark",
+      "meaning": "very clear and hard",
+      "ru": "резкий"
+    },
+    {
+      "text": "stab",
+      "lemma": "stab",
+      "meaning": "a sudden strong feeling",
+      "ru": "укол"
+    },
+    {
+      "text": "turbulence",
+      "lemma": "turbulence",
+      "meaning": "when a plane shakes in the air",
+      "ru": "турбулентность"
+    },
+    {
+      "text": "seat belt",
+      "lemma": "seat belt",
+      "meaning": "the belt that holds you in your seat",
+      "ru": "ремень безопасности"
+    },
+    {
+      "text": "flight attendant",
+      "lemma": "flight attendant",
+      "meaning": "a person who looks after people on a plane",
+      "ru": "бортпроводник"
+    },
+    {
+      "text": "knuckles",
+      "lemma": "knuckle",
+      "meaning": "the hard parts where your fingers bend",
+      "ru": "костяшки пальцев"
+    },
+    {
+      "text": "statistics",
+      "lemma": "statistics",
+      "meaning": "numbers that show facts",
+      "ru": "статистика"
+    }
+  ],
+  "retell_points": [
+    "I know all the numbers, and they don't help",
+    "The plane dropped, and I grabbed a stranger's hand",
+    "She was a pilot, and she was scared of elevators",
+    "I told my fear out loud, and it got smaller"
+  ],
+  "questions": [
+    "What are you afraid of, even though you know it's silly?",
+    "What helps you calm down?",
+    "Should people admit their fears at work?"
+  ]
+}

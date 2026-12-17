@@ -1,0 +1,945 @@
+{
+ "id": "four-kilos",
+ "paragraphs": [
+  [
+   {
+    "text": "My nephew weighed four kilos when we met, and I have never been so scared of anybody.",
+    "ru": "Когда мы познакомились, мой племянник весил четыре килограмма, и я никогда никого так не боялся.",
+    "words": {
+     "my": "мой",
+     "nephew": "племянник",
+     "weighed": "весил",
+     "four": "четыре",
+     "kilos": "килограммов",
+     "when": "когда",
+     "we": "мы",
+     "met": "познакомились",
+     "and": "и",
+     "i": "я",
+     "have": "есть",
+     "never": "никогда",
+     "been": "(вспом. глагол)",
+     "so": "так",
+     "scared": "испуган",
+     "of": "(частица)",
+     "anybody": "никого"
+    },
+    "phrases": [
+     {
+      "text": "scared of",
+      "ru": "боялся"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "My sister and Dan had been home from the hospital for a week.",
+    "ru": "Сестра и Дэн неделю как вернулись из больницы.",
+    "words": {
+     "my": "мой",
+     "sister": "сестра",
+     "and": "и",
+     "dan": "Дэн",
+     "had": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "home": "дома",
+     "from": "из",
+     "hospital": "больницы",
+     "for": "для",
+     "week": "неделю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I washed my hands for four minutes, because I'd read that you can infect an infant just by being cheerful near him.",
+    "ru": "Я мыл руки четыре минуты, потому что прочитал, что младенца можно заразить, просто порадовавшись рядом с ним.",
+    "words": {
+     "i": "я",
+     "washed": "мыл",
+     "my": "мой",
+     "hands": "руки",
+     "for": "для",
+     "four": "четыре",
+     "minutes": "минуты",
+     "because": "потому что",
+     "i'd": "я",
+     "read": "прочитал",
+     "that": "что",
+     "you": "ты",
+     "can": "можно",
+     "infect": "заразить",
+     "infant": "младенец",
+     "just": "просто",
+     "by": "к",
+     "being": "что",
+     "cheerful": "весёлым",
+     "near": "рядом",
+     "him": "ему"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I put on a mask.",
+    "ru": "Я надел маску.",
+    "words": {
+     "i": "я",
+     "put": "надел",
+     "on": "на",
+     "mask": "маска"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "надел"
+     }
+    ]
+   },
+   {
+    "text": "My sister looked at me and said, \"You're holding a baby, not robbing a bank.\"",
+    "ru": "Сестра посмотрела на меня и сказала: «Ты берёшь на руки ребёнка, а не банк грабишь».",
+    "words": {
+     "my": "мой",
+     "sister": "сестра",
+     "looked": "посмотрела",
+     "at": "на",
+     "me": "меня",
+     "and": "и",
+     "said": "сказала",
+     "you're": "ты",
+     "holding": "держишь",
+     "baby": "ребёнка",
+     "not": "не",
+     "robbing": "грабишь",
+     "bank": "банк"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрела на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They called him Oscar.",
+    "ru": "Его назвали Оскаром.",
+    "words": {
+     "they": "они",
+     "called": "назвали",
+     "him": "его",
+     "oscar": "Оскар"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked like my grandfather after a long flight.",
+    "ru": "Он был похож на моего дедушку после долгого перелёта.",
+    "words": {
+     "he": "он",
+     "looked": "был",
+     "like": "на",
+     "my": "мой",
+     "grandfather": "дедушка",
+     "after": "после",
+     "long": "долгого",
+     "flight": "перелёта"
+    },
+    "phrases": [
+     {
+      "text": "looked like",
+      "ru": "был похож на"
+     }
+    ]
+   },
+   {
+    "text": "Everybody kept telling me he had my nose, and I kept checking if he was still breathing.",
+    "ru": "Все твердили, что у него мой нос, а я всё проверял, дышит ли он.",
+    "words": {
+     "everybody": "все",
+     "kept": "всё",
+     "telling": "твердили",
+     "me": "мне",
+     "he": "он",
+     "had": "у",
+     "my": "мой",
+     "nose": "нос",
+     "and": "а",
+     "i": "я",
+     "checking": "проверял",
+     "if": "ли",
+     "was": "(вспом. глагол)",
+     "still": "всё ещё",
+     "breathing": "дышит"
+    },
+    "phrases": [
+     {
+      "text": "kept telling",
+      "ru": "твердили"
+     },
+     {
+      "text": "kept checking",
+      "ru": "всё проверял"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then, about a month later, my sister said the words.",
+    "ru": "А потом, примерно через месяц, сестра произнесла те самые слова.",
+    "words": {
+     "then": "потом",
+     "about": "примерно",
+     "month": "месяц",
+     "later": "через",
+     "my": "мой",
+     "sister": "сестра",
+     "said": "произнесла",
+     "words": "слова"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"We're going to the dentist.",
+    "ru": "«Мы к зубному.",
+    "words": {
+     "we're": "мы",
+     "going": "(вспом. глагол)",
+     "to": "к",
+     "dentist": "зубному"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's two hours.",
+    "ru": "Это два часа.",
+    "words": {
+     "it's": "это",
+     "two": "два",
+     "hours": "часа"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You'll be fine.\"",
+    "ru": "Ты справишься».",
+    "words": {
+     "you'll": "ты",
+     "be": "быть",
+     "fine": "в порядке"
+    },
+    "phrases": [
+     {
+      "text": "be fine",
+      "ru": "справишься"
+     }
+    ]
+   },
+   {
+    "text": "I'm an engineer, so I'd prepared.",
+    "ru": "Я инженер, так что я подготовился.",
+    "words": {
+     "i'm": "я",
+     "engineer": "инженер",
+     "so": "так",
+     "i'd": "я",
+     "prepared": "подготовился"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I had a spreadsheet with three colors, for food, diapers, and \"other.\"",
+    "ru": "У меня была таблица трёх цветов: еда, подгузники и «прочее».",
+    "words": {
+     "i": "у меня",
+     "had": "была",
+     "spreadsheet": "таблица",
+     "with": "с",
+     "three": "трёх",
+     "colors": "цветов",
+     "for": "у",
+     "food": "еда",
+     "diapers": "подгузники",
+     "and": "и",
+     "other": "прочее"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "They closed the door, and Oscar opened one eye, looked around the nursery, saw who was in charge, and began to scream.",
+    "ru": "Они закрыли дверь, а Оскар приоткрыл один глаз, оглядел детскую, увидел, кто тут главный, и начал орать.",
+    "words": {
+     "they": "они",
+     "closed": "закрыли",
+     "door": "дверь",
+     "and": "и",
+     "oscar": "Оскар",
+     "opened": "приоткрыл",
+     "one": "один",
+     "eye": "глаз",
+     "looked": "оглядел",
+     "around": "вокруг",
+     "nursery": "детская",
+     "saw": "увидел",
+     "who": "кто",
+     "was": "(вспом. глагол)",
+     "in": "в",
+     "charge": "главный",
+     "began": "начал",
+     "to": "(частица)",
+     "scream": "орать"
+    },
+    "phrases": [
+     {
+      "text": "looked around",
+      "ru": "оглядел"
+     },
+     {
+      "text": "in charge",
+      "ru": "главный"
+     }
+    ]
+   },
+   {
+    "text": "I checked the diaper.",
+    "ru": "Я проверил подгузник.",
+    "words": {
+     "i": "я",
+     "checked": "проверил",
+     "diaper": "подгузник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I warmed the bottle.",
+    "ru": "Я согрел бутылочку.",
+    "words": {
+     "i": "я",
+     "warmed": "согрел",
+     "bottle": "бутылочку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I tried to get him to burp, and I succeeded, and he screamed louder, now with more space.",
+    "ru": "Я попытался помочь ему срыгнуть, у меня получилось, и он заорал громче: места-то прибавилось.",
+    "words": {
+     "i": "я",
+     "tried": "попытался",
+     "to": "(частица)",
+     "get": "получилось",
+     "him": "ему",
+     "burp": "срыгнуть",
+     "and": "и",
+     "succeeded": "преуспел",
+     "he": "он",
+     "screamed": "заорал",
+     "louder": "громче",
+     "now": "теперь",
+     "with": "с",
+     "more": "большим",
+     "space": "места-то"
+    },
+    "phrases": [
+     {
+      "text": "get him to",
+      "ru": "заставить его"
+     }
+    ]
+   },
+   {
+    "text": "I sang.",
+    "ru": "Я пел.",
+    "words": {
+     "i": "я",
+     "sang": "пел"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He screamed at the song.",
+    "ru": "Он орал на песню.",
+    "words": {
+     "he": "он",
+     "screamed": "орал",
+     "at": "на",
+     "song": "песню"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In eleven minutes I'd gone through the whole spreadsheet, and I was sitting on the floor of the nursery saying, \"What do you want?",
+    "ru": "За одиннадцать минут я прошёл всю таблицу и сидел на полу детской, повторяя: «Чего ты хочешь?",
+    "words": {
+     "in": "на",
+     "eleven": "одиннадцать",
+     "minutes": "минут",
+     "i'd": "я",
+     "gone": "прошёл",
+     "through": "на",
+     "whole": "всю",
+     "spreadsheet": "таблицу",
+     "and": "и",
+     "i": "я",
+     "was": "сидел",
+     "sitting": "сидел",
+     "on": "на",
+     "floor": "полу",
+     "of": "(частица)",
+     "nursery": "детская",
+     "saying": "повторяя",
+     "what": "чего",
+     "do": "делать",
+     "you": "ты",
+     "want": "хочешь"
+    },
+    "phrases": [
+     {
+      "text": "gone through",
+      "ru": "прошёл"
+     }
+    ]
+   },
+   {
+    "text": "Just tell me!\"",
+    "ru": "Просто скажи!»",
+    "words": {
+     "just": "просто",
+     "tell": "скажи",
+     "me": "мне"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I was completely out of ideas.",
+    "ru": "Идеи закончились совсем.",
+    "words": {
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "completely": "совсем",
+     "out": "(частица)",
+     "of": "(частица)",
+     "ideas": "идеи"
+    },
+    "phrases": [
+     {
+      "text": "out of ideas",
+      "ru": "без идей"
+     }
+    ]
+   },
+   {
+    "text": "So I lay down next to him on the carpet, opened my phone, and started reading my work emails out loud.",
+    "ru": "Тогда я лёг рядом с ним на ковёр, открыл телефон и начал вслух читать рабочие письма.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "lay": "лёг",
+     "down": "(частица)",
+     "next": "рядом",
+     "to": "на",
+     "him": "ему",
+     "on": "на",
+     "carpet": "ковёр",
+     "opened": "открыл",
+     "my": "мой",
+     "phone": "телефон",
+     "and": "и",
+     "started": "начал",
+     "reading": "читать",
+     "work": "рабочие",
+     "emails": "письма",
+     "out": "вслух",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "lay down",
+      "ru": "лёг"
+     },
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     },
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "\"Hi team, just a quick reminder about the budget for the third quarter.\"",
+    "ru": "«Привет, команда, коротко напоминаю о бюджете на третий квартал».",
+    "words": {
+     "hi": "привет",
+     "team": "команда",
+     "just": "просто",
+     "quick": "коротко",
+     "reminder": "напоминаю",
+     "about": "о",
+     "budget": "бюджете",
+     "for": "на",
+     "third": "третий",
+     "quarter": "квартал"
+    },
+    "phrases": [
+     {
+      "text": "quick reminder",
+      "ru": "короткое напоминание"
+     }
+    ]
+   },
+   {
+    "text": "And he stopped.",
+    "ru": "И он замолчал.",
+    "words": {
+     "and": "и",
+     "he": "он",
+     "stopped": "замолчал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He stared at me with tremendous interest.",
+    "ru": "Он уставился на меня с огромным интересом.",
+    "words": {
+     "he": "он",
+     "stared": "уставился",
+     "at": "на",
+     "me": "меня",
+     "with": "с",
+     "tremendous": "огромный",
+     "interest": "интересом"
+    },
+    "phrases": [
+     {
+      "text": "stared at",
+      "ru": "уставился на"
+     }
+    ]
+   },
+   {
+    "text": "By the second paragraph he was asleep, which is also how it works in the office.",
+    "ru": "Ко второму абзацу он уже спал, в офисе, кстати, происходит то же самое.",
+    "words": {
+     "by": "к",
+     "second": "второму",
+     "paragraph": "абзацу",
+     "he": "он",
+     "was": "был",
+     "asleep": "спал",
+     "which": "что",
+     "is": "(вспом. глагол)",
+     "also": "кстати",
+     "how": "как",
+     "it": "он",
+     "works": "происходит",
+     "in": "в",
+     "office": "офисе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I lay there for an hour and a half and didn't move, because he was holding my finger.",
+    "ru": "Я пролежал так полтора часа и не шевелился, потому что он держал меня за палец.",
+    "words": {
+     "i": "я",
+     "lay": "пролежал",
+     "there": "там",
+     "for": "за",
+     "hour": "часа",
+     "and": "и",
+     "half": "полтора",
+     "didn't": "не",
+     "move": "шевелился",
+     "because": "потому что",
+     "he": "он",
+     "was": "был",
+     "holding": "держал",
+     "my": "мой",
+     "finger": "палец"
+    },
+    "phrases": [
+     {
+      "text": "an hour and a half",
+      "ru": "полтора часа"
+     }
+    ]
+   },
+   {
+    "text": "My arm went numb.",
+    "ru": "Рука у меня онемела.",
+    "words": {
+     "my": "мой",
+     "arm": "рука",
+     "went": "стала",
+     "numb": "онемевший"
+    },
+    "phrases": [
+     {
+      "text": "went numb",
+      "ru": "онемела"
+     }
+    ]
+   },
+   {
+    "text": "I needed the bathroom.",
+    "ru": "Мне надо было в туалет.",
+    "words": {
+     "i": "мне",
+     "needed": "нужно было",
+     "bathroom": "туалет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I remember thinking that I hadn't done just one thing, and nothing else, for that long in years.",
+    "ru": "И помню, как подумал, что уже много лет не делал так долго что-то одно и больше ничего.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "remember": "помню",
+     "thinking": "подумал",
+     "that": "что",
+     "hadn't": "не",
+     "done": "делал",
+     "just": "просто",
+     "one": "одно",
+     "thing": "что",
+     "nothing": "ничего",
+     "else": "больше",
+     "for": "для",
+     "long": "долго",
+     "in": "в",
+     "years": "лет"
+    },
+    "phrases": [
+     {
+      "text": "in years",
+      "ru": "уже много лет"
+     },
+     {
+      "text": "nothing else",
+      "ru": "больше ничего"
+     },
+     {
+      "text": "for that long",
+      "ru": "так долго"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "People talk about instinct, as if parents get a secret manual at the hospital.",
+    "ru": "Говорят об инстинкте, будто в больнице родителям выдают секретную инструкцию.",
+    "words": {
+     "people": "люди",
+     "talk": "говорят",
+     "about": "об",
+     "instinct": "инстинкт",
+     "as": "будто",
+     "if": "если",
+     "parents": "родителям",
+     "get": "получают",
+     "secret": "секретную",
+     "manual": "инструкция",
+     "at": "в",
+     "hospital": "больнице"
+    },
+    "phrases": [
+     {
+      "text": "as if",
+      "ru": "будто"
+     }
+    ]
+   },
+   {
+    "text": "I asked my sister, and she laughed until she had to sit down.",
+    "ru": "Я спросил сестру, и она смеялась, пока не пришлось сесть.",
+    "words": {
+     "i": "я",
+     "asked": "спросил",
+     "my": "мой",
+     "sister": "сестру",
+     "and": "и",
+     "she": "она",
+     "laughed": "смеялась",
+     "until": "пока",
+     "had": "пришлось",
+     "to": "(частица)",
+     "sit": "сесть",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     },
+     {
+      "text": "sit down",
+      "ru": "сесть"
+     }
+    ]
+   },
+   {
+    "text": "She said, \"I'm guessing.",
+    "ru": "Она сказала: «Я гадаю.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "i'm": "я",
+     "guessing": "гадаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm continually guessing.",
+    "ru": "Я постоянно гадаю.",
+    "words": {
+     "i'm": "я",
+     "continually": "постоянно",
+     "guessing": "гадаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He's my offspring, not my project.\"",
+    "ru": "Он мой отпрыск, а не мой проект».",
+    "words": {
+     "he's": "он",
+     "my": "мой",
+     "offspring": "отпрыск",
+     "not": "не",
+     "project": "проект"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I found that really comforting.",
+    "ru": "Меня это очень утешило.",
+    "words": {
+     "i": "меня",
+     "found": "нашёл",
+     "that": "это",
+     "really": "очень",
+     "comforting": "утешительный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I've always thought you need to be ready before you do something important, and I'm starting to suspect that nobody is.",
+    "ru": "Я всегда думал, что к важному делу надо быть готовым, и начинаю подозревать, что готовых не бывает.",
+    "words": {
+     "i've": "я",
+     "always": "всегда",
+     "thought": "думал",
+     "you": "ты",
+     "need": "надо",
+     "to": "к",
+     "be": "быть",
+     "ready": "готовым",
+     "before": "не",
+     "do": "(вспом. глагол)",
+     "something": "что",
+     "important": "важному",
+     "and": "и",
+     "i'm": "я",
+     "starting": "начинаю",
+     "suspect": "подозревать",
+     "that": "что",
+     "nobody": "никто",
+     "is": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's just a kind of acceptance, where you stop looking for the right answer and lie down on the carpet.",
+    "ru": "Есть только некое принятие, когда перестаёшь искать правильный ответ и ложишься на ковёр.",
+    "words": {
+     "there's": "есть",
+     "just": "только",
+     "kind": "вроде",
+     "of": "(частица)",
+     "acceptance": "принятие",
+     "where": "где",
+     "you": "ты",
+     "stop": "перестаёшь",
+     "looking": "искать",
+     "for": "на",
+     "right": "правильный",
+     "answer": "ответ",
+     "and": "и",
+     "lie": "ложишься",
+     "down": "(частица)",
+     "on": "на",
+     "carpet": "ковёр"
+    },
+    "phrases": [
+     {
+      "text": "looking for",
+      "ru": "искать"
+     },
+     {
+      "text": "lie down",
+      "ru": "ложишься"
+     },
+     {
+      "text": "a kind of",
+      "ru": "некое"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I don't know if I'll have kids.",
+    "ru": "Не знаю, будут ли у меня дети.",
+    "words": {
+     "i": "у меня",
+     "don't": "не",
+     "know": "знаю",
+     "if": "ли",
+     "i'll": "у меня",
+     "have": "у",
+     "kids": "дети"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When people ask, I say I'm thinking about it, and they give me that look.",
+    "ru": "Когда спрашивают, я говорю, что думаю об этом, и на меня смотрят тем самым взглядом.",
+    "words": {
+     "when": "когда",
+     "people": "люди",
+     "ask": "спрашивают",
+     "i": "я",
+     "say": "говорю",
+     "i'm": "я",
+     "thinking": "думаю",
+     "about": "об",
+     "it": "этом",
+     "and": "и",
+     "they": "они",
+     "give": "бросают",
+     "me": "меня",
+     "that": "что",
+     "look": "смотрят"
+    },
+    "phrases": [
+     {
+      "text": "thinking about",
+      "ru": "думаю о"
+     },
+     {
+      "text": "give me that look",
+      "ru": "смотрят тем самым взглядом"
+     }
+    ]
+   },
+   {
+    "text": "But I know now that I'm not too clumsy for it, and that babies are less fragile than my plans.",
+    "ru": "Но теперь я знаю, что не слишком для этого неуклюж и что дети не такие хрупкие, как мои планы.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "know": "знаю",
+     "now": "теперь",
+     "that": "что",
+     "i'm": "я",
+     "not": "не",
+     "too": "слишком",
+     "clumsy": "неуклюжий",
+     "for": "для",
+     "it": "это",
+     "and": "и",
+     "babies": "младенцы",
+     "are": "(вспом. глагол)",
+     "less": "менее",
+     "fragile": "хрупкий",
+     "than": "чем",
+     "my": "мои",
+     "plans": "планы"
+    },
+    "phrases": [
+     {
+      "text": "less fragile than",
+      "ru": "менее хрупкие, чем"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That youngster is three now, and he never stops talking.",
+    "ru": "Малышу уже три, и он не замолкает.",
+    "words": {
+     "that": "это",
+     "youngster": "малыш, юнец",
+     "is": "(вспом. глагол)",
+     "three": "три",
+     "now": "уже",
+     "and": "и",
+     "he": "он",
+     "never": "не",
+     "stops": "перестаёт",
+     "talking": "болтать"
+    },
+    "phrases": [
+     {
+      "text": "stops talking",
+      "ru": "замолкает"
+     }
+    ]
+   },
+   {
+    "text": "Last weekend he climbed onto my couch with a picture book and said, \"No bears.",
+    "ru": "В прошлые выходные он забрался ко мне на диван с книжкой с картинками и сказал: «Без мишек.",
+    "words": {
+     "last": "в",
+     "weekend": "выходные",
+     "he": "он",
+     "climbed": "забрался",
+     "onto": "на",
+     "my": "мой",
+     "couch": "диван",
+     "with": "с",
+     "picture": "картинками",
+     "book": "книжкой",
+     "and": "и",
+     "said": "сказал",
+     "no": "без",
+     "bears": "мишки"
+    },
+    "phrases": [
+     {
+      "text": "picture book",
+      "ru": "книжка с картинками"
+     },
+     {
+      "text": "climbed onto",
+      "ru": "забрался на"
+     }
+    ]
+   },
+   {
+    "text": "Read me the team.\"",
+    "ru": "Читай про команду».",
+    "words": {
+     "read": "читай",
+     "me": "мне",
+     "team": "команду"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

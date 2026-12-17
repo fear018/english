@@ -1,0 +1,105 @@
+{
+  "id": "the-library-card",
+  "order": 227,
+  "title": "The Library Card",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Chances in life. There was a boy in my class who was smarter than me, and only one of us got to leave.",
+  "paragraphs": [
+    "There was a boy in my class named Tomas, and he was the smartest person I've ever met. I'm saying that after fifteen years in tech.",
+    "Every morning before school he did my math homework on the front steps, in about four minutes, with a pencil the size of a tooth. I paid him with sandwiches. I had an allowance, and lunch, and a desk with a lamp. He had four younger brothers and a mother who worked nights.",
+    "When we were fifteen, my parents found a tutor for me, and it ate half of my dad's salary. I hated every minute of it. When Tomas was fifteen, his uncle found him a job moving furniture. I got the scholarship. I don't even remember saying goodbye to him.",
+    "Years later, I was at a party, I had a glass in my hand, and somebody asked how I'd gotten into programming. And I heard myself say, \"Well, I'm from a tiny town, nobody helped me, I'm pretty much self-made.\" People liked it. It's a great story, everybody loves a guy who climbed out of nowhere. And then, for no reason, I smelled pencil and sandwiches.",
+    "I found him last summer. It wasn't hard, he'd never left. He runs a small moving company, and he has the same eyes and a much bigger beard. I'd prepared an apology, and he didn't want it. He wanted to show me something. It was his library card, and the librarian had glued extra paper to it three times, because there was no space left for dates. He'd read everything they had. Physics, history, a whole shelf about whales.",
+    "I asked him if he was angry. He thought about it and said, \"Not at you. But I don't like it when people on TV say that anybody who works hard can do it. Have you ever carried a piano?\"",
+    "I've turned that over in my head a hundred times. I did work hard, and I'm not going to pretend that I didn't do anything. But I was running with the wind behind me, and I'd mistaken the wind for my legs. We talk about inequality as if it were numbers in a newspaper. For me it's a lamp on a desk. Two boys can aspire to exactly the same thing, with the same head and the same aspiration, and one lamp decides their fate.",
+    "I don't think the answer is to feel guilty. Guilt is mostly about yourself. I think you just have to count honestly, your parents, your teachers, the kid with the pencil, and then you hold the door for somebody. A town's prosperity isn't the two people who got out.",
+    "So Tomas and I started something, and we try not to call it a program. It's a room in that library, open till nine, with eight desks, eight lamps, and free sandwiches. He's a much better advocate for literacy than any minister, because he threatens the kids with whales.",
+    "Last month a girl of about ten asked me if I was good at math. I looked at Tomas. I said, \"I know a guy.\""
+  ],
+  "glossary": [
+    {
+      "text": "inequality",
+      "lemma": "inequality",
+      "meaning": "unfair differences between people",
+      "ru": "неравенство"
+    },
+    {
+      "text": "aspiration",
+      "lemma": "aspiration",
+      "meaning": "a strong hope to achieve something",
+      "ru": "стремление"
+    },
+    {
+      "text": "aspire",
+      "lemma": "aspire",
+      "meaning": "want to become something",
+      "ru": "стремиться"
+    },
+    {
+      "text": "literacy",
+      "lemma": "literacy",
+      "meaning": "being able to read and write",
+      "ru": "грамотность"
+    },
+    {
+      "text": "advocate",
+      "lemma": "advocate",
+      "meaning": "a person who speaks for an idea",
+      "ru": "сторонник, защитник"
+    },
+    {
+      "text": "prosperity",
+      "lemma": "prosperity",
+      "meaning": "having a good, rich life",
+      "ru": "благополучие"
+    },
+    {
+      "text": "allowance",
+      "lemma": "allowance",
+      "meaning": "money parents give a child regularly",
+      "ru": "карманные деньги"
+    },
+    {
+      "text": "fate",
+      "lemma": "fate",
+      "meaning": "what will happen to you",
+      "ru": "судьба"
+    },
+    {
+      "text": "tutor",
+      "lemma": "tutor",
+      "meaning": "a private teacher",
+      "ru": "репетитор"
+    },
+    {
+      "text": "librarian",
+      "lemma": "librarian",
+      "meaning": "a person who works in a library",
+      "ru": "библиотекарь"
+    },
+    {
+      "text": "scholarship",
+      "lemma": "scholarship",
+      "meaning": "money that pays for your studies",
+      "ru": "стипендия"
+    },
+    {
+      "text": "self-made",
+      "lemma": "self-made",
+      "meaning": "successful without anybody's help",
+      "ru": "добившийся всего сам"
+    }
+  ],
+  "retell_points": [
+    "Tomas did my math homework on the school steps",
+    "My parents paid for a tutor, and his needed him at work",
+    "At a party I called myself self-made",
+    "I met Tomas again, and he showed me his library card"
+  ],
+  "questions": [
+    "Who helped you get where you are? Make a list.",
+    "Do people get what they deserve?",
+    "Was there somebody in your school who should've had a better chance?"
+  ]
+}

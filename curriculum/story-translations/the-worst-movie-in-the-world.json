@@ -1,0 +1,864 @@
+{
+ "id": "the-worst-movie-in-the-world",
+ "paragraphs": [
+  [
+   {
+    "text": "If you'd met me ten years ago and asked about my favorite movie, I would've said it was a Hungarian one.",
+    "ru": "Если бы вы встретили меня десять лет назад и спросили о любимом фильме, я бы назвал один венгерский.",
+    "words": {
+     "if": "если",
+     "you'd": "(ты) бы",
+     "met": "встретили",
+     "me": "меня",
+     "ten": "десять",
+     "years": "лет",
+     "ago": "назад",
+     "and": "и",
+     "asked": "спросили",
+     "about": "о",
+     "my": "мой",
+     "favorite": "любимом",
+     "movie": "фильме",
+     "i": "я",
+     "would've": "бы",
+     "said": "спросили",
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "hungarian": "венгерский",
+     "one": "один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's three hours long, it's black-and-white, and there's a horse.",
+    "ru": "Он идёт три часа, он чёрно-белый, и там есть лошадь.",
+    "words": {
+     "it's": "он",
+     "three": "три",
+     "hours": "часа",
+     "long": "длиной",
+     "black-and-white": "чёрно-белый",
+     "and": "и",
+     "there's": "есть",
+     "horse": "лошадь"
+    },
+    "phrases": [
+     {
+      "text": "three hours long",
+      "ru": "длиной три часа"
+     }
+    ]
+   },
+   {
+    "text": "I'd say that the imagery was haunting.",
+    "ru": "Я говорил, что образы там завораживающие.",
+    "words": {
+     "i'd": "я",
+     "say": "говорил",
+     "that": "что",
+     "imagery": "образы",
+     "was": "был",
+     "haunting": "завораживающий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I slept through most of it.",
+    "ru": "Большую часть я проспал.",
+    "words": {
+     "i": "я",
+     "slept": "проспал",
+     "through": "насквозь",
+     "most": "большую",
+     "of": "(частица)",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "slept through",
+      "ru": "проспал"
+     },
+     {
+      "text": "most of",
+      "ru": "большую часть"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "My real favorite movie is Shark Hotel Two.",
+    "ru": "На самом деле мой любимый фильм — «Отель акул 2».",
+    "words": {
+     "my": "мой",
+     "real": "самом",
+     "favorite": "любимый",
+     "movie": "фильм",
+     "is": "(вспом. глагол)",
+     "shark": "акула",
+     "hotel": "отель",
+     "two": "два"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I haven't seen Shark Hotel One, and I'm told there isn't one.",
+    "ru": "«Отель акул 1» я не видел, и, говорят, его не существует.",
+    "words": {
+     "i": "я",
+     "haven't": "не",
+     "seen": "видел",
+     "shark": "акула",
+     "hotel": "отель",
+     "one": "его",
+     "and": "и",
+     "i'm": "я",
+     "told": "говорят",
+     "there": "там",
+     "isn't": "не"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's a hotel, there's a flood, and a rubber shark comes up in the elevator.",
+    "ru": "Есть отель, есть наводнение, и резиновая акула поднимается на лифте.",
+    "words": {
+     "there's": "есть",
+     "hotel": "отель",
+     "flood": "наводнение",
+     "and": "и",
+     "rubber": "резина",
+     "shark": "акула",
+     "comes": "поднимается",
+     "up": "(частица)",
+     "in": "на",
+     "elevator": "лифте"
+    },
+    "phrases": [
+     {
+      "text": "comes up",
+      "ru": "поднимается"
+     }
+    ]
+   },
+   {
+    "text": "At one point you can see a man's hand inside it.",
+    "ru": "В одном месте внутри неё видно руку человека.",
+    "words": {
+     "at": "в",
+     "one": "один",
+     "point": "месте",
+     "you": "ты",
+     "can": "можно",
+     "see": "увидеть",
+     "man's": "человека",
+     "hand": "руку",
+     "inside": "внутри",
+     "it": "неё"
+    },
+    "phrases": [
+     {
+      "text": "at one point",
+      "ru": "в какой-то момент"
+     }
+    ]
+   },
+   {
+    "text": "I've watched it maybe thirty times.",
+    "ru": "Я смотрел его раз тридцать.",
+    "words": {
+     "i've": "я",
+     "watched": "смотрел",
+     "it": "его",
+     "maybe": "пожалуй",
+     "thirty": "тридцать",
+     "times": "раз"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I hid this for years, like a criminal record.",
+    "ru": "Я годами скрывал это, как судимость.",
+    "words": {
+     "i": "я",
+     "hid": "скрывал",
+     "this": "это",
+     "for": "для",
+     "years": "годами",
+     "like": "как",
+     "criminal": "уголовное",
+     "record": "прошлое"
+    },
+    "phrases": [
+     {
+      "text": "for years",
+      "ru": "годами"
+     },
+     {
+      "text": "criminal record",
+      "ru": "судимость"
+     }
+    ]
+   },
+   {
+    "text": "When people came over, I'd put the Hungarian one on the shelf, facing out.",
+    "ru": "Когда приходили гости, я ставил на полку венгерский, лицом вперёд.",
+    "words": {
+     "when": "когда",
+     "people": "люди",
+     "came": "приходили",
+     "over": "(частица)",
+     "i'd": "я",
+     "put": "ставил",
+     "hungarian": "венгерский",
+     "one": "фильм",
+     "on": "на",
+     "shelf": "полку",
+     "facing": "(смотрел)",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "came over",
+      "ru": "приходили в гости"
+     },
+     {
+      "text": "facing out",
+      "ru": "лицом вперёд"
+     }
+    ]
+   },
+   {
+    "text": "I had an elaborate system.",
+    "ru": "У меня была замысловатая система.",
+    "words": {
+     "i": "у меня",
+     "had": "была",
+     "elaborate": "замысловатый",
+     "system": "система"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then I was at a party with a lot of film people, the kind who say \"cinema.\"",
+    "ru": "А потом я оказался на вечеринке, где было много киношников, из тех, что говорят «кинематограф».",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "was": "было",
+     "at": "на",
+     "party": "вечеринке",
+     "with": "с",
+     "lot": "много",
+     "of": "из",
+     "film": "кино",
+     "people": "тех",
+     "kind": "тип",
+     "who": "кто",
+     "say": "говорят",
+     "cinema": "кинематограф"
+    },
+    "phrases": [
+     {
+      "text": "a lot of",
+      "ru": "много"
+     },
+     {
+      "text": "the kind who",
+      "ru": "из тех, кто"
+     }
+    ]
+   },
+   {
+    "text": "Everybody was naming something thought-provoking with subtitles, and my turn was coming.",
+    "ru": "Все называли что-нибудь глубокомысленное с субтитрами, и очередь приближалась ко мне.",
+    "words": {
+     "everybody": "все",
+     "was": "(вспом. глагол)",
+     "naming": "называть",
+     "something": "что-нибудь",
+     "thought-provoking": "заставляющий задуматься",
+     "with": "с",
+     "subtitles": "субтитры",
+     "and": "и",
+     "my": "мой",
+     "turn": "очередь",
+     "coming": "приближалась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I opened my mouth to say Hungary, and I was suddenly so tired of it.",
+    "ru": "Я открыл рот, чтобы сказать про Венгрию, и вдруг так от этого устал.",
+    "words": {
+     "i": "я",
+     "opened": "открыл",
+     "my": "мой",
+     "mouth": "рот",
+     "to": "чтобы",
+     "say": "сказать",
+     "hungary": "Венгрия",
+     "and": "и",
+     "was": "(вспом. глагол)",
+     "suddenly": "вдруг",
+     "so": "так",
+     "tired": "устал",
+     "of": "(частица)",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "tired of",
+      "ru": "устал от"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"Shark Hotel Two.\"",
+    "ru": "Я сказал: «Отель акул 2».",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "shark": "акула",
+     "hotel": "отель",
+     "two": "два"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "There was a pause.",
+    "ru": "Повисла пауза.",
+    "words": {
+     "there": "там",
+     "was": "(вспом. глагол)",
+     "pause": "пауза"
+    },
+    "phrases": []
+   },
+   {
+    "text": "One woman, a notable critic, very serious glasses, put down her drink and said, \"Why?\" And nobody had ever asked me that, so I had to think.",
+    "ru": "Одна женщина, известный критик, в очень серьёзных очках, поставила бокал и спросила: «Почему?» А меня об этом никто никогда не спрашивал, так что пришлось подумать.",
+    "words": {
+     "one": "одна",
+     "woman": "женщина",
+     "notable": "примечательный",
+     "critic": "критик",
+     "very": "очень",
+     "serious": "серьёзных",
+     "glasses": "очках",
+     "put": "поставила",
+     "down": "(частица)",
+     "her": "её",
+     "drink": "бокал",
+     "and": "и",
+     "said": "спросила",
+     "why": "почему",
+     "nobody": "никто",
+     "had": "пришлось",
+     "ever": "никогда",
+     "asked": "спросила",
+     "me": "меня",
+     "that": "что",
+     "so": "так",
+     "i": "меня",
+     "to": "в",
+     "think": "подумать"
+    },
+    "phrases": [
+     {
+      "text": "put down",
+      "ru": "поставила"
+     },
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I told her about the winter when I was ten and the factory in our town closed.",
+    "ru": "Я рассказал ей о зиме, когда мне было десять и в нашем городке закрылся завод.",
+    "words": {
+     "i": "я",
+     "told": "рассказал",
+     "her": "ей",
+     "about": "о",
+     "winter": "зима",
+     "when": "когда",
+     "was": "было",
+     "ten": "десять",
+     "and": "и",
+     "factory": "завод",
+     "in": "в",
+     "our": "нашем",
+     "town": "городке",
+     "closed": "закрылся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My dad was suddenly at home all day, and he didn't talk much.",
+    "ru": "Папа вдруг стал целыми днями сидеть дома и почти не разговаривал.",
+    "words": {
+     "my": "мой",
+     "dad": "папа",
+     "was": "был",
+     "suddenly": "вдруг",
+     "at": "в",
+     "home": "дома",
+     "all": "все",
+     "day": "день",
+     "and": "и",
+     "he": "он",
+     "didn't": "не",
+     "talk": "разговаривал",
+     "much": "почти"
+    },
+    "phrases": [
+     {
+      "text": "all day",
+      "ru": "целый день"
+     },
+     {
+      "text": "at home",
+      "ru": "дома"
+     }
+    ]
+   },
+   {
+    "text": "We had one videotape that worked.",
+    "ru": "У нас была одна рабочая видеокассета.",
+    "words": {
+     "we": "у нас",
+     "had": "была",
+     "one": "одна",
+     "videotape": "видеокассета",
+     "that": "это",
+     "worked": "рабочая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So every evening we watched the shark, and after a week or so he started doing a commentary.",
+    "ru": "И каждый вечер мы смотрели на акулу, а где-то через неделю он начал комментировать.",
+    "words": {
+     "so": "так",
+     "every": "каждый",
+     "evening": "вечер",
+     "we": "мы",
+     "watched": "смотрели",
+     "shark": "акула",
+     "and": "и",
+     "after": "через",
+     "week": "неделю",
+     "or": "или",
+     "he": "он",
+     "started": "начал",
+     "doing": "вести",
+     "commentary": "комментарии"
+    },
+    "phrases": [
+     {
+      "text": "a week or so",
+      "ru": "около недели"
+     }
+    ]
+   },
+   {
+    "text": "He'd say, \"Look, she forgot her room key,\" in the shark's voice.",
+    "ru": "Он говорил голосом акулы: «Смотри, ключ от номера забыла».",
+    "words": {
+     "he'd": "он",
+     "say": "говорил",
+     "look": "смотри",
+     "she": "она",
+     "forgot": "забыла",
+     "her": "её",
+     "room": "номера",
+     "key": "ключ",
+     "in": "в",
+     "shark's": "акулы",
+     "voice": "голосом"
+    },
+    "phrases": [
+     {
+      "text": "room key",
+      "ru": "ключ от номера"
+     }
+    ]
+   },
+   {
+    "text": "It was the only time of day I heard him laugh.",
+    "ru": "Это было единственное время дня, когда я слышал его смех.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "only": "единственное",
+     "time": "время",
+     "of": "(частица)",
+     "day": "дня",
+     "i": "я",
+     "heard": "слышал",
+     "him": "его",
+     "laugh": "смех"
+    },
+    "phrases": [
+     {
+      "text": "time of day",
+      "ru": "время дня"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So for me that movie doesn't evoke fear, it evokes a brown couch and my dad's shoulder.",
+    "ru": "Так что у меня этот фильм вызывает не страх, а воспоминание о коричневом диване и папином плече.",
+    "words": {
+     "so": "так",
+     "for": "о",
+     "me": "меня",
+     "that": "что",
+     "movie": "фильм",
+     "doesn't": "не",
+     "evoke": "вызывать",
+     "fear": "страх",
+     "it": "это",
+     "evokes": "вызывает",
+     "brown": "коричневом",
+     "couch": "диване",
+     "and": "и",
+     "my": "мой",
+     "dad's": "папином",
+     "shoulder": "плече"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I think we talk about taste as if it were an exam.",
+    "ru": "По-моему, мы говорим о вкусе так, будто это экзамен.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "we": "мы",
+     "talk": "говорим",
+     "about": "о",
+     "taste": "вкусе",
+     "as": "будто",
+     "if": "если",
+     "it": "это",
+     "were": "были",
+     "exam": "экзамен"
+    },
+    "phrases": [
+     {
+      "text": "as if",
+      "ru": "будто"
+     }
+    ]
+   },
+   {
+    "text": "We collect the right titles, we borrow somebody else's critique, and we're terrified of being caught with a rubber shark.",
+    "ru": "Мы собираем правильные названия, берём взаймы чужие рецензии и до ужаса боимся попасться с резиновой акулой.",
+    "words": {
+     "we": "мы",
+     "collect": "собираем",
+     "right": "правильные",
+     "titles": "названия",
+     "borrow": "берём взаймы",
+     "somebody": "кого-то",
+     "else's": "чужую",
+     "critique": "критический разбор",
+     "and": "и",
+     "we're": "мы",
+     "terrified": "в ужасе",
+     "of": "(частица)",
+     "being": "быть",
+     "caught": "пойманными",
+     "with": "с",
+     "rubber": "резина",
+     "shark": "акула"
+    },
+    "phrases": [
+     {
+      "text": "terrified of",
+      "ru": "до ужаса боимся"
+     },
+     {
+      "text": "somebody else's",
+      "ru": "чужой"
+     }
+    ]
+   },
+   {
+    "text": "But a list of great movies tells me nothing about you.",
+    "ru": "Но список великих фильмов ничего мне о тебе не говорит.",
+    "words": {
+     "but": "но",
+     "list": "список",
+     "of": "о",
+     "great": "великих",
+     "movies": "(фильма)",
+     "tells": "говорит",
+     "me": "мне",
+     "nothing": "ничего",
+     "about": "о",
+     "you": "тебе"
+    },
+    "phrases": [
+     {
+      "text": "a list of",
+      "ru": "список"
+     }
+    ]
+   },
+   {
+    "text": "Tell me what you watch when you're sick.",
+    "ru": "Скажи, что ты смотришь, когда болеешь.",
+    "words": {
+     "tell": "скажи",
+     "me": "мне",
+     "what": "что",
+     "you": "ты",
+     "watch": "смотришь",
+     "when": "когда",
+     "you're": "ты",
+     "sick": "болеешь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's the essence of a person, right there.",
+    "ru": "Вот в этом и есть суть человека.",
+    "words": {
+     "that's": "вот",
+     "essence": "суть",
+     "of": "(частица)",
+     "person": "человека",
+     "right": "вот",
+     "there": "есть"
+    },
+    "phrases": [
+     {
+      "text": "right there",
+      "ru": "вот тут"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not saying everything's equally good.",
+    "ru": "Я не говорю, что всё одинаково хорошо.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "saying": "говорю",
+     "everything's": "всё",
+     "equally": "одинаково",
+     "good": "хорошо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The Hungarian one is a better movie, and I know that, because last year I finally watched it awake.",
+    "ru": "Венгерский фильм лучше, и я это знаю, потому что в прошлом году наконец посмотрел его не засыпая.",
+    "words": {
+     "hungarian": "венгерский",
+     "one": "его",
+     "is": "это",
+     "better": "лучше",
+     "movie": "фильм",
+     "and": "и",
+     "i": "я",
+     "know": "знаю",
+     "that": "это",
+     "because": "потому что",
+     "last": "в прошлом",
+     "year": "году",
+     "finally": "наконец",
+     "watched": "посмотрел",
+     "it": "это",
+     "awake": "бодрствуя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The horse broke my heart.",
+    "ru": "Лошадь разбила мне сердце.",
+    "words": {
+     "horse": "лошадь",
+     "broke": "разбила",
+     "my": "мой",
+     "heart": "сердце"
+    },
+    "phrases": [
+     {
+      "text": "broke my heart",
+      "ru": "разбила мне сердце"
+     }
+    ]
+   },
+   {
+    "text": "But you can admire one thing and love another, and I don't think you should be ashamed of either obsession.",
+    "ru": "Но можно восхищаться одним, а любить другое, и, по-моему, не надо стыдиться ни той, ни другой одержимости.",
+    "words": {
+     "but": "но",
+     "you": "ты",
+     "can": "можно",
+     "admire": "восхищаться",
+     "one": "одним",
+     "thing": "вещью",
+     "and": "и",
+     "love": "любить",
+     "another": "другой",
+     "i": "я",
+     "don't": "не",
+     "think": "думаю",
+     "should": "надо",
+     "be": "быть",
+     "ashamed": "стыдиться",
+     "of": "(частица)",
+     "either": "ни",
+     "obsession": "одержимость"
+    },
+    "phrases": [
+     {
+      "text": "ashamed of",
+      "ru": "стыдиться"
+     }
+    ]
+   },
+   {
+    "text": "I don't even believe in the phrase \"guilty pleasure.\"",
+    "ru": "Я даже не верю в выражение «постыдное удовольствие».",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "even": "даже",
+     "believe": "верю",
+     "in": "в",
+     "phrase": "выражение",
+     "guilty": "постыдное",
+     "pleasure": "удовольствие"
+    },
+    "phrases": [
+     {
+      "text": "guilty pleasure",
+      "ru": "постыдное удовольствие"
+     },
+     {
+      "text": "believe in",
+      "ru": "верю в"
+     }
+    ]
+   },
+   {
+    "text": "If nobody got hurt, what exactly are you guilty of?",
+    "ru": "Если никто не пострадал, в чём именно ты виноват?",
+    "words": {
+     "if": "если",
+     "nobody": "никто",
+     "got": "был",
+     "hurt": "ранен",
+     "what": "что",
+     "exactly": "именно",
+     "are": "(вспом. глагол)",
+     "you": "ты",
+     "guilty": "виноват",
+     "of": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "got hurt",
+      "ru": "пострадал"
+     },
+     {
+      "text": "guilty of",
+      "ru": "виноват в"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The critic listened to the whole thing without smiling.",
+    "ru": "Критик выслушала всё это без улыбки.",
+    "words": {
+     "critic": "критик",
+     "listened": "выслушала",
+     "to": "(частица)",
+     "whole": "всё",
+     "thing": "всё",
+     "without": "без",
+     "smiling": "улыбки"
+    },
+    "phrases": [
+     {
+      "text": "the whole thing",
+      "ru": "всё это"
+     }
+    ]
+   },
+   {
+    "text": "Then she leaned over and said, very quietly, \"Mine is about a talking dog who plays hockey.\"",
+    "ru": "Потом наклонилась и очень тихо сказала: «А у меня про говорящую собаку, которая играет в хоккей».",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "leaned": "наклонилась",
+     "over": "(частица)",
+     "and": "и",
+     "said": "сказала",
+     "very": "очень",
+     "quietly": "тихо",
+     "mine": "у меня",
+     "is": "(вспом. глагол)",
+     "about": "про",
+     "talking": "говорящую",
+     "dog": "собаку",
+     "who": "которая",
+     "plays": "играет",
+     "hockey": "хоккей"
+    },
+    "phrases": [
+     {
+      "text": "leaned over",
+      "ru": "наклонилась"
+     },
+     {
+      "text": "talking dog",
+      "ru": "говорящая собака"
+     }
+    ]
+   },
+   {
+    "text": "We shook hands like spies.",
+    "ru": "Мы пожали друг другу руки, как шпионы.",
+    "words": {
+     "we": "мы",
+     "shook": "пожали",
+     "hands": "руки",
+     "like": "как",
+     "spies": "шпионы"
+    },
+    "phrases": [
+     {
+      "text": "shook hands",
+      "ru": "пожали руки"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "id": "the-house-with-the-yellow-door",
+ "paragraphs": [
+  [
+   {
+    "text": "For five years there was a picture of a house on my fridge.",
+    "ru": "Пять лет у меня на холодильнике висела фотография дома.",
+    "words": {
+     "for": "на",
+     "five": "пять",
+     "years": "лет",
+     "there": "там",
+     "was": "был",
+     "picture": "фотография",
+     "of": "(частица)",
+     "house": "дома",
+     "on": "на",
+     "my": "мой",
+     "fridge": "холодильнике"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd taken it from a bus window.",
+    "ru": "Я снял её из окна автобуса.",
+    "words": {
+     "i'd": "я",
+     "taken": "снял",
+     "it": "её",
+     "from": "из",
+     "bus": "автобуса",
+     "window": "окна"
+    },
+    "phrases": []
+   },
+   {
+    "text": "White walls, a big tree, and a yellow door.",
+    "ru": "Белые стены, большое дерево и жёлтая дверь.",
+    "words": {
+     "white": "белые",
+     "walls": "стены",
+     "big": "большое",
+     "tree": "дерево",
+     "and": "и",
+     "yellow": "жёлтая",
+     "door": "дверь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every time I got milk, I looked at that door and thought, \"One day.\"",
+    "ru": "Каждый раз, доставая молоко, я смотрел на эту дверь и думал: «Когда-нибудь».",
+    "words": {
+     "every": "каждый",
+     "time": "раз",
+     "i": "я",
+     "got": "доставая",
+     "milk": "молоко",
+     "looked": "смотрел",
+     "at": "на",
+     "that": "эту",
+     "door": "дверь",
+     "and": "и",
+     "thought": "думал",
+     "one": "раз",
+     "day": "раз"
+    },
+    "phrases": [
+     {
+      "text": "every time",
+      "ru": "каждый раз"
+     },
+     {
+      "text": "one day",
+      "ru": "когда-нибудь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "In my family a house is what proves that you've grown up.",
+    "ru": "В моей семье дом — это доказательство, что ты повзрослел.",
+    "words": {
+     "in": "в",
+     "my": "мой",
+     "family": "семье",
+     "house": "дом",
+     "is": "это",
+     "what": "что",
+     "proves": "доказывает",
+     "that": "это",
+     "you've": "ты",
+     "grown": "вырос",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "grown up",
+      "ru": "повзрослел"
+     }
+    ]
+   },
+   {
+    "text": "An apartment is a sort of substitute, something you do while you're waiting for your real life.",
+    "ru": "Квартира — это вроде замены, то, чем обходишься, пока ждёшь настоящей жизни.",
+    "words": {
+     "apartment": "квартира",
+     "is": "это",
+     "sort": "вроде",
+     "of": "(частица)",
+     "substitute": "замена",
+     "something": "то",
+     "you": "ты",
+     "do": "(вспом. глагол)",
+     "while": "пока",
+     "you're": "ты",
+     "waiting": "ждёшь",
+     "for": "для",
+     "your": "твой",
+     "real": "настоящей",
+     "life": "жизни"
+    },
+    "phrases": [
+     {
+      "text": "a sort of",
+      "ru": "вроде"
+     },
+     {
+      "text": "waiting for",
+      "ru": "ждёшь"
+     }
+    ]
+   },
+   {
+    "text": "So I saved a third of my earnings, I ate a lot of rice, and I waited.",
+    "ru": "Так что я откладывал треть заработка, ел много риса и ждал.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "saved": "откладывал",
+     "third": "треть",
+     "of": "(частица)",
+     "my": "мой",
+     "earnings": "заработок",
+     "ate": "ел",
+     "lot": "много",
+     "rice": "риса",
+     "and": "и",
+     "waited": "ждал"
+    },
+    "phrases": [
+     {
+      "text": "a lot of",
+      "ru": "много"
+     },
+     {
+      "text": "a third of",
+      "ru": "треть"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "And last May the yellow door went up for sale.",
+    "ru": "И вот в мае прошлого года жёлтую дверь выставили на продажу.",
+    "words": {
+     "and": "и",
+     "last": "в",
+     "may": "мае",
+     "yellow": "жёлтую",
+     "door": "дверь",
+     "went": "прошлого",
+     "up": "(частица)",
+     "for": "на",
+     "sale": "продажу"
+    },
+    "phrases": [
+     {
+      "text": "went up for sale",
+      "ru": "была выставлена на продажу"
+     }
+    ]
+   },
+   {
+    "text": "I'm not a man who screams, but I screamed on that bus.",
+    "ru": "Я не из тех, кто кричит, но в том автобусе я закричал.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "man": "мужчина",
+     "who": "кто",
+     "screams": "кричит",
+     "but": "но",
+     "i": "я",
+     "screamed": "закричал",
+     "on": "в",
+     "that": "это",
+     "bus": "автобусе"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The real estate agent met me there on Saturday.",
+    "ru": "В субботу меня там встретил риелтор.",
+    "words": {
+     "real": "недвижимого",
+     "estate": "имущества",
+     "agent": "агент",
+     "met": "встретил",
+     "me": "меня",
+     "there": "там",
+     "on": "в",
+     "saturday": "субботу"
+    },
+    "phrases": [
+     {
+      "text": "real estate agent",
+      "ru": "риелтор"
+     }
+    ]
+   },
+   {
+    "text": "He told me it was a highly desirable suburban residence, and that I should seize the moment, because four other couples were coming at noon.",
+    "ru": "Он сказал, что это крайне востребованная загородная резиденция и что надо ловить момент, потому что в полдень придут ещё четыре пары.",
+    "words": {
+     "he": "он",
+     "told": "сказал",
+     "me": "мне",
+     "it": "это",
+     "was": "был",
+     "highly": "крайне",
+     "desirable": "желанный",
+     "suburban": "пригородный",
+     "residence": "место жительства",
+     "and": "и",
+     "that": "это",
+     "i": "я",
+     "should": "надо",
+     "seize": "ухватиться за",
+     "moment": "момент",
+     "because": "потому что",
+     "four": "четыре",
+     "other": "другие",
+     "couples": "пары",
+     "were": "были",
+     "coming": "придут",
+     "at": "в",
+     "noon": "полдень"
+    },
+    "phrases": [
+     {
+      "text": "seize the moment",
+      "ru": "ловить момент"
+     }
+    ]
+   },
+   {
+    "text": "I stepped over the threshold and waited for the spark.",
+    "ru": "Я переступил порог и стал ждать искры.",
+    "words": {
+     "i": "я",
+     "stepped": "ступил",
+     "over": "(частица)",
+     "threshold": "порог",
+     "and": "и",
+     "waited": "стал ждать",
+     "for": "для",
+     "spark": "искра"
+    },
+    "phrases": [
+     {
+      "text": "waited for",
+      "ru": "стал ждать"
+     },
+     {
+      "text": "stepped over",
+      "ru": "переступил"
+     }
+    ]
+   },
+   {
+    "text": "It was lovely.",
+    "ru": "Там было чудесно.",
+    "words": {
+     "it": "там",
+     "was": "было",
+     "lovely": "чудесно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There was a strip of sun on the kitchen floor, exactly where I'd always imagined it.",
+    "ru": "На кухонном полу лежала полоска солнца, именно там, где я всегда её представлял.",
+    "words": {
+     "there": "там",
+     "was": "был",
+     "strip": "полоса",
+     "of": "(частица)",
+     "sun": "солнца",
+     "on": "на",
+     "kitchen": "кухонном",
+     "floor": "полу",
+     "exactly": "именно",
+     "where": "где",
+     "i'd": "я",
+     "always": "всегда",
+     "imagined": "представлял",
+     "it": "её"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I felt utterly nothing.",
+    "ru": "И я не почувствовал совершенно ничего.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "felt": "почувствовал",
+     "utterly": "совершенно",
+     "nothing": "ничего"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I asked the owner what she'd miss the most.",
+    "ru": "Я спросил хозяйку, по чему она будет скучать больше всего.",
+    "words": {
+     "i": "я",
+     "asked": "спросил",
+     "owner": "хозяйку",
+     "what": "что",
+     "she'd": "она",
+     "miss": "скучать",
+     "most": "больше всего"
+    },
+    "phrases": [
+     {
+      "text": "the most",
+      "ru": "больше всего"
+     }
+    ]
+   },
+   {
+    "text": "She thought for a second and said, \"Honestly?",
+    "ru": "Она секунду подумала и сказала: «Честно?",
+    "words": {
+     "she": "она",
+     "thought": "подумала",
+     "for": "для",
+     "second": "секунду",
+     "and": "и",
+     "said": "сказала",
+     "honestly": "честно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The radio.",
+    "ru": "По радио.",
+    "words": {
+     "radio": "радио"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I spend three hours a day in the car, so I know every song.\"",
+    "ru": "Я провожу в машине три часа в день, так что знаю все песни».",
+    "words": {
+     "i": "я",
+     "spend": "провожу",
+     "three": "три",
+     "hours": "часа",
+     "day": "день",
+     "in": "в",
+     "car": "машине",
+     "so": "так",
+     "know": "знаю",
+     "every": "все",
+     "song": "песни"
+    },
+    "phrases": [
+     {
+      "text": "hours a day",
+      "ru": "часов в день"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On the bus home I did some math.",
+    "ru": "В автобусе домой я кое-что посчитал.",
+    "words": {
+     "on": "в",
+     "bus": "автобусе",
+     "home": "домой",
+     "i": "я",
+     "did": "(вспом. глагол)",
+     "some": "кое-что",
+     "math": "подсчёты"
+    },
+    "phrases": [
+     {
+      "text": "did some math",
+      "ru": "кое-что посчитал"
+     }
+    ]
+   },
+   {
+    "text": "Three hours a day is about thirty days a year.",
+    "ru": "Три часа в день — это примерно тридцать дней в году.",
+    "words": {
+     "three": "три",
+     "hours": "часа",
+     "day": "день",
+     "is": "это",
+     "about": "примерно",
+     "thirty": "тридцать",
+     "days": "дней",
+     "year": "году"
+    },
+    "phrases": [
+     {
+      "text": "hours a day",
+      "ru": "часов в день"
+     },
+     {
+      "text": "days a year",
+      "ru": "дней в году"
+     }
+    ]
+   },
+   {
+    "text": "I'd be giving a whole month of every year to a highway.",
+    "ru": "Я бы отдавал шоссе целый месяц каждого года.",
+    "words": {
+     "i'd": "я бы",
+     "be": "быть",
+     "giving": "отдавал",
+     "whole": "целый",
+     "month": "месяц",
+     "of": "(частица)",
+     "every": "каждого",
+     "year": "года",
+     "to": "(частица)",
+     "highway": "шоссе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd never walk to work again.",
+    "ru": "Я бы больше никогда не ходил на работу пешком.",
+    "words": {
+     "i'd": "я бы",
+     "never": "никогда",
+     "walk": "пешком",
+     "to": "на",
+     "work": "работу",
+     "again": "больше"
+    },
+    "phrases": [
+     {
+      "text": "walk to work",
+      "ru": "ходить на работу пешком"
+     }
+    ]
+   },
+   {
+    "text": "There'd be no Sam with his drum, no soup from Vera, no bakery downstairs.",
+    "ru": "Не было бы ни Сэма с барабаном, ни супа Веры, ни пекарни внизу.",
+    "words": {
+     "there'd": "было бы",
+     "be": "было",
+     "no": "не",
+     "sam": "Сэма",
+     "with": "с",
+     "his": "его",
+     "drum": "барабаном",
+     "soup": "супа",
+     "from": "с",
+     "vera": "Вера",
+     "bakery": "пекарни",
+     "downstairs": "внизу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd have a very nice lawn and nobody to complain to about it.",
+    "ru": "У меня был бы прекрасный газон, и некому было бы на него пожаловаться.",
+    "words": {
+     "i'd": "бы",
+     "have": "было",
+     "very": "очень",
+     "nice": "прекрасный",
+     "lawn": "газон",
+     "and": "и",
+     "nobody": "некому",
+     "to": "на",
+     "complain": "пожаловаться",
+     "about": "о",
+     "it": "него"
+    },
+    "phrases": [
+     {
+      "text": "complain to",
+      "ru": "пожаловаться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I know how that sounds.",
+    "ru": "Я понимаю, как это звучит.",
+    "words": {
+     "i": "я",
+     "know": "понимаю",
+     "how": "как",
+     "that": "это",
+     "sounds": "звучит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Plenty of people would love to have this problem, and if you've got three kids in two rooms, you need walls, not philosophy.",
+    "ru": "Многие мечтали бы о такой проблеме, и если у тебя трое детей в двух комнатах, тебе нужны стены, а не философия.",
+    "words": {
+     "plenty": "многие",
+     "of": "о",
+     "people": "людей",
+     "would": "бы",
+     "love": "хотели",
+     "to": "в",
+     "have": "у",
+     "this": "это",
+     "problem": "проблеме",
+     "and": "и",
+     "if": "если",
+     "you've": "у тебя",
+     "got": "есть",
+     "three": "трое",
+     "kids": "детей",
+     "in": "в",
+     "two": "двух",
+     "rooms": "комнатах",
+     "you": "тебе",
+     "need": "нужны",
+     "walls": "стены",
+     "not": "не",
+     "philosophy": "философия"
+    },
+    "phrases": [
+     {
+      "text": "plenty of",
+      "ru": "многие"
+     }
+    ]
+   },
+   {
+    "text": "But I think we inherit some dreams the way we inherit furniture.",
+    "ru": "Но, по-моему, некоторые мечты мы получаем в наследство, как мебель.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "think": "думаю",
+     "we": "мы",
+     "inherit": "наследуем",
+     "some": "некоторые",
+     "dreams": "мечтает",
+     "way": "как",
+     "furniture": "мебель"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's big, it's good quality, everybody in the family is proud of it, and it just doesn't fit in your life.",
+    "ru": "Она большая, хорошего качества, вся семья ею гордится, а в твою жизнь она просто не влезает.",
+    "words": {
+     "it's": "она",
+     "big": "большая",
+     "good": "хорошего",
+     "quality": "качества",
+     "everybody": "вся",
+     "in": "в",
+     "family": "семья",
+     "is": "(вспом. глагол)",
+     "proud": "гордится",
+     "of": "(частица)",
+     "it": "она",
+     "and": "а",
+     "just": "просто",
+     "doesn't": "не",
+     "fit": "влезает",
+     "your": "твою",
+     "life": "жизнь"
+    },
+    "phrases": [
+     {
+      "text": "proud of",
+      "ru": "гордится"
+     },
+     {
+      "text": "fit in",
+      "ru": "влезает в"
+     }
+    ]
+   },
+   {
+    "text": "You're allowed to say thank you and leave it.",
+    "ru": "Можно сказать спасибо и оставить её.",
+    "words": {
+     "you're": "ты",
+     "allowed": "можно",
+     "to": "(частица)",
+     "say": "сказать",
+     "thank": "спасибо",
+     "you": "ты",
+     "and": "и",
+     "leave": "оставить",
+     "it": "её"
+    },
+    "phrases": [
+     {
+      "text": "allowed to",
+      "ru": "можно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I called the agent and told him no.",
+    "ru": "Я позвонил риелтору и отказался.",
+    "words": {
+     "i": "я",
+     "called": "позвонил",
+     "agent": "агенту",
+     "and": "и",
+     "told": "сказал",
+     "him": "ему",
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My dad was quiet on the phone for a while, and then he said, \"So what did you save all that money for?\"",
+    "ru": "Папа какое-то время молчал в трубку, а потом спросил: «А на что же ты тогда копил все эти деньги?»",
+    "words": {
+     "my": "мой",
+     "dad": "папа",
+     "was": "(вспом. глагол)",
+     "quiet": "молчал",
+     "on": "на",
+     "phone": "трубку",
+     "for": "на",
+     "while": "время",
+     "and": "а",
+     "then": "потом",
+     "he": "он",
+     "said": "спросил",
+     "so": "тогда",
+     "what": "что",
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "save": "копил",
+     "all": "все",
+     "that": "что",
+     "money": "деньги"
+    },
+    "phrases": [
+     {
+      "text": "on the phone",
+      "ru": "по телефону"
+     },
+     {
+      "text": "for a while",
+      "ru": "какое-то время"
+     }
+    ]
+   },
+   {
+    "text": "It's a fair question.",
+    "ru": "Справедливый вопрос.",
+    "words": {
+     "it's": "это",
+     "fair": "справедливый",
+     "question": "вопрос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I bought a better bed, I took my parents to the ocean, and the rest is still sitting there, making me feel brave.",
+    "ru": "Я купил кровать получше, свозил родителей к океану, а остальное так и лежит и придаёт мне смелости.",
+    "words": {
+     "i": "я",
+     "bought": "купил",
+     "better": "получше",
+     "bed": "кровать",
+     "took": "свозил",
+     "my": "мой",
+     "parents": "родителей",
+     "to": "к",
+     "ocean": "океану",
+     "and": "и",
+     "rest": "остальное",
+     "is": "(вспом. глагол)",
+     "still": "всё ещё",
+     "sitting": "лежит",
+     "there": "там",
+     "making": "заставляя",
+     "me": "мне",
+     "feel": "чувствовать себя",
+     "brave": "смелости"
+    },
+    "phrases": [
+     {
+      "text": "the rest",
+      "ru": "остальное"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I did take the picture off the fridge.",
+    "ru": "Фотографию с холодильника я снял.",
+    "words": {
+     "i": "я",
+     "did": "(вспом. глагол)",
+     "take": "снял",
+     "picture": "фотографию",
+     "off": "с",
+     "fridge": "холодильника"
+    },
+    "phrases": [
+     {
+      "text": "take the picture off",
+      "ru": "снять фотографию с"
+     }
+    ]
+   },
+   {
+    "text": "Then I asked my landlord a question, and he said he didn't care as long as I bought the paint.",
+    "ru": "Потом задал хозяину квартиры один вопрос, и он ответил, что ему всё равно, лишь бы краску купил я.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "asked": "задал",
+     "my": "мой",
+     "landlord": "хозяину",
+     "question": "вопрос",
+     "and": "и",
+     "he": "он",
+     "said": "ответил",
+     "didn't": "не",
+     "care": "всё равно",
+     "as": "что",
+     "long": "лишь бы",
+     "bought": "купил",
+     "paint": "краску"
+    },
+    "phrases": [
+     {
+      "text": "as long as",
+      "ru": "при условии что"
+     }
+    ]
+   },
+   {
+    "text": "So if you ever come to visit, I'm on the third floor.",
+    "ru": "Так что, если заглянете в гости, я на третьем этаже.",
+    "words": {
+     "so": "так",
+     "if": "если",
+     "you": "ты",
+     "ever": "когда-либо",
+     "come": "придёте",
+     "to": "в",
+     "visit": "в гости",
+     "i'm": "я",
+     "on": "на",
+     "third": "третьем",
+     "floor": "этаже"
+    },
+    "phrases": [
+     {
+      "text": "come to visit",
+      "ru": "заглянете в гости"
+     }
+    ]
+   },
+   {
+    "text": "You can't miss it.",
+    "ru": "Мимо не пройдёте.",
+    "words": {
+     "you": "ты",
+     "can't": "не",
+     "miss": "пропустить",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's the only yellow one.",
+    "ru": "Жёлтая там только одна.",
+    "words": {
+     "it's": "там",
+     "only": "только",
+     "yellow": "жёлтая",
+     "one": "одна"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

@@ -1,0 +1,928 @@
+{
+ "id": "yes-means-i-hear-you",
+ "paragraphs": [
+  [
+   {
+    "text": "The meeting went so well that I was suspicious.",
+    "ru": "Встреча прошла так хорошо, что я насторожился.",
+    "words": {
+     "meeting": "встреча",
+     "went": "прошла",
+     "so": "так",
+     "well": "хорошо",
+     "that": "что",
+     "i": "я",
+     "was": "был",
+     "suspicious": "подозрительный"
+    },
+    "phrases": [
+     {
+      "text": "went so well",
+      "ru": "прошла так хорошо"
+     }
+    ]
+   },
+   {
+    "text": "We had a new team in Osaka, and it was our first big call.",
+    "ru": "У нас появилась новая команда в Осаке, и это был наш первый большой созвон.",
+    "words": {
+     "we": "у нас",
+     "had": "был",
+     "new": "новая",
+     "team": "команда",
+     "in": "в",
+     "osaka": "Осака",
+     "and": "и",
+     "it": "это",
+     "was": "был",
+     "our": "наш",
+     "first": "первый",
+     "big": "большой",
+     "call": "созвон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I showed them the plan, I said, \"Can we do it by the fifteenth?\" and five people nodded and said yes.",
+    "ru": "Я показал план, спросил: «Успеем к пятнадцатому?» — и пять человек кивнули и сказали «да».",
+    "words": {
+     "i": "я",
+     "showed": "показал",
+     "them": "их",
+     "plan": "план",
+     "said": "спросил",
+     "can": "можем",
+     "we": "мы",
+     "do": "делать",
+     "it": "это",
+     "by": "к",
+     "fifteenth": "пятнадцатое",
+     "and": "и",
+     "five": "пять",
+     "people": "человек",
+     "nodded": "кивнули",
+     "yes": "да"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I told my boss we had total alignment.",
+    "ru": "Начальнику я доложил, что у нас полное единодушие.",
+    "words": {
+     "i": "я",
+     "told": "доложил",
+     "my": "мой",
+     "boss": "начальнику",
+     "we": "у нас",
+     "had": "у",
+     "total": "полное",
+     "alignment": "согласованность"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On the fifteenth there was nothing.",
+    "ru": "Пятнадцатого не было ничего.",
+    "words": {
+     "on": "на",
+     "fifteenth": "пятнадцатое",
+     "there": "было",
+     "was": "было",
+     "nothing": "ничего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't mean it was late, I mean nobody had started.",
+    "ru": "Не то что опоздали: никто и не начинал.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "mean": "имею в виду",
+     "it": "это",
+     "was": "был",
+     "late": "опоздали",
+     "nobody": "никто",
+     "had": "(вспом. глагол)",
+     "started": "начинал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was furious, and I wrote an email, and then, thank God, I went to lunch before I sent it.",
+    "ru": "Я был в бешенстве, написал письмо и, слава богу, пошёл обедать, прежде чем отправить.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "furious": "в бешенстве",
+     "and": "и",
+     "wrote": "написал",
+     "email": "письмо",
+     "then": "потом",
+     "thank": "богу",
+     "god": "богу",
+     "went": "пошёл",
+     "to": "в",
+     "lunch": "обедать",
+     "before": "прежде чем",
+     "sent": "отправить",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "thank god",
+      "ru": "слава богу"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "After lunch I called Kenji instead.",
+    "ru": "После обеда я вместо этого позвонил Кендзи.",
+    "words": {
+     "after": "после",
+     "lunch": "обеда",
+     "i": "я",
+     "called": "позвонил",
+     "kenji": "Кендзи",
+     "instead": "вместо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He'd lived in Chicago for six years, and he was the only one I felt I could ask a stupid question.",
+    "ru": "Он шесть лет прожил в Чикаго, и только ему, как мне казалось, я мог задать глупый вопрос.",
+    "words": {
+     "he'd": "он",
+     "lived": "прожил",
+     "in": "в",
+     "chicago": "Чикаго",
+     "for": "в",
+     "six": "шесть",
+     "years": "лет",
+     "and": "и",
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "only": "только",
+     "one": "один",
+     "i": "я",
+     "felt": "казалось",
+     "could": "мог",
+     "ask": "задать",
+     "stupid": "глупый",
+     "question": "вопрос"
+    },
+    "phrases": [
+     {
+      "text": "the only one",
+      "ru": "единственный"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"You all said yes.\"",
+    "ru": "Я сказал: «Вы все сказали \"да\"».",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "you": "вы",
+     "all": "все",
+     "yes": "да"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There was a pause.",
+    "ru": "Повисла пауза.",
+    "words": {
+     "there": "там",
+     "was": "(вспом. глагол)",
+     "pause": "пауза"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He said, \"We did.",
+    "ru": "Он сказал: «Сказали.",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "we": "мы",
+     "did": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But it was 'yes, I hear you.'",
+    "ru": "Но это было \"да, я вас слышу\".",
+    "words": {
+     "but": "но",
+     "it": "это",
+     "was": "было",
+     "yes": "да",
+     "i": "я",
+     "hear": "слышу",
+     "you": "вас"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It wasn't 'yes, we agree.'\" Then he added, very gently, \"Also, the fifteenth is in the middle of a national holiday.\"",
+    "ru": "А не \"да, мы согласны\"». А потом очень мягко добавил: «И ещё, пятнадцатое — это середина национального праздника».",
+    "words": {
+     "it": "это",
+     "wasn't": "не",
+     "yes": "да",
+     "we": "мы",
+     "agree": "согласны",
+     "then": "потом",
+     "he": "он",
+     "added": "добавил",
+     "very": "очень",
+     "gently": "мягко",
+     "also": "ещё",
+     "fifteenth": "пятнадцатое",
+     "is": "это",
+     "in": "в",
+     "middle": "середина",
+     "of": "(частица)",
+     "national": "национального",
+     "holiday": "праздник"
+    },
+    "phrases": [
+     {
+      "text": "national holiday",
+      "ru": "национальный праздник"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I said, \"Why didn't anybody tell me?\" And he said, \"We did.",
+    "ru": "Я сказал: «Почему мне никто не сказал?» А он ответил: «Мы сказали.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "why": "почему",
+     "didn't": "не",
+     "anybody": "никто",
+     "tell": "сказал",
+     "me": "мне",
+     "and": "а",
+     "he": "он",
+     "we": "мы",
+     "did": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Tanaka said it would be 'a little difficult.'\"",
+    "ru": "Господин Танака сказал, что это будет \"немного трудно\"».",
+    "words": {
+     "mr": "господин",
+     "tanaka": "Танака",
+     "said": "сказал",
+     "it": "это",
+     "would": "бы",
+     "be": "будет",
+     "little": "немного",
+     "difficult": "трудно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I remembered that.",
+    "ru": "Это я помнил.",
+    "words": {
+     "i": "я",
+     "remembered": "помнил",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd written it down as \"a little difficult,\" with a smiley face.",
+    "ru": "Я так и записал: «немного трудно», со смайликом.",
+    "words": {
+     "i'd": "я",
+     "written": "записал",
+     "it": "это",
+     "down": "(частица)",
+     "as": "так",
+     "little": "немного",
+     "difficult": "трудно",
+     "with": "со",
+     "smiley": "улыбающееся",
+     "face": "смайликом"
+    },
+    "phrases": [
+     {
+      "text": "written it down",
+      "ru": "записал это"
+     },
+     {
+      "text": "smiley face",
+      "ru": "смайлик"
+     }
+    ]
+   },
+   {
+    "text": "It turns out that was a refusal.",
+    "ru": "Оказывается, это был отказ.",
+    "words": {
+     "it": "это",
+     "turns": "оказывается",
+     "out": "(частица)",
+     "that": "это",
+     "was": "был",
+     "refusal": "отказ"
+    },
+    "phrases": [
+     {
+      "text": "turns out",
+      "ru": "оказывается"
+     }
+    ]
+   },
+   {
+    "text": "By their standards he'd practically thrown a chair.",
+    "ru": "По их меркам он практически швырнул стул.",
+    "words": {
+     "by": "по",
+     "their": "их",
+     "standards": "мерки",
+     "he'd": "он",
+     "practically": "практически",
+     "thrown": "бросил",
+     "chair": "стул"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I used to think that to collaborate with people you just need good English and a shared calendar.",
+    "ru": "Раньше я думал, что для сотрудничества нужны только хороший английский и общий календарь.",
+    "words": {
+     "i": "я",
+     "used": "раньше",
+     "to": "(частица)",
+     "think": "думал",
+     "that": "что",
+     "collaborate": "сотрудничать",
+     "with": "с",
+     "people": "люди",
+     "you": "ты",
+     "just": "только что",
+     "need": "нужны",
+     "good": "хороший",
+     "english": "английский",
+     "and": "и",
+     "shared": "общий",
+     "calendar": "календарь"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше"
+     }
+    ]
+   },
+   {
+    "text": "But the words were the easy part.",
+    "ru": "Но слова оказались лёгкой частью.",
+    "words": {
+     "but": "но",
+     "words": "слова",
+     "were": "были",
+     "easy": "лёгкой",
+     "part": "частью"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's a whole second conversation under them, made of pauses and discretion, and I'd been deaf to it.",
+    "ru": "Под ними идёт целый второй разговор, из пауз и деликатности, и я был к нему глух.",
+    "words": {
+     "there's": "есть",
+     "whole": "целый",
+     "second": "второй",
+     "conversation": "разговор",
+     "under": "под",
+     "them": "ними",
+     "made": "сделанный",
+     "of": "из",
+     "pauses": "паузы",
+     "and": "и",
+     "discretion": "деликатность",
+     "i'd": "я",
+     "been": "был",
+     "deaf": "глухой",
+     "to": "к",
+     "it": "нему"
+    },
+    "phrases": [
+     {
+      "text": "made of",
+      "ru": "сделанный из"
+     },
+     {
+      "text": "deaf to",
+      "ru": "глух к"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So I asked Kenji to teach me.",
+    "ru": "Так что я попросил Кендзи меня научить.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "asked": "попросил",
+     "kenji": "Кендзи",
+     "to": "(частица)",
+     "teach": "научить",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He told me there were about four kinds of yes, and only one of them means yes.",
+    "ru": "Он сказал, что есть примерно четыре вида «да», и только один из них значит «да».",
+    "words": {
+     "he": "он",
+     "told": "сказал",
+     "me": "мне",
+     "there": "есть",
+     "were": "были",
+     "about": "примерно",
+     "four": "четыре",
+     "kinds": "вида",
+     "of": "из",
+     "yes": "да",
+     "and": "и",
+     "only": "только",
+     "one": "один",
+     "them": "них",
+     "means": "значит"
+    },
+    "phrases": [
+     {
+      "text": "kinds of",
+      "ru": "вида"
+     }
+    ]
+   },
+   {
+    "text": "We drew a distinction between \"We'll consider it\" and \"We'll look into it,\" and I learned to be very afraid of the latter.",
+    "ru": "Мы провели различие между «мы это рассмотрим» и «мы это изучим», и последнего я научился сильно бояться.",
+    "words": {
+     "we": "мы",
+     "drew": "провели",
+     "distinction": "различие",
+     "between": "между",
+     "we'll": "мы",
+     "consider": "рассмотрим",
+     "it": "это",
+     "and": "и",
+     "look": "изучим",
+     "into": "в",
+     "i": "я",
+     "learned": "научился",
+     "to": "(частица)",
+     "be": "быть",
+     "very": "очень",
+     "afraid": "испуганный",
+     "of": "(частица)",
+     "latter": "последний из двух"
+    },
+    "phrases": [
+     {
+      "text": "drew a distinction",
+      "ru": "провели различие"
+     },
+     {
+      "text": "look into",
+      "ru": "изучим"
+     },
+     {
+      "text": "afraid of",
+      "ru": "бояться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I was enjoying this, honestly.",
+    "ru": "Мне это, честно, нравилось.",
+    "words": {
+     "i": "мне",
+     "was": "был",
+     "enjoying": "наслаждался",
+     "this": "это",
+     "honestly": "честно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I felt like an explorer.",
+    "ru": "Я чувствовал себя исследователем.",
+    "words": {
+     "i": "я",
+     "felt": "чувствовал",
+     "like": "себя",
+     "explorer": "исследователь"
+    },
+    "phrases": [
+     {
+      "text": "felt like",
+      "ru": "чувствовал себя"
+     }
+    ]
+   },
+   {
+    "text": "Then I asked if they'd noticed anything strange about us.",
+    "ru": "Потом я спросил, не заметили ли они чего-нибудь странного в нас.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "asked": "спросил",
+     "if": "ли",
+     "they'd": "они",
+     "noticed": "заметили",
+     "anything": "что-нибудь",
+     "strange": "странного",
+     "about": "о",
+     "us": "нас"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Kenji got very polite.",
+    "ru": "Кендзи стал очень вежливым.",
+    "words": {
+     "kenji": "Кендзи",
+     "got": "стал",
+     "very": "очень",
+     "polite": "вежливым"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He said, \"We have a small list.\"",
+    "ru": "Он сказал: «У нас есть небольшой список».",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "we": "у нас",
+     "have": "есть",
+     "small": "небольшой",
+     "list": "список"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It was two pages.",
+    "ru": "В нём было две страницы.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "two": "две",
+     "pages": "страницы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He says 'How are you?' but doesn't wait.\"",
+    "ru": "«Говорит \"Как дела?\", но не ждёт ответа».",
+    "words": {
+     "he": "он",
+     "says": "говорит",
+     "how": "как",
+     "are": "(вспом. глагол)",
+     "you": "ты",
+     "but": "но",
+     "doesn't": "не",
+     "wait": "ждёт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He says 'Let's have lunch' and there is no lunch.\"",
+    "ru": "«Говорит \"Давайте пообедаем\", а обеда нет».",
+    "words": {
+     "he": "он",
+     "says": "говорит",
+     "let's": "давайте",
+     "have": "нет",
+     "lunch": "обеда",
+     "and": "а",
+     "there": "там",
+     "is": "(вспом. глагол)",
+     "no": "нет"
+    },
+    "phrases": [
+     {
+      "text": "have lunch",
+      "ru": "пообедаем"
+     }
+    ]
+   },
+   {
+    "text": "\"When he says 'interesting,' he hates it.\" I laughed so hard I had to turn off my camera.",
+    "ru": "«Когда говорит \"интересно\", ему ужасно не нравится». Я так смеялся, что пришлось выключить камеру.",
+    "words": {
+     "when": "когда",
+     "he": "ему",
+     "says": "говорит",
+     "interesting": "интересно",
+     "hates": "не нравится",
+     "it": "это",
+     "i": "я",
+     "laughed": "смеялся",
+     "so": "так",
+     "hard": "сильно",
+     "had": "пришлось",
+     "to": "(частица)",
+     "turn": "выключить",
+     "off": "(частица)",
+     "my": "мой",
+     "camera": "камеру"
+    },
+    "phrases": [
+     {
+      "text": "turn off",
+      "ru": "выключить"
+     },
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     }
+    ]
+   },
+   {
+    "text": "I'd always thought that I was the blunt, literal one, and that other people spoke in code.",
+    "ru": "Я-то всегда считал, что это я прямолинейный и всё говорю буквально, а шифром говорят другие.",
+    "words": {
+     "i'd": "я",
+     "always": "всегда",
+     "thought": "считал",
+     "that": "это",
+     "i": "я",
+     "was": "был",
+     "blunt": "прямолинейный",
+     "literal": "буквальный",
+     "one": "это",
+     "and": "и",
+     "other": "другие",
+     "people": "люди",
+     "spoke": "говорил",
+     "in": "в",
+     "code": "шифром"
+    },
+    "phrases": [
+     {
+      "text": "in code",
+      "ru": "шифром"
+     },
+     {
+      "text": "other people",
+      "ru": "другие люди"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That's my main point, I guess.",
+    "ru": "Наверное, это и есть моя главная мысль.",
+    "words": {
+     "that's": "это",
+     "my": "моя",
+     "main": "главная",
+     "point": "мысль",
+     "i": "я",
+     "guess": "наверное"
+    },
+    "phrases": [
+     {
+      "text": "main point",
+      "ru": "главная мысль"
+     },
+     {
+      "text": "i guess",
+      "ru": "наверное"
+     }
+    ]
+   },
+   {
+    "text": "Everybody thinks their own way of talking is just normal talking.",
+    "ru": "Каждый думает, что его собственная манера говорить — это просто нормальная речь.",
+    "words": {
+     "everybody": "Каждый",
+     "thinks": "думает",
+     "their": "их",
+     "own": "собственная",
+     "way": "манера",
+     "of": "(частица)",
+     "talking": "говорить",
+     "is": "это",
+     "just": "просто",
+     "normal": "нормальная"
+    },
+    "phrases": [
+     {
+      "text": "way of talking",
+      "ru": "манера говорить"
+     }
+    ]
+   },
+   {
+    "text": "Culture is what other people have.",
+    "ru": "Культура — это то, что есть у других.",
+    "words": {
+     "culture": "культура",
+     "is": "это",
+     "what": "что",
+     "other": "других",
+     "people": "люди",
+     "have": "есть"
+    },
+    "phrases": [
+     {
+      "text": "other people",
+      "ru": "другие люди"
+     }
+    ]
+   },
+   {
+    "text": "And when a collaboration goes wrong, we say they're rude, or lazy, or dishonest, when really it's just two polite people being polite in opposite directions.",
+    "ru": "И когда сотрудничество не складывается, мы говорим, что они грубые, или ленивые, или нечестные, а на деле это просто два вежливых человека, вежливые в противоположных направлениях.",
+    "words": {
+     "and": "и",
+     "when": "когда",
+     "collaboration": "сотрудничество",
+     "goes": "идёт",
+     "wrong": "не так",
+     "we": "мы",
+     "say": "говорим",
+     "they're": "они",
+     "rude": "грубые",
+     "or": "или",
+     "lazy": "ленивые",
+     "dishonest": "нечестные",
+     "really": "на деле",
+     "it's": "это",
+     "just": "просто",
+     "two": "два",
+     "polite": "вежливых",
+     "people": "человека",
+     "being": "что",
+     "in": "в",
+     "opposite": "противоположных",
+     "directions": "направлениях"
+    },
+    "phrases": [
+     {
+      "text": "goes wrong",
+      "ru": "не складывается"
+     }
+    ]
+   },
+   {
+    "text": "Sensitivity helps, but asking helps more.",
+    "ru": "Чуткость помогает, но вопросы помогают больше.",
+    "words": {
+     "sensitivity": "чуткость",
+     "helps": "помогает",
+     "but": "но",
+     "asking": "вопросы",
+     "more": "больше"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Now we end every call the same way, with complete consistency.",
+    "ru": "Теперь мы каждый созвон заканчиваем одинаково, с железной последовательностью.",
+    "words": {
+     "now": "теперь",
+     "we": "мы",
+     "end": "заканчиваем",
+     "every": "каждый",
+     "call": "созвон",
+     "same": "одинаково",
+     "way": "образом",
+     "with": "с",
+     "complete": "полной",
+     "consistency": "последовательность"
+    },
+    "phrases": [
+     {
+      "text": "the same way",
+      "ru": "одинаково"
+     }
+    ]
+   },
+   {
+    "text": "I ask, \"What could go wrong?\" and then I count to ten and don't speak.",
+    "ru": "Я спрашиваю: «Что может пойти не так?» — а потом считаю до десяти и молчу.",
+    "words": {
+     "i": "я",
+     "ask": "спрашиваю",
+     "what": "что",
+     "could": "может",
+     "go": "не",
+     "wrong": "не так",
+     "and": "и",
+     "then": "потом",
+     "count": "считаю",
+     "to": "до",
+     "ten": "десяти",
+     "don't": "не",
+     "speak": "говорю"
+    },
+    "phrases": [
+     {
+      "text": "go wrong",
+      "ru": "пойти не так"
+     },
+     {
+      "text": "count to ten",
+      "ru": "считаю до десяти"
+     }
+    ]
+   },
+   {
+    "text": "Around eight, somebody always tells me the truth.",
+    "ru": "Примерно на восьми кто-нибудь обязательно говорит мне правду.",
+    "words": {
+     "around": "примерно",
+     "eight": "восьми",
+     "somebody": "кто-нибудь",
+     "always": "всегда",
+     "tells": "говорит",
+     "me": "мне",
+     "truth": "правду"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Last spring I finally flew to Osaka.",
+    "ru": "Прошлой весной я наконец полетел в Осаку.",
+    "words": {
+     "last": "прошлой",
+     "spring": "весной",
+     "i": "я",
+     "finally": "наконец",
+     "flew": "полетел",
+     "to": "в",
+     "osaka": "Осака"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Mr. Tanaka met me at the airport, bowed, and said, \"How are you?\"",
+    "ru": "Господин Танака встретил меня в аэропорту, поклонился и сказал: «Как дела?»",
+    "words": {
+     "mr": "господин",
+     "tanaka": "Танака",
+     "met": "встретил",
+     "me": "меня",
+     "at": "в",
+     "airport": "аэропорту",
+     "bowed": "поклонился",
+     "and": "и",
+     "said": "сказал",
+     "how": "как",
+     "are": "(вспом. глагол)",
+     "you": "ты"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And then he waited.",
+    "ru": "И стал ждать.",
+    "words": {
+     "and": "и",
+     "then": "потом",
+     "he": "он",
+     "waited": "стал ждать"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

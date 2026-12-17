@@ -1,0 +1,106 @@
+{
+  "id": "one-star",
+  "order": 228,
+  "title": "One Star",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "People on the Internet. An anonymous stranger called me an idiot, so I invited him for coffee.",
+  "paragraphs": [
+    "Two hundred people read my article, and a hundred and ninety-nine of them were fine.",
+    "I'd written about how we test our software. It wasn't exactly poetry, but I'd worked on it for three weekends. People said thanks, somebody asked a question, and then, at 11:40 at night, along came a user called BrickWall77. \"One star. The author is an idiot and should try gardening.\"",
+    "I'd love to tell you that I laughed. I lay there until three in the morning, writing brilliant answers in my head. Isn't it strange? Two hundred people, and the only one I took to bed was the anonymous one.",
+    "In the morning I looked at his page. He'd left about forty comments that week, all late at night, all crude, about phones, about pizza, about a children's choir. And under one of them, about a hospital, there was something that didn't fit. \"The nurses were kind to my wife.\"",
+    "I don't know what got into me. I wrote, \"You might be right about the gardening, I once killed eleven tomatoes. But what was wrong with the article? I live in the same city. I'll buy you a coffee.\" My friends said I'd be murdered.",
+    "On Saturday a small man in a very clean shirt came in, holding my article, printed out. He couldn't look at me. He said, \"I thought you were a company.\" His name was Walter, he was a retired engineer, and his wife had died in the spring. He told me that the house was loud with silence at night, so he'd go online and throw things at the wall, just to hear a noise.",
+    "I'm not telling you this to excuse him. Plenty of people are lonely and don't call strangers idiots, and for some people that kind of abuse isn't one bad night, it's every day, from a whole mob. If you get a thousand Walters, coffee won't help.",
+    "But I do blame the websites a little. I've worked near that industry, and I know what they mean by engagement. An angry person stays longer than a happy one, and it's very easy to manipulate people when you know that. They've built a machine that takes somebody's grief and turns it into noise, and puts an ad next to it. Next to that, plain spam looks almost honest.",
+    "Then Walter put on his glasses, and we got to the article. There were notes on every page, in green pen. And I hate to say it, but his criticism had some validity. I'd been partially wrong in the middle, and completely wrong at the end. I said, \"Why didn't you just write this?\" He said, \"It would've taken an hour. Idiot took two seconds.\"",
+    "I think about that sentence whenever I'm about to post something at night. Cruel is fast, and useful is slow.",
+    "We rewrote it together, and it's the best thing I've ever published. Walter comes over on Saturdays now, and we argue about everything with our real names on. The new version got one comment from him, at 11:40 at night. \"Four stars. Still some problems.\""
+  ],
+  "glossary": [
+    {
+      "text": "anonymous",
+      "lemma": "anonymous",
+      "meaning": "with no name",
+      "ru": "анонимный"
+    },
+    {
+      "text": "mob",
+      "lemma": "mob",
+      "meaning": "a large angry crowd",
+      "ru": "толпа"
+    },
+    {
+      "text": "abuse",
+      "lemma": "abuse",
+      "meaning": "cruel words or actions",
+      "ru": "оскорбления"
+    },
+    {
+      "text": "manipulate",
+      "lemma": "manipulate",
+      "meaning": "control somebody in a clever, unfair way",
+      "ru": "манипулировать"
+    },
+    {
+      "text": "validity",
+      "lemma": "validity",
+      "meaning": "being true or reasonable",
+      "ru": "обоснованность"
+    },
+    {
+      "text": "spam",
+      "lemma": "spam",
+      "meaning": "messages nobody asked for",
+      "ru": "спам"
+    },
+    {
+      "text": "engagement",
+      "lemma": "engagement",
+      "meaning": "how much people click, read and comment",
+      "ru": "вовлечённость"
+    },
+    {
+      "text": "partially",
+      "lemma": "partially",
+      "meaning": "not completely",
+      "ru": "частично"
+    },
+    {
+      "text": "crude",
+      "lemma": "crude",
+      "meaning": "rude and simple",
+      "ru": "грубый"
+    },
+    {
+      "text": "comment",
+      "lemma": "comment",
+      "meaning": "something you write under a post",
+      "ru": "комментарий"
+    },
+    {
+      "text": "grief",
+      "lemma": "grief",
+      "meaning": "deep sadness when somebody dies",
+      "ru": "горе"
+    },
+    {
+      "text": "Cruel",
+      "lemma": "cruel",
+      "meaning": "enjoying other people's pain",
+      "ru": "жестокий"
+    }
+  ],
+  "retell_points": [
+    "I wrote an article, and one comment kept me awake",
+    "I wrote back and offered him coffee",
+    "He came, and he was nothing like his comments",
+    "He was partially right about my article"
+  ],
+  "questions": [
+    "Have you ever received or written a cruel comment?",
+    "Would the Internet be better without anonymous accounts?",
+    "Tell about a person who was very different in real life."
+  ]
+}

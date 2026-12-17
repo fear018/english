@@ -1,0 +1,954 @@
+{
+ "id": "one-star",
+ "paragraphs": [
+  [
+   {
+    "text": "Two hundred people read my article, and a hundred and ninety-nine of them were fine.",
+    "ru": "Мою статью прочитали двести человек, и сто девяносто девять из них были нормальные.",
+    "words": {
+     "two": "двести",
+     "hundred": "сто",
+     "people": "человек",
+     "read": "прочитали",
+     "my": "мой",
+     "article": "статью",
+     "and": "и",
+     "ninety-nine": "девяносто девять",
+     "of": "из",
+     "them": "них",
+     "were": "были",
+     "fine": "нормальные"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I'd written about how we test our software.",
+    "ru": "Я написал о том, как мы тестируем наши программы.",
+    "words": {
+     "i'd": "я",
+     "written": "написал",
+     "about": "о",
+     "how": "как",
+     "we": "мы",
+     "test": "тестируем",
+     "our": "наши",
+     "software": "программы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It wasn't exactly poetry, but I'd worked on it for three weekends.",
+    "ru": "Не то чтобы поэзия, но я трудился над ней три выходных.",
+    "words": {
+     "it": "ней",
+     "wasn't": "не",
+     "exactly": "то чтобы",
+     "poetry": "поэзия",
+     "but": "но",
+     "i'd": "я",
+     "worked": "трудился",
+     "on": "над",
+     "for": "для",
+     "three": "три",
+     "weekends": "выходных"
+    },
+    "phrases": [
+     {
+      "text": "worked on",
+      "ru": "трудился над"
+     }
+    ]
+   },
+   {
+    "text": "People said thanks, somebody asked a question, and then, at 11:40 at night, along came a user called BrickWall77.",
+    "ru": "Люди благодарили, кто-то задал вопрос, а потом, в 23:40, явился пользователь по имени BrickWall77.",
+    "words": {
+     "people": "люди",
+     "said": "говорили",
+     "thanks": "спасибо",
+     "somebody": "кто-то",
+     "asked": "задал",
+     "question": "вопрос",
+     "and": "а",
+     "then": "потом",
+     "at": "в",
+     "night": "ночи",
+     "along": "по",
+     "came": "явился",
+     "user": "пользователь",
+     "called": "по имени",
+     "brickwall": "BrickWall"
+    },
+    "phrases": [
+     {
+      "text": "at night",
+      "ru": "ночью"
+     },
+     {
+      "text": "along came",
+      "ru": "явился"
+     }
+    ]
+   },
+   {
+    "text": "\"One star.",
+    "ru": "«Одна звезда.",
+    "words": {
+     "one": "одна",
+     "star": "звезда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The author is an idiot and should try gardening.\"",
+    "ru": "Автор идиот, пусть займётся огородом».",
+    "words": {
+     "author": "автор",
+     "is": "(вспом. глагол)",
+     "idiot": "идиот",
+     "and": "и",
+     "should": "следует",
+     "try": "попробовать",
+     "gardening": "огородничество"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I'd love to tell you that I laughed.",
+    "ru": "Хотелось бы сказать, что я посмеялся.",
+    "words": {
+     "i'd": "я бы",
+     "love": "хотелось",
+     "to": "(частица)",
+     "tell": "сказать",
+     "you": "ты",
+     "that": "что",
+     "i": "я",
+     "laughed": "посмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I lay there until three in the morning, writing brilliant answers in my head.",
+    "ru": "Я лежал до трёх часов ночи и сочинял в голове блестящие ответы.",
+    "words": {
+     "i": "я",
+     "lay": "лежал",
+     "there": "там",
+     "until": "до",
+     "three": "трёх",
+     "in": "в",
+     "morning": "ночи",
+     "writing": "сочиняя",
+     "brilliant": "блестящие",
+     "answers": "ответы",
+     "my": "мой",
+     "head": "голове"
+    },
+    "phrases": [
+     {
+      "text": "three in the morning",
+      "ru": "три часа ночи"
+     },
+     {
+      "text": "in my head",
+      "ru": "в голове"
+     }
+    ]
+   },
+   {
+    "text": "Isn't it strange?",
+    "ru": "Разве не странно?",
+    "words": {
+     "isn't": "не",
+     "it": "это",
+     "strange": "странно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Two hundred people, and the only one I took to bed was the anonymous one.",
+    "ru": "Двести человек, а в постель я взял с собой только анонима.",
+    "words": {
+     "two": "двести",
+     "hundred": "двести",
+     "people": "человек",
+     "and": "а",
+     "only": "только",
+     "one": "кого",
+     "i": "я",
+     "took": "взял",
+     "to": "в",
+     "bed": "постель",
+     "was": "(вспом. глагол)",
+     "anonymous": "анонимный"
+    },
+    "phrases": [
+     {
+      "text": "the only one",
+      "ru": "единственный"
+     },
+     {
+      "text": "took to bed",
+      "ru": "взял в постель"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "In the morning I looked at his page.",
+    "ru": "Утром я заглянул на его страницу.",
+    "words": {
+     "in": "на",
+     "morning": "утром",
+     "i": "я",
+     "looked": "заглянул",
+     "at": "на",
+     "his": "его",
+     "page": "страницу"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     }
+    ]
+   },
+   {
+    "text": "He'd left about forty comments that week, all late at night, all crude, about phones, about pizza, about a children's choir.",
+    "ru": "За неделю он оставил комментариев сорок, все поздно ночью, все грубые: о телефонах, о пицце, о детском хоре.",
+    "words": {
+     "he'd": "он",
+     "left": "оставил",
+     "about": "о",
+     "forty": "сорок",
+     "comments": "комментариев",
+     "that": "это",
+     "week": "неделю",
+     "all": "все",
+     "late": "поздно",
+     "at": "за",
+     "night": "ночью",
+     "crude": "грубый",
+     "phones": "телефонах",
+     "pizza": "пицце",
+     "children's": "детский",
+     "choir": "хоре"
+    },
+    "phrases": [
+     {
+      "text": "late at night",
+      "ru": "поздно ночью"
+     }
+    ]
+   },
+   {
+    "text": "And under one of them, about a hospital, there was something that didn't fit.",
+    "ru": "А под одним, о больнице, было кое-что неожиданное.",
+    "words": {
+     "and": "а",
+     "under": "под",
+     "one": "одним",
+     "of": "о",
+     "them": "их",
+     "about": "о",
+     "hospital": "больнице",
+     "there": "было",
+     "was": "было",
+     "something": "кое-что",
+     "that": "это",
+     "didn't": "не",
+     "fit": "вписывалось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The nurses were kind to my wife.\"",
+    "ru": "«Медсёстры были добры к моей жене».",
+    "words": {
+     "nurses": "медсёстры",
+     "were": "были",
+     "kind": "добры",
+     "to": "к",
+     "my": "мой",
+     "wife": "жене"
+    },
+    "phrases": [
+     {
+      "text": "kind to",
+      "ru": "добры к"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I don't know what got into me.",
+    "ru": "Не знаю, что на меня нашло.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "know": "знаю",
+     "what": "что",
+     "got": "нашло",
+     "into": "на",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "got into me",
+      "ru": "на меня нашло"
+     }
+    ]
+   },
+   {
+    "text": "I wrote, \"You might be right about the gardening, I once killed eleven tomatoes.",
+    "ru": "Я написал: «Насчёт огорода вы, может, и правы, однажды я загубил одиннадцать помидоров.",
+    "words": {
+     "i": "я",
+     "wrote": "написал",
+     "you": "вы",
+     "might": "может",
+     "be": "быть",
+     "right": "правы",
+     "about": "о",
+     "gardening": "огородничество",
+     "once": "однажды",
+     "killed": "загубил",
+     "eleven": "одиннадцать",
+     "tomatoes": "помидоров"
+    },
+    "phrases": [
+     {
+      "text": "right about",
+      "ru": "правы насчёт"
+     }
+    ]
+   },
+   {
+    "text": "But what was wrong with the article?",
+    "ru": "Но что не так со статьёй?",
+    "words": {
+     "but": "но",
+     "what": "что",
+     "was": "был",
+     "wrong": "не так",
+     "with": "со",
+     "article": "статьёй"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I live in the same city.",
+    "ru": "Я живу в том же городе.",
+    "words": {
+     "i": "я",
+     "live": "живу",
+     "in": "в",
+     "same": "же",
+     "city": "городе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'll buy you a coffee.\" My friends said I'd be murdered.",
+    "ru": "Угощу вас кофе». Друзья сказали, что меня убьют.",
+    "words": {
+     "i'll": "я",
+     "buy": "куплю",
+     "you": "вас",
+     "coffee": "кофе",
+     "my": "мой",
+     "friends": "друзья",
+     "said": "сказали",
+     "i'd": "я бы",
+     "be": "быть",
+     "murdered": "убьют"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On Saturday a small man in a very clean shirt came in, holding my article, printed out.",
+    "ru": "В субботу вошёл невысокий мужчина в очень чистой рубашке, с моей распечатанной статьёй в руках.",
+    "words": {
+     "on": "в",
+     "saturday": "субботу",
+     "small": "невысокий",
+     "man": "мужчина",
+     "in": "в",
+     "very": "очень",
+     "clean": "чистой",
+     "shirt": "рубашке",
+     "came": "вошёл",
+     "holding": "с",
+     "my": "мой",
+     "article": "статьёй",
+     "printed": "распечатанной",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "came in",
+      "ru": "вошёл"
+     },
+     {
+      "text": "printed out",
+      "ru": "распечатанной"
+     }
+    ]
+   },
+   {
+    "text": "He couldn't look at me.",
+    "ru": "Он не мог на меня смотреть.",
+    "words": {
+     "he": "он",
+     "couldn't": "не мог",
+     "look": "смотреть",
+     "at": "на",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "look at",
+      "ru": "смотреть на"
+     }
+    ]
+   },
+   {
+    "text": "He said, \"I thought you were a company.\"",
+    "ru": "Он сказал: «Я думал, вы компания».",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "i": "я",
+     "thought": "думал",
+     "you": "вы",
+     "were": "были",
+     "company": "компания"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His name was Walter, he was a retired engineer, and his wife had died in the spring.",
+    "ru": "Его звали Уолтер, он был инженером на пенсии, и весной у него умерла жена.",
+    "words": {
+     "his": "его",
+     "name": "имя",
+     "was": "был",
+     "walter": "Уолтер",
+     "he": "он",
+     "retired": "на пенсии",
+     "engineer": "инженером",
+     "and": "и",
+     "wife": "жена",
+     "had": "был",
+     "died": "умерла",
+     "in": "на",
+     "spring": "весной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He told me that the house was loud with silence at night, so he'd go online and throw things at the wall, just to hear a noise.",
+    "ru": "Он сказал, что по ночам дом гудел от тишины, и он выходил в интернет и швырял чем-нибудь в стену, просто чтобы услышать звук.",
+    "words": {
+     "he": "он",
+     "told": "сказал",
+     "me": "мне",
+     "that": "что",
+     "house": "дом",
+     "was": "(вспом. глагол)",
+     "loud": "громким",
+     "with": "с",
+     "silence": "тишины",
+     "at": "в",
+     "night": "ночам",
+     "so": "чтобы",
+     "he'd": "он",
+     "go": "выходил",
+     "online": "интернет",
+     "and": "и",
+     "throw": "швырять",
+     "things": "что",
+     "wall": "стену",
+     "just": "просто",
+     "to": "в",
+     "hear": "услышать",
+     "noise": "звук"
+    },
+    "phrases": [
+     {
+      "text": "at night",
+      "ru": "по ночам"
+     },
+     {
+      "text": "go online",
+      "ru": "выходил в интернет"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not telling you this to excuse him.",
+    "ru": "Рассказываю это не для того, чтобы его оправдать.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "telling": "рассказываю",
+     "you": "ты",
+     "this": "это",
+     "to": "чтобы",
+     "excuse": "оправдать",
+     "him": "его"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Plenty of people are lonely and don't call strangers idiots, and for some people that kind of abuse isn't one bad night, it's every day, from a whole mob.",
+    "ru": "Многие одиноки и не обзывают незнакомцев идиотами, а для некоторых такая травля — не одна плохая ночь, а каждый день, от целой толпы.",
+    "words": {
+     "plenty": "многие",
+     "of": "(частица)",
+     "people": "люди",
+     "are": "(вспом. глагол)",
+     "lonely": "одиноки",
+     "and": "и",
+     "don't": "не",
+     "call": "называют",
+     "strangers": "незнакомцев",
+     "idiots": "идиоты",
+     "for": "для",
+     "some": "некоторых",
+     "that": "это",
+     "kind": "рода",
+     "abuse": "оскорбления",
+     "isn't": "не",
+     "one": "одна",
+     "bad": "плохая",
+     "night": "ночь",
+     "it's": "а",
+     "every": "каждый",
+     "day": "день",
+     "from": "от",
+     "whole": "целой",
+     "mob": "толпа"
+    },
+    "phrases": [
+     {
+      "text": "plenty of",
+      "ru": "многие"
+     },
+     {
+      "text": "that kind of",
+      "ru": "такого рода"
+     }
+    ]
+   },
+   {
+    "text": "If you get a thousand Walters, coffee won't help.",
+    "ru": "Если Уолтеров тысяча, кофе не поможет.",
+    "words": {
+     "if": "если",
+     "you": "ты",
+     "get": "не",
+     "thousand": "тысяча",
+     "walters": "Уолтеров",
+     "coffee": "кофе",
+     "won't": "не",
+     "help": "поможет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "But I do blame the websites a little.",
+    "ru": "Но сайты я немного виню.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "do": "(вспом. глагол)",
+     "blame": "виню",
+     "websites": "сайты",
+     "little": "немного"
+    },
+    "phrases": [
+     {
+      "text": "a little",
+      "ru": "немного"
+     }
+    ]
+   },
+   {
+    "text": "I've worked near that industry, and I know what they mean by engagement.",
+    "ru": "Я работал рядом с этой индустрией и знаю, что там понимают под вовлечённостью.",
+    "words": {
+     "i've": "я",
+     "worked": "работал",
+     "near": "рядом",
+     "that": "что",
+     "industry": "индустрии",
+     "and": "и",
+     "i": "я",
+     "know": "знаю",
+     "what": "что",
+     "they": "они",
+     "mean": "понимают",
+     "by": "к",
+     "engagement": "вовлечённость"
+    },
+    "phrases": [
+     {
+      "text": "mean by",
+      "ru": "понимают под"
+     }
+    ]
+   },
+   {
+    "text": "An angry person stays longer than a happy one, and it's very easy to manipulate people when you know that.",
+    "ru": "Злой человек сидит дольше довольного, и, зная это, людьми очень легко манипулировать.",
+    "words": {
+     "angry": "злой",
+     "person": "человек",
+     "stays": "остаётся",
+     "longer": "(длиннее)",
+     "than": "чем",
+     "happy": "довольного",
+     "one": "это",
+     "and": "и",
+     "it's": "это",
+     "very": "очень",
+     "easy": "легко",
+     "to": "(частица)",
+     "manipulate": "манипулировать",
+     "people": "человек",
+     "when": "когда",
+     "you": "ты",
+     "know": "знаешь",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They've built a machine that takes somebody's grief and turns it into noise, and puts an ad next to it.",
+    "ru": "Они построили машину, которая берёт чьё-то горе, превращает в шум и ставит рядом рекламу.",
+    "words": {
+     "they've": "они",
+     "built": "построили",
+     "machine": "машину",
+     "that": "это",
+     "takes": "берёт",
+     "somebody's": "чей-то",
+     "grief": "горе",
+     "and": "и",
+     "turns": "превращает",
+     "it": "они",
+     "into": "в",
+     "noise": "шум",
+     "puts": "ставит",
+     "ad": "рекламу",
+     "next": "рядом",
+     "to": "в"
+    },
+    "phrases": [
+     {
+      "text": "turns it into",
+      "ru": "превращает в"
+     },
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   },
+   {
+    "text": "Next to that, plain spam looks almost honest.",
+    "ru": "На этом фоне обычный спам выглядит почти честно.",
+    "words": {
+     "next": "рядом",
+     "to": "на",
+     "that": "этом",
+     "plain": "обычный",
+     "spam": "спам",
+     "looks": "выглядит",
+     "almost": "почти",
+     "honest": "честно"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then Walter put on his glasses, and we got to the article.",
+    "ru": "Потом Уолтер надел очки, и мы добрались до статьи.",
+    "words": {
+     "then": "потом",
+     "walter": "Уолтер",
+     "put": "надел",
+     "on": "до",
+     "his": "его",
+     "glasses": "очки",
+     "and": "и",
+     "we": "мы",
+     "got": "добрались",
+     "to": "до",
+     "article": "статьи"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "надел"
+     },
+     {
+      "text": "got to",
+      "ru": "добрались до"
+     }
+    ]
+   },
+   {
+    "text": "There were notes on every page, in green pen.",
+    "ru": "На каждой странице были пометки зелёной ручкой.",
+    "words": {
+     "there": "там",
+     "were": "были",
+     "notes": "пометки",
+     "on": "на",
+     "every": "каждой",
+     "page": "странице",
+     "in": "на",
+     "green": "зелёной",
+     "pen": "ручкой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I hate to say it, but his criticism had some validity.",
+    "ru": "И неприятно признавать, но его критика была небезосновательной.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "hate": "ненавижу",
+     "to": "(частица)",
+     "say": "говорить",
+     "it": "его",
+     "but": "но",
+     "his": "его",
+     "criticism": "критика",
+     "had": "была",
+     "some": "некоторую",
+     "validity": "обоснованность"
+    },
+    "phrases": [
+     {
+      "text": "hate to say",
+      "ru": "неприятно признавать"
+     }
+    ]
+   },
+   {
+    "text": "I'd been partially wrong in the middle, and completely wrong at the end.",
+    "ru": "В середине я был частично неправ, а в конце неправ совершенно.",
+    "words": {
+     "i'd": "я",
+     "been": "был",
+     "partially": "частично",
+     "wrong": "неправ",
+     "in": "в",
+     "middle": "середине",
+     "and": "а",
+     "completely": "совершенно",
+     "at": "в",
+     "end": "конце"
+    },
+    "phrases": [
+     {
+      "text": "at the end",
+      "ru": "в конце"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"Why didn't you just write this?\" He said, \"It would've taken an hour.",
+    "ru": "Я сказал: «Почему вы просто не написали вот это?» Он ответил: «Это заняло бы час.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "why": "почему",
+     "didn't": "не",
+     "you": "вы",
+     "just": "просто",
+     "write": "написали",
+     "this": "это",
+     "he": "он",
+     "it": "это",
+     "would've": "бы",
+     "taken": "заняло",
+     "hour": "час"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Idiot took two seconds.\"",
+    "ru": "А \"идиот\" — две секунды».",
+    "words": {
+     "idiot": "идиот",
+     "took": "занял",
+     "two": "две",
+     "seconds": "секунды"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I think about that sentence whenever I'm about to post something at night.",
+    "ru": "Я вспоминаю эту фразу каждый раз, когда собираюсь что-нибудь написать ночью.",
+    "words": {
+     "i": "я",
+     "think": "вспоминаю",
+     "about": "раз",
+     "that": "эту",
+     "sentence": "фразу",
+     "whenever": "каждый раз, когда",
+     "i'm": "я",
+     "to": "(частица)",
+     "post": "опубликовать",
+     "something": "что-нибудь",
+     "at": "в",
+     "night": "ночью"
+    },
+    "phrases": [
+     {
+      "text": "think about",
+      "ru": "думаю о"
+     },
+     {
+      "text": "about to",
+      "ru": "собираюсь"
+     },
+     {
+      "text": "at night",
+      "ru": "ночью"
+     }
+    ]
+   },
+   {
+    "text": "Cruel is fast, and useful is slow.",
+    "ru": "Жестокость быстра, а польза медленна.",
+    "words": {
+     "cruel": "жестокий",
+     "is": "(вспом. глагол)",
+     "fast": "быстра",
+     "and": "а",
+     "useful": "полезное",
+     "slow": "медленна"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "We rewrote it together, and it's the best thing I've ever published.",
+    "ru": "Мы переписали её вместе, и это лучшее, что я опубликовал.",
+    "words": {
+     "we": "мы",
+     "rewrote": "переписали",
+     "it": "это",
+     "together": "вместе",
+     "and": "и",
+     "it's": "это",
+     "best": "лучшее",
+     "thing": "что",
+     "i've": "я",
+     "ever": "когда-либо",
+     "published": "опубликовал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Walter comes over on Saturdays now, and we argue about everything with our real names on.",
+    "ru": "Теперь Уолтер приходит по субботам, и мы спорим обо всём под настоящими именами.",
+    "words": {
+     "walter": "Уолтер",
+     "comes": "приходит",
+     "over": "по",
+     "on": "по",
+     "saturdays": "субботам",
+     "now": "теперь",
+     "and": "и",
+     "we": "мы",
+     "argue": "спорим",
+     "about": "о",
+     "everything": "всем",
+     "with": "с",
+     "our": "наш",
+     "real": "настоящими",
+     "names": "именами"
+    },
+    "phrases": [
+     {
+      "text": "comes over",
+      "ru": "приходит"
+     },
+     {
+      "text": "argue about",
+      "ru": "спорим о"
+     }
+    ]
+   },
+   {
+    "text": "The new version got one comment from him, at 11:40 at night.",
+    "ru": "Под новой версией есть один его комментарий, от 23:40.",
+    "words": {
+     "new": "новой",
+     "version": "версией",
+     "got": "есть",
+     "one": "один",
+     "comment": "комментарий",
+     "from": "от",
+     "him": "его",
+     "at": "в",
+     "night": "ночи"
+    },
+    "phrases": [
+     {
+      "text": "at night",
+      "ru": "ночью"
+     }
+    ]
+   },
+   {
+    "text": "\"Four stars.",
+    "ru": "«Четыре звезды.",
+    "words": {
+     "four": "четыре",
+     "stars": "звёзды"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Still some problems.\"",
+    "ru": "Проблемы ещё есть».",
+    "words": {
+     "still": "ещё",
+     "some": "кое-какие",
+     "problems": "проблемы"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

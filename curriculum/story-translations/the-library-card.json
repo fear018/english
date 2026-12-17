@@ -1,0 +1,946 @@
+{
+ "id": "the-library-card",
+ "paragraphs": [
+  [
+   {
+    "text": "There was a boy in my class named Tomas, and he was the smartest person I've ever met.",
+    "ru": "В моём классе был мальчик по имени Томас, и умнее человека я не встречал.",
+    "words": {
+     "there": "был",
+     "was": "был",
+     "boy": "мальчик",
+     "in": "в",
+     "my": "мой",
+     "class": "классе",
+     "named": "по имени",
+     "tomas": "Томас",
+     "and": "и",
+     "he": "он",
+     "smartest": "самый умный",
+     "person": "человека",
+     "i've": "я",
+     "ever": "когда-либо",
+     "met": "встречал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm saying that after fifteen years in tech.",
+    "ru": "Говорю это после пятнадцати лет в айти.",
+    "words": {
+     "i'm": "я",
+     "saying": "говорю",
+     "that": "это",
+     "after": "после",
+     "fifteen": "пятнадцати",
+     "years": "лет",
+     "in": "в",
+     "tech": "айти"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Every morning before school he did my math homework on the front steps, in about four minutes, with a pencil the size of a tooth.",
+    "ru": "Каждое утро перед уроками он делал на крыльце мою домашку по математике, минуты за четыре, карандашом размером с зуб.",
+    "words": {
+     "every": "каждое",
+     "morning": "утро",
+     "before": "перед",
+     "school": "школой",
+     "he": "он",
+     "did": "делал",
+     "my": "мой",
+     "math": "математике",
+     "homework": "домашку",
+     "on": "на",
+     "front": "перед",
+     "steps": "ступеньках",
+     "in": "на",
+     "about": "о",
+     "four": "четыре",
+     "minutes": "минуты",
+     "with": "с",
+     "pencil": "карандаш",
+     "size": "размером",
+     "of": "(частица)",
+     "tooth": "зуб"
+    },
+    "phrases": [
+     {
+      "text": "front steps",
+      "ru": "крыльцо"
+     },
+     {
+      "text": "the size of",
+      "ru": "размером с"
+     },
+     {
+      "text": "math homework",
+      "ru": "домашка по математике"
+     }
+    ]
+   },
+   {
+    "text": "I paid him with sandwiches.",
+    "ru": "Платил я ему бутербродами.",
+    "words": {
+     "i": "я",
+     "paid": "платил",
+     "him": "ему",
+     "with": "с",
+     "sandwiches": "бутербродами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I had an allowance, and lunch, and a desk with a lamp.",
+    "ru": "У меня были карманные деньги, обед и стол с лампой.",
+    "words": {
+     "i": "у меня",
+     "had": "были",
+     "allowance": "карманные деньги",
+     "and": "и",
+     "lunch": "обед",
+     "desk": "стол",
+     "with": "с",
+     "lamp": "лампой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He had four younger brothers and a mother who worked nights.",
+    "ru": "У него были четыре младших брата и мама, которая работала по ночам.",
+    "words": {
+     "he": "у него",
+     "had": "были",
+     "four": "четыре",
+     "younger": "младших",
+     "brothers": "братья",
+     "and": "и",
+     "mother": "мама",
+     "who": "которая",
+     "worked": "работала",
+     "nights": "по ночам"
+    },
+    "phrases": [
+     {
+      "text": "worked nights",
+      "ru": "работала по ночам"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "When we were fifteen, my parents found a tutor for me, and it ate half of my dad's salary.",
+    "ru": "Когда нам было пятнадцать, родители нашли мне репетитора, и на это уходила половина папиной зарплаты.",
+    "words": {
+     "when": "когда",
+     "we": "нам",
+     "were": "было",
+     "fifteen": "пятнадцать",
+     "my": "мой",
+     "parents": "родители",
+     "found": "нашли",
+     "tutor": "репетитор",
+     "for": "на",
+     "me": "мне",
+     "and": "и",
+     "it": "это",
+     "ate": "съедал",
+     "half": "половина",
+     "of": "(частица)",
+     "dad's": "папиной",
+     "salary": "зарплаты"
+    },
+    "phrases": [
+     {
+      "text": "half of",
+      "ru": "половина"
+     }
+    ]
+   },
+   {
+    "text": "I hated every minute of it.",
+    "ru": "Я ненавидел каждую минуту.",
+    "words": {
+     "i": "я",
+     "hated": "ненавидел",
+     "every": "каждую",
+     "minute": "минуту",
+     "of": "(частица)",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When Tomas was fifteen, his uncle found him a job moving furniture.",
+    "ru": "Когда Томасу было пятнадцать, дядя нашёл ему работу грузчиком мебели.",
+    "words": {
+     "when": "когда",
+     "tomas": "Томас",
+     "was": "было",
+     "fifteen": "пятнадцать",
+     "his": "его",
+     "uncle": "дядя",
+     "found": "нашёл",
+     "him": "ему",
+     "job": "работу",
+     "moving": "перевозить",
+     "furniture": "мебели"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I got the scholarship.",
+    "ru": "Стипендию получил я.",
+    "words": {
+     "i": "я",
+     "got": "получил",
+     "scholarship": "стипендия"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't even remember saying goodbye to him.",
+    "ru": "Я даже не помню, чтобы попрощался с ним.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "even": "даже",
+     "remember": "помню",
+     "saying": "говорил",
+     "goodbye": "прощание",
+     "to": "(частица)",
+     "him": "ему"
+    },
+    "phrases": [
+     {
+      "text": "saying goodbye to",
+      "ru": "прощание с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Years later, I was at a party, I had a glass in my hand, and somebody asked how I'd gotten into programming.",
+    "ru": "Годы спустя я был на вечеринке с бокалом в руке, и кто-то спросил, как я попал в программирование.",
+    "words": {
+     "years": "годы",
+     "later": "спустя",
+     "i": "я",
+     "was": "был",
+     "at": "на",
+     "party": "вечеринке",
+     "had": "был",
+     "glass": "бокал",
+     "in": "в",
+     "my": "мой",
+     "hand": "руке",
+     "and": "и",
+     "somebody": "кто-то",
+     "asked": "спросил",
+     "how": "как",
+     "i'd": "я",
+     "gotten": "попал",
+     "into": "в",
+     "programming": "программирование"
+    },
+    "phrases": [
+     {
+      "text": "gotten into",
+      "ru": "попал в"
+     },
+     {
+      "text": "years later",
+      "ru": "годы спустя"
+     }
+    ]
+   },
+   {
+    "text": "And I heard myself say, \"Well, I'm from a tiny town, nobody helped me, I'm pretty much self-made.\"",
+    "ru": "И я услышал, как говорю: «Ну, я из крошечного городка, мне никто не помогал, я, в общем-то, всего добился сам».",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "heard": "услышал",
+     "myself": "сам",
+     "say": "говорю",
+     "well": "ну",
+     "i'm": "я",
+     "from": "из",
+     "tiny": "крошечного",
+     "town": "городка",
+     "nobody": "никто",
+     "helped": "помогал",
+     "me": "мне",
+     "pretty": "в общем",
+     "much": "в",
+     "self-made": "добившийся всего сам"
+    },
+    "phrases": [
+     {
+      "text": "pretty much",
+      "ru": "в общем-то"
+     }
+    ]
+   },
+   {
+    "text": "People liked it.",
+    "ru": "Всем понравилось.",
+    "words": {
+     "people": "люди",
+     "liked": "понравилось",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's a great story, everybody loves a guy who climbed out of nowhere.",
+    "ru": "Это отличная история, все любят парня, который выбрался из ниоткуда.",
+    "words": {
+     "it's": "это",
+     "great": "отличная",
+     "story": "история",
+     "everybody": "все",
+     "loves": "любят",
+     "guy": "парня",
+     "who": "который",
+     "climbed": "выбрался",
+     "out": "из",
+     "of": "из",
+     "nowhere": "ниоткуда"
+    },
+    "phrases": [
+     {
+      "text": "climbed out of",
+      "ru": "выбрался из"
+     }
+    ]
+   },
+   {
+    "text": "And then, for no reason, I smelled pencil and sandwiches.",
+    "ru": "И тут ни с того ни с сего я почувствовал запах карандаша и бутербродов.",
+    "words": {
+     "and": "и",
+     "then": "тут",
+     "for": "для",
+     "no": "нет",
+     "reason": "причины",
+     "i": "я",
+     "smelled": "почувствовал",
+     "pencil": "карандаш",
+     "sandwiches": "бутербродов"
+    },
+    "phrases": [
+     {
+      "text": "for no reason",
+      "ru": "ни с того ни с сего"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I found him last summer.",
+    "ru": "Прошлым летом я его нашёл.",
+    "words": {
+     "i": "я",
+     "found": "нашёл",
+     "him": "его",
+     "last": "прошлым",
+     "summer": "летом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It wasn't hard, he'd never left.",
+    "ru": "Это было нетрудно: он никуда не уезжал.",
+    "words": {
+     "it": "это",
+     "wasn't": "не",
+     "hard": "трудно",
+     "he'd": "он",
+     "never": "не",
+     "left": "уезжал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He runs a small moving company, and he has the same eyes and a much bigger beard.",
+    "ru": "У него небольшая фирма по переездам, те же глаза и борода куда больше.",
+    "words": {
+     "he": "у него",
+     "runs": "управляет",
+     "small": "небольшая",
+     "moving": "переездам",
+     "company": "фирмой",
+     "and": "и",
+     "has": "у",
+     "same": "те же",
+     "eyes": "глаза",
+     "much": "куда",
+     "bigger": "больше",
+     "beard": "борода"
+    },
+    "phrases": [
+     {
+      "text": "moving company",
+      "ru": "фирма по переездам"
+     }
+    ]
+   },
+   {
+    "text": "I'd prepared an apology, and he didn't want it.",
+    "ru": "Я подготовил извинения, а ему они были не нужны.",
+    "words": {
+     "i'd": "я",
+     "prepared": "подготовил",
+     "apology": "извинения",
+     "and": "а",
+     "he": "ему",
+     "didn't": "не",
+     "want": "нужны",
+     "it": "они"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He wanted to show me something.",
+    "ru": "Он хотел мне кое-что показать.",
+    "words": {
+     "he": "он",
+     "wanted": "хотел",
+     "to": "(частица)",
+     "show": "показать",
+     "me": "мне",
+     "something": "кое-что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was his library card, and the librarian had glued extra paper to it three times, because there was no space left for dates.",
+    "ru": "Это был его читательский билет, и библиотекарь трижды подклеивала к нему бумагу, потому что для дат не оставалось места.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "his": "его",
+     "library": "библиотекарь",
+     "card": "билет",
+     "and": "и",
+     "librarian": "библиотекарь",
+     "had": "был",
+     "glued": "приклеила",
+     "extra": "дополнительную",
+     "paper": "бумагу",
+     "to": "к",
+     "three": "трижды",
+     "times": "раза",
+     "because": "потому что",
+     "there": "был",
+     "no": "не",
+     "space": "места",
+     "left": "оставалось",
+     "for": "для",
+     "dates": "дат"
+    },
+    "phrases": [
+     {
+      "text": "library card",
+      "ru": "читательский билет"
+     },
+     {
+      "text": "no space left",
+      "ru": "не осталось места"
+     }
+    ]
+   },
+   {
+    "text": "He'd read everything they had.",
+    "ru": "Он прочитал всё, что у них было.",
+    "words": {
+     "he'd": "он",
+     "read": "прочитал",
+     "everything": "всё",
+     "they": "у них",
+     "had": "было"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Physics, history, a whole shelf about whales.",
+    "ru": "Физику, историю, целую полку о китах.",
+    "words": {
+     "physics": "физику",
+     "history": "историю",
+     "whole": "целую",
+     "shelf": "полку",
+     "about": "о",
+     "whales": "киты"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I asked him if he was angry.",
+    "ru": "Я спросил, злится ли он.",
+    "words": {
+     "i": "я",
+     "asked": "спросил",
+     "him": "ему",
+     "if": "ли",
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "angry": "зол"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He thought about it and said, \"Not at you.",
+    "ru": "Он подумал и сказал: «Не на тебя.",
+    "words": {
+     "he": "он",
+     "thought": "подумал",
+     "about": "о",
+     "it": "он",
+     "and": "и",
+     "said": "сказал",
+     "not": "не",
+     "at": "на",
+     "you": "тебя"
+    },
+    "phrases": [
+     {
+      "text": "thought about",
+      "ru": "подумал о"
+     },
+     {
+      "text": "at you",
+      "ru": "на тебя"
+     }
+    ]
+   },
+   {
+    "text": "But I don't like it when people on TV say that anybody who works hard can do it.",
+    "ru": "Но мне не нравится, когда по телевизору говорят, что всего может добиться любой, кто много работает.",
+    "words": {
+     "but": "но",
+     "i": "мне",
+     "don't": "не",
+     "like": "нравится",
+     "it": "это",
+     "when": "когда",
+     "people": "люди",
+     "on": "по",
+     "tv": "телевизору",
+     "say": "говорят",
+     "that": "что",
+     "anybody": "любой",
+     "who": "кто",
+     "works": "работает",
+     "hard": "много",
+     "can": "может",
+     "do": "делать"
+    },
+    "phrases": [
+     {
+      "text": "works hard",
+      "ru": "много работает"
+     },
+     {
+      "text": "on tv",
+      "ru": "по телевизору"
+     }
+    ]
+   },
+   {
+    "text": "Have you ever carried a piano?\"",
+    "ru": "Ты когда-нибудь носил пианино?»",
+    "words": {
+     "have": "есть",
+     "you": "ты",
+     "ever": "когда-нибудь",
+     "carried": "носил",
+     "piano": "пианино"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I've turned that over in my head a hundred times.",
+    "ru": "Я сотню раз прокручивал это в голове.",
+    "words": {
+     "i've": "я",
+     "turned": "прокручивал",
+     "that": "это",
+     "over": "(частица)",
+     "in": "в",
+     "my": "мой",
+     "head": "голове",
+     "hundred": "сотню",
+     "times": "раз"
+    },
+    "phrases": [
+     {
+      "text": "turned that over",
+      "ru": "прокручивал это"
+     },
+     {
+      "text": "in my head",
+      "ru": "в голове"
+     }
+    ]
+   },
+   {
+    "text": "I did work hard, and I'm not going to pretend that I didn't do anything.",
+    "ru": "Я и правда много работал и не буду делать вид, что ничего не сделал.",
+    "words": {
+     "i": "я",
+     "did": "сделал",
+     "work": "работал",
+     "hard": "много",
+     "and": "и",
+     "i'm": "я",
+     "not": "не",
+     "going": "буду",
+     "to": "(частица)",
+     "pretend": "притворяться",
+     "that": "что",
+     "didn't": "не",
+     "do": "делать",
+     "anything": "ничего"
+    },
+    "phrases": [
+     {
+      "text": "work hard",
+      "ru": "много работал"
+     },
+     {
+      "text": "going to",
+      "ru": "собираюсь"
+     }
+    ]
+   },
+   {
+    "text": "But I was running with the wind behind me, and I'd mistaken the wind for my legs.",
+    "ru": "Но мне в спину дул ветер, и я принял ветер за собственные ноги.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "running": "бежал",
+     "with": "с",
+     "wind": "ветер",
+     "behind": "за",
+     "me": "мне",
+     "and": "и",
+     "i'd": "я",
+     "mistaken": "принял по ошибке",
+     "for": "за",
+     "my": "мой",
+     "legs": "ноги"
+    },
+    "phrases": [
+     {
+      "text": "behind me",
+      "ru": "позади меня"
+     },
+     {
+      "text": "mistaken the wind for",
+      "ru": "принял ветер за"
+     }
+    ]
+   },
+   {
+    "text": "We talk about inequality as if it were numbers in a newspaper.",
+    "ru": "Мы говорим о неравенстве так, будто это цифры в газете.",
+    "words": {
+     "we": "мы",
+     "talk": "говорим",
+     "about": "о",
+     "inequality": "неравенство",
+     "as": "будто",
+     "if": "если",
+     "it": "это",
+     "were": "были",
+     "numbers": "цифры",
+     "in": "в",
+     "newspaper": "газете"
+    },
+    "phrases": [
+     {
+      "text": "as if",
+      "ru": "будто"
+     }
+    ]
+   },
+   {
+    "text": "For me it's a lamp on a desk.",
+    "ru": "Для меня это лампа на столе.",
+    "words": {
+     "for": "для",
+     "me": "меня",
+     "it's": "это",
+     "lamp": "лампа",
+     "on": "на",
+     "desk": "столе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Two boys can aspire to exactly the same thing, with the same head and the same aspiration, and one lamp decides their fate.",
+    "ru": "Два мальчика могут стремиться к одному и тому же, с одинаковой головой и одинаковой мечтой, а судьбу их решает одна лампа.",
+    "words": {
+     "two": "два",
+     "boys": "мальчики",
+     "can": "могут",
+     "aspire": "стремиться",
+     "to": "к",
+     "exactly": "точно",
+     "same": "же",
+     "thing": "тому",
+     "with": "с",
+     "head": "головой",
+     "and": "и",
+     "aspiration": "стремление",
+     "one": "одна",
+     "lamp": "лампа",
+     "decides": "решает",
+     "their": "их",
+     "fate": "судьба"
+    },
+    "phrases": [
+     {
+      "text": "aspire to",
+      "ru": "стремиться к"
+     },
+     {
+      "text": "the same thing",
+      "ru": "одно и то же"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I don't think the answer is to feel guilty.",
+    "ru": "Не думаю, что выход — чувствовать вину.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "think": "думаю",
+     "answer": "выход",
+     "is": "(вспом. глагол)",
+     "to": "(частица)",
+     "feel": "чувствовать",
+     "guilty": "виноватым"
+    },
+    "phrases": [
+     {
+      "text": "feel guilty",
+      "ru": "чувствовать вину"
+     }
+    ]
+   },
+   {
+    "text": "Guilt is mostly about yourself.",
+    "ru": "Вина — это в основном про тебя самого.",
+    "words": {
+     "guilt": "вина",
+     "is": "это",
+     "mostly": "в основном",
+     "about": "про",
+     "yourself": "тебе самом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I think you just have to count honestly, your parents, your teachers, the kid with the pencil, and then you hold the door for somebody.",
+    "ru": "По-моему, надо просто честно посчитать: родителей, учителей, мальчишку с карандашом, а потом придержать для кого-нибудь дверь.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "you": "ты",
+     "just": "просто",
+     "have": "надо",
+     "to": "(частица)",
+     "count": "посчитать",
+     "honestly": "честно",
+     "your": "твой",
+     "parents": "родителей",
+     "teachers": "учителей",
+     "kid": "мальчишку",
+     "with": "с",
+     "pencil": "карандаш",
+     "and": "а",
+     "then": "потом",
+     "hold": "придержать",
+     "door": "дверь",
+     "for": "для",
+     "somebody": "кого-нибудь"
+    },
+    "phrases": [
+     {
+      "text": "have to",
+      "ru": "надо"
+     },
+     {
+      "text": "hold the door",
+      "ru": "придержать дверь"
+     }
+    ]
+   },
+   {
+    "text": "A town's prosperity isn't the two people who got out.",
+    "ru": "Благополучие города — это не те двое, что уехали.",
+    "words": {
+     "town's": "города",
+     "prosperity": "благополучие",
+     "isn't": "не",
+     "two": "двое",
+     "people": "те",
+     "who": "кто",
+     "got": "выбрались",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "got out",
+      "ru": "уехали"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So Tomas and I started something, and we try not to call it a program.",
+    "ru": "Так что мы с Томасом кое-что затеяли и стараемся не называть это программой.",
+    "words": {
+     "so": "так",
+     "tomas": "Томас",
+     "and": "и",
+     "i": "я",
+     "started": "затеяли",
+     "something": "кое-что",
+     "we": "мы",
+     "try": "стараемся",
+     "not": "не",
+     "to": "(частица)",
+     "call": "называть",
+     "it": "это",
+     "program": "программой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's a room in that library, open till nine, with eight desks, eight lamps, and free sandwiches.",
+    "ru": "Это комната в той самой библиотеке, открытая до девяти, с восемью столами, восемью лампами и бесплатными бутербродами.",
+    "words": {
+     "it's": "это",
+     "room": "комната",
+     "in": "в",
+     "that": "это",
+     "library": "библиотеке",
+     "open": "открытая",
+     "till": "до",
+     "nine": "девяти",
+     "with": "с",
+     "eight": "восемью",
+     "desks": "столами",
+     "lamps": "лампами",
+     "and": "и",
+     "free": "бесплатными",
+     "sandwiches": "бутербродами"
+    },
+    "phrases": [
+     {
+      "text": "open till",
+      "ru": "открыта до"
+     }
+    ]
+   },
+   {
+    "text": "He's a much better advocate for literacy than any minister, because he threatens the kids with whales.",
+    "ru": "Грамотность он продвигает куда лучше любого министра, потому что пугает детей китами.",
+    "words": {
+     "he's": "он",
+     "much": "куда",
+     "better": "лучше",
+     "advocate": "сторонник, защитник",
+     "for": "для",
+     "literacy": "грамотность",
+     "than": "чем",
+     "any": "любой",
+     "minister": "министр",
+     "because": "потому что",
+     "he": "он",
+     "threatens": "пугает",
+     "kids": "детей",
+     "with": "с",
+     "whales": "киты"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Last month a girl of about ten asked me if I was good at math.",
+    "ru": "В прошлом месяце девочка лет десяти спросила, хорошо ли я знаю математику.",
+    "words": {
+     "last": "в прошлом",
+     "month": "месяце",
+     "girl": "девочка",
+     "of": "(частица)",
+     "about": "о",
+     "ten": "десяти",
+     "asked": "спросила",
+     "me": "мне",
+     "if": "ли",
+     "i": "я",
+     "was": "был",
+     "good": "хорошо",
+     "at": "в",
+     "math": "математику"
+    },
+    "phrases": [
+     {
+      "text": "good at",
+      "ru": "хорош в"
+     }
+    ]
+   },
+   {
+    "text": "I looked at Tomas.",
+    "ru": "Я посмотрел на Томаса.",
+    "words": {
+     "i": "я",
+     "looked": "посмотрел",
+     "at": "на",
+     "tomas": "Томас"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"I know a guy.\"",
+    "ru": "Я сказал: «Есть у меня один знакомый».",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "know": "знакомый",
+     "guy": "парня"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}
