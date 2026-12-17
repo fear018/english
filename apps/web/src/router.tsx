@@ -15,6 +15,11 @@ export const router = createBrowserRouter(
         { index: true, element: <Navigate to="/stories" replace /> },
         { path: 'stories', element: <StoriesPage key="everyday" collection="everyday" /> },
         { path: 'stories/:storyId', element: <StoryReaderPage /> },
+        {
+          path: 'storytelling',
+          element: <StoriesPage key="storytelling" collection="storytelling" />,
+        },
+        { path: 'storytelling/:storyId', element: <StoryReaderPage /> },
         { path: 'it-stories', element: <StoriesPage key="it" collection="it" /> },
         { path: 'it-stories/:storyId', element: <StoryReaderPage /> },
         { path: 'words', element: <WordsPage /> },

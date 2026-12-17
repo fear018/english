@@ -1,0 +1,142 @@
+{
+  "id": "a-plumber-but-for-money",
+  "order": 186,
+  "title": "A Plumber, but for Money",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Work. My grandmother keeps asking me what I actually do all day, and one Sunday I finally find a good answer.",
+  "paragraphs": [
+    "My grandmother is eighty-four, and every single time I visit, she asks me the same thing. \"So what do you actually do all day?\"",
+    "The first time, I gave her the official version. \"I'm a software engineer, Grandma. I maintain a payment system.\" She nodded politely and asked if I wanted more soup.",
+    "Next time I tried harder. I talked about servers, databases, the complexity of the whole thing. Her eyes just closed. I'm not exaggerating, she fell asleep.",
+    "So one Sunday I gave up on the big words. I said, \"You know when you pay for groceries with your card, and it beeps, and you go home?\" She said sure. \"Well, between the beep and the bank, about thirty things have to go right, in under two seconds. I'm one of the people who make sure they do.\" She put down her spoon. \"And if something goes wrong?\" \"Then my phone rings at three in the morning.\"",
+    "And she said, \"Oh! So you're like a plumber.\"",
+    "I laughed, but I've thought about it a lot since then, because she nailed it. Nobody thinks about a plumber when the water's running. Nobody throws a party because a payment went through. A lot of my work is maintenance, and frankly, maintenance is invisible. You only get noticed when it fails.",
+    "That used to bother me. I'd watch colleagues get applause for some shiny new feature, while I'd spent a month making sure nothing broke. I felt pretty bitter about it.",
+    "I see it differently now. Last December, on the busiest shopping day of the year, we handled almost four million payments without a single failure. There was no applause, just a quiet room and a box of cold pizza. And I remember thinking about four million people walking out of stores with their gifts, with no idea that we exist. It was one of the most satisfying days of my career.",
+    "I think that's true for most of the workforce, by the way. Nurses, drivers, the guy who fixes the elevator. The world runs on people you never notice.",
+    "My grandmother tells all her friends about me now. She says, \"My grandson's a plumber, but for money.\" And you know, I've stopped correcting her."
+  ],
+  "glossary": [
+    {
+      "text": "maintain",
+      "lemma": "maintain",
+      "meaning": "keep something working",
+      "ru": "поддерживать"
+    },
+    {
+      "text": "politely",
+      "lemma": "politely",
+      "meaning": "with good manners",
+      "ru": "вежливо"
+    },
+    {
+      "text": "complexity",
+      "lemma": "complexity",
+      "meaning": "how complicated something is",
+      "ru": "сложность"
+    },
+    {
+      "text": "exaggerating",
+      "lemma": "exaggerate",
+      "meaning": "say something is bigger than it really is",
+      "ru": "преувеличиваю"
+    },
+    {
+      "text": "groceries",
+      "lemma": "groceries",
+      "meaning": "food you buy at the store",
+      "ru": "продукты"
+    },
+    {
+      "text": "plumber",
+      "lemma": "plumber",
+      "meaning": "a person who fixes water pipes",
+      "ru": "сантехник"
+    },
+    {
+      "text": "nailed it",
+      "lemma": "nail it",
+      "meaning": "get something exactly right",
+      "ru": "попала в точку"
+    },
+    {
+      "text": "maintenance",
+      "lemma": "maintenance",
+      "meaning": "the work of keeping things in good condition",
+      "ru": "обслуживание"
+    },
+    {
+      "text": "frankly",
+      "lemma": "frankly",
+      "meaning": "to be honest",
+      "ru": "честно говоря"
+    },
+    {
+      "text": "invisible",
+      "lemma": "invisible",
+      "meaning": "impossible to see",
+      "ru": "невидимый"
+    },
+    {
+      "text": "colleagues",
+      "lemma": "colleague",
+      "meaning": "a person you work with",
+      "ru": "коллеги"
+    },
+    {
+      "text": "applause",
+      "lemma": "applause",
+      "meaning": "when people clap for you",
+      "ru": "аплодисменты"
+    },
+    {
+      "text": "bitter",
+      "lemma": "bitter",
+      "meaning": "angry because something feels unfair",
+      "ru": "обиженный"
+    },
+    {
+      "text": "failure",
+      "lemma": "failure",
+      "meaning": "when something stops working",
+      "ru": "сбой"
+    },
+    {
+      "text": "satisfying",
+      "lemma": "satisfying",
+      "meaning": "giving you a good feeling",
+      "ru": "приносящий удовлетворение"
+    },
+    {
+      "text": "career",
+      "lemma": "career",
+      "meaning": "the jobs you do during your life",
+      "ru": "карьера"
+    },
+    {
+      "text": "workforce",
+      "lemma": "workforce",
+      "meaning": "all the people who work",
+      "ru": "работающие люди"
+    },
+    {
+      "text": "correcting",
+      "lemma": "correct",
+      "meaning": "tell somebody the right answer",
+      "ru": "поправлять"
+    }
+  ],
+  "retell_points": [
+    "My grandmother asks what I do, and big words put her to sleep",
+    "I explain the two seconds between the beep and the bank",
+    "She says I'm like a plumber",
+    "I used to feel bitter because my work is invisible",
+    "One December day changed how I see it"
+  ],
+  "questions": [
+    "Explain your job to somebody's grandmother. No big words!",
+    "Does your work get noticed when it goes well? How do you feel about that?",
+    "What was one of the most satisfying days of your career?"
+  ]
+}

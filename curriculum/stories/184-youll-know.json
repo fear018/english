@@ -1,0 +1,123 @@
+{
+  "id": "youll-know",
+  "order": 184,
+  "title": "You'll Know",
+  "level": "B1",
+  "unit_id": "storytelling",
+  "summary": "Food and family. I can cook exactly one thing, my mother's chicken soup, and it took me three years to learn her secret ingredient.",
+  "paragraphs": [
+    "I can cook exactly one thing. It's my mother's chicken soup, and it took me three years to get it right.",
+    "When I left home, I called her and asked for the recipe. She said, \"You take some chicken, you add some vegetables, and you cook it until it's ready.\" I said, \"Mom, how much chicken? How long?\" And she said, \"You'll know.\" I did not know.",
+    "The first one tasted like hot water. The second one was so salty that my roommate drank about two liters of water after it. For the third one, I went to take a shower while it was cooking, and I came out to the smoke alarm. Have you ever burned soup? It's actually pretty hard to do.",
+    "I was ready to give up. Then my mother came to visit, and I asked her to cook it in front of me. I stood there with a notebook like a detective. And I noticed that she never measured anything, but she tasted it all the time. Every few minutes she took a spoon, tried it, thought for a second, and added something.",
+    "That was the secret ingredient. She was paying attention! I'd been treating soup like a computer program: put in the right numbers and walk away.",
+    "Now I make it every other Sunday, and whoever's around comes over. I don't have enough chairs, so somebody always ends up sitting on the washing machine. Nobody's ever complained.",
+    "I know you can get any food delivered in half an hour, and I do it all the time. I like it. But nobody remembers a delivery. When I cook for people, even badly, they stay longer, they put their phones down, and they start telling stories. I think that's what food is really for.",
+    "We talk a lot about saving traditions, like they're something in a museum. In my family, it's a pot. It's an ugly green pot, and my mother gave it to me when I finally got the soup right.",
+    "My little cousin called me last month. He'd just moved out, and he wanted the recipe. I opened my mouth to give him the exact numbers. And then I heard myself say, \"You'll know.\""
+  ],
+  "glossary": [
+    {
+      "text": "recipe",
+      "lemma": "recipe",
+      "meaning": "a list of steps for cooking something",
+      "ru": "рецепт"
+    },
+    {
+      "text": "salty",
+      "lemma": "salty",
+      "meaning": "with a lot of salt",
+      "ru": "солёный"
+    },
+    {
+      "text": "roommate",
+      "lemma": "roommate",
+      "meaning": "a person you share an apartment with",
+      "ru": "сосед по квартире"
+    },
+    {
+      "text": "smoke alarm",
+      "lemma": "smoke alarm",
+      "meaning": "a machine that makes a loud noise when there's smoke",
+      "ru": "пожарная сигнализация"
+    },
+    {
+      "text": "measured",
+      "lemma": "measure",
+      "meaning": "find the exact amount",
+      "ru": "отмеряла"
+    },
+    {
+      "text": "tasted",
+      "lemma": "taste",
+      "meaning": "try a little food",
+      "ru": "пробовала"
+    },
+    {
+      "text": "ingredient",
+      "lemma": "ingredient",
+      "meaning": "one of the things in a recipe",
+      "ru": "ингредиент"
+    },
+    {
+      "text": "paying attention",
+      "lemma": "pay attention",
+      "meaning": "watch or listen carefully",
+      "ru": "быть внимательным"
+    },
+    {
+      "text": "treating",
+      "lemma": "treat",
+      "meaning": "act toward something in a certain way",
+      "ru": "относился"
+    },
+    {
+      "text": "delivered",
+      "lemma": "deliver",
+      "meaning": "bring something to somebody's home",
+      "ru": "доставить"
+    },
+    {
+      "text": "traditions",
+      "lemma": "tradition",
+      "meaning": "something a family or country has done for a long time",
+      "ru": "традиции"
+    },
+    {
+      "text": "give up",
+      "lemma": "give up",
+      "meaning": "stop trying",
+      "ru": "сдаться"
+    },
+    {
+      "text": "pot",
+      "lemma": "pot",
+      "meaning": "a deep metal thing you cook soup in",
+      "ru": "кастрюля"
+    },
+    {
+      "text": "exact",
+      "lemma": "exact",
+      "meaning": "completely correct",
+      "ru": "точный"
+    },
+    {
+      "text": "detective",
+      "lemma": "detective",
+      "meaning": "a person who finds out who did a crime",
+      "ru": "детектив"
+    }
+  ],
+  "retell_points": [
+    "I asked my mother for a recipe and she said, \"You'll know\"",
+    "My first three soups were a disaster",
+    "I watched her cook and saw that she tasted it all the time",
+    "Now I make soup for friends every other Sunday",
+    "My cousin calls for the recipe, and I say the same thing"
+  ],
+  "questions": [
+    "What can you cook? Who taught you, or how did you learn?",
+    "What food reminds you of home, and why?",
+    "Do you think people should cook more, or is delivery fine?"
+  ]
+}

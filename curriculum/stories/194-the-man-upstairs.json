@@ -1,0 +1,135 @@
+{
+  "id": "the-man-upstairs",
+  "order": 194,
+  "title": "The Man Upstairs",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Neighbors and strangers. For eight months I was at war with a man I'd never met, because every night at eleven, he walked.",
+  "paragraphs": [
+    "For eight months I was at war with a man I'd never met. He lived upstairs, and every night at eleven, he walked. Back and forth, back and forth, for an hour, in what sounded like wooden shoes.",
+    "I tried everything. First I turned up my music. Then I knocked on the ceiling with a broom, which I always thought people only did in movies. I wrote a note, and I was pretty proud of how cold it was. \"Dear neighbor, some of us work in the morning.\" The walking got softer for a week or so, and then it started again.",
+    "By then I had him all figured out. He was selfish, he was rude, he was probably doing it on purpose. I'd tell the story at work, and everybody would take my side. It's very satisfying to have an enemy, actually. I'd recommend it, but it's bad for your sleep.",
+    "One night I'd had enough. I went up there in my pajamas with a whole speech prepared. The door opened, and there was a man about my age, with gray circles under his eyes and a tiny baby on his shoulder. He saw my face and whispered, \"I'm so sorry. She only falls asleep if I walk.\"",
+    "I forgot my entire speech. What came out was, \"Do you want me to take a turn?\" I don't know who was more surprised, him or me. He handed me the baby, and he didn't even know my name. That's how tired he was. I walked back and forth in that living room for twenty minutes, and when I turned around, he was asleep on the couch, sitting up, with his shoes on.",
+    "His name is Victor. His wife was in the hospital that month, and he had nobody in the city. And I'd sent him a note.",
+    "I still think about that note. What gets me is that I wasn't a bad person, and I wasn't even wrong about the noise. I just filled in the missing part of the story myself, and I made him the villain, because that was the easiest version. I suspect most of our anger at strangers works like that. We hear the footsteps, and we never see the baby.",
+    "So now, when somebody cuts me off in traffic or sends me a rude email, I try to imagine the baby. Sometimes there's no baby, and the guy's just a jerk. That happens too. But I sleep better.",
+    "Her name is Sofia. She's five now, she still lives upstairs, and she's learning to tap-dance."
+  ],
+  "glossary": [
+    {
+      "text": "at war",
+      "lemma": "at war",
+      "meaning": "fighting with somebody",
+      "ru": "в состоянии войны"
+    },
+    {
+      "text": "wooden",
+      "lemma": "wooden",
+      "meaning": "made of wood",
+      "ru": "деревянный"
+    },
+    {
+      "text": "ceiling",
+      "lemma": "ceiling",
+      "meaning": "the top of a room",
+      "ru": "потолок"
+    },
+    {
+      "text": "broom",
+      "lemma": "broom",
+      "meaning": "a long brush for cleaning the floor",
+      "ru": "метла"
+    },
+    {
+      "text": "selfish",
+      "lemma": "selfish",
+      "meaning": "thinking only about yourself",
+      "ru": "эгоистичный"
+    },
+    {
+      "text": "on purpose",
+      "lemma": "on purpose",
+      "meaning": "because you want to, not by accident",
+      "ru": "нарочно"
+    },
+    {
+      "text": "enemy",
+      "lemma": "enemy",
+      "meaning": "a person you fight against",
+      "ru": "враг"
+    },
+    {
+      "text": "pajamas",
+      "lemma": "pajamas",
+      "meaning": "clothes for sleeping",
+      "ru": "пижама"
+    },
+    {
+      "text": "whispered",
+      "lemma": "whisper",
+      "meaning": "speak very quietly",
+      "ru": "прошептал"
+    },
+    {
+      "text": "take a turn",
+      "lemma": "take a turn",
+      "meaning": "do something after somebody else",
+      "ru": "сменить кого-то"
+    },
+    {
+      "text": "villain",
+      "lemma": "villain",
+      "meaning": "the bad person in a story",
+      "ru": "злодей"
+    },
+    {
+      "text": "suspect",
+      "lemma": "suspect",
+      "meaning": "think that something is probably true",
+      "ru": "подозревать"
+    },
+    {
+      "text": "strangers",
+      "lemma": "stranger",
+      "meaning": "a person you don't know",
+      "ru": "незнакомцы"
+    },
+    {
+      "text": "footsteps",
+      "lemma": "footstep",
+      "meaning": "the sound of somebody walking",
+      "ru": "шаги"
+    },
+    {
+      "text": "cuts me off",
+      "lemma": "cut somebody off",
+      "meaning": "drive too close in front of another car",
+      "ru": "подрезает меня"
+    },
+    {
+      "text": "jerk",
+      "lemma": "jerk",
+      "meaning": "a rude, unpleasant person",
+      "ru": "придурок"
+    },
+    {
+      "text": "satisfying",
+      "lemma": "satisfying",
+      "meaning": "giving you a good feeling",
+      "ru": "приятный"
+    }
+  ],
+  "retell_points": [
+    "My neighbor walked above my head every night",
+    "I wrote him a cold note and told everybody about him",
+    "I went upstairs in my pajamas and saw a baby",
+    "I walked the baby, and he fell asleep on the couch",
+    "Now I try to imagine the missing part of the story"
+  ],
+  "questions": [
+    "Have you ever been wrong about somebody? What changed your mind?",
+    "What do you do when a neighbor is too loud?",
+    "Why is it so easy to get angry at strangers?"
+  ]
+}

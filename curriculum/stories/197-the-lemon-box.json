@@ -1,0 +1,152 @@
+{
+  "id": "the-lemon-box",
+  "order": 197,
+  "title": "The Lemon Box",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "The environment. I thought I was good for the planet, until I lost a bet and had to live with all my trash for a week.",
+  "paragraphs": [
+    "I used to think I was pretty good for the planet. I carried a cloth bag, and I felt superior to everyone who didn't have one. Then I lost a bet with my sister, and I had to keep all my trash for a week.",
+    "The rules were simple. I could throw out food, and everything else stayed in my apartment with me.",
+    "On day one, I was curious. By day three, my kitchen looked like a recycling center after a storm. I'd ordered dinner twice, and each time it came in a bag, with a box inside the bag, and smaller boxes inside the box. One of them contained a single slice of lemon. I kept staring at that lemon box. Somebody designed it, somebody made it, a truck drove it across the country, and I used it for about four seconds.",
+    "By Sunday I had three enormous bags, and I live alone! I put them in the middle of the living room and sent my sister a picture. She wrote back, \"Where's your cloth bag?\" It was hanging on the door. It looked ridiculous.",
+    "So I changed a few things, and there was nothing heroic about it. I drink tap water. I eat at the actual restaurant, which is more fun anyway. I cut my trash roughly in half, and I can't say I've suffered.",
+    "But this is where I get a little cynical. It's convenient for big companies when we all feel guilty about our coffee cups, because guilty people don't ask questions. I didn't invent the lemon box. If it's cheaper to wrap a lemon in plastic than to leave it alone, then the problem is bigger than my personality. That takes legislation, real rules with real money attached.",
+    "At the same time, \"What can one person do?\" is a suspiciously comfortable question. I've used it myself, usually right before doing nothing. So now I try to hold on to both ideas. I do my part, because I don't want to be a hypocrite. And I vote, and I complain to companies, because my part is tiny.",
+    "I actually wrote to that restaurant about the lemon. I wasn't expecting a reply, but the owner called me. He said, \"Nobody asked for the box. We just never thought about it.\" They put the lemon in with the fish now. It's one box. But I have to admit, I was prouder of that than of three years with a cloth bag."
+  ],
+  "glossary": [
+    {
+      "text": "superior",
+      "lemma": "superior",
+      "meaning": "better than other people",
+      "ru": "выше других"
+    },
+    {
+      "text": "cloth",
+      "lemma": "cloth",
+      "meaning": "material that clothes are made of",
+      "ru": "ткань, тканевый"
+    },
+    {
+      "text": "bet",
+      "lemma": "bet",
+      "meaning": "an agreement where the loser has to pay or do something",
+      "ru": "пари"
+    },
+    {
+      "text": "recycling",
+      "lemma": "recycling",
+      "meaning": "using old paper, glass and plastic again",
+      "ru": "переработка"
+    },
+    {
+      "text": "contained",
+      "lemma": "contain",
+      "meaning": "have something inside",
+      "ru": "содержал"
+    },
+    {
+      "text": "slice",
+      "lemma": "slice",
+      "meaning": "a thin piece of food",
+      "ru": "ломтик"
+    },
+    {
+      "text": "enormous",
+      "lemma": "enormous",
+      "meaning": "very big",
+      "ru": "огромный"
+    },
+    {
+      "text": "ridiculous",
+      "lemma": "ridiculous",
+      "meaning": "very silly",
+      "ru": "нелепый"
+    },
+    {
+      "text": "heroic",
+      "lemma": "heroic",
+      "meaning": "very brave, like a hero",
+      "ru": "героический"
+    },
+    {
+      "text": "roughly",
+      "lemma": "roughly",
+      "meaning": "about, more or less",
+      "ru": "примерно"
+    },
+    {
+      "text": "cynical",
+      "lemma": "cynical",
+      "meaning": "believing that people only care about themselves",
+      "ru": "циничный"
+    },
+    {
+      "text": "convenient",
+      "lemma": "convenient",
+      "meaning": "easy and useful for somebody",
+      "ru": "удобный"
+    },
+    {
+      "text": "wrap",
+      "lemma": "wrap",
+      "meaning": "put paper or plastic around something",
+      "ru": "заворачивать"
+    },
+    {
+      "text": "legislation",
+      "lemma": "legislation",
+      "meaning": "laws",
+      "ru": "законодательство"
+    },
+    {
+      "text": "attached",
+      "lemma": "attached",
+      "meaning": "joined or connected",
+      "ru": "прикреплённый"
+    },
+    {
+      "text": "suspiciously",
+      "lemma": "suspiciously",
+      "meaning": "in a way that makes you think something is wrong",
+      "ru": "подозрительно"
+    },
+    {
+      "text": "hypocrite",
+      "lemma": "hypocrite",
+      "meaning": "a person who says one thing and does another",
+      "ru": "лицемер"
+    },
+    {
+      "text": "vote",
+      "lemma": "vote",
+      "meaning": "choose in an election",
+      "ru": "голосовать"
+    },
+    {
+      "text": "hold on to",
+      "lemma": "hold on to",
+      "meaning": "keep",
+      "ru": "держаться за"
+    },
+    {
+      "text": "tap water",
+      "lemma": "tap water",
+      "meaning": "water from the kitchen sink",
+      "ru": "вода из-под крана"
+    }
+  ],
+  "retell_points": [
+    "I lost a bet and kept my trash for a week",
+    "A tiny box held one slice of lemon",
+    "I changed a few simple things at home",
+    "I think companies and laws matter more than my cup",
+    "I wrote to the restaurant, and they dropped the box"
+  ],
+  "questions": [
+    "What would we find in your trash after one week?",
+    "Who should solve environmental problems: people, companies, or the government?",
+    "What's one convenient thing you'd find hard to give up?"
+  ]
+}

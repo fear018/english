@@ -1,0 +1,105 @@
+{
+  "id": "the-wrong-tool",
+  "order": 181,
+  "title": "The Wrong Tool",
+  "level": "B1",
+  "unit_id": "storytelling",
+  "summary": "A person who influenced you. When I was nine, I broke my grandfather's favorite radio with a butter knife, and he taught me something I use every day.",
+  "paragraphs": [
+    "If you ask me who had the biggest influence on my life, I won't say a famous person. I'll say my grandfather, and a broken radio.",
+    "He worked at a factory his whole life, and in the evenings he fixed things for the whole street. Radios, clocks, hair dryers, anything. His kitchen table always looked like somebody had dropped a robot on it.",
+    "When I was nine, I broke his favorite radio. I wanted to see where the voices came from, so I opened it with a butter knife. Then I heard his steps, and I swear my heart stopped. I was sure he'd yell.",
+    "He looked at the radio, he looked at the knife, and he said, \"Wrong tool.\" Then he went and got me a screwdriver.",
+    "We spent the whole weekend on it. He wouldn't fix it for me. Every time I asked, \"Is this right?\" he'd say, \"I don't know. What do you think?\" It drove me crazy! I was nine, I just wanted the answer. But on Sunday night, the thing suddenly started playing some old love song, and my grandmother came in and danced with him right there in the kitchen. I've never been so proud in my life.",
+    "It took me about twenty years to understand what he was doing. He knew exactly what was wrong with that radio. He could've fixed it in ten minutes. He gave me a whole weekend instead, because he thought my curiosity was worth more than his radio.",
+    "I work with young engineers now, and sometimes one of them comes to me with a problem I can solve in two minutes. It's so tempting to just say, \"Move over.\" But I try to sit on my hands and ask, \"What do you think?\" They hate it. I can see it in their faces, and it always makes me smile.",
+    "He died four years ago. People told me the grief would pass, and it did get quieter. But it comes back at funny moments, like when I hold a screwdriver.",
+    "I have the radio now. It's on my desk, and it only gets one station. I could probably fix that. I kind of don't want to."
+  ],
+  "glossary": [
+    {
+      "text": "influence",
+      "lemma": "influence",
+      "meaning": "the power to change how somebody thinks",
+      "ru": "влияние"
+    },
+    {
+      "text": "factory",
+      "lemma": "factory",
+      "meaning": "a building where things are made by machines",
+      "ru": "завод"
+    },
+    {
+      "text": "screwdriver",
+      "lemma": "screwdriver",
+      "meaning": "a tool for turning screws",
+      "ru": "отвёртка"
+    },
+    {
+      "text": "curiosity",
+      "lemma": "curiosity",
+      "meaning": "wanting to know or learn things",
+      "ru": "любопытство"
+    },
+    {
+      "text": "solve",
+      "lemma": "solve",
+      "meaning": "find the answer to a problem",
+      "ru": "решить"
+    },
+    {
+      "text": "tempting",
+      "lemma": "tempting",
+      "meaning": "making you want to do it",
+      "ru": "соблазнительно"
+    },
+    {
+      "text": "grief",
+      "lemma": "grief",
+      "meaning": "deep sadness after somebody dies",
+      "ru": "горе"
+    },
+    {
+      "text": "drove me crazy",
+      "lemma": "drive somebody crazy",
+      "meaning": "make somebody very annoyed",
+      "ru": "сводило меня с ума"
+    },
+    {
+      "text": "swear",
+      "lemma": "swear",
+      "meaning": "promise that something is true",
+      "ru": "клянусь"
+    },
+    {
+      "text": "steps",
+      "lemma": "step",
+      "meaning": "the sound of somebody walking",
+      "ru": "шаги"
+    },
+    {
+      "text": "tool",
+      "lemma": "tool",
+      "meaning": "a thing you use to fix or make something",
+      "ru": "инструмент"
+    },
+    {
+      "text": "station",
+      "lemma": "station",
+      "meaning": "a radio channel",
+      "ru": "станция"
+    }
+  ],
+  "retell_points": [
+    "My grandfather fixed things for the whole street",
+    "I opened his radio with a butter knife when I was nine",
+    "He gave me a screwdriver and made me find the answer myself",
+    "Now I do the same with young engineers",
+    "I keep his radio on my desk"
+  ],
+  "questions": [
+    "Who had a big influence on you when you were a kid? Tell one story about them.",
+    "Is it better to show people the answer or let them find it?",
+    "What object reminds you of somebody you love?"
+  ]
+}

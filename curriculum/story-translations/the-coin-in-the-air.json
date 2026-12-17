@@ -1,0 +1,746 @@
+{
+ "id": "the-coin-in-the-air",
+ "paragraphs": [
+  [
+   {
+    "text": "Three years ago I got the job offer I'd been dreaming about since college.",
+    "ru": "Три года назад мне предложили работу, о которой я мечтал с института.",
+    "words": {
+     "three": "три",
+     "years": "года",
+     "ago": "назад",
+     "i": "я",
+     "got": "предложили",
+     "job": "работу",
+     "offer": "предложили",
+     "i'd": "я",
+     "been": "(вспом. глагол)",
+     "dreaming": "мечтал",
+     "about": "о",
+     "since": "с",
+     "college": "института"
+    },
+    "phrases": [
+     {
+      "text": "job offer",
+      "ru": "предложение о работе"
+     },
+     {
+      "text": "dreaming about",
+      "ru": "мечтал о"
+     }
+    ]
+   },
+   {
+    "text": "It was a prestigious company, the salary was almost double, and they had a chef.",
+    "ru": "Компания престижная, зарплата почти вдвое больше, и у них был шеф-повар.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "prestigious": "престижный",
+     "company": "компания",
+     "salary": "зарплата",
+     "almost": "почти",
+     "double": "вдвое больше",
+     "and": "и",
+     "they": "у них",
+     "had": "был",
+     "chef": "шеф-повар"
+    },
+    "phrases": []
+   },
+   {
+    "text": "An actual chef!",
+    "ru": "Настоящий шеф-повар!",
+    "words": {
+     "actual": "настоящий",
+     "chef": "шеф-повар"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And for a week I couldn't sleep.",
+    "ru": "И неделю я не мог спать.",
+    "words": {
+     "and": "и",
+     "for": "для",
+     "week": "неделю",
+     "i": "я",
+     "couldn't": "не мог",
+     "sleep": "спать"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Everybody I asked had an immediate answer.",
+    "ru": "У всех, кого я спрашивал, ответ был мгновенный.",
+    "words": {
+     "everybody": "всех",
+     "i": "я",
+     "asked": "спрашивал",
+     "had": "был",
+     "immediate": "немедленный",
+     "answer": "ответ"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My parents said take it.",
+    "ru": "Родители сказали: соглашайся.",
+    "words": {
+     "my": "мой",
+     "parents": "родители",
+     "said": "сказали",
+     "take": "соглашайся",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My friends said, \"What's the dilemma?",
+    "ru": "Друзья сказали: «В чём дилемма?",
+    "words": {
+     "my": "мой",
+     "friends": "друзья",
+     "said": "сказали",
+     "what's": "в чём",
+     "dilemma": "дилемма"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Take it!\"",
+    "ru": "Соглашайся!»",
+    "words": {
+     "take": "соглашайся",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There was a clear consensus, and I was the only one voting against, and I couldn't even articulate why.",
+    "ru": "Общее мнение было однозначным, только я один голосовал против и даже не мог сформулировать почему.",
+    "words": {
+     "there": "было",
+     "was": "было",
+     "clear": "явное",
+     "consensus": "общее мнение",
+     "and": "и",
+     "i": "я",
+     "only": "только",
+     "one": "один",
+     "voting": "голосующий",
+     "against": "против",
+     "couldn't": "не мог",
+     "even": "даже",
+     "articulate": "сформулировать",
+     "why": "почему"
+    },
+    "phrases": [
+     {
+      "text": "the only one",
+      "ru": "единственный"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So I did what I always do, and I made a list.",
+    "ru": "Тогда я сделал то, что делаю всегда: составил список.",
+    "words": {
+     "so": "тогда",
+     "i": "я",
+     "did": "сделал",
+     "what": "что",
+     "always": "всегда",
+     "do": "сделал",
+     "and": "и",
+     "made": "сделал",
+     "list": "список"
+    },
+    "phrases": [
+     {
+      "text": "made a list",
+      "ru": "составил список"
+     }
+    ]
+   },
+   {
+    "text": "The advantages filled a whole page.",
+    "ru": "Преимущества заняли целую страницу.",
+    "words": {
+     "advantages": "преимущества",
+     "filled": "заняли",
+     "whole": "целую",
+     "page": "страницу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On the other side I'd written one line: \"I didn't laugh once.\"",
+    "ru": "На другой стороне я написал одну строчку: «Я ни разу не засмеялся».",
+    "words": {
+     "on": "на",
+     "other": "другой",
+     "side": "стороне",
+     "i'd": "я",
+     "written": "написал",
+     "one": "одну",
+     "line": "строчку",
+     "i": "я",
+     "didn't": "не",
+     "laugh": "засмеялся",
+     "once": "ни разу"
+    },
+    "phrases": [
+     {
+      "text": "on the other side",
+      "ru": "на другой стороне"
+     }
+    ]
+   },
+   {
+    "text": "I looked at that and had to think about what I meant.",
+    "ru": "Я посмотрел на это и задумался, что же я имел в виду.",
+    "words": {
+     "i": "я",
+     "looked": "посмотрел",
+     "at": "на",
+     "that": "это",
+     "and": "и",
+     "had": "было",
+     "to": "в",
+     "think": "подумать",
+     "about": "о",
+     "what": "что",
+     "meant": "имел в виду"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     }
+    ]
+   },
+   {
+    "text": "I'd spent a full day there, I'd met nine people, and every one of them was brilliant and polite, and not one of them had made a joke.",
+    "ru": "Я провёл там целый день, познакомился с девятью людьми, все до одного были блестящие и вежливые, и ни один не пошутил.",
+    "words": {
+     "i'd": "я",
+     "spent": "провёл",
+     "full": "целый",
+     "day": "день",
+     "there": "там",
+     "met": "познакомился с",
+     "nine": "девятью",
+     "people": "людьми",
+     "and": "и",
+     "every": "все",
+     "one": "один",
+     "of": "(частица)",
+     "them": "их",
+     "was": "были",
+     "brilliant": "блестящие",
+     "polite": "вежливые",
+     "not": "не",
+     "had": "были",
+     "made": "пошутил",
+     "joke": "шутку"
+    },
+    "phrases": [
+     {
+      "text": "every one of them",
+      "ru": "все до одного"
+     },
+     {
+      "text": "made a joke",
+      "ru": "пошутил"
+     }
+    ]
+   },
+   {
+    "text": "They all looked exhausted.",
+    "ru": "Все выглядели измотанными.",
+    "words": {
+     "they": "они",
+     "all": "все",
+     "looked": "выглядели",
+     "exhausted": "измотанный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "One guy told me, with obvious pride, that he'd answered emails from the delivery room while his wife was having a baby.",
+    "ru": "Один с явной гордостью рассказал мне, что отвечал на письма из родильной палаты, пока его жена рожала.",
+    "words": {
+     "one": "один",
+     "guy": "парень",
+     "told": "рассказал",
+     "me": "мне",
+     "with": "с",
+     "obvious": "явный",
+     "pride": "гордость",
+     "that": "что",
+     "he'd": "он",
+     "answered": "отвечал",
+     "emails": "письма",
+     "from": "из",
+     "delivery": "родильной",
+     "room": "палаты",
+     "while": "пока",
+     "his": "его",
+     "wife": "жена",
+     "was": "(вспом. глагол)",
+     "having": "рожала",
+     "baby": "ребёнка"
+    },
+    "phrases": [
+     {
+      "text": "having a baby",
+      "ru": "рожала"
+     },
+     {
+      "text": "delivery room",
+      "ru": "родильная палата"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Meanwhile, I had this small team at my old job, where the coffee was terrible and the projects were modest, but somebody made me laugh every single morning.",
+    "ru": "А на старой работе у меня была маленькая команда, ужасный кофе и скромные проекты, но каждое утро меня кто-нибудь смешил.",
+    "words": {
+     "meanwhile": "а между тем",
+     "i": "у меня",
+     "had": "была",
+     "this": "это",
+     "small": "маленькая",
+     "team": "команда",
+     "at": "на",
+     "my": "мой",
+     "old": "старой",
+     "job": "работе",
+     "where": "где",
+     "coffee": "кофе",
+     "was": "была",
+     "terrible": "ужасный",
+     "and": "и",
+     "projects": "проекты",
+     "were": "были",
+     "modest": "скромный",
+     "but": "но",
+     "somebody": "кто-нибудь",
+     "made": "была",
+     "me": "меня",
+     "laugh": "смеяться",
+     "every": "каждое",
+     "single": "каждое",
+     "morning": "утро"
+    },
+    "phrases": [
+     {
+      "text": "every single morning",
+      "ru": "каждое утро"
+     },
+     {
+      "text": "made me laugh",
+      "ru": "смешил меня"
+     }
+    ]
+   },
+   {
+    "text": "How do you put that in a spreadsheet?",
+    "ru": "Как занести это в таблицу?",
+    "words": {
+     "how": "как",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "put": "занести",
+     "that": "это",
+     "in": "в",
+     "spreadsheet": "таблицу"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "My sister was the one who got through to me.",
+    "ru": "Достучалась до меня сестра.",
+    "words": {
+     "my": "мой",
+     "sister": "сестра",
+     "was": "(вспом. глагол)",
+     "one": "один",
+     "who": "кто",
+     "got": "достучалась",
+     "through": "достучалась",
+     "to": "до",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "got through to",
+      "ru": "достучалась до"
+     }
+    ]
+   },
+   {
+    "text": "She said, \"Flip a coin.\" I told her that was ridiculous, that you can't make a life decision with a coin.",
+    "ru": "Она сказала: «Подбрось монетку». Я ответил, что это нелепо, что нельзя решать судьбу монеткой.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "flip": "подбросить",
+     "coin": "монетку",
+     "i": "я",
+     "told": "сказала",
+     "her": "её",
+     "that": "это",
+     "was": "был",
+     "ridiculous": "нелепый",
+     "you": "ты",
+     "can't": "нельзя",
+     "make": "принять",
+     "life": "жизненное",
+     "decision": "решение",
+     "with": "с"
+    },
+    "phrases": [
+     {
+      "text": "flip a coin",
+      "ru": "подбросить монетку"
+     },
+     {
+      "text": "make a life decision",
+      "ru": "принять решение"
+     }
+    ]
+   },
+   {
+    "text": "She said, \"It's not going to decide.",
+    "ru": "Она сказала: «Она ничего не решит.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "it's": "она",
+     "not": "не",
+     "going": "(вспом. глагол)",
+     "to": "(частица)",
+     "decide": "решит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Just notice what you're hoping for while it's in the air.\"",
+    "ru": "Просто заметь, на что ты надеешься, пока она в воздухе».",
+    "words": {
+     "just": "просто",
+     "notice": "заметь",
+     "what": "что",
+     "you're": "ты",
+     "hoping": "надеешься",
+     "for": "на",
+     "while": "пока",
+     "it's": "она",
+     "in": "в",
+     "air": "воздухе"
+    },
+    "phrases": [
+     {
+      "text": "hoping for",
+      "ru": "надеешься на"
+     },
+     {
+      "text": "in the air",
+      "ru": "в воздухе"
+     }
+    ]
+   },
+   {
+    "text": "I flipped it.",
+    "ru": "Я подбросил.",
+    "words": {
+     "i": "я",
+     "flipped": "подбросил",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I was hoping so hard to stay that I never even checked how it landed.",
+    "ru": "И так сильно надеялся остаться, что даже не посмотрел, как она упала.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "was": "был",
+     "hoping": "надеялся",
+     "so": "так",
+     "hard": "сильно",
+     "to": "(частица)",
+     "stay": "остаться",
+     "that": "что",
+     "never": "не",
+     "even": "даже",
+     "checked": "посмотрел",
+     "how": "как",
+     "it": "она",
+     "landed": "упала"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I turned them down.",
+    "ru": "Я им отказал.",
+    "words": {
+     "i": "я",
+     "turned": "отказал",
+     "them": "им",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "turned them down",
+      "ru": "отказал им"
+     }
+    ]
+   },
+   {
+    "text": "I won't pretend I've never had doubts.",
+    "ru": "Не буду делать вид, что никогда не сомневался.",
+    "words": {
+     "i": "я",
+     "won't": "не",
+     "pretend": "притворяться",
+     "i've": "я",
+     "never": "никогда",
+     "had": "(вспом. глагол)",
+     "doubts": "сомнения"
+    },
+    "phrases": [
+     {
+      "text": "had doubts",
+      "ru": "сомневался"
+     }
+    ]
+   },
+   {
+    "text": "When I saw what apartments cost last year, believe me, I did the math again.",
+    "ru": "Когда в прошлом году я увидел, сколько стоят квартиры, поверьте, я всё пересчитал.",
+    "words": {
+     "when": "когда",
+     "i": "я",
+     "saw": "увидел",
+     "what": "что",
+     "apartments": "квартиры",
+     "cost": "стоят",
+     "last": "в прошлом",
+     "year": "году",
+     "believe": "поверьте",
+     "me": "мне",
+     "did": "(вспом. глагол)",
+     "math": "расчёты",
+     "again": "снова"
+    },
+    "phrases": [
+     {
+      "text": "did the math",
+      "ru": "посчитал"
+     },
+     {
+      "text": "believe me",
+      "ru": "поверьте"
+     }
+    ]
+   },
+   {
+    "text": "And I'd never tell somebody with three kids and a mortgage to follow their heart.",
+    "ru": "И я никогда не скажу человеку с тремя детьми и ипотекой слушать своё сердце.",
+    "words": {
+     "and": "и",
+     "i'd": "я",
+     "never": "никогда",
+     "tell": "скажу",
+     "somebody": "человеку",
+     "with": "с",
+     "three": "тремя",
+     "kids": "детьми",
+     "mortgage": "ипотека",
+     "to": "(частица)",
+     "follow": "следовать",
+     "their": "их",
+     "heart": "сердце"
+    },
+    "phrases": [
+     {
+      "text": "follow their heart",
+      "ru": "слушать своё сердце"
+     }
+    ]
+   },
+   {
+    "text": "Being able to say no to money is a privilege, and people who forget that give terrible advice.",
+    "ru": "Возможность отказаться от денег — это привилегия, и те, кто об этом забывает, дают ужасные советы.",
+    "words": {
+     "being": "возможность",
+     "able": "возможность",
+     "to": "(частица)",
+     "say": "сказать",
+     "no": "нет",
+     "money": "денег",
+     "is": "это",
+     "privilege": "привилегия",
+     "and": "и",
+     "people": "те",
+     "who": "кто",
+     "forget": "забывает",
+     "that": "это",
+     "give": "дают",
+     "terrible": "ужасные",
+     "advice": "советы"
+    },
+    "phrases": [
+     {
+      "text": "being able to",
+      "ru": "возможность"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "But I do think we trust lists a little too much.",
+    "ru": "Но я правда считаю, что мы слишком доверяем спискам.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "do": "(вспом. глагол)",
+     "think": "считаю",
+     "we": "мы",
+     "trust": "доверяем",
+     "lists": "спискам",
+     "little": "немного",
+     "too": "слишком",
+     "much": "слишком"
+    },
+    "phrases": [
+     {
+      "text": "too much",
+      "ru": "слишком"
+     }
+    ]
+   },
+   {
+    "text": "A list treats every line as equal, and they never are.",
+    "ru": "Для списка все строки равны, а равны они не бывают.",
+    "words": {
+     "list": "списка",
+     "treats": "считает",
+     "every": "все",
+     "line": "строки",
+     "as": "как",
+     "equal": "равны",
+     "and": "а",
+     "they": "они",
+     "never": "не",
+     "are": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sometimes one sentence outweighs the whole page.",
+    "ru": "Иногда одна фраза перевешивает целую страницу.",
+    "words": {
+     "sometimes": "иногда",
+     "one": "одна",
+     "sentence": "фраза",
+     "outweighs": "перевешивает",
+     "whole": "целую",
+     "page": "страницу"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The company's still doing great, as far as I know.",
+    "ru": "У компании, насколько я знаю, по-прежнему всё отлично.",
+    "words": {
+     "company's": "компании",
+     "still": "по-прежнему",
+     "doing": "идут дела",
+     "great": "отлично",
+     "as": "насколько",
+     "far": "насколько",
+     "i": "я",
+     "know": "знаю"
+    },
+    "phrases": [
+     {
+      "text": "as far as I know",
+      "ru": "насколько я знаю"
+     },
+     {
+      "text": "doing great",
+      "ru": "всё отлично"
+     }
+    ]
+   },
+   {
+    "text": "I kept the offer letter.",
+    "ru": "Письмо с предложением я сохранил.",
+    "words": {
+     "i": "я",
+     "kept": "сохранил",
+     "offer": "предложением",
+     "letter": "письмо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's in my desk drawer, under the takeout menus, and every now and then I come across it while I'm deciding what to eat.",
+    "ru": "Оно лежит в ящике стола, под меню доставки, и время от времени я натыкаюсь на него, когда решаю, что поесть.",
+    "words": {
+     "it's": "оно",
+     "in": "в",
+     "my": "мой",
+     "desk": "стола",
+     "drawer": "ящике",
+     "under": "под",
+     "takeout": "еда навынос",
+     "menus": "меню",
+     "and": "и",
+     "every": "каждый",
+     "now": "что",
+     "then": "потом",
+     "i": "я",
+     "come": "натыкаюсь",
+     "across": "на",
+     "it": "оно",
+     "while": "время",
+     "i'm": "я",
+     "deciding": "решаю",
+     "what": "что",
+     "to": "в",
+     "eat": "поесть"
+    },
+    "phrases": [
+     {
+      "text": "every now and then",
+      "ru": "время от времени"
+     },
+     {
+      "text": "come across",
+      "ru": "натыкаюсь на"
+     }
+    ]
+   }
+  ]
+ ]
+}

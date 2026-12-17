@@ -1,0 +1,1018 @@
+{
+ "id": "the-three-word-guy",
+ "paragraphs": [
+  [
+   {
+    "text": "You know what my problem is?",
+    "ru": "Знаете, в чём моя проблема?",
+    "words": {
+     "you": "ты",
+     "know": "знаете",
+     "what": "что",
+     "my": "моя",
+     "problem": "проблема",
+     "is": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I answer everything in three words.",
+    "ru": "Я на всё отвечаю тремя словами.",
+    "words": {
+     "i": "я",
+     "answer": "отвечаю",
+     "everything": "всё",
+     "in": "на",
+     "three": "три",
+     "words": "словами"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"How was your weekend?\"",
+    "ru": "«Как выходные?»",
+    "words": {
+     "how": "как",
+     "was": "(вспом. глагол)",
+     "your": "твой",
+     "weekend": "выходные"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Good, thanks.",
+    "ru": "Хорошо, спасибо.",
+    "words": {
+     "good": "хорошо",
+     "thanks": "спасибо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"How's the project going?\"",
+    "ru": "«Как проект?»",
+    "words": {
+     "how's": "как",
+     "project": "проект",
+     "going": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's going fine.",
+    "ru": "Идёт нормально.",
+    "words": {
+     "it's": "идёт",
+     "going": "идёт",
+     "fine": "нормально"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And that's it.",
+    "ru": "И всё.",
+    "words": {
+     "and": "и",
+     "that's": "всё",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Conversation over.",
+    "ru": "Разговор окончен.",
+    "words": {
+     "conversation": "разговор",
+     "over": "(частица)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "For years, I honestly thought that was normal.",
+    "ru": "Много лет я честно думал, что это нормально.",
+    "words": {
+     "for": "для",
+     "years": "лет",
+     "i": "я",
+     "honestly": "честно",
+     "thought": "думал",
+     "that": "это",
+     "was": "был",
+     "normal": "нормально"
+    },
+    "phrases": [
+     {
+      "text": "for years",
+      "ru": "много лет"
+     }
+    ]
+   },
+   {
+    "text": "I write code for a living, so I figured, who cares how I talk?",
+    "ru": "Я зарабатываю тем, что пишу код, вот и решил: кому какое дело, как я говорю?",
+    "words": {
+     "i": "я",
+     "write": "пишу",
+     "code": "код",
+     "for": "для",
+     "living": "жизнь",
+     "so": "так",
+     "figured": "решил, подумал",
+     "who": "кто",
+     "cares": "волнует",
+     "how": "как",
+     "talk": "говорю"
+    },
+    "phrases": [
+     {
+      "text": "for a living",
+      "ru": "чтобы зарабатывать на жизнь"
+     },
+     {
+      "text": "who cares",
+      "ru": "кому какое дело"
+     }
+    ]
+   },
+   {
+    "text": "The work speaks for itself, right?",
+    "ru": "Работа ведь говорит сама за себя, правда?",
+    "words": {
+     "work": "работа",
+     "speaks": "говорит",
+     "for": "за",
+     "itself": "само",
+     "right": "правда"
+    },
+    "phrases": [
+     {
+      "text": "speaks for itself",
+      "ru": "говорит сама за себя"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Well, no.",
+    "ru": "Ну, нет.",
+    "words": {
+     "well": "ну",
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It doesn't. And I found that out in an elevator.",
+    "ru": "Не говорит. И узнал я об этом в лифте.",
+    "words": {
+     "it": "этом",
+     "doesn't": "не",
+     "and": "и",
+     "i": "я",
+     "found": "узнал",
+     "that": "этом",
+     "out": "(частица)",
+     "in": "в",
+     "elevator": "лифте"
+    },
+    "phrases": [
+     {
+      "text": "found that out",
+      "ru": "узнал это"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So this was a couple of years ago.",
+    "ru": "Было это пару лет назад.",
+    "words": {
+     "so": "так",
+     "this": "это",
+     "was": "было",
+     "couple": "пару",
+     "of": "(частица)",
+     "years": "лет",
+     "ago": "назад"
+    },
+    "phrases": [
+     {
+      "text": "a couple of",
+      "ru": "пара"
+     }
+    ]
+   },
+   {
+    "text": "I'd just spent three months on this one project, and it was brutal.",
+    "ru": "Я как раз потратил три месяца на один проект, и это было жёстко.",
+    "words": {
+     "i'd": "я",
+     "just": "просто",
+     "spent": "потратил",
+     "three": "три",
+     "months": "месяца",
+     "on": "на",
+     "this": "это",
+     "one": "один",
+     "project": "проект",
+     "and": "и",
+     "it": "это",
+     "was": "было",
+     "brutal": "жёсткий, зверски тяжёлый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Our app used to take, like, nine seconds to load, and I got it down to one.",
+    "ru": "Наше приложение раньше грузилось секунд девять, а я сократил это до одной.",
+    "words": {
+     "our": "наше",
+     "app": "приложение",
+     "used": "раньше",
+     "to": "до",
+     "take": "занимать",
+     "like": "где-то",
+     "nine": "девять",
+     "seconds": "секунд",
+     "load": "загрузиться",
+     "and": "а",
+     "i": "я",
+     "got": "сократил",
+     "it": "это",
+     "down": "(частица)",
+     "one": "одной"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше"
+     },
+     {
+      "text": "got it down to",
+      "ru": "сократил до"
+     }
+    ]
+   },
+   {
+    "text": "Nights, weekends, way too much coffee.",
+    "ru": "Ночи, выходные, слишком много кофе.",
+    "words": {
+     "nights": "ночи",
+     "weekends": "выходные",
+     "way": "слишком",
+     "too": "слишком",
+     "much": "много",
+     "coffee": "кофе"
+    },
+    "phrases": [
+     {
+      "text": "way too much",
+      "ru": "слишком много"
+     }
+    ]
+   },
+   {
+    "text": "I was really proud of it.",
+    "ru": "Я очень этим гордился.",
+    "words": {
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "really": "очень",
+     "proud": "гордый",
+     "of": "(частица)",
+     "it": "этим"
+    },
+    "phrases": [
+     {
+      "text": "proud of",
+      "ru": "горжусь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "And one morning I get in the elevator, and the head of the company walks in.",
+    "ru": "И вот однажды утром захожу я в лифт, а следом заходит глава компании.",
+    "words": {
+     "and": "и",
+     "one": "однажды",
+     "morning": "утром",
+     "i": "я",
+     "get": "захожу",
+     "in": "в",
+     "elevator": "лифт",
+     "head": "глава",
+     "of": "(частица)",
+     "company": "компании",
+     "walks": "заходит"
+    },
+    "phrases": [
+     {
+      "text": "one morning",
+      "ru": "однажды утром"
+     },
+     {
+      "text": "get in",
+      "ru": "захожу"
+     }
+    ]
+   },
+   {
+    "text": "Just the two of us.",
+    "ru": "Только мы вдвоём.",
+    "words": {
+     "just": "только",
+     "two": "вдвоём",
+     "of": "(частица)",
+     "us": "мы"
+    },
+    "phrases": [
+     {
+      "text": "the two of us",
+      "ru": "мы вдвоём"
+     }
+    ]
+   },
+   {
+    "text": "He smiles and goes, \"So, what have you been working on?\"",
+    "ru": "Он улыбается и говорит: «Ну, над чем работаешь?»",
+    "words": {
+     "he": "он",
+     "smiles": "улыбается",
+     "and": "и",
+     "goes": "говорит",
+     "so": "ну",
+     "what": "что",
+     "have": "есть",
+     "you": "ты",
+     "been": "(вспом. глагол)",
+     "working": "работаешь",
+     "on": "над"
+    },
+    "phrases": [
+     {
+      "text": "working on",
+      "ru": "работать над"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That's the dream question, right?",
+    "ru": "Вопрос мечты, правда?",
+    "words": {
+     "that's": "это",
+     "dream": "мечты",
+     "question": "вопрос",
+     "right": "правда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Three months of my life, and somebody finally asks.",
+    "ru": "Три месяца моей жизни, и наконец кто-то спрашивает.",
+    "words": {
+     "three": "три",
+     "months": "месяца",
+     "of": "(частица)",
+     "my": "мой",
+     "life": "жизни",
+     "and": "и",
+     "somebody": "кто-то",
+     "finally": "наконец",
+     "asks": "спрашивает"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And you know what I said?",
+    "ru": "И знаете, что я сказал?",
+    "words": {
+     "and": "и",
+     "you": "ты",
+     "know": "знаете",
+     "what": "что",
+     "i": "я",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Just some bugs.\"",
+    "ru": "«Да так, баги».",
+    "words": {
+     "just": "просто",
+     "some": "кое-какие",
+     "bugs": "баги"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Just some bugs!",
+    "ru": "Да так, баги!",
+    "words": {
+     "just": "просто",
+     "some": "кое-какие",
+     "bugs": "баги"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He nodded, looked at his phone, and got off on the fifth floor.",
+    "ru": "Он кивнул, посмотрел в телефон и вышел на пятом этаже.",
+    "words": {
+     "he": "он",
+     "nodded": "кивнул",
+     "looked": "посмотрел",
+     "at": "на",
+     "his": "его",
+     "phone": "телефон",
+     "and": "и",
+     "got": "вышел",
+     "off": "(частица)",
+     "on": "на",
+     "fifth": "пятом",
+     "floor": "этаже"
+    },
+    "phrases": [
+     {
+      "text": "got off",
+      "ru": "вышел"
+     }
+    ]
+   },
+   {
+    "text": "I stood there thinking, \"What is wrong with you?\"",
+    "ru": "А я стоял и думал: «Да что с тобой не так?»",
+    "words": {
+     "i": "я",
+     "stood": "стоял",
+     "there": "там",
+     "thinking": "думал",
+     "what": "что",
+     "is": "(вспом. глагол)",
+     "wrong": "не так",
+     "with": "с",
+     "you": "ты"
+    },
+    "phrases": [
+     {
+      "text": "what is wrong with you",
+      "ru": "что с тобой не так"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "But here's the part that really got me.",
+    "ru": "Но вот что меня по-настоящему задело.",
+    "words": {
+     "but": "но",
+     "here's": "вот",
+     "part": "часть",
+     "that": "что",
+     "really": "по-настоящему",
+     "got": "задело",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "got me",
+      "ru": "задело меня"
+     }
+    ]
+   },
+   {
+    "text": "That same week, a guy on my team gave a little talk about a button he'd moved.",
+    "ru": "На той же неделе парень из моей команды выступил с небольшим рассказом о кнопке, которую он передвинул.",
+    "words": {
+     "that": "это",
+     "same": "же",
+     "week": "неделе",
+     "guy": "парень",
+     "on": "на",
+     "my": "мой",
+     "team": "команды",
+     "gave": "выступил с",
+     "little": "небольшим",
+     "talk": "рассказом",
+     "about": "о",
+     "button": "кнопке",
+     "he'd": "он",
+     "moved": "передвинул"
+    },
+    "phrases": [
+     {
+      "text": "gave a little talk",
+      "ru": "выступил с небольшим рассказом"
+     }
+    ]
+   },
+   {
+    "text": "I'm serious, a button.",
+    "ru": "Я серьёзно: о кнопке.",
+    "words": {
+     "i'm": "я",
+     "serious": "серьёзно",
+     "button": "кнопке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But he told it like a story.",
+    "ru": "Но рассказал он это как историю.",
+    "words": {
+     "but": "но",
+     "he": "он",
+     "told": "рассказал",
+     "it": "это",
+     "like": "как",
+     "story": "историю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There was this woman who kept calling support, almost crying, because she couldn't find where to pay.",
+    "ru": "Была одна женщина, которая постоянно звонила в поддержку и чуть не плакала, потому что не могла найти, где платить.",
+    "words": {
+     "there": "там",
+     "was": "была",
+     "this": "это",
+     "woman": "женщина",
+     "who": "которая",
+     "kept": "постоянно",
+     "calling": "звонила",
+     "support": "поддержка",
+     "almost": "чуть не",
+     "crying": "плача",
+     "because": "потому что",
+     "she": "она",
+     "couldn't": "не могла",
+     "find": "найти",
+     "where": "где",
+     "to": "в",
+     "pay": "платить"
+    },
+    "phrases": [
+     {
+      "text": "kept calling",
+      "ru": "постоянно звонила"
+     }
+    ]
+   },
+   {
+    "text": "So he moved the button, and she called back just to say thank you.",
+    "ru": "И он передвинул кнопку, а она перезвонила, просто чтобы сказать спасибо.",
+    "words": {
+     "so": "чтобы",
+     "he": "он",
+     "moved": "передвинул",
+     "button": "кнопку",
+     "and": "и",
+     "she": "она",
+     "called": "перезвонила",
+     "back": "обратно",
+     "just": "просто",
+     "to": "чтобы",
+     "say": "сказать",
+     "thank": "спасибо",
+     "you": "ты"
+    },
+    "phrases": [
+     {
+      "text": "called back",
+      "ru": "перезвонила"
+     }
+    ]
+   },
+   {
+    "text": "People loved it.",
+    "ru": "Людям очень понравилось.",
+    "words": {
+     "people": "людям",
+     "loved": "понравилось",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I loved it, and I was kind of mad about it, too.",
+    "ru": "Мне тоже очень понравилось, и меня это даже немного злило.",
+    "words": {
+     "i": "мне",
+     "loved": "понравилось",
+     "it": "это",
+     "and": "и",
+     "was": "был",
+     "kind": "немного",
+     "of": "(частица)",
+     "mad": "злило",
+     "about": "о",
+     "too": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "немного"
+     },
+     {
+      "text": "mad about",
+      "ru": "злился из-за"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "At first I thought, \"That's so unfair.",
+    "ru": "Сначала я подумал: «Как несправедливо.",
+    "words": {
+     "at": "на",
+     "first": "сначала",
+     "i": "я",
+     "thought": "подумал",
+     "that's": "это",
+     "so": "как",
+     "unfair": "несправедливо"
+    },
+    "phrases": [
+     {
+      "text": "at first",
+      "ru": "сначала"
+     }
+    ]
+   },
+   {
+    "text": "He's just good at talking.\"",
+    "ru": "Он просто умеет говорить».",
+    "words": {
+     "he's": "он",
+     "just": "просто",
+     "good": "умеет",
+     "at": "на",
+     "talking": "говорить"
+    },
+    "phrases": [
+     {
+      "text": "good at",
+      "ru": "хорошо умеет"
+     }
+    ]
+   },
+   {
+    "text": "But the more I thought about it, the more I realized he wasn't showing off.",
+    "ru": "Но чем больше я об этом думал, тем яснее понимал, что он не хвастался.",
+    "words": {
+     "but": "но",
+     "more": "больше",
+     "i": "я",
+     "thought": "думал",
+     "about": "об",
+     "it": "он",
+     "realized": "понимал",
+     "he": "он",
+     "wasn't": "не",
+     "showing": "хвастался",
+     "off": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "showing off",
+      "ru": "хвастался"
+     },
+     {
+      "text": "the more I thought",
+      "ru": "чем больше я думал"
+     }
+    ]
+   },
+   {
+    "text": "He just told us why it mattered.",
+    "ru": "Он просто рассказал нам, почему это важно.",
+    "words": {
+     "he": "он",
+     "just": "просто",
+     "told": "рассказал",
+     "us": "нам",
+     "why": "почему",
+     "it": "это",
+     "mattered": "иметь значение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I never did that.",
+    "ru": "Я так никогда не делал.",
+    "words": {
+     "i": "я",
+     "never": "никогда",
+     "did": "делал",
+     "that": "так"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I expected people to guess.",
+    "ru": "Я ждал, что люди догадаются сами.",
+    "words": {
+     "i": "я",
+     "expected": "ожидал",
+     "people": "люди",
+     "to": "(частица)",
+     "guess": "догадаются"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And I think a lot of us do this.",
+    "ru": "И, по-моему, многие из нас так делают.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "think": "думаю",
+     "lot": "многие",
+     "of": "из",
+     "us": "нас",
+     "do": "делать",
+     "this": "это"
+    },
+    "phrases": [
+     {
+      "text": "a lot of us",
+      "ru": "многие из нас"
+     }
+    ]
+   },
+   {
+    "text": "We say, \"Oh, it's nothing special,\" and we think we're being modest.",
+    "ru": "Мы говорим: «Да ничего особенного», и нам кажется, что это скромность.",
+    "words": {
+     "we": "мы",
+     "say": "говорим",
+     "oh": "да",
+     "it's": "это",
+     "nothing": "ничего",
+     "special": "особенного",
+     "and": "и",
+     "think": "кажется",
+     "we're": "мы",
+     "being": "что",
+     "modest": "скромный"
+    },
+    "phrases": [
+     {
+      "text": "nothing special",
+      "ru": "ничего особенного"
+     }
+    ]
+   },
+   {
+    "text": "But if you ask me, it's not always modesty.",
+    "ru": "Но, как по мне, это не всегда скромность.",
+    "words": {
+     "but": "но",
+     "if": "если",
+     "you": "ты",
+     "ask": "спроси",
+     "me": "мне",
+     "it's": "это",
+     "not": "не",
+     "always": "всегда",
+     "modesty": "скромность"
+    },
+    "phrases": [
+     {
+      "text": "if you ask me",
+      "ru": "как по мне"
+     }
+    ]
+   },
+   {
+    "text": "Sometimes it's just easier.",
+    "ru": "Иногда так просто легче.",
+    "words": {
+     "sometimes": "иногда",
+     "it's": "просто",
+     "just": "просто",
+     "easier": "легче"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If you don't say much, you can't say anything stupid.",
+    "ru": "Если мало говоришь, не скажешь ничего глупого.",
+    "words": {
+     "if": "если",
+     "you": "ты",
+     "don't": "не",
+     "say": "скажешь",
+     "much": "много",
+     "can't": "не",
+     "anything": "ничего",
+     "stupid": "глупого"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So now I have one little rule: I'm not allowed to stop after the first sentence.",
+    "ru": "Поэтому теперь у меня есть одно маленькое правило: мне нельзя останавливаться после первого предложения.",
+    "words": {
+     "so": "поэтому",
+     "now": "теперь",
+     "i": "мне",
+     "have": "есть",
+     "one": "одно",
+     "little": "маленькое",
+     "rule": "правило",
+     "i'm": "мне",
+     "not": "не",
+     "allowed": "разрешено",
+     "to": "(частица)",
+     "stop": "останавливаться",
+     "after": "после",
+     "first": "первого",
+     "sentence": "предложения"
+    },
+    "phrases": [
+     {
+      "text": "not allowed to",
+      "ru": "нельзя"
+     }
+    ]
+   },
+   {
+    "text": "If somebody asks about my weekend, I don't say \"good.\"",
+    "ru": "Если кто-то спрашивает про выходные, я не говорю «хорошо».",
+    "words": {
+     "if": "если",
+     "somebody": "кто-то",
+     "asks": "спрашивает",
+     "about": "про",
+     "my": "мой",
+     "weekend": "выходные",
+     "i": "я",
+     "don't": "не",
+     "say": "говорю",
+     "good": "хорошо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I say, \"Good, but I tried to fix my own sink, and now I need a new kitchen floor.\"",
+    "ru": "Я говорю: «Хорошо, но я попробовал сам починить раковину, и теперь мне нужен новый пол на кухне».",
+    "words": {
+     "i": "я",
+     "say": "говорю",
+     "good": "хорошо",
+     "but": "но",
+     "tried": "попробовал",
+     "to": "на",
+     "fix": "починить",
+     "my": "мой",
+     "own": "собственную",
+     "sink": "раковина",
+     "and": "и",
+     "now": "теперь",
+     "need": "нужен",
+     "new": "новый",
+     "kitchen": "кухне",
+     "floor": "пол"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And suddenly we're actually talking.",
+    "ru": "И вдруг мы по-настоящему разговариваем.",
+    "words": {
+     "and": "и",
+     "suddenly": "вдруг",
+     "we're": "мы",
+     "actually": "по-настоящему",
+     "talking": "разговариваем"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I still get it wrong sometimes.",
+    "ru": "У меня до сих пор иногда не получается.",
+    "words": {
+     "i": "у меня",
+     "still": "до сих пор",
+     "get": "не",
+     "it": "это",
+     "wrong": "неправильно",
+     "sometimes": "иногда"
+    },
+    "phrases": [
+     {
+      "text": "get it wrong",
+      "ru": "ошибаюсь, не получается"
+     }
+    ]
+   },
+   {
+    "text": "I'm still pretty quiet.",
+    "ru": "Я по-прежнему довольно молчаливый.",
+    "words": {
+     "i'm": "я",
+     "still": "по-прежнему",
+     "pretty": "довольно",
+     "quiet": "молчаливый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But a few months ago I ran into the same boss, in the same elevator, and he asked me the same question.",
+    "ru": "Но несколько месяцев назад я столкнулся с тем же начальником в том же лифте, и он задал мне тот же вопрос.",
+    "words": {
+     "but": "но",
+     "few": "несколько",
+     "months": "месяцев",
+     "ago": "назад",
+     "i": "я",
+     "ran": "столкнулся",
+     "into": "в",
+     "same": "тот же",
+     "boss": "начальником",
+     "in": "в",
+     "elevator": "лифте",
+     "and": "и",
+     "he": "он",
+     "asked": "задал",
+     "me": "мне",
+     "question": "вопрос"
+    },
+    "phrases": [
+     {
+      "text": "ran into",
+      "ru": "столкнулся с"
+     }
+    ]
+   },
+   {
+    "text": "And this time, I was still talking when we got to the fifth floor.",
+    "ru": "И на этот раз, когда мы доехали до пятого этажа, я всё ещё говорил.",
+    "words": {
+     "and": "и",
+     "this": "этот",
+     "time": "раз",
+     "i": "я",
+     "was": "был",
+     "still": "всё ещё",
+     "talking": "говорил",
+     "when": "когда",
+     "we": "мы",
+     "got": "доехали",
+     "to": "на",
+     "fifth": "пятого",
+     "floor": "этажа"
+    },
+    "phrases": [
+     {
+      "text": "this time",
+      "ru": "на этот раз"
+     },
+     {
+      "text": "got to",
+      "ru": "доехали до"
+     }
+    ]
+   },
+   {
+    "text": "He held the door open so I could finish.",
+    "ru": "Он придержал дверь, чтобы я мог закончить.",
+    "words": {
+     "he": "он",
+     "held": "придержал",
+     "door": "дверь",
+     "open": "открытой",
+     "so": "чтобы",
+     "i": "я",
+     "could": "мог",
+     "finish": "закончить"
+    },
+    "phrases": [
+     {
+      "text": "held the door open",
+      "ru": "придержал дверь"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,740 @@
+{
+ "id": "who-died",
+ "paragraphs": [
+  [
+   {
+    "text": "I had a best friend named Adam.",
+    "ru": "У меня был лучший друг, Адам.",
+    "words": {
+     "i": "у меня",
+     "had": "был",
+     "best": "лучший",
+     "friend": "друг",
+     "named": "по имени",
+     "adam": "Адам"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We lived on the same street, we sat at the same desk in school, and we once shared one bicycle for an entire summer.",
+    "ru": "Мы жили на одной улице, сидели в школе за одной партой и однажды целое лето делили один велосипед на двоих.",
+    "words": {
+     "we": "мы",
+     "lived": "жили",
+     "on": "на",
+     "same": "одной",
+     "street": "улице",
+     "sat": "сидели",
+     "at": "на",
+     "desk": "партой",
+     "in": "в",
+     "school": "школе",
+     "and": "и",
+     "once": "однажды",
+     "shared": "делили",
+     "one": "один",
+     "bicycle": "велосипед",
+     "for": "на",
+     "entire": "весь, целый",
+     "summer": "лето"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I thought we'd talk every day until we died.",
+    "ru": "Я думал, мы будем разговаривать каждый день до самой смерти.",
+    "words": {
+     "i": "я",
+     "thought": "думал",
+     "we'd": "мы будем",
+     "talk": "разговаривать",
+     "every": "каждый",
+     "day": "день",
+     "until": "до",
+     "we": "мы",
+     "died": "умрём"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And then nothing happened.",
+    "ru": "А потом ничего не случилось.",
+    "words": {
+     "and": "а",
+     "then": "потом",
+     "nothing": "ничего",
+     "happened": "случилось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I mean it, nothing!",
+    "ru": "Серьёзно, ничего!",
+    "words": {
+     "i": "я",
+     "mean": "серьёзно",
+     "it": "это",
+     "nothing": "ничего"
+    },
+    "phrases": [
+     {
+      "text": "I mean it",
+      "ru": "серьёзно"
+     }
+    ]
+   },
+   {
+    "text": "There was no big fight.",
+    "ru": "Не было никакой крупной ссоры.",
+    "words": {
+     "there": "было",
+     "was": "было",
+     "no": "не",
+     "big": "крупной",
+     "fight": "ссора"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He got married, I moved away, we both got busy.",
+    "ru": "Он женился, я уехал, оба закрутились.",
+    "words": {
+     "he": "он",
+     "got": "женился",
+     "married": "женился",
+     "i": "я",
+     "moved": "уехал",
+     "away": "(частица)",
+     "we": "мы",
+     "both": "оба",
+     "busy": "заняты"
+    },
+    "phrases": [
+     {
+      "text": "got married",
+      "ru": "женился"
+     },
+     {
+      "text": "moved away",
+      "ru": "уехал"
+     },
+     {
+      "text": "got busy",
+      "ru": "закрутились"
+     }
+    ]
+   },
+   {
+    "text": "A call every week turned into a call every month, and then into a \"Happy birthday, man!\" with a cake emoji.",
+    "ru": "Звонок раз в неделю превратился в звонок раз в месяц, а потом в «С днём рождения, старик!» с тортиком.",
+    "words": {
+     "call": "звонок",
+     "every": "каждый",
+     "week": "неделю",
+     "turned": "превратился",
+     "into": "в",
+     "month": "месяц",
+     "and": "а",
+     "then": "потом",
+     "happy": "счастливого",
+     "birthday": "дня рождения",
+     "man": "старик",
+     "with": "с",
+     "cake": "тортиком",
+     "emoji": "смайликом"
+    },
+    "phrases": [
+     {
+      "text": "turned into",
+      "ru": "превратился в"
+     }
+    ]
+   },
+   {
+    "text": "One day I realized I didn't know the name of his second kid.",
+    "ru": "Однажды я понял, что не знаю, как зовут его второго ребёнка.",
+    "words": {
+     "one": "однажды",
+     "day": "однажды",
+     "i": "я",
+     "realized": "понял",
+     "didn't": "не",
+     "know": "знаю",
+     "name": "зовут",
+     "of": "(частица)",
+     "his": "его",
+     "second": "второго",
+     "kid": "ребёнка"
+    },
+    "phrases": [
+     {
+      "text": "one day",
+      "ru": "однажды"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That felt awful.",
+    "ru": "Мне стало ужасно.",
+    "words": {
+     "that": "это",
+     "felt": "стало",
+     "awful": "ужасно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So I picked up the phone to call him, and I couldn't do it.",
+    "ru": "Я взял телефон, чтобы ему позвонить, и не смог.",
+    "words": {
+     "so": "чтобы",
+     "i": "я",
+     "picked": "взял",
+     "up": "(частица)",
+     "phone": "телефон",
+     "to": "чтобы",
+     "call": "позвонить",
+     "him": "ему",
+     "and": "и",
+     "couldn't": "не",
+     "do": "(вспом. глагол)",
+     "it": "ему"
+    },
+    "phrases": [
+     {
+      "text": "picked up",
+      "ru": "взял"
+     }
+    ]
+   },
+   {
+    "text": "Isn't that stupid?",
+    "ru": "Глупо, правда?",
+    "words": {
+     "isn't": "не",
+     "that": "это",
+     "stupid": "глупо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd known this guy since I was six, and I was nervous.",
+    "ru": "Я знаю этого парня с шести лет, и я нервничал.",
+    "words": {
+     "i'd": "я",
+     "known": "знал",
+     "this": "это",
+     "guy": "парня",
+     "since": "с",
+     "i": "я",
+     "was": "был",
+     "six": "шести",
+     "and": "и",
+     "nervous": "нервничал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I thought, \"It's been too long.",
+    "ru": "Я думал: «Прошло слишком много времени.",
+    "words": {
+     "i": "я",
+     "thought": "думал",
+     "it's": "я",
+     "been": "(вспом. глагол)",
+     "too": "слишком",
+     "long": "долго"
+    },
+    "phrases": [
+     {
+      "text": "it's been",
+      "ru": "прошло"
+     }
+    ]
+   },
+   {
+    "text": "He'll think I want something.\"",
+    "ru": "Он решит, что мне что-то нужно».",
+    "words": {
+     "he'll": "он",
+     "think": "подумает",
+     "i": "мне",
+     "want": "нужно",
+     "something": "что-то"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I put the phone down.",
+    "ru": "Я положил телефон.",
+    "words": {
+     "i": "я",
+     "put": "положил",
+     "phone": "телефон",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "put the phone down",
+      "ru": "положил телефон"
+     }
+    ]
+   },
+   {
+    "text": "I did that three times that week.",
+    "ru": "За ту неделю я сделал так три раза.",
+    "words": {
+     "i": "я",
+     "did": "сделал",
+     "that": "так",
+     "three": "три",
+     "times": "раза",
+     "week": "неделю"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On the fourth try I just pressed the button before I could think.",
+    "ru": "С четвёртой попытки я просто нажал кнопку, не успев подумать.",
+    "words": {
+     "on": "на",
+     "fourth": "четвёртой",
+     "try": "попытки",
+     "i": "я",
+     "just": "просто",
+     "pressed": "нажал",
+     "button": "кнопку",
+     "before": "не",
+     "could": "могла",
+     "think": "подумать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He picked up and said, \"Who died?\" I said, \"Nobody!",
+    "ru": "Он взял трубку и сказал: «Кто умер?» Я сказал: «Никто!",
+    "words": {
+     "he": "он",
+     "picked": "взял",
+     "up": "(частица)",
+     "and": "и",
+     "said": "сказал",
+     "who": "кто",
+     "died": "умер",
+     "i": "я",
+     "nobody": "никто"
+    },
+    "phrases": [
+     {
+      "text": "picked up",
+      "ru": "взял трубку"
+     }
+    ]
+   },
+   {
+    "text": "I'm calling to say hi.\"",
+    "ru": "Звоню просто так, поздороваться».",
+    "words": {
+     "i'm": "просто",
+     "calling": "звоню",
+     "to": "(частица)",
+     "say": "поздороваться",
+     "hi": "привет"
+    },
+    "phrases": [
+     {
+      "text": "say hi",
+      "ru": "поздороваться"
+     }
+    ]
+   },
+   {
+    "text": "There was a long silence, and then he said, \"Man, I've wanted to call you for two years.",
+    "ru": "Повисла долгая тишина, а потом он сказал: «Старик, я два года хотел тебе позвонить.",
+    "words": {
+     "there": "там",
+     "was": "(вспом. глагол)",
+     "long": "долгая",
+     "silence": "тишина",
+     "and": "а",
+     "then": "потом",
+     "he": "он",
+     "said": "сказал",
+     "man": "старик",
+     "i've": "я",
+     "wanted": "хотел",
+     "to": "(частица)",
+     "call": "позвонить",
+     "you": "тебе",
+     "for": "для",
+     "two": "два",
+     "years": "года"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I thought you were mad at me.\"",
+    "ru": "Я думал, ты на меня злишься».",
+    "words": {
+     "i": "я",
+     "thought": "думал",
+     "you": "ты",
+     "were": "были",
+     "mad": "злишься",
+     "at": "на",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "mad at me",
+      "ru": "злишься на меня"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So there we were, two grown men, and we'd both spent two years waiting for the other one to go first.",
+    "ru": "И вот мы, двое взрослых мужиков, оба два года ждали, пока другой сделает первый шаг.",
+    "words": {
+     "so": "так",
+     "there": "там",
+     "we": "мы",
+     "were": "были",
+     "two": "два",
+     "grown": "взрослый",
+     "men": "мужчин",
+     "and": "и",
+     "we'd": "мы",
+     "both": "оба",
+     "spent": "провели",
+     "years": "года",
+     "waiting": "ждали",
+     "for": "для",
+     "other": "другой",
+     "one": "первый",
+     "to": "(частица)",
+     "go": "сделать шаг",
+     "first": "первый"
+    },
+    "phrases": [
+     {
+      "text": "go first",
+      "ru": "сделать первый шаг"
+     },
+     {
+      "text": "the other one",
+      "ru": "другой"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "We talk every Monday now.",
+    "ru": "Теперь мы созваниваемся каждый понедельник.",
+    "words": {
+     "we": "мы",
+     "talk": "разговариваем",
+     "every": "каждый",
+     "monday": "понедельник",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We don't say anything smart.",
+    "ru": "Ничего умного мы не говорим.",
+    "words": {
+     "we": "мы",
+     "don't": "не",
+     "say": "говорим",
+     "anything": "ничего",
+     "smart": "умного"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He tells me about his kids, I complain about work, and sometimes we just watch the same soccer game and yell.",
+    "ru": "Он рассказывает мне про детей, я жалуюсь на работу, а иногда мы просто смотрим один и тот же футбольный матч и орём.",
+    "words": {
+     "he": "он",
+     "tells": "рассказывает",
+     "me": "мне",
+     "about": "про",
+     "his": "его",
+     "kids": "детей",
+     "i": "я",
+     "complain": "жалуюсь",
+     "work": "работу",
+     "and": "и",
+     "sometimes": "иногда",
+     "we": "мы",
+     "just": "просто",
+     "watch": "смотрим",
+     "same": "тот же",
+     "soccer": "футбольный",
+     "game": "матч",
+     "yell": "орём"
+    },
+    "phrases": [
+     {
+      "text": "complain about",
+      "ru": "жалуюсь на"
+     }
+    ]
+   },
+   {
+    "text": "It takes twenty minutes.",
+    "ru": "Это занимает двадцать минут.",
+    "words": {
+     "it": "это",
+     "takes": "занимает",
+     "twenty": "двадцать",
+     "minutes": "минут"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "People say it's hard to make friends after thirty, and that's true.",
+    "ru": "Говорят, после тридцати трудно заводить друзей, и это правда.",
+    "words": {
+     "people": "люди",
+     "say": "говорят",
+     "it's": "это",
+     "hard": "трудно",
+     "to": "(частица)",
+     "make": "заводить",
+     "friends": "друзей",
+     "after": "после",
+     "thirty": "тридцати",
+     "and": "и",
+     "that's": "это",
+     "true": "правда"
+    },
+    "phrases": [
+     {
+      "text": "make friends",
+      "ru": "заводить друзей"
+     }
+    ]
+   },
+   {
+    "text": "But I think it's even easier to lose the ones you already have, because you don't notice it.",
+    "ru": "Но, по-моему, ещё легче потерять тех, кто уже есть, потому что ты этого не замечаешь.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "think": "думаю",
+     "it's": "уже",
+     "even": "ещё",
+     "easier": "легче",
+     "to": "(частица)",
+     "lose": "потерять",
+     "ones": "тех",
+     "you": "ты",
+     "already": "уже",
+     "have": "есть",
+     "because": "потому что",
+     "don't": "не",
+     "notice": "замечаешь",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody breaks up with a friend.",
+    "ru": "С друзьями никто не расстаётся официально.",
+    "words": {
+     "nobody": "никто",
+     "breaks": "расстаётся",
+     "up": "(частица)",
+     "with": "с",
+     "friend": "другом"
+    },
+    "phrases": [
+     {
+      "text": "breaks up with",
+      "ru": "расстаётся с"
+     }
+    ]
+   },
+   {
+    "text": "You just answer a little later each time.",
+    "ru": "Ты просто каждый раз отвечаешь чуть позже.",
+    "words": {
+     "you": "ты",
+     "just": "просто",
+     "answer": "отвечаешь",
+     "little": "чуть",
+     "later": "позже",
+     "each": "каждый",
+     "time": "раз"
+    },
+    "phrases": [
+     {
+      "text": "each time",
+      "ru": "каждый раз"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "When you're a kid, friendship is free.",
+    "ru": "Когда ты ребёнок, дружба бесплатная.",
+    "words": {
+     "when": "когда",
+     "you're": "ты",
+     "kid": "ребёнок",
+     "friendship": "дружба",
+     "is": "(вспом. глагол)",
+     "free": "бесплатная"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You see each other every day whether you like it or not.",
+    "ru": "Вы видитесь каждый день, хотите вы этого или нет.",
+    "words": {
+     "you": "вы",
+     "see": "видитесь",
+     "each": "каждый",
+     "other": "друга",
+     "every": "каждый",
+     "day": "день",
+     "whether": "ли",
+     "like": "нравится",
+     "it": "этого",
+     "or": "или",
+     "not": "нет"
+    },
+    "phrases": [
+     {
+      "text": "each other",
+      "ru": "друг друга"
+     },
+     {
+      "text": "whether you like it or not",
+      "ru": "хочешь ты этого или нет"
+     }
+    ]
+   },
+   {
+    "text": "When you grow up, somebody has to make an effort, and I'd rather be the guy who calls first and looks a bit silly.",
+    "ru": "Когда вырастаешь, кому-то приходится прилагать усилия, и лучше уж я буду тем, кто звонит первым и выглядит немного глупо.",
+    "words": {
+     "when": "когда",
+     "you": "ты",
+     "grow": "вырастаешь",
+     "up": "(частица)",
+     "somebody": "кому-то",
+     "has": "приходится",
+     "to": "(частица)",
+     "make": "прилагать",
+     "effort": "усилие",
+     "and": "и",
+     "i'd": "буду",
+     "rather": "лучше",
+     "be": "буду",
+     "guy": "тем, кто",
+     "who": "кто",
+     "calls": "звонит",
+     "first": "первым",
+     "looks": "выглядит",
+     "bit": "немного",
+     "silly": "глупый"
+    },
+    "phrases": [
+     {
+      "text": "grow up",
+      "ru": "вырастаешь"
+     },
+     {
+      "text": "make an effort",
+      "ru": "прилагать усилия"
+     },
+     {
+      "text": "I'd rather",
+      "ru": "лучше уж я"
+     },
+     {
+      "text": "a bit",
+      "ru": "немного"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The second kid's name is Oscar, by the way.",
+    "ru": "Второго ребёнка, кстати, зовут Оскар.",
+    "words": {
+     "second": "второго",
+     "kid's": "ребёнка",
+     "name": "зовут",
+     "is": "(вспом. глагол)",
+     "oscar": "Оскар",
+     "by": "к",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "He's four, and he gets on the phone every Monday and tells me about dinosaurs.",
+    "ru": "Ему четыре, и каждый понедельник он берёт телефон и рассказывает мне про динозавров.",
+    "words": {
+     "he's": "он",
+     "four": "четыре",
+     "and": "и",
+     "he": "он",
+     "gets": "берёт",
+     "on": "на",
+     "phone": "телефон",
+     "every": "каждый",
+     "monday": "понедельник",
+     "tells": "рассказывает",
+     "me": "мне",
+     "about": "про",
+     "dinosaurs": "динозавры"
+    },
+    "phrases": [
+     {
+      "text": "gets on the phone",
+      "ru": "берёт телефон"
+     }
+    ]
+   },
+   {
+    "text": "He does not take turns.",
+    "ru": "Говорить по очереди он не умеет.",
+    "words": {
+     "he": "он",
+     "does": "(вспом. глагол)",
+     "not": "не",
+     "take": "соблюдать",
+     "turns": "очередь"
+    },
+    "phrases": [
+     {
+      "text": "take turns",
+      "ru": "делать по очереди"
+     }
+    ]
+   }
+  ]
+ ]
+}

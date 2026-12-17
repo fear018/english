@@ -1,0 +1,147 @@
+{
+  "id": "the-best-bad-grade",
+  "order": 189,
+  "title": "The Best Bad Grade",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "School and learning. I was a good student with a simple trick, and then one teacher gave me a D for having no opinion.",
+  "paragraphs": [
+    "I was a good student, and I'm not saying that to boast. I had a system. I'd figure out what the teacher wanted to hear, and I'd give it back in nice handwriting. It worked for ten years.",
+    "Then I got Mr. Novak for literature. Our first essay was about a novel, and I wrote my usual thing: \"The author shows us the importance of friendship,\" and so on. I got a D. I'd never seen one up close before. At the bottom he'd written one line in red pen: \"This is very neat. What do you think?\"",
+    "I was furious. I went up to him after class and told him there wasn't a single mistake in there. \"I know,\" he said. \"There's nothing in there at all.\"",
+    "So for the next essay, out of pure anger, I told the truth. I wrote that the main character was an idiot, that the ending was nonsense, and that I'd skipped eleven pages about the weather. I actually gave reasons, though, two pages of them, because I really wanted to win. I handed it in and waited for the phone call to my parents.",
+    "He gave me an A. And under it he wrote, \"I completely disagree. Let's talk.\"",
+    "We argued for half an hour after school, and it was the first time an adult had ever treated my opinion like it was worth fighting with. He didn't let me off easy, either. He'd go, \"Okay, but why?\" and then \"Why?\" again, until I either had a reason or had to admit I was just being stubborn.",
+    "I've forgotten most of what I learned in school. I couldn't solve a chemistry equation today if you paid me. But I use that \"why\" constantly.",
+    "That's my problem with the way a lot of schools work, by the way. We reward kids for the right answer, and then we're surprised when they grow up and wait for somebody to tell them what it is. Facts are easy to look up now. Having an opinion and defending it without getting angry takes practice, and I didn't get much of it before Mr. Novak.",
+    "I ran into him a few years ago at a bookstore. I told him that D changed my life. He smiled and said he didn't remember it at all. Then he asked, \"So did you ever read those eleven pages?\" I'm still planning to."
+  ],
+  "glossary": [
+    {
+      "text": "boast",
+      "lemma": "boast",
+      "meaning": "talk too proudly about yourself",
+      "ru": "хвастаться"
+    },
+    {
+      "text": "handwriting",
+      "lemma": "handwriting",
+      "meaning": "the way you write with a pen",
+      "ru": "почерк"
+    },
+    {
+      "text": "literature",
+      "lemma": "literature",
+      "meaning": "the study of books and writing",
+      "ru": "литература"
+    },
+    {
+      "text": "essay",
+      "lemma": "essay",
+      "meaning": "a short piece of writing for school",
+      "ru": "сочинение"
+    },
+    {
+      "text": "neat",
+      "lemma": "neat",
+      "meaning": "clean and in order",
+      "ru": "аккуратный"
+    },
+    {
+      "text": "furious",
+      "lemma": "furious",
+      "meaning": "very angry",
+      "ru": "в ярости"
+    },
+    {
+      "text": "anger",
+      "lemma": "anger",
+      "meaning": "the feeling of being angry",
+      "ru": "злость"
+    },
+    {
+      "text": "idiot",
+      "lemma": "idiot",
+      "meaning": "a stupid person",
+      "ru": "идиот"
+    },
+    {
+      "text": "nonsense",
+      "lemma": "nonsense",
+      "meaning": "something that makes no sense",
+      "ru": "чушь"
+    },
+    {
+      "text": "skipped",
+      "lemma": "skip",
+      "meaning": "leave something out",
+      "ru": "пропустил"
+    },
+    {
+      "text": "handed it in",
+      "lemma": "hand in",
+      "meaning": "give your work to the teacher",
+      "ru": "сдал"
+    },
+    {
+      "text": "disagree",
+      "lemma": "disagree",
+      "meaning": "have a different opinion",
+      "ru": "не согласен"
+    },
+    {
+      "text": "treated",
+      "lemma": "treat",
+      "meaning": "act toward somebody in a certain way",
+      "ru": "отнёсся"
+    },
+    {
+      "text": "admit",
+      "lemma": "admit",
+      "meaning": "say that something is true when you don't want to",
+      "ru": "признать"
+    },
+    {
+      "text": "equation",
+      "lemma": "equation",
+      "meaning": "a math or chemistry sentence with numbers or symbols",
+      "ru": "уравнение"
+    },
+    {
+      "text": "constantly",
+      "lemma": "constantly",
+      "meaning": "all the time",
+      "ru": "постоянно"
+    },
+    {
+      "text": "reward",
+      "lemma": "reward",
+      "meaning": "give something good for good work",
+      "ru": "награждать"
+    },
+    {
+      "text": "defending",
+      "lemma": "defend",
+      "meaning": "protect an idea with reasons",
+      "ru": "защищать"
+    },
+    {
+      "text": "let me off easy",
+      "lemma": "let somebody off easy",
+      "meaning": "not be strict with somebody",
+      "ru": "давал мне поблажек"
+    }
+  ],
+  "retell_points": [
+    "I was a good student because I said what teachers wanted to hear",
+    "Mr. Novak gave me a D for a neat, empty essay",
+    "I wrote an angry, honest essay and got an A",
+    "He argued with me and kept asking why",
+    "I think schools should teach kids to have opinions"
+  ],
+  "questions": [
+    "Did you have a teacher who changed something for you? What did they do?",
+    "What do schools teach well, and what do they miss?",
+    "When did you last change your mind because somebody asked you \"Why?\""
+  ]
+}

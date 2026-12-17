@@ -1,0 +1,704 @@
+{
+ "id": "a-very-warm-potato",
+ "paragraphs": [
+  [
+   {
+    "text": "If my apartment caught fire, I'd save my documents, my laptop, and the ugliest sweater in the world.",
+    "ru": "Если бы в моей квартире начался пожар, я бы спас документы, ноутбук и самый уродливый свитер в мире.",
+    "words": {
+     "if": "если",
+     "my": "мой",
+     "apartment": "квартире",
+     "caught": "загорелась",
+     "fire": "пожар",
+     "i'd": "я бы",
+     "save": "спас",
+     "documents": "документы",
+     "laptop": "ноутбук",
+     "and": "и",
+     "ugliest": "самый уродливый",
+     "sweater": "свитер",
+     "in": "в",
+     "world": "мире"
+    },
+    "phrases": [
+     {
+      "text": "caught fire",
+      "ru": "загорелась"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "My aunt made it for me when I turned eighteen.",
+    "ru": "Его связала мне тётя, когда мне исполнилось восемнадцать.",
+    "words": {
+     "my": "мой",
+     "aunt": "тётя",
+     "made": "связала",
+     "it": "его",
+     "for": "для",
+     "me": "мне",
+     "when": "когда",
+     "i": "мне",
+     "turned": "исполнилось",
+     "eighteen": "восемнадцать"
+    },
+    "phrases": [
+     {
+      "text": "turned eighteen",
+      "ru": "исполнилось восемнадцать"
+     }
+    ]
+   },
+   {
+    "text": "It's orange and brown, one sleeve is longer than the other, and there's an animal on the front.",
+    "ru": "Он оранжево-коричневый, один рукав длиннее другого, а спереди какое-то животное.",
+    "words": {
+     "it's": "он",
+     "orange": "оранжево-коричневый",
+     "and": "а",
+     "brown": "коричневый",
+     "one": "один",
+     "sleeve": "рукав",
+     "is": "(вспом. глагол)",
+     "longer": "(длиннее)",
+     "than": "чем",
+     "other": "другого",
+     "there's": "есть",
+     "animal": "животное",
+     "on": "на",
+     "front": "спереди"
+    },
+    "phrases": [
+     {
+      "text": "on the front",
+      "ru": "спереди"
+     }
+    ]
+   },
+   {
+    "text": "She says it's a deer.",
+    "ru": "Она говорит, что это олень.",
+    "words": {
+     "she": "она",
+     "says": "говорит",
+     "it's": "это",
+     "deer": "олень"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My friends have guessed a dog, a potato, and once, a map of Africa.",
+    "ru": "Друзья угадывали собаку, картошку, а однажды — карту Африки.",
+    "words": {
+     "my": "мой",
+     "friends": "друзья",
+     "have": "есть",
+     "guessed": "угадывали",
+     "dog": "собаку",
+     "potato": "картошка",
+     "and": "а",
+     "once": "однажды",
+     "map": "карту",
+     "of": "(частица)",
+     "africa": "Африка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I said thank you, because I was raised to be polite, and I put it in the back of my closet for seven years.",
+    "ru": "Я сказал спасибо, потому что воспитан быть вежливым, и на семь лет убрал его вглубь шкафа.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "thank": "спасибо",
+     "you": "ты",
+     "because": "потому что",
+     "was": "(вспом. глагол)",
+     "raised": "воспитан",
+     "to": "на",
+     "be": "быть",
+     "polite": "вежливый",
+     "and": "и",
+     "put": "убрал",
+     "it": "его",
+     "in": "на",
+     "back": "глубину",
+     "of": "(частица)",
+     "my": "мой",
+     "closet": "шкаф",
+     "for": "на",
+     "seven": "семь",
+     "years": "лет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I felt a little guilty each time I saw it.",
+    "ru": "Каждый раз, когда я его видел, мне было немного стыдно.",
+    "words": {
+     "i": "я",
+     "felt": "было",
+     "little": "немного",
+     "guilty": "виноватым",
+     "each": "каждый",
+     "time": "раз",
+     "saw": "видел",
+     "it": "его"
+    },
+    "phrases": [
+     {
+      "text": "felt a little guilty",
+      "ru": "было немного стыдно"
+     },
+     {
+      "text": "each time",
+      "ru": "каждый раз"
+     }
+    ]
+   },
+   {
+    "text": "But come on, you haven't seen this sweater.",
+    "ru": "Но бросьте, вы не видели этот свитер.",
+    "words": {
+     "but": "но",
+     "come": "да ладно",
+     "on": "на",
+     "you": "вы",
+     "haven't": "не",
+     "seen": "видели",
+     "this": "этот",
+     "sweater": "свитер"
+    },
+    "phrases": [
+     {
+      "text": "come on",
+      "ru": "бросьте, ну же"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then came that winter when the heating in my building broke.",
+    "ru": "А потом была та зима, когда в моём доме сломалось отопление.",
+    "words": {
+     "then": "потом",
+     "came": "наступила",
+     "that": "это",
+     "winter": "зима",
+     "when": "когда",
+     "heating": "отопление",
+     "in": "в",
+     "my": "мой",
+     "building": "доме",
+     "broke": "сломалось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was minus ten outside, and it wasn't much better inside.",
+    "ru": "На улице было минус десять, и внутри ненамного лучше.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "minus": "минус",
+     "ten": "десять",
+     "outside": "на улице",
+     "and": "и",
+     "wasn't": "было",
+     "much": "намного",
+     "better": "лучше",
+     "inside": "внутри"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I put on everything I owned, and I was still freezing.",
+    "ru": "Я надел всё, что у меня было, и всё равно мёрз.",
+    "words": {
+     "i": "я",
+     "put": "надел",
+     "on": "на",
+     "everything": "всё",
+     "owned": "имел",
+     "and": "и",
+     "was": "было",
+     "still": "всё равно",
+     "freezing": "мёрз"
+    },
+    "phrases": [
+     {
+      "text": "put on",
+      "ru": "надел"
+     }
+    ]
+   },
+   {
+    "text": "And there was the deer, looking at me from the back of the closet.",
+    "ru": "И тут олень, смотрит на меня из глубины шкафа.",
+    "words": {
+     "and": "и",
+     "there": "там",
+     "was": "смотрит",
+     "deer": "олень",
+     "looking": "смотрит",
+     "at": "на",
+     "me": "меня",
+     "from": "из",
+     "back": "глубины",
+     "of": "из",
+     "closet": "шкаф"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I put it on, and I swear, in five minutes I was warm.",
+    "ru": "Я надел его, и клянусь, через пять минут согрелся.",
+    "words": {
+     "i": "я",
+     "put": "надел",
+     "it": "его",
+     "on": "на",
+     "and": "и",
+     "swear": "клянусь",
+     "in": "через",
+     "five": "пять",
+     "minutes": "минут",
+     "was": "(вспом. глагол)",
+     "warm": "тепло"
+    },
+    "phrases": [
+     {
+      "text": "put it on",
+      "ru": "надел его"
+     }
+    ]
+   },
+   {
+    "text": "I wore it for three days.",
+    "ru": "Я носил его три дня.",
+    "words": {
+     "i": "я",
+     "wore": "носил",
+     "it": "его",
+     "for": "для",
+     "three": "три",
+     "days": "дня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I slept in it.",
+    "ru": "Я в нём спал.",
+    "words": {
+     "i": "я",
+     "slept": "спал",
+     "in": "в",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "When I finally looked at it closely, I saw something I'd never noticed.",
+    "ru": "Когда я наконец рассмотрел его внимательно, я увидел то, чего никогда не замечал.",
+    "words": {
+     "when": "когда",
+     "i": "я",
+     "finally": "наконец",
+     "looked": "посмотрел",
+     "at": "на",
+     "it": "его",
+     "closely": "внимательно",
+     "saw": "увидел",
+     "something": "то",
+     "i'd": "я",
+     "never": "никогда",
+     "noticed": "замечал"
+    },
+    "phrases": [
+     {
+      "text": "looked at it closely",
+      "ru": "рассмотрел внимательно"
+     }
+    ]
+   },
+   {
+    "text": "Inside the collar, in tiny letters, she'd sewn my name and the words \"So you're never cold.\"",
+    "ru": "Внутри воротника крошечными буквами она вышила моё имя и слова «Чтобы тебе никогда не было холодно».",
+    "words": {
+     "inside": "внутри",
+     "collar": "воротник",
+     "in": "внутри",
+     "tiny": "крошечными",
+     "letters": "буквами",
+     "she'd": "она",
+     "sewn": "вышила",
+     "my": "моё",
+     "name": "имя",
+     "and": "и",
+     "words": "слова",
+     "so": "чтобы",
+     "you're": "тебе",
+     "never": "никогда",
+     "cold": "холодно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I called her right away.",
+    "ru": "Я сразу ей позвонил.",
+    "words": {
+     "i": "я",
+     "called": "позвонил",
+     "her": "ей",
+     "right": "сразу",
+     "away": "сразу"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу"
+     }
+    ]
+   },
+   {
+    "text": "She told me she'd never made a sweater before that one, and she never made another.",
+    "ru": "Она рассказала, что до этого никогда не вязала свитеров и после тоже ни одного не связала.",
+    "words": {
+     "she": "она",
+     "told": "рассказала",
+     "me": "мне",
+     "she'd": "она",
+     "never": "никогда",
+     "made": "вязала",
+     "sweater": "свитер",
+     "before": "до",
+     "that": "что",
+     "one": "одного",
+     "and": "и",
+     "another": "ещё один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It took her five months.",
+    "ru": "У неё ушло пять месяцев.",
+    "words": {
+     "it": "неё",
+     "took": "ушло",
+     "her": "неё",
+     "five": "пять",
+     "months": "месяцев"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was working two jobs then, so she did it on the bus.",
+    "ru": "Она тогда работала на двух работах, поэтому вязала в автобусе.",
+    "words": {
+     "she": "она",
+     "was": "был",
+     "working": "работала",
+     "two": "двух",
+     "jobs": "работала",
+     "then": "тогда",
+     "so": "поэтому",
+     "did": "(вспом. глагол)",
+     "it": "она",
+     "on": "на",
+     "bus": "автобусе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"The bus was always shaking,\" she said.",
+    "ru": "«Автобус всё время трясло, — сказала она.",
+    "words": {
+     "bus": "автобус",
+     "was": "был",
+     "always": "всё время",
+     "shaking": "трясло",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"That's why the deer looks like that.\"",
+    "ru": "Поэтому олень так и выглядит».",
+    "words": {
+     "that's": "так",
+     "why": "поэтому",
+     "deer": "олень",
+     "looks": "выглядит",
+     "like": "так",
+     "that": "так"
+    },
+    "phrases": [
+     {
+      "text": "that's why",
+      "ru": "поэтому"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I've gotten more expensive presents since then.",
+    "ru": "С тех пор мне дарили подарки и подороже.",
+    "words": {
+     "i've": "мне",
+     "gotten": "получал",
+     "more": "больше",
+     "expensive": "дорогие",
+     "presents": "подарки",
+     "since": "с",
+     "then": "потом"
+    },
+    "phrases": [
+     {
+      "text": "since then",
+      "ru": "с тех пор"
+     }
+    ]
+   },
+   {
+    "text": "I got a watch once, and I honestly can't remember who gave it to me.",
+    "ru": "Однажды мне подарили часы, и я честно не помню кто.",
+    "words": {
+     "i": "я",
+     "got": "получил",
+     "watch": "часы",
+     "once": "однажды",
+     "and": "и",
+     "honestly": "честно",
+     "can't": "не",
+     "remember": "помню",
+     "who": "кто",
+     "gave": "подарили",
+     "it": "это",
+     "to": "(частица)",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We spend so much time looking for the perfect gift, and I think we've got it backwards.",
+    "ru": "Мы тратим столько времени на поиски идеального подарка, и, по-моему, понимаем всё наоборот.",
+    "words": {
+     "we": "мы",
+     "spend": "тратим",
+     "so": "так",
+     "much": "много",
+     "time": "времени",
+     "looking": "ища",
+     "for": "на",
+     "perfect": "идеального",
+     "gift": "подарка",
+     "and": "и",
+     "i": "я",
+     "think": "думаю",
+     "we've": "мы",
+     "got": "понимаем",
+     "it": "это",
+     "backwards": "наоборот"
+    },
+    "phrases": [
+     {
+      "text": "got it backwards",
+      "ru": "понимаем всё наоборот"
+     },
+     {
+      "text": "looking for",
+      "ru": "поиски"
+     }
+    ]
+   },
+   {
+    "text": "People don't keep things because they're perfect.",
+    "ru": "Люди хранят вещи не потому, что они идеальные.",
+    "words": {
+     "people": "люди",
+     "don't": "не",
+     "keep": "не",
+     "things": "вещи",
+     "because": "потому что",
+     "they're": "они",
+     "perfect": "идеальные"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They keep them because somebody spent time on them.",
+    "ru": "Они хранят их, потому что кто-то потратил на них время.",
+    "words": {
+     "they": "они",
+     "keep": "хранят",
+     "them": "их",
+     "because": "потому что",
+     "somebody": "кто-то",
+     "spent": "потратил",
+     "time": "время",
+     "on": "на"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "These days I don't buy a lot of presents.",
+    "ru": "Сейчас я покупаю не так много подарков.",
+    "words": {
+     "these": "эти",
+     "days": "дни",
+     "i": "я",
+     "don't": "не",
+     "buy": "покупаю",
+     "lot": "много",
+     "of": "(частица)",
+     "presents": "подарки"
+    },
+    "phrases": [
+     {
+      "text": "these days",
+      "ru": "сейчас, в последнее время"
+     },
+     {
+      "text": "a lot of",
+      "ru": "много"
+     }
+    ]
+   },
+   {
+    "text": "I fix people's computers, I write them real letters, and I help them move.",
+    "ru": "Я чиню людям компьютеры, пишу им настоящие письма и помогаю с переездом.",
+    "words": {
+     "i": "я",
+     "fix": "чиню",
+     "people's": "людям",
+     "computers": "компьютеры",
+     "write": "пишу",
+     "them": "им",
+     "real": "настоящие",
+     "letters": "письма",
+     "and": "и",
+     "help": "помогаю",
+     "move": "переездом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's cheaper, sure, but that's not the reason.",
+    "ru": "Это дешевле, конечно, но причина не в этом.",
+    "words": {
+     "it's": "это",
+     "cheaper": "дешевле",
+     "sure": "конечно",
+     "but": "но",
+     "that's": "это",
+     "not": "не",
+     "reason": "причина"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Okay, it's a small part of the reason.",
+    "ru": "Ладно, отчасти и в этом.",
+    "words": {
+     "okay": "ладно",
+     "it's": "в",
+     "small": "маленькая",
+     "part": "в",
+     "of": "(частица)",
+     "reason": "причина"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I wear the sweater to my aunt's house every New Year's Eve.",
+    "ru": "Каждый Новый год я надеваю этот свитер, когда иду к тёте.",
+    "words": {
+     "i": "я",
+     "wear": "надеваю",
+     "sweater": "свитер",
+     "to": "к",
+     "my": "мой",
+     "aunt's": "тётин",
+     "house": "дом",
+     "every": "каждый",
+     "new": "новый",
+     "year's": "год",
+     "eve": "канун"
+    },
+    "phrases": [
+     {
+      "text": "New Year's Eve",
+      "ru": "канун Нового года"
+     }
+    ]
+   },
+   {
+    "text": "The deer's missing an eye now.",
+    "ru": "У оленя уже нет одного глаза.",
+    "words": {
+     "deer's": "у оленя",
+     "missing": "лишился",
+     "eye": "глаза",
+     "now": "уже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Last year my little niece pointed at it and asked, \"Is that a potato?\" And my aunt said, \"Yes, sweetheart.",
+    "ru": "В прошлом году моя маленькая племянница показала на него и спросила: «Это картошка?» А тётя ответила: «Да, солнышко.",
+    "words": {
+     "last": "в прошлом",
+     "year": "году",
+     "my": "моя",
+     "little": "маленькая",
+     "niece": "племянница",
+     "pointed": "показала",
+     "at": "на",
+     "it": "это",
+     "and": "и",
+     "asked": "спросила",
+     "is": "это",
+     "that": "это",
+     "potato": "картошка",
+     "aunt": "тётя",
+     "said": "ответила",
+     "yes": "да",
+     "sweetheart": "солнышко"
+    },
+    "phrases": [
+     {
+      "text": "pointed at",
+      "ru": "показала на"
+     }
+    ]
+   },
+   {
+    "text": "It's a very warm potato.\"",
+    "ru": "Это очень тёплая картошка».",
+    "words": {
+     "it's": "это",
+     "very": "очень",
+     "warm": "тёплая",
+     "potato": "картошка"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

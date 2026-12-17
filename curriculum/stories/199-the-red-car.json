@@ -1,0 +1,152 @@
+{
+  "id": "the-red-car",
+  "order": 199,
+  "title": "The Red Car",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Success and the future. I found a list of everything I was supposed to have by thirty-five, and I'm thirty-six.",
+  "paragraphs": [
+    "When I was twenty, I wrote down everything I'd have by thirty-five. I found the list last month inside an old textbook, and I laughed so hard I had to sit down.",
+    "Number one was a million dollars. Number two was a red sports car. Number seven, for some reason, was \"own a restaurant,\" and at the time I couldn't boil an egg. I'm thirty-six now, so I've even had an extra year. I've got a normal apartment, a gray car with a weird smell, and no restaurant. By that kid's standards, I'm a failure.",
+    "For a second it actually stung. Then I tried to imagine meeting him for coffee. He'd ask about the money, obviously. And I'd have to tell him about a former client of mine, a man with the million and the car. He called me once at eleven at night about a bug that wasn't even urgent, and we talked for an hour. It took me a while to grasp that he just wanted some company.",
+    "Then I'd tell that kid about the things he never thought to put on the list. He'd have people who call him when they're in trouble. He'd be able to make his mother laugh on a bad day. And he'd sit in a kitchen on some ordinary Tuesday and notice, with real astonishment, that nothing was wrong. He'd be so disappointed. I can see his face.",
+    "Don't get me wrong, I'm not against ambition. Without that list, I probably never would've left my hometown. Wanting things got me moving, and I'm grateful to him for being so hungry. I just think success is a strange word, because we mostly use it for things other people can see. Nobody congratulates you for becoming more patient. There's no ceremony when you finally stop comparing yourself to your classmates, and that one took me way longer than any promotion.",
+    "So I wrote a new list, for fifty. It's much shorter. I want my knees to work. I want to still be curious. I'd like to have the same friends, and I want to be somebody people are glad to sit next to at dinner.",
+    "I don't know if that's wisdom or if I've just lowered the bar. Probably a bit of both.",
+    "I put the new list in the same textbook, for some older version of me to laugh at. But I left the red car on it. I mean, come on."
+  ],
+  "glossary": [
+    {
+      "text": "textbook",
+      "lemma": "textbook",
+      "meaning": "a book you study from",
+      "ru": "учебник"
+    },
+    {
+      "text": "boil",
+      "lemma": "boil",
+      "meaning": "cook in very hot water",
+      "ru": "варить"
+    },
+    {
+      "text": "standards",
+      "lemma": "standard",
+      "meaning": "a level of how good something should be",
+      "ru": "мерки, стандарты"
+    },
+    {
+      "text": "stung",
+      "lemma": "sting",
+      "meaning": "hurt suddenly for a short time",
+      "ru": "задело"
+    },
+    {
+      "text": "former",
+      "lemma": "former",
+      "meaning": "from an earlier time",
+      "ru": "бывший"
+    },
+    {
+      "text": "urgent",
+      "lemma": "urgent",
+      "meaning": "needing attention right now",
+      "ru": "срочный"
+    },
+    {
+      "text": "grasp",
+      "lemma": "grasp",
+      "meaning": "understand",
+      "ru": "понять, осознать"
+    },
+    {
+      "text": "company",
+      "lemma": "company",
+      "meaning": "being with other people",
+      "ru": "компания, общение"
+    },
+    {
+      "text": "ordinary",
+      "lemma": "ordinary",
+      "meaning": "normal, not special",
+      "ru": "обычный"
+    },
+    {
+      "text": "astonishment",
+      "lemma": "astonishment",
+      "meaning": "very great surprise",
+      "ru": "изумление"
+    },
+    {
+      "text": "ambition",
+      "lemma": "ambition",
+      "meaning": "a strong wish to succeed",
+      "ru": "амбиции"
+    },
+    {
+      "text": "congratulates",
+      "lemma": "congratulate",
+      "meaning": "tell somebody you're happy about their success",
+      "ru": "поздравляет"
+    },
+    {
+      "text": "ceremony",
+      "lemma": "ceremony",
+      "meaning": "a formal event",
+      "ru": "церемония"
+    },
+    {
+      "text": "comparing",
+      "lemma": "compare",
+      "meaning": "look at how two things are different",
+      "ru": "сравнивать"
+    },
+    {
+      "text": "promotion",
+      "lemma": "promotion",
+      "meaning": "getting a better job in your company",
+      "ru": "повышение"
+    },
+    {
+      "text": "wisdom",
+      "lemma": "wisdom",
+      "meaning": "good judgment that comes with age",
+      "ru": "мудрость"
+    },
+    {
+      "text": "lowered the bar",
+      "lemma": "lower the bar",
+      "meaning": "expect less than before",
+      "ru": "снизил планку"
+    },
+    {
+      "text": "curious",
+      "lemma": "curious",
+      "meaning": "wanting to know things",
+      "ru": "любопытный"
+    },
+    {
+      "text": "disappointed",
+      "lemma": "disappointed",
+      "meaning": "sad because something wasn't as good as you hoped",
+      "ru": "разочарован"
+    },
+    {
+      "text": "get me wrong",
+      "lemma": "get somebody wrong",
+      "meaning": "misunderstand somebody",
+      "ru": "поймите меня неправильно"
+    }
+  ],
+  "retell_points": [
+    "I found the list I wrote at twenty",
+    "By that list, I'm a failure",
+    "I imagined having coffee with my younger self",
+    "I think success is mostly about things other people can see",
+    "I wrote a new list for fifty and kept the red car"
+  ],
+  "questions": [
+    "What did you dream about at twenty? What happened to those dreams?",
+    "What does success mean to you now?",
+    "What would be on your list for ten years from now?"
+  ]
+}

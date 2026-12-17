@@ -1,0 +1,152 @@
+{
+  "id": "a-month-without-the-news",
+  "order": 198,
+  "title": "A Month Without the News",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "News and social media. I used to be angry at six strangers before breakfast. Then somebody asked me what I'd read the day before.",
+  "paragraphs": [
+    "I used to check the news before my eyes were fully open. I'd lie there with the phone ten inches from my face, and by the time I got to the kitchen, I'd already been angry at six people I'd never met.",
+    "I told myself I was being an informed citizen. My girlfriend at the time saw it differently. One morning she asked me what I'd read, and I started on this long, passionate speech about a scandal. She let me finish, and then she asked, \"What was yesterday's?\" I opened my mouth, and I had nothing. I'd been outraged for an hour the day before, and I couldn't recall a single thing about it.",
+    "That bothered me so much that I decided to quit for a month. No news sites, no feeds, nothing.",
+    "The first few days were physically uncomfortable. My thumb kept opening an app that was already gone. I was convinced something enormous would happen and I'd be the last to find out. And something did happen, around week two. There was a big storm coming, and I heard about it from the guy at the coffee shop. That's when it occurred to me that anything truly important has a way of reaching you. The rest is mostly noise with a good headline.",
+    "By the end of the month, I'd read four books, and I'd started noticing what was going on in my own neighborhood. That mattered more than I'd expected. For years I'd known the details of elections in countries I've never visited, and I had no idea that the school on my corner was about to lose its library. That one I could actually do something about. I went to a meeting, and there were nine of us in the room.",
+    "I don't want to glorify ignorance. Switching off completely is a luxury, and bad people love it when nobody's watching. Good reporters take real risks, and I pay for a newspaper now, precisely because of that. What I can't stand is the stuff that's built to keep me furious, because my fury is somebody's business model.",
+    "So these days I read the news once a week, on Saturday, with coffee. It's amazing how much of it has expired by then. Monday's disaster turns out to be a misunderstanding, and Wednesday's scandal has vanished entirely.",
+    "The library's still open, by the way. It never made the news."
+  ],
+  "glossary": [
+    {
+      "text": "informed",
+      "lemma": "informed",
+      "meaning": "knowing a lot about what's happening",
+      "ru": "осведомлённый"
+    },
+    {
+      "text": "citizen",
+      "lemma": "citizen",
+      "meaning": "a person who belongs to a country",
+      "ru": "гражданин"
+    },
+    {
+      "text": "passionate",
+      "lemma": "passionate",
+      "meaning": "with very strong feelings",
+      "ru": "страстный"
+    },
+    {
+      "text": "scandal",
+      "lemma": "scandal",
+      "meaning": "something shocking that people talk about",
+      "ru": "скандал"
+    },
+    {
+      "text": "outraged",
+      "lemma": "outraged",
+      "meaning": "very angry and shocked",
+      "ru": "возмущённый"
+    },
+    {
+      "text": "recall",
+      "lemma": "recall",
+      "meaning": "remember",
+      "ru": "вспомнить"
+    },
+    {
+      "text": "physically",
+      "lemma": "physically",
+      "meaning": "in your body",
+      "ru": "физически"
+    },
+    {
+      "text": "convinced",
+      "lemma": "convinced",
+      "meaning": "completely sure",
+      "ru": "убеждён"
+    },
+    {
+      "text": "occurred to me",
+      "lemma": "occur to somebody",
+      "meaning": "come into somebody's mind",
+      "ru": "пришло мне в голову"
+    },
+    {
+      "text": "headline",
+      "lemma": "headline",
+      "meaning": "the title of a news story",
+      "ru": "заголовок"
+    },
+    {
+      "text": "elections",
+      "lemma": "election",
+      "meaning": "when people vote for leaders",
+      "ru": "выборы"
+    },
+    {
+      "text": "glorify",
+      "lemma": "glorify",
+      "meaning": "make something sound better than it is",
+      "ru": "прославлять"
+    },
+    {
+      "text": "ignorance",
+      "lemma": "ignorance",
+      "meaning": "not knowing things",
+      "ru": "невежество"
+    },
+    {
+      "text": "luxury",
+      "lemma": "luxury",
+      "meaning": "something nice that not everybody can have",
+      "ru": "роскошь"
+    },
+    {
+      "text": "precisely",
+      "lemma": "precisely",
+      "meaning": "exactly",
+      "ru": "именно"
+    },
+    {
+      "text": "fury",
+      "lemma": "fury",
+      "meaning": "very strong anger",
+      "ru": "ярость"
+    },
+    {
+      "text": "expired",
+      "lemma": "expire",
+      "meaning": "become too old to use",
+      "ru": "протухло, устарело"
+    },
+    {
+      "text": "misunderstanding",
+      "lemma": "misunderstanding",
+      "meaning": "when somebody understands something wrong",
+      "ru": "недоразумение"
+    },
+    {
+      "text": "entirely",
+      "lemma": "entirely",
+      "meaning": "completely",
+      "ru": "полностью"
+    },
+    {
+      "text": "vanished",
+      "lemma": "vanish",
+      "meaning": "disappear",
+      "ru": "исчез"
+    }
+  ],
+  "retell_points": [
+    "I checked the news before I was fully awake",
+    "I couldn't remember what had made me angry the day before",
+    "I quit for a month and heard about the storm anyway",
+    "I found out that the local school was losing its library",
+    "Now I read the news once a week and pay for a newspaper"
+  ],
+  "questions": [
+    "How do you find out what's going on in the world?",
+    "Does the news make you informed or just angry?",
+    "What's happening on your own street right now? Would you go to a meeting about it?"
+  ]
+}

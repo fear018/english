@@ -1,0 +1,733 @@
+{
+ "id": "a-plumber-but-for-money",
+ "paragraphs": [
+  [
+   {
+    "text": "My grandmother is eighty-four, and every single time I visit, she asks me the same thing.",
+    "ru": "Моей бабушке восемьдесят четыре, и каждый раз, когда я прихожу, она спрашивает одно и то же.",
+    "words": {
+     "my": "мой",
+     "grandmother": "бабушке",
+     "is": "(вспом. глагол)",
+     "eighty-four": "восемьдесят четыре",
+     "and": "и",
+     "every": "каждый",
+     "single": "каждый",
+     "time": "раз",
+     "i": "я",
+     "visit": "в гости",
+     "she": "она",
+     "asks": "спрашивает",
+     "me": "мне",
+     "same": "одно и то же",
+     "thing": "то"
+    },
+    "phrases": [
+     {
+      "text": "every single time",
+      "ru": "каждый раз"
+     },
+     {
+      "text": "the same thing",
+      "ru": "одно и то же"
+     }
+    ]
+   },
+   {
+    "text": "\"So what do you actually do all day?\"",
+    "ru": "«Так чем ты, собственно, целый день занимаешься?»",
+    "words": {
+     "so": "так",
+     "what": "что",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "actually": "собственно",
+     "all": "все",
+     "day": "день"
+    },
+    "phrases": [
+     {
+      "text": "all day",
+      "ru": "целый день"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The first time, I gave her the official version.",
+    "ru": "В первый раз я выдал ей официальную версию.",
+    "words": {
+     "first": "первый",
+     "time": "раз",
+     "i": "я",
+     "gave": "выдал",
+     "her": "ей",
+     "official": "официальную",
+     "version": "версию"
+    },
+    "phrases": [
+     {
+      "text": "the first time",
+      "ru": "в первый раз"
+     }
+    ]
+   },
+   {
+    "text": "\"I'm a software engineer, Grandma.",
+    "ru": "«Я программист, бабушка.",
+    "words": {
+     "i'm": "я",
+     "software": "программист",
+     "engineer": "инженер",
+     "grandma": "Бабушка"
+    },
+    "phrases": [
+     {
+      "text": "software engineer",
+      "ru": "программист"
+     }
+    ]
+   },
+   {
+    "text": "I maintain a payment system.\" She nodded politely and asked if I wanted more soup.",
+    "ru": "Я поддерживаю платёжную систему». Она вежливо кивнула и спросила, не хочу ли я ещё супа.",
+    "words": {
+     "i": "я",
+     "maintain": "поддерживать",
+     "payment": "платёжную",
+     "system": "систему",
+     "she": "она",
+     "nodded": "кивнула",
+     "politely": "вежливо",
+     "and": "и",
+     "asked": "спросила",
+     "if": "ли",
+     "wanted": "хочу",
+     "more": "ещё",
+     "soup": "супа"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Next time I tried harder.",
+    "ru": "В следующий раз я старался сильнее.",
+    "words": {
+     "next": "следующий",
+     "time": "раз",
+     "i": "я",
+     "tried": "старался",
+     "harder": "сильнее"
+    },
+    "phrases": [
+     {
+      "text": "next time",
+      "ru": "в следующий раз"
+     }
+    ]
+   },
+   {
+    "text": "I talked about servers, databases, the complexity of the whole thing.",
+    "ru": "Я говорил о серверах, базах данных, о сложности всего этого.",
+    "words": {
+     "i": "я",
+     "talked": "говорил",
+     "about": "о",
+     "servers": "серверах",
+     "databases": "базы данных",
+     "complexity": "сложность",
+     "of": "о",
+     "whole": "всего",
+     "thing": "штуки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Her eyes just closed.",
+    "ru": "У неё просто закрылись глаза.",
+    "words": {
+     "her": "неё",
+     "eyes": "глаза",
+     "just": "просто",
+     "closed": "закрылись"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm not exaggerating, she fell asleep.",
+    "ru": "Я не преувеличиваю: она уснула.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "exaggerating": "преувеличиваю",
+     "she": "она",
+     "fell": "уснула",
+     "asleep": "уснула"
+    },
+    "phrases": [
+     {
+      "text": "fell asleep",
+      "ru": "уснула"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So one Sunday I gave up on the big words.",
+    "ru": "И вот как-то в воскресенье я отказался от умных слов.",
+    "words": {
+     "so": "так",
+     "one": "один",
+     "sunday": "воскресенье",
+     "i": "я",
+     "gave": "отказался от",
+     "up": "(частица)",
+     "on": "в",
+     "big": "умных",
+     "words": "слов"
+    },
+    "phrases": [
+     {
+      "text": "gave up on",
+      "ru": "отказался от"
+     },
+     {
+      "text": "big words",
+      "ru": "умные слова"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"You know when you pay for groceries with your card, and it beeps, and you go home?\" She said sure.",
+    "ru": "Я сказал: «Вот ты платишь картой за продукты, раздаётся писк, и ты идёшь домой, так?» Она сказала: конечно.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "you": "ты",
+     "know": "знаешь",
+     "when": "когда",
+     "pay": "платишь",
+     "for": "за",
+     "groceries": "продукты",
+     "with": "с",
+     "your": "твой",
+     "card": "картой",
+     "and": "и",
+     "it": "она",
+     "beeps": "пищит",
+     "go": "идёшь",
+     "home": "домой",
+     "she": "она",
+     "sure": "конечно"
+    },
+    "phrases": [
+     {
+      "text": "pay for",
+      "ru": "платить за"
+     }
+    ]
+   },
+   {
+    "text": "\"Well, between the beep and the bank, about thirty things have to go right, in under two seconds.",
+    "ru": "«Так вот, между писком и банком штук тридцать вещей должны сработать как надо, меньше чем за две секунды.",
+    "words": {
+     "well": "ну",
+     "between": "между",
+     "beep": "писк",
+     "and": "и",
+     "bank": "банком",
+     "about": "о",
+     "thirty": "тридцать",
+     "things": "вещей",
+     "have": "надо",
+     "to": "(частица)",
+     "go": "пройти",
+     "right": "вот",
+     "in": "за",
+     "under": "меньше",
+     "two": "две",
+     "seconds": "секунды"
+    },
+    "phrases": [
+     {
+      "text": "go right",
+      "ru": "пройти как надо"
+     }
+    ]
+   },
+   {
+    "text": "I'm one of the people who make sure they do.\"",
+    "ru": "Я один из тех, кто следит, чтобы так и было».",
+    "words": {
+     "i'm": "я",
+     "one": "один",
+     "of": "из",
+     "people": "тех",
+     "who": "кто",
+     "make": "следит",
+     "sure": "чтобы",
+     "they": "они",
+     "do": "(вспом. глагол)"
+    },
+    "phrases": [
+     {
+      "text": "make sure",
+      "ru": "следить, чтобы"
+     }
+    ]
+   },
+   {
+    "text": "She put down her spoon.",
+    "ru": "Она положила ложку.",
+    "words": {
+     "she": "она",
+     "put": "положила",
+     "down": "(частица)",
+     "her": "её",
+     "spoon": "ложку"
+    },
+    "phrases": [
+     {
+      "text": "put down",
+      "ru": "положила"
+     }
+    ]
+   },
+   {
+    "text": "\"And if something goes wrong?\"",
+    "ru": "«А если что-то пойдёт не так?»",
+    "words": {
+     "and": "а",
+     "if": "если",
+     "something": "что-то",
+     "goes": "пойдёт",
+     "wrong": "не так"
+    },
+    "phrases": [
+     {
+      "text": "goes wrong",
+      "ru": "пойдёт не так"
+     }
+    ]
+   },
+   {
+    "text": "\"Then my phone rings at three in the morning.\"",
+    "ru": "«Тогда в три часа ночи звонит мой телефон».",
+    "words": {
+     "then": "тогда",
+     "my": "мой",
+     "phone": "телефон",
+     "rings": "звонит",
+     "at": "в",
+     "three": "три",
+     "in": "в",
+     "morning": "ночи"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And she said, \"Oh!",
+    "ru": "И она сказала: «А!",
+    "words": {
+     "and": "и",
+     "she": "она",
+     "said": "сказала",
+     "oh": "а"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So you're like a plumber.\"",
+    "ru": "Так ты вроде сантехника».",
+    "words": {
+     "so": "так",
+     "you're": "ты",
+     "like": "так",
+     "plumber": "сантехник"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I laughed, but I've thought about it a lot since then, because she nailed it.",
+    "ru": "Я засмеялся, но с тех пор много об этом думал, потому что она попала в точку.",
+    "words": {
+     "i": "я",
+     "laughed": "засмеялся",
+     "but": "но",
+     "i've": "я",
+     "thought": "думал",
+     "about": "об",
+     "it": "она",
+     "lot": "много",
+     "since": "с",
+     "then": "потом",
+     "because": "потому что",
+     "she": "она",
+     "nailed": "попала в точку"
+    },
+    "phrases": [
+     {
+      "text": "nailed it",
+      "ru": "попала в точку"
+     },
+     {
+      "text": "since then",
+      "ru": "с тех пор"
+     }
+    ]
+   },
+   {
+    "text": "Nobody thinks about a plumber when the water's running.",
+    "ru": "Никто не вспоминает о сантехнике, когда вода течёт.",
+    "words": {
+     "nobody": "никто",
+     "thinks": "думает",
+     "about": "о",
+     "plumber": "сантехник",
+     "when": "когда",
+     "water's": "вода",
+     "running": "течёт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody throws a party because a payment went through.",
+    "ru": "Никто не закатывает вечеринку, потому что платёж прошёл.",
+    "words": {
+     "nobody": "никто",
+     "throws": "закатывает",
+     "party": "вечеринку",
+     "because": "потому что",
+     "payment": "платёж",
+     "went": "прошёл",
+     "through": "прошёл"
+    },
+    "phrases": [
+     {
+      "text": "throws a party",
+      "ru": "закатывает вечеринку"
+     },
+     {
+      "text": "went through",
+      "ru": "прошёл"
+     }
+    ]
+   },
+   {
+    "text": "A lot of my work is maintenance, and frankly, maintenance is invisible.",
+    "ru": "Большая часть моей работы — обслуживание, а обслуживание, честно говоря, невидимо.",
+    "words": {
+     "lot": "большая часть",
+     "of": "(частица)",
+     "my": "мой",
+     "work": "работы",
+     "is": "(вспом. глагол)",
+     "maintenance": "обслуживание",
+     "and": "а",
+     "frankly": "честно говоря",
+     "invisible": "невидимый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You only get noticed when it fails.",
+    "ru": "Тебя замечают, только когда что-то ломается.",
+    "words": {
+     "you": "тебя",
+     "only": "только",
+     "get": "становишься",
+     "noticed": "замечают",
+     "when": "когда",
+     "it": "это",
+     "fails": "ломается"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That used to bother me.",
+    "ru": "Раньше меня это задевало.",
+    "words": {
+     "that": "это",
+     "used": "раньше",
+     "to": "(частица)",
+     "bother": "задевать",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше"
+     }
+    ]
+   },
+   {
+    "text": "I'd watch colleagues get applause for some shiny new feature, while I'd spent a month making sure nothing broke.",
+    "ru": "Я смотрел, как коллеги получают аплодисменты за какую-нибудь новую блестящую функцию, а я месяц следил, чтобы ничего не сломалось.",
+    "words": {
+     "i'd": "я",
+     "watch": "смотрел",
+     "colleagues": "коллеги",
+     "get": "получают",
+     "applause": "аплодисменты",
+     "for": "за",
+     "some": "какую-нибудь",
+     "shiny": "блестящую",
+     "new": "новую",
+     "feature": "функцию",
+     "while": "а",
+     "spent": "провёл",
+     "month": "месяц",
+     "making": "за",
+     "sure": "чтобы",
+     "nothing": "ничего",
+     "broke": "сломалось"
+    },
+    "phrases": [
+     {
+      "text": "making sure",
+      "ru": "следя, чтобы"
+     }
+    ]
+   },
+   {
+    "text": "I felt pretty bitter about it.",
+    "ru": "Мне было довольно обидно.",
+    "words": {
+     "i": "мне",
+     "felt": "было",
+     "pretty": "довольно",
+     "bitter": "обиженный",
+     "about": "о",
+     "it": "это"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I see it differently now.",
+    "ru": "Теперь я смотрю на это иначе.",
+    "words": {
+     "i": "я",
+     "see": "вижу",
+     "it": "это",
+     "differently": "иначе",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Last December, on the busiest shopping day of the year, we handled almost four million payments without a single failure.",
+    "ru": "В декабре прошлого года, в самый загруженный торговый день, мы обработали почти четыре миллиона платежей без единого сбоя.",
+    "words": {
+     "last": "в",
+     "december": "декабрь",
+     "on": "в",
+     "busiest": "самый загруженный",
+     "shopping": "торговый",
+     "day": "день",
+     "of": "(частица)",
+     "year": "года",
+     "we": "мы",
+     "handled": "обработали",
+     "almost": "почти",
+     "four": "четыре",
+     "million": "миллиона",
+     "payments": "платежей",
+     "without": "без",
+     "single": "единого",
+     "failure": "сбой"
+    },
+    "phrases": [
+     {
+      "text": "without a single",
+      "ru": "без единого"
+     }
+    ]
+   },
+   {
+    "text": "There was no applause, just a quiet room and a box of cold pizza.",
+    "ru": "Никаких аплодисментов, только тихая комната и коробка холодной пиццы.",
+    "words": {
+     "there": "там",
+     "was": "(вспом. глагол)",
+     "no": "никаких",
+     "applause": "аплодисменты",
+     "just": "только",
+     "quiet": "тихая",
+     "room": "комната",
+     "and": "и",
+     "box": "коробка",
+     "of": "(частица)",
+     "cold": "холодной",
+     "pizza": "пиццы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I remember thinking about four million people walking out of stores with their gifts, with no idea that we exist.",
+    "ru": "И помню, как думал о четырёх миллионах людей, которые выходят из магазинов с подарками и понятия не имеют, что мы существуем.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "remember": "помню",
+     "thinking": "думал",
+     "about": "о",
+     "four": "четырёх",
+     "million": "миллионах",
+     "people": "людей",
+     "walking": "выходящих",
+     "out": "из",
+     "of": "из",
+     "stores": "магазинов",
+     "with": "с",
+     "their": "их",
+     "gifts": "подарками",
+     "no": "не",
+     "idea": "понятия",
+     "that": "что",
+     "we": "мы",
+     "exist": "существуем"
+    },
+    "phrases": [
+     {
+      "text": "no idea",
+      "ru": "понятия не имеют"
+     },
+     {
+      "text": "walking out of",
+      "ru": "выходят из"
+     }
+    ]
+   },
+   {
+    "text": "It was one of the most satisfying days of my career.",
+    "ru": "Это был один из самых приятных дней в моей карьере.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "one": "один",
+     "of": "из",
+     "most": "самых",
+     "satisfying": "приносящий удовлетворение",
+     "days": "дней",
+     "my": "мой",
+     "career": "карьера"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I think that's true for most of the workforce, by the way.",
+    "ru": "Кстати, я думаю, так у большинства работающих людей.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "that's": "так",
+     "true": "правда",
+     "for": "у",
+     "most": "большинства",
+     "of": "(частица)",
+     "workforce": "работающие люди",
+     "by": "у",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "Nurses, drivers, the guy who fixes the elevator.",
+    "ru": "Медсёстры, водители, парень, который чинит лифт.",
+    "words": {
+     "nurses": "медсёстры",
+     "drivers": "водители",
+     "guy": "парень",
+     "who": "который",
+     "fixes": "чинит",
+     "elevator": "лифт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The world runs on people you never notice.",
+    "ru": "Мир держится на людях, которых не замечаешь.",
+    "words": {
+     "world": "мир",
+     "runs": "не",
+     "on": "на",
+     "people": "людях",
+     "you": "ты",
+     "never": "не",
+     "notice": "замечаешь"
+    },
+    "phrases": [
+     {
+      "text": "runs on",
+      "ru": "держится на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "My grandmother tells all her friends about me now.",
+    "ru": "Теперь бабушка рассказывает обо мне всем подругам.",
+    "words": {
+     "my": "мой",
+     "grandmother": "бабушка",
+     "tells": "рассказывает",
+     "all": "всём",
+     "her": "её",
+     "friends": "подругам",
+     "about": "о",
+     "me": "мне",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She says, \"My grandson's a plumber, but for money.\"",
+    "ru": "Она говорит: «Мой внук — сантехник, только для денег».",
+    "words": {
+     "she": "она",
+     "says": "говорит",
+     "my": "мой",
+     "grandson's": "внук",
+     "plumber": "сантехник",
+     "but": "только",
+     "for": "для",
+     "money": "денег"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And you know, I've stopped correcting her.",
+    "ru": "И знаете, я перестал её поправлять.",
+    "words": {
+     "and": "и",
+     "you": "ты",
+     "know": "знаете",
+     "i've": "я",
+     "stopped": "перестал",
+     "correcting": "поправлять",
+     "her": "её"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

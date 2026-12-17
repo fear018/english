@@ -1,0 +1,738 @@
+{
+ "id": "eleven-boxes",
+ "paragraphs": [
+  [
+   {
+    "text": "I thought I owned almost nothing.",
+    "ru": "Я думал, что у меня почти ничего нет.",
+    "words": {
+     "i": "я",
+     "thought": "думал",
+     "owned": "имею",
+     "almost": "почти",
+     "nothing": "ничего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then I had to move.",
+    "ru": "А потом мне пришлось переезжать.",
+    "words": {
+     "then": "потом",
+     "i": "мне",
+     "had": "пришлось",
+     "to": "(частица)",
+     "move": "переезжать"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I was twenty-six, I'd just gotten a job in a city six hours from home, and I figured I'd pack in one evening.",
+    "ru": "Мне было двадцать шесть, я только что нашёл работу в городе в шести часах от дома и думал, что соберусь за один вечер.",
+    "words": {
+     "i": "я",
+     "was": "было",
+     "twenty-six": "двадцать шесть",
+     "i'd": "я",
+     "just": "только что",
+     "gotten": "что",
+     "job": "работу",
+     "in": "в",
+     "city": "городе",
+     "six": "шесть",
+     "hours": "часах",
+     "from": "от",
+     "home": "дома",
+     "and": "и",
+     "figured": "решил",
+     "pack": "соберусь",
+     "one": "один",
+     "evening": "вечер"
+    },
+    "phrases": [
+     {
+      "text": "gotten a job",
+      "ru": "нашёл работу"
+     }
+    ]
+   },
+   {
+    "text": "It took four days.",
+    "ru": "Ушло четыре дня.",
+    "words": {
+     "it": "это",
+     "took": "заняло",
+     "four": "четыре",
+     "days": "дня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Where does all that stuff come from?",
+    "ru": "Откуда берётся весь этот хлам?",
+    "words": {
+     "where": "откуда",
+     "does": "(вспом. глагол)",
+     "all": "все",
+     "that": "это",
+     "stuff": "хлам",
+     "come": "берётся",
+     "from": "откуда"
+    },
+    "phrases": [
+     {
+      "text": "come from",
+      "ru": "берётся"
+     }
+    ]
+   },
+   {
+    "text": "I found three broken chargers, a guitar I can't play, and a box I still hadn't opened from the last move.",
+    "ru": "Я нашёл три сломанные зарядки, гитару, на которой не умею играть, и коробку, которую так и не открыл после прошлого переезда.",
+    "words": {
+     "i": "я",
+     "found": "нашёл",
+     "three": "три",
+     "broken": "сломанные",
+     "chargers": "зарядки",
+     "guitar": "гитару",
+     "can't": "не",
+     "play": "играть",
+     "and": "и",
+     "box": "коробку",
+     "still": "всё ещё",
+     "hadn't": "не",
+     "opened": "открыл",
+     "from": "из",
+     "last": "прошлого",
+     "move": "переезда"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "My friend Daniel helped me load the van.",
+    "ru": "Мой друг Дэниел помогал мне грузить фургон.",
+    "words": {
+     "my": "мой",
+     "friend": "друг",
+     "daniel": "Дэниел",
+     "helped": "помогал",
+     "me": "мне",
+     "load": "загрузиться",
+     "van": "фургон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At one point he held up a frying pan with no handle and said, \"Is this coming with us?\" I told him I might fix it.",
+    "ru": "В какой-то момент он поднял сковородку без ручки и сказал: «Это едет с нами?» Я ответил, что, может, починю.",
+    "words": {
+     "at": "в",
+     "one": "это",
+     "point": "момент",
+     "he": "он",
+     "held": "поднял",
+     "up": "(частица)",
+     "frying": "сковороду",
+     "pan": "сковородку",
+     "with": "с",
+     "no": "без",
+     "handle": "ручка",
+     "and": "и",
+     "said": "сказал",
+     "is": "это",
+     "this": "это",
+     "coming": "едет",
+     "us": "нами",
+     "i": "я",
+     "told": "сказал",
+     "him": "ему",
+     "might": "может",
+     "fix": "починю",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "at one point",
+      "ru": "в какой-то момент"
+     },
+     {
+      "text": "held up",
+      "ru": "поднял"
+     },
+     {
+      "text": "frying pan",
+      "ru": "сковородка"
+     }
+    ]
+   },
+   {
+    "text": "He just looked at me.",
+    "ru": "Он просто посмотрел на меня.",
+    "words": {
+     "he": "он",
+     "just": "просто",
+     "looked": "посмотрел",
+     "at": "на",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That pan went in the trash, and so did about half my belongings.",
+    "ru": "Сковородка отправилась в мусор, и с ней примерно половина моих вещей.",
+    "words": {
+     "that": "это",
+     "pan": "сковородка",
+     "went": "отправилась",
+     "in": "в",
+     "trash": "мусор",
+     "and": "и",
+     "so": "так",
+     "did": "(вспом. глагол)",
+     "about": "примерно",
+     "half": "половина",
+     "my": "мой",
+     "belongings": "вещи, пожитки"
+    },
+    "phrases": [
+     {
+      "text": "so did",
+      "ru": "как и"
+     }
+    ]
+   },
+   {
+    "text": "In the end I had eleven boxes, and I felt weirdly light.",
+    "ru": "В итоге у меня было одиннадцать коробок и странное чувство лёгкости.",
+    "words": {
+     "in": "в",
+     "end": "итоге",
+     "i": "у меня",
+     "had": "было",
+     "eleven": "одиннадцать",
+     "boxes": "коробок",
+     "and": "и",
+     "felt": "было",
+     "weirdly": "странным образом",
+     "light": "лёгкости"
+    },
+    "phrases": [
+     {
+      "text": "in the end",
+      "ru": "в итоге"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The first month was rough, though.",
+    "ru": "Но первый месяц был тяжёлым.",
+    "words": {
+     "first": "первый",
+     "month": "месяц",
+     "was": "был",
+     "rough": "тяжёлый",
+     "though": "но"
+    },
+    "phrases": []
+   },
+   {
+    "text": "People love to talk about a fresh start, but they don't mention the isolation.",
+    "ru": "Все любят поговорить о жизни с чистого листа, но никто не упоминает одиночество.",
+    "words": {
+     "people": "люди",
+     "love": "любят",
+     "to": "(частица)",
+     "talk": "поговорить",
+     "about": "о",
+     "fresh": "новом",
+     "start": "начале",
+     "but": "но",
+     "they": "они",
+     "don't": "не",
+     "mention": "упоминать",
+     "isolation": "одиночество, изоляция"
+    },
+    "phrases": [
+     {
+      "text": "fresh start",
+      "ru": "жизнь с чистого листа"
+     }
+    ]
+   },
+   {
+    "text": "I lived in this residential area where everybody seemed to know each other already, and I was the outsider.",
+    "ru": "Я жил в жилом районе, где все, казалось, уже знали друг друга, а я был чужаком.",
+    "words": {
+     "i": "я",
+     "lived": "жил",
+     "in": "в",
+     "this": "это",
+     "residential": "жилой",
+     "area": "районе",
+     "where": "где",
+     "everybody": "все",
+     "seemed": "казалось",
+     "to": "в",
+     "know": "знали",
+     "each": "друг",
+     "other": "друг",
+     "already": "уже",
+     "and": "а",
+     "was": "был",
+     "outsider": "чужак"
+    },
+    "phrases": [
+     {
+      "text": "each other",
+      "ru": "друг друга"
+     }
+    ]
+   },
+   {
+    "text": "On weekends I'd go to the supermarket just to hear somebody say hi.",
+    "ru": "По выходным я ходил в супермаркет, просто чтобы кто-нибудь со мной поздоровался.",
+    "words": {
+     "on": "в",
+     "weekends": "выходным",
+     "i'd": "я",
+     "go": "ходил",
+     "to": "в",
+     "supermarket": "супермаркет",
+     "just": "просто",
+     "hear": "услышать",
+     "somebody": "кто-нибудь",
+     "say": "поздоровался",
+     "hi": "привет"
+    },
+    "phrases": [
+     {
+      "text": "say hi",
+      "ru": "поздороваться"
+     }
+    ]
+   },
+   {
+    "text": "I once had a ten-minute conversation with a guy who was selling me a vacuum.",
+    "ru": "Однажды я десять минут проговорил с парнем, который продавал мне пылесос.",
+    "words": {
+     "i": "я",
+     "once": "однажды",
+     "had": "(вспом. глагол)",
+     "ten-minute": "десятиминутный",
+     "conversation": "разговор",
+     "with": "с",
+     "guy": "парнем",
+     "who": "который",
+     "was": "(вспом. глагол)",
+     "selling": "продавал",
+     "me": "мне",
+     "vacuum": "пылесос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I didn't need a vacuum.",
+    "ru": "Пылесос мне был не нужен.",
+    "words": {
+     "i": "мне",
+     "didn't": "не",
+     "need": "нужен",
+     "vacuum": "пылесос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I bought it anyway.",
+    "ru": "Я всё равно его купил.",
+    "words": {
+     "i": "я",
+     "bought": "купил",
+     "it": "его",
+     "anyway": "всё равно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then one evening I locked myself out.",
+    "ru": "А потом как-то вечером я захлопнул дверь.",
+    "words": {
+     "then": "потом",
+     "one": "один",
+     "evening": "вечером",
+     "i": "я",
+     "locked": "запер снаружи",
+     "myself": "себя",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "locked myself out",
+      "ru": "захлопнул дверь, оставшись снаружи"
+     }
+    ]
+   },
+   {
+    "text": "I'd gone to take out the trash, the door shut behind me, and there I was in my socks, with my phone and my keys inside.",
+    "ru": "Я пошёл вынести мусор, дверь за мной закрылась, и вот я стою в носках, а телефон и ключи внутри.",
+    "words": {
+     "i'd": "я",
+     "gone": "пошёл",
+     "to": "в",
+     "take": "вынести",
+     "out": "(частица)",
+     "trash": "мусор",
+     "door": "дверь",
+     "shut": "закрылась",
+     "behind": "за",
+     "me": "мне",
+     "and": "и",
+     "there": "там",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "in": "в",
+     "my": "мой",
+     "socks": "носках",
+     "with": "с",
+     "phone": "телефон",
+     "keys": "ключи",
+     "inside": "внутри"
+    },
+    "phrases": [
+     {
+      "text": "take out the trash",
+      "ru": "вынести мусор"
+     },
+     {
+      "text": "there I was",
+      "ru": "вот я стою"
+     }
+    ]
+   },
+   {
+    "text": "I had to knock on the door across the hall.",
+    "ru": "Пришлось постучать в дверь напротив.",
+    "words": {
+     "i": "я",
+     "had": "пришлось",
+     "to": "в",
+     "knock": "постучать",
+     "on": "в",
+     "door": "дверь",
+     "across": "напротив",
+     "hall": "коридор"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     },
+     {
+      "text": "across the hall",
+      "ru": "напротив"
+     }
+    ]
+   },
+   {
+    "text": "This older woman, Irene, opened it, looked at my socks, and said, \"First month?\"",
+    "ru": "Открыла пожилая женщина, Ирен, посмотрела на мои носки и сказала: «Первый месяц?»",
+    "words": {
+     "this": "это",
+     "older": "пожилая",
+     "woman": "женщина",
+     "irene": "Ирен",
+     "opened": "открыла",
+     "it": "это",
+     "looked": "посмотрела",
+     "at": "на",
+     "my": "мои",
+     "socks": "носки",
+     "and": "и",
+     "said": "сказала",
+     "first": "первый",
+     "month": "месяц"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "She let me wait in her kitchen for two hours, and she fed me the entire time.",
+    "ru": "Она пустила меня подождать на своей кухне и все два часа меня кормила.",
+    "words": {
+     "she": "она",
+     "let": "пустила",
+     "me": "меня",
+     "wait": "подождать",
+     "in": "на",
+     "her": "её",
+     "kitchen": "кухне",
+     "for": "на",
+     "two": "два",
+     "hours": "часа",
+     "and": "и",
+     "fed": "кормила",
+     "entire": "весь",
+     "time": "время"
+    },
+    "phrases": [
+     {
+      "text": "the entire time",
+      "ru": "всё это время"
+     }
+    ]
+   },
+   {
+    "text": "I met her son, her cat, and two other neighbors who just walked in without knocking.",
+    "ru": "Я познакомился с её сыном, её котом и ещё двумя соседями, которые просто вошли без стука.",
+    "words": {
+     "i": "я",
+     "met": "познакомился с",
+     "her": "её",
+     "son": "сыном",
+     "cat": "котом",
+     "and": "и",
+     "two": "двумя",
+     "other": "другими",
+     "neighbors": "соседями",
+     "who": "которые",
+     "just": "просто",
+     "walked": "вошли",
+     "in": "в",
+     "without": "без",
+     "knocking": "стука"
+    },
+    "phrases": [
+     {
+      "text": "walked in",
+      "ru": "вошли"
+     }
+    ]
+   },
+   {
+    "text": "By the time the locksmith came, I kind of didn't want to leave.",
+    "ru": "К тому времени, как пришёл мастер по замкам, мне уже как-то не хотелось уходить.",
+    "words": {
+     "by": "к",
+     "time": "времени",
+     "locksmith": "мастер по замкам",
+     "came": "пришёл",
+     "i": "мне",
+     "kind": "как-то",
+     "of": "(частица)",
+     "didn't": "не",
+     "want": "хотелось",
+     "to": "к",
+     "leave": "уходить"
+    },
+    "phrases": [
+     {
+      "text": "by the time",
+      "ru": "к тому времени, как"
+     },
+     {
+      "text": "kind of",
+      "ru": "как-то"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'd spent a month waiting for the city to welcome me.",
+    "ru": "Я целый месяц ждал, что город меня примет.",
+    "words": {
+     "i'd": "я",
+     "spent": "провёл",
+     "month": "месяц",
+     "waiting": "ждал",
+     "for": "для",
+     "city": "город",
+     "to": "(частица)",
+     "welcome": "принять",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It turns out I just had to knock on a door, and without those socks, I probably never would have.",
+    "ru": "Оказалось, надо было просто постучать в дверь, и без этих носков я бы, наверное, никогда этого не сделал.",
+    "words": {
+     "it": "этого",
+     "turns": "оказывается",
+     "out": "(частица)",
+     "i": "я",
+     "just": "просто",
+     "had": "было",
+     "to": "в",
+     "knock": "постучать",
+     "on": "в",
+     "door": "дверь",
+     "and": "и",
+     "without": "без",
+     "those": "тех",
+     "socks": "носков",
+     "probably": "наверное",
+     "never": "никогда",
+     "would": "бы",
+     "have": "надо"
+    },
+    "phrases": [
+     {
+      "text": "it turns out",
+      "ru": "оказалось"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So if you ask me whether moving is worth it, I'd say yes, but don't confuse unpacking with settling in.",
+    "ru": "Так что если вы спросите, стоит ли переезжать, я скажу да, только не путайте распаковку с обживанием.",
+    "words": {
+     "so": "так",
+     "if": "если",
+     "you": "вы",
+     "ask": "спросите",
+     "me": "мне",
+     "whether": "ли",
+     "moving": "переезжать",
+     "is": "(вспом. глагол)",
+     "worth": "стоит",
+     "it": "это",
+     "i'd": "я",
+     "say": "скажу",
+     "yes": "да",
+     "but": "только",
+     "don't": "не",
+     "confuse": "путать",
+     "unpacking": "распаковка",
+     "with": "с",
+     "settling": "обживание",
+     "in": "в"
+    },
+    "phrases": [
+     {
+      "text": "worth it",
+      "ru": "стоит того"
+     },
+     {
+      "text": "settling in",
+      "ru": "обживаться"
+     }
+    ]
+   },
+   {
+    "text": "Unpacking takes a weekend.",
+    "ru": "Распаковка занимает выходные.",
+    "words": {
+     "unpacking": "распаковка",
+     "takes": "занимает",
+     "weekend": "выходные"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Settling in takes a person or two.",
+    "ru": "Чтобы обжиться, нужен человек-другой.",
+    "words": {
+     "settling": "обживание",
+     "in": "в",
+     "takes": "требует",
+     "person": "человек-другой",
+     "or": "или",
+     "two": "двое"
+    },
+    "phrases": [
+     {
+      "text": "settling in",
+      "ru": "обжиться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I've been here for six years now.",
+    "ru": "Я здесь уже шесть лет.",
+    "words": {
+     "i've": "я",
+     "been": "(вспом. глагол)",
+     "here": "здесь",
+     "for": "для",
+     "six": "шесть",
+     "years": "лет",
+     "now": "уже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I still have that vacuum.",
+    "ru": "Тот пылесос до сих пор у меня.",
+    "words": {
+     "i": "у меня",
+     "still": "до сих пор",
+     "have": "у",
+     "that": "тот",
+     "vacuum": "пылесос"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And when somebody new moves into our building, I go over and knock first.",
+    "ru": "И когда в наш дом въезжает кто-то новый, я иду и стучу первым.",
+    "words": {
+     "and": "и",
+     "when": "когда",
+     "somebody": "кто-то",
+     "new": "новый",
+     "moves": "въезжает",
+     "into": "в",
+     "our": "наш",
+     "building": "дом",
+     "i": "я",
+     "go": "иду",
+     "over": "(частица)",
+     "knock": "стучу",
+     "first": "первым"
+    },
+    "phrases": [
+     {
+      "text": "moves into",
+      "ru": "въезжает в"
+     },
+     {
+      "text": "go over",
+      "ru": "иду (к ним)"
+     }
+    ]
+   },
+   {
+    "text": "I always look at their socks.",
+    "ru": "И всегда смотрю на их носки.",
+    "words": {
+     "i": "я",
+     "always": "всегда",
+     "look": "смотрю",
+     "at": "на",
+     "their": "их",
+     "socks": "носки"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

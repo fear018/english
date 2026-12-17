@@ -1,0 +1,128 @@
+{
+  "id": "the-metal-fish",
+  "order": 192,
+  "title": "The Metal Fish",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Your hometown. I used to be embarrassed about the small town I come from, until a friend from the big city saw it.",
+  "paragraphs": [
+    "When people ask where I'm from, I usually name the nearest big city, because it's easier. The real answer is a small town you've never heard of, with one traffic light and a giant metal fish.",
+    "I should explain the fish. Back in the seventies, somebody decided we needed a landmark to attract tourists. We're nowhere near the sea. The river has maybe twelve fish in it. But they put up this huge silver thing by the main road, and it's still there, slowly turning orange.",
+    "As a teenager, I was embarrassed by everything about that place. The factory had closed, the movie theater had become a furniture store, and on Friday nights the entertainment was sitting on the wall outside the gas station. I couldn't wait to get out. When I finally left, I didn't even look back at the fish.",
+    "A couple of years ago I brought a friend home for a weekend, and I apologized the whole drive there. \"There's nothing to see,\" I kept saying. \"It's kind of depressing.\"",
+    "Then we got there. The woman at the bakery gave us free rolls, because she remembered me stealing one when I was seven. A guy stopped his car in the middle of the road just to ask about my mother's knee. My friend, who grew up in a building with three hundred apartments, got really quiet. Finally she said, \"In my building, nobody knows my name. You have a whole town that knows your mom's knee.\"",
+    "I'd been looking at that town for thirty years, and I'd never seen it like that.",
+    "Now, I don't want to get too nostalgic. There aren't enough jobs, and young people leave because they have to. A friendly bakery doesn't pay your rent, and it annoys me when visitors call the place \"charming\" and then drive home. If we want small towns to survive, they need decent internet and a hospital more than they need compliments. And I couldn't live there again, either. You can't buy a beer without your aunt hearing about it by dinner.",
+    "But I've stopped naming the big city. When somebody asks where I'm from, I tell them about the fish. And you know what? Nobody ever forgets it. So maybe that guy in the seventies knew exactly what he was doing."
+  ],
+  "glossary": [
+    {
+      "text": "landmark",
+      "lemma": "landmark",
+      "meaning": "a famous thing that people recognize a place by",
+      "ru": "достопримечательность"
+    },
+    {
+      "text": "attract",
+      "lemma": "attract",
+      "meaning": "make people want to come",
+      "ru": "привлечь"
+    },
+    {
+      "text": "tourists",
+      "lemma": "tourist",
+      "meaning": "a person who travels for fun",
+      "ru": "туристы"
+    },
+    {
+      "text": "embarrassed",
+      "lemma": "embarrassed",
+      "meaning": "feeling uncomfortable about something",
+      "ru": "стыдился"
+    },
+    {
+      "text": "entertainment",
+      "lemma": "entertainment",
+      "meaning": "things people do for fun",
+      "ru": "развлечения"
+    },
+    {
+      "text": "apologized",
+      "lemma": "apologize",
+      "meaning": "say you're sorry",
+      "ru": "извинялся"
+    },
+    {
+      "text": "depressing",
+      "lemma": "depressing",
+      "meaning": "making you feel sad",
+      "ru": "унылый"
+    },
+    {
+      "text": "stealing",
+      "lemma": "steal",
+      "meaning": "take something that isn't yours",
+      "ru": "воровать"
+    },
+    {
+      "text": "nostalgic",
+      "lemma": "nostalgic",
+      "meaning": "feeling warm and sad about the past",
+      "ru": "ностальгический"
+    },
+    {
+      "text": "decent",
+      "lemma": "decent",
+      "meaning": "good enough",
+      "ru": "приличный"
+    },
+    {
+      "text": "compliments",
+      "lemma": "compliment",
+      "meaning": "a nice thing you say about somebody",
+      "ru": "комплименты"
+    },
+    {
+      "text": "charming",
+      "lemma": "charming",
+      "meaning": "nice in a special way",
+      "ru": "очаровательный"
+    },
+    {
+      "text": "survive",
+      "lemma": "survive",
+      "meaning": "continue to live",
+      "ru": "выжить"
+    },
+    {
+      "text": "annoys",
+      "lemma": "annoy",
+      "meaning": "make somebody a little angry",
+      "ru": "раздражает"
+    },
+    {
+      "text": "silver",
+      "lemma": "silver",
+      "meaning": "a shiny gray color",
+      "ru": "серебристый"
+    },
+    {
+      "text": "traffic light",
+      "lemma": "traffic light",
+      "meaning": "the red, yellow and green light on a road",
+      "ru": "светофор"
+    }
+  ],
+  "retell_points": [
+    "I come from a small town with a giant metal fish",
+    "As a teenager I couldn't wait to leave",
+    "I brought a friend home and apologized the whole way",
+    "She saw a town where people know each other",
+    "Now I tell everybody about the fish"
+  ],
+  "questions": [
+    "Where are you from? Tell me one strange thing about that place.",
+    "What's better, a small town or a big city? Why?",
+    "How has your hometown changed since you were a kid?"
+  ]
+}

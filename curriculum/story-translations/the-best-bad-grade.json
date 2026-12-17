@@ -1,0 +1,732 @@
+{
+ "id": "the-best-bad-grade",
+ "paragraphs": [
+  [
+   {
+    "text": "I was a good student, and I'm not saying that to boast.",
+    "ru": "Я хорошо учился, и говорю я это не чтобы похвастаться.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "good": "хорошо",
+     "student": "учеником",
+     "and": "и",
+     "i'm": "я",
+     "not": "не",
+     "saying": "говорю",
+     "that": "это",
+     "to": "чтобы",
+     "boast": "хвастаться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I had a system.",
+    "ru": "У меня была система.",
+    "words": {
+     "i": "у меня",
+     "had": "была",
+     "system": "система"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd figure out what the teacher wanted to hear, and I'd give it back in nice handwriting.",
+    "ru": "Я выяснял, что хочет услышать учитель, и возвращал ему это красивым почерком.",
+    "words": {
+     "i'd": "я",
+     "figure": "выяснял",
+     "out": "(частица)",
+     "what": "что",
+     "teacher": "учитель",
+     "wanted": "хочет",
+     "to": "(частица)",
+     "hear": "услышать",
+     "and": "и",
+     "give": "возвращал",
+     "it": "это",
+     "back": "возвращал",
+     "in": "в",
+     "nice": "красивым",
+     "handwriting": "почерк"
+    },
+    "phrases": [
+     {
+      "text": "figure out",
+      "ru": "выяснить"
+     },
+     {
+      "text": "give it back",
+      "ru": "вернуть"
+     }
+    ]
+   },
+   {
+    "text": "It worked for ten years.",
+    "ru": "Десять лет это работало.",
+    "words": {
+     "it": "это",
+     "worked": "работало",
+     "for": "для",
+     "ten": "десять",
+     "years": "лет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then I got Mr. Novak for literature.",
+    "ru": "А потом литературу у меня стал вести мистер Новак.",
+    "words": {
+     "then": "потом",
+     "i": "у меня",
+     "got": "стал",
+     "mr": "мистер",
+     "novak": "Новак",
+     "for": "у",
+     "literature": "литература"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Our first essay was about a novel, and I wrote my usual thing: \"The author shows us the importance of friendship,\" and so on.",
+    "ru": "Первое сочинение было по роману, и я написал как обычно: «Автор показывает нам важность дружбы» и так далее.",
+    "words": {
+     "our": "наш",
+     "first": "первое",
+     "essay": "сочинение",
+     "was": "было",
+     "about": "о",
+     "novel": "роману",
+     "and": "и",
+     "i": "я",
+     "wrote": "написал",
+     "my": "мой",
+     "usual": "обычно",
+     "thing": "вещь",
+     "author": "автор",
+     "shows": "показывает",
+     "us": "нам",
+     "importance": "важность",
+     "of": "(частица)",
+     "friendship": "дружбы",
+     "so": "так",
+     "on": "по"
+    },
+    "phrases": [
+     {
+      "text": "and so on",
+      "ru": "и так далее"
+     }
+    ]
+   },
+   {
+    "text": "I got a D. I'd never seen one up close before.",
+    "ru": "Я получил двойку. Раньше я её вблизи не видел.",
+    "words": {
+     "i": "я",
+     "got": "получил",
+     "d": "двойка",
+     "i'd": "я",
+     "never": "не",
+     "seen": "видел",
+     "one": "один",
+     "up": "(частица)",
+     "close": "вблизи",
+     "before": "раньше"
+    },
+    "phrases": [
+     {
+      "text": "up close",
+      "ru": "вблизи"
+     }
+    ]
+   },
+   {
+    "text": "At the bottom he'd written one line in red pen: \"This is very neat.",
+    "ru": "Внизу он написал красной ручкой: «Очень аккуратно.",
+    "words": {
+     "at": "внизу",
+     "bottom": "внизу",
+     "he'd": "он",
+     "written": "написал",
+     "one": "один",
+     "line": "строчку",
+     "in": "в",
+     "red": "красной",
+     "pen": "ручкой",
+     "this": "это",
+     "is": "(вспом. глагол)",
+     "very": "очень",
+     "neat": "аккуратный"
+    },
+    "phrases": [
+     {
+      "text": "at the bottom",
+      "ru": "внизу"
+     }
+    ]
+   },
+   {
+    "text": "What do you think?\"",
+    "ru": "А что думаешь ты?»",
+    "words": {
+     "what": "что",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "think": "думаешь"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I was furious.",
+    "ru": "Я был в ярости.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "furious": "в ярости"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I went up to him after class and told him there wasn't a single mistake in there.",
+    "ru": "После урока я подошёл к нему и сказал, что там нет ни одной ошибки.",
+    "words": {
+     "i": "я",
+     "went": "подошёл",
+     "up": "(частица)",
+     "to": "к",
+     "him": "ему",
+     "after": "после",
+     "class": "урока",
+     "and": "и",
+     "told": "сказал",
+     "there": "там",
+     "wasn't": "не",
+     "single": "единой",
+     "mistake": "ошибки",
+     "in": "в"
+    },
+    "phrases": [
+     {
+      "text": "went up to",
+      "ru": "подошёл к"
+     },
+     {
+      "text": "a single",
+      "ru": "ни одной"
+     }
+    ]
+   },
+   {
+    "text": "\"I know,\" he said.",
+    "ru": "«Знаю, — сказал он.",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"There's nothing in there at all.\"",
+    "ru": "Там вообще ничего нет».",
+    "words": {
+     "there's": "нет",
+     "nothing": "ничего",
+     "in": "в",
+     "there": "там",
+     "at": "в",
+     "all": "вообще"
+    },
+    "phrases": [
+     {
+      "text": "at all",
+      "ru": "вообще"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So for the next essay, out of pure anger, I told the truth.",
+    "ru": "Поэтому в следующем сочинении я чисто со злости сказал правду.",
+    "words": {
+     "so": "поэтому",
+     "for": "в",
+     "next": "в следующем",
+     "essay": "сочинение",
+     "out": "(частица)",
+     "of": "(частица)",
+     "pure": "чисто",
+     "anger": "злость",
+     "i": "я",
+     "told": "сказал",
+     "truth": "правду"
+    },
+    "phrases": [
+     {
+      "text": "out of pure anger",
+      "ru": "со злости"
+     },
+     {
+      "text": "told the truth",
+      "ru": "сказал правду"
+     }
+    ]
+   },
+   {
+    "text": "I wrote that the main character was an idiot, that the ending was nonsense, and that I'd skipped eleven pages about the weather.",
+    "ru": "Я написал, что главный герой идиот, что концовка — чушь и что я пропустил одиннадцать страниц о погоде.",
+    "words": {
+     "i": "я",
+     "wrote": "написал",
+     "that": "что",
+     "main": "главный",
+     "character": "герой",
+     "was": "(вспом. глагол)",
+     "idiot": "идиот",
+     "ending": "Концовка",
+     "nonsense": "чушь",
+     "and": "и",
+     "i'd": "я",
+     "skipped": "пропустил",
+     "eleven": "одиннадцать",
+     "pages": "страниц",
+     "about": "о",
+     "weather": "погоде"
+    },
+    "phrases": [
+     {
+      "text": "main character",
+      "ru": "главный герой"
+     }
+    ]
+   },
+   {
+    "text": "I actually gave reasons, though, two pages of them, because I really wanted to win.",
+    "ru": "Правда, я всё обосновал, на две страницы, потому что очень хотел победить.",
+    "words": {
+     "i": "я",
+     "actually": "правда",
+     "gave": "привёл",
+     "reasons": "причины",
+     "though": "правда",
+     "two": "две",
+     "pages": "страницы",
+     "of": "(частица)",
+     "them": "их",
+     "because": "потому что",
+     "really": "очень",
+     "wanted": "хотел",
+     "to": "на",
+     "win": "победить"
+    },
+    "phrases": [
+     {
+      "text": "gave reasons",
+      "ru": "обосновал"
+     }
+    ]
+   },
+   {
+    "text": "I handed it in and waited for the phone call to my parents.",
+    "ru": "Я сдал его и стал ждать звонка родителям.",
+    "words": {
+     "i": "я",
+     "handed": "сдал",
+     "it": "его",
+     "in": "в",
+     "and": "и",
+     "waited": "стал ждать",
+     "for": "для",
+     "phone": "телефонного",
+     "call": "звонка",
+     "to": "(частица)",
+     "my": "мой",
+     "parents": "родителям"
+    },
+    "phrases": [
+     {
+      "text": "handed it in",
+      "ru": "сдал его"
+     },
+     {
+      "text": "phone call",
+      "ru": "звонок"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "He gave me an A. And under it he wrote, \"I completely disagree.",
+    "ru": "Он поставил мне пятёрку. А под ней написал: «Совершенно не согласен.",
+    "words": {
+     "he": "он",
+     "gave": "поставил",
+     "me": "мне",
+     "and": "а",
+     "under": "под",
+     "it": "он",
+     "wrote": "написал",
+     "i": "мне",
+     "completely": "совершенно",
+     "disagree": "не согласен"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Let's talk.\"",
+    "ru": "Давай поговорим».",
+    "words": {
+     "let's": "давай",
+     "talk": "поговорим"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "We argued for half an hour after school, and it was the first time an adult had ever treated my opinion like it was worth fighting with.",
+    "ru": "Мы полчаса спорили после уроков, и впервые взрослый отнёсся к моему мнению так, будто с ним стоит сражаться.",
+    "words": {
+     "we": "мы",
+     "argued": "спорили",
+     "for": "к",
+     "half": "полчаса",
+     "hour": "часа",
+     "after": "после",
+     "school": "школы",
+     "and": "и",
+     "it": "это",
+     "was": "был",
+     "first": "впервые",
+     "time": "раз",
+     "adult": "взрослый",
+     "had": "(вспом. глагол)",
+     "ever": "когда-либо",
+     "treated": "отнёсся",
+     "my": "мой",
+     "opinion": "мнению",
+     "like": "будто",
+     "worth": "стоит",
+     "fighting": "спорили",
+     "with": "с"
+    },
+    "phrases": [
+     {
+      "text": "half an hour",
+      "ru": "полчаса"
+     },
+     {
+      "text": "worth fighting",
+      "ru": "стоит сражаться"
+     }
+    ]
+   },
+   {
+    "text": "He didn't let me off easy, either.",
+    "ru": "И поблажек он мне не делал.",
+    "words": {
+     "he": "он",
+     "didn't": "не",
+     "let": "давал поблажек",
+     "me": "мне",
+     "off": "(частица)",
+     "easy": "поблажек",
+     "either": "тоже"
+    },
+    "phrases": [
+     {
+      "text": "let me off easy",
+      "ru": "давал мне поблажки"
+     }
+    ]
+   },
+   {
+    "text": "He'd go, \"Okay, but why?\" and then \"Why?\" again, until I either had a reason or had to admit I was just being stubborn.",
+    "ru": "Он говорил: «Хорошо, но почему?», а потом снова «Почему?», пока у меня не находилась причина или пока я не признавал, что просто упрямлюсь.",
+    "words": {
+     "he'd": "он",
+     "go": "говорил",
+     "okay": "хорошо",
+     "but": "но",
+     "why": "почему",
+     "and": "а",
+     "then": "потом",
+     "again": "снова",
+     "until": "пока",
+     "i": "я",
+     "either": "или",
+     "had": "у",
+     "reason": "причина",
+     "or": "или",
+     "to": "(частица)",
+     "admit": "признать",
+     "was": "был",
+     "just": "просто",
+     "being": "что",
+     "stubborn": "упрямлюсь"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "приходилось"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I've forgotten most of what I learned in school.",
+    "ru": "Большую часть того, что учил в школе, я забыл.",
+    "words": {
+     "i've": "я",
+     "forgotten": "забыл",
+     "most": "большую",
+     "of": "(частица)",
+     "what": "что",
+     "i": "я",
+     "learned": "учил",
+     "in": "в",
+     "school": "школе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I couldn't solve a chemistry equation today if you paid me.",
+    "ru": "Сегодня я не решу химическое уравнение, даже если мне заплатят.",
+    "words": {
+     "i": "я",
+     "couldn't": "не",
+     "solve": "решить",
+     "chemistry": "химическое",
+     "equation": "уравнение",
+     "today": "сегодня",
+     "if": "если",
+     "you": "ты",
+     "paid": "заплатят",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I use that \"why\" constantly.",
+    "ru": "А вот этим «почему» пользуюсь постоянно.",
+    "words": {
+     "but": "а",
+     "i": "я",
+     "use": "пользуюсь",
+     "that": "этим",
+     "why": "почему",
+     "constantly": "постоянно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That's my problem with the way a lot of schools work, by the way.",
+    "ru": "Кстати, это и не нравится мне в том, как устроены многие школы.",
+    "words": {
+     "that's": "это",
+     "my": "мой",
+     "problem": "проблема",
+     "with": "с",
+     "way": "кстати",
+     "lot": "многие",
+     "of": "(частица)",
+     "schools": "школы",
+     "work": "устроены",
+     "by": "к"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     },
+     {
+      "text": "a lot of",
+      "ru": "многие"
+     }
+    ]
+   },
+   {
+    "text": "We reward kids for the right answer, and then we're surprised when they grow up and wait for somebody to tell them what it is.",
+    "ru": "Мы награждаем детей за правильный ответ, а потом удивляемся, что они вырастают и ждут, пока им его кто-нибудь скажет.",
+    "words": {
+     "we": "мы",
+     "reward": "награждать",
+     "kids": "детей",
+     "for": "за",
+     "right": "правильный",
+     "answer": "ответ",
+     "and": "и",
+     "then": "потом",
+     "we're": "мы",
+     "surprised": "удивляемся",
+     "when": "когда",
+     "they": "они",
+     "grow": "вырастают",
+     "up": "(частица)",
+     "wait": "ждут",
+     "somebody": "кто-нибудь",
+     "to": "(частица)",
+     "tell": "скажет",
+     "them": "им",
+     "what": "что",
+     "it": "его",
+     "is": "(вспом. глагол)"
+    },
+    "phrases": [
+     {
+      "text": "grow up",
+      "ru": "вырастают"
+     }
+    ]
+   },
+   {
+    "text": "Facts are easy to look up now.",
+    "ru": "Факты сейчас легко найти.",
+    "words": {
+     "facts": "факты",
+     "are": "(вспом. глагол)",
+     "easy": "легко",
+     "to": "(частица)",
+     "look": "найти",
+     "up": "(частица)",
+     "now": "сейчас"
+    },
+    "phrases": [
+     {
+      "text": "look up",
+      "ru": "найти (в справочнике, в сети)"
+     }
+    ]
+   },
+   {
+    "text": "Having an opinion and defending it without getting angry takes practice, and I didn't get much of it before Mr. Novak.",
+    "ru": "Иметь мнение и защищать его, не злясь, — для этого нужна практика, а до мистера Новака у меня её почти не было.",
+    "words": {
+     "having": "было",
+     "opinion": "мнение",
+     "and": "и",
+     "defending": "защищать",
+     "it": "его",
+     "without": "не",
+     "getting": "становясь",
+     "angry": "злым",
+     "takes": "требует",
+     "practice": "практика",
+     "i": "у меня",
+     "didn't": "не",
+     "get": "не",
+     "much": "почти",
+     "of": "(частица)",
+     "before": "до",
+     "mr": "мистера",
+     "novak": "Новак"
+    },
+    "phrases": [
+     {
+      "text": "getting angry",
+      "ru": "злиться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I ran into him a few years ago at a bookstore.",
+    "ru": "Несколько лет назад я случайно встретил его в книжном.",
+    "words": {
+     "i": "я",
+     "ran": "случайно встретил",
+     "into": "в",
+     "him": "его",
+     "few": "несколько",
+     "years": "лет",
+     "ago": "назад",
+     "at": "в",
+     "bookstore": "книжный магазин"
+    },
+    "phrases": [
+     {
+      "text": "ran into",
+      "ru": "случайно встретил"
+     }
+    ]
+   },
+   {
+    "text": "I told him that D changed my life.",
+    "ru": "Я сказал ему, что та двойка изменила мою жизнь.",
+    "words": {
+     "i": "я",
+     "told": "сказал",
+     "him": "ему",
+     "that": "что",
+     "d": "двойка",
+     "changed": "изменила",
+     "my": "мой",
+     "life": "жизнь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He smiled and said he didn't remember it at all.",
+    "ru": "Он улыбнулся и сказал, что совсем её не помнит.",
+    "words": {
+     "he": "он",
+     "smiled": "улыбнулся",
+     "and": "и",
+     "said": "сказал",
+     "didn't": "не",
+     "remember": "помнит",
+     "it": "её",
+     "at": "в",
+     "all": "все"
+    },
+    "phrases": [
+     {
+      "text": "at all",
+      "ru": "совсем"
+     }
+    ]
+   },
+   {
+    "text": "Then he asked, \"So did you ever read those eleven pages?\"",
+    "ru": "А потом спросил: «Так ты прочитал те одиннадцать страниц?»",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "asked": "спросил",
+     "so": "так",
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "ever": "всё-таки",
+     "read": "прочитал",
+     "those": "те",
+     "eleven": "одиннадцать",
+     "pages": "страниц"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm still planning to.",
+    "ru": "Я до сих пор собираюсь.",
+    "words": {
+     "i'm": "я",
+     "still": "до сих пор",
+     "planning": "собираюсь",
+     "to": "до"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

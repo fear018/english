@@ -1,0 +1,123 @@
+{
+  "id": "a-very-warm-potato",
+  "order": 185,
+  "title": "A Very Warm Potato",
+  "level": "B1",
+  "unit_id": "storytelling",
+  "summary": "A gift you'll never throw away. My aunt made me the ugliest sweater in the world, and I hid it for seven years.",
+  "paragraphs": [
+    "If my apartment caught fire, I'd save my documents, my laptop, and the ugliest sweater in the world.",
+    "My aunt made it for me when I turned eighteen. It's orange and brown, one sleeve is longer than the other, and there's an animal on the front. She says it's a deer. My friends have guessed a dog, a potato, and once, a map of Africa.",
+    "I said thank you, because I was raised to be polite, and I put it in the back of my closet for seven years. I felt a little guilty each time I saw it. But come on, you haven't seen this sweater.",
+    "Then came that winter when the heating in my building broke. It was minus ten outside, and it wasn't much better inside. I put on everything I owned, and I was still freezing. And there was the deer, looking at me from the back of the closet. I put it on, and I swear, in five minutes I was warm. I wore it for three days. I slept in it.",
+    "When I finally looked at it closely, I saw something I'd never noticed. Inside the collar, in tiny letters, she'd sewn my name and the words \"So you're never cold.\"",
+    "I called her right away. She told me she'd never made a sweater before that one, and she never made another. It took her five months. She was working two jobs then, so she did it on the bus. \"The bus was always shaking,\" she said. \"That's why the deer looks like that.\"",
+    "I've gotten more expensive presents since then. I got a watch once, and I honestly can't remember who gave it to me. We spend so much time looking for the perfect gift, and I think we've got it backwards. People don't keep things because they're perfect. They keep them because somebody spent time on them.",
+    "These days I don't buy a lot of presents. I fix people's computers, I write them real letters, and I help them move. It's cheaper, sure, but that's not the reason. Okay, it's a small part of the reason.",
+    "I wear the sweater to my aunt's house every New Year's Eve. The deer's missing an eye now. Last year my little niece pointed at it and asked, \"Is that a potato?\" And my aunt said, \"Yes, sweetheart. It's a very warm potato.\""
+  ],
+  "glossary": [
+    {
+      "text": "documents",
+      "lemma": "document",
+      "meaning": "an official paper",
+      "ru": "документы"
+    },
+    {
+      "text": "sweater",
+      "lemma": "sweater",
+      "meaning": "a warm piece of clothing for the top half of your body",
+      "ru": "свитер"
+    },
+    {
+      "text": "sleeve",
+      "lemma": "sleeve",
+      "meaning": "the part of a shirt that covers your arm",
+      "ru": "рукав"
+    },
+    {
+      "text": "deer",
+      "lemma": "deer",
+      "meaning": "a forest animal with long legs",
+      "ru": "олень"
+    },
+    {
+      "text": "guessed",
+      "lemma": "guess",
+      "meaning": "give an answer when you're not sure",
+      "ru": "угадывали"
+    },
+    {
+      "text": "raised",
+      "lemma": "raise",
+      "meaning": "take care of a child until they grow up",
+      "ru": "воспитан"
+    },
+    {
+      "text": "polite",
+      "lemma": "polite",
+      "meaning": "with good manners",
+      "ru": "вежливый"
+    },
+    {
+      "text": "closet",
+      "lemma": "closet",
+      "meaning": "a place in a room for clothes",
+      "ru": "шкаф"
+    },
+    {
+      "text": "heating",
+      "lemma": "heating",
+      "meaning": "the system that keeps a building warm",
+      "ru": "отопление"
+    },
+    {
+      "text": "freezing",
+      "lemma": "freeze",
+      "meaning": "feel very cold",
+      "ru": "мёрз"
+    },
+    {
+      "text": "collar",
+      "lemma": "collar",
+      "meaning": "the part of clothing around your neck",
+      "ru": "воротник"
+    },
+    {
+      "text": "sewn",
+      "lemma": "sew",
+      "meaning": "make or fix clothes with a needle",
+      "ru": "вышила"
+    },
+    {
+      "text": "got it backwards",
+      "lemma": "get something backwards",
+      "meaning": "understand something the opposite way",
+      "ru": "понимаем всё наоборот"
+    },
+    {
+      "text": "niece",
+      "lemma": "niece",
+      "meaning": "your brother's or sister's daughter",
+      "ru": "племянница"
+    },
+    {
+      "text": "potato",
+      "lemma": "potato",
+      "meaning": "a brown vegetable that grows under the ground",
+      "ru": "картошка"
+    }
+  ],
+  "retell_points": [
+    "My aunt made me a very ugly sweater",
+    "I hid it in the closet for seven years",
+    "When the heating broke, it kept me warm for three days",
+    "I found her words inside the collar and called her",
+    "I think time is the best present"
+  ],
+  "questions": [
+    "What's the best or strangest gift you've ever gotten?",
+    "Is there something you own that you'd never throw away? Why?",
+    "What makes a good present: money, time, or the idea?"
+  ]
+}

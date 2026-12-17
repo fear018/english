@@ -1,0 +1,135 @@
+{
+  "id": "where-are-the-ducks",
+  "order": 190,
+  "title": "Where Are the Ducks?",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Health. I was thirty-one when I bent down to pick up a sock and couldn't get back up.",
+  "paragraphs": [
+    "I always thought health was something you worry about at sixty. I was thirty-one when I dropped a sock, bent down to pick it up, and couldn't get back up.",
+    "I'm not kidding. I lay on the bathroom floor for about forty minutes, looking at the dust under the washing machine. I had a meeting at ten, so I joined it from the floor, with my camera off. Nobody noticed a thing. Somebody even said, \"You sound relaxed today.\"",
+    "The doctor asked me how many hours a day I sit. I said eight. She just waited. Okay, eleven. \"And how often do you take a break?\" \"Does lunch count?\" \"Where do you eat lunch?\" At my desk. I eat it at my desk.",
+    "I was hoping for a diagnosis with a long Latin name, and maybe some magic pill. Instead she wrote \"Walk\" on a piece of paper, like a prescription, and handed it to me. I was almost insulted! I'd paid for this?",
+    "But I was scared enough to listen. I started with ten minutes after lunch. Then I began taking phone calls on foot. I found out there's a river fifteen minutes from my office. I'd worked there for four years, and I'd never seen it.",
+    "What surprised me most had nothing to do with my back. I started sleeping better, and I stopped snapping at people. The best ideas I've had this year all came to me by that river, and not one of them came while I was staring at a screen.",
+    "It makes me a little angry, to be honest, how we treat this stuff. If my laptop makes a weird noise, I take it in the same day. My own body had been making weird noises for two years, and I just turned up the music. We neglect ourselves, and we're proud of it, too. People say, \"I haven't taken a day off since spring,\" like they deserve a medal.",
+    "I'm not a fitness guy now, and I still love a good couch. But I've got one rule: if a call doesn't need a screen, I take it outside.",
+    "My team got used to hearing ducks in the background. Last month I took a call at my desk because it was pouring, and somebody asked, \"Is everything okay? Where are the ducks?\""
+  ],
+  "glossary": [
+    {
+      "text": "bent down",
+      "lemma": "bend down",
+      "meaning": "move the top of your body toward the floor",
+      "ru": "наклонился"
+    },
+    {
+      "text": "dust",
+      "lemma": "dust",
+      "meaning": "dry dirt on things you don't clean",
+      "ru": "пыль"
+    },
+    {
+      "text": "relaxed",
+      "lemma": "relaxed",
+      "meaning": "calm, not worried",
+      "ru": "расслабленный"
+    },
+    {
+      "text": "count",
+      "lemma": "count",
+      "meaning": "be included",
+      "ru": "считаться"
+    },
+    {
+      "text": "diagnosis",
+      "lemma": "diagnosis",
+      "meaning": "what a doctor says is wrong with you",
+      "ru": "диагноз"
+    },
+    {
+      "text": "pill",
+      "lemma": "pill",
+      "meaning": "a small piece of medicine",
+      "ru": "таблетка"
+    },
+    {
+      "text": "prescription",
+      "lemma": "prescription",
+      "meaning": "a doctor's paper for medicine",
+      "ru": "рецепт (врача)"
+    },
+    {
+      "text": "insulted",
+      "lemma": "insulted",
+      "meaning": "upset because somebody was rude to you",
+      "ru": "оскорблённый"
+    },
+    {
+      "text": "on foot",
+      "lemma": "on foot",
+      "meaning": "walking",
+      "ru": "пешком"
+    },
+    {
+      "text": "snapping",
+      "lemma": "snap",
+      "meaning": "speak in a sudden, angry way",
+      "ru": "огрызаться"
+    },
+    {
+      "text": "staring",
+      "lemma": "stare",
+      "meaning": "look at something for a long time",
+      "ru": "смотреть, уставившись"
+    },
+    {
+      "text": "neglect",
+      "lemma": "neglect",
+      "meaning": "not take care of something",
+      "ru": "запускать, не заботиться"
+    },
+    {
+      "text": "deserve",
+      "lemma": "deserve",
+      "meaning": "be good enough to get something",
+      "ru": "заслуживать"
+    },
+    {
+      "text": "medal",
+      "lemma": "medal",
+      "meaning": "a metal prize you wear",
+      "ru": "медаль"
+    },
+    {
+      "text": "fitness",
+      "lemma": "fitness",
+      "meaning": "being healthy and strong from exercise",
+      "ru": "фитнес"
+    },
+    {
+      "text": "pouring",
+      "lemma": "pour",
+      "meaning": "rain very hard",
+      "ru": "лить (о дожде)"
+    },
+    {
+      "text": "background",
+      "lemma": "background",
+      "meaning": "what you hear or see behind the main thing",
+      "ru": "фон"
+    }
+  ],
+  "retell_points": [
+    "I bent down for a sock and couldn't get up",
+    "The doctor wrote \"Walk\" on a piece of paper",
+    "I started taking phone calls by the river",
+    "We take better care of our laptops than of our bodies",
+    "My team misses the ducks"
+  ],
+  "questions": [
+    "How many hours a day do you sit? What do you do about it?",
+    "When did your body tell you to slow down?",
+    "Why do people neglect their health even when they know better?"
+  ]
+}

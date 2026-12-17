@@ -1,0 +1,128 @@
+{
+  "id": "three-pairs-of-boots",
+  "order": 188,
+  "title": "Three Pairs of Boots",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Money. I grew up in a family that saved every cent, and it took three pairs of cheap boots to show me what that really costs.",
+  "paragraphs": [
+    "I come from a family where spending money was almost a crime. My dad could tell you the price of milk in three different stores. We never had any debts, and I'm grateful for that, but I did pick up one bad habit. I always bought the cheapest thing.",
+    "Take shoes. A few winters ago I got the cheapest boots in the store, and I was so proud of that bargain. They lasted five weeks. So I bought another pair, same store, same price. Those made it to February. By spring I'd gone through three pairs, and one rainy day I'm standing at a bus stop with a wet left foot, doing the calculation in my head. For the same money, I could've had one really good pair. With dry feet.",
+    "I told my dad about it, and I expected him to be on my side. Instead he said something I didn't see coming. \"We bought cheap things because we had no choice. You do.\"",
+    "That hit me pretty hard. I was acting like we were still broke. The numbers were fine, and the real problem was guilt. Every time I paid for something nice, a little voice went, \"Who do you think you are?\"",
+    "So I came up with a system. Before I buy anything, I ask myself how many times I'm going to use it. A good chair, if you work from home? I sit in it two thousand hours a year, so that's no luxury. A fancy jacket I'll wear twice? No thanks, no matter how big the discount is.",
+    "And I've got one more category, which is time with people. I never regret that money. Last year I paid for my parents to come see the ocean. My dad complained about the price of everything: the coffee, the parking, even the ice cream. Then he stood in the water with his pants rolled up and didn't say a word for about ten minutes.",
+    "I don't believe people who say money doesn't matter. Usually they're people who have plenty. But I don't think it's the goal, either. To me, money's like gas in the car. You'd better have enough, but nobody takes a road trip to visit gas stations.",
+    "Oh, and I finally bought the good boots. That was four winters ago. I still check the price of milk, though."
+  ],
+  "glossary": [
+    {
+      "text": "crime",
+      "lemma": "crime",
+      "meaning": "something that's against the law",
+      "ru": "преступление"
+    },
+    {
+      "text": "debts",
+      "lemma": "debt",
+      "meaning": "money you owe",
+      "ru": "долги"
+    },
+    {
+      "text": "grateful",
+      "lemma": "grateful",
+      "meaning": "feeling thankful",
+      "ru": "благодарный"
+    },
+    {
+      "text": "bargain",
+      "lemma": "bargain",
+      "meaning": "something good for a low price",
+      "ru": "выгодная покупка"
+    },
+    {
+      "text": "calculation",
+      "lemma": "calculation",
+      "meaning": "finding a number with math",
+      "ru": "подсчёт"
+    },
+    {
+      "text": "broke",
+      "lemma": "broke",
+      "meaning": "without money",
+      "ru": "на мели"
+    },
+    {
+      "text": "guilt",
+      "lemma": "guilt",
+      "meaning": "a bad feeling that you did something wrong",
+      "ru": "чувство вины"
+    },
+    {
+      "text": "came up with",
+      "lemma": "come up with",
+      "meaning": "think of an idea",
+      "ru": "придумал"
+    },
+    {
+      "text": "luxury",
+      "lemma": "luxury",
+      "meaning": "something expensive that you don't need",
+      "ru": "роскошь"
+    },
+    {
+      "text": "discount",
+      "lemma": "discount",
+      "meaning": "a lower price",
+      "ru": "скидка"
+    },
+    {
+      "text": "category",
+      "lemma": "category",
+      "meaning": "a group of similar things",
+      "ru": "категория"
+    },
+    {
+      "text": "regret",
+      "lemma": "regret",
+      "meaning": "feel sorry that you did something",
+      "ru": "жалеть"
+    },
+    {
+      "text": "complained",
+      "lemma": "complain",
+      "meaning": "say that you're not happy about something",
+      "ru": "жаловался"
+    },
+    {
+      "text": "rolled up",
+      "lemma": "roll up",
+      "meaning": "fold clothes to make them shorter",
+      "ru": "закатанный"
+    },
+    {
+      "text": "plenty",
+      "lemma": "plenty",
+      "meaning": "more than enough",
+      "ru": "предостаточно"
+    },
+    {
+      "text": "road trip",
+      "lemma": "road trip",
+      "meaning": "a long trip by car",
+      "ru": "поездка на машине"
+    }
+  ],
+  "retell_points": [
+    "In my family, spending money was almost a crime",
+    "I bought three pairs of cheap boots in one winter",
+    "My dad said, \"We had no choice. You do\"",
+    "Now I ask how many times I'll use a thing",
+    "I took my parents to see the ocean"
+  ],
+  "questions": [
+    "What did your family teach you about money?",
+    "What's something worth paying more for? What isn't?",
+    "Do you agree that money doesn't matter? Why or why not?"
+  ]
+}

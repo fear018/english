@@ -73,6 +73,13 @@ const COLLECTION_TEXT: Record<
   StoryCollection,
   { title: string; subtitle: string; howToRead: string }
 > = {
+  storytelling: {
+    title: 'Storytelling',
+    subtitle:
+      'Short first-person talks about work, moving, money, people and habits, told the way you would tell them yourself. Tap any word to see it in Russian.',
+    howToRead:
+      'Read one, then close it and tell the same kind of story about your own life out loud. Start with B1, then go to B2 and C1. Mark a talk as read at the end of it.',
+  },
   everyday: {
     title: 'Stories',
     subtitle:

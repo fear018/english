@@ -1,0 +1,764 @@
+{
+ "id": "where-are-the-ducks",
+ "paragraphs": [
+  [
+   {
+    "text": "I always thought health was something you worry about at sixty.",
+    "ru": "Я всегда думал, что о здоровье начинают беспокоиться в шестьдесят.",
+    "words": {
+     "i": "я",
+     "always": "всегда",
+     "thought": "думал",
+     "health": "здоровье",
+     "was": "(вспом. глагол)",
+     "something": "что",
+     "you": "ты",
+     "worry": "беспокоиться",
+     "about": "о",
+     "at": "в",
+     "sixty": "шестьдесят"
+    },
+    "phrases": [
+     {
+      "text": "worry about",
+      "ru": "беспокоиться о"
+     }
+    ]
+   },
+   {
+    "text": "I was thirty-one when I dropped a sock, bent down to pick it up, and couldn't get back up.",
+    "ru": "Мне был тридцать один год, когда я уронил носок, наклонился за ним и не смог разогнуться.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "thirty-one": "тридцать один",
+     "when": "когда",
+     "dropped": "уронил",
+     "sock": "носок",
+     "bent": "наклонился",
+     "down": "(частица)",
+     "to": "(частица)",
+     "pick": "поднять",
+     "it": "это",
+     "up": "(частица)",
+     "and": "и",
+     "couldn't": "не",
+     "get": "за",
+     "back": "обратно"
+    },
+    "phrases": [
+     {
+      "text": "bent down",
+      "ru": "наклонился"
+     },
+     {
+      "text": "pick it up",
+      "ru": "поднять его"
+     },
+     {
+      "text": "get back up",
+      "ru": "снова встать"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not kidding.",
+    "ru": "Я не шучу.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "kidding": "шучу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I lay on the bathroom floor for about forty minutes, looking at the dust under the washing machine.",
+    "ru": "Я минут сорок пролежал на полу в ванной, глядя на пыль под стиральной машиной.",
+    "words": {
+     "i": "я",
+     "lay": "пролежал",
+     "on": "на",
+     "bathroom": "ванной",
+     "floor": "полу",
+     "for": "на",
+     "about": "о",
+     "forty": "сорок",
+     "minutes": "минут",
+     "looking": "глядя",
+     "at": "на",
+     "dust": "пыль",
+     "under": "под",
+     "washing": "стиральная",
+     "machine": "машиной"
+    },
+    "phrases": [
+     {
+      "text": "washing machine",
+      "ru": "стиральная машина"
+     }
+    ]
+   },
+   {
+    "text": "I had a meeting at ten, so I joined it from the floor, with my camera off.",
+    "ru": "В десять у меня была встреча, и я подключился к ней с пола, с выключенной камерой.",
+    "words": {
+     "i": "я",
+     "had": "была",
+     "meeting": "встреча",
+     "at": "в",
+     "ten": "десять",
+     "so": "так",
+     "joined": "подключился",
+     "it": "ней",
+     "from": "с",
+     "floor": "пола",
+     "with": "с",
+     "my": "мой",
+     "camera": "камерой",
+     "off": "с"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody noticed a thing.",
+    "ru": "Никто ничего не заметил.",
+    "words": {
+     "nobody": "никто",
+     "noticed": "заметил",
+     "thing": "ничего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Somebody even said, \"You sound relaxed today.\"",
+    "ru": "Кто-то даже сказал: «Ты сегодня такой расслабленный».",
+    "words": {
+     "somebody": "кто-то",
+     "even": "даже",
+     "said": "сказал",
+     "you": "ты",
+     "sound": "звучишь",
+     "relaxed": "расслабленный",
+     "today": "сегодня"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The doctor asked me how many hours a day I sit.",
+    "ru": "Врач спросила, сколько часов в день я сижу.",
+    "words": {
+     "doctor": "врач",
+     "asked": "спросила",
+     "me": "мне",
+     "how": "сколько",
+     "many": "сколько",
+     "hours": "часов",
+     "day": "день",
+     "i": "я",
+     "sit": "сижу"
+    },
+    "phrases": [
+     {
+      "text": "how many",
+      "ru": "сколько"
+     }
+    ]
+   },
+   {
+    "text": "I said eight.",
+    "ru": "Я сказал: восемь.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "eight": "восемь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She just waited.",
+    "ru": "Она просто ждала.",
+    "words": {
+     "she": "она",
+     "just": "просто",
+     "waited": "ждала"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Okay, eleven.",
+    "ru": "Ладно, одиннадцать.",
+    "words": {
+     "okay": "ладно",
+     "eleven": "одиннадцать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"And how often do you take a break?\"",
+    "ru": "«А как часто вы делаете перерыв?»",
+    "words": {
+     "and": "а",
+     "how": "как",
+     "often": "часто",
+     "do": "делать",
+     "you": "вы",
+     "take": "делаете",
+     "break": "перерыв"
+    },
+    "phrases": [
+     {
+      "text": "take a break",
+      "ru": "делать перерыв"
+     },
+     {
+      "text": "how often",
+      "ru": "как часто"
+     }
+    ]
+   },
+   {
+    "text": "\"Does lunch count?\"",
+    "ru": "«Обед считается?»",
+    "words": {
+     "does": "(вспом. глагол)",
+     "lunch": "обед",
+     "count": "считаться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Where do you eat lunch?\"",
+    "ru": "«А где вы обедаете?»",
+    "words": {
+     "where": "где",
+     "do": "(вспом. глагол)",
+     "you": "вы",
+     "eat": "едите",
+     "lunch": "обедаете"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At my desk.",
+    "ru": "За рабочим столом.",
+    "words": {
+     "at": "за",
+     "my": "мой",
+     "desk": "столом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I eat it at my desk.",
+    "ru": "Я обедаю за рабочим столом.",
+    "words": {
+     "i": "я",
+     "eat": "ем",
+     "it": "это",
+     "at": "за",
+     "my": "мой",
+     "desk": "столом"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I was hoping for a diagnosis with a long Latin name, and maybe some magic pill.",
+    "ru": "Я надеялся на диагноз с длинным латинским названием и, может, на какую-нибудь волшебную таблетку.",
+    "words": {
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "hoping": "надеялся",
+     "for": "на",
+     "diagnosis": "диагноз",
+     "with": "с",
+     "long": "длинным",
+     "latin": "латинский",
+     "name": "названием",
+     "and": "и",
+     "maybe": "может",
+     "some": "какую-нибудь",
+     "magic": "волшебную",
+     "pill": "таблетка"
+    },
+    "phrases": [
+     {
+      "text": "hoping for",
+      "ru": "надеялся на"
+     }
+    ]
+   },
+   {
+    "text": "Instead she wrote \"Walk\" on a piece of paper, like a prescription, and handed it to me.",
+    "ru": "А она написала на листке «Ходить», как рецепт, и протянула мне.",
+    "words": {
+     "instead": "вместо",
+     "she": "она",
+     "wrote": "написала",
+     "walk": "ходить",
+     "on": "на",
+     "piece": "листке",
+     "of": "(частица)",
+     "paper": "листке",
+     "like": "как",
+     "prescription": "рецепт (врача)",
+     "and": "и",
+     "handed": "протянула",
+     "it": "она",
+     "to": "на",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "a piece of paper",
+      "ru": "листок"
+     }
+    ]
+   },
+   {
+    "text": "I was almost insulted!",
+    "ru": "Я чуть не оскорбился!",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "almost": "чуть не",
+     "insulted": "оскорблённый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd paid for this?",
+    "ru": "И за это я заплатил?",
+    "words": {
+     "i'd": "я",
+     "paid": "заплатил",
+     "for": "за",
+     "this": "это"
+    },
+    "phrases": [
+     {
+      "text": "paid for",
+      "ru": "заплатил за"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "But I was scared enough to listen.",
+    "ru": "Но я был достаточно напуган, чтобы послушаться.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "was": "был",
+     "scared": "напуган",
+     "enough": "достаточно",
+     "to": "чтобы",
+     "listen": "послушаться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I started with ten minutes after lunch.",
+    "ru": "Начал с десяти минут после обеда.",
+    "words": {
+     "i": "я",
+     "started": "начал",
+     "with": "с",
+     "ten": "десяти",
+     "minutes": "минут",
+     "after": "после",
+     "lunch": "обеда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then I began taking phone calls on foot.",
+    "ru": "Потом стал разговаривать по телефону на ходу.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "began": "начал",
+     "taking": "отвечать на",
+     "phone": "телефону",
+     "calls": "звонки",
+     "on": "на",
+     "foot": "ходу"
+    },
+    "phrases": [
+     {
+      "text": "on foot",
+      "ru": "пешком"
+     },
+     {
+      "text": "phone calls",
+      "ru": "звонки"
+     }
+    ]
+   },
+   {
+    "text": "I found out there's a river fifteen minutes from my office.",
+    "ru": "Выяснил, что в пятнадцати минутах от моего офиса есть река.",
+    "words": {
+     "i": "я",
+     "found": "выяснил",
+     "out": "(частица)",
+     "there's": "есть",
+     "river": "река",
+     "fifteen": "пятнадцати",
+     "minutes": "минутах",
+     "from": "от",
+     "my": "мой",
+     "office": "офиса"
+    },
+    "phrases": [
+     {
+      "text": "found out",
+      "ru": "выяснил"
+     }
+    ]
+   },
+   {
+    "text": "I'd worked there for four years, and I'd never seen it.",
+    "ru": "Я проработал там четыре года и ни разу её не видел.",
+    "words": {
+     "i'd": "я",
+     "worked": "проработал",
+     "there": "там",
+     "for": "для",
+     "four": "четыре",
+     "years": "года",
+     "and": "и",
+     "never": "не",
+     "seen": "видел",
+     "it": "её"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "What surprised me most had nothing to do with my back.",
+    "ru": "Больше всего меня удивило то, что вообще не связано со спиной.",
+    "words": {
+     "what": "что",
+     "surprised": "удивило",
+     "me": "меня",
+     "most": "больше всего",
+     "had": "было",
+     "nothing": "никак",
+     "to": "(частица)",
+     "do": "(вспом. глагол)",
+     "with": "со",
+     "my": "мой",
+     "back": "спиной"
+    },
+    "phrases": [
+     {
+      "text": "had nothing to do with",
+      "ru": "не было связано с"
+     }
+    ]
+   },
+   {
+    "text": "I started sleeping better, and I stopped snapping at people.",
+    "ru": "Я стал лучше спать и перестал огрызаться на людей.",
+    "words": {
+     "i": "я",
+     "started": "стал",
+     "sleeping": "спать",
+     "better": "лучше",
+     "and": "и",
+     "stopped": "перестал",
+     "snapping": "огрызаться",
+     "at": "на",
+     "people": "людей"
+    },
+    "phrases": [
+     {
+      "text": "snapping at",
+      "ru": "огрызаться на"
+     }
+    ]
+   },
+   {
+    "text": "The best ideas I've had this year all came to me by that river, and not one of them came while I was staring at a screen.",
+    "ru": "Все лучшие идеи этого года пришли мне у той реки, и ни одна не пришла, пока я пялился в экран.",
+    "words": {
+     "best": "лучшие",
+     "ideas": "идеи",
+     "i've": "я",
+     "had": "у",
+     "this": "это",
+     "year": "год",
+     "all": "все",
+     "came": "пришла",
+     "to": "в",
+     "me": "мне",
+     "by": "у",
+     "that": "это",
+     "river": "реки",
+     "and": "и",
+     "not": "не",
+     "one": "одна",
+     "of": "(частица)",
+     "them": "их",
+     "while": "пока",
+     "i": "я",
+     "was": "был",
+     "staring": "смотреть, уставившись",
+     "at": "в",
+     "screen": "экран"
+    },
+    "phrases": [
+     {
+      "text": "staring at",
+      "ru": "пялился в"
+     },
+     {
+      "text": "not one",
+      "ru": "ни одна"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It makes me a little angry, to be honest, how we treat this stuff.",
+    "ru": "Если честно, меня немного злит, как мы к этому относимся.",
+    "words": {
+     "it": "это",
+     "makes": "делает",
+     "me": "меня",
+     "little": "немного",
+     "angry": "злым",
+     "to": "к",
+     "be": "быть",
+     "honest": "честно",
+     "how": "как",
+     "we": "мы",
+     "treat": "относимся",
+     "this": "это",
+     "stuff": "вещам"
+    },
+    "phrases": [
+     {
+      "text": "makes me a little angry",
+      "ru": "немного злит меня"
+     },
+     {
+      "text": "to be honest",
+      "ru": "если честно"
+     }
+    ]
+   },
+   {
+    "text": "If my laptop makes a weird noise, I take it in the same day.",
+    "ru": "Если мой ноутбук издаёт странный звук, я в тот же день несу его в ремонт.",
+    "words": {
+     "if": "если",
+     "my": "мой",
+     "laptop": "ноутбук",
+     "makes": "издаёт",
+     "weird": "странный",
+     "noise": "звук",
+     "i": "я",
+     "take": "отношу",
+     "it": "его",
+     "in": "в",
+     "same": "тот же",
+     "day": "день"
+    },
+    "phrases": [
+     {
+      "text": "take it in",
+      "ru": "отнести в ремонт"
+     }
+    ]
+   },
+   {
+    "text": "My own body had been making weird noises for two years, and I just turned up the music.",
+    "ru": "Моё собственное тело издавало странные звуки два года, а я просто делал музыку громче.",
+    "words": {
+     "my": "моё",
+     "own": "собственное",
+     "body": "тело",
+     "had": "(вспом. глагол)",
+     "been": "(вспом. глагол)",
+     "making": "делал",
+     "weird": "странные",
+     "noises": "звуки",
+     "for": "для",
+     "two": "два",
+     "years": "года",
+     "and": "а",
+     "i": "я",
+     "just": "просто",
+     "turned": "прибавил",
+     "up": "(частица)",
+     "music": "музыку"
+    },
+    "phrases": [
+     {
+      "text": "turned up",
+      "ru": "делал громче"
+     }
+    ]
+   },
+   {
+    "text": "We neglect ourselves, and we're proud of it, too.",
+    "ru": "Мы запускаем себя и ещё этим гордимся.",
+    "words": {
+     "we": "мы",
+     "neglect": "запускать, не заботиться",
+     "ourselves": "себя",
+     "and": "и",
+     "we're": "мы",
+     "proud": "гордимся",
+     "of": "(частица)",
+     "it": "этим",
+     "too": "ещё и"
+    },
+    "phrases": [
+     {
+      "text": "proud of",
+      "ru": "гордимся"
+     }
+    ]
+   },
+   {
+    "text": "People say, \"I haven't taken a day off since spring,\" like they deserve a medal.",
+    "ru": "Люди говорят: «У меня с весны не было ни одного выходного», будто заслуживают медаль.",
+    "words": {
+     "people": "люди",
+     "say": "говорят",
+     "i": "у меня",
+     "haven't": "не",
+     "taken": "брал",
+     "day": "выходного",
+     "off": "с",
+     "since": "с",
+     "spring": "весны",
+     "like": "будто",
+     "they": "они",
+     "deserve": "заслуживать",
+     "medal": "медаль"
+    },
+    "phrases": [
+     {
+      "text": "day off",
+      "ru": "выходной"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not a fitness guy now, and I still love a good couch.",
+    "ru": "Фанатом фитнеса я не стал и по-прежнему люблю хороший диван.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "fitness": "фитнес",
+     "guy": "парень",
+     "now": "теперь",
+     "and": "и",
+     "i": "я",
+     "still": "по-прежнему",
+     "love": "люблю",
+     "good": "хороший",
+     "couch": "диван"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I've got one rule: if a call doesn't need a screen, I take it outside.",
+    "ru": "Но у меня есть одно правило: если для звонка не нужен экран, я разговариваю на улице.",
+    "words": {
+     "but": "но",
+     "i've": "я",
+     "got": "есть",
+     "one": "одно",
+     "rule": "правило",
+     "if": "если",
+     "call": "звонка",
+     "doesn't": "не",
+     "need": "нужен",
+     "screen": "экран",
+     "i": "я",
+     "take": "на",
+     "it": "это",
+     "outside": "на улице"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "My team got used to hearing ducks in the background.",
+    "ru": "Моя команда привыкла, что на фоне слышны утки.",
+    "words": {
+     "my": "моя",
+     "team": "команда",
+     "got": "привыкла",
+     "used": "привыкла",
+     "to": "на",
+     "hearing": "слышать",
+     "ducks": "уток",
+     "in": "на",
+     "background": "фон"
+    },
+    "phrases": [
+     {
+      "text": "got used to",
+      "ru": "привыкла к"
+     },
+     {
+      "text": "in the background",
+      "ru": "на фоне"
+     }
+    ]
+   },
+   {
+    "text": "Last month I took a call at my desk because it was pouring, and somebody asked, \"Is everything okay?",
+    "ru": "В прошлом месяце я говорил из офиса, потому что лил дождь, и кто-то спросил: «Всё в порядке?",
+    "words": {
+     "last": "в прошлом",
+     "month": "месяце",
+     "i": "я",
+     "took": "принял",
+     "call": "звонок",
+     "at": "в",
+     "my": "мой",
+     "desk": "столом",
+     "because": "потому что",
+     "it": "это",
+     "was": "был",
+     "pouring": "лить (о дожде)",
+     "and": "и",
+     "somebody": "кто-то",
+     "asked": "спросил",
+     "is": "(вспом. глагол)",
+     "everything": "всё",
+     "okay": "в порядке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Where are the ducks?\"",
+    "ru": "А где утки?»",
+    "words": {
+     "where": "где",
+     "are": "(вспом. глагол)",
+     "ducks": "утки"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

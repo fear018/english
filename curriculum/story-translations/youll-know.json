@@ -1,0 +1,722 @@
+{
+ "id": "youll-know",
+ "paragraphs": [
+  [
+   {
+    "text": "I can cook exactly one thing.",
+    "ru": "Я умею готовить ровно одно блюдо.",
+    "words": {
+     "i": "я",
+     "can": "умею",
+     "cook": "готовить",
+     "exactly": "ровно",
+     "one": "одно",
+     "thing": "блюдо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's my mother's chicken soup, and it took me three years to get it right.",
+    "ru": "Это мамин куриный суп, и мне понадобилось три года, чтобы он получился.",
+    "words": {
+     "it's": "это",
+     "my": "мой",
+     "mother's": "мамин",
+     "chicken": "куриный",
+     "soup": "суп",
+     "and": "и",
+     "it": "это",
+     "took": "понадобилось",
+     "me": "мне",
+     "three": "три",
+     "years": "года",
+     "to": "чтобы",
+     "get": "получился",
+     "right": "правильно"
+    },
+    "phrases": [
+     {
+      "text": "it took me",
+      "ru": "мне понадобилось"
+     },
+     {
+      "text": "get it right",
+      "ru": "сделать как надо"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "When I left home, I called her and asked for the recipe.",
+    "ru": "Когда я уехал из дома, я позвонил ей и попросил рецепт.",
+    "words": {
+     "when": "когда",
+     "i": "я",
+     "left": "уехал",
+     "home": "дома",
+     "called": "позвонил",
+     "her": "ей",
+     "and": "и",
+     "asked": "попросил",
+     "for": "для",
+     "recipe": "рецепт"
+    },
+    "phrases": [
+     {
+      "text": "left home",
+      "ru": "уехал из дома"
+     },
+     {
+      "text": "asked for",
+      "ru": "попросил"
+     }
+    ]
+   },
+   {
+    "text": "She said, \"You take some chicken, you add some vegetables, and you cook it until it's ready.\" I said, \"Mom, how much chicken?",
+    "ru": "Она сказала: «Берёшь курицу, добавляешь овощи и варишь, пока не будет готово». Я говорю: «Мам, сколько курицы?",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "you": "ты",
+     "take": "берёшь",
+     "some": "немного",
+     "chicken": "курицу",
+     "add": "добавляешь",
+     "vegetables": "овощи",
+     "and": "и",
+     "cook": "готово",
+     "it": "она",
+     "until": "пока",
+     "it's": "она",
+     "ready": "готово",
+     "i": "я",
+     "mom": "мама",
+     "how": "сколько",
+     "much": "сколько"
+    },
+    "phrases": [
+     {
+      "text": "how much",
+      "ru": "сколько"
+     }
+    ]
+   },
+   {
+    "text": "How long?\" And she said, \"You'll know.\"",
+    "ru": "Сколько варить?» А она: «Сам поймёшь».",
+    "words": {
+     "how": "сколько",
+     "long": "долго",
+     "and": "а",
+     "she": "она",
+     "said": "сказала",
+     "you'll": "ты",
+     "know": "поймёшь"
+    },
+    "phrases": [
+     {
+      "text": "how long",
+      "ru": "как долго"
+     }
+    ]
+   },
+   {
+    "text": "I did not know.",
+    "ru": "Я не понял.",
+    "words": {
+     "i": "я",
+     "did": "(вспом. глагол)",
+     "not": "не",
+     "know": "понял"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The first one tasted like hot water.",
+    "ru": "Первый был на вкус как горячая вода.",
+    "words": {
+     "first": "первый",
+     "one": "первый",
+     "tasted": "пробовала",
+     "like": "как",
+     "hot": "горячая",
+     "water": "вода"
+    },
+    "phrases": [
+     {
+      "text": "tasted like",
+      "ru": "был на вкус как"
+     }
+    ]
+   },
+   {
+    "text": "The second one was so salty that my roommate drank about two liters of water after it.",
+    "ru": "Второй был такой солёный, что мой сосед потом выпил литра два воды.",
+    "words": {
+     "second": "второй",
+     "one": "один",
+     "was": "был",
+     "so": "такой",
+     "salty": "солёный",
+     "that": "что",
+     "my": "мой",
+     "roommate": "сосед по квартире",
+     "drank": "выпил",
+     "about": "о",
+     "two": "два",
+     "liters": "литры",
+     "of": "(частица)",
+     "water": "воды",
+     "after": "потом",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "For the third one, I went to take a shower while it was cooking, and I came out to the smoke alarm.",
+    "ru": "Третий я поставил вариться и пошёл в душ, а вышел под вой пожарной сигнализации.",
+    "words": {
+     "for": "в",
+     "third": "третий",
+     "one": "один",
+     "i": "я",
+     "went": "пошёл",
+     "to": "в",
+     "take": "принять",
+     "shower": "душ",
+     "while": "а",
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "cooking": "варился",
+     "and": "и",
+     "came": "вышел",
+     "out": "(частица)",
+     "smoke": "дымовая",
+     "alarm": "сигнализация"
+    },
+    "phrases": [
+     {
+      "text": "take a shower",
+      "ru": "принять душ"
+     },
+     {
+      "text": "smoke alarm",
+      "ru": "пожарная сигнализация"
+     },
+     {
+      "text": "came out",
+      "ru": "вышел"
+     }
+    ]
+   },
+   {
+    "text": "Have you ever burned soup?",
+    "ru": "Вы когда-нибудь сжигали суп?",
+    "words": {
+     "have": "есть",
+     "you": "вы",
+     "ever": "когда-нибудь",
+     "burned": "сжигали",
+     "soup": "суп"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's actually pretty hard to do.",
+    "ru": "Это вообще-то довольно трудно.",
+    "words": {
+     "it's": "это",
+     "actually": "вообще-то",
+     "pretty": "довольно",
+     "hard": "трудно",
+     "to": "(частица)",
+     "do": "(вспом. глагол)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I was ready to give up.",
+    "ru": "Я был готов сдаться.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "ready": "готов",
+     "to": "(частица)",
+     "give": "сдаться",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "give up",
+      "ru": "сдаться"
+     }
+    ]
+   },
+   {
+    "text": "Then my mother came to visit, and I asked her to cook it in front of me.",
+    "ru": "Потом мама приехала в гости, и я попросил её сварить его при мне.",
+    "words": {
+     "then": "потом",
+     "my": "мой",
+     "mother": "мама",
+     "came": "приехала",
+     "to": "в",
+     "visit": "в гости",
+     "and": "и",
+     "i": "я",
+     "asked": "попросил",
+     "her": "её",
+     "cook": "сварить",
+     "it": "его",
+     "in": "в",
+     "front": "на глазах",
+     "of": "(частица)",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "came to visit",
+      "ru": "приехала в гости"
+     },
+     {
+      "text": "in front of",
+      "ru": "перед"
+     }
+    ]
+   },
+   {
+    "text": "I stood there with a notebook like a detective.",
+    "ru": "Я стоял там с блокнотом, как детектив.",
+    "words": {
+     "i": "я",
+     "stood": "стоял",
+     "there": "там",
+     "with": "с",
+     "notebook": "блокнотом",
+     "like": "как",
+     "detective": "детектив"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I noticed that she never measured anything, but she tasted it all the time.",
+    "ru": "И заметил, что она никогда ничего не отмеряет, зато всё время пробует.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "noticed": "заметил",
+     "that": "что",
+     "she": "она",
+     "never": "никогда",
+     "measured": "отмеряла",
+     "anything": "ничего",
+     "but": "зато",
+     "tasted": "пробовала",
+     "it": "она",
+     "all": "все",
+     "time": "время"
+    },
+    "phrases": [
+     {
+      "text": "all the time",
+      "ru": "всё время"
+     }
+    ]
+   },
+   {
+    "text": "Every few minutes she took a spoon, tried it, thought for a second, and added something.",
+    "ru": "Каждые несколько минут она брала ложку, пробовала, секунду думала и что-то добавляла.",
+    "words": {
+     "every": "каждые",
+     "few": "несколько",
+     "minutes": "минут",
+     "she": "она",
+     "took": "брала",
+     "spoon": "ложку",
+     "tried": "пробовала",
+     "it": "она",
+     "thought": "думала",
+     "for": "для",
+     "second": "секунду",
+     "and": "и",
+     "added": "добавляла",
+     "something": "что-то"
+    },
+    "phrases": [
+     {
+      "text": "every few minutes",
+      "ru": "каждые несколько минут"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That was the secret ingredient.",
+    "ru": "Вот он, секретный ингредиент.",
+    "words": {
+     "that": "это",
+     "was": "(вспом. глагол)",
+     "secret": "секретный",
+     "ingredient": "ингредиент"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She was paying attention!",
+    "ru": "Она была внимательна!",
+    "words": {
+     "she": "она",
+     "was": "была",
+     "paying": "обращала",
+     "attention": "внимательна"
+    },
+    "phrases": [
+     {
+      "text": "paying attention",
+      "ru": "быть внимательным"
+     }
+    ]
+   },
+   {
+    "text": "I'd been treating soup like a computer program: put in the right numbers and walk away.",
+    "ru": "А я относился к супу как к компьютерной программе: ввёл правильные цифры и ушёл.",
+    "words": {
+     "i'd": "я",
+     "been": "(вспом. глагол)",
+     "treating": "относился",
+     "soup": "супу",
+     "like": "как",
+     "computer": "компьютерной",
+     "program": "программе",
+     "put": "введи",
+     "in": "в",
+     "right": "правильные",
+     "numbers": "цифры",
+     "and": "и",
+     "walk": "уйди",
+     "away": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "put in",
+      "ru": "ввести"
+     },
+     {
+      "text": "walk away",
+      "ru": "уйти"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Now I make it every other Sunday, and whoever's around comes over.",
+    "ru": "Теперь я варю его через воскресенье, и приходят все, кто есть поблизости.",
+    "words": {
+     "now": "теперь",
+     "i": "я",
+     "make": "варю",
+     "it": "его",
+     "every": "все",
+     "other": "второе",
+     "sunday": "воскресенье",
+     "and": "и",
+     "whoever's": "кто",
+     "around": "поблизости",
+     "comes": "приходят",
+     "over": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "every other Sunday",
+      "ru": "через воскресенье"
+     },
+     {
+      "text": "comes over",
+      "ru": "приходит в гости"
+     }
+    ]
+   },
+   {
+    "text": "I don't have enough chairs, so somebody always ends up sitting on the washing machine.",
+    "ru": "Стульев у меня не хватает, поэтому кто-нибудь всегда оказывается на стиральной машине.",
+    "words": {
+     "i": "у меня",
+     "don't": "не",
+     "have": "у",
+     "enough": "хватает",
+     "chairs": "стульев",
+     "so": "поэтому",
+     "somebody": "кто-нибудь",
+     "always": "всегда",
+     "ends": "оказывается",
+     "up": "(частица)",
+     "sitting": "сидящим",
+     "on": "на",
+     "washing": "стиральная",
+     "machine": "машине"
+    },
+    "phrases": [
+     {
+      "text": "ends up",
+      "ru": "в итоге оказывается"
+     },
+     {
+      "text": "washing machine",
+      "ru": "стиральная машина"
+     }
+    ]
+   },
+   {
+    "text": "Nobody's ever complained.",
+    "ru": "Ещё никто ни разу не пожаловался.",
+    "words": {
+     "nobody's": "никто",
+     "ever": "никогда",
+     "complained": "жаловался"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I know you can get any food delivered in half an hour, and I do it all the time.",
+    "ru": "Я знаю, что любую еду могут доставить за полчаса, и сам постоянно так делаю.",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "you": "ты",
+     "can": "могут",
+     "get": "за",
+     "any": "любой",
+     "food": "еду",
+     "delivered": "доставить",
+     "in": "за",
+     "half": "полчаса",
+     "hour": "часа",
+     "and": "и",
+     "do": "делать",
+     "it": "это",
+     "all": "все",
+     "time": "постоянно"
+    },
+    "phrases": [
+     {
+      "text": "half an hour",
+      "ru": "полчаса"
+     },
+     {
+      "text": "all the time",
+      "ru": "постоянно"
+     }
+    ]
+   },
+   {
+    "text": "I like it.",
+    "ru": "Мне нравится.",
+    "words": {
+     "i": "мне",
+     "like": "нравится",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But nobody remembers a delivery.",
+    "ru": "Но доставку никто не запоминает.",
+    "words": {
+     "but": "но",
+     "nobody": "никто",
+     "remembers": "запоминает",
+     "delivery": "доставку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When I cook for people, even badly, they stay longer, they put their phones down, and they start telling stories.",
+    "ru": "Когда я готовлю для людей, даже плохо, они дольше сидят, откладывают телефоны и начинают рассказывать истории.",
+    "words": {
+     "when": "когда",
+     "i": "я",
+     "cook": "готовлю",
+     "for": "для",
+     "people": "людей",
+     "even": "даже",
+     "badly": "плохо",
+     "they": "они",
+     "stay": "остаются",
+     "longer": "(длиннее)",
+     "put": "откладывают",
+     "their": "их",
+     "phones": "телефоны",
+     "down": "(частица)",
+     "and": "и",
+     "start": "начинают",
+     "telling": "рассказывать",
+     "stories": "истории"
+    },
+    "phrases": [
+     {
+      "text": "put their phones down",
+      "ru": "откладывают телефоны"
+     }
+    ]
+   },
+   {
+    "text": "I think that's what food is really for.",
+    "ru": "По-моему, для этого еда на самом деле и нужна.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "that's": "и",
+     "what": "что",
+     "food": "еда",
+     "is": "(вспом. глагол)",
+     "really": "на самом деле",
+     "for": "для"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "We talk a lot about saving traditions, like they're something in a museum.",
+    "ru": "Мы много говорим о сохранении традиций, будто это что-то в музее.",
+    "words": {
+     "we": "мы",
+     "talk": "говорим",
+     "lot": "много",
+     "about": "о",
+     "saving": "сохранении",
+     "traditions": "традиции",
+     "like": "будто",
+     "they're": "это",
+     "something": "что-то",
+     "in": "в",
+     "museum": "музее"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "много"
+     }
+    ]
+   },
+   {
+    "text": "In my family, it's a pot.",
+    "ru": "В моей семье это кастрюля.",
+    "words": {
+     "in": "в",
+     "my": "мой",
+     "family": "семье",
+     "it's": "это",
+     "pot": "кастрюля"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's an ugly green pot, and my mother gave it to me when I finally got the soup right.",
+    "ru": "Это уродливая зелёная кастрюля, и мама отдала её мне, когда суп у меня наконец получился.",
+    "words": {
+     "it's": "это",
+     "ugly": "уродливая",
+     "green": "зелёная",
+     "pot": "кастрюля",
+     "and": "и",
+     "my": "мой",
+     "mother": "мама",
+     "gave": "отдала",
+     "it": "это",
+     "to": "(частица)",
+     "me": "мне",
+     "when": "когда",
+     "i": "мне",
+     "finally": "наконец",
+     "got": "получился",
+     "soup": "суп",
+     "right": "правильно"
+    },
+    "phrases": [
+     {
+      "text": "got the soup right",
+      "ru": "суп получился"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "My little cousin called me last month.",
+    "ru": "В прошлом месяце мне позвонил младший двоюродный брат.",
+    "words": {
+     "my": "мой",
+     "little": "младший",
+     "cousin": "двоюродный брат",
+     "called": "позвонил",
+     "me": "мне",
+     "last": "в прошлом",
+     "month": "месяце"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He'd just moved out, and he wanted the recipe.",
+    "ru": "Он только что съехал от родителей и хотел рецепт.",
+    "words": {
+     "he'd": "он",
+     "just": "только что",
+     "moved": "съехал",
+     "out": "(частица)",
+     "and": "и",
+     "he": "он",
+     "wanted": "хотел",
+     "recipe": "рецепт"
+    },
+    "phrases": [
+     {
+      "text": "moved out",
+      "ru": "съехал"
+     }
+    ]
+   },
+   {
+    "text": "I opened my mouth to give him the exact numbers.",
+    "ru": "Я открыл рот, чтобы назвать ему точные цифры.",
+    "words": {
+     "i": "я",
+     "opened": "открыл",
+     "my": "мой",
+     "mouth": "рот",
+     "to": "чтобы",
+     "give": "дать",
+     "him": "ему",
+     "exact": "точный",
+     "numbers": "цифры"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And then I heard myself say, \"You'll know.\"",
+    "ru": "И тут услышал, как сам говорю: «Сам поймёшь».",
+    "words": {
+     "and": "и",
+     "then": "тут",
+     "i": "я",
+     "heard": "услышал",
+     "myself": "сам",
+     "say": "говорю",
+     "you'll": "ты",
+     "know": "поймёшь"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

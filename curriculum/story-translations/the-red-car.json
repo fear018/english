@@ -1,0 +1,752 @@
+{
+ "id": "the-red-car",
+ "paragraphs": [
+  [
+   {
+    "text": "When I was twenty, I wrote down everything I'd have by thirty-five.",
+    "ru": "Когда мне было двадцать, я записал всё, что у меня будет к тридцати пяти.",
+    "words": {
+     "when": "когда",
+     "i": "я",
+     "was": "было",
+     "twenty": "двадцать",
+     "wrote": "записал",
+     "down": "(частица)",
+     "everything": "всё",
+     "i'd": "я",
+     "have": "было",
+     "by": "к",
+     "thirty-five": "тридцати пяти"
+    },
+    "phrases": [
+     {
+      "text": "wrote down",
+      "ru": "записал"
+     }
+    ]
+   },
+   {
+    "text": "I found the list last month inside an old textbook, and I laughed so hard I had to sit down.",
+    "ru": "В прошлом месяце я нашёл этот список в старом учебнике и так смеялся, что пришлось сесть.",
+    "words": {
+     "i": "я",
+     "found": "нашёл",
+     "list": "список",
+     "last": "в прошлом",
+     "month": "месяце",
+     "inside": "в",
+     "old": "старом",
+     "textbook": "учебник",
+     "and": "и",
+     "laughed": "смеялся",
+     "so": "так",
+     "hard": "сильно",
+     "had": "пришлось",
+     "to": "в",
+     "sit": "сесть",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     },
+     {
+      "text": "sit down",
+      "ru": "сесть"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Number one was a million dollars.",
+    "ru": "Под номером один был миллион долларов.",
+    "words": {
+     "number": "номером",
+     "one": "один",
+     "was": "был",
+     "million": "миллион",
+     "dollars": "долларов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Number two was a red sports car.",
+    "ru": "Под номером два — красная спортивная машина.",
+    "words": {
+     "number": "номером",
+     "two": "два",
+     "was": "(вспом. глагол)",
+     "red": "красная",
+     "sports": "спортивная",
+     "car": "машина"
+    },
+    "phrases": [
+     {
+      "text": "sports car",
+      "ru": "спортивная машина"
+     }
+    ]
+   },
+   {
+    "text": "Number seven, for some reason, was \"own a restaurant,\" and at the time I couldn't boil an egg.",
+    "ru": "Под номером семь почему-то значилось «свой ресторан», а я тогда не мог сварить яйцо.",
+    "words": {
+     "number": "номером",
+     "seven": "семь",
+     "for": "для",
+     "some": "какой-то",
+     "reason": "причина",
+     "was": "был",
+     "own": "владеть",
+     "restaurant": "ресторан",
+     "and": "а",
+     "at": "на",
+     "time": "время",
+     "i": "я",
+     "couldn't": "не мог",
+     "boil": "варить",
+     "egg": "яйцо"
+    },
+    "phrases": [
+     {
+      "text": "for some reason",
+      "ru": "почему-то"
+     },
+     {
+      "text": "at the time",
+      "ru": "в то время"
+     }
+    ]
+   },
+   {
+    "text": "I'm thirty-six now, so I've even had an extra year.",
+    "ru": "Сейчас мне тридцать шесть, так что у меня был даже лишний год.",
+    "words": {
+     "i'm": "мне",
+     "thirty-six": "тридцать шесть",
+     "now": "сейчас",
+     "so": "так",
+     "i've": "у меня",
+     "even": "даже",
+     "had": "был",
+     "extra": "лишний",
+     "year": "год"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I've got a normal apartment, a gray car with a weird smell, and no restaurant.",
+    "ru": "У меня обычная квартира, серая машина со странным запахом и никакого ресторана.",
+    "words": {
+     "i've": "у меня",
+     "got": "есть",
+     "normal": "обычная",
+     "apartment": "квартира",
+     "gray": "серая",
+     "car": "машина",
+     "with": "со",
+     "weird": "странным",
+     "smell": "запахом",
+     "and": "и",
+     "no": "нет",
+     "restaurant": "ресторана"
+    },
+    "phrases": []
+   },
+   {
+    "text": "By that kid's standards, I'm a failure.",
+    "ru": "По меркам того паренька, я неудачник.",
+    "words": {
+     "by": "по",
+     "that": "это",
+     "kid's": "паренька",
+     "standards": "мерки, стандарты",
+     "i'm": "я",
+     "failure": "неудачник"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "For a second it actually stung.",
+    "ru": "На секунду меня это правда задело.",
+    "words": {
+     "for": "на",
+     "second": "секунду",
+     "it": "это",
+     "actually": "правда",
+     "stung": "задело"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then I tried to imagine meeting him for coffee.",
+    "ru": "Потом я попробовал представить, как мы с ним встречаемся за чашкой кофе.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "tried": "попробовал",
+     "to": "(частица)",
+     "imagine": "представить",
+     "meeting": "встречаемся",
+     "him": "ему",
+     "for": "за",
+     "coffee": "кофе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He'd ask about the money, obviously.",
+    "ru": "Он бы, понятное дело, спросил про деньги.",
+    "words": {
+     "he'd": "он",
+     "ask": "спросил",
+     "about": "про",
+     "money": "деньги",
+     "obviously": "очевидно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I'd have to tell him about a former client of mine, a man with the million and the car.",
+    "ru": "И мне пришлось бы рассказать ему об одном бывшем клиенте, у которого есть и миллион, и машина.",
+    "words": {
+     "and": "и",
+     "i'd": "бы",
+     "have": "есть",
+     "to": "(частица)",
+     "tell": "рассказать",
+     "him": "ему",
+     "about": "об",
+     "former": "бывший",
+     "client": "клиенте",
+     "of": "(частица)",
+     "mine": "моём",
+     "man": "мужчине",
+     "with": "с",
+     "million": "миллион",
+     "car": "машина"
+    },
+    "phrases": [
+     {
+      "text": "have to",
+      "ru": "пришлось бы"
+     },
+     {
+      "text": "of mine",
+      "ru": "мой"
+     }
+    ]
+   },
+   {
+    "text": "He called me once at eleven at night about a bug that wasn't even urgent, and we talked for an hour.",
+    "ru": "Как-то он позвонил мне в одиннадцать вечера из-за бага, даже не срочного, и мы проговорили час.",
+    "words": {
+     "he": "он",
+     "called": "позвонил",
+     "me": "мне",
+     "once": "однажды",
+     "at": "в",
+     "eleven": "одиннадцать",
+     "night": "вечера",
+     "about": "о",
+     "bug": "баг",
+     "that": "это",
+     "wasn't": "не",
+     "even": "даже",
+     "urgent": "срочный",
+     "and": "и",
+     "we": "мы",
+     "talked": "проговорили",
+     "for": "в",
+     "hour": "час"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It took me a while to grasp that he just wanted some company.",
+    "ru": "Я не сразу понял, что ему просто хотелось с кем-то поговорить.",
+    "words": {
+     "it": "это",
+     "took": "заняло",
+     "me": "мне",
+     "while": "время",
+     "to": "(частица)",
+     "grasp": "понять, осознать",
+     "that": "что",
+     "he": "ему",
+     "just": "просто",
+     "wanted": "хотелось",
+     "some": "какой-нибудь",
+     "company": "компания, общение"
+    },
+    "phrases": [
+     {
+      "text": "took me a while",
+      "ru": "я не сразу"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then I'd tell that kid about the things he never thought to put on the list.",
+    "ru": "А потом я рассказал бы тому пареньку о том, что ему и в голову не пришло внести в список.",
+    "words": {
+     "then": "потом",
+     "i'd": "я бы",
+     "tell": "рассказал",
+     "that": "что",
+     "kid": "пареньку",
+     "about": "о",
+     "things": "что",
+     "he": "ему",
+     "never": "не",
+     "thought": "додумался",
+     "to": "в",
+     "put": "внести",
+     "on": "в",
+     "list": "список"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He'd have people who call him when they're in trouble.",
+    "ru": "У него будут люди, которые звонят ему, когда попали в беду.",
+    "words": {
+     "he'd": "у него",
+     "have": "у",
+     "people": "люди",
+     "who": "которые",
+     "call": "звонят",
+     "him": "ему",
+     "when": "когда",
+     "they're": "они",
+     "in": "в",
+     "trouble": "беде"
+    },
+    "phrases": [
+     {
+      "text": "in trouble",
+      "ru": "в беде"
+     }
+    ]
+   },
+   {
+    "text": "He'd be able to make his mother laugh on a bad day.",
+    "ru": "Он сможет рассмешить маму в плохой день.",
+    "words": {
+     "he'd": "он",
+     "be": "быть",
+     "able": "способен",
+     "to": "в",
+     "make": "заставить",
+     "his": "его",
+     "mother": "маму",
+     "laugh": "смеяться",
+     "on": "в",
+     "bad": "плохой",
+     "day": "день"
+    },
+    "phrases": [
+     {
+      "text": "be able to",
+      "ru": "сможет"
+     },
+     {
+      "text": "make his mother laugh",
+      "ru": "рассмешить маму"
+     }
+    ]
+   },
+   {
+    "text": "And he'd sit in a kitchen on some ordinary Tuesday and notice, with real astonishment, that nothing was wrong.",
+    "ru": "И в какой-нибудь обычный вторник он будет сидеть на кухне и с настоящим изумлением заметит, что всё хорошо.",
+    "words": {
+     "and": "и",
+     "he'd": "он",
+     "sit": "сидеть",
+     "in": "в",
+     "kitchen": "кухне",
+     "on": "на",
+     "some": "какой-нибудь",
+     "ordinary": "обычный",
+     "tuesday": "вторник",
+     "notice": "заметит",
+     "with": "с",
+     "real": "настоящим",
+     "astonishment": "изумление",
+     "that": "что",
+     "nothing": "ничего",
+     "was": "был",
+     "wrong": "не в порядке"
+    },
+    "phrases": [
+     {
+      "text": "nothing was wrong",
+      "ru": "всё хорошо"
+     }
+    ]
+   },
+   {
+    "text": "He'd be so disappointed.",
+    "ru": "Он был бы так разочарован.",
+    "words": {
+     "he'd": "он",
+     "be": "был",
+     "so": "так",
+     "disappointed": "разочарован"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I can see his face.",
+    "ru": "Прямо вижу его лицо.",
+    "words": {
+     "i": "я",
+     "can": "вижу",
+     "see": "вижу",
+     "his": "его",
+     "face": "лицо"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Don't get me wrong, I'm not against ambition.",
+    "ru": "Поймите меня правильно, я не против амбиций.",
+    "words": {
+     "don't": "не",
+     "get": "не",
+     "me": "меня",
+     "wrong": "неправильно",
+     "i'm": "я",
+     "not": "не",
+     "against": "против",
+     "ambition": "амбиции"
+    },
+    "phrases": [
+     {
+      "text": "don't get me wrong",
+      "ru": "поймите меня правильно"
+     }
+    ]
+   },
+   {
+    "text": "Without that list, I probably never would've left my hometown.",
+    "ru": "Без того списка я бы, наверное, никогда не уехал из родного города.",
+    "words": {
+     "without": "без",
+     "that": "это",
+     "list": "списка",
+     "i": "я",
+     "probably": "наверное",
+     "never": "никогда",
+     "would've": "бы",
+     "left": "уехал",
+     "my": "мой",
+     "hometown": "родной город"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Wanting things got me moving, and I'm grateful to him for being so hungry.",
+    "ru": "Желания сдвинули меня с места, и я благодарен ему за этот голод.",
+    "words": {
+     "wanting": "желание",
+     "things": "вещи",
+     "got": "заставило",
+     "me": "меня",
+     "moving": "двигаться",
+     "and": "и",
+     "i'm": "я",
+     "grateful": "благодарен",
+     "to": "(частица)",
+     "him": "ему",
+     "for": "за",
+     "being": "то, что был",
+     "so": "так",
+     "hungry": "голод"
+    },
+    "phrases": [
+     {
+      "text": "got me moving",
+      "ru": "сдвинули меня с места"
+     },
+     {
+      "text": "grateful to",
+      "ru": "благодарен"
+     }
+    ]
+   },
+   {
+    "text": "I just think success is a strange word, because we mostly use it for things other people can see.",
+    "ru": "Просто, по-моему, успех — странное слово, потому что обычно мы говорим так о том, что видно другим.",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "think": "думаю",
+     "success": "успех",
+     "is": "(вспом. глагол)",
+     "strange": "странное",
+     "word": "слово",
+     "because": "потому что",
+     "we": "мы",
+     "mostly": "в основном",
+     "use": "используем",
+     "it": "это",
+     "for": "о",
+     "things": "что",
+     "other": "другим",
+     "people": "люди",
+     "can": "могут",
+     "see": "видеть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody congratulates you for becoming more patient.",
+    "ru": "Никто не поздравляет тебя с тем, что ты стал терпеливее.",
+    "words": {
+     "nobody": "никто",
+     "congratulates": "поздравляет",
+     "you": "ты",
+     "for": "для",
+     "becoming": "становление",
+     "more": "больше",
+     "patient": "терпеливее"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's no ceremony when you finally stop comparing yourself to your classmates, and that one took me way longer than any promotion.",
+    "ru": "Нет никакой церемонии, когда ты наконец перестаёшь сравнивать себя с одноклассниками, а на это у меня ушло гораздо больше времени, чем на любое повышение.",
+    "words": {
+     "there's": "нет",
+     "no": "нет",
+     "ceremony": "церемония",
+     "when": "когда",
+     "you": "ты",
+     "finally": "наконец",
+     "stop": "перестаёшь",
+     "comparing": "сравнивать",
+     "yourself": "себя",
+     "to": "на",
+     "your": "твой",
+     "classmates": "одноклассники",
+     "and": "а",
+     "that": "это",
+     "one": "это",
+     "took": "заняло",
+     "me": "меня",
+     "way": "гораздо",
+     "longer": "(длиннее)",
+     "than": "чем",
+     "any": "любой",
+     "promotion": "повышение"
+    },
+    "phrases": [
+     {
+      "text": "comparing yourself to",
+      "ru": "сравнивать себя с"
+     },
+     {
+      "text": "way longer",
+      "ru": "гораздо дольше"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So I wrote a new list, for fifty.",
+    "ru": "И я написал новый список, к пятидесяти.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "wrote": "написал",
+     "new": "новый",
+     "list": "список",
+     "for": "к",
+     "fifty": "пятидесяти"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's much shorter.",
+    "ru": "Он гораздо короче.",
+    "words": {
+     "it's": "он",
+     "much": "гораздо",
+     "shorter": "короче"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I want my knees to work.",
+    "ru": "Хочу, чтобы колени работали.",
+    "words": {
+     "i": "я",
+     "want": "хочу",
+     "my": "мой",
+     "knees": "колени",
+     "to": "чтобы",
+     "work": "работали"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I want to still be curious.",
+    "ru": "Хочу остаться любопытным.",
+    "words": {
+     "i": "я",
+     "want": "хочу",
+     "to": "(частица)",
+     "still": "всё ещё",
+     "be": "быть",
+     "curious": "любопытный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd like to have the same friends, and I want to be somebody people are glad to sit next to at dinner.",
+    "ru": "Хочу, чтобы друзья были те же, и хочу быть человеком, рядом с которым за ужином приятно сидеть.",
+    "words": {
+     "i'd": "хочу",
+     "like": "хочу",
+     "to": "(частица)",
+     "have": "иметь",
+     "same": "те же",
+     "friends": "друзья",
+     "and": "и",
+     "i": "я",
+     "want": "хочу",
+     "be": "быть",
+     "somebody": "человеком",
+     "people": "те",
+     "are": "(вспом. глагол)",
+     "glad": "рады",
+     "sit": "сидеть",
+     "next": "рядом",
+     "at": "за",
+     "dinner": "ужином"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     },
+     {
+      "text": "glad to",
+      "ru": "рады"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I don't know if that's wisdom or if I've just lowered the bar.",
+    "ru": "Не знаю, мудрость это или я просто снизил планку.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "know": "знаю",
+     "if": "если",
+     "that's": "это",
+     "wisdom": "мудрость",
+     "or": "или",
+     "i've": "я",
+     "just": "просто",
+     "lowered": "опустил",
+     "bar": "планку"
+    },
+    "phrases": [
+     {
+      "text": "lowered the bar",
+      "ru": "снизил планку"
+     }
+    ]
+   },
+   {
+    "text": "Probably a bit of both.",
+    "ru": "Наверное, и то и другое.",
+    "words": {
+     "probably": "наверное",
+     "bit": "понемногу",
+     "of": "(частица)",
+     "both": "и то и другое"
+    },
+    "phrases": [
+     {
+      "text": "a bit of both",
+      "ru": "и то и другое понемногу"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I put the new list in the same textbook, for some older version of me to laugh at.",
+    "ru": "Новый список я положил в тот же учебник, чтобы над ним посмеялась более старая версия меня.",
+    "words": {
+     "i": "я",
+     "put": "положил",
+     "new": "новый",
+     "list": "список",
+     "in": "в",
+     "same": "тот же",
+     "textbook": "учебник",
+     "for": "в",
+     "some": "какой-то",
+     "older": "старая",
+     "version": "версия",
+     "of": "(частица)",
+     "me": "меня",
+     "to": "в",
+     "laugh": "посмеяться",
+     "at": "в"
+    },
+    "phrases": [
+     {
+      "text": "laugh at",
+      "ru": "посмеяться над"
+     }
+    ]
+   },
+   {
+    "text": "But I left the red car on it.",
+    "ru": "Но красную машину я оставил.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "left": "оставил",
+     "red": "красную",
+     "car": "машину",
+     "on": "на",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I mean, come on.",
+    "ru": "Ну а как же.",
+    "words": {
+     "i": "я",
+     "mean": "ну",
+     "come": "ну",
+     "on": "на"
+    },
+    "phrases": [
+     {
+      "text": "come on",
+      "ru": "ну а как же"
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,10 +1,22 @@
 import { STORY_LEVELS, type StoryLevel, type StorySummary } from '@engt/shared';
 
-/** The two story tabs: separate everyday stories, and the serial about a tech company. */
-export type StoryCollection = 'everyday' | 'it';
+/**
+ * The story tabs: first-person monologues to retell, separate everyday stories, and the serial
+ * about a tech company.
+ */
+export type StoryCollection = 'storytelling' | 'everyday' | 'it';
 
-/** Unit of the tech company serial. */
-const IT_UNIT_ID = 'tech-company';
+/** Units that have their own tab; every other unit is an everyday story. */
+const UNIT_COLLECTION: Partial<Record<string, StoryCollection>> = {
+  storytelling: 'storytelling',
+  'tech-company': 'it',
+};
+
+/** Collections read in story order, with one block per level. */
+const SINGLE_BLOCK_TITLE: Partial<Record<StoryCollection, string>> = {
+  storytelling: 'Talking about yourself',
+  it: 'Life at a tech company',
+};
 
 /** Topic blocks of the everyday path, in the same order as the topic units. */
 export const TOPIC_BLOCKS = [
@@ -15,11 +27,12 @@ export const TOPIC_BLOCKS = [
 ] as const;
 
 export function storyCollection(story: Pick<StorySummary, 'unitId'>): StoryCollection {
-  return story.unitId === IT_UNIT_ID ? 'it' : 'everyday';
+  return UNIT_COLLECTION[story.unitId] ?? 'everyday';
 }
 
 /** Page (menu tab) that lists the stories of a collection. */
 export const COLLECTION_PATH: Record<StoryCollection, string> = {
+  storytelling: '/storytelling',
   everyday: '/stories',
   it: '/it-stories',
 };
@@ -55,10 +68,9 @@ function levelBlocks(
   stories: StorySummary[],
   collection: StoryCollection,
 ): { title: string; stories: StorySummary[] }[] {
-  if (collection === 'it') {
-    return [
-      { title: 'Life at a tech company', stories: [...stories].sort((a, b) => a.order - b.order) },
-    ];
+  const singleTitle = SINGLE_BLOCK_TITLE[collection];
+  if (singleTitle) {
+    return [{ title: singleTitle, stories: [...stories].sort((a, b) => a.order - b.order) }];
   }
   return TOPIC_BLOCKS.map((block, index) => ({
     title: block.title,
@@ -70,8 +82,8 @@ function levelBlocks(
 
 /**
  * Orders the stories of a collection into a reading path, level by level (A2 → C1). Everyday
- * stories go by topic block, the most useful first; the IT serial goes in story order. Empty
- * steps are left out.
+ * stories go by topic block, the most useful first; storytelling and the IT serial go in story
+ * order. Empty steps are left out.
  */
 export function buildReadingPath(
   stories: StorySummary[],

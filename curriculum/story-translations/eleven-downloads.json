@@ -1,0 +1,716 @@
+{
+ "id": "eleven-downloads",
+ "paragraphs": [
+  [
+   {
+    "text": "I once spent a year and a half building an app that was going to make me rich.",
+    "ru": "Однажды я полтора года делал приложение, которое должно было меня озолотить.",
+    "words": {
+     "i": "я",
+     "once": "однажды",
+     "spent": "потратил",
+     "year": "год",
+     "and": "и",
+     "half": "полтора",
+     "building": "делал",
+     "app": "приложение",
+     "that": "это",
+     "was": "было",
+     "going": "должно",
+     "to": "(частица)",
+     "make": "делал",
+     "me": "меня",
+     "rich": "богатым"
+    },
+    "phrases": [
+     {
+      "text": "a year and a half",
+      "ru": "полтора года"
+     },
+     {
+      "text": "make me rich",
+      "ru": "сделать меня богатым"
+     }
+    ]
+   },
+   {
+    "text": "It got eleven downloads.",
+    "ru": "Его скачали одиннадцать раз.",
+    "words": {
+     "it": "его",
+     "got": "получило",
+     "eleven": "одиннадцать",
+     "downloads": "скачивания"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Three of those were my mother.",
+    "ru": "Три из них — моя мама.",
+    "words": {
+     "three": "три",
+     "of": "из",
+     "those": "них",
+     "were": "были",
+     "my": "моя",
+     "mother": "мама"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The idea was brilliant, at least in my head.",
+    "ru": "Идея была гениальная, по крайней мере у меня в голове.",
+    "words": {
+     "idea": "идея",
+     "was": "была",
+     "brilliant": "гениальный",
+     "at": "в",
+     "least": "крайней мере",
+     "in": "в",
+     "my": "мой",
+     "head": "голове"
+    },
+    "phrases": [
+     {
+      "text": "at least",
+      "ru": "по крайней мере"
+     }
+    ]
+   },
+   {
+    "text": "It was an app for people who forget to water their plants.",
+    "ru": "Это было приложение для тех, кто забывает поливать растения.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "app": "приложение",
+     "for": "для",
+     "people": "тех",
+     "who": "кто",
+     "forget": "забывает",
+     "to": "(частица)",
+     "water": "поливать",
+     "their": "их",
+     "plants": "растения"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You'd take a picture of the plant, and it would send you messages, like the plant was writing to you.",
+    "ru": "Фотографируешь растение, и оно присылает тебе сообщения, будто само пишет.",
+    "words": {
+     "you'd": "тебе",
+     "take": "делаешь",
+     "picture": "фотографируешь",
+     "of": "(частица)",
+     "plant": "растение",
+     "and": "и",
+     "it": "оно",
+     "would": "(вспом. глагол)",
+     "send": "присылало",
+     "you": "тебе",
+     "messages": "сообщения",
+     "like": "будто",
+     "was": "(вспом. глагол)",
+     "writing": "писало",
+     "to": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "take a picture",
+      "ru": "сфотографировать"
+     }
+    ]
+   },
+   {
+    "text": "\"Hey, it's me, your cactus.",
+    "ru": "«Привет, это я, твой кактус.",
+    "words": {
+     "hey": "привет",
+     "it's": "это",
+     "me": "мне",
+     "your": "твой",
+     "cactus": "кактус"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm thirsty.\"",
+    "ru": "Я хочу пить».",
+    "words": {
+     "i'm": "я",
+     "thirsty": "хочет пить"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I worked on it every night after work.",
+    "ru": "Я сидел над ним каждый вечер после работы.",
+    "words": {
+     "i": "я",
+     "worked": "работы",
+     "on": "над",
+     "it": "это",
+     "every": "каждый",
+     "night": "вечер",
+     "after": "после",
+     "work": "работы"
+    },
+    "phrases": [
+     {
+      "text": "worked on",
+      "ru": "работал над"
+     }
+    ]
+   },
+   {
+    "text": "I skipped birthdays.",
+    "ru": "Пропускал дни рождения.",
+    "words": {
+     "i": "я",
+     "skipped": "пропускал",
+     "birthdays": "дни рождения"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I designed forty-two different cactus faces.",
+    "ru": "Нарисовал сорок две разные кактусовые мордочки.",
+    "words": {
+     "i": "я",
+     "designed": "нарисовал",
+     "forty-two": "сорок два",
+     "different": "разные",
+     "cactus": "кактус",
+     "faces": "мордочки"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And the whole time, whenever somebody asked about it, I'd say, \"It's a secret.\"",
+    "ru": "И всё это время, когда кто-нибудь спрашивал, я отвечал: «Это секрет».",
+    "words": {
+     "and": "и",
+     "whole": "всё",
+     "time": "время",
+     "whenever": "когда",
+     "somebody": "кто-нибудь",
+     "asked": "спрашивал",
+     "about": "о",
+     "it": "это",
+     "i'd": "я",
+     "say": "говорил",
+     "it's": "это",
+     "secret": "секрет"
+    },
+    "phrases": [
+     {
+      "text": "the whole time",
+      "ru": "всё это время"
+     }
+    ]
+   },
+   {
+    "text": "I thought somebody would steal my idea.",
+    "ru": "Я думал, что мою идею украдут.",
+    "words": {
+     "i": "я",
+     "thought": "думал",
+     "somebody": "кто-то",
+     "would": "(вспом. глагол)",
+     "steal": "украсть",
+     "my": "мой",
+     "idea": "идею"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Looking back, that's the funniest part, because nobody steals cactus jokes.",
+    "ru": "Сейчас я понимаю, что это самое смешное: шутки про кактусы никто не крадёт.",
+    "words": {
+     "looking": "оглядываясь",
+     "back": "назад",
+     "that's": "это",
+     "funniest": "самое смешное",
+     "part": "часть",
+     "because": "потому что",
+     "nobody": "никто",
+     "steals": "крадёт",
+     "cactus": "кактус",
+     "jokes": "шутки"
+    },
+    "phrases": [
+     {
+      "text": "looking back",
+      "ru": "оглядываясь назад"
+     }
+    ]
+   },
+   {
+    "text": "I should've been begging people to listen.",
+    "ru": "Мне надо было умолять людей послушать.",
+    "words": {
+     "i": "мне",
+     "should've": "надо было",
+     "been": "было",
+     "begging": "умолять",
+     "people": "людей",
+     "to": "(частица)",
+     "listen": "послушать"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Launch day came.",
+    "ru": "Настал день запуска.",
+    "words": {
+     "launch": "запуск",
+     "day": "день",
+     "came": "настал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I took the day off, I bought champagne, and I sat there refreshing the page.",
+    "ru": "Я взял выходной, купил шампанское и сидел, обновляя страницу.",
+    "words": {
+     "i": "я",
+     "took": "взял",
+     "day": "выходной",
+     "off": "(частица)",
+     "bought": "купил",
+     "champagne": "шампанское",
+     "and": "и",
+     "sat": "сидел",
+     "there": "там",
+     "refreshing": "обновлять",
+     "page": "страницу"
+    },
+    "phrases": [
+     {
+      "text": "took the day off",
+      "ru": "взял выходной"
+     }
+    ]
+   },
+   {
+    "text": "By midnight I had eleven downloads and one review.",
+    "ru": "К полуночи у меня было одиннадцать скачиваний и один отзыв.",
+    "words": {
+     "by": "к",
+     "midnight": "полуночи",
+     "i": "у меня",
+     "had": "было",
+     "eleven": "одиннадцать",
+     "downloads": "скачивания",
+     "and": "и",
+     "one": "один",
+     "review": "отзыв"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Two stars.",
+    "ru": "Две звезды.",
+    "words": {
+     "two": "две",
+     "stars": "звёзды"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It said, \"Cute, but I just put the plant next to my sink.\"",
+    "ru": "Там было написано: «Мило, но я просто поставил растение рядом с раковиной».",
+    "words": {
+     "it": "там",
+     "said": "было написано",
+     "cute": "мило",
+     "but": "но",
+     "i": "я",
+     "just": "просто",
+     "put": "поставил",
+     "plant": "растение",
+     "next": "рядом",
+     "to": "(частица)",
+     "my": "мой",
+     "sink": "раковиной"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I read that sentence maybe fifty times.",
+    "ru": "Я перечитал это предложение раз пятьдесят.",
+    "words": {
+     "i": "я",
+     "read": "перечитал",
+     "that": "это",
+     "sentence": "предложение",
+     "maybe": "пожалуй",
+     "fifty": "пятьдесят",
+     "times": "раз"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In one line, this stranger had explained what I'd missed for eighteen months.",
+    "ru": "Одной строчкой незнакомец объяснил то, чего я не видел полтора года.",
+    "words": {
+     "in": "в",
+     "one": "одной",
+     "line": "строчкой",
+     "this": "это",
+     "stranger": "незнакомец",
+     "had": "(вспом. глагол)",
+     "explained": "объяснил",
+     "what": "чего",
+     "i'd": "я",
+     "missed": "упускал",
+     "for": "для",
+     "eighteen": "восемнадцати",
+     "months": "месяцев"
+    },
+    "phrases": []
+   },
+   {
+    "text": "People who care about plants water them.",
+    "ru": "Те, кому растения важны, их поливают.",
+    "words": {
+     "people": "те",
+     "who": "кто",
+     "care": "важны",
+     "about": "о",
+     "plants": "растения",
+     "water": "поливают",
+     "them": "их"
+    },
+    "phrases": [
+     {
+      "text": "care about",
+      "ru": "кому важны"
+     }
+    ]
+   },
+   {
+    "text": "People who don't care won't download an app about it.",
+    "ru": "Те, кому не важны, не станут скачивать про это приложение.",
+    "words": {
+     "people": "те",
+     "who": "кто",
+     "don't": "не",
+     "care": "важны",
+     "won't": "не",
+     "download": "скачивать",
+     "app": "приложение",
+     "about": "про",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I could've learned that in one afternoon, if I'd just gone out and asked.",
+    "ru": "Я мог бы узнать это за полдня, если бы просто вышел и спросил.",
+    "words": {
+     "i": "я",
+     "could've": "мог бы",
+     "learned": "узнать",
+     "that": "это",
+     "in": "за",
+     "one": "это",
+     "afternoon": "полдня",
+     "if": "если",
+     "i'd": "я бы",
+     "just": "просто",
+     "gone": "вышел",
+     "out": "(частица)",
+     "and": "и",
+     "asked": "спросил"
+    },
+    "phrases": [
+     {
+      "text": "gone out",
+      "ru": "вышел"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "For a few months I couldn't even talk about it, because I was so ashamed.",
+    "ru": "Несколько месяцев я даже говорить об этом не мог, так мне было стыдно.",
+    "words": {
+     "for": "для",
+     "few": "несколько",
+     "months": "месяцев",
+     "i": "я",
+     "couldn't": "не мог",
+     "even": "даже",
+     "talk": "говорить",
+     "about": "об",
+     "it": "этом",
+     "because": "так",
+     "was": "было",
+     "so": "так",
+     "ashamed": "стыдно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then a guy at a party asked me about my biggest failure.",
+    "ru": "А потом на вечеринке один парень спросил меня о моём самом большом провале.",
+    "words": {
+     "then": "потом",
+     "guy": "парень",
+     "at": "на",
+     "party": "вечеринке",
+     "asked": "спросил",
+     "me": "меня",
+     "about": "о",
+     "my": "мой",
+     "biggest": "самом большом",
+     "failure": "провал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I told him the cactus story, and the entire kitchen was crying with laughter.",
+    "ru": "Я рассказал ему историю про кактус, и вся кухня плакала от смеха.",
+    "words": {
+     "i": "я",
+     "told": "рассказал",
+     "him": "ему",
+     "cactus": "кактус",
+     "story": "историю",
+     "and": "и",
+     "entire": "вся",
+     "kitchen": "кухня",
+     "was": "(вспом. глагол)",
+     "crying": "плакала",
+     "with": "с",
+     "laughter": "смеха"
+    },
+    "phrases": [
+     {
+      "text": "crying with laughter",
+      "ru": "плакала от смеха"
+     }
+    ]
+   },
+   {
+    "text": "And somehow, after that, it stopped hurting.",
+    "ru": "И почему-то после этого перестало болеть.",
+    "words": {
+     "and": "и",
+     "somehow": "почему-то",
+     "after": "после",
+     "that": "этого",
+     "it": "этого",
+     "stopped": "перестало",
+     "hurting": "болеть"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I know it's popular these days to say failure is great.",
+    "ru": "Я знаю, сейчас модно говорить, что провал — это прекрасно.",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "it's": "это",
+     "popular": "популярно",
+     "these": "это",
+     "days": "дни",
+     "to": "(частица)",
+     "say": "говорить",
+     "failure": "провал",
+     "is": "это",
+     "great": "прекрасно"
+    },
+    "phrases": [
+     {
+      "text": "these days",
+      "ru": "сейчас"
+     }
+    ]
+   },
+   {
+    "text": "I don't buy that.",
+    "ru": "Я в это не верю.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "buy": "верю в",
+     "that": "это"
+    },
+    "phrases": [
+     {
+      "text": "buy that",
+      "ru": "верить в это"
+     }
+    ]
+   },
+   {
+    "text": "Failure's expensive, and it hurts, and some people can't afford even one.",
+    "ru": "Провал стоит дорого, это больно, и некоторые не могут позволить себе даже одного.",
+    "words": {
+     "failure's": "провал",
+     "expensive": "дорого",
+     "and": "и",
+     "it": "это",
+     "hurts": "причиняет боль",
+     "some": "некоторые",
+     "people": "люди",
+     "can't": "не",
+     "afford": "позволить себе",
+     "even": "даже",
+     "one": "одного"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What I'd say is, if you're going to fail, do it early and do it cheap.",
+    "ru": "Я бы сказал так: если уж проваливаться, то рано и дёшево.",
+    "words": {
+     "what": "что",
+     "i'd": "я бы",
+     "say": "сказал",
+     "is": "(вспом. глагол)",
+     "if": "если",
+     "you're": "ты",
+     "going": "(вспом. глагол)",
+     "to": "(частица)",
+     "fail": "проваливаться",
+     "do": "делать",
+     "it": "это",
+     "early": "рано",
+     "and": "и",
+     "cheap": "дёшево"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Show people the ugly version.",
+    "ru": "Покажите людям уродливую версию.",
+    "words": {
+     "show": "покажите",
+     "people": "людям",
+     "ugly": "уродливую",
+     "version": "версию"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Let them be rude about it.",
+    "ru": "Пусть они вам нагрубят.",
+    "words": {
+     "let": "пусть",
+     "them": "их",
+     "be": "быть",
+     "rude": "грубый",
+     "about": "о",
+     "it": "они"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "These days, when I have an idea, I tell everyone by lunchtime, and most of my ideas are dead by dinner.",
+    "ru": "Теперь, когда у меня появляется идея, к обеду о ней знают все, и к ужину большинство моих идей мертвы.",
+    "words": {
+     "these": "эти",
+     "days": "дни",
+     "when": "когда",
+     "i": "у меня",
+     "have": "у",
+     "idea": "идея",
+     "tell": "рассказываю",
+     "everyone": "все",
+     "by": "к",
+     "lunchtime": "обед",
+     "and": "и",
+     "most": "большинство",
+     "of": "о",
+     "my": "мой",
+     "ideas": "идей",
+     "are": "(вспом. глагол)",
+     "dead": "мертвы",
+     "dinner": "ужину"
+    },
+    "phrases": [
+     {
+      "text": "these days",
+      "ru": "теперь"
+     }
+    ]
+   },
+   {
+    "text": "It saves a lot of champagne.",
+    "ru": "Экономит кучу шампанского.",
+    "words": {
+     "it": "это",
+     "saves": "экономит",
+     "lot": "кучу",
+     "of": "(частица)",
+     "champagne": "шампанское"
+    },
+    "phrases": [
+     {
+      "text": "a lot of",
+      "ru": "много"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I still have a cactus, by the way.",
+    "ru": "Кактус у меня, кстати, до сих пор есть.",
+    "words": {
+     "i": "у меня",
+     "still": "до сих пор",
+     "have": "есть",
+     "cactus": "кактус",
+     "by": "у",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "It's next to the sink.",
+    "ru": "Стоит рядом с раковиной.",
+    "words": {
+     "it's": "это",
+     "next": "рядом",
+     "to": "(частица)",
+     "sink": "раковиной"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   }
+  ]
+ ]
+}

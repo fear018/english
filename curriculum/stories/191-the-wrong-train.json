@@ -1,0 +1,134 @@
+{
+  "id": "the-wrong-train",
+  "order": 191,
+  "title": "The Wrong Train",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Travel. I used to plan vacations with a spreadsheet, until I got on the wrong train in Italy.",
+  "paragraphs": [
+    "I used to plan vacations the way other people plan a military operation. I had a spreadsheet. I had a color for museums and a color for meals.",
+    "So a few years ago I'm in Italy, and at 9:14 I'm getting on the train to Florence. Except it's not the train to Florence. I figured that out around ten, when the conductor looked at my ticket, looked at me, and started laughing. It wasn't a mean laugh, but it went on for a while.",
+    "He told me to get off at the next stop and wait for the train back. The next one was in five hours. It was a tiny coastal village I'd never heard of, with one street, one church, and a lot of cats. My phone was at four percent. I remember sitting on a bench, mentally deleting rows from my spreadsheet, and feeling like the whole day was a disaster.",
+    "Then an old man sat down next to me and said something in Italian. I don't speak Italian. He didn't speak English. We discussed it anyway, for a good ten minutes, mostly with our hands. He pointed at my suitcase, then at his stomach, then down the street, and I decided that he was either inviting me to lunch or feeling sick.",
+    "It was lunch. His daughter ran a little place with five tables and no menu. She brought whatever she'd cooked, and I had the best pasta of my life while his grandchildren tried to teach me to count. I got stuck at six. They thought that was hilarious.",
+    "I almost missed the train back. I saw Florence the next day, and it was beautiful, of course. I stood in line for two hours and took the same picture as everybody else. But when people ask me about Italy, I never start with Florence.",
+    "I'm not saying you shouldn't plan. If you don't book anything, you might end up sleeping at the station, and there's nothing romantic about that. I just think a plan should get you to the door, and then it should get out of the way.",
+    "I still make the spreadsheet, because I can't help it. But there's always one day now that I leave completely empty. I even have a color for it."
+  ],
+  "glossary": [
+    {
+      "text": "military",
+      "lemma": "military",
+      "meaning": "connected with the army",
+      "ru": "военный"
+    },
+    {
+      "text": "operation",
+      "lemma": "operation",
+      "meaning": "a planned activity",
+      "ru": "операция"
+    },
+    {
+      "text": "spreadsheet",
+      "lemma": "spreadsheet",
+      "meaning": "a table in a computer program",
+      "ru": "таблица"
+    },
+    {
+      "text": "conductor",
+      "lemma": "conductor",
+      "meaning": "the person who checks tickets on a train",
+      "ru": "кондуктор"
+    },
+    {
+      "text": "mean",
+      "lemma": "mean",
+      "meaning": "not kind",
+      "ru": "злой"
+    },
+    {
+      "text": "coastal",
+      "lemma": "coastal",
+      "meaning": "near the sea",
+      "ru": "прибрежный"
+    },
+    {
+      "text": "village",
+      "lemma": "village",
+      "meaning": "a very small town",
+      "ru": "деревня"
+    },
+    {
+      "text": "mentally",
+      "lemma": "mentally",
+      "meaning": "in your mind",
+      "ru": "мысленно"
+    },
+    {
+      "text": "disaster",
+      "lemma": "disaster",
+      "meaning": "something that goes very badly",
+      "ru": "катастрофа"
+    },
+    {
+      "text": "discussed",
+      "lemma": "discuss",
+      "meaning": "talk about something",
+      "ru": "обсудили"
+    },
+    {
+      "text": "hilarious",
+      "lemma": "hilarious",
+      "meaning": "very funny",
+      "ru": "уморительно"
+    },
+    {
+      "text": "line",
+      "lemma": "line",
+      "meaning": "people waiting one behind the other",
+      "ru": "очередь"
+    },
+    {
+      "text": "book",
+      "lemma": "book",
+      "meaning": "pay for a hotel or ticket before you go",
+      "ru": "бронировать"
+    },
+    {
+      "text": "romantic",
+      "lemma": "romantic",
+      "meaning": "beautiful and exciting, like in a movie",
+      "ru": "романтичный"
+    },
+    {
+      "text": "can't help it",
+      "lemma": "can't help it",
+      "meaning": "not be able to stop yourself",
+      "ru": "ничего не могу с собой поделать"
+    },
+    {
+      "text": "get out of the way",
+      "lemma": "get out of the way",
+      "meaning": "move so you don't stop somebody",
+      "ru": "не мешать"
+    },
+    {
+      "text": "grandchildren",
+      "lemma": "grandchild",
+      "meaning": "the child of your son or daughter",
+      "ru": "внуки"
+    }
+  ],
+  "retell_points": [
+    "I planned vacations with colors in a spreadsheet",
+    "In Italy I got on the wrong train and landed in a tiny village",
+    "An old man invited me to lunch without a common language",
+    "That lunch was better than Florence",
+    "Now I leave one day completely empty"
+  ],
+  "questions": [
+    "Tell me about a trip where something went wrong.",
+    "Do you plan your vacations, or do you just go? Why?",
+    "Why do people remember small moments better than famous places?"
+  ]
+}

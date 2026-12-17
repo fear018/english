@@ -1,0 +1,768 @@
+{
+ "id": "the-lemon-box",
+ "paragraphs": [
+  [
+   {
+    "text": "I used to think I was pretty good for the planet.",
+    "ru": "Раньше я считал, что приношу планете пользу.",
+    "words": {
+     "i": "я",
+     "used": "раньше",
+     "to": "(частица)",
+     "think": "считал",
+     "was": "(вспом. глагол)",
+     "pretty": "довольно",
+     "good": "полезен",
+     "for": "для",
+     "planet": "планете"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше"
+     },
+     {
+      "text": "good for",
+      "ru": "полезен для"
+     }
+    ]
+   },
+   {
+    "text": "I carried a cloth bag, and I felt superior to everyone who didn't have one.",
+    "ru": "Я ходил с тканевой сумкой и чувствовал себя выше всех, у кого её нет.",
+    "words": {
+     "i": "я",
+     "carried": "носил",
+     "cloth": "ткань, тканевый",
+     "bag": "сумкой",
+     "and": "и",
+     "felt": "чувствовал",
+     "superior": "выше других",
+     "to": "(частица)",
+     "everyone": "у всех",
+     "who": "кто",
+     "didn't": "не",
+     "have": "у",
+     "one": "один"
+    },
+    "phrases": [
+     {
+      "text": "superior to",
+      "ru": "выше"
+     }
+    ]
+   },
+   {
+    "text": "Then I lost a bet with my sister, and I had to keep all my trash for a week.",
+    "ru": "А потом проспорил сестре, и мне пришлось неделю хранить весь свой мусор.",
+    "words": {
+     "then": "потом",
+     "i": "мне",
+     "lost": "проиграл",
+     "bet": "пари",
+     "with": "с",
+     "my": "мой",
+     "sister": "сестре",
+     "and": "и",
+     "had": "пришлось",
+     "to": "(частица)",
+     "keep": "хранить",
+     "all": "все",
+     "trash": "мусор",
+     "for": "для",
+     "week": "неделю"
+    },
+    "phrases": [
+     {
+      "text": "lost a bet",
+      "ru": "проспорил"
+     },
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The rules were simple.",
+    "ru": "Правила были простые.",
+    "words": {
+     "rules": "правила",
+     "were": "были",
+     "simple": "простые"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I could throw out food, and everything else stayed in my apartment with me.",
+    "ru": "Еду выбрасывать можно, а всё остальное оставалось в квартире со мной.",
+    "words": {
+     "i": "я",
+     "could": "могла",
+     "throw": "выбрасывать",
+     "out": "(частица)",
+     "food": "еду",
+     "and": "а",
+     "everything": "всё",
+     "else": "остальное",
+     "stayed": "оставалось",
+     "in": "в",
+     "my": "мой",
+     "apartment": "квартире",
+     "with": "со",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "throw out",
+      "ru": "выбрасывать"
+     },
+     {
+      "text": "everything else",
+      "ru": "всё остальное"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On day one, I was curious.",
+    "ru": "В первый день мне было любопытно.",
+    "words": {
+     "on": "в",
+     "day": "день",
+     "one": "первый",
+     "i": "мне",
+     "was": "было",
+     "curious": "любопытно"
+    },
+    "phrases": [
+     {
+      "text": "on day one",
+      "ru": "в первый день"
+     }
+    ]
+   },
+   {
+    "text": "By day three, my kitchen looked like a recycling center after a storm.",
+    "ru": "К третьему дню моя кухня напоминала пункт переработки после урагана.",
+    "words": {
+     "by": "к",
+     "day": "дню",
+     "three": "третьему",
+     "my": "моя",
+     "kitchen": "кухня",
+     "looked": "выглядела",
+     "like": "как",
+     "recycling": "переработка",
+     "center": "центр",
+     "after": "после",
+     "storm": "урагана"
+    },
+    "phrases": [
+     {
+      "text": "looked like",
+      "ru": "была похожа на"
+     },
+     {
+      "text": "recycling center",
+      "ru": "пункт переработки"
+     }
+    ]
+   },
+   {
+    "text": "I'd ordered dinner twice, and each time it came in a bag, with a box inside the bag, and smaller boxes inside the box.",
+    "ru": "Я дважды заказывал ужин, и каждый раз он приезжал в пакете, в пакете коробка, а в коробке коробки поменьше.",
+    "words": {
+     "i'd": "я",
+     "ordered": "заказывал",
+     "dinner": "ужин",
+     "twice": "дважды",
+     "and": "и",
+     "each": "каждый",
+     "time": "раз",
+     "it": "он",
+     "came": "приезжал",
+     "in": "в",
+     "bag": "пакете",
+     "with": "с",
+     "box": "коробка",
+     "inside": "в",
+     "smaller": "поменьше",
+     "boxes": "коробки"
+    },
+    "phrases": [
+     {
+      "text": "each time",
+      "ru": "каждый раз"
+     }
+    ]
+   },
+   {
+    "text": "One of them contained a single slice of lemon.",
+    "ru": "В одной из них был единственный ломтик лимона.",
+    "words": {
+     "one": "одной",
+     "of": "из",
+     "them": "них",
+     "contained": "содержал",
+     "single": "единственный",
+     "slice": "ломтик",
+     "lemon": "лимона"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I kept staring at that lemon box.",
+    "ru": "Я всё смотрел на эту коробочку из-под лимона.",
+    "words": {
+     "i": "я",
+     "kept": "всё",
+     "staring": "смотрел",
+     "at": "на",
+     "that": "эту",
+     "lemon": "лимона",
+     "box": "коробочку"
+    },
+    "phrases": [
+     {
+      "text": "kept staring",
+      "ru": "всё смотрел"
+     }
+    ]
+   },
+   {
+    "text": "Somebody designed it, somebody made it, a truck drove it across the country, and I used it for about four seconds.",
+    "ru": "Кто-то её придумал, кто-то сделал, грузовик вёз её через всю страну, а я пользовался ею секунды четыре.",
+    "words": {
+     "somebody": "кто-то",
+     "designed": "придумал",
+     "it": "её",
+     "made": "сделал",
+     "truck": "грузовик",
+     "drove": "вёз",
+     "across": "через",
+     "country": "страну",
+     "and": "а",
+     "i": "я",
+     "used": "пользовался",
+     "for": "для",
+     "about": "о",
+     "four": "четыре",
+     "seconds": "секунды"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "By Sunday I had three enormous bags, and I live alone!",
+    "ru": "К воскресенью у меня было три огромных пакета, а я живу один!",
+    "words": {
+     "by": "к",
+     "sunday": "воскресенью",
+     "i": "я",
+     "had": "было",
+     "three": "три",
+     "enormous": "огромный",
+     "bags": "пакета",
+     "and": "а",
+     "live": "живу",
+     "alone": "один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I put them in the middle of the living room and sent my sister a picture.",
+    "ru": "Я поставил их посреди гостиной и отправил сестре фото.",
+    "words": {
+     "i": "я",
+     "put": "поставил",
+     "them": "их",
+     "in": "в",
+     "middle": "посреди",
+     "of": "(частица)",
+     "living": "гостиной",
+     "room": "гостиной",
+     "and": "и",
+     "sent": "отправил",
+     "my": "мой",
+     "sister": "сестре",
+     "picture": "фото"
+    },
+    "phrases": [
+     {
+      "text": "in the middle of",
+      "ru": "посреди"
+     },
+     {
+      "text": "living room",
+      "ru": "гостиная"
+     }
+    ]
+   },
+   {
+    "text": "She wrote back, \"Where's your cloth bag?\"",
+    "ru": "Она ответила: «А где твоя тканевая сумка?»",
+    "words": {
+     "she": "она",
+     "wrote": "ответила",
+     "back": "ответила",
+     "where's": "где",
+     "your": "твоя",
+     "cloth": "ткань, тканевый",
+     "bag": "сумка"
+    },
+    "phrases": [
+     {
+      "text": "wrote back",
+      "ru": "ответила"
+     }
+    ]
+   },
+   {
+    "text": "It was hanging on the door.",
+    "ru": "Она висела на двери.",
+    "words": {
+     "it": "она",
+     "was": "был",
+     "hanging": "висела",
+     "on": "на",
+     "door": "двери"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It looked ridiculous.",
+    "ru": "Выглядела она нелепо.",
+    "words": {
+     "it": "она",
+     "looked": "выглядела",
+     "ridiculous": "нелепый"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So I changed a few things, and there was nothing heroic about it.",
+    "ru": "И я кое-что поменял, ничего героического.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "changed": "поменял",
+     "few": "кое-что",
+     "things": "вещи",
+     "and": "и",
+     "there": "там",
+     "was": "(вспом. глагол)",
+     "nothing": "ничего",
+     "heroic": "героический",
+     "about": "о",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I drink tap water.",
+    "ru": "Я пью воду из-под крана.",
+    "words": {
+     "i": "я",
+     "drink": "пью",
+     "tap": "водопроводную",
+     "water": "воду"
+    },
+    "phrases": [
+     {
+      "text": "tap water",
+      "ru": "вода из-под крана"
+     }
+    ]
+   },
+   {
+    "text": "I eat at the actual restaurant, which is more fun anyway.",
+    "ru": "Ем в самом ресторане, да так и веселее.",
+    "words": {
+     "i": "я",
+     "eat": "ем",
+     "at": "в",
+     "actual": "самом",
+     "restaurant": "ресторане",
+     "which": "что",
+     "is": "(вспом. глагол)",
+     "more": "больше",
+     "fun": "веселее",
+     "anyway": "и так"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I cut my trash roughly in half, and I can't say I've suffered.",
+    "ru": "Мусора стало примерно вдвое меньше, и не могу сказать, что я страдаю.",
+    "words": {
+     "i": "я",
+     "cut": "сократил",
+     "my": "мой",
+     "trash": "мусора",
+     "roughly": "примерно",
+     "in": "в",
+     "half": "вдвое",
+     "and": "и",
+     "can't": "не могу",
+     "say": "сказать",
+     "i've": "я",
+     "suffered": "страдал"
+    },
+    "phrases": [
+     {
+      "text": "in half",
+      "ru": "вдвое"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "But this is where I get a little cynical.",
+    "ru": "Но вот тут я становлюсь немного циничным.",
+    "words": {
+     "but": "но",
+     "this": "это",
+     "is": "(вспом. глагол)",
+     "where": "где",
+     "i": "я",
+     "get": "становлюсь",
+     "little": "немного",
+     "cynical": "циничный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's convenient for big companies when we all feel guilty about our coffee cups, because guilty people don't ask questions.",
+    "ru": "Большим компаниям удобно, когда мы все чувствуем вину за свои кофейные стаканчики, потому что виноватые не задают вопросов.",
+    "words": {
+     "it's": "всё",
+     "convenient": "удобный",
+     "for": "за",
+     "big": "большим",
+     "companies": "компаниям",
+     "when": "когда",
+     "we": "мы",
+     "all": "все",
+     "feel": "чувствуем",
+     "guilty": "виноватые",
+     "about": "о",
+     "our": "наш",
+     "coffee": "кофейные",
+     "cups": "стаканчики",
+     "because": "потому что",
+     "people": "компаниям",
+     "don't": "не",
+     "ask": "задают",
+     "questions": "вопросов"
+    },
+    "phrases": [
+     {
+      "text": "feel guilty",
+      "ru": "чувствуем вину"
+     },
+     {
+      "text": "ask questions",
+      "ru": "задавать вопросы"
+     }
+    ]
+   },
+   {
+    "text": "I didn't invent the lemon box.",
+    "ru": "Коробку для лимона придумал не я.",
+    "words": {
+     "i": "я",
+     "didn't": "не",
+     "invent": "придумать",
+     "lemon": "лимона",
+     "box": "коробку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If it's cheaper to wrap a lemon in plastic than to leave it alone, then the problem is bigger than my personality.",
+    "ru": "Если завернуть лимон в пластик дешевле, чем оставить его в покое, то проблема больше, чем мой характер.",
+    "words": {
+     "if": "если",
+     "it's": "его",
+     "cheaper": "дешевле",
+     "to": "в",
+     "wrap": "заворачивать",
+     "lemon": "лимон",
+     "in": "в",
+     "plastic": "пластик",
+     "than": "чем",
+     "leave": "оставить",
+     "it": "его",
+     "alone": "в покое",
+     "then": "потом",
+     "problem": "проблема",
+     "is": "(вспом. глагол)",
+     "bigger": "больше",
+     "my": "мой",
+     "personality": "характер"
+    },
+    "phrases": [
+     {
+      "text": "leave it alone",
+      "ru": "оставить в покое"
+     }
+    ]
+   },
+   {
+    "text": "That takes legislation, real rules with real money attached.",
+    "ru": "Тут нужно законодательство, настоящие правила, за которыми стоят настоящие деньги.",
+    "words": {
+     "that": "это",
+     "takes": "требует",
+     "legislation": "законодательство",
+     "real": "настоящие",
+     "rules": "правила",
+     "with": "с",
+     "money": "деньги",
+     "attached": "прикреплённый"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "At the same time, \"What can one person do?\" is a suspiciously comfortable question.",
+    "ru": "В то же время «Что может сделать один человек?» — подозрительно удобный вопрос.",
+    "words": {
+     "at": "в",
+     "same": "то же",
+     "time": "время",
+     "what": "что",
+     "can": "может",
+     "one": "один",
+     "person": "человек",
+     "do": "сделать",
+     "is": "(вспом. глагол)",
+     "suspiciously": "подозрительно",
+     "comfortable": "удобный",
+     "question": "вопрос"
+    },
+    "phrases": [
+     {
+      "text": "at the same time",
+      "ru": "в то же время"
+     }
+    ]
+   },
+   {
+    "text": "I've used it myself, usually right before doing nothing.",
+    "ru": "Я и сам им пользовался, обычно прямо перед тем, как ничего не сделать.",
+    "words": {
+     "i've": "я",
+     "used": "пользовался",
+     "it": "им",
+     "myself": "сам",
+     "usually": "обычно",
+     "right": "прямо",
+     "before": "перед",
+     "doing": "сделать",
+     "nothing": "ничего"
+    },
+    "phrases": [
+     {
+      "text": "right before",
+      "ru": "прямо перед"
+     }
+    ]
+   },
+   {
+    "text": "So now I try to hold on to both ideas.",
+    "ru": "Поэтому теперь я стараюсь держаться обеих мыслей.",
+    "words": {
+     "so": "поэтому",
+     "now": "теперь",
+     "i": "я",
+     "try": "стараюсь",
+     "to": "(частица)",
+     "hold": "держаться",
+     "on": "на",
+     "both": "обеих",
+     "ideas": "идеи"
+    },
+    "phrases": [
+     {
+      "text": "hold on to",
+      "ru": "держаться за"
+     }
+    ]
+   },
+   {
+    "text": "I do my part, because I don't want to be a hypocrite.",
+    "ru": "Я делаю то, что зависит от меня, потому что не хочу быть лицемером.",
+    "words": {
+     "i": "я",
+     "do": "делать",
+     "my": "мой",
+     "part": "часть",
+     "because": "потому что",
+     "don't": "не",
+     "want": "хочу",
+     "to": "(частица)",
+     "be": "быть",
+     "hypocrite": "лицемер"
+    },
+    "phrases": [
+     {
+      "text": "do my part",
+      "ru": "делаю то, что зависит от меня"
+     }
+    ]
+   },
+   {
+    "text": "And I vote, and I complain to companies, because my part is tiny.",
+    "ru": "И ещё голосую и жалуюсь компаниям, потому что от меня зависит крошечная часть.",
+    "words": {
+     "and": "и",
+     "i": "меня",
+     "vote": "голосовать",
+     "complain": "жалуюсь",
+     "to": "(частица)",
+     "companies": "компаниям",
+     "because": "потому что",
+     "my": "мой",
+     "part": "часть",
+     "is": "(вспом. глагол)",
+     "tiny": "крошечная"
+    },
+    "phrases": [
+     {
+      "text": "complain to",
+      "ru": "жалуюсь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I actually wrote to that restaurant about the lemon.",
+    "ru": "Я и правда написал в тот ресторан про лимон.",
+    "words": {
+     "i": "я",
+     "actually": "и правда",
+     "wrote": "написал",
+     "to": "в",
+     "that": "тот",
+     "restaurant": "ресторан",
+     "about": "про",
+     "lemon": "лимон"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I wasn't expecting a reply, but the owner called me.",
+    "ru": "Ответа я не ждал, но хозяин мне позвонил.",
+    "words": {
+     "i": "я",
+     "wasn't": "не",
+     "expecting": "ожидал",
+     "reply": "ответа",
+     "but": "но",
+     "owner": "владелец",
+     "called": "позвонил",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He said, \"Nobody asked for the box.",
+    "ru": "Он сказал: «Эту коробку никто не просил.",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "nobody": "никто",
+     "asked": "просил",
+     "for": "для",
+     "box": "коробку"
+    },
+    "phrases": [
+     {
+      "text": "asked for",
+      "ru": "просил"
+     }
+    ]
+   },
+   {
+    "text": "We just never thought about it.\"",
+    "ru": "Мы просто никогда об этом не думали».",
+    "words": {
+     "we": "мы",
+     "just": "просто",
+     "never": "никогда",
+     "thought": "думали",
+     "about": "об",
+     "it": "этом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They put the lemon in with the fish now.",
+    "ru": "Теперь лимон кладут вместе с рыбой.",
+    "words": {
+     "they": "они",
+     "put": "кладут",
+     "lemon": "лимон",
+     "in": "в",
+     "with": "с",
+     "fish": "рыбой",
+     "now": "теперь"
+    },
+    "phrases": [
+     {
+      "text": "in with",
+      "ru": "вместе с"
+     }
+    ]
+   },
+   {
+    "text": "It's one box.",
+    "ru": "Это одна коробка.",
+    "words": {
+     "it's": "это",
+     "one": "одна",
+     "box": "коробка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I have to admit, I was prouder of that than of three years with a cloth bag.",
+    "ru": "Но должен признать, этим я гордился больше, чем тремя годами с тканевой сумкой.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "have": "иметь",
+     "to": "(частица)",
+     "admit": "признать",
+     "was": "(вспом. глагол)",
+     "prouder": "более горд",
+     "of": "(частица)",
+     "that": "этим",
+     "than": "чем",
+     "three": "тремя",
+     "years": "годами",
+     "with": "с",
+     "cloth": "ткань, тканевый",
+     "bag": "сумкой"
+    },
+    "phrases": [
+     {
+      "text": "have to admit",
+      "ru": "должен признать"
+     }
+    ]
+   }
+  ]
+ ]
+}

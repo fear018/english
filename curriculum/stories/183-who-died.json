@@ -1,0 +1,117 @@
+{
+  "id": "who-died",
+  "order": 183,
+  "title": "Who Died?",
+  "level": "B1",
+  "unit_id": "storytelling",
+  "summary": "Friendship. Adam was my best friend, and then we just stopped talking. It took me four tries to call him.",
+  "paragraphs": [
+    "I had a best friend named Adam. We lived on the same street, we sat at the same desk in school, and we once shared one bicycle for an entire summer. I thought we'd talk every day until we died.",
+    "And then nothing happened. I mean it, nothing! There was no big fight. He got married, I moved away, we both got busy. A call every week turned into a call every month, and then into a \"Happy birthday, man!\" with a cake emoji. One day I realized I didn't know the name of his second kid.",
+    "That felt awful. So I picked up the phone to call him, and I couldn't do it. Isn't that stupid? I'd known this guy since I was six, and I was nervous. I thought, \"It's been too long. He'll think I want something.\" I put the phone down. I did that three times that week.",
+    "On the fourth try I just pressed the button before I could think. He picked up and said, \"Who died?\" I said, \"Nobody! I'm calling to say hi.\" There was a long silence, and then he said, \"Man, I've wanted to call you for two years. I thought you were mad at me.\"",
+    "So there we were, two grown men, and we'd both spent two years waiting for the other one to go first.",
+    "We talk every Monday now. We don't say anything smart. He tells me about his kids, I complain about work, and sometimes we just watch the same soccer game and yell. It takes twenty minutes.",
+    "People say it's hard to make friends after thirty, and that's true. But I think it's even easier to lose the ones you already have, because you don't notice it. Nobody breaks up with a friend. You just answer a little later each time.",
+    "When you're a kid, friendship is free. You see each other every day whether you like it or not. When you grow up, somebody has to make an effort, and I'd rather be the guy who calls first and looks a bit silly.",
+    "The second kid's name is Oscar, by the way. He's four, and he gets on the phone every Monday and tells me about dinosaurs. He does not take turns."
+  ],
+  "glossary": [
+    {
+      "text": "shared",
+      "lemma": "share",
+      "meaning": "use something together",
+      "ru": "делили"
+    },
+    {
+      "text": "entire",
+      "lemma": "entire",
+      "meaning": "whole",
+      "ru": "весь, целый"
+    },
+    {
+      "text": "fight",
+      "lemma": "fight",
+      "meaning": "an argument",
+      "ru": "ссора"
+    },
+    {
+      "text": "awful",
+      "lemma": "awful",
+      "meaning": "very bad",
+      "ru": "ужасно"
+    },
+    {
+      "text": "nervous",
+      "lemma": "nervous",
+      "meaning": "worried about something",
+      "ru": "нервничал"
+    },
+    {
+      "text": "pressed",
+      "lemma": "press",
+      "meaning": "push a button",
+      "ru": "нажал"
+    },
+    {
+      "text": "picked up",
+      "lemma": "pick up",
+      "meaning": "answer the phone",
+      "ru": "взял трубку"
+    },
+    {
+      "text": "silence",
+      "lemma": "silence",
+      "meaning": "when there is no sound",
+      "ru": "тишина"
+    },
+    {
+      "text": "complain",
+      "lemma": "complain",
+      "meaning": "say that you're not happy about something",
+      "ru": "жалуюсь"
+    },
+    {
+      "text": "breaks up",
+      "lemma": "break up",
+      "meaning": "end a relationship",
+      "ru": "расстаётся"
+    },
+    {
+      "text": "effort",
+      "lemma": "effort",
+      "meaning": "the work you put into something",
+      "ru": "усилие"
+    },
+    {
+      "text": "silly",
+      "lemma": "silly",
+      "meaning": "a little stupid",
+      "ru": "глупый"
+    },
+    {
+      "text": "take turns",
+      "lemma": "take turns",
+      "meaning": "do something one after the other",
+      "ru": "по очереди"
+    },
+    {
+      "text": "grown",
+      "lemma": "grown",
+      "meaning": "adult",
+      "ru": "взрослый"
+    }
+  ],
+  "retell_points": [
+    "Adam and I were best friends as kids",
+    "We slowly stopped talking, without any fight",
+    "I was too nervous to call him, and I tried four times",
+    "He'd been waiting for two years to call me too",
+    "Now we talk every Monday"
+  ],
+  "questions": [
+    "Is there a friend you don't talk to anymore? What happened?",
+    "Is it harder to make friends or to keep them?",
+    "Who usually calls first, you or your friends?"
+  ]
+}

@@ -1,0 +1,773 @@
+{
+ "id": "one-push-up",
+ "paragraphs": [
+  [
+   {
+    "text": "Every January I used to become a new person.",
+    "ru": "Каждый январь я становился новым человеком.",
+    "words": {
+     "every": "каждый",
+     "january": "январь",
+     "i": "я",
+     "used": "раньше",
+     "to": "(частица)",
+     "become": "становиться",
+     "new": "новым",
+     "person": "человеком"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше (регулярно)"
+     }
+    ]
+   },
+   {
+    "text": "For about nine days.",
+    "ru": "Дней на девять.",
+    "words": {
+     "for": "на",
+     "about": "о",
+     "nine": "девять",
+     "days": "дней"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "You know how it goes.",
+    "ru": "Знаете, как это бывает.",
+    "words": {
+     "you": "ты",
+     "know": "знаете",
+     "how": "как",
+     "it": "это",
+     "goes": "бывает"
+    },
+    "phrases": [
+     {
+      "text": "how it goes",
+      "ru": "как это бывает"
+     }
+    ]
+   },
+   {
+    "text": "I'd buy new sneakers, download three apps, and make a plan.",
+    "ru": "Я покупал новые кроссовки, скачивал три приложения и составлял план.",
+    "words": {
+     "i'd": "я",
+     "buy": "покупал",
+     "new": "новые",
+     "sneakers": "кроссовки",
+     "download": "скачивал",
+     "three": "три",
+     "apps": "приложения",
+     "and": "и",
+     "make": "составлял",
+     "plan": "план"
+    },
+    "phrases": [
+     {
+      "text": "make a plan",
+      "ru": "составлять план"
+     }
+    ]
+   },
+   {
+    "text": "Run five miles, read a book a week, no sugar, in bed by ten.",
+    "ru": "Бегать по пять миль, читать по книге в неделю, никакого сахара, в десять в постели.",
+    "words": {
+     "run": "бегать",
+     "five": "пять",
+     "miles": "миль",
+     "read": "читать",
+     "book": "книге",
+     "week": "неделю",
+     "no": "нет",
+     "sugar": "сахара",
+     "in": "в",
+     "bed": "постели",
+     "by": "по",
+     "ten": "десять"
+    },
+    "phrases": [
+     {
+      "text": "in bed",
+      "ru": "в постели"
+     }
+    ]
+   },
+   {
+    "text": "By the middle of January, I'd be on the couch at midnight, eating cookies and feeling guilty.",
+    "ru": "К середине января я в полночь сидел на диване, ел печенье и чувствовал себя виноватым.",
+    "words": {
+     "by": "к",
+     "middle": "середине",
+     "of": "(частица)",
+     "january": "января",
+     "i'd": "я",
+     "be": "быть",
+     "on": "на",
+     "couch": "диване",
+     "at": "на",
+     "midnight": "полночь",
+     "eating": "ел",
+     "cookies": "печенье",
+     "and": "и",
+     "feeling": "чувствовал",
+     "guilty": "виноватый"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then a coworker of mine, Lena, told me about her plan.",
+    "ru": "А потом моя коллега Лена рассказала мне про свой план.",
+    "words": {
+     "then": "потом",
+     "coworker": "коллега",
+     "of": "про",
+     "mine": "моя",
+     "lena": "Лена",
+     "told": "рассказала",
+     "me": "мне",
+     "about": "про",
+     "her": "свой",
+     "plan": "план"
+    },
+    "phrases": [
+     {
+      "text": "of mine",
+      "ru": "мой"
+     }
+    ]
+   },
+   {
+    "text": "She said, \"I do one push-up a day.\" I laughed.",
+    "ru": "Она сказала: «Я делаю одно отжимание в день». Я рассмеялся.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "i": "я",
+     "do": "делать",
+     "one": "одно",
+     "push-up": "отжимание",
+     "day": "день",
+     "laughed": "рассмеялся"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"One?",
+    "ru": "«Одно?",
+    "words": {
+     "one": "одно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What's the point of one?\" And she said, \"The point is, I've done it every day for two years.",
+    "ru": "Какой смысл в одном?» А она ответила: «Смысл в том, что я делаю его каждый день уже два года.",
+    "words": {
+     "what's": "что",
+     "point": "смысл",
+     "of": "(частица)",
+     "one": "один",
+     "and": "а",
+     "she": "она",
+     "said": "ответила",
+     "is": "(вспом. глагол)",
+     "i've": "я",
+     "done": "делаю",
+     "it": "его",
+     "every": "каждый",
+     "day": "день",
+     "for": "для",
+     "two": "два",
+     "years": "года"
+    },
+    "phrases": [
+     {
+      "text": "What's the point of",
+      "ru": "какой смысл в"
+     },
+     {
+      "text": "the point is",
+      "ru": "смысл в том"
+     }
+    ]
+   },
+   {
+    "text": "How's your running?\"",
+    "ru": "Как там твой бег?»",
+    "words": {
+     "how's": "как",
+     "your": "твой",
+     "running": "бег"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Ouch.",
+    "ru": "Ой.",
+    "words": {
+     "ouch": "ой"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So I tried it, mostly to prove her wrong.",
+    "ru": "И я попробовал, в основном чтобы доказать, что она не права.",
+    "words": {
+     "so": "чтобы",
+     "i": "я",
+     "tried": "попробовал",
+     "it": "она",
+     "mostly": "в основном",
+     "to": "в",
+     "prove": "доказать",
+     "her": "её",
+     "wrong": "неправа"
+    },
+    "phrases": [
+     {
+      "text": "prove her wrong",
+      "ru": "доказать, что она не права"
+     }
+    ]
+   },
+   {
+    "text": "One push-up, right after I brush my teeth.",
+    "ru": "Одно отжимание сразу после того, как почищу зубы.",
+    "words": {
+     "one": "одно",
+     "push-up": "отжимание",
+     "right": "сразу",
+     "after": "после",
+     "i": "я",
+     "brush": "чищу",
+     "my": "мой",
+     "teeth": "зубы"
+    },
+    "phrases": [
+     {
+      "text": "right after",
+      "ru": "сразу после"
+     },
+     {
+      "text": "brush my teeth",
+      "ru": "чищу зубы"
+     }
+    ]
+   },
+   {
+    "text": "It's so small it's embarrassing.",
+    "ru": "Это так мало, что даже стыдно.",
+    "words": {
+     "it's": "это",
+     "so": "так",
+     "small": "маленькое",
+     "embarrassing": "неловкий, стыдный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I did it when I was sick.",
+    "ru": "Я делал его, когда болел.",
+    "words": {
+     "i": "я",
+     "did": "делал",
+     "it": "его",
+     "when": "когда",
+     "was": "был",
+     "sick": "болен"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I did it in a hotel, and I once did it in a suit, five minutes before a wedding.",
+    "ru": "Я делал его в отеле, а однажды сделал в костюме, за пять минут до свадьбы.",
+    "words": {
+     "i": "я",
+     "did": "сделал",
+     "it": "его",
+     "in": "в",
+     "hotel": "отеле",
+     "and": "а",
+     "once": "однажды",
+     "suit": "костюме",
+     "five": "пять",
+     "minutes": "минут",
+     "before": "до",
+     "wedding": "свадьбы"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And here's the funny thing.",
+    "ru": "И вот что забавно.",
+    "words": {
+     "and": "и",
+     "here's": "вот",
+     "funny": "забавно",
+     "thing": "что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Once you're already on the floor, you think, \"Well, I'm here anyway.\"",
+    "ru": "Когда ты уже на полу, думаешь: «Ну, раз уж я здесь».",
+    "words": {
+     "once": "раз",
+     "you're": "ты",
+     "already": "уже",
+     "on": "на",
+     "floor": "полу",
+     "you": "ты",
+     "think": "думаешь",
+     "well": "ну",
+     "i'm": "я",
+     "here": "здесь",
+     "anyway": "всё равно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So you do five, and then ten.",
+    "ru": "И делаешь пять, а потом десять.",
+    "words": {
+     "so": "так",
+     "you": "ты",
+     "do": "делать",
+     "five": "пять",
+     "and": "и",
+     "then": "потом",
+     "ten": "десять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But if I had a terrible day, I did just one, and it still counted.",
+    "ru": "Но если день был ужасный, я делал всего одно, и оно всё равно считалось.",
+    "words": {
+     "but": "но",
+     "if": "если",
+     "i": "я",
+     "had": "был",
+     "terrible": "ужасный",
+     "day": "день",
+     "did": "делал",
+     "just": "просто",
+     "one": "одно",
+     "and": "и",
+     "it": "оно",
+     "still": "всё равно",
+     "counted": "считалось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That was the trick for me.",
+    "ru": "Для меня в этом и была хитрость.",
+    "words": {
+     "that": "этом",
+     "was": "была",
+     "trick": "хитрость",
+     "for": "для",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was never the guy who'd quit.",
+    "ru": "Я ни разу не стал тем, кто бросил.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "never": "не",
+     "guy": "тем, кто",
+     "who'd": "кто",
+     "quit": "бросить"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I have a theory about this.",
+    "ru": "У меня есть на этот счёт теория.",
+    "words": {
+     "i": "у меня",
+     "have": "есть",
+     "theory": "теория",
+     "about": "о",
+     "this": "этот"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We think we need motivation first, and then we'll act.",
+    "ru": "Мы думаем, что сначала нужна мотивация, а потом мы начнём действовать.",
+    "words": {
+     "we": "мы",
+     "think": "думаем",
+     "need": "нужна",
+     "motivation": "мотивация",
+     "first": "сначала",
+     "and": "а",
+     "then": "потом",
+     "we'll": "мы",
+     "act": "начнём действовать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "For me it's the other way around.",
+    "ru": "У меня всё наоборот.",
+    "words": {
+     "for": "у",
+     "me": "меня",
+     "it's": "всё",
+     "other": "другой",
+     "way": "образом",
+     "around": "наоборот"
+    },
+    "phrases": [
+     {
+      "text": "the other way around",
+      "ru": "наоборот"
+     }
+    ]
+   },
+   {
+    "text": "I do something tiny, and then the motivation shows up, a little late, like a friend who can never find parking.",
+    "ru": "Я делаю что-то крошечное, а потом появляется мотивация, с небольшим опозданием, как друг, который вечно не может найти парковку.",
+    "words": {
+     "i": "я",
+     "do": "делать",
+     "something": "что-то",
+     "tiny": "крошечное",
+     "and": "а",
+     "then": "потом",
+     "motivation": "мотивация",
+     "shows": "появляется",
+     "up": "(частица)",
+     "little": "небольшим",
+     "late": "с опозданием",
+     "like": "как",
+     "friend": "друг",
+     "who": "который",
+     "can": "может",
+     "never": "не",
+     "find": "найти",
+     "parking": "парковку"
+    },
+    "phrases": [
+     {
+      "text": "shows up",
+      "ru": "появляется"
+     },
+     {
+      "text": "a little late",
+      "ru": "с небольшим опозданием"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I also think big goals are sort of a trap.",
+    "ru": "А ещё я думаю, что большие цели — это своего рода ловушка.",
+    "words": {
+     "i": "я",
+     "also": "ещё",
+     "think": "думаю",
+     "big": "большие",
+     "goals": "цели",
+     "are": "(вспом. глагол)",
+     "sort": "вроде",
+     "of": "(частица)",
+     "trap": "ловушка"
+    },
+    "phrases": [
+     {
+      "text": "sort of",
+      "ru": "своего рода"
+     }
+    ]
+   },
+   {
+    "text": "It feels so good to announce them!",
+    "ru": "Так приятно о них объявлять!",
+    "words": {
+     "it": "это",
+     "feels": "приятно",
+     "so": "так",
+     "good": "приятно",
+     "to": "(частица)",
+     "announce": "объявить",
+     "them": "них"
+    },
+    "phrases": [
+     {
+      "text": "feels so good",
+      "ru": "так приятно"
+     }
+    ]
+   },
+   {
+    "text": "Everybody says, \"Wow, good for you.\"",
+    "ru": "Все говорят: «Ого, молодец».",
+    "words": {
+     "everybody": "все",
+     "says": "говорят",
+     "wow": "ого",
+     "good": "молодец",
+     "for": "для",
+     "you": "ты"
+    },
+    "phrases": [
+     {
+      "text": "good for you",
+      "ru": "молодец"
+     }
+    ]
+   },
+   {
+    "text": "You get the prize before you do any work.",
+    "ru": "Ты получаешь приз раньше, чем что-то сделал.",
+    "words": {
+     "you": "ты",
+     "get": "получаешь",
+     "prize": "приз",
+     "before": "раньше",
+     "do": "сделал",
+     "any": "любой",
+     "work": "работы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody ever says \"wow\" about one push-up, so all you can do is get on the floor.",
+    "ru": "Про одно отжимание никто никогда не скажет «ого», поэтому остаётся только лечь на пол.",
+    "words": {
+     "nobody": "никто",
+     "ever": "никогда",
+     "says": "говорит",
+     "wow": "ого",
+     "about": "про",
+     "one": "одно",
+     "push-up": "отжимание",
+     "so": "поэтому",
+     "all": "все",
+     "you": "ты",
+     "can": "не",
+     "do": "(вспом. глагол)",
+     "is": "(вспом. глагол)",
+     "get": "не",
+     "on": "на",
+     "floor": "пол"
+    },
+    "phrases": [
+     {
+      "text": "get on the floor",
+      "ru": "лечь на пол"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It's been three years now.",
+    "ru": "Прошло уже три года.",
+    "words": {
+     "it's": "уже",
+     "been": "(вспом. глагол)",
+     "three": "три",
+     "years": "года",
+     "now": "уже"
+    },
+    "phrases": [
+     {
+      "text": "it's been",
+      "ru": "прошло"
+     }
+    ]
+   },
+   {
+    "text": "I'm not going to tell you I look like a movie star.",
+    "ru": "Не буду говорить, что выгляжу как кинозвезда.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "going": "буду",
+     "to": "(частица)",
+     "tell": "говорить",
+     "you": "ты",
+     "i": "я",
+     "look": "выгляжу",
+     "like": "как",
+     "movie": "кино",
+     "star": "звезда"
+    },
+    "phrases": [
+     {
+      "text": "look like",
+      "ru": "выгляжу как"
+     },
+     {
+      "text": "movie star",
+      "ru": "кинозвезда"
+     }
+    ]
+   },
+   {
+    "text": "I can do forty in a row, my back feels great, and I've started doing the same thing with English: one page a day, out loud.",
+    "ru": "Я могу сделать сорок подряд, спина в порядке, и теперь я делаю то же самое с английским: страница в день, вслух.",
+    "words": {
+     "i": "я",
+     "can": "могу",
+     "do": "сделать",
+     "forty": "сорок",
+     "in": "в",
+     "row": "подряд",
+     "my": "мой",
+     "back": "спина",
+     "feels": "чувствует себя",
+     "great": "отлично",
+     "and": "и",
+     "i've": "я",
+     "started": "начал",
+     "doing": "делаю",
+     "same": "то же",
+     "thing": "самое",
+     "with": "с",
+     "english": "английским",
+     "one": "один",
+     "page": "страница",
+     "day": "день",
+     "out": "вслух",
+     "loud": "вслух"
+    },
+    "phrases": [
+     {
+      "text": "in a row",
+      "ru": "подряд"
+     },
+     {
+      "text": "out loud",
+      "ru": "вслух"
+     }
+    ]
+   },
+   {
+    "text": "Some days it's really one page.",
+    "ru": "Бывают дни, когда это и правда одна страница.",
+    "words": {
+     "some": "некоторые",
+     "days": "дни",
+     "it's": "это",
+     "really": "правда",
+     "one": "одна",
+     "page": "страница"
+    },
+    "phrases": [
+     {
+      "text": "some days",
+      "ru": "бывают дни, когда"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Lena's up to five years, by the way.",
+    "ru": "Лена, кстати, дошла уже до пяти лет.",
+    "words": {
+     "lena's": "Лене",
+     "up": "(частица)",
+     "to": "до",
+     "five": "пяти",
+     "years": "лет",
+     "by": "до",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "up to",
+      "ru": "дошла до"
+     },
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "I asked her last week if she ever does more than one.",
+    "ru": "На прошлой неделе я спросил, делает ли она когда-нибудь больше одного.",
+    "words": {
+     "i": "я",
+     "asked": "спросил",
+     "her": "её",
+     "last": "на прошлой",
+     "week": "неделе",
+     "if": "ли",
+     "she": "она",
+     "ever": "когда-нибудь",
+     "does": "делает",
+     "more": "больше",
+     "than": "чем",
+     "one": "одного"
+    },
+    "phrases": [
+     {
+      "text": "more than",
+      "ru": "больше чем"
+     }
+    ]
+   },
+   {
+    "text": "She said, \"Sure, sometimes.\"",
+    "ru": "Она сказала: «Конечно, иногда».",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "sure": "конечно",
+     "sometimes": "иногда"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then she thought about it.",
+    "ru": "Потом подумала.",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "thought": "подумала",
+     "about": "о",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"But I only promise one.\"",
+    "ru": "«Но обещаю только одно».",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "only": "только",
+     "promise": "обещаю",
+     "one": "одно"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

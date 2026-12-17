@@ -1,0 +1,783 @@
+{
+ "id": "the-man-upstairs",
+ "paragraphs": [
+  [
+   {
+    "text": "For eight months I was at war with a man I'd never met.",
+    "ru": "Восемь месяцев я воевал с человеком, которого ни разу не видел.",
+    "words": {
+     "for": "для",
+     "eight": "восемь",
+     "months": "месяцев",
+     "i": "я",
+     "was": "был",
+     "at": "в",
+     "war": "войне",
+     "with": "с",
+     "man": "человеком",
+     "i'd": "я",
+     "never": "не",
+     "met": "встречал"
+    },
+    "phrases": [
+     {
+      "text": "at war",
+      "ru": "воевал"
+     }
+    ]
+   },
+   {
+    "text": "He lived upstairs, and every night at eleven, he walked.",
+    "ru": "Он жил надо мной и каждый вечер в одиннадцать ходил.",
+    "words": {
+     "he": "он",
+     "lived": "жил",
+     "upstairs": "этажом выше",
+     "and": "и",
+     "every": "каждый",
+     "night": "вечер",
+     "at": "в",
+     "eleven": "одиннадцать",
+     "walked": "ходил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Back and forth, back and forth, for an hour, in what sounded like wooden shoes.",
+    "ru": "Туда-сюда, туда-сюда, целый час, как будто в деревянных башмаках.",
+    "words": {
+     "back": "в",
+     "and": "и",
+     "forth": "вперёд",
+     "for": "в",
+     "hour": "час",
+     "in": "в",
+     "what": "как",
+     "sounded": "звучало",
+     "like": "как",
+     "wooden": "деревянный",
+     "shoes": "башмаках"
+    },
+    "phrases": [
+     {
+      "text": "back and forth",
+      "ru": "туда-сюда"
+     },
+     {
+      "text": "sounded like",
+      "ru": "звучало как"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I tried everything.",
+    "ru": "Я перепробовал всё.",
+    "words": {
+     "i": "я",
+     "tried": "перепробовал",
+     "everything": "всё"
+    },
+    "phrases": []
+   },
+   {
+    "text": "First I turned up my music.",
+    "ru": "Сначала сделал музыку громче.",
+    "words": {
+     "first": "сначала",
+     "i": "я",
+     "turned": "сделал",
+     "up": "(частица)",
+     "my": "мой",
+     "music": "музыку"
+    },
+    "phrases": [
+     {
+      "text": "turned up",
+      "ru": "сделал громче"
+     }
+    ]
+   },
+   {
+    "text": "Then I knocked on the ceiling with a broom, which I always thought people only did in movies.",
+    "ru": "Потом стучал в потолок метлой, хотя всегда думал, что так делают только в кино.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "knocked": "стучал",
+     "on": "в",
+     "ceiling": "потолок",
+     "with": "с",
+     "broom": "метла",
+     "which": "что",
+     "always": "всегда",
+     "thought": "думал",
+     "people": "люди",
+     "only": "только",
+     "did": "(вспом. глагол)",
+     "in": "в",
+     "movies": "кино"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I wrote a note, and I was pretty proud of how cold it was.",
+    "ru": "Я написал записку и очень гордился тем, какая она ледяная.",
+    "words": {
+     "i": "я",
+     "wrote": "написал",
+     "note": "записку",
+     "and": "и",
+     "was": "был",
+     "pretty": "очень",
+     "proud": "гордился",
+     "of": "(частица)",
+     "how": "как",
+     "cold": "холодная",
+     "it": "она"
+    },
+    "phrases": [
+     {
+      "text": "proud of",
+      "ru": "гордился"
+     }
+    ]
+   },
+   {
+    "text": "\"Dear neighbor, some of us work in the morning.\"",
+    "ru": "«Уважаемый сосед, некоторым из нас утром на работу».",
+    "words": {
+     "dear": "уважаемый",
+     "neighbor": "сосед",
+     "some": "некоторым",
+     "of": "из",
+     "us": "нас",
+     "work": "работу",
+     "in": "на",
+     "morning": "утром"
+    },
+    "phrases": [
+     {
+      "text": "some of us",
+      "ru": "некоторые из нас"
+     }
+    ]
+   },
+   {
+    "text": "The walking got softer for a week or so, and then it started again.",
+    "ru": "Где-то неделю шаги были потише, а потом всё началось снова.",
+    "words": {
+     "walking": "шаги",
+     "got": "началось",
+     "softer": "тише",
+     "for": "для",
+     "week": "неделю",
+     "or": "или",
+     "so": "так",
+     "and": "а",
+     "then": "потом",
+     "it": "это",
+     "started": "началось",
+     "again": "снова"
+    },
+    "phrases": [
+     {
+      "text": "or so",
+      "ru": "примерно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "By then I had him all figured out.",
+    "ru": "К тому времени я уже всё про него понял.",
+    "words": {
+     "by": "к",
+     "then": "потом",
+     "i": "я",
+     "had": "уже",
+     "him": "него",
+     "all": "все",
+     "figured": "понял",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "by then",
+      "ru": "к тому времени"
+     },
+     {
+      "text": "had him all figured out",
+      "ru": "понял, что он за человек"
+     }
+    ]
+   },
+   {
+    "text": "He was selfish, he was rude, he was probably doing it on purpose.",
+    "ru": "Он эгоист, он хам, он, наверное, делает это нарочно.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "selfish": "эгоистичный",
+     "rude": "грубый",
+     "probably": "наверное",
+     "doing": "делает",
+     "it": "это",
+     "on": "на",
+     "purpose": "нарочно"
+    },
+    "phrases": [
+     {
+      "text": "on purpose",
+      "ru": "нарочно"
+     }
+    ]
+   },
+   {
+    "text": "I'd tell the story at work, and everybody would take my side.",
+    "ru": "Я рассказывал эту историю на работе, и все вставали на мою сторону.",
+    "words": {
+     "i'd": "я",
+     "tell": "рассказывал",
+     "story": "историю",
+     "at": "на",
+     "work": "работе",
+     "and": "и",
+     "everybody": "все",
+     "would": "(вспом. глагол)",
+     "take": "на",
+     "my": "мой",
+     "side": "сторону"
+    },
+    "phrases": [
+     {
+      "text": "take my side",
+      "ru": "вставать на мою сторону"
+     }
+    ]
+   },
+   {
+    "text": "It's very satisfying to have an enemy, actually.",
+    "ru": "Иметь врага, вообще-то, очень приятно.",
+    "words": {
+     "it's": "это",
+     "very": "очень",
+     "satisfying": "приятный",
+     "to": "(частица)",
+     "have": "иметь",
+     "enemy": "враг",
+     "actually": "вообще-то"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd recommend it, but it's bad for your sleep.",
+    "ru": "Я бы посоветовал, но это вредно для сна.",
+    "words": {
+     "i'd": "я бы",
+     "recommend": "посоветовал",
+     "it": "это",
+     "but": "но",
+     "it's": "это",
+     "bad": "вредно",
+     "for": "для",
+     "your": "твой",
+     "sleep": "сна"
+    },
+    "phrases": [
+     {
+      "text": "bad for",
+      "ru": "вредно для"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "One night I'd had enough.",
+    "ru": "Однажды ночью моё терпение лопнуло.",
+    "words": {
+     "one": "однажды",
+     "night": "ночью",
+     "i'd": "я бы",
+     "had": "(вспом. глагол)",
+     "enough": "достаточно"
+    },
+    "phrases": [
+     {
+      "text": "had enough",
+      "ru": "терпение лопнуло"
+     }
+    ]
+   },
+   {
+    "text": "I went up there in my pajamas with a whole speech prepared.",
+    "ru": "Я поднялся туда в пижаме с целой заготовленной речью.",
+    "words": {
+     "i": "я",
+     "went": "поднялся",
+     "up": "(частица)",
+     "there": "там",
+     "in": "в",
+     "my": "мой",
+     "pajamas": "пижама",
+     "with": "с",
+     "whole": "целой",
+     "speech": "речью",
+     "prepared": "подготовленной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The door opened, and there was a man about my age, with gray circles under his eyes and a tiny baby on his shoulder.",
+    "ru": "Дверь открылась, и там стоял мужчина примерно моих лет, с серыми кругами под глазами и крошечным ребёнком на плече.",
+    "words": {
+     "door": "дверь",
+     "opened": "открылась",
+     "and": "и",
+     "there": "там",
+     "was": "стоял",
+     "man": "мужчина",
+     "about": "примерно",
+     "my": "мой",
+     "age": "ЛЕТ",
+     "with": "с",
+     "gray": "серыми",
+     "circles": "(кругами)",
+     "under": "под",
+     "his": "его",
+     "eyes": "глазами",
+     "tiny": "крошечным",
+     "baby": "ребёнком",
+     "on": "на",
+     "shoulder": "плече"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He saw my face and whispered, \"I'm so sorry.",
+    "ru": "Он увидел моё лицо и прошептал: «Простите, пожалуйста.",
+    "words": {
+     "he": "он",
+     "saw": "увидел",
+     "my": "моё",
+     "face": "лицо",
+     "and": "и",
+     "whispered": "прошептал",
+     "i'm": "простите",
+     "so": "так",
+     "sorry": "простите"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She only falls asleep if I walk.\"",
+    "ru": "Она засыпает, только если я хожу».",
+    "words": {
+     "she": "она",
+     "only": "только",
+     "falls": "засыпает",
+     "asleep": "засыпает",
+     "if": "если",
+     "i": "я",
+     "walk": "хожу"
+    },
+    "phrases": [
+     {
+      "text": "falls asleep",
+      "ru": "засыпает"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I forgot my entire speech.",
+    "ru": "Я забыл всю свою речь.",
+    "words": {
+     "i": "я",
+     "forgot": "забыл",
+     "my": "мой",
+     "entire": "всю",
+     "speech": "речь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What came out was, \"Do you want me to take a turn?\"",
+    "ru": "Вырвалось у меня только: «Хотите, я вас сменю?»",
+    "words": {
+     "what": "что",
+     "came": "вырвалось",
+     "out": "(частица)",
+     "was": "(вспом. глагол)",
+     "do": "(вспом. глагол)",
+     "you": "вас",
+     "want": "хотите",
+     "me": "меня",
+     "to": "(частица)",
+     "take": "сменить",
+     "turn": "очередь"
+    },
+    "phrases": [
+     {
+      "text": "came out",
+      "ru": "вырвалось"
+     },
+     {
+      "text": "take a turn",
+      "ru": "сменить"
+     }
+    ]
+   },
+   {
+    "text": "I don't know who was more surprised, him or me.",
+    "ru": "Не знаю, кто удивился больше, он или я.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "know": "знаю",
+     "who": "кто",
+     "was": "был",
+     "more": "больше",
+     "surprised": "удивился",
+     "him": "ему",
+     "or": "или",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He handed me the baby, and he didn't even know my name.",
+    "ru": "Он отдал мне ребёнка, даже не зная, как меня зовут.",
+    "words": {
+     "he": "он",
+     "handed": "отдал",
+     "me": "мне",
+     "baby": "ребёнка",
+     "and": "и",
+     "didn't": "не",
+     "even": "даже",
+     "know": "знаю",
+     "my": "мой",
+     "name": "зовут"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's how tired he was.",
+    "ru": "Вот как он устал.",
+    "words": {
+     "that's": "вот",
+     "how": "как",
+     "tired": "устал",
+     "he": "он",
+     "was": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I walked back and forth in that living room for twenty minutes, and when I turned around, he was asleep on the couch, sitting up, with his shoes on.",
+    "ru": "Я двадцать минут ходил туда-сюда по той гостиной, а когда обернулся, он спал на диване, сидя, в ботинках.",
+    "words": {
+     "i": "я",
+     "walked": "ходил",
+     "back": "в",
+     "and": "а",
+     "forth": "вперёд",
+     "in": "в",
+     "that": "это",
+     "living": "гостиной",
+     "room": "гостиной",
+     "for": "на",
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "when": "когда",
+     "turned": "обернулся",
+     "around": "по",
+     "he": "он",
+     "was": "был",
+     "asleep": "спал",
+     "on": "на",
+     "couch": "диване",
+     "sitting": "Сидя",
+     "up": "(частица)",
+     "with": "с",
+     "his": "его",
+     "shoes": "ботинках"
+    },
+    "phrases": [
+     {
+      "text": "back and forth",
+      "ru": "туда-сюда"
+     },
+     {
+      "text": "living room",
+      "ru": "гостиная"
+     },
+     {
+      "text": "turned around",
+      "ru": "обернулся"
+     },
+     {
+      "text": "sitting up",
+      "ru": "сидя"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "His name is Victor.",
+    "ru": "Его зовут Виктор.",
+    "words": {
+     "his": "его",
+     "name": "зовут",
+     "is": "(вспом. глагол)",
+     "victor": "Виктор"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His wife was in the hospital that month, and he had nobody in the city.",
+    "ru": "Его жена в тот месяц лежала в больнице, и в городе у него никого не было.",
+    "words": {
+     "his": "его",
+     "wife": "жена",
+     "was": "было",
+     "in": "в",
+     "hospital": "больнице",
+     "that": "тот",
+     "month": "месяц",
+     "and": "и",
+     "he": "у него",
+     "had": "было",
+     "nobody": "никого",
+     "city": "городе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I'd sent him a note.",
+    "ru": "А я послал ему записку.",
+    "words": {
+     "and": "а",
+     "i'd": "я",
+     "sent": "послал",
+     "him": "ему",
+     "note": "записку"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I still think about that note.",
+    "ru": "Я до сих пор думаю об этой записке.",
+    "words": {
+     "i": "я",
+     "still": "до сих пор",
+     "think": "думаю",
+     "about": "об",
+     "that": "это",
+     "note": "записке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What gets me is that I wasn't a bad person, and I wasn't even wrong about the noise.",
+    "ru": "Меня задевает вот что: я не был плохим человеком и даже насчёт шума был прав.",
+    "words": {
+     "what": "что",
+     "gets": "задевает",
+     "me": "меня",
+     "is": "(вспом. глагол)",
+     "that": "что",
+     "i": "я",
+     "wasn't": "не",
+     "bad": "плохим",
+     "person": "человеком",
+     "and": "и",
+     "even": "даже",
+     "wrong": "плохим",
+     "about": "о",
+     "noise": "шума"
+    },
+    "phrases": [
+     {
+      "text": "what gets me",
+      "ru": "что меня задевает"
+     }
+    ]
+   },
+   {
+    "text": "I just filled in the missing part of the story myself, and I made him the villain, because that was the easiest version.",
+    "ru": "Я просто сам дописал недостающую часть истории и сделал его злодеем, потому что это была самая лёгкая версия.",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "filled": "дописал",
+     "in": "в",
+     "missing": "недостающую",
+     "part": "часть",
+     "of": "(частица)",
+     "story": "истории",
+     "myself": "сам",
+     "and": "и",
+     "made": "сделал",
+     "him": "его",
+     "villain": "злодей",
+     "because": "потому что",
+     "that": "это",
+     "was": "была",
+     "easiest": "самая лёгкая",
+     "version": "версия"
+    },
+    "phrases": [
+     {
+      "text": "filled in",
+      "ru": "дописал"
+     }
+    ]
+   },
+   {
+    "text": "I suspect most of our anger at strangers works like that.",
+    "ru": "Подозреваю, что почти вся наша злость на незнакомцев устроена так.",
+    "words": {
+     "i": "я",
+     "suspect": "подозревать",
+     "most": "большая часть",
+     "of": "(частица)",
+     "our": "наша",
+     "anger": "злость",
+     "at": "на",
+     "strangers": "незнакомцы",
+     "works": "работает",
+     "like": "на",
+     "that": "что"
+    },
+    "phrases": [
+     {
+      "text": "like that",
+      "ru": "так"
+     }
+    ]
+   },
+   {
+    "text": "We hear the footsteps, and we never see the baby.",
+    "ru": "Мы слышим шаги и никогда не видим ребёнка.",
+    "words": {
+     "we": "мы",
+     "hear": "слышим",
+     "footsteps": "шаги",
+     "and": "и",
+     "never": "никогда",
+     "see": "видим",
+     "baby": "ребёнка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So now, when somebody cuts me off in traffic or sends me a rude email, I try to imagine the baby.",
+    "ru": "Поэтому теперь, когда меня подрезают на дороге или присылают грубое письмо, я стараюсь представить ребёнка.",
+    "words": {
+     "so": "поэтому",
+     "now": "теперь",
+     "when": "когда",
+     "somebody": "кто-то",
+     "cuts": "подрезает",
+     "me": "меня",
+     "off": "(частица)",
+     "in": "на",
+     "traffic": "потоке машин",
+     "or": "или",
+     "sends": "присылают",
+     "rude": "грубое",
+     "email": "письмо",
+     "i": "я",
+     "try": "стараюсь",
+     "to": "на",
+     "imagine": "представить",
+     "baby": "ребёнка"
+    },
+    "phrases": [
+     {
+      "text": "cuts me off",
+      "ru": "подрезает меня"
+     }
+    ]
+   },
+   {
+    "text": "Sometimes there's no baby, and the guy's just a jerk.",
+    "ru": "Иногда никакого ребёнка нет, и человек просто придурок.",
+    "words": {
+     "sometimes": "иногда",
+     "there's": "нет",
+     "no": "нет",
+     "baby": "ребёнка",
+     "and": "и",
+     "guy's": "парень",
+     "just": "просто",
+     "jerk": "придурок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That happens too.",
+    "ru": "Бывает и так.",
+    "words": {
+     "that": "так",
+     "happens": "бывает",
+     "too": "так"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I sleep better.",
+    "ru": "Зато я лучше сплю.",
+    "words": {
+     "but": "зато",
+     "i": "я",
+     "sleep": "сплю",
+     "better": "лучше"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Her name is Sofia.",
+    "ru": "Её зовут София.",
+    "words": {
+     "her": "её",
+     "name": "зовут",
+     "is": "(вспом. глагол)",
+     "sofia": "София"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She's five now, she still lives upstairs, and she's learning to tap-dance.",
+    "ru": "Ей уже пять, она по-прежнему живёт надо мной и учится танцевать чечётку.",
+    "words": {
+     "she's": "она",
+     "five": "пять",
+     "now": "уже",
+     "she": "она",
+     "still": "по-прежнему",
+     "lives": "живёт",
+     "upstairs": "этажом выше",
+     "and": "и",
+     "learning": "учится",
+     "to": "(частица)",
+     "tap-dance": "танцевать чечётку"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

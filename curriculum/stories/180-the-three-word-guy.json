@@ -1,0 +1,120 @@
+{
+  "id": "the-three-word-guy",
+  "order": 180,
+  "title": "The Three-Word Guy",
+  "level": "B1",
+  "unit_id": "storytelling",
+  "summary": "Talking about yourself. I used to answer everything in three words, until a short elevator ride with the head of my company showed me what that costs.",
+  "paragraphs": [
+    "You know what my problem is? I answer everything in three words. \"How was your weekend?\" Good, thanks. \"How's the project going?\" It's going fine. And that's it. Conversation over.",
+    "For years, I honestly thought that was normal. I write code for a living, so I figured, who cares how I talk? The work speaks for itself, right?",
+    "Well, no. It doesn't. And I found that out in an elevator.",
+    "So this was a couple of years ago. I'd just spent three months on this one project, and it was brutal. Our app used to take, like, nine seconds to load, and I got it down to one. Nights, weekends, way too much coffee. I was really proud of it.",
+    "And one morning I get in the elevator, and the head of the company walks in. Just the two of us. He smiles and goes, \"So, what have you been working on?\"",
+    "That's the dream question, right? Three months of my life, and somebody finally asks. And you know what I said? \"Just some bugs.\"",
+    "Just some bugs! He nodded, looked at his phone, and got off on the fifth floor. I stood there thinking, \"What is wrong with you?\"",
+    "But here's the part that really got me. That same week, a guy on my team gave a little talk about a button he'd moved. I'm serious, a button. But he told it like a story. There was this woman who kept calling support, almost crying, because she couldn't find where to pay. So he moved the button, and she called back just to say thank you. People loved it. I loved it, and I was kind of mad about it, too.",
+    "At first I thought, \"That's so unfair. He's just good at talking.\" But the more I thought about it, the more I realized he wasn't showing off. He just told us why it mattered. I never did that. I expected people to guess.",
+    "And I think a lot of us do this. We say, \"Oh, it's nothing special,\" and we think we're being modest. But if you ask me, it's not always modesty. Sometimes it's just easier. If you don't say much, you can't say anything stupid.",
+    "So now I have one little rule: I'm not allowed to stop after the first sentence. If somebody asks about my weekend, I don't say \"good.\" I say, \"Good, but I tried to fix my own sink, and now I need a new kitchen floor.\" And suddenly we're actually talking.",
+    "I still get it wrong sometimes. I'm still pretty quiet. But a few months ago I ran into the same boss, in the same elevator, and he asked me the same question. And this time, I was still talking when we got to the fifth floor. He held the door open so I could finish."
+  ],
+  "glossary": [
+    {
+      "text": "figured",
+      "lemma": "figure",
+      "meaning": "think something is probably true",
+      "ru": "решил, подумал"
+    },
+    {
+      "text": "speaks for itself",
+      "lemma": "speak for itself",
+      "meaning": "be so clear that you don't need to explain it",
+      "ru": "говорит само за себя"
+    },
+    {
+      "text": "brutal",
+      "lemma": "brutal",
+      "meaning": "very hard and unpleasant",
+      "ru": "жёсткий, зверски тяжёлый"
+    },
+    {
+      "text": "proud",
+      "lemma": "proud",
+      "meaning": "happy about something you did",
+      "ru": "гордый"
+    },
+    {
+      "text": "nodded",
+      "lemma": "nod",
+      "meaning": "move your head to say yes",
+      "ru": "кивнул"
+    },
+    {
+      "text": "support",
+      "lemma": "support",
+      "meaning": "the people who help customers",
+      "ru": "поддержка"
+    },
+    {
+      "text": "unfair",
+      "lemma": "unfair",
+      "meaning": "not right or equal",
+      "ru": "несправедливо"
+    },
+    {
+      "text": "showing off",
+      "lemma": "show off",
+      "meaning": "try to make people admire you",
+      "ru": "хвастаться"
+    },
+    {
+      "text": "mattered",
+      "lemma": "matter",
+      "meaning": "be important",
+      "ru": "иметь значение"
+    },
+    {
+      "text": "expected",
+      "lemma": "expect",
+      "meaning": "think that something will happen",
+      "ru": "ожидал"
+    },
+    {
+      "text": "modest",
+      "lemma": "modest",
+      "meaning": "not talking about how good you are",
+      "ru": "скромный"
+    },
+    {
+      "text": "modesty",
+      "lemma": "modesty",
+      "meaning": "not talking about how good you are",
+      "ru": "скромность"
+    },
+    {
+      "text": "sink",
+      "lemma": "sink",
+      "meaning": "the place in a kitchen where you wash dishes",
+      "ru": "раковина"
+    },
+    {
+      "text": "ran into",
+      "lemma": "run into",
+      "meaning": "meet somebody by chance",
+      "ru": "случайно встретил"
+    }
+  ],
+  "retell_points": [
+    "I used to give three-word answers and thought it was fine",
+    "The head of the company asks about my work, and I say \"Just some bugs\"",
+    "A coworker tells a great story about a button",
+    "I understand why people like me say so little",
+    "Now I never stop after the first sentence"
+  ],
+  "questions": [
+    "What do you say when somebody asks, \"How was your weekend?\" Now say it again, but longer.",
+    "What are you working on these days, and why does it matter to somebody?",
+    "Do you think being quiet is the same as being modest? Why or why not?"
+  ]
+}

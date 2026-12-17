@@ -1,0 +1,747 @@
+{
+ "id": "the-ai-isnt-in-this-room",
+ "paragraphs": [
+  [
+   {
+    "text": "About a year ago, my boss told us we were all getting a new assistant.",
+    "ru": "Около года назад начальник сообщил, что у всех нас появится новый помощник.",
+    "words": {
+     "about": "около",
+     "year": "год",
+     "ago": "назад",
+     "my": "мой",
+     "boss": "начальник",
+     "told": "сообщил",
+     "us": "нас",
+     "we": "у нас",
+     "were": "были",
+     "all": "всех",
+     "getting": "получаем",
+     "new": "новый",
+     "assistant": "помощник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It works around the clock, it never complains, and it doesn't want a parking spot.",
+    "ru": "Он работает круглосуточно, никогда не жалуется и не просит место на парковке.",
+    "words": {
+     "it": "он",
+     "works": "работает",
+     "around": "на",
+     "clock": "часов",
+     "never": "никогда",
+     "complains": "жалуется",
+     "and": "и",
+     "doesn't": "не",
+     "want": "хочет",
+     "parking": "парковке",
+     "spot": "место"
+    },
+    "phrases": [
+     {
+      "text": "around the clock",
+      "ru": "круглосуточно"
+     },
+     {
+      "text": "parking spot",
+      "ru": "место на парковке"
+     }
+    ]
+   },
+   {
+    "text": "I'm talking about AI, of course.",
+    "ru": "Я, конечно, про ИИ.",
+    "words": {
+     "i'm": "я",
+     "talking": "говорю",
+     "about": "про",
+     "ai": "ИИ",
+     "of": "(частица)",
+     "course": "конечно"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "My first reaction was pure denial.",
+    "ru": "Первой моей реакцией было чистое отрицание.",
+    "words": {
+     "my": "мой",
+     "first": "первой",
+     "reaction": "реакцией",
+     "was": "было",
+     "pure": "чистое",
+     "denial": "отрицание"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd spent twelve years learning to write code, and I wasn't about to be impressed by a chatbot.",
+    "ru": "Я двенадцать лет учился писать код и не собирался восхищаться каким-то чат-ботом.",
+    "words": {
+     "i'd": "я",
+     "spent": "потратил",
+     "twelve": "двенадцать",
+     "years": "лет",
+     "learning": "учился",
+     "to": "(частица)",
+     "write": "писать",
+     "code": "код",
+     "and": "и",
+     "i": "я",
+     "wasn't": "не",
+     "about": "о",
+     "be": "быть",
+     "impressed": "впечатлён",
+     "by": "к",
+     "chatbot": "чат-бот"
+    },
+    "phrases": [
+     {
+      "text": "wasn't about to",
+      "ru": "не собирался"
+     }
+    ]
+   },
+   {
+    "text": "So I gave it a task that had taken me two full days the month before.",
+    "ru": "Поэтому я дал ему задачу, на которую месяцем раньше у меня ушло два полных дня.",
+    "words": {
+     "so": "поэтому",
+     "i": "я",
+     "gave": "дал",
+     "it": "ему",
+     "task": "задача",
+     "that": "это",
+     "had": "у",
+     "taken": "заняла",
+     "me": "меня",
+     "two": "два",
+     "full": "полных",
+     "days": "дня",
+     "month": "месяцем",
+     "before": "раньше"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was done in forty seconds.",
+    "ru": "Он справился за сорок секунд.",
+    "words": {
+     "it": "он",
+     "was": "(вспом. глагол)",
+     "done": "готова",
+     "in": "за",
+     "forty": "сорок",
+     "seconds": "секунд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I went for a walk after that.",
+    "ru": "После этого я пошёл прогуляться.",
+    "words": {
+     "i": "я",
+     "went": "пошёл",
+     "for": "для",
+     "walk": "прогуляться",
+     "after": "после",
+     "that": "этого"
+    },
+    "phrases": [
+     {
+      "text": "went for a walk",
+      "ru": "пошёл прогуляться"
+     }
+    ]
+   },
+   {
+    "text": "A long one.",
+    "ru": "Надолго.",
+    "words": {
+     "long": "долгая",
+     "one": "один"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "For a few weeks I was kind of in mourning, honestly.",
+    "ru": "Честно, несколько недель я был как будто в трауре.",
+    "words": {
+     "for": "в",
+     "few": "несколько",
+     "weeks": "недель",
+     "i": "я",
+     "was": "был",
+     "kind": "как будто",
+     "of": "(частица)",
+     "in": "в",
+     "mourning": "траур",
+     "honestly": "честно"
+    },
+    "phrases": [
+     {
+      "text": "in mourning",
+      "ru": "в трауре"
+     },
+     {
+      "text": "kind of",
+      "ru": "как будто"
+     }
+    ]
+   },
+   {
+    "text": "If a machine can do in a minute what took me years to learn, then what exactly am I for?",
+    "ru": "Если машина за минуту делает то, чему я учился годами, то зачем тогда нужен я?",
+    "words": {
+     "if": "если",
+     "machine": "машина",
+     "can": "может",
+     "do": "делать",
+     "in": "за",
+     "minute": "минуту",
+     "what": "что",
+     "took": "заняло",
+     "me": "мне",
+     "years": "годами",
+     "to": "(частица)",
+     "learn": "выучить",
+     "then": "тогда",
+     "exactly": "именно",
+     "am": "(вспом. глагол)",
+     "i": "я",
+     "for": "за"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And then came the incident with the refunds.",
+    "ru": "А потом случилась история с возвратами.",
+    "words": {
+     "and": "а",
+     "then": "потом",
+     "came": "случилась",
+     "incident": "происшествие",
+     "with": "с",
+     "refunds": "возврат денег"
+    },
+    "phrases": []
+   },
+   {
+    "text": "One of our younger guys asked the AI to write a small piece of code, and it looked beautiful.",
+    "ru": "Один из наших молодых ребят попросил ИИ написать небольшой кусок кода, и выглядел он прекрасно.",
+    "words": {
+     "one": "один",
+     "of": "из",
+     "our": "наш",
+     "younger": "молодых",
+     "guys": "ребят",
+     "asked": "попросил",
+     "ai": "ИИ",
+     "to": "(частица)",
+     "write": "написать",
+     "small": "небольшой",
+     "piece": "кусок",
+     "code": "код",
+     "and": "и",
+     "it": "он",
+     "looked": "выглядел",
+     "beautiful": "прекрасно"
+    },
+    "phrases": [
+     {
+      "text": "a small piece of code",
+      "ru": "кусок кода"
+     }
+    ]
+   },
+   {
+    "text": "It was clean, confident, and full of helpful comments.",
+    "ru": "Чистый, уверенный, с кучей полезных комментариев.",
+    "words": {
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "clean": "чистый",
+     "confident": "уверенный",
+     "and": "и",
+     "full": "полный",
+     "of": "(частица)",
+     "helpful": "полезных",
+     "comments": "комментариев"
+    },
+    "phrases": [
+     {
+      "text": "full of",
+      "ru": "полный"
+     }
+    ]
+   },
+   {
+    "text": "He trusted it, nobody checked it closely, and it went live.",
+    "ru": "Он ему доверился, никто толком не проверил, и код запустили.",
+    "words": {
+     "he": "он",
+     "trusted": "доверился",
+     "it": "он",
+     "nobody": "никто",
+     "checked": "проверил",
+     "closely": "внимательно",
+     "and": "и",
+     "went": "запустился",
+     "live": "в работу"
+    },
+    "phrases": [
+     {
+      "text": "went live",
+      "ru": "запустили"
+     }
+    ]
+   },
+   {
+    "text": "It had one flaw: if a customer asked for a refund twice, we paid twice.",
+    "ru": "В нём был один изъян: если клиент дважды просил возврат, мы дважды платили.",
+    "words": {
+     "it": "это",
+     "had": "был",
+     "one": "один",
+     "flaw": "изъян",
+     "if": "если",
+     "customer": "клиент",
+     "asked": "просил",
+     "for": "в",
+     "refund": "возврат",
+     "twice": "дважды",
+     "we": "мы",
+     "paid": "платили"
+    },
+    "phrases": [
+     {
+      "text": "asked for",
+      "ru": "просил"
+     }
+    ]
+   },
+   {
+    "text": "By lunch, we'd given away eleven thousand dollars.",
+    "ru": "К обеду мы раздали одиннадцать тысяч долларов.",
+    "words": {
+     "by": "к",
+     "lunch": "обеду",
+     "we'd": "мы",
+     "given": "раздали",
+     "away": "(частица)",
+     "eleven": "одиннадцать",
+     "thousand": "тысяч",
+     "dollars": "долларов"
+    },
+    "phrases": [
+     {
+      "text": "given away",
+      "ru": "раздали"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "In the meeting afterward, somebody said, \"Well, technically, the AI did it.\"",
+    "ru": "На встрече после этого кто-то сказал: «Ну, формально это сделал ИИ».",
+    "words": {
+     "in": "на",
+     "meeting": "встрече",
+     "afterward": "после",
+     "somebody": "кто-то",
+     "said": "сказал",
+     "well": "ну",
+     "technically": "формально",
+     "ai": "ИИ",
+     "did": "сделал",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And our manager, who almost never raises her voice, said, \"The AI isn't in this room.",
+    "ru": "И наша начальница, которая почти никогда не повышает голос, сказала: «ИИ в этой комнате нет.",
+    "words": {
+     "and": "и",
+     "our": "наша",
+     "manager": "начальница",
+     "who": "которая",
+     "almost": "почти",
+     "never": "никогда",
+     "raises": "повышает",
+     "her": "её",
+     "voice": "голос",
+     "said": "сказала",
+     "ai": "ИИ",
+     "isn't": "не",
+     "in": "в",
+     "this": "этой",
+     "room": "комнате"
+    },
+    "phrases": [
+     {
+      "text": "raises her voice",
+      "ru": "повышает голос"
+     }
+    ]
+   },
+   {
+    "text": "You are.\"",
+    "ru": "А вы есть».",
+    "words": {
+     "you": "вы",
+     "are": "(вспом. глагол)"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That sentence cleared things up for me.",
+    "ru": "Эта фраза всё для меня прояснила.",
+    "words": {
+     "that": "эта",
+     "sentence": "фраза",
+     "cleared": "прояснила",
+     "things": "всё",
+     "up": "(частица)",
+     "for": "для",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "cleared things up",
+      "ru": "всё прояснила"
+     }
+    ]
+   },
+   {
+    "text": "The machine can produce an answer, but it can't be accountable for one.",
+    "ru": "Машина может выдать ответ, но не может за него отвечать.",
+    "words": {
+     "machine": "машина",
+     "can": "может",
+     "produce": "выдать",
+     "answer": "ответ",
+     "but": "но",
+     "it": "него",
+     "can't": "не",
+     "be": "быть",
+     "accountable": "ответственный",
+     "for": "за",
+     "one": "один"
+    },
+    "phrases": [
+     {
+      "text": "accountable for",
+      "ru": "отвечать за"
+     }
+    ]
+   },
+   {
+    "text": "It doesn't lie awake at night.",
+    "ru": "Она не лежит ночью без сна.",
+    "words": {
+     "it": "она",
+     "doesn't": "не",
+     "lie": "лежит",
+     "awake": "без сна",
+     "at": "в",
+     "night": "ночью"
+    },
+    "phrases": [
+     {
+      "text": "lie awake",
+      "ru": "лежать без сна"
+     },
+     {
+      "text": "at night",
+      "ru": "ночью"
+     }
+    ]
+   },
+   {
+    "text": "It has no idea that the customer on line two is a single mom who's already been waiting for three weeks.",
+    "ru": "Она понятия не имеет, что клиентка на второй линии — мать-одиночка, которая ждёт уже три недели.",
+    "words": {
+     "it": "она",
+     "has": "имеет",
+     "no": "не",
+     "idea": "понятия",
+     "that": "что",
+     "customer": "клиентка",
+     "on": "на",
+     "line": "линии",
+     "two": "второй",
+     "is": "(вспом. глагол)",
+     "single": "одинокая",
+     "mom": "мать",
+     "who's": "которая",
+     "already": "уже",
+     "been": "(вспом. глагол)",
+     "waiting": "ждёт",
+     "for": "на",
+     "three": "три",
+     "weeks": "недели"
+    },
+    "phrases": [
+     {
+      "text": "has no idea",
+      "ru": "понятия не имеет"
+     },
+     {
+      "text": "single mom",
+      "ru": "мать-одиночка"
+     }
+    ]
+   },
+   {
+    "text": "Somebody still has to care whether the thing is right, and I suspect that was always the real job.",
+    "ru": "Кому-то по-прежнему должно быть не всё равно, правильно ли это, и, подозреваю, в этом всегда и была настоящая работа.",
+    "words": {
+     "somebody": "кому-то",
+     "still": "всё равно",
+     "has": "должно",
+     "to": "в",
+     "care": "всё равно",
+     "whether": "ли",
+     "thing": "всё",
+     "is": "это",
+     "right": "правильно",
+     "and": "и",
+     "i": "я",
+     "suspect": "подозревать",
+     "that": "это",
+     "was": "была",
+     "always": "всегда",
+     "real": "настоящая",
+     "job": "работа"
+    },
+    "phrases": [
+     {
+      "text": "has to",
+      "ru": "должен"
+     }
+    ]
+   },
+   {
+    "text": "Typing was just the part you could see.",
+    "ru": "Печатать на клавиатуре — это лишь то, что было видно.",
+    "words": {
+     "typing": "печатать",
+     "was": "было",
+     "just": "просто",
+     "part": "часть",
+     "you": "ты",
+     "could": "могла",
+     "see": "видеть"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I don't want to sound naive.",
+    "ru": "Не хочу показаться наивным.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "want": "хочу",
+     "to": "(частица)",
+     "sound": "звучать",
+     "naive": "наивный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Some jobs will vanish, and it's too easy to say \"just learn new skills\" when it isn't your rent.",
+    "ru": "Какие-то профессии исчезнут, и слишком легко говорить «просто освойте новые навыки», когда речь не о твоей квартплате.",
+    "words": {
+     "some": "какие-то",
+     "jobs": "профессии",
+     "will": "(вспом. глагол)",
+     "vanish": "исчезнуть",
+     "and": "и",
+     "it's": "просто",
+     "too": "слишком",
+     "easy": "легко",
+     "to": "(частица)",
+     "say": "говорить",
+     "just": "просто",
+     "learn": "освойте",
+     "new": "новые",
+     "skills": "навыки",
+     "when": "когда",
+     "it": "это",
+     "isn't": "не",
+     "your": "твой",
+     "rent": "квартплата"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I think companies owe people more than a cheerful email about the future.",
+    "ru": "Я считаю, что компании должны людям больше, чем бодрое письмо о будущем.",
+    "words": {
+     "i": "я",
+     "think": "считаю",
+     "companies": "компании",
+     "owe": "быть обязанным",
+     "people": "людям",
+     "more": "больше",
+     "than": "чем",
+     "cheerful": "бодрое",
+     "email": "письмо",
+     "about": "о",
+     "future": "будущем"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "But I use it every day now, and I'd hate to give it up.",
+    "ru": "Но теперь я пользуюсь им каждый день, и отказываться мне бы очень не хотелось.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "use": "пользуюсь",
+     "it": "им",
+     "every": "каждый",
+     "day": "день",
+     "now": "теперь",
+     "and": "и",
+     "i'd": "я бы",
+     "hate": "ненавижу",
+     "to": "(частица)",
+     "give": "отказаться от",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "give it up",
+      "ru": "отказаться от него"
+     }
+    ]
+   },
+   {
+    "text": "I treat it like a brilliant intern: incredibly fast, eager to please, and capable of total nonsense with a straight face.",
+    "ru": "Я отношусь к нему как к гениальному стажёру: невероятно быстрый, очень старается угодить и способен с серьёзным лицом нести полную чушь.",
+    "words": {
+     "i": "я",
+     "treat": "отношусь к",
+     "it": "нему",
+     "like": "как",
+     "brilliant": "гениальному",
+     "intern": "стажёр",
+     "incredibly": "невероятно",
+     "fast": "быстрый",
+     "eager": "готовый, стремящийся",
+     "to": "к",
+     "please": "угодить",
+     "and": "и",
+     "capable": "способный",
+     "of": "(частица)",
+     "total": "полную",
+     "nonsense": "чушь",
+     "with": "с",
+     "straight": "серьёзным",
+     "face": "лицом"
+    },
+    "phrases": [
+     {
+      "text": "eager to please",
+      "ru": "старается угодить"
+     },
+     {
+      "text": "with a straight face",
+      "ru": "с серьёзным лицом"
+     },
+     {
+      "text": "capable of",
+      "ru": "способен на"
+     }
+    ]
+   },
+   {
+    "text": "I check everything.",
+    "ru": "Я проверяю всё.",
+    "words": {
+     "i": "я",
+     "check": "проверяю",
+     "everything": "всё"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Last week it told me, very politely, that there was a mistake in my code.",
+    "ru": "На прошлой неделе он очень вежливо сообщил мне, что в моём коде ошибка.",
+    "words": {
+     "last": "на прошлой",
+     "week": "неделе",
+     "it": "он",
+     "told": "сообщил",
+     "me": "мне",
+     "very": "очень",
+     "politely": "вежливо",
+     "that": "что",
+     "there": "там",
+     "was": "был",
+     "mistake": "ошибка",
+     "in": "в",
+     "my": "мой",
+     "code": "коде"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I spent an hour trying to prove it wrong.",
+    "ru": "Я целый час пытался доказать, что он не прав.",
+    "words": {
+     "i": "я",
+     "spent": "провёл",
+     "hour": "час",
+     "trying": "пытался",
+     "to": "(частица)",
+     "prove": "доказать",
+     "it": "он",
+     "wrong": "неправым"
+    },
+    "phrases": [
+     {
+      "text": "prove it wrong",
+      "ru": "доказать, что он не прав"
+     }
+    ]
+   },
+   {
+    "text": "There was a mistake in my code.",
+    "ru": "В моём коде была ошибка.",
+    "words": {
+     "there": "была",
+     "was": "была",
+     "mistake": "ошибка",
+     "in": "в",
+     "my": "мой",
+     "code": "коде"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

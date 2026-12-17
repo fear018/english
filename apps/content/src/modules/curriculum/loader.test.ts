@@ -5,10 +5,12 @@ import { describe, expect, it } from 'vitest';
 import { CurriculumError, loadCurriculum } from './loader.js';
 
 describe('repository curriculum', () => {
-  it('has 21 valid topic units in order (B1, then B2)', async () => {
+  it('has 22 valid topic units in order (B1, then B2)', async () => {
     const units = await loadCurriculum();
-    expect(units.map((u) => u.order)).toEqual(Array.from({ length: 21 }, (_, i) => i + 1));
-    expect(units.filter((u) => u.level === 'B2').map((u) => u.order)).toEqual([17, 18, 19, 20, 21]);
+    expect(units.map((u) => u.order)).toEqual(Array.from({ length: 22 }, (_, i) => i + 1));
+    expect(units.filter((u) => u.level === 'B2').map((u) => u.order)).toEqual([
+      17, 18, 19, 20, 21, 22,
+    ]);
     for (const unit of units) expect(unit.conversation_topics.length).toBeGreaterThanOrEqual(3);
   });
 });

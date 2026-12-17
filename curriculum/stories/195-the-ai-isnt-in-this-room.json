@@ -1,0 +1,153 @@
+{
+  "id": "the-ai-isnt-in-this-room",
+  "order": 195,
+  "title": "The AI Isn't in This Room",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Technology. My new coworker works around the clock and never complains. Then it gave away eleven thousand dollars before lunch.",
+  "paragraphs": [
+    "About a year ago, my boss told us we were all getting a new assistant. It works around the clock, it never complains, and it doesn't want a parking spot. I'm talking about AI, of course.",
+    "My first reaction was pure denial. I'd spent twelve years learning to write code, and I wasn't about to be impressed by a chatbot. So I gave it a task that had taken me two full days the month before. It was done in forty seconds. I went for a walk after that. A long one.",
+    "For a few weeks I was kind of in mourning, honestly. If a machine can do in a minute what took me years to learn, then what exactly am I for?",
+    "And then came the incident with the refunds. One of our younger guys asked the AI to write a small piece of code, and it looked beautiful. It was clean, confident, and full of helpful comments. He trusted it, nobody checked it closely, and it went live. It had one flaw: if a customer asked for a refund twice, we paid twice. By lunch, we'd given away eleven thousand dollars.",
+    "In the meeting afterward, somebody said, \"Well, technically, the AI did it.\" And our manager, who almost never raises her voice, said, \"The AI isn't in this room. You are.\"",
+    "That sentence cleared things up for me. The machine can produce an answer, but it can't be accountable for one. It doesn't lie awake at night. It has no idea that the customer on line two is a single mom who's already been waiting for three weeks. Somebody still has to care whether the thing is right, and I suspect that was always the real job. Typing was just the part you could see.",
+    "I don't want to sound naive. Some jobs will vanish, and it's too easy to say \"just learn new skills\" when it isn't your rent. I think companies owe people more than a cheerful email about the future.",
+    "But I use it every day now, and I'd hate to give it up. I treat it like a brilliant intern: incredibly fast, eager to please, and capable of total nonsense with a straight face. I check everything.",
+    "Last week it told me, very politely, that there was a mistake in my code. I spent an hour trying to prove it wrong. There was a mistake in my code."
+  ],
+  "glossary": [
+    {
+      "text": "around the clock",
+      "lemma": "around the clock",
+      "meaning": "all day and all night",
+      "ru": "круглосуточно"
+    },
+    {
+      "text": "denial",
+      "lemma": "denial",
+      "meaning": "not wanting to believe that something is true",
+      "ru": "отрицание"
+    },
+    {
+      "text": "task",
+      "lemma": "task",
+      "meaning": "a piece of work",
+      "ru": "задача"
+    },
+    {
+      "text": "mourning",
+      "lemma": "mourning",
+      "meaning": "a time of sadness after losing something",
+      "ru": "траур"
+    },
+    {
+      "text": "incident",
+      "lemma": "incident",
+      "meaning": "something bad that happened",
+      "ru": "происшествие"
+    },
+    {
+      "text": "refunds",
+      "lemma": "refund",
+      "meaning": "money you give back to a customer",
+      "ru": "возврат денег"
+    },
+    {
+      "text": "flaw",
+      "lemma": "flaw",
+      "meaning": "a mistake that makes something weak",
+      "ru": "изъян"
+    },
+    {
+      "text": "technically",
+      "lemma": "technically",
+      "meaning": "according to the exact facts",
+      "ru": "формально"
+    },
+    {
+      "text": "accountable",
+      "lemma": "accountable",
+      "meaning": "responsible, and ready to explain what you did",
+      "ru": "ответственный"
+    },
+    {
+      "text": "lie awake",
+      "lemma": "lie awake",
+      "meaning": "not be able to sleep",
+      "ru": "лежать без сна"
+    },
+    {
+      "text": "suspect",
+      "lemma": "suspect",
+      "meaning": "think that something is probably true",
+      "ru": "подозревать"
+    },
+    {
+      "text": "naive",
+      "lemma": "naive",
+      "meaning": "too ready to believe simple things",
+      "ru": "наивный"
+    },
+    {
+      "text": "vanish",
+      "lemma": "vanish",
+      "meaning": "disappear",
+      "ru": "исчезнуть"
+    },
+    {
+      "text": "owe",
+      "lemma": "owe",
+      "meaning": "have to give somebody something",
+      "ru": "быть обязанным"
+    },
+    {
+      "text": "eager",
+      "lemma": "eager",
+      "meaning": "wanting to do something very much",
+      "ru": "готовый, стремящийся"
+    },
+    {
+      "text": "capable",
+      "lemma": "capable",
+      "meaning": "able to do something",
+      "ru": "способный"
+    },
+    {
+      "text": "nonsense",
+      "lemma": "nonsense",
+      "meaning": "something that makes no sense",
+      "ru": "чушь"
+    },
+    {
+      "text": "with a straight face",
+      "lemma": "with a straight face",
+      "meaning": "looking serious",
+      "ru": "с серьёзным лицом"
+    },
+    {
+      "text": "intern",
+      "lemma": "intern",
+      "meaning": "a student who works to get experience",
+      "ru": "стажёр"
+    },
+    {
+      "text": "confident",
+      "lemma": "confident",
+      "meaning": "sure of yourself",
+      "ru": "уверенный"
+    }
+  ],
+  "retell_points": [
+    "AI did my two-day task in forty seconds",
+    "A beautiful piece of AI code cost us eleven thousand dollars",
+    "Our manager said, \"The AI isn't in this room. You are\"",
+    "I think the real job is caring whether the answer is right",
+    "I treat AI like a brilliant intern and check everything"
+  ],
+  "questions": [
+    "How has AI changed your work or your daily life?",
+    "If a machine makes a mistake, who should be accountable?",
+    "What part of your job could a machine never do? Are you sure?"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "eleven-boxes",
+  "order": 187,
+  "title": "Eleven Boxes",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Moving to a new city. I thought I owned almost nothing, and I thought a fresh start would be easy. I was wrong both times.",
+  "paragraphs": [
+    "I thought I owned almost nothing. Then I had to move.",
+    "I was twenty-six, I'd just gotten a job in a city six hours from home, and I figured I'd pack in one evening. It took four days. Where does all that stuff come from? I found three broken chargers, a guitar I can't play, and a box I still hadn't opened from the last move.",
+    "My friend Daniel helped me load the van. At one point he held up a frying pan with no handle and said, \"Is this coming with us?\" I told him I might fix it. He just looked at me. That pan went in the trash, and so did about half my belongings. In the end I had eleven boxes, and I felt weirdly light.",
+    "The first month was rough, though. People love to talk about a fresh start, but they don't mention the isolation. I lived in this residential area where everybody seemed to know each other already, and I was the outsider. On weekends I'd go to the supermarket just to hear somebody say hi. I once had a ten-minute conversation with a guy who was selling me a vacuum. I didn't need a vacuum. I bought it anyway.",
+    "Then one evening I locked myself out. I'd gone to take out the trash, the door shut behind me, and there I was in my socks, with my phone and my keys inside. I had to knock on the door across the hall. This older woman, Irene, opened it, looked at my socks, and said, \"First month?\"",
+    "She let me wait in her kitchen for two hours, and she fed me the entire time. I met her son, her cat, and two other neighbors who just walked in without knocking. By the time the locksmith came, I kind of didn't want to leave.",
+    "I'd spent a month waiting for the city to welcome me. It turns out I just had to knock on a door, and without those socks, I probably never would have.",
+    "So if you ask me whether moving is worth it, I'd say yes, but don't confuse unpacking with settling in. Unpacking takes a weekend. Settling in takes a person or two.",
+    "I've been here for six years now. I still have that vacuum. And when somebody new moves into our building, I go over and knock first. I always look at their socks."
+  ],
+  "glossary": [
+    {
+      "text": "belongings",
+      "lemma": "belongings",
+      "meaning": "the things you own",
+      "ru": "вещи, пожитки"
+    },
+    {
+      "text": "handle",
+      "lemma": "handle",
+      "meaning": "the part you hold",
+      "ru": "ручка"
+    },
+    {
+      "text": "weirdly",
+      "lemma": "weirdly",
+      "meaning": "in a strange way",
+      "ru": "странным образом"
+    },
+    {
+      "text": "rough",
+      "lemma": "rough",
+      "meaning": "difficult",
+      "ru": "тяжёлый"
+    },
+    {
+      "text": "fresh start",
+      "lemma": "fresh start",
+      "meaning": "a chance to begin again",
+      "ru": "начало с чистого листа"
+    },
+    {
+      "text": "mention",
+      "lemma": "mention",
+      "meaning": "say something about",
+      "ru": "упоминать"
+    },
+    {
+      "text": "isolation",
+      "lemma": "isolation",
+      "meaning": "being alone, away from others",
+      "ru": "одиночество, изоляция"
+    },
+    {
+      "text": "residential",
+      "lemma": "residential",
+      "meaning": "with homes, not offices",
+      "ru": "жилой"
+    },
+    {
+      "text": "outsider",
+      "lemma": "outsider",
+      "meaning": "a person who isn't part of the group",
+      "ru": "чужак"
+    },
+    {
+      "text": "vacuum",
+      "lemma": "vacuum",
+      "meaning": "a machine that cleans floors",
+      "ru": "пылесос"
+    },
+    {
+      "text": "locked myself out",
+      "lemma": "lock yourself out",
+      "meaning": "close the door with your key inside",
+      "ru": "захлопнул дверь, оставшись снаружи"
+    },
+    {
+      "text": "locksmith",
+      "lemma": "locksmith",
+      "meaning": "a person who opens and fixes locks",
+      "ru": "мастер по замкам"
+    },
+    {
+      "text": "entire",
+      "lemma": "entire",
+      "meaning": "whole",
+      "ru": "весь"
+    },
+    {
+      "text": "confuse",
+      "lemma": "confuse",
+      "meaning": "think one thing is another",
+      "ru": "путать"
+    },
+    {
+      "text": "settling in",
+      "lemma": "settle in",
+      "meaning": "start to feel at home",
+      "ru": "обживаться"
+    },
+    {
+      "text": "unpacking",
+      "lemma": "unpack",
+      "meaning": "take things out of boxes",
+      "ru": "распаковка"
+    },
+    {
+      "text": "welcome",
+      "lemma": "welcome",
+      "meaning": "be friendly to somebody new",
+      "ru": "принять"
+    }
+  ],
+  "retell_points": [
+    "Packing takes four days, and I throw half my things away",
+    "The first month in the new city is lonely",
+    "I lock myself out in my socks and knock on Irene's door",
+    "I meet half the building in her kitchen",
+    "Now I knock first when somebody new moves in"
+  ],
+  "questions": [
+    "Have you ever moved to a new place? What was the hardest part?",
+    "How long does it take you to feel at home somewhere? What helps?",
+    "What would you take with you if you could only pack eleven boxes?"
+  ]
+}

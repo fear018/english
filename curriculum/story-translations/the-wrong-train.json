@@ -1,0 +1,688 @@
+{
+ "id": "the-wrong-train",
+ "paragraphs": [
+  [
+   {
+    "text": "I used to plan vacations the way other people plan a military operation.",
+    "ru": "Раньше я планировал отпуск так, как другие планируют военную операцию.",
+    "words": {
+     "i": "я",
+     "used": "раньше",
+     "to": "(частица)",
+     "plan": "планировал",
+     "vacations": "отпуск",
+     "way": "так",
+     "other": "другие",
+     "people": "люди",
+     "military": "военный",
+     "operation": "операция"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше"
+     },
+     {
+      "text": "the way",
+      "ru": "так, как"
+     }
+    ]
+   },
+   {
+    "text": "I had a spreadsheet.",
+    "ru": "У меня была таблица.",
+    "words": {
+     "i": "у меня",
+     "had": "была",
+     "spreadsheet": "таблица"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I had a color for museums and a color for meals.",
+    "ru": "У меня был цвет для музеев и цвет для еды.",
+    "words": {
+     "i": "у меня",
+     "had": "был",
+     "color": "цвет",
+     "for": "для",
+     "museums": "музеев",
+     "and": "и",
+     "meals": "еды"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So a few years ago I'm in Italy, and at 9:14 I'm getting on the train to Florence.",
+    "ru": "И вот несколько лет назад я в Италии и в 9:14 сажусь в поезд до Флоренции.",
+    "words": {
+     "so": "так",
+     "few": "несколько",
+     "years": "лет",
+     "ago": "назад",
+     "i'm": "я",
+     "in": "в",
+     "italy": "Италия",
+     "and": "и",
+     "at": "в",
+     "getting": "сажусь",
+     "on": "в",
+     "train": "поезд",
+     "to": "в",
+     "florence": "Флоренция"
+    },
+    "phrases": [
+     {
+      "text": "getting on",
+      "ru": "сажусь в"
+     }
+    ]
+   },
+   {
+    "text": "Except it's not the train to Florence.",
+    "ru": "Только это не поезд до Флоренции.",
+    "words": {
+     "except": "только",
+     "it's": "это",
+     "not": "не",
+     "train": "поезд",
+     "to": "до",
+     "florence": "Флоренция"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I figured that out around ten, when the conductor looked at my ticket, looked at me, and started laughing.",
+    "ru": "Я понял это около десяти, когда кондуктор посмотрел на мой билет, потом на меня и засмеялся.",
+    "words": {
+     "i": "я",
+     "figured": "понял",
+     "that": "это",
+     "out": "(частица)",
+     "around": "около",
+     "ten": "десяти",
+     "when": "когда",
+     "conductor": "кондуктор",
+     "looked": "посмотрел",
+     "at": "на",
+     "my": "мой",
+     "ticket": "билет",
+     "me": "меня",
+     "and": "и",
+     "started": "засмеялся",
+     "laughing": "смеяться"
+    },
+    "phrases": [
+     {
+      "text": "figured that out",
+      "ru": "понял это"
+     }
+    ]
+   },
+   {
+    "text": "It wasn't a mean laugh, but it went on for a while.",
+    "ru": "Смеялся он не зло, но довольно долго.",
+    "words": {
+     "it": "он",
+     "wasn't": "не",
+     "mean": "злой",
+     "laugh": "смех",
+     "but": "но",
+     "went": "продолжался",
+     "on": "на",
+     "for": "долго",
+     "while": "некоторое время"
+    },
+    "phrases": [
+     {
+      "text": "went on",
+      "ru": "продолжался"
+     },
+     {
+      "text": "for a while",
+      "ru": "некоторое время"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "He told me to get off at the next stop and wait for the train back.",
+    "ru": "Он велел мне выйти на следующей станции и ждать обратного поезда.",
+    "words": {
+     "he": "он",
+     "told": "велел",
+     "me": "мне",
+     "to": "на",
+     "get": "сойти",
+     "off": "(частица)",
+     "at": "на",
+     "next": "на следующей",
+     "stop": "остановке",
+     "and": "и",
+     "wait": "ждать",
+     "for": "на",
+     "train": "поезда",
+     "back": "обратного"
+    },
+    "phrases": [
+     {
+      "text": "get off",
+      "ru": "выйти"
+     }
+    ]
+   },
+   {
+    "text": "The next one was in five hours.",
+    "ru": "Следующий был через пять часов.",
+    "words": {
+     "next": "следующий",
+     "one": "один",
+     "was": "был",
+     "in": "через",
+     "five": "пять",
+     "hours": "часов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was a tiny coastal village I'd never heard of, with one street, one church, and a lot of cats.",
+    "ru": "Это была крошечная прибрежная деревня, о которой я никогда не слышал: одна улица, одна церковь и куча кошек.",
+    "words": {
+     "it": "это",
+     "was": "была",
+     "tiny": "крошечная",
+     "coastal": "прибрежный",
+     "village": "деревня",
+     "i'd": "я",
+     "never": "никогда",
+     "heard": "слышал",
+     "of": "о",
+     "with": "с",
+     "one": "одна",
+     "street": "улица",
+     "church": "церковь",
+     "and": "и",
+     "lot": "куча",
+     "cats": "кошки"
+    },
+    "phrases": [
+     {
+      "text": "heard of",
+      "ru": "слышал о"
+     },
+     {
+      "text": "a lot of",
+      "ru": "много"
+     }
+    ]
+   },
+   {
+    "text": "My phone was at four percent.",
+    "ru": "На телефоне было четыре процента.",
+    "words": {
+     "my": "мой",
+     "phone": "телефоне",
+     "was": "было",
+     "at": "на",
+     "four": "четыре",
+     "percent": "процента"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I remember sitting on a bench, mentally deleting rows from my spreadsheet, and feeling like the whole day was a disaster.",
+    "ru": "Помню, как сидел на скамейке, мысленно удалял строки из своей таблицы и думал, что весь день — катастрофа.",
+    "words": {
+     "i": "я",
+     "remember": "помню",
+     "sitting": "сидел",
+     "on": "на",
+     "bench": "скамейке",
+     "mentally": "мысленно",
+     "deleting": "удаляя",
+     "rows": "строки",
+     "from": "из",
+     "my": "мой",
+     "spreadsheet": "таблица",
+     "and": "и",
+     "feeling": "чувствуя",
+     "like": "как",
+     "whole": "весь",
+     "day": "день",
+     "was": "сидел",
+     "disaster": "катастрофа"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then an old man sat down next to me and said something in Italian.",
+    "ru": "Потом рядом со мной сел старик и что-то сказал по-итальянски.",
+    "words": {
+     "then": "потом",
+     "old": "старик",
+     "man": "старик",
+     "sat": "сел",
+     "down": "(частица)",
+     "next": "рядом",
+     "to": "(частица)",
+     "me": "мне",
+     "and": "и",
+     "said": "сказал",
+     "something": "что-то",
+     "in": "в",
+     "italian": "итальянски"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     },
+     {
+      "text": "sat down",
+      "ru": "сел"
+     }
+    ]
+   },
+   {
+    "text": "I don't speak Italian.",
+    "ru": "Я не говорю по-итальянски.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "speak": "говорю",
+     "italian": "итальянски"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He didn't speak English.",
+    "ru": "Он не говорил по-английски.",
+    "words": {
+     "he": "он",
+     "didn't": "не",
+     "speak": "говорил",
+     "english": "английски"
+    },
+    "phrases": []
+   },
+   {
+    "text": "We discussed it anyway, for a good ten minutes, mostly with our hands.",
+    "ru": "Мы всё равно это обсудили, добрых десять минут, в основном руками.",
+    "words": {
+     "we": "мы",
+     "discussed": "обсудили",
+     "it": "это",
+     "anyway": "всё равно",
+     "for": "в",
+     "good": "добрых",
+     "ten": "десять",
+     "minutes": "минут",
+     "mostly": "в основном",
+     "with": "с",
+     "our": "наш",
+     "hands": "руками"
+    },
+    "phrases": [
+     {
+      "text": "a good ten minutes",
+      "ru": "добрых десять минут"
+     }
+    ]
+   },
+   {
+    "text": "He pointed at my suitcase, then at his stomach, then down the street, and I decided that he was either inviting me to lunch or feeling sick.",
+    "ru": "Он показал на мой чемодан, потом на свой живот, потом вдоль улицы, и я решил, что он либо зовёт меня обедать, либо ему плохо.",
+    "words": {
+     "he": "он",
+     "pointed": "показал",
+     "at": "на",
+     "my": "мой",
+     "suitcase": "чемодан",
+     "then": "потом",
+     "his": "его",
+     "stomach": "живот",
+     "down": "(частица)",
+     "street": "улицы",
+     "and": "и",
+     "i": "я",
+     "decided": "решил",
+     "that": "что",
+     "was": "(вспом. глагол)",
+     "either": "либо",
+     "inviting": "приглашает",
+     "me": "меня",
+     "to": "на",
+     "lunch": "обедать",
+     "or": "либо",
+     "feeling": "чувствует себя",
+     "sick": "плохо"
+    },
+    "phrases": [
+     {
+      "text": "pointed at",
+      "ru": "показал на"
+     },
+     {
+      "text": "feeling sick",
+      "ru": "плохо себя чувствует"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It was lunch.",
+    "ru": "Это был обед.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "lunch": "обед"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His daughter ran a little place with five tables and no menu.",
+    "ru": "Его дочь держала маленькое заведение с пятью столиками и без меню.",
+    "words": {
+     "his": "его",
+     "daughter": "дочь",
+     "ran": "держала",
+     "little": "маленькое",
+     "place": "заведение",
+     "with": "с",
+     "five": "пятью",
+     "tables": "столиками",
+     "and": "и",
+     "no": "без",
+     "menu": "меню"
+    },
+    "phrases": [
+     {
+      "text": "ran a little place",
+      "ru": "держала заведение"
+     }
+    ]
+   },
+   {
+    "text": "She brought whatever she'd cooked, and I had the best pasta of my life while his grandchildren tried to teach me to count.",
+    "ru": "Она принесла то, что приготовила, и я ел лучшую пасту в своей жизни, пока его внуки пытались научить меня считать.",
+    "words": {
+     "she": "она",
+     "brought": "принесла",
+     "whatever": "то, что",
+     "she'd": "она",
+     "cooked": "приготовила",
+     "and": "и",
+     "i": "я",
+     "had": "было",
+     "best": "лучшую",
+     "pasta": "пасту",
+     "of": "(частица)",
+     "my": "мой",
+     "life": "жизни",
+     "while": "пока",
+     "his": "его",
+     "grandchildren": "внуки",
+     "tried": "пытались",
+     "to": "в",
+     "teach": "научить",
+     "me": "меня",
+     "count": "считать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I got stuck at six.",
+    "ru": "Я застрял на шести.",
+    "words": {
+     "i": "я",
+     "got": "застрял",
+     "stuck": "застрял",
+     "at": "на",
+     "six": "шести"
+    },
+    "phrases": [
+     {
+      "text": "got stuck",
+      "ru": "застрял"
+     }
+    ]
+   },
+   {
+    "text": "They thought that was hilarious.",
+    "ru": "Им это показалось уморительным.",
+    "words": {
+     "they": "они",
+     "thought": "посчитали",
+     "that": "это",
+     "was": "был",
+     "hilarious": "уморительно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I almost missed the train back.",
+    "ru": "На обратный поезд я чуть не опоздал.",
+    "words": {
+     "i": "я",
+     "almost": "чуть не",
+     "missed": "опоздал на",
+     "train": "поезд",
+     "back": "обратный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I saw Florence the next day, and it was beautiful, of course.",
+    "ru": "Флоренцию я увидел на следующий день, и она, конечно, была прекрасна.",
+    "words": {
+     "i": "я",
+     "saw": "увидел",
+     "florence": "Флоренция",
+     "next": "следующий",
+     "day": "день",
+     "and": "и",
+     "it": "она",
+     "was": "была",
+     "beautiful": "прекрасна",
+     "of": "(частица)",
+     "course": "конечно"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "I stood in line for two hours and took the same picture as everybody else.",
+    "ru": "Я два часа отстоял в очереди и сделал ту же фотографию, что и все остальные.",
+    "words": {
+     "i": "я",
+     "stood": "простоял",
+     "in": "в",
+     "line": "очередь",
+     "for": "в",
+     "two": "два",
+     "hours": "часа",
+     "and": "и",
+     "took": "сделал",
+     "same": "ту же",
+     "picture": "фотографию",
+     "as": "что",
+     "everybody": "все",
+     "else": "остальные"
+    },
+    "phrases": [
+     {
+      "text": "stood in line",
+      "ru": "стоял в очереди"
+     },
+     {
+      "text": "took the same picture",
+      "ru": "сделал ту же фотографию"
+     },
+     {
+      "text": "everybody else",
+      "ru": "все остальные"
+     }
+    ]
+   },
+   {
+    "text": "But when people ask me about Italy, I never start with Florence.",
+    "ru": "Но когда меня спрашивают про Италию, я никогда не начинаю с Флоренции.",
+    "words": {
+     "but": "но",
+     "when": "когда",
+     "people": "никогда",
+     "ask": "спрашивают",
+     "me": "меня",
+     "about": "про",
+     "italy": "Италия",
+     "i": "я",
+     "never": "никогда",
+     "start": "начинаю",
+     "with": "с",
+     "florence": "Флоренция"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I'm not saying you shouldn't plan.",
+    "ru": "Я не говорю, что планировать не надо.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "saying": "говорю",
+     "you": "ты",
+     "shouldn't": "не следует",
+     "plan": "планировать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If you don't book anything, you might end up sleeping at the station, and there's nothing romantic about that.",
+    "ru": "Если ничего не забронировать, можно в итоге ночевать на вокзале, и ничего романтичного в этом нет.",
+    "words": {
+     "if": "если",
+     "you": "ты",
+     "don't": "не",
+     "book": "бронировать",
+     "anything": "ничего",
+     "might": "можешь",
+     "end": "итоге",
+     "up": "(частица)",
+     "sleeping": "ночуя",
+     "at": "на",
+     "station": "вокзале",
+     "and": "и",
+     "there's": "нет",
+     "nothing": "ничего",
+     "romantic": "романтичный",
+     "about": "о",
+     "that": "этом"
+    },
+    "phrases": [
+     {
+      "text": "end up",
+      "ru": "в итоге оказаться"
+     }
+    ]
+   },
+   {
+    "text": "I just think a plan should get you to the door, and then it should get out of the way.",
+    "ru": "Просто, по-моему, план должен довести тебя до двери, а дальше не мешать.",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "think": "думаю",
+     "plan": "план",
+     "should": "должен",
+     "get": "не",
+     "you": "тебя",
+     "to": "до",
+     "door": "двери",
+     "and": "а",
+     "then": "потом",
+     "it": "это",
+     "out": "(частица)",
+     "of": "(частица)",
+     "way": "пути"
+    },
+    "phrases": [
+     {
+      "text": "get out of the way",
+      "ru": "не мешать"
+     },
+     {
+      "text": "get you to",
+      "ru": "довести тебя до"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I still make the spreadsheet, because I can't help it.",
+    "ru": "Таблицу я всё равно составляю, ничего не могу с собой поделать.",
+    "words": {
+     "i": "я",
+     "still": "всё равно",
+     "make": "составляю",
+     "spreadsheet": "таблица",
+     "because": "потому что",
+     "can't": "не могу",
+     "help": "удержаться",
+     "it": "это"
+    },
+    "phrases": [
+     {
+      "text": "can't help it",
+      "ru": "ничего не могу с собой поделать"
+     }
+    ]
+   },
+   {
+    "text": "But there's always one day now that I leave completely empty.",
+    "ru": "Но теперь в ней всегда есть один день, который я оставляю совершенно пустым.",
+    "words": {
+     "but": "но",
+     "there's": "есть",
+     "always": "всегда",
+     "one": "один",
+     "day": "день",
+     "now": "теперь",
+     "that": "который",
+     "i": "я",
+     "leave": "оставляю",
+     "completely": "совершенно",
+     "empty": "пустым"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I even have a color for it.",
+    "ru": "У меня для него даже есть цвет.",
+    "words": {
+     "i": "у меня",
+     "even": "даже",
+     "have": "есть",
+     "color": "цвет",
+     "for": "для",
+     "it": "него"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

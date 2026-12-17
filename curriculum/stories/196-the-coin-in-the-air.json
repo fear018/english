@@ -1,0 +1,152 @@
+{
+  "id": "the-coin-in-the-air",
+  "order": 196,
+  "title": "The Coin in the Air",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "A difficult decision. I got the job offer I'd been dreaming about since college, and for a week I couldn't sleep.",
+  "paragraphs": [
+    "Three years ago I got the job offer I'd been dreaming about since college. It was a prestigious company, the salary was almost double, and they had a chef. An actual chef! And for a week I couldn't sleep.",
+    "Everybody I asked had an immediate answer. My parents said take it. My friends said, \"What's the dilemma? Take it!\" There was a clear consensus, and I was the only one voting against, and I couldn't even articulate why.",
+    "So I did what I always do, and I made a list. The advantages filled a whole page. On the other side I'd written one line: \"I didn't laugh once.\" I looked at that and had to think about what I meant. I'd spent a full day there, I'd met nine people, and every one of them was brilliant and polite, and not one of them had made a joke. They all looked exhausted. One guy told me, with obvious pride, that he'd answered emails from the delivery room while his wife was having a baby.",
+    "Meanwhile, I had this small team at my old job, where the coffee was terrible and the projects were modest, but somebody made me laugh every single morning. How do you put that in a spreadsheet?",
+    "My sister was the one who got through to me. She said, \"Flip a coin.\" I told her that was ridiculous, that you can't make a life decision with a coin. She said, \"It's not going to decide. Just notice what you're hoping for while it's in the air.\" I flipped it. And I was hoping so hard to stay that I never even checked how it landed.",
+    "I turned them down. I won't pretend I've never had doubts. When I saw what apartments cost last year, believe me, I did the math again. And I'd never tell somebody with three kids and a mortgage to follow their heart. Being able to say no to money is a privilege, and people who forget that give terrible advice.",
+    "But I do think we trust lists a little too much. A list treats every line as equal, and they never are. Sometimes one sentence outweighs the whole page.",
+    "The company's still doing great, as far as I know. I kept the offer letter. It's in my desk drawer, under the takeout menus, and every now and then I come across it while I'm deciding what to eat."
+  ],
+  "glossary": [
+    {
+      "text": "prestigious",
+      "lemma": "prestigious",
+      "meaning": "admired and respected by many people",
+      "ru": "престижный"
+    },
+    {
+      "text": "immediate",
+      "lemma": "immediate",
+      "meaning": "happening right away",
+      "ru": "немедленный"
+    },
+    {
+      "text": "dilemma",
+      "lemma": "dilemma",
+      "meaning": "a hard choice between two things",
+      "ru": "дилемма"
+    },
+    {
+      "text": "consensus",
+      "lemma": "consensus",
+      "meaning": "when everybody agrees",
+      "ru": "общее мнение"
+    },
+    {
+      "text": "articulate",
+      "lemma": "articulate",
+      "meaning": "put your thoughts into clear words",
+      "ru": "сформулировать"
+    },
+    {
+      "text": "advantages",
+      "lemma": "advantage",
+      "meaning": "a good thing about something",
+      "ru": "преимущества"
+    },
+    {
+      "text": "exhausted",
+      "lemma": "exhausted",
+      "meaning": "extremely tired",
+      "ru": "измотанный"
+    },
+    {
+      "text": "obvious",
+      "lemma": "obvious",
+      "meaning": "easy to see",
+      "ru": "явный"
+    },
+    {
+      "text": "delivery room",
+      "lemma": "delivery room",
+      "meaning": "the hospital room where babies are born",
+      "ru": "родильная палата"
+    },
+    {
+      "text": "modest",
+      "lemma": "modest",
+      "meaning": "not very big or important",
+      "ru": "скромный"
+    },
+    {
+      "text": "got through to",
+      "lemma": "get through to",
+      "meaning": "make somebody finally understand",
+      "ru": "достучалась до"
+    },
+    {
+      "text": "Flip",
+      "lemma": "flip",
+      "meaning": "throw a coin so that it turns in the air",
+      "ru": "подбросить"
+    },
+    {
+      "text": "ridiculous",
+      "lemma": "ridiculous",
+      "meaning": "very silly",
+      "ru": "нелепый"
+    },
+    {
+      "text": "turned them down",
+      "lemma": "turn down",
+      "meaning": "say no to an offer",
+      "ru": "отказал им"
+    },
+    {
+      "text": "doubts",
+      "lemma": "doubt",
+      "meaning": "a feeling that you're not sure",
+      "ru": "сомнения"
+    },
+    {
+      "text": "mortgage",
+      "lemma": "mortgage",
+      "meaning": "money you borrow to buy a home",
+      "ru": "ипотека"
+    },
+    {
+      "text": "privilege",
+      "lemma": "privilege",
+      "meaning": "an advantage that not everybody has",
+      "ru": "привилегия"
+    },
+    {
+      "text": "outweighs",
+      "lemma": "outweigh",
+      "meaning": "be more important than",
+      "ru": "перевешивает"
+    },
+    {
+      "text": "come across",
+      "lemma": "come across",
+      "meaning": "find by chance",
+      "ru": "натыкаться"
+    },
+    {
+      "text": "pride",
+      "lemma": "pride",
+      "meaning": "the feeling of being proud",
+      "ru": "гордость"
+    }
+  ],
+  "retell_points": [
+    "I got a prestigious offer with almost double the salary",
+    "Everybody said take it, but I couldn't sleep",
+    "My list had one line against: \"I didn't laugh once\"",
+    "My sister told me to flip a coin",
+    "I turned the offer down and kept the letter"
+  ],
+  "questions": [
+    "What's the hardest decision you've ever made? How did you make it?",
+    "Do you trust your gut or a list?",
+    "What matters more at work: the money, the people, or the project?"
+  ]
+}

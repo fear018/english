@@ -61,8 +61,29 @@ describe('buildReadingPath', () => {
     expect(ids('everyday')).toEqual([['b1-routine']]);
   });
 
+  it('keeps the storytelling monologues in their own tab, level by level in story order', () => {
+    const talk = (id: string, level: StoryLevel, order: number) => ({
+      ...story(id, level, 22, order),
+      unitId: 'storytelling',
+      priorityRank: 100 - order,
+    });
+    const stories = [
+      talk('talk-3', 'B2', 186),
+      talk('talk-2', 'B1', 181),
+      story('b1-routine', 'B1', 1, 1),
+      talk('talk-1', 'B1', 180),
+    ];
+    const steps = buildReadingPath(stories, 'storytelling').steps;
+    expect(steps.map((s) => s.stories.map((x) => x.id))).toEqual([
+      ['talk-1', 'talk-2'],
+      ['talk-3'],
+    ]);
+    expect(buildReadingPath(stories, 'everyday').steps).toHaveLength(1);
+  });
+
   it('links a story to the tab it belongs to', () => {
     expect(storyPath({ id: 'a', unitId: 'tech-company' })).toBe('/it-stories/a');
+    expect(storyPath({ id: 'c', unitId: 'storytelling' })).toBe('/storytelling/c');
     expect(storyPath({ id: 'b', unitId: 'work' })).toBe('/stories/b');
   });
 

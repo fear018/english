@@ -1,0 +1,681 @@
+{
+ "id": "the-wrong-tool",
+ "paragraphs": [
+  [
+   {
+    "text": "If you ask me who had the biggest influence on my life, I won't say a famous person.",
+    "ru": "Если вы спросите, кто больше всех повлиял на мою жизнь, я не назову никого знаменитого.",
+    "words": {
+     "if": "если",
+     "you": "вы",
+     "ask": "спросите",
+     "me": "мне",
+     "who": "кто",
+     "had": "(вспом. глагол)",
+     "biggest": "самое большое",
+     "influence": "влияние",
+     "on": "на",
+     "my": "мой",
+     "life": "жизнь",
+     "i": "я",
+     "won't": "не",
+     "say": "назову",
+     "famous": "знаменитого",
+     "person": "человека"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'll say my grandfather, and a broken radio.",
+    "ru": "Я назову дедушку и сломанное радио.",
+    "words": {
+     "i'll": "я",
+     "say": "назову",
+     "my": "мой",
+     "grandfather": "дедушка",
+     "and": "и",
+     "broken": "сломанное",
+     "radio": "радио"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "He worked at a factory his whole life, and in the evenings he fixed things for the whole street.",
+    "ru": "Он всю жизнь работал на заводе, а по вечерам чинил вещи для всей улицы.",
+    "words": {
+     "he": "он",
+     "worked": "работал",
+     "at": "на",
+     "factory": "завод",
+     "his": "его",
+     "whole": "всю",
+     "life": "жизнь",
+     "and": "а",
+     "in": "на",
+     "evenings": "вечерам",
+     "fixed": "чинил",
+     "things": "вещи",
+     "for": "для",
+     "street": "улицы"
+    },
+    "phrases": [
+     {
+      "text": "his whole life",
+      "ru": "всю жизнь"
+     }
+    ]
+   },
+   {
+    "text": "Radios, clocks, hair dryers, anything.",
+    "ru": "Радиоприёмники, часы, фены, что угодно.",
+    "words": {
+     "radios": "радиоприёмники",
+     "clocks": "часы",
+     "hair": "волос",
+     "dryers": "фены",
+     "anything": "что угодно"
+    },
+    "phrases": [
+     {
+      "text": "hair dryers",
+      "ru": "фены"
+     }
+    ]
+   },
+   {
+    "text": "His kitchen table always looked like somebody had dropped a robot on it.",
+    "ru": "Его кухонный стол всегда выглядел так, будто на него уронили робота.",
+    "words": {
+     "his": "его",
+     "kitchen": "кухонный",
+     "table": "стол",
+     "always": "всегда",
+     "looked": "выглядел",
+     "like": "будто",
+     "somebody": "кто-то",
+     "had": "(вспом. глагол)",
+     "dropped": "уронили",
+     "robot": "робота",
+     "on": "на",
+     "it": "его"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "When I was nine, I broke his favorite radio.",
+    "ru": "Когда мне было девять, я сломал его любимое радио.",
+    "words": {
+     "when": "когда",
+     "i": "я",
+     "was": "было",
+     "nine": "девять",
+     "broke": "сломал",
+     "his": "его",
+     "favorite": "любимое",
+     "radio": "радио"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I wanted to see where the voices came from, so I opened it with a butter knife.",
+    "ru": "Я хотел посмотреть, откуда берутся голоса, и открыл его ножом для масла.",
+    "words": {
+     "i": "я",
+     "wanted": "хотел",
+     "to": "(частица)",
+     "see": "посмотреть",
+     "where": "откуда",
+     "voices": "голоса",
+     "came": "берутся",
+     "from": "откуда",
+     "so": "так",
+     "opened": "открыл",
+     "it": "его",
+     "with": "с",
+     "butter": "масла",
+     "knife": "ножом"
+    },
+    "phrases": [
+     {
+      "text": "came from",
+      "ru": "берутся"
+     },
+     {
+      "text": "butter knife",
+      "ru": "нож для масла"
+     }
+    ]
+   },
+   {
+    "text": "Then I heard his steps, and I swear my heart stopped.",
+    "ru": "Потом я услышал его шаги, и клянусь, у меня остановилось сердце.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "heard": "услышал",
+     "his": "его",
+     "steps": "шаги",
+     "and": "и",
+     "swear": "клянусь",
+     "my": "мой",
+     "heart": "сердце",
+     "stopped": "остановилось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was sure he'd yell.",
+    "ru": "Я был уверен, что он закричит.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "sure": "уверен",
+     "he'd": "он",
+     "yell": "закричит"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "He looked at the radio, he looked at the knife, and he said, \"Wrong tool.\"",
+    "ru": "Он посмотрел на радио, посмотрел на нож и сказал: «Не тот инструмент».",
+    "words": {
+     "he": "он",
+     "looked": "посмотрел",
+     "at": "на",
+     "radio": "радио",
+     "knife": "нож",
+     "and": "и",
+     "said": "сказал",
+     "wrong": "не тот",
+     "tool": "инструмент"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Then he went and got me a screwdriver.",
+    "ru": "А потом пошёл и принёс мне отвёртку.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "went": "пошёл",
+     "and": "и",
+     "got": "принёс",
+     "me": "мне",
+     "screwdriver": "отвёртка"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "We spent the whole weekend on it.",
+    "ru": "Мы потратили на него все выходные.",
+    "words": {
+     "we": "мы",
+     "spent": "потратили",
+     "whole": "всё",
+     "weekend": "выходные",
+     "on": "на",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He wouldn't fix it for me.",
+    "ru": "Чинить за меня он отказывался.",
+    "words": {
+     "he": "он",
+     "wouldn't": "отказывался",
+     "fix": "чинить",
+     "it": "он",
+     "for": "за",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every time I asked, \"Is this right?\" he'd say, \"I don't know.",
+    "ru": "Каждый раз, когда я спрашивал: «Так правильно?», он отвечал: «Не знаю.",
+    "words": {
+     "every": "каждый",
+     "time": "раз",
+     "i": "я",
+     "asked": "спрашивал",
+     "is": "(вспом. глагол)",
+     "this": "это",
+     "right": "правильно",
+     "he'd": "он",
+     "say": "говорил",
+     "don't": "не",
+     "know": "знаю"
+    },
+    "phrases": [
+     {
+      "text": "every time",
+      "ru": "каждый раз"
+     }
+    ]
+   },
+   {
+    "text": "What do you think?\"",
+    "ru": "А ты как думаешь?»",
+    "words": {
+     "what": "как",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "think": "думаешь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It drove me crazy!",
+    "ru": "Меня это сводило с ума!",
+    "words": {
+     "it": "это",
+     "drove": "сводило",
+     "me": "меня",
+     "crazy": "с ума"
+    },
+    "phrases": [
+     {
+      "text": "drove me crazy",
+      "ru": "сводило меня с ума"
+     }
+    ]
+   },
+   {
+    "text": "I was nine, I just wanted the answer.",
+    "ru": "Мне было девять, я просто хотел ответ.",
+    "words": {
+     "i": "я",
+     "was": "было",
+     "nine": "девять",
+     "just": "просто",
+     "wanted": "хотел",
+     "answer": "ответ"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But on Sunday night, the thing suddenly started playing some old love song, and my grandmother came in and danced with him right there in the kitchen.",
+    "ru": "Но в воскресенье вечером радио вдруг заиграло какую-то старую песню о любви, и бабушка вошла и стала танцевать с ним прямо на кухне.",
+    "words": {
+     "but": "но",
+     "on": "на",
+     "sunday": "воскресенье",
+     "night": "вечером",
+     "thing": "штука",
+     "suddenly": "вдруг",
+     "started": "стала",
+     "playing": "играть",
+     "some": "какую-то",
+     "old": "старую",
+     "love": "любви",
+     "song": "песню",
+     "and": "и",
+     "my": "мой",
+     "grandmother": "бабушка",
+     "came": "вошла",
+     "in": "в",
+     "danced": "танцевать",
+     "with": "с",
+     "him": "ему",
+     "right": "прямо",
+     "there": "там",
+     "kitchen": "кухне"
+    },
+    "phrases": [
+     {
+      "text": "right there",
+      "ru": "прямо там"
+     }
+    ]
+   },
+   {
+    "text": "I've never been so proud in my life.",
+    "ru": "Никогда в жизни я так не гордился.",
+    "words": {
+     "i've": "я",
+     "never": "никогда",
+     "been": "(вспом. глагол)",
+     "so": "так",
+     "proud": "гордился",
+     "in": "в",
+     "my": "мой",
+     "life": "жизни"
+    },
+    "phrases": [
+     {
+      "text": "in my life",
+      "ru": "в жизни"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It took me about twenty years to understand what he was doing.",
+    "ru": "Мне понадобилось лет двадцать, чтобы понять, что он делал.",
+    "words": {
+     "it": "он",
+     "took": "понадобилось",
+     "me": "мне",
+     "about": "о",
+     "twenty": "двадцать",
+     "years": "лет",
+     "to": "чтобы",
+     "understand": "понять",
+     "what": "что",
+     "he": "он",
+     "was": "был",
+     "doing": "делал"
+    },
+    "phrases": [
+     {
+      "text": "it took me",
+      "ru": "мне понадобилось"
+     }
+    ]
+   },
+   {
+    "text": "He knew exactly what was wrong with that radio.",
+    "ru": "Он точно знал, что с этим радио не так.",
+    "words": {
+     "he": "он",
+     "knew": "знал",
+     "exactly": "точно",
+     "what": "что",
+     "was": "был",
+     "wrong": "не так",
+     "with": "с",
+     "that": "что",
+     "radio": "радио"
+    },
+    "phrases": [
+     {
+      "text": "wrong with",
+      "ru": "не так с"
+     }
+    ]
+   },
+   {
+    "text": "He could've fixed it in ten minutes.",
+    "ru": "Он мог бы починить его за десять минут.",
+    "words": {
+     "he": "он",
+     "could've": "мог бы",
+     "fixed": "починить",
+     "it": "его",
+     "in": "за",
+     "ten": "десять",
+     "minutes": "минут"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He gave me a whole weekend instead, because he thought my curiosity was worth more than his radio.",
+    "ru": "А вместо этого подарил мне целые выходные, потому что считал, что моё любопытство дороже его радио.",
+    "words": {
+     "he": "он",
+     "gave": "подарил",
+     "me": "мне",
+     "whole": "целые",
+     "weekend": "выходные",
+     "instead": "вместо",
+     "because": "потому что",
+     "thought": "считал",
+     "my": "моё",
+     "curiosity": "любопытство",
+     "was": "(вспом. глагол)",
+     "worth": "стоит",
+     "more": "больше",
+     "than": "чем",
+     "his": "его",
+     "radio": "радио"
+    },
+    "phrases": [
+     {
+      "text": "worth more than",
+      "ru": "дороже, чем"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I work with young engineers now, and sometimes one of them comes to me with a problem I can solve in two minutes.",
+    "ru": "Сейчас я работаю с молодыми инженерами, и иногда кто-то из них приходит ко мне с проблемой, которую я могу решить за две минуты.",
+    "words": {
+     "i": "я",
+     "work": "работаю",
+     "with": "с",
+     "young": "молодыми",
+     "engineers": "инженерами",
+     "now": "сейчас",
+     "and": "и",
+     "sometimes": "иногда",
+     "one": "один",
+     "of": "из",
+     "them": "них",
+     "comes": "приходит",
+     "to": "(частица)",
+     "me": "мне",
+     "problem": "проблемой",
+     "can": "могу",
+     "solve": "решить",
+     "in": "за",
+     "two": "две",
+     "minutes": "минуты"
+    },
+    "phrases": [
+     {
+      "text": "one of them",
+      "ru": "кто-то из них"
+     }
+    ]
+   },
+   {
+    "text": "It's so tempting to just say, \"Move over.\"",
+    "ru": "Так и хочется просто сказать: «Подвинься».",
+    "words": {
+     "it's": "просто",
+     "so": "так",
+     "tempting": "соблазнительно",
+     "to": "(частица)",
+     "just": "просто",
+     "say": "сказать",
+     "move": "подвинься",
+     "over": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "move over",
+      "ru": "подвинься"
+     }
+    ]
+   },
+   {
+    "text": "But I try to sit on my hands and ask, \"What do you think?\"",
+    "ru": "Но я стараюсь сдержаться и спрашиваю: «А ты как думаешь?»",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "try": "стараюсь",
+     "to": "(частица)",
+     "sit": "сесть",
+     "on": "на",
+     "my": "мой",
+     "hands": "руках",
+     "and": "и",
+     "ask": "спрашиваю",
+     "what": "как",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "think": "думаешь"
+    },
+    "phrases": [
+     {
+      "text": "sit on my hands",
+      "ru": "сдержаться, не вмешиваться"
+     }
+    ]
+   },
+   {
+    "text": "They hate it.",
+    "ru": "Они это ненавидят.",
+    "words": {
+     "they": "они",
+     "hate": "ненавидят",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I can see it in their faces, and it always makes me smile.",
+    "ru": "Я вижу это по их лицам, и это всегда вызывает у меня улыбку.",
+    "words": {
+     "i": "я",
+     "can": "вижу",
+     "see": "вижу",
+     "it": "это",
+     "in": "по",
+     "their": "их",
+     "faces": "лицах",
+     "and": "и",
+     "always": "всегда",
+     "makes": "заставляет",
+     "me": "меня",
+     "smile": "улыбку"
+    },
+    "phrases": [
+     {
+      "text": "makes me smile",
+      "ru": "вызывает у меня улыбку"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "He died four years ago.",
+    "ru": "Он умер четыре года назад.",
+    "words": {
+     "he": "он",
+     "died": "умер",
+     "four": "четыре",
+     "years": "года",
+     "ago": "назад"
+    },
+    "phrases": []
+   },
+   {
+    "text": "People told me the grief would pass, and it did get quieter.",
+    "ru": "Мне говорили, что горе пройдёт, и оно правда стало тише.",
+    "words": {
+     "people": "люди",
+     "told": "говорили",
+     "me": "мне",
+     "grief": "горе",
+     "would": "(вспом. глагол)",
+     "pass": "пройдёт",
+     "and": "и",
+     "it": "оно",
+     "did": "(вспом. глагол)",
+     "get": "стало",
+     "quieter": "тише"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But it comes back at funny moments, like when I hold a screwdriver.",
+    "ru": "Но оно возвращается в странные моменты, например когда я держу отвёртку.",
+    "words": {
+     "but": "но",
+     "it": "оно",
+     "comes": "возвращается",
+     "back": "в",
+     "at": "в",
+     "funny": "странные",
+     "moments": "моменты",
+     "like": "например",
+     "when": "когда",
+     "i": "я",
+     "hold": "держу",
+     "screwdriver": "отвёртка"
+    },
+    "phrases": [
+     {
+      "text": "comes back",
+      "ru": "возвращается"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I have the radio now.",
+    "ru": "Теперь радио у меня.",
+    "words": {
+     "i": "у меня",
+     "have": "у",
+     "radio": "радио",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's on my desk, and it only gets one station.",
+    "ru": "Оно стоит у меня на столе и ловит только одну станцию.",
+    "words": {
+     "it's": "оно",
+     "on": "на",
+     "my": "мой",
+     "desk": "столе",
+     "and": "и",
+     "it": "оно",
+     "only": "только",
+     "gets": "на",
+     "one": "одну",
+     "station": "станция"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I could probably fix that.",
+    "ru": "Наверное, я мог бы это починить.",
+    "words": {
+     "i": "я",
+     "could": "мог",
+     "probably": "наверное",
+     "fix": "починить",
+     "that": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I kind of don't want to.",
+    "ru": "Но мне как-то не хочется.",
+    "words": {
+     "i": "мне",
+     "kind": "как-то",
+     "of": "(частица)",
+     "don't": "не",
+     "want": "хочется",
+     "to": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "как-то"
+     }
+    ]
+   }
+  ]
+ ]
+}
