@@ -1,0 +1,766 @@
+{
+ "id": "lucky-number-seven",
+ "paragraphs": [
+  [
+   {
+    "text": "The worst thing that can happen to you in a casino is to win.",
+    "ru": "Худшее, что может случиться с тобой в казино, — это выиграть.",
+    "words": {
+     "worst": "худшее",
+     "thing": "что",
+     "that": "это",
+     "can": "может",
+     "happen": "случиться",
+     "to": "в",
+     "you": "ты",
+     "in": "в",
+     "casino": "казино",
+     "is": "это",
+     "win": "выиграть"
+    },
+    "phrases": [
+     {
+      "text": "happen to",
+      "ru": "случиться с"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I was twenty-five, in Las Vegas with four friends, and I'd never been into gambling.",
+    "ru": "Мне было двадцать пять, я был в Лас-Вегасе с четырьмя друзьями и никогда не увлекался азартными играми.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "twenty-five": "двадцать пять",
+     "in": "в",
+     "las": "Лас",
+     "vegas": "Вегас",
+     "with": "с",
+     "four": "четырьмя",
+     "friends": "друзьями",
+     "and": "и",
+     "i'd": "я",
+     "never": "никогда",
+     "been": "было",
+     "into": "в",
+     "gambling": "азартные игры"
+    },
+    "phrases": [
+     {
+      "text": "been into",
+      "ru": "увлекался"
+     }
+    ]
+   },
+   {
+    "text": "I put twenty dollars on number seven, because seven is a nice number.",
+    "ru": "Я поставил двадцать долларов на семёрку, потому что семь — хорошее число.",
+    "words": {
+     "i": "я",
+     "put": "поставил",
+     "twenty": "двадцать",
+     "dollars": "долларов",
+     "on": "на",
+     "number": "число",
+     "seven": "семь",
+     "because": "потому что",
+     "is": "(вспом. глагол)",
+     "nice": "хорошее"
+    },
+    "phrases": [
+     {
+      "text": "put twenty dollars on",
+      "ru": "поставил двадцать долларов на"
+     }
+    ]
+   },
+   {
+    "text": "And seven came up.",
+    "ru": "И выпала семёрка.",
+    "words": {
+     "and": "и",
+     "seven": "семёрка",
+     "came": "выпала",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "came up",
+      "ru": "выпала"
+     }
+    ]
+   },
+   {
+    "text": "I won more than four hundred dollars after paying for everybody's drinks.",
+    "ru": "Я выиграл больше четырёхсот долларов, и это после того, как угостил всех выпивкой.",
+    "words": {
+     "i": "я",
+     "won": "выиграл",
+     "more": "больше",
+     "than": "чем",
+     "four": "четырёхсот",
+     "hundred": "сот",
+     "dollars": "долларов",
+     "after": "после",
+     "paying": "оплаты",
+     "for": "для",
+     "everybody's": "всех",
+     "drinks": "напитков"
+    },
+    "phrases": [
+     {
+      "text": "more than",
+      "ru": "больше чем"
+     },
+     {
+      "text": "paying for",
+      "ru": "заплатив за"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Now, a normal person says, \"Wow, what a coincidence,\" and goes to bed.",
+    "ru": "Нормальный человек говорит: «Надо же, какое совпадение», — и идёт спать.",
+    "words": {
+     "now": "же",
+     "normal": "нормальный",
+     "person": "человек",
+     "says": "говорит",
+     "wow": "надо же",
+     "what": "какое",
+     "coincidence": "совпадение",
+     "and": "и",
+     "goes": "идёт",
+     "to": "(частица)",
+     "bed": "спать"
+    },
+    "phrases": [
+     {
+      "text": "goes to bed",
+      "ru": "идёт спать"
+     }
+    ]
+   },
+   {
+    "text": "I went back to the hotel and drew a chart.",
+    "ru": "А я вернулся в отель и нарисовал график.",
+    "words": {
+     "i": "я",
+     "went": "вернулся",
+     "back": "в",
+     "to": "в",
+     "hotel": "отель",
+     "and": "и",
+     "drew": "нарисовал",
+     "chart": "график"
+    },
+    "phrases": [
+     {
+      "text": "went back",
+      "ru": "вернулся"
+     }
+    ]
+   },
+   {
+    "text": "I'm a programmer, you see.",
+    "ru": "Я же, понимаете, программист.",
+    "words": {
+     "i'm": "я",
+     "programmer": "программист",
+     "you": "ты",
+     "see": "видите ли"
+    },
+    "phrases": [
+     {
+      "text": "you see",
+      "ru": "понимаете"
+     }
+    ]
+   },
+   {
+    "text": "I know what probability is, I passed an exam in it!",
+    "ru": "Я знаю, что такое вероятность, я сдавал по ней экзамен!",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "what": "что",
+     "probability": "вероятность",
+     "is": "(вспом. глагол)",
+     "passed": "сдал",
+     "exam": "экзамен",
+     "in": "по",
+     "it": "ней"
+    },
+    "phrases": [
+     {
+      "text": "passed an exam",
+      "ru": "сдал экзамен"
+     }
+    ]
+   },
+   {
+    "text": "But at two in the morning I was utterly sure that I'd noticed something about that table that nobody had noticed in seventy years.",
+    "ru": "Но в два часа ночи я был совершенно уверен, что заметил в этом столе что-то, чего никто не замечал семьдесят лет.",
+    "words": {
+     "but": "но",
+     "at": "в",
+     "two": "два",
+     "in": "в",
+     "morning": "ночи",
+     "i": "я",
+     "was": "был",
+     "utterly": "совершенно",
+     "sure": "уверен",
+     "that": "что",
+     "i'd": "я",
+     "noticed": "заметил",
+     "something": "что-то",
+     "about": "о",
+     "table": "столе",
+     "nobody": "никто",
+     "had": "был",
+     "seventy": "семьдесят",
+     "years": "лет"
+    },
+    "phrases": [
+     {
+      "text": "two in the morning",
+      "ru": "два часа ночи"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The next day my system and I went downstairs.",
+    "ru": "На следующий день мы с моей системой спустились вниз.",
+    "words": {
+     "next": "следующий",
+     "day": "день",
+     "my": "мой",
+     "system": "системой",
+     "and": "и",
+     "i": "я",
+     "went": "спустились",
+     "downstairs": "вниз"
+    },
+    "phrases": [
+     {
+      "text": "the next day",
+      "ru": "на следующий день"
+     },
+     {
+      "text": "went downstairs",
+      "ru": "спустились вниз"
+     }
+    ]
+   },
+   {
+    "text": "By noon the four hundred was gone.",
+    "ru": "К полудню четырёхсот не стало.",
+    "words": {
+     "by": "к",
+     "noon": "полудню",
+     "four": "четырёхсот",
+     "hundred": "сотни",
+     "was": "стало",
+     "gone": "потрачены"
+    },
+    "phrases": [
+     {
+      "text": "was gone",
+      "ru": "исчезли"
+     }
+    ]
+   },
+   {
+    "text": "By three, so was my surplus for the trip, the money I'd saved to indulge myself with one really good dinner.",
+    "ru": "К трём не стало и излишка на поездку, денег, которые я отложил, чтобы побаловать себя одним по-настоящему хорошим ужином.",
+    "words": {
+     "by": "к",
+     "three": "трём",
+     "so": "чтобы",
+     "was": "стало",
+     "my": "мой",
+     "surplus": "излишек",
+     "for": "на",
+     "trip": "поездку",
+     "money": "денег",
+     "i'd": "я",
+     "saved": "отложил",
+     "to": "к",
+     "indulge": "побаловать себя",
+     "myself": "себя",
+     "with": "с",
+     "one": "одним",
+     "really": "по-настоящему",
+     "good": "хорошим",
+     "dinner": "ужином"
+    },
+    "phrases": [
+     {
+      "text": "indulge myself",
+      "ru": "побаловать себя"
+     },
+     {
+      "text": "so was",
+      "ru": "не стало и"
+     }
+    ]
+   },
+   {
+    "text": "And the crazy part is that every time I lost, I felt closer.",
+    "ru": "И самое безумное: с каждым проигрышем мне казалось, что я всё ближе.",
+    "words": {
+     "and": "и",
+     "crazy": "безумное",
+     "part": "мне",
+     "is": "(вспом. глагол)",
+     "that": "что",
+     "every": "все",
+     "time": "раз",
+     "i": "я",
+     "lost": "проигрышем",
+     "felt": "казалось",
+     "closer": "ближе"
+    },
+    "phrases": [
+     {
+      "text": "every time",
+      "ru": "каждый раз"
+     },
+     {
+      "text": "the crazy part is",
+      "ru": "самое безумное"
+     }
+    ]
+   },
+   {
+    "text": "Somehow the losses never made me doubt the system, they only made me doubt the chair.",
+    "ru": "Почему-то проигрыши не заставляли меня сомневаться в системе, только в стуле.",
+    "words": {
+     "somehow": "почему-то",
+     "losses": "проигрыши",
+     "never": "не",
+     "made": "заставляли",
+     "me": "меня",
+     "doubt": "сомневаться",
+     "system": "системе",
+     "they": "они",
+     "only": "только",
+     "chair": "стуле"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I actually changed chairs.",
+    "ru": "Я и правда сменил стул.",
+    "words": {
+     "i": "я",
+     "actually": "и правда",
+     "changed": "сменил",
+     "chairs": "стул"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "There was an old man next to me with a paper envelope.",
+    "ru": "Рядом со мной сидел старик с бумажным конвертом.",
+    "words": {
+     "there": "там",
+     "was": "сидел",
+     "old": "старик",
+     "man": "старик",
+     "next": "рядом",
+     "to": "(частица)",
+     "me": "мне",
+     "with": "с",
+     "paper": "бумажным",
+     "envelope": "конверт"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   },
+   {
+    "text": "He'd take out one bill, lose it, smile, and take out the next one.",
+    "ru": "Он доставал купюру, проигрывал её, улыбался и доставал следующую.",
+    "words": {
+     "he'd": "он",
+     "take": "доставал",
+     "out": "(частица)",
+     "one": "один",
+     "bill": "купюру",
+     "lose": "проигрывал",
+     "it": "её",
+     "smile": "улыбался",
+     "and": "и",
+     "next": "следующую"
+    },
+    "phrases": [
+     {
+      "text": "take out",
+      "ru": "доставал"
+     }
+    ]
+   },
+   {
+    "text": "When the envelope was empty, he stood up and put on his hat.",
+    "ru": "Когда конверт опустел, он встал и надел шляпу.",
+    "words": {
+     "when": "когда",
+     "envelope": "конверт",
+     "was": "(вспом. глагол)",
+     "empty": "пуст",
+     "he": "он",
+     "stood": "встал",
+     "up": "встал",
+     "and": "и",
+     "put": "надел",
+     "on": "на",
+     "his": "его",
+     "hat": "шляпу"
+    },
+    "phrases": [
+     {
+      "text": "stood up",
+      "ru": "встал"
+     },
+     {
+      "text": "put on",
+      "ru": "надел"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"You're not tempted to go get more?\" He said, \"Son, I paid sixty dollars to sit with people for three hours.",
+    "ru": "Я спросил: «Вас не тянет пойти взять ещё?» Он сказал: «Сынок, я заплатил шестьдесят долларов, чтобы три часа посидеть с людьми.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "you're": "ты",
+     "not": "не",
+     "tempted": "искушать",
+     "to": "(частица)",
+     "go": "не",
+     "get": "взять",
+     "more": "ещё",
+     "he": "он",
+     "son": "сынок",
+     "paid": "заплатил",
+     "sixty": "шестьдесят",
+     "dollars": "долларов",
+     "sit": "посидеть",
+     "with": "с",
+     "people": "людьми",
+     "for": "для",
+     "three": "три",
+     "hours": "часа"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What did you pay for?\"",
+    "ru": "А ты за что заплатил?»",
+    "words": {
+     "what": "что",
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "pay": "заплатил",
+     "for": "за"
+    },
+    "phrases": [
+     {
+      "text": "pay for",
+      "ru": "заплатил за"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I had no idea what to say.",
+    "ru": "Я понятия не имел, что ответить.",
+    "words": {
+     "i": "я",
+     "had": "было",
+     "no": "не",
+     "idea": "понятия",
+     "what": "что",
+     "to": "(частица)",
+     "say": "ответить"
+    },
+    "phrases": [
+     {
+      "text": "had no idea",
+      "ru": "понятия не имел"
+     }
+    ]
+   },
+   {
+    "text": "I'd paid to feel like a genius, I guess.",
+    "ru": "Видимо, я заплатил за то, чтобы почувствовать себя гением.",
+    "words": {
+     "i'd": "я",
+     "paid": "заплатил",
+     "to": "чтобы",
+     "feel": "почувствовать",
+     "like": "себя",
+     "genius": "гений",
+     "i": "я",
+     "guess": "видимо"
+    },
+    "phrases": [
+     {
+      "text": "feel like",
+      "ru": "почувствовать себя"
+     },
+     {
+      "text": "i guess",
+      "ru": "видимо"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'm not against an occasional game.",
+    "ru": "Я не против сыграть изредка.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "against": "против",
+     "occasional": "случайный, редкий",
+     "game": "игры"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If it's your envelope and you can laugh when it's empty, great.",
+    "ru": "Если это твой конверт и ты можешь смеяться, когда он пуст, отлично.",
+    "words": {
+     "if": "если",
+     "it's": "это",
+     "your": "твой",
+     "envelope": "конверт",
+     "and": "и",
+     "you": "ты",
+     "can": "можешь",
+     "laugh": "смеяться",
+     "when": "когда",
+     "empty": "пуст",
+     "great": "отлично"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I do think these places are built on one irrational little voice that never ceases to whisper, \"You're different.\"",
+    "ru": "Но я правда считаю, что такие места держатся на одном иррациональном голоске, который не перестаёт шептать: «Ты особенный».",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "do": "(вспом. глагол)",
+     "think": "считаю",
+     "these": "такие",
+     "places": "места",
+     "are": "(вспом. глагол)",
+     "built": "построены",
+     "on": "на",
+     "one": "один",
+     "irrational": "иррациональный",
+     "little": "маленьком",
+     "voice": "голоске",
+     "that": "что",
+     "never": "не",
+     "ceases": "перестаёт",
+     "to": "на",
+     "whisper": "шептать",
+     "you're": "ты",
+     "different": "особенный"
+    },
+    "phrases": [
+     {
+      "text": "built on",
+      "ru": "построены на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "And that voice doesn't live only in Vegas.",
+    "ru": "И живёт этот голос не только в Вегасе.",
+    "words": {
+     "and": "и",
+     "that": "это",
+     "voice": "голос",
+     "doesn't": "не",
+     "live": "живёт",
+     "only": "только",
+     "in": "в",
+     "vegas": "Вегас"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I've heard it at work, when a project went well and I decided it was all because of me.",
+    "ru": "Я слышал его на работе, когда проект удался и я решил, что всё это благодаря мне.",
+    "words": {
+     "i've": "я",
+     "heard": "слышал",
+     "it": "это",
+     "at": "на",
+     "work": "работе",
+     "when": "когда",
+     "project": "проект",
+     "went": "прошёл",
+     "well": "хорошо",
+     "and": "и",
+     "i": "я",
+     "decided": "решил",
+     "was": "был",
+     "all": "все",
+     "because": "потому что",
+     "of": "(частица)",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "went well",
+      "ru": "удался"
+     },
+     {
+      "text": "because of",
+      "ru": "благодаря"
+     }
+    ]
+   },
+   {
+    "text": "I've heard it from friends who bought some stock in a good year and started giving everybody advice.",
+    "ru": "Я слышал его от друзей, которые в удачный год купили какие-то акции и начали всем давать советы.",
+    "words": {
+     "i've": "я",
+     "heard": "слышал",
+     "it": "его",
+     "from": "от",
+     "friends": "друзей",
+     "who": "которые",
+     "bought": "купили",
+     "some": "какие-то",
+     "stock": "акции (stock options — опционы)",
+     "in": "в",
+     "good": "удачный",
+     "year": "год",
+     "and": "и",
+     "started": "начали",
+     "giving": "от",
+     "everybody": "всем",
+     "advice": "советы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When you fail, you look for reasons.",
+    "ru": "Когда проигрываешь, ищешь причины.",
+    "words": {
+     "when": "когда",
+     "you": "ты",
+     "fail": "проигрываешь",
+     "look": "ищешь",
+     "for": "для",
+     "reasons": "причины"
+    },
+    "phrases": [
+     {
+      "text": "look for",
+      "ru": "ищешь"
+     }
+    ]
+   },
+   {
+    "text": "When you win, you should look twice as hard.",
+    "ru": "Когда выигрываешь, искать надо вдвое усерднее.",
+    "words": {
+     "when": "когда",
+     "you": "ты",
+     "win": "выигрываешь",
+     "should": "надо",
+     "look": "искать",
+     "twice": "вдвое",
+     "as": "когда",
+     "hard": "усерднее"
+    },
+    "phrases": [
+     {
+      "text": "twice as hard",
+      "ru": "вдвое усерднее"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I still have the chart, with all my arrows and circles.",
+    "ru": "Этот график у меня сохранился, со всеми стрелками и кружками.",
+    "words": {
+     "i": "у меня",
+     "still": "всё ещё",
+     "have": "у",
+     "chart": "график",
+     "with": "со",
+     "all": "все",
+     "my": "мой",
+     "arrows": "стрелки",
+     "and": "и",
+     "circles": "(кругами)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's framed, and it hangs over my desk.",
+    "ru": "Он в рамке, висит над моим столом.",
+    "words": {
+     "it's": "он",
+     "framed": "в рамке",
+     "and": "и",
+     "it": "он",
+     "hangs": "висит",
+     "over": "над",
+     "my": "мой",
+     "desk": "столом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It cost me about six hundred dollars, so it's the most expensive picture I own.",
+    "ru": "Он обошёлся мне долларов в шестьсот, так что это самая дорогая картина, какая у меня есть.",
+    "words": {
+     "it": "это",
+     "cost": "обошёлся",
+     "me": "мне",
+     "about": "о",
+     "six": "шестьсот",
+     "hundred": "сот",
+     "dollars": "долларов",
+     "so": "так",
+     "it's": "это",
+     "most": "самая",
+     "expensive": "дорогая",
+     "picture": "картина",
+     "i": "мне",
+     "own": "есть"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

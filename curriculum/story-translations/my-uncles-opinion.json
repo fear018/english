@@ -1,0 +1,864 @@
+{
+ "id": "my-uncles-opinion",
+ "paragraphs": [
+  [
+   {
+    "text": "My uncle Victor and I have been arguing since 2012.",
+    "ru": "Мы с дядей Виктором спорим с 2012 года.",
+    "words": {
+     "my": "мой",
+     "uncle": "дядя",
+     "victor": "Виктор",
+     "and": "и",
+     "i": "я",
+     "have": "есть",
+     "been": "(вспом. глагол)",
+     "arguing": "спорим",
+     "since": "с"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It started with gas prices, and since then we've covered the planet, the schools, the army, and whether my generation knows how to hold a hammer.",
+    "ru": "Началось с цен на бензин, а с тех пор мы обсудили планету, школы, армию и то, умеет ли моё поколение держать молоток.",
+    "words": {
+     "it": "это",
+     "started": "началось",
+     "with": "с",
+     "gas": "бензин",
+     "prices": "цен",
+     "and": "и",
+     "since": "с",
+     "then": "потом",
+     "we've": "мы",
+     "covered": "обсудили",
+     "planet": "планету",
+     "schools": "школы",
+     "army": "армию",
+     "whether": "ли",
+     "my": "моё",
+     "generation": "поколение",
+     "knows": "умеет",
+     "how": "как",
+     "to": "на",
+     "hold": "держать",
+     "hammer": "молоток"
+    },
+    "phrases": [
+     {
+      "text": "since then",
+      "ru": "с тех пор"
+     },
+     {
+      "text": "started with",
+      "ru": "началось с"
+     }
+    ]
+   },
+   {
+    "text": "He thinks I'm a spoiled liberal kid with a laptop.",
+    "ru": "Он считает меня избалованным либеральным мальчишкой с ноутбуком.",
+    "words": {
+     "he": "он",
+     "thinks": "считает",
+     "i'm": "меня",
+     "spoiled": "избалованный",
+     "liberal": "либеральный",
+     "kid": "мальчишкой",
+     "with": "с",
+     "laptop": "ноутбуком"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I thought he got all his facts from a man who yells in a car.",
+    "ru": "А я считал, что все факты он берёт у мужика, который орёт в машине.",
+    "words": {
+     "i": "я",
+     "thought": "считал",
+     "he": "он",
+     "got": "берёт",
+     "all": "все",
+     "his": "его",
+     "facts": "факты",
+     "from": "из",
+     "man": "мужика",
+     "who": "который",
+     "yells": "орёт",
+     "in": "в",
+     "car": "машине"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "We were good at it, too.",
+    "ru": "И у нас хорошо получалось.",
+    "words": {
+     "we": "у нас",
+     "were": "были",
+     "good": "хорошо",
+     "at": "у",
+     "it": "это",
+     "too": "к тому же"
+    },
+    "phrases": [
+     {
+      "text": "good at",
+      "ru": "хороши в"
+     }
+    ]
+   },
+   {
+    "text": "He knew exactly how to provoke me.",
+    "ru": "Он точно знал, как меня спровоцировать.",
+    "words": {
+     "he": "он",
+     "knew": "знал",
+     "exactly": "точно",
+     "how": "как",
+     "to": "(частица)",
+     "provoke": "провоцировать",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He'd wait until my mouth was full and then say, \"So, how's the electric car revolution?\"",
+    "ru": "Он ждал, пока у меня будет полный рот, а потом говорил: «Ну, как там революция электромобилей?»",
+    "words": {
+     "he'd": "он",
+     "wait": "ждал",
+     "until": "пока",
+     "my": "мой",
+     "mouth": "рот",
+     "was": "был",
+     "full": "полный",
+     "and": "а",
+     "then": "потом",
+     "say": "говорил",
+     "so": "ну",
+     "how's": "как",
+     "electric": "электромобилей",
+     "car": "автомобилей",
+     "revolution": "революция"
+    },
+    "phrases": [
+     {
+      "text": "electric car",
+      "ru": "электромобиль"
+     }
+    ]
+   },
+   {
+    "text": "And there goes New Year's Eve.",
+    "ru": "И всё, прощай, Новый год.",
+    "words": {
+     "and": "и",
+     "there": "там",
+     "goes": "пропадает",
+     "new": "новый",
+     "year's": "год",
+     "eve": "канун"
+    },
+    "phrases": [
+     {
+      "text": "new year's eve",
+      "ru": "канун Нового года"
+     },
+     {
+      "text": "there goes",
+      "ru": "прощай"
+     }
+    ]
+   },
+   {
+    "text": "My cousins started sitting at the other end of the table, like people in the first row of a theater where the actors spit.",
+    "ru": "Кузены стали садиться на другой конец стола, как зрители первого ряда в театре, где актёры плюются.",
+    "words": {
+     "my": "мой",
+     "cousins": "двоюродные братья и сёстры",
+     "started": "стали",
+     "sitting": "садиться",
+     "at": "на",
+     "other": "другой",
+     "end": "конец",
+     "of": "(частица)",
+     "table": "стола",
+     "like": "как",
+     "people": "люди",
+     "in": "в",
+     "first": "первого",
+     "row": "ряда",
+     "theater": "театре",
+     "where": "где",
+     "actors": "актёры",
+     "spit": "плюются"
+    },
+    "phrases": [
+     {
+      "text": "the other end",
+      "ru": "другой конец"
+     },
+     {
+      "text": "first row",
+      "ru": "первый ряд"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Two years ago my aunt had had enough.",
+    "ru": "Два года назад у тёти лопнуло терпение.",
+    "words": {
+     "two": "два",
+     "years": "года",
+     "ago": "назад",
+     "my": "мой",
+     "aunt": "тёти",
+     "had": "у",
+     "enough": "достаточно"
+    },
+    "phrases": [
+     {
+      "text": "had had enough",
+      "ru": "с неё хватило"
+     }
+    ]
+   },
+   {
+    "text": "She picked up the chicken, the whole chicken, and said, \"Nobody eats until each of you can tell me what the other one thinks.",
+    "ru": "Она взяла курицу, целую курицу, и сказала: «Никто не ест, пока каждый из вас не расскажет мне, что думает другой.",
+    "words": {
+     "she": "она",
+     "picked": "взяла",
+     "up": "(частица)",
+     "chicken": "курицу",
+     "whole": "целую",
+     "and": "и",
+     "said": "сказала",
+     "nobody": "никто",
+     "eats": "ест",
+     "until": "пока",
+     "each": "каждый",
+     "of": "из",
+     "you": "вас",
+     "can": "не",
+     "tell": "расскажет",
+     "me": "мне",
+     "what": "что",
+     "other": "другой",
+     "one": "она",
+     "thinks": "думает"
+    },
+    "phrases": [
+     {
+      "text": "picked up",
+      "ru": "взяла"
+     },
+     {
+      "text": "each of you",
+      "ru": "каждый из вас"
+     }
+    ]
+   },
+   {
+    "text": "And he has to say, 'Yes, that's it.'\"",
+    "ru": "И он должен сказать: \"Да, именно так\"».",
+    "words": {
+     "and": "и",
+     "he": "он",
+     "has": "должен",
+     "to": "(частица)",
+     "say": "сказать",
+     "yes": "да",
+     "that's": "так",
+     "it": "он"
+    },
+    "phrases": [
+     {
+      "text": "has to",
+      "ru": "должен"
+     },
+     {
+      "text": "that's it",
+      "ru": "именно так"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I said, \"Easy.",
+    "ru": "Я сказал: «Легко.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "easy": "легко"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He thinks the past was perfect.\" My uncle said, \"No.\"",
+    "ru": "Он считает, что в прошлом всё было идеально». Дядя сказал: «Нет».",
+    "words": {
+     "he": "он",
+     "thinks": "считает",
+     "past": "прошлом",
+     "was": "было",
+     "perfect": "идеально",
+     "my": "мой",
+     "uncle": "дядя",
+     "said": "сказал",
+     "no": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I tried again, and it was no again, and the chicken was getting cold.",
+    "ru": "Я попробовал ещё раз, и снова «нет», а курица остывала.",
+    "words": {
+     "i": "я",
+     "tried": "попробовал",
+     "again": "снова",
+     "and": "и",
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "no": "нет",
+     "chicken": "курица",
+     "getting": "становилась",
+     "cold": "холодной"
+    },
+    "phrases": [
+     {
+      "text": "getting cold",
+      "ru": "остывала"
+     }
+    ]
+   },
+   {
+    "text": "On the fourth try I actually had to ask him a question.",
+    "ru": "С четвёртой попытки мне пришлось задать ему настоящий вопрос.",
+    "words": {
+     "on": "на",
+     "fourth": "четвёртой",
+     "try": "попытки",
+     "i": "мне",
+     "actually": "и правда",
+     "had": "пришлось",
+     "to": "(частица)",
+     "ask": "задать",
+     "him": "ему",
+     "question": "вопрос"
+    },
+    "phrases": [
+     {
+      "text": "on the fourth try",
+      "ru": "с четвёртой попытки"
+     },
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     }
+    ]
+   },
+   {
+    "text": "And he told me that when the factory closed, some smart young man in a suit had come to town and explained that it was good for the economy.",
+    "ru": "И он рассказал, что, когда закрылся завод, в город приехал умный молодой человек в костюме и объяснил, что это полезно для экономики.",
+    "words": {
+     "and": "и",
+     "he": "он",
+     "told": "рассказал",
+     "me": "мне",
+     "that": "это",
+     "when": "когда",
+     "factory": "завод",
+     "closed": "закрылся",
+     "some": "какой-то",
+     "smart": "умный",
+     "young": "молодой",
+     "man": "человек",
+     "in": "в",
+     "suit": "костюме",
+     "had": "(вспом. глагол)",
+     "come": "приехал",
+     "to": "в",
+     "town": "город",
+     "explained": "объяснил",
+     "it": "это",
+     "was": "был",
+     "good": "полезно",
+     "for": "для",
+     "economy": "экономики"
+    },
+    "phrases": [
+     {
+      "text": "good for",
+      "ru": "полезно для"
+     },
+     {
+      "text": "young man",
+      "ru": "молодой человек"
+     }
+    ]
+   },
+   {
+    "text": "\"I was forty-six,\" he said.",
+    "ru": "«Мне было сорок шесть, — сказал он.",
+    "words": {
+     "i": "мне",
+     "was": "было",
+     "forty-six": "сорок шесть",
+     "he": "он",
+     "said": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"He never asked me what I was good at.\"",
+    "ru": "— Он ни разу не спросил, что я умею».",
+    "words": {
+     "he": "он",
+     "never": "не",
+     "asked": "спросил",
+     "me": "мне",
+     "what": "что",
+     "i": "я",
+     "was": "был",
+     "good": "умею",
+     "at": "на"
+    },
+    "phrases": [
+     {
+      "text": "good at",
+      "ru": "хорош в"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "For twelve years I'd been fighting his arguments, and I'd never understood the premise.",
+    "ru": "Двенадцать лет я сражался с его доводами и ни разу не понял, из чего он исходит.",
+    "words": {
+     "for": "для",
+     "twelve": "двенадцать",
+     "years": "лет",
+     "i'd": "я",
+     "been": "(вспом. глагол)",
+     "fighting": "сражался с",
+     "his": "его",
+     "arguments": "доводы",
+     "and": "и",
+     "never": "не",
+     "understood": "понял",
+     "premise": "исходная мысль"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every time I opened my mouth, he heard the man in the suit.",
+    "ru": "Каждый раз, когда я открывал рот, он слышал того человека в костюме.",
+    "words": {
+     "every": "каждый",
+     "time": "раз",
+     "i": "я",
+     "opened": "открывал",
+     "my": "мой",
+     "mouth": "рот",
+     "he": "он",
+     "heard": "слышал",
+     "man": "человека",
+     "in": "в",
+     "suit": "костюме"
+    },
+    "phrases": [
+     {
+      "text": "every time",
+      "ru": "каждый раз"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I don't want to make this too sweet.",
+    "ru": "Не хочу, чтобы вышло слишком сладко.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "want": "хочу",
+     "to": "чтобы",
+     "make": "делать",
+     "this": "это",
+     "too": "слишком",
+     "sweet": "сладко"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I still think he's wrong about a lot, and some things aren't just opinions, they hurt real people.",
+    "ru": "Я по-прежнему думаю, что он во многом неправ, а некоторые вещи не просто мнения, от них страдают живые люди.",
+    "words": {
+     "i": "я",
+     "still": "по-прежнему",
+     "think": "думаю",
+     "he's": "он",
+     "wrong": "неправ",
+     "about": "о",
+     "lot": "многом",
+     "and": "а",
+     "some": "некоторые",
+     "things": "вещи",
+     "aren't": "не",
+     "just": "просто",
+     "opinions": "мнения",
+     "they": "они",
+     "hurt": "ранят",
+     "real": "живых",
+     "people": "люди"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "многое"
+     },
+     {
+      "text": "wrong about",
+      "ru": "неправ насчёт"
+     }
+    ]
+   },
+   {
+    "text": "I'm not going to concede that the Earth is doing fine.",
+    "ru": "Я не собираюсь признавать, что с Землёй всё в порядке.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "going": "собираюсь",
+     "to": "в",
+     "concede": "признать",
+     "that": "что",
+     "earth": "Земля",
+     "is": "(вспом. глагол)",
+     "doing": "поживает",
+     "fine": "в порядке"
+    },
+    "phrases": [
+     {
+      "text": "going to",
+      "ru": "собираюсь"
+     },
+     {
+      "text": "doing fine",
+      "ru": "в порядке"
+     }
+    ]
+   },
+   {
+    "text": "But there's a difference between anger and contempt.",
+    "ru": "Но между злостью и презрением есть разница.",
+    "words": {
+     "but": "но",
+     "there's": "есть",
+     "difference": "разница",
+     "between": "между",
+     "anger": "злость",
+     "and": "и",
+     "contempt": "презрение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Anger says, \"You're wrong.\" Contempt says, \"You're irrelevant,\" and nobody has ever been persuaded by that, not once in history.",
+    "ru": "Злость говорит: «Ты неправ». Презрение говорит: «Ты не в счёт», — и этим ещё никого никогда не убедили, ни разу в истории.",
+    "words": {
+     "anger": "злость",
+     "says": "говорит",
+     "you're": "ты",
+     "wrong": "неправ",
+     "contempt": "презрение",
+     "irrelevant": "не относящийся к делу",
+     "and": "и",
+     "nobody": "никого",
+     "has": "(вспом. глагол)",
+     "ever": "никогда",
+     "been": "(вспом. глагол)",
+     "persuaded": "убедили",
+     "by": "к",
+     "that": "этим",
+     "not": "не",
+     "once": "ни разу",
+     "in": "в",
+     "history": "истории"
+    },
+    "phrases": [
+     {
+      "text": "not once",
+      "ru": "ни разу"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I think that's what's broken right now, way more than politics.",
+    "ru": "По-моему, сейчас сломано именно это, а вовсе не политика.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "that's": "это",
+     "what's": "что",
+     "broken": "сломано",
+     "right": "сейчас",
+     "now": "сейчас",
+     "way": "гораздо",
+     "more": "больше",
+     "than": "чем",
+     "politics": "политика"
+    },
+    "phrases": [
+     {
+      "text": "right now",
+      "ru": "сейчас"
+     },
+     {
+      "text": "more than",
+      "ru": "больше чем"
+     }
+    ]
+   },
+   {
+    "text": "Online, all we ever see is the worst sentence from the other side, with an accusation attached.",
+    "ru": "В интернете мы видим только худшую фразу другой стороны с приложенным обвинением.",
+    "words": {
+     "online": "в интернете",
+     "all": "все",
+     "we": "мы",
+     "ever": "когда-либо",
+     "see": "видим",
+     "is": "(вспом. глагол)",
+     "worst": "худшую",
+     "sentence": "фразу",
+     "from": "с",
+     "other": "другой",
+     "side": "стороны",
+     "with": "с",
+     "accusation": "обвинение",
+     "attached": "приложенным"
+    },
+    "phrases": [
+     {
+      "text": "the other side",
+      "ru": "другая сторона"
+     }
+    ]
+   },
+   {
+    "text": "It's so easy to build hatred out of that, and so hard to build it with somebody who's passing you the salad.",
+    "ru": "Из этого так легко построить ненависть, и так трудно построить её с тем, кто передаёт тебе салат.",
+    "words": {
+     "it's": "так",
+     "so": "так",
+     "easy": "легко",
+     "to": "(частица)",
+     "build": "построить",
+     "hatred": "ненависть",
+     "out": "из",
+     "of": "из",
+     "that": "так",
+     "and": "и",
+     "hard": "трудно",
+     "it": "её",
+     "with": "с",
+     "somebody": "кем-то",
+     "who's": "кто",
+     "passing": "передаёт",
+     "you": "тебе",
+     "salad": "салат"
+    },
+    "phrases": [
+     {
+      "text": "out of",
+      "ru": "из"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So the rule stayed.",
+    "ru": "Так что правило осталось.",
+    "words": {
+     "so": "так",
+     "rule": "правило",
+     "stayed": "осталось"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Before you argue, you summarize, and you don't get to retreat into jokes.",
+    "ru": "Прежде чем спорить, ты пересказываешь, и отступать в шутки нельзя.",
+    "words": {
+     "before": "прежде чем",
+     "you": "ты",
+     "argue": "спорить",
+     "summarize": "кратко пересказать",
+     "and": "и",
+     "don't": "не",
+     "get": "имеешь права",
+     "to": "в",
+     "retreat": "отступать",
+     "into": "в",
+     "jokes": "шутки"
+    },
+    "phrases": [
+     {
+      "text": "get to",
+      "ru": "иметь возможность"
+     }
+    ]
+   },
+   {
+    "text": "It's amazing how much hostility disappears when you hear your own thought come out of somebody else's mouth, done fairly.",
+    "ru": "Поразительно, сколько враждебности исчезает, когда слышишь собственную мысль из чужих уст, пересказанную честно.",
+    "words": {
+     "it's": "это",
+     "amazing": "поразительно",
+     "how": "сколько",
+     "much": "сколько",
+     "hostility": "враждебность",
+     "disappears": "исчезает",
+     "when": "когда",
+     "you": "ты",
+     "hear": "слышишь",
+     "your": "твой",
+     "own": "собственную",
+     "thought": "мысль",
+     "come": "выходит",
+     "out": "из",
+     "of": "из",
+     "somebody": "кого-то",
+     "else's": "другого",
+     "mouth": "уст",
+     "done": "сделано",
+     "fairly": "честно"
+    },
+    "phrases": [
+     {
+      "text": "come out of",
+      "ru": "выходящую из"
+     },
+     {
+      "text": "somebody else's",
+      "ru": "чужой"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Victor is still stubborn.",
+    "ru": "Виктор всё такой же упрямый.",
+    "words": {
+     "victor": "Виктор",
+     "is": "(вспом. глагол)",
+     "still": "всё ещё",
+     "stubborn": "упрямый"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He still grumbles about my car.",
+    "ru": "Он всё ещё ворчит из-за моей машины.",
+    "words": {
+     "he": "он",
+     "still": "всё ещё",
+     "grumbles": "ворчит",
+     "about": "о",
+     "my": "мой",
+     "car": "машины"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But last month he called me, on a normal Wednesday, with no holiday in sight.",
+    "ru": "Но в прошлом месяце он позвонил мне в обычную среду, когда никаких праздников не предвиделось.",
+    "words": {
+     "but": "но",
+     "last": "в прошлом",
+     "month": "месяце",
+     "he": "он",
+     "called": "позвонил",
+     "me": "мне",
+     "on": "в",
+     "normal": "обычную",
+     "wednesday": "среду",
+     "with": "с",
+     "no": "не",
+     "holiday": "праздник",
+     "in": "в",
+     "sight": "виду"
+    },
+    "phrases": [
+     {
+      "text": "in sight",
+      "ru": "на горизонте"
+     }
+    ]
+   },
+   {
+    "text": "He said, \"I was watching the news, and I thought, what would the kid say?",
+    "ru": "Он сказал: «Смотрю я новости и думаю: а что бы сказал малой?",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "i": "я",
+     "was": "был",
+     "watching": "смотрю",
+     "news": "новости",
+     "and": "и",
+     "thought": "думаю",
+     "what": "что",
+     "would": "бы",
+     "kid": "малой",
+     "say": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So?",
+    "ru": "Ну?",
+    "words": {
+     "so": "ну"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What would you say?\"",
+    "ru": "Что бы ты сказал?»",
+    "words": {
+     "what": "что",
+     "would": "бы",
+     "you": "ты",
+     "say": "сказал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I had my mouth full.",
+    "ru": "У меня был полный рот.",
+    "words": {
+     "i": "у меня",
+     "had": "был",
+     "my": "мой",
+     "mouth": "рот",
+     "full": "полный"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

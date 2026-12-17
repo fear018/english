@@ -1,0 +1,723 @@
+{
+ "id": "the-blue-stain",
+ "paragraphs": [
+  [
+   {
+    "text": "The first time I noticed it, it was the size of a coin.",
+    "ru": "Когда я впервые его заметил, оно было размером с монету.",
+    "words": {
+     "first": "впервые",
+     "time": "раз",
+     "i": "я",
+     "noticed": "заметил",
+     "it": "его",
+     "was": "было",
+     "size": "размером",
+     "of": "(частица)",
+     "coin": "монету"
+    },
+    "phrases": [
+     {
+      "text": "the first time",
+      "ru": "в первый раз"
+     },
+     {
+      "text": "the size of",
+      "ru": "размером с"
+     }
+    ]
+   },
+   {
+    "text": "A little blue stain, right above my bed.",
+    "ru": "Маленькое синее пятно, прямо над моей кроватью.",
+    "words": {
+     "little": "маленькое",
+     "blue": "синее",
+     "stain": "пятно",
+     "right": "прямо",
+     "above": "над",
+     "my": "мой",
+     "bed": "кроватью"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I thought, \"Okay, that's kind of pretty,\" and went to sleep.",
+    "ru": "Я подумал: «Ладно, даже симпатично», и лёг спать.",
+    "words": {
+     "i": "я",
+     "thought": "подумал",
+     "okay": "ладно",
+     "that's": "и",
+     "kind": "даже",
+     "of": "(частица)",
+     "pretty": "симпатично",
+     "and": "и",
+     "went": "пошёл",
+     "to": "(частица)",
+     "sleep": "спать"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "даже"
+     },
+     {
+      "text": "went to sleep",
+      "ru": "лёг спать"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Two weeks later it was the size of a plate.",
+    "ru": "Через две недели оно было размером с тарелку.",
+    "words": {
+     "two": "две",
+     "weeks": "недели",
+     "later": "через",
+     "it": "оно",
+     "was": "было",
+     "size": "размером",
+     "of": "(частица)",
+     "plate": "тарелку"
+    },
+    "phrases": [
+     {
+      "text": "the size of",
+      "ru": "размером с"
+     }
+    ]
+   },
+   {
+    "text": "I called my landlord, Mr. Petrov, who's a nice man and a very creative one.",
+    "ru": "Я позвонил хозяину, мистеру Петрову: он милый человек и очень изобретательный.",
+    "words": {
+     "i": "я",
+     "called": "позвонил",
+     "my": "мой",
+     "landlord": "хозяин квартиры",
+     "mr": "мистеру",
+     "petrov": "Петров",
+     "who's": "кто",
+     "nice": "милый",
+     "man": "человек",
+     "and": "и",
+     "very": "очень",
+     "creative": "изобретательный",
+     "one": "один"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He came over, looked up for a long time, and said, \"It's just the light.\"",
+    "ru": "Он пришёл, долго смотрел вверх и сказал: «Это просто свет так падает».",
+    "words": {
+     "he": "он",
+     "came": "пришёл",
+     "over": "(частица)",
+     "looked": "смотрел",
+     "up": "(частица)",
+     "for": "долго",
+     "long": "долго",
+     "time": "долго",
+     "and": "и",
+     "said": "сказал",
+     "it's": "это",
+     "just": "просто",
+     "light": "свет"
+    },
+    "phrases": [
+     {
+      "text": "came over",
+      "ru": "пришёл"
+     },
+     {
+      "text": "looked up",
+      "ru": "посмотрел вверх"
+     },
+     {
+      "text": "for a long time",
+      "ru": "долго"
+     }
+    ]
+   },
+   {
+    "text": "I turned off the light.",
+    "ru": "Я выключил свет.",
+    "words": {
+     "i": "я",
+     "turned": "выключил",
+     "off": "(частица)",
+     "light": "свет"
+    },
+    "phrases": [
+     {
+      "text": "turned off",
+      "ru": "выключил"
+     }
+    ]
+   },
+   {
+    "text": "He said, \"Now it's the dark.\"",
+    "ru": "Он сказал: «А теперь это темнота».",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "now": "теперь",
+     "it's": "это",
+     "dark": "темнота"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Normally I'm the kind of tenant every owner dreams about.",
+    "ru": "Вообще-то я жилец, о котором мечтает любой хозяин.",
+    "words": {
+     "normally": "обычно",
+     "i'm": "я",
+     "kind": "вид",
+     "of": "о",
+     "tenant": "жилец",
+     "every": "любой",
+     "owner": "хозяин",
+     "dreams": "мечтает",
+     "about": "о"
+    },
+    "phrases": [
+     {
+      "text": "the kind of",
+      "ru": "такого рода"
+     },
+     {
+      "text": "dreams about",
+      "ru": "мечтает о"
+     }
+    ]
+   },
+   {
+    "text": "I pay on time, I'm quiet, and I tolerate a lot.",
+    "ru": "Плачу вовремя, не шумлю и многое терплю.",
+    "words": {
+     "i": "я",
+     "pay": "плачу",
+     "on": "на",
+     "time": "вовремя",
+     "i'm": "я",
+     "quiet": "тихий",
+     "and": "и",
+     "tolerate": "терпеть",
+     "lot": "многое"
+    },
+    "phrases": [
+     {
+      "text": "on time",
+      "ru": "вовремя"
+     },
+     {
+      "text": "a lot",
+      "ru": "многое"
+     }
+    ]
+   },
+   {
+    "text": "I'd lived with a fridge that sings.",
+    "ru": "Я жил с холодильником, который поёт.",
+    "words": {
+     "i'd": "я",
+     "lived": "жил",
+     "with": "с",
+     "fridge": "холодильником",
+     "that": "который",
+     "sings": "поёт"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I'm also an engineer, and you shouldn't lie to an engineer about something he can measure.",
+    "ru": "Но ещё я инженер, а инженеру не стоит врать о том, что он может измерить.",
+    "words": {
+     "but": "но",
+     "i'm": "я",
+     "also": "ещё",
+     "engineer": "инженер",
+     "and": "а",
+     "you": "ты",
+     "shouldn't": "не стоит",
+     "lie": "врать",
+     "to": "(частица)",
+     "about": "о",
+     "something": "что",
+     "he": "он",
+     "can": "может",
+     "measure": "измерить"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So every Sunday I climbed on a chair and wrote down the width of the stain.",
+    "ru": "И каждое воскресенье я забирался на стул и записывал ширину пятна.",
+    "words": {
+     "so": "так",
+     "every": "каждое",
+     "sunday": "воскресенье",
+     "i": "я",
+     "climbed": "забирался",
+     "on": "на",
+     "chair": "стул",
+     "and": "и",
+     "wrote": "записывал",
+     "down": "(частица)",
+     "width": "ширина",
+     "of": "(частица)",
+     "stain": "пятно"
+    },
+    "phrases": [
+     {
+      "text": "wrote down",
+      "ru": "записывал"
+     }
+    ]
+   },
+   {
+    "text": "Ten inches, twelve inches, fifteen.",
+    "ru": "Десять дюймов, двенадцать, пятнадцать.",
+    "words": {
+     "ten": "десять",
+     "inches": "дюймов",
+     "twelve": "двенадцать",
+     "fifteen": "пятнадцать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I took pictures with a ruler next to it and that day's newspaper, like in a kidnapping movie.",
+    "ru": "Я делал фото с линейкой рядом и газетой за этот день, как в фильме про похищение.",
+    "words": {
+     "i": "я",
+     "took": "делал",
+     "pictures": "фото",
+     "with": "с",
+     "ruler": "линейка",
+     "next": "рядом",
+     "to": "в",
+     "it": "это",
+     "and": "и",
+     "that": "это",
+     "day's": "день",
+     "newspaper": "газетой",
+     "like": "как",
+     "in": "в",
+     "kidnapping": "похищение",
+     "movie": "фильме"
+    },
+    "phrases": [
+     {
+      "text": "took pictures",
+      "ru": "делал фото"
+     },
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   },
+   {
+    "text": "I documented everything.",
+    "ru": "Я всё задокументировал.",
+    "words": {
+     "i": "я",
+     "documented": "задокументировал",
+     "everything": "всё"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My sister asked if I was dating anyone, and I said I was busy with the ceiling.",
+    "ru": "Сестра спросила, встречаюсь ли я с кем-нибудь, и я ответил, что занят потолком.",
+    "words": {
+     "my": "мой",
+     "sister": "сестра",
+     "asked": "спросила",
+     "if": "ли",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "dating": "встречаюсь",
+     "anyone": "кем-нибудь",
+     "and": "и",
+     "said": "ответил",
+     "busy": "занят",
+     "with": "с",
+     "ceiling": "потолком"
+    },
+    "phrases": [
+     {
+      "text": "busy with",
+      "ru": "занят"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "After six weeks I sent Mr. Petrov a chart.",
+    "ru": "Через шесть недель я послал мистеру Петрову график.",
+    "words": {
+     "after": "через",
+     "six": "шесть",
+     "weeks": "недель",
+     "i": "я",
+     "sent": "послал",
+     "mr": "мистеру",
+     "petrov": "Петров",
+     "chart": "график"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I wasn't rude.",
+    "ru": "Я не грубил.",
+    "words": {
+     "i": "я",
+     "wasn't": "не",
+     "rude": "грубил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I just wrote, \"The situation continues to deteriorate, and water next to electricity is a hazard.",
+    "ru": "Я просто написал: «Ситуация продолжает ухудшаться, а вода рядом с электричеством опасна.",
+    "words": {
+     "i": "я",
+     "just": "просто",
+     "wrote": "написал",
+     "situation": "ситуация",
+     "continues": "продолжает",
+     "to": "(частица)",
+     "deteriorate": "ухудшаться",
+     "and": "а",
+     "water": "вода",
+     "next": "рядом",
+     "electricity": "электричество",
+     "is": "(вспом. глагол)",
+     "hazard": "опасность"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     }
+    ]
+   },
+   {
+    "text": "I'm sure we both want a timely solution.\" He called me in four minutes.",
+    "ru": "Уверен, мы оба хотим своевременного решения». Он перезвонил через четыре минуты.",
+    "words": {
+     "i'm": "уверен",
+     "sure": "уверен",
+     "we": "мы",
+     "both": "оба",
+     "want": "хотим",
+     "timely": "своевременный",
+     "solution": "решения",
+     "he": "он",
+     "called": "позвонил",
+     "me": "мне",
+     "in": "через",
+     "four": "четыре",
+     "minutes": "минуты"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It turned out the family upstairs had a cracked bathtub.",
+    "ru": "Оказалось, что у семьи сверху треснула ванна.",
+    "words": {
+     "it": "это",
+     "turned": "оказалось",
+     "out": "(частица)",
+     "family": "семьи",
+     "upstairs": "сверху",
+     "had": "у",
+     "cracked": "треснула",
+     "bathtub": "ванна"
+    },
+    "phrases": [
+     {
+      "text": "turned out",
+      "ru": "оказалось"
+     }
+    ]
+   },
+   {
+    "text": "And their little girl loved blue bath bombs, which presumably explains the color.",
+    "ru": "А их маленькая дочка обожала синие бомбочки для ванны, чем, предположительно, и объясняется цвет.",
+    "words": {
+     "and": "и",
+     "their": "их",
+     "little": "маленькая",
+     "girl": "дочка",
+     "loved": "обожала",
+     "blue": "синие",
+     "bath": "ванна",
+     "bombs": "бомбочки",
+     "which": "что",
+     "presumably": "предположительно",
+     "explains": "объясняется",
+     "color": "цвет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Every time she played mermaid, my ceiling got a little bluer.",
+    "ru": "Каждый раз, когда она играла в русалку, мой потолок становился чуть синее.",
+    "words": {
+     "every": "каждый",
+     "time": "раз",
+     "she": "она",
+     "played": "играла",
+     "mermaid": "русалка",
+     "my": "мой",
+     "ceiling": "потолок",
+     "got": "становился",
+     "little": "чуть",
+     "bluer": "синее"
+    },
+    "phrases": [
+     {
+      "text": "every time",
+      "ru": "каждый раз"
+     }
+    ]
+   },
+   {
+    "text": "The removal of that bathtub took one morning, and Mr. Petrov even paid my utility bill for the month.",
+    "ru": "Удаление этой ванны заняло одно утро, а мистер Петров даже оплатил мне коммунальный счёт за месяц.",
+    "words": {
+     "removal": "удаление",
+     "of": "(частица)",
+     "that": "это",
+     "bathtub": "ванны",
+     "took": "заняло",
+     "one": "одно",
+     "morning": "утро",
+     "and": "а",
+     "mr": "мистер",
+     "petrov": "Петров",
+     "even": "даже",
+     "paid": "оплатил",
+     "my": "мой",
+     "utility": "коммунальный",
+     "bill": "счёт",
+     "for": "за",
+     "month": "месяц"
+    },
+    "phrases": [
+     {
+      "text": "utility bill",
+      "ru": "коммунальный счёт"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I learned something from this that I now use everywhere.",
+    "ru": "Из этого я вынес то, чем теперь пользуюсь везде.",
+    "words": {
+     "i": "я",
+     "learned": "усвоил",
+     "something": "то",
+     "from": "из",
+     "this": "это",
+     "that": "этого",
+     "now": "теперь",
+     "use": "пользуюсь",
+     "everywhere": "везде"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When somebody ignores you, getting louder doesn't really help.",
+    "ru": "Когда тебя игнорируют, повышать голос не очень помогает.",
+    "words": {
+     "when": "когда",
+     "somebody": "кто-то",
+     "ignores": "игнорирует",
+     "you": "тебя",
+     "getting": "становиться",
+     "louder": "громче",
+     "doesn't": "не",
+     "really": "очень",
+     "help": "помогает"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"There's a big stain\" is an opinion, and people can argue with an opinion forever.",
+    "ru": "«Там большое пятно» — это мнение, а с мнением можно спорить вечно.",
+    "words": {
+     "there's": "там",
+     "big": "большое",
+     "stain": "пятно",
+     "is": "это",
+     "opinion": "мнение",
+     "and": "а",
+     "people": "люди",
+     "can": "можно",
+     "argue": "спорить",
+     "with": "с",
+     "forever": "вечно"
+    },
+    "phrases": [
+     {
+      "text": "argue with",
+      "ru": "спорить с"
+     }
+    ]
+   },
+   {
+    "text": "\"It grew five inches in five weeks\" is a fact, and it's very hard to say a fact is just the light.",
+    "ru": "«За пять недель оно выросло на пять дюймов» — это факт, а про факт трудно сказать, что это просто свет.",
+    "words": {
+     "it": "это",
+     "grew": "выросло",
+     "five": "пять",
+     "inches": "дюймов",
+     "in": "на",
+     "weeks": "недель",
+     "is": "это",
+     "fact": "факт",
+     "and": "а",
+     "it's": "это",
+     "very": "очень",
+     "hard": "трудно",
+     "to": "на",
+     "say": "сказать",
+     "just": "просто",
+     "light": "свет"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I also think renting gets an unfair reputation.",
+    "ru": "А ещё я считаю, что у съёмного жилья незаслуженно плохая репутация.",
+    "words": {
+     "i": "я",
+     "also": "ещё",
+     "think": "считаю",
+     "renting": "съём жилья",
+     "gets": "получает",
+     "unfair": "незаслуженную",
+     "reputation": "репутация"
+    },
+    "phrases": []
+   },
+   {
+    "text": "People call it throwing money away, but that month I didn't have to buy anybody a new bathtub.",
+    "ru": "Говорят, это деньги на ветер, но в тот месяц мне не пришлось покупать никому новую ванну.",
+    "words": {
+     "people": "никому",
+     "call": "называют",
+     "it": "это",
+     "throwing": "выбрасыванием",
+     "money": "деньги",
+     "away": "в",
+     "but": "но",
+     "that": "это",
+     "month": "месяц",
+     "i": "мне",
+     "didn't": "не",
+     "have": "иметь",
+     "to": "в",
+     "buy": "покупать",
+     "anybody": "никому",
+     "new": "новую",
+     "bathtub": "ванну"
+    },
+    "phrases": [
+     {
+      "text": "throwing money away",
+      "ru": "выбрасывать деньги на ветер"
+     },
+     {
+      "text": "have to",
+      "ru": "приходиться"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "They painted the ceiling white again.",
+    "ru": "Потолок снова покрасили в белый.",
+    "words": {
+     "they": "они",
+     "painted": "покрасили",
+     "ceiling": "потолок",
+     "white": "белый",
+     "again": "снова"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I still look up every night before I fall asleep.",
+    "ru": "Я до сих пор каждый вечер смотрю вверх, прежде чем уснуть.",
+    "words": {
+     "i": "я",
+     "still": "до сих пор",
+     "look": "смотрю",
+     "up": "(частица)",
+     "every": "каждый",
+     "night": "вечер",
+     "before": "до",
+     "fall": "засыпаю",
+     "asleep": "уснуть"
+    },
+    "phrases": [
+     {
+      "text": "look up",
+      "ru": "смотрю вверх"
+     },
+     {
+      "text": "fall asleep",
+      "ru": "уснуть"
+     }
+    ]
+   },
+   {
+    "text": "To be honest, I kind of miss it.",
+    "ru": "Честно говоря, я даже скучаю по нему.",
+    "words": {
+     "to": "по",
+     "be": "быть",
+     "honest": "честно",
+     "i": "я",
+     "kind": "даже",
+     "of": "(частица)",
+     "miss": "скучаю",
+     "it": "нему"
+    },
+    "phrases": [
+     {
+      "text": "to be honest",
+      "ru": "честно говоря"
+     },
+     {
+      "text": "kind of",
+      "ru": "даже"
+     }
+    ]
+   }
+  ]
+ ]
+}

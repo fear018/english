@@ -1,0 +1,109 @@
+{
+  "id": "the-wall-and-the-grandma",
+  "order": 210,
+  "title": "The Wall and the Grandma",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Sport and getting in shape. I signed up for a class with the word \"extreme\" in it, and the strongest person there was seventy-one.",
+  "paragraphs": [
+    "I'm the kind of person who buys the equipment first. Before my first workout I had new shoes, a huge bottle, and a supplement that tasted like a chocolate pencil. I looked amazing.",
+    "The class was called Extreme Morning. I'd picked the most intensive one on the list, because I was thirty-three, and in my head I was still nineteen. Six minutes in, I was lying on the floor, dizzy, looking at a lamp and thinking about my life.",
+    "Then a face appeared above me. It was a small woman with white hair and a T-shirt that said \"Rosa.\" She said, \"Honey, breathe,\" and went back to her push-ups. She was seventy-one.",
+    "Next we had to sit against the wall with no chair. You just bend your knees and stay there. It sounds like nothing! After twenty seconds my legs were shaking like a washing machine. Rosa sat there for two minutes, and she was telling the instructor about her grandson's wedding. It was humbling.",
+    "After class I asked her what the secret was, and I was hoping for a vitamin. She said, \"I come on Tuesdays and Fridays.\" I said, \"And?\" She said, \"And that's it, for eleven years.\" She'd missed four classes, and two of them were for a hip operation.",
+    "I think about that whenever I see an ad with a guy made of stone. They sell you intensity. They tell you to strive and suffer and destroy your limits before breakfast, for thirty consecutive days. And on day thirty-one you're on the couch, because nobody can live like that. I've made that kind of dramatic withdrawal from the gym at least five times. Being bored with something is fine. What can weaken you is starting from zero every January.",
+    "So I moved to the regular class, the one with no adjective in the name. There are six people in it, and I'm the youngest by twenty years. We work on balance and stability, and between exercises we discuss soup. My stamina is better, my back is quiet, and I haven't thrown up once.",
+    "It's been two years now, Tuesdays and Fridays. Last week a new guy came in, and he had the shoes, the bottle, and the powder. Around minute six I looked down, and there he was on the floor. I said, \"Honey, breathe.\""
+  ],
+  "glossary": [
+    {
+      "text": "workout",
+      "lemma": "workout",
+      "meaning": "a session of exercise",
+      "ru": "тренировка"
+    },
+    {
+      "text": "intensity",
+      "lemma": "intensity",
+      "meaning": "how strong or hard something is",
+      "ru": "интенсивность"
+    },
+    {
+      "text": "intensive",
+      "lemma": "intensive",
+      "meaning": "with a lot of work in a short time",
+      "ru": "интенсивный"
+    },
+    {
+      "text": "strive",
+      "lemma": "strive",
+      "meaning": "try very hard",
+      "ru": "стремиться"
+    },
+    {
+      "text": "stability",
+      "lemma": "stability",
+      "meaning": "not shaking or falling",
+      "ru": "устойчивость"
+    },
+    {
+      "text": "weaken",
+      "lemma": "weaken",
+      "meaning": "make less strong",
+      "ru": "ослабить"
+    },
+    {
+      "text": "consecutive",
+      "lemma": "consecutive",
+      "meaning": "one after another without a break",
+      "ru": "подряд"
+    },
+    {
+      "text": "supplement",
+      "lemma": "supplement",
+      "meaning": "something extra you take for your health",
+      "ru": "добавка"
+    },
+    {
+      "text": "withdrawal",
+      "lemma": "withdrawal",
+      "meaning": "leaving or stopping something",
+      "ru": "уход"
+    },
+    {
+      "text": "dizzy",
+      "lemma": "dizzy",
+      "meaning": "feeling that everything is turning",
+      "ru": "чувствующий головокружение"
+    },
+    {
+      "text": "humbling",
+      "lemma": "humbling",
+      "meaning": "making you see you're not so great",
+      "ru": "отрезвляющий"
+    },
+    {
+      "text": "stamina",
+      "lemma": "stamina",
+      "meaning": "energy to keep going for a long time",
+      "ru": "выносливость"
+    },
+    {
+      "text": "instructor",
+      "lemma": "instructor",
+      "meaning": "a person who teaches a sport",
+      "ru": "инструктор"
+    }
+  ],
+  "retell_points": [
+    "I bought the shoes, the bottle and the powder first",
+    "Six minutes into the class I was lying on the floor",
+    "Rosa, seventy-one, showed me how to sit against the wall",
+    "She'd missed four classes in eleven years"
+  ],
+  "questions": [
+    "What sport have you tried and quit? What happened?",
+    "Do you do better alone or in a group?",
+    "What would make exercise fun for you?"
+  ]
+}

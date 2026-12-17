@@ -1,0 +1,869 @@
+{
+ "id": "the-bike-thief",
+ "paragraphs": [
+  [
+   {
+    "text": "I want to tell you about the best week I ever spent being angry.",
+    "ru": "Хочу рассказать о лучшей неделе, которую я провёл в злости.",
+    "words": {
+     "i": "я",
+     "want": "хочу",
+     "to": "в",
+     "tell": "рассказать",
+     "you": "ты",
+     "about": "о",
+     "best": "лучшей",
+     "week": "неделе",
+     "ever": "когда-либо",
+     "spent": "провёл",
+     "being": "будучи",
+     "angry": "злым"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Somebody stole my bike.",
+    "ru": "У меня украли велосипед.",
+    "words": {
+     "somebody": "кто-то",
+     "stole": "украли",
+     "my": "мой",
+     "bike": "велосипед"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It wasn't a fancy bike, but it was mine, it was green, and I'd fixed every part of it myself.",
+    "ru": "Велосипед был не крутой, но мой, зелёный, и каждую деталь я чинил сам.",
+    "words": {
+     "it": "это",
+     "wasn't": "не",
+     "fancy": "крутой",
+     "bike": "велосипед",
+     "but": "но",
+     "was": "был",
+     "mine": "мой",
+     "green": "зелёный",
+     "and": "и",
+     "i'd": "я",
+     "fixed": "чинил",
+     "every": "каждую",
+     "part": "деталь",
+     "of": "(частица)",
+     "myself": "сам"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Our building has a camera, so I had footage.",
+    "ru": "В нашем доме есть камера, так что у меня была запись.",
+    "words": {
+     "our": "нашем",
+     "building": "доме",
+     "has": "есть",
+     "camera": "камера",
+     "so": "так",
+     "i": "у меня",
+     "had": "была",
+     "footage": "видеозапись"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Eleven seconds.",
+    "ru": "Одиннадцать секунд.",
+    "words": {
+     "eleven": "одиннадцать",
+     "seconds": "секунд"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A guy in a gray hoodie looks around, looks very suspicious, and rides away on my bike.",
+    "ru": "Парень в серой толстовке озирается, выглядит очень подозрительно и уезжает на моём велосипеде.",
+    "words": {
+     "guy": "парень",
+     "in": "в",
+     "gray": "серой",
+     "hoodie": "толстовке",
+     "looks": "выглядит",
+     "around": "в",
+     "very": "очень",
+     "suspicious": "подозрительный",
+     "and": "и",
+     "rides": "уезжает",
+     "away": "в",
+     "on": "на",
+     "my": "мой",
+     "bike": "на велосипеде"
+    },
+    "phrases": [
+     {
+      "text": "looks around",
+      "ru": "озирается"
+     },
+     {
+      "text": "rides away",
+      "ru": "уезжает"
+     }
+    ]
+   },
+   {
+    "text": "I watched it forty times, and each time my rage got a little more comfortable, like a chair.",
+    "ru": "Я посмотрел её раз сорок, и с каждым разом моей ярости становилось всё удобнее, как в кресле.",
+    "words": {
+     "i": "я",
+     "watched": "посмотрел",
+     "it": "её",
+     "forty": "сорок",
+     "times": "раз",
+     "and": "и",
+     "each": "каждым",
+     "time": "раз",
+     "my": "мой",
+     "rage": "ярость",
+     "got": "становилось",
+     "little": "немного",
+     "more": "раз",
+     "comfortable": "удобнее",
+     "like": "как",
+     "chair": "кресле"
+    },
+    "phrases": [
+     {
+      "text": "each time",
+      "ru": "с каждым разом"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The police gave me a number on a piece of paper.",
+    "ru": "В полиции мне дали номер на бумажке.",
+    "words": {
+     "police": "полиции",
+     "gave": "дали",
+     "me": "мне",
+     "number": "номер",
+     "on": "на",
+     "piece": "листке",
+     "of": "(частица)",
+     "paper": "бумажке"
+    },
+    "phrases": [
+     {
+      "text": "piece of paper",
+      "ru": "бумажка"
+     }
+    ]
+   },
+   {
+    "text": "So I became a private investigator.",
+    "ru": "И я стал частным сыщиком.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "became": "стал",
+     "private": "частным",
+     "investigator": "следователь"
+    },
+    "phrases": [
+     {
+      "text": "private investigator",
+      "ru": "частный сыщик"
+     }
+    ]
+   },
+   {
+    "text": "After work I walked around the neighborhood with a sandwich, looking at bikes.",
+    "ru": "После работы я ходил по району с бутербродом и разглядывал велосипеды.",
+    "words": {
+     "after": "после",
+     "work": "работы",
+     "i": "я",
+     "walked": "ходил",
+     "around": "по",
+     "neighborhood": "району",
+     "with": "с",
+     "sandwich": "бутербродом",
+     "looking": "разглядывая",
+     "at": "в",
+     "bikes": "велосипеды"
+    },
+    "phrases": [
+     {
+      "text": "walked around",
+      "ru": "ходил по"
+     }
+    ]
+   },
+   {
+    "text": "I planned my revenge in detail.",
+    "ru": "Я в деталях планировал месть.",
+    "words": {
+     "i": "я",
+     "planned": "планировал",
+     "my": "мой",
+     "revenge": "месть",
+     "in": "в",
+     "detail": "деталь"
+    },
+    "phrases": [
+     {
+      "text": "in detail",
+      "ru": "в деталях"
+     }
+    ]
+   },
+   {
+    "text": "I was going to sue him.",
+    "ru": "Я собирался подать на него в суд.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "going": "собирался",
+     "to": "в",
+     "sue": "подать в суд на",
+     "him": "него"
+    },
+    "phrases": [
+     {
+      "text": "going to",
+      "ru": "собирался"
+     }
+    ]
+   },
+   {
+    "text": "I was going to make a speech.",
+    "ru": "Я собирался произнести речь.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "going": "собирался",
+     "to": "(частица)",
+     "make": "произнести",
+     "speech": "речь"
+    },
+    "phrases": [
+     {
+      "text": "make a speech",
+      "ru": "произнести речь"
+     },
+     {
+      "text": "going to",
+      "ru": "собирался"
+     }
+    ]
+   },
+   {
+    "text": "In the shower, I was incredible.",
+    "ru": "В душе я был великолепен.",
+    "words": {
+     "in": "в",
+     "shower": "душе",
+     "i": "я",
+     "was": "был",
+     "incredible": "великолепен"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "On day six I found it.",
+    "ru": "На шестой день я его нашёл.",
+    "words": {
+     "on": "на",
+     "day": "день",
+     "six": "шестой",
+     "i": "я",
+     "found": "нашёл",
+     "it": "его"
+    },
+    "phrases": [
+     {
+      "text": "on day six",
+      "ru": "на шестой день"
+     }
+    ]
+   },
+   {
+    "text": "It was standing outside the hospital on Pine Street, locked up very carefully.",
+    "ru": "Он стоял у больницы на Пайн-стрит, очень аккуратно пристёгнутый.",
+    "words": {
+     "it": "он",
+     "was": "стоял",
+     "standing": "стоял",
+     "outside": "у",
+     "hospital": "больницы",
+     "on": "на",
+     "pine": "Пайн",
+     "street": "улице",
+     "locked": "пристёгнутый",
+     "up": "(частица)",
+     "very": "очень",
+     "carefully": "аккуратно"
+    },
+    "phrases": [
+     {
+      "text": "locked up",
+      "ru": "пристёгнутый"
+     }
+    ]
+   },
+   {
+    "text": "I sat down on a bench and waited for two hours.",
+    "ru": "Я сел на скамейку и прождал два часа.",
+    "words": {
+     "i": "я",
+     "sat": "сел",
+     "down": "(частица)",
+     "on": "на",
+     "bench": "скамейку",
+     "and": "и",
+     "waited": "прождал",
+     "for": "на",
+     "two": "два",
+     "hours": "часа"
+    },
+    "phrases": [
+     {
+      "text": "sat down",
+      "ru": "сел"
+     },
+     {
+      "text": "waited for",
+      "ru": "прождал"
+     }
+    ]
+   },
+   {
+    "text": "And then the gray hoodie came out, and the guy inside it was maybe nineteen.",
+    "ru": "А потом вышла серая толстовка, и парню в ней было лет девятнадцать.",
+    "words": {
+     "and": "и",
+     "then": "потом",
+     "gray": "серая",
+     "hoodie": "толстовка",
+     "came": "вышла",
+     "out": "(частица)",
+     "guy": "парню",
+     "inside": "в",
+     "it": "ней",
+     "was": "было",
+     "maybe": "может быть",
+     "nineteen": "Девятнадцать"
+    },
+    "phrases": [
+     {
+      "text": "came out",
+      "ru": "вышла"
+     }
+    ]
+   },
+   {
+    "text": "He was wearing a hospital uniform, the kind that cleaners wear.",
+    "ru": "На нём была больничная форма, такая, как у уборщиков.",
+    "words": {
+     "he": "на нём",
+     "was": "была",
+     "wearing": "одет в",
+     "hospital": "больничная",
+     "uniform": "форма",
+     "kind": "такая",
+     "that": "это",
+     "cleaners": "уборщики",
+     "wear": "носят"
+    },
+    "phrases": [
+     {
+      "text": "the kind that",
+      "ru": "такая, которую"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I stood up and said, \"That's my bike.\"",
+    "ru": "Я встал и сказал: «Это мой велосипед».",
+    "words": {
+     "i": "я",
+     "stood": "встал",
+     "up": "встал",
+     "and": "и",
+     "said": "сказал",
+     "that's": "это",
+     "my": "мой",
+     "bike": "велосипед"
+    },
+    "phrases": [
+     {
+      "text": "stood up",
+      "ru": "встал"
+     }
+    ]
+   },
+   {
+    "text": "That was my entire speech.",
+    "ru": "Вот и вся моя речь.",
+    "words": {
+     "that": "это",
+     "was": "(вспом. глагол)",
+     "my": "моя",
+     "entire": "вся",
+     "speech": "речь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He went completely white.",
+    "ru": "Он побелел как мел.",
+    "words": {
+     "he": "он",
+     "went": "стал",
+     "completely": "совершенно",
+     "white": "белым"
+    },
+    "phrases": [
+     {
+      "text": "went completely white",
+      "ru": "совсем побелел"
+     }
+    ]
+   },
+   {
+    "text": "He didn't run.",
+    "ru": "Он не убежал.",
+    "words": {
+     "he": "он",
+     "didn't": "не",
+     "run": "убежал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He said, \"I know.",
+    "ru": "Он сказал: «Я знаю.",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "i": "я",
+     "know": "знаю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm sorry.",
+    "ru": "Простите.",
+    "words": {
+     "i'm": "простите",
+     "sorry": "простите"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The night bus got canceled, and they fire you if you're late twice.\"",
+    "ru": "Ночной автобус отменили, а за два опоздания здесь увольняют».",
+    "words": {
+     "night": "ночной",
+     "bus": "автобус",
+     "got": "отменили",
+     "canceled": "отменили",
+     "and": "а",
+     "they": "они",
+     "fire": "увольняют",
+     "you": "ты",
+     "if": "если",
+     "you're": "ты",
+     "late": "опоздания",
+     "twice": "дважды"
+    },
+    "phrases": [
+     {
+      "text": "night bus",
+      "ru": "ночной автобус"
+     }
+    ]
+   },
+   {
+    "text": "He took the key out of his pocket, and his hand was shaking.",
+    "ru": "Он достал из кармана ключ, и рука у него дрожала.",
+    "words": {
+     "he": "он",
+     "took": "достал",
+     "key": "ключ",
+     "out": "из",
+     "of": "из",
+     "his": "его",
+     "pocket": "кармана",
+     "and": "и",
+     "hand": "рука",
+     "was": "(вспом. глагол)",
+     "shaking": "дрожала"
+    },
+    "phrases": [
+     {
+      "text": "out of",
+      "ru": "из"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Now, I'm a person with a healthy suspicion of sad stories.",
+    "ru": "Вообще, к грустным историям я отношусь со здоровым подозрением.",
+    "words": {
+     "now": "теперь",
+     "i'm": "я",
+     "person": "человек",
+     "with": "со",
+     "healthy": "здоровым",
+     "suspicion": "подозрение",
+     "of": "(частица)",
+     "sad": "грустным",
+     "stories": "историям"
+    },
+    "phrases": [
+     {
+      "text": "sad stories",
+      "ru": "грустные истории"
+     }
+    ]
+   },
+   {
+    "text": "Maybe it was true, and maybe he'd practiced it in the shower, like me.",
+    "ru": "Может, это была правда, а может, он репетировал её в душе, как и я.",
+    "words": {
+     "maybe": "может",
+     "it": "это",
+     "was": "была",
+     "true": "правда",
+     "and": "и",
+     "he'd": "он",
+     "practiced": "репетировал",
+     "in": "в",
+     "shower": "душе",
+     "like": "как",
+     "me": "мне"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I looked down at the bike, and it had a new chain.",
+    "ru": "Но я посмотрел на велосипед, а на нём была новая цепь.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "looked": "посмотрел",
+     "down": "(частица)",
+     "at": "на",
+     "bike": "велосипед",
+     "and": "а",
+     "it": "нём",
+     "had": "была",
+     "new": "новая",
+     "chain": "цепь"
+    },
+    "phrases": [
+     {
+      "text": "looked down at",
+      "ru": "посмотрел вниз на"
+     }
+    ]
+   },
+   {
+    "text": "He'd fixed it!",
+    "ru": "Он его починил!",
+    "words": {
+     "he'd": "он",
+     "fixed": "починил",
+     "it": "его"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Who steals a bike and fixes it?",
+    "ru": "Кто крадёт велосипед и чинит его?",
+    "words": {
+     "who": "кто",
+     "steals": "крадёт",
+     "bike": "велосипед",
+     "and": "и",
+     "fixes": "чинит",
+     "it": "его"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I don't want to make myself sound like a saint.",
+    "ru": "Не хочу изображать из себя святого.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "want": "хочу",
+     "to": "(частица)",
+     "make": "изображать",
+     "myself": "себя",
+     "sound": "звучать",
+     "like": "хочу",
+     "saint": "святой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I took my bike back, and I think that's fair, because it's my bike.",
+    "ru": "Велосипед я забрал, и считаю, что это справедливо, потому что он мой.",
+    "words": {
+     "i": "я",
+     "took": "забрал",
+     "my": "мой",
+     "bike": "велосипед",
+     "back": "обратно",
+     "and": "и",
+     "think": "считаю",
+     "that's": "это",
+     "fair": "справедливо",
+     "because": "потому что",
+     "it's": "это"
+    },
+    "phrases": [
+     {
+      "text": "took my bike back",
+      "ru": "забрал велосипед"
+     }
+    ]
+   },
+   {
+    "text": "Feeling compassion for somebody doesn't mean you have to walk to work.",
+    "ru": "Сочувствовать кому-то не значит, что ты должен ходить на работу пешком.",
+    "words": {
+     "feeling": "испытывать",
+     "compassion": "сострадание",
+     "for": "на",
+     "somebody": "кому-то",
+     "doesn't": "не",
+     "mean": "значит",
+     "you": "ты",
+     "have": "иметь",
+     "to": "на",
+     "walk": "ходить",
+     "work": "работу"
+    },
+    "phrases": [
+     {
+      "text": "walk to work",
+      "ru": "ходить на работу пешком"
+     },
+     {
+      "text": "have to",
+      "ru": "должен"
+     }
+    ]
+   },
+   {
+    "text": "But there was an old bike in our basement that nobody had used in years, and I brought it to him the next evening.",
+    "ru": "Но у нас в подвале стоял старый велосипед, на котором никто не ездил годами, и следующим вечером я ему его привёз.",
+    "words": {
+     "but": "но",
+     "there": "там",
+     "was": "стоял",
+     "old": "старый",
+     "bike": "велосипед",
+     "in": "в",
+     "our": "наш",
+     "basement": "подвале",
+     "that": "его",
+     "nobody": "никто",
+     "had": "у",
+     "used": "пользовался",
+     "years": "годами",
+     "and": "и",
+     "i": "я",
+     "brought": "привёз",
+     "it": "его",
+     "to": "в",
+     "him": "ему",
+     "next": "в",
+     "evening": "вечером"
+    },
+    "phrases": [
+     {
+      "text": "in years",
+      "ru": "годами"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I used to think that right and wrong were pretty straightforward.",
+    "ru": "Раньше я думал, что с добром и злом всё довольно просто.",
+    "words": {
+     "i": "я",
+     "used": "раньше",
+     "to": "(частица)",
+     "think": "думал",
+     "that": "что",
+     "right": "добро",
+     "and": "и",
+     "wrong": "зло",
+     "were": "были",
+     "pretty": "довольно",
+     "straightforward": "простой"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше"
+     },
+     {
+      "text": "right and wrong",
+      "ru": "добро и зло"
+     }
+    ]
+   },
+   {
+    "text": "Stealing is still wrong, and I'd say it to his face again.",
+    "ru": "Красть всё равно плохо, и я бы снова сказал это ему в лицо.",
+    "words": {
+     "stealing": "красть",
+     "is": "это",
+     "still": "всё равно",
+     "wrong": "плохо",
+     "and": "и",
+     "i'd": "я бы",
+     "say": "сказал",
+     "it": "это",
+     "to": "в",
+     "his": "его",
+     "face": "лицо",
+     "again": "снова"
+    },
+    "phrases": [
+     {
+      "text": "to his face",
+      "ru": "ему в лицо"
+     }
+    ]
+   },
+   {
+    "text": "I'm just less inclined to write the whole story about a person from eleven seconds of video.",
+    "ru": "Просто я теперь меньше склонен сочинять о человеке целую историю по одиннадцати секундам видео.",
+    "words": {
+     "i'm": "я",
+     "just": "просто",
+     "less": "меньше",
+     "inclined": "склонный",
+     "to": "по",
+     "write": "сочинять",
+     "whole": "целую",
+     "story": "историю",
+     "about": "о",
+     "person": "человеке",
+     "from": "из",
+     "eleven": "одиннадцати",
+     "seconds": "секундам",
+     "of": "о",
+     "video": "видео"
+    },
+    "phrases": [
+     {
+      "text": "less inclined",
+      "ru": "меньше склонен"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I went out to retrieve a bike, and I came home with a guy who sends me photos of weird bike parts.",
+    "ru": "Я пошёл возвращать велосипед, а вернулся со знакомым, который шлёт мне фотки странных велозапчастей.",
+    "words": {
+     "i": "я",
+     "went": "пошёл",
+     "out": "(частица)",
+     "to": "(частица)",
+     "retrieve": "вернуть",
+     "bike": "велосипед",
+     "and": "а",
+     "came": "вернулся",
+     "home": "домой",
+     "with": "со",
+     "guy": "парнем",
+     "who": "который",
+     "sends": "шлёт",
+     "me": "мне",
+     "photos": "фотки",
+     "of": "(частица)",
+     "weird": "странных",
+     "parts": "запчастей"
+    },
+    "phrases": [
+     {
+      "text": "went out",
+      "ru": "пошёл"
+     },
+     {
+      "text": "came home",
+      "ru": "вернулся домой"
+     }
+    ]
+   },
+   {
+    "text": "Last week he told me my brakes were terrible.",
+    "ru": "На прошлой неделе он сказал, что тормоза у меня ужасные.",
+    "words": {
+     "last": "на прошлой",
+     "week": "неделе",
+     "he": "он",
+     "told": "сказал",
+     "me": "меня",
+     "my": "мой",
+     "brakes": "тормоза",
+     "were": "были",
+     "terrible": "ужасные"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I said, \"How would you know?\" He said, \"Trust me, I left in a hurry.\"",
+    "ru": "Я спросил: «Откуда тебе знать?» Он ответил: «Поверь, я уезжал в спешке».",
+    "words": {
+     "i": "я",
+     "said": "спросил",
+     "how": "как",
+     "would": "(вспом. глагол)",
+     "you": "тебе",
+     "know": "знать",
+     "he": "он",
+     "trust": "поверь",
+     "me": "мне",
+     "left": "уезжал",
+     "in": "в",
+     "hurry": "спешке"
+    },
+    "phrases": [
+     {
+      "text": "how would you know",
+      "ru": "откуда тебе знать"
+     },
+     {
+      "text": "in a hurry",
+      "ru": "в спешке"
+     },
+     {
+      "text": "trust me",
+      "ru": "поверь"
+     }
+    ]
+   }
+  ]
+ ]
+}

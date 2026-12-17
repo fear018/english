@@ -1,0 +1,115 @@
+{
+  "id": "the-other-side-of-the-table",
+  "order": 211,
+  "title": "The Other Side of the Table",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Job interviews and fairness. They asked me to help hire somebody, and I was sure I was a fair person.",
+  "paragraphs": [
+    "For ten years I was the nervous guy on one side of the table. Then my company asked me to sit on the other side and help hire an engineer. I was flattered. I thought, \"Finally, somebody rational is doing this.\"",
+    "We had two final candidates. The first one walked in, saw the sticker on my laptop, and said, \"No way, I was at that concert!\" We talked about music for fifteen minutes. He was relaxed, he was funny, and he'd grown up in a town just like mine. I wrote in my notes, \"Great fit!\" I hadn't asked him a single question about work.",
+    "The second candidate was a woman around fifty. She mumbled, she didn't look me in the eye, and there was a four-year hole in her resume. She answered everything correctly and slowly, and I was already thinking about lunch. In my head I'd written the rejection before she finished her water.",
+    "Luckily, our HR manager, Denise, doesn't trust people like me. She'd given both of them the same small task, and she printed the answers without names. I read the two pages and said, \"Well, this one, obviously. This is beautiful work.\" Denise turned the page over, and she enjoyed it very much.",
+    "I didn't sleep well that night. If you'd asked me the day before about discrimination, I would've given you a wonderful speech on equality. I'd always pictured prejudice as something loud and ugly that other people have. Mine was friendly. It just whispered, \"This guy feels right.\"",
+    "I don't think bias makes you a monster. It's probably inherent in how our heads work, and we like what we already know. But if you're the one deciding about somebody's rent and somebody's future, \"I have a good feeling\" isn't enough. Fairness isn't a feeling you have, it's a thing you build, with the same questions, the same task, and clear criteria. Confidence looks so much like competence, and they're not even cousins.",
+    "We hired her. Her name's Ruth, and the four years were for her mother, who was sick. She still mumbles, but in this company nobody has more credibility, so when Ruth mumbles, the whole room leans in.",
+    "A year later I told her the truth about my notes. She thought about it and said something very quietly. I leaned in. She said, \"I didn't like you either.\""
+  ],
+  "glossary": [
+    {
+      "text": "prejudice",
+      "lemma": "prejudice",
+      "meaning": "an unfair opinion about a group of people",
+      "ru": "предубеждение"
+    },
+    {
+      "text": "discrimination",
+      "lemma": "discrimination",
+      "meaning": "treating a group of people unfairly",
+      "ru": "дискриминация"
+    },
+    {
+      "text": "Fairness",
+      "lemma": "fairness",
+      "meaning": "treating people equally",
+      "ru": "справедливость"
+    },
+    {
+      "text": "equality",
+      "lemma": "equality",
+      "meaning": "having the same rights and chances",
+      "ru": "равенство"
+    },
+    {
+      "text": "credibility",
+      "lemma": "credibility",
+      "meaning": "being someone people can believe",
+      "ru": "доверие"
+    },
+    {
+      "text": "competence",
+      "lemma": "competence",
+      "meaning": "the ability to do something well",
+      "ru": "компетентность"
+    },
+    {
+      "text": "candidate",
+      "lemma": "candidate",
+      "meaning": "a person trying to get a job",
+      "ru": "кандидат"
+    },
+    {
+      "text": "inherent",
+      "lemma": "inherent",
+      "meaning": "a natural part of something",
+      "ru": "присущий"
+    },
+    {
+      "text": "rejection",
+      "lemma": "rejection",
+      "meaning": "being told no",
+      "ru": "отказ"
+    },
+    {
+      "text": "rational",
+      "lemma": "rational",
+      "meaning": "based on clear thinking",
+      "ru": "рациональный"
+    },
+    {
+      "text": "bias",
+      "lemma": "bias",
+      "meaning": "liking one side without a good reason",
+      "ru": "предвзятость"
+    },
+    {
+      "text": "resume",
+      "lemma": "resume",
+      "meaning": "a page about your jobs and education",
+      "ru": "резюме"
+    },
+    {
+      "text": "mumbled",
+      "lemma": "mumble",
+      "meaning": "speak quietly and not clearly",
+      "ru": "бормотал"
+    },
+    {
+      "text": "criteria",
+      "lemma": "criteria",
+      "meaning": "the rules you use to judge something",
+      "ru": "критерии"
+    }
+  ],
+  "retell_points": [
+    "I was asked to interview two people",
+    "I loved the first one because he was like me",
+    "The second one mumbled, and I'd already said no in my head",
+    "A test without names changed everything"
+  ],
+  "questions": [
+    "Tell about a job interview you remember, good or bad.",
+    "Have you ever been wrong about a person in the first five minutes?",
+    "How could companies hire people more fairly?"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "the-nod",
+  "order": 200,
+  "title": "The Nod",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Disagreeing at work. I had a great system for meetings: I nodded. Then my nod cost the team three weeks.",
+  "paragraphs": [
+    "I used to have a great system for meetings. Somebody would say something I didn't agree with, and I'd nod. Then I'd go out to the stairs with my friend Leo and explain, with a lot of passion, why it was a terrible idea.",
+    "I told myself I was protecting the harmony of the team. Really, I was just scared of confrontation.",
+    "Last spring we were planning a big release, and our lead showed us the schedule. Right away I saw that we were going to move the data before testing the backup. It's an easy thing to overlook, and I didn't overlook it. He looked around the table and said, \"Everybody good?\" And I nodded.",
+    "You can guess the rest. The backup was broken, and we spent three weeks putting the data back together, piece by piece. On the last night, over cold pizza, I finally said, \"I kind of saw this coming.\" The whole room went quiet. My lead wasn't even angry. He just asked, \"Then why did you nod?\"",
+    "I had nothing. I could've said something about hierarchy, that he's the boss and I'm not. But he'd asked us, regardless of who's the boss. Being passive felt polite, and it was actually the rudest thing I could've done.",
+    "Now, I'm still not an assertive person. I'm not going to bang on the table with conviction. But I found one sentence that works for me: \"Can I tell you what worries me?\" Nobody's ever said no to that. It doesn't start a clash, because I'm not saying the plan is bad, I'm just saying I'm worried.",
+    "Here's what I believe now. A team where everybody nods isn't a happy team. It's a team that talks on the stairs. What you want is a willingness to have an awkward two minutes, so you don't get an awful three weeks.",
+    "The first time I spoke up, by the way, I was completely wrong. My lead explained it in ten seconds, and everybody moved on. Leo says he misses the stairs."
+  ],
+  "glossary": [
+    {
+      "text": "harmony",
+      "lemma": "harmony",
+      "meaning": "when people get along without fighting",
+      "ru": "гармония"
+    },
+    {
+      "text": "confrontation",
+      "lemma": "confrontation",
+      "meaning": "an open argument between people",
+      "ru": "открытый конфликт"
+    },
+    {
+      "text": "passive",
+      "lemma": "passive",
+      "meaning": "letting things happen without acting",
+      "ru": "пассивный"
+    },
+    {
+      "text": "hierarchy",
+      "lemma": "hierarchy",
+      "meaning": "a system of who is above whom",
+      "ru": "иерархия"
+    },
+    {
+      "text": "regardless",
+      "lemma": "regardless",
+      "meaning": "no matter what",
+      "ru": "независимо"
+    },
+    {
+      "text": "overlook",
+      "lemma": "overlook",
+      "meaning": "not notice something",
+      "ru": "упустить"
+    },
+    {
+      "text": "conviction",
+      "lemma": "conviction",
+      "meaning": "a strong belief",
+      "ru": "убеждённость"
+    },
+    {
+      "text": "clash",
+      "lemma": "clash",
+      "meaning": "a strong disagreement",
+      "ru": "столкновение"
+    },
+    {
+      "text": "assertive",
+      "lemma": "assertive",
+      "meaning": "saying clearly what you think",
+      "ru": "уверенный в себе"
+    },
+    {
+      "text": "awkward",
+      "lemma": "awkward",
+      "meaning": "uncomfortable and embarrassing",
+      "ru": "неловкий"
+    },
+    {
+      "text": "nod",
+      "lemma": "nod",
+      "meaning": "move your head to say yes",
+      "ru": "кивок"
+    },
+    {
+      "text": "spoke up",
+      "lemma": "speak up",
+      "meaning": "say what you think",
+      "ru": "высказался"
+    },
+    {
+      "text": "willingness",
+      "lemma": "willingness",
+      "meaning": "being ready to do something",
+      "ru": "готовность"
+    }
+  ],
+  "retell_points": [
+    "I nodded in every meeting and complained on the stairs",
+    "I saw a problem in the plan and kept quiet",
+    "We lost three weeks, and my boss asked one question",
+    "Now I have a sentence that helps me disagree"
+  ],
+  "questions": [
+    "Do you speak up when you disagree at work? Why or why not?",
+    "Tell a story about a time you stayed quiet and were sorry later.",
+    "How do you disagree with somebody without hurting them?"
+  ]
+}

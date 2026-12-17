@@ -1,0 +1,835 @@
+{
+ "id": "three-chords",
+ "paragraphs": [
+  [
+   {
+    "text": "I've been playing the guitar for six years, and I'd like you to know that I'm terrible.",
+    "ru": "Я играю на гитаре уже шесть лет и хочу, чтобы вы знали: играю я ужасно.",
+    "words": {
+     "i've": "я",
+     "been": "(вспом. глагол)",
+     "playing": "играю",
+     "guitar": "гитаре",
+     "for": "на",
+     "six": "шесть",
+     "years": "лет",
+     "and": "и",
+     "i'd": "хочу",
+     "like": "на",
+     "you": "вы",
+     "to": "на",
+     "know": "знали",
+     "that": "это",
+     "i'm": "я",
+     "terrible": "ужасно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm not being modest.",
+    "ru": "Это не скромность.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "being": "(вспом. глагол)",
+     "modest": "скромность"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I know three chords, and one of them hurts.",
+    "ru": "Я знаю три аккорда, и от одного из них больно.",
+    "words": {
+     "i": "я",
+     "know": "знаю",
+     "three": "три",
+     "chords": "аккорда",
+     "and": "и",
+     "one": "одного",
+     "of": "из",
+     "them": "них",
+     "hurts": "причиняет боль"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The guitar came with me in a box when I moved to this city, and for a long time it just stood in the corner and judged me.",
+    "ru": "Гитара приехала со мной в коробке, когда я переехал в этот город, и долго просто стояла в углу и осуждала меня.",
+    "words": {
+     "guitar": "гитара",
+     "came": "приехала",
+     "with": "со",
+     "me": "меня",
+     "in": "в",
+     "box": "коробке",
+     "when": "когда",
+     "i": "я",
+     "moved": "переехал",
+     "to": "в",
+     "this": "этот",
+     "city": "город",
+     "and": "и",
+     "for": "в",
+     "long": "долго",
+     "time": "долго",
+     "it": "это",
+     "just": "просто",
+     "stood": "стояла",
+     "corner": "углу",
+     "judged": "осуждала"
+    },
+    "phrases": [
+     {
+      "text": "for a long time",
+      "ru": "долго"
+     },
+     {
+      "text": "came with",
+      "ru": "приехала с"
+     },
+     {
+      "text": "in the corner",
+      "ru": "в углу"
+     }
+    ]
+   },
+   {
+    "text": "Then one rainy Sunday I picked it up.",
+    "ru": "А потом в одно дождливое воскресенье я взял её в руки.",
+    "words": {
+     "then": "потом",
+     "one": "одно",
+     "rainy": "дождливое",
+     "sunday": "воскресенье",
+     "i": "я",
+     "picked": "взял",
+     "it": "её",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "picked it up",
+      "ru": "взял её"
+     }
+    ]
+   },
+   {
+    "text": "It was completely out of tune, and so was I. I played the same four seconds of a song in a loop for two hours, and when I looked up, it was dark outside, and I hadn't checked my phone once.",
+    "ru": "Она была совершенно расстроена, и я тоже. Я два часа крутил по кругу одни и те же четыре секунды песни, а когда поднял голову, на улице было темно, и я ни разу не заглянул в телефон.",
+    "words": {
+     "it": "она",
+     "was": "была",
+     "completely": "совершенно",
+     "out": "(частица)",
+     "of": "(частица)",
+     "tune": "настроя",
+     "and": "и",
+     "so": "так",
+     "i": "я",
+     "played": "играл",
+     "same": "те же",
+     "four": "четыре",
+     "seconds": "секунды",
+     "song": "песни",
+     "in": "в",
+     "loop": "повтор, цикл",
+     "for": "на",
+     "two": "два",
+     "hours": "часа",
+     "when": "когда",
+     "looked": "поднял",
+     "up": "(частица)",
+     "dark": "темно",
+     "outside": "на улице",
+     "hadn't": "не",
+     "checked": "проверил",
+     "my": "мой",
+     "phone": "телефон",
+     "once": "ни разу"
+    },
+    "phrases": [
+     {
+      "text": "out of tune",
+      "ru": "расстроена"
+     },
+     {
+      "text": "so was i",
+      "ru": "я тоже"
+     },
+     {
+      "text": "looked up",
+      "ru": "поднял голову"
+     },
+     {
+      "text": "in a loop",
+      "ru": "по кругу"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I told a friend about it, and the first thing he said was, \"Cool, are you going to start a channel?\"",
+    "ru": "Я рассказал об этом другу, и первое, что он сказал: «Круто, заведёшь канал?»",
+    "words": {
+     "i": "я",
+     "told": "сказал",
+     "friend": "другу",
+     "about": "об",
+     "it": "он",
+     "and": "и",
+     "first": "первое",
+     "thing": "что",
+     "he": "он",
+     "said": "сказал",
+     "was": "(вспом. глагол)",
+     "cool": "круто",
+     "are": "(вспом. глагол)",
+     "you": "ты",
+     "going": "(вспом. глагол)",
+     "to": "(частица)",
+     "start": "заводить",
+     "channel": "канал"
+    },
+    "phrases": [
+     {
+      "text": "start a channel",
+      "ru": "завести канал"
+     },
+     {
+      "text": "the first thing",
+      "ru": "первое"
+     },
+     {
+      "text": "going to",
+      "ru": "собираешься"
+     }
+    ]
+   },
+   {
+    "text": "Another one sent me an app that gives you points.",
+    "ru": "Другой прислал приложение, которое начисляет очки.",
+    "words": {
+     "another": "другой",
+     "one": "один",
+     "sent": "прислал",
+     "me": "мне",
+     "app": "приложение",
+     "that": "это",
+     "gives": "начисляет",
+     "you": "ты",
+     "points": "очки"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My boss said music is great for your brain, very productive.",
+    "ru": "Начальник сказал, что музыка очень полезна для мозга, очень продуктивно.",
+    "words": {
+     "my": "мой",
+     "boss": "начальник",
+     "said": "сказал",
+     "music": "музыка",
+     "is": "(вспом. глагол)",
+     "great": "очень",
+     "for": "для",
+     "your": "твой",
+     "brain": "мозга",
+     "very": "очень",
+     "productive": "продуктивный"
+    },
+    "phrases": [
+     {
+      "text": "great for",
+      "ru": "полезна для"
+     }
+    ]
+   },
+   {
+    "text": "And I thought, \"Can I just be bad at something in my own kitchen?\"",
+    "ru": "А я подумал: «Можно мне просто быть в чём-то плохим на собственной кухне?»",
+    "words": {
+     "and": "а",
+     "i": "я",
+     "thought": "подумал",
+     "can": "можно",
+     "just": "просто",
+     "be": "быть",
+     "bad": "плохим",
+     "at": "на",
+     "something": "чем-то",
+     "in": "в",
+     "my": "мой",
+     "own": "собственной",
+     "kitchen": "кухне"
+    },
+    "phrases": [
+     {
+      "text": "bad at",
+      "ru": "плох в"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I feel like we've lost the right to be an amateur.",
+    "ru": "Мне кажется, мы потеряли право быть любителями.",
+    "words": {
+     "i": "мне",
+     "feel": "кажется",
+     "like": "словно",
+     "we've": "мы",
+     "lost": "потеряли",
+     "right": "право",
+     "to": "(частица)",
+     "be": "быть",
+     "amateur": "любитель"
+    },
+    "phrases": [
+     {
+      "text": "i feel like",
+      "ru": "мне кажется"
+     }
+    ]
+   },
+   {
+    "text": "Everything has to turn into excellence, or a brand, or at least a nice picture.",
+    "ru": "Всё должно превращаться в совершенство, или в бренд, или хотя бы в красивую картинку.",
+    "words": {
+     "everything": "всё",
+     "has": "должно",
+     "to": "в",
+     "turn": "превращаться",
+     "into": "в",
+     "excellence": "совершенство",
+     "or": "или",
+     "brand": "бренд",
+     "at": "в",
+     "least": "хотя бы",
+     "nice": "красивую",
+     "picture": "картинку"
+    },
+    "phrases": [
+     {
+      "text": "turn into",
+      "ru": "превращаться в"
+     },
+     {
+      "text": "at least",
+      "ru": "хотя бы"
+     },
+     {
+      "text": "has to",
+      "ru": "должно"
+     }
+    ]
+   },
+   {
+    "text": "If you bake, people ask when you're opening a bakery.",
+    "ru": "Если ты печёшь, спрашивают, когда ты откроешь пекарню.",
+    "words": {
+     "if": "если",
+     "you": "ты",
+     "bake": "печёшь",
+     "people": "люди",
+     "ask": "спрашивают",
+     "when": "когда",
+     "you're": "ты",
+     "opening": "открываешь",
+     "bakery": "пекарню"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If you run, they ask for your time.",
+    "ru": "Если бегаешь, спрашивают твоё время.",
+    "words": {
+     "if": "если",
+     "you": "ты",
+     "run": "бегаешь",
+     "they": "они",
+     "ask": "спрашивают",
+     "for": "для",
+     "your": "твоё",
+     "time": "время"
+    },
+    "phrases": [
+     {
+      "text": "ask for",
+      "ru": "спрашивают"
+     }
+    ]
+   },
+   {
+    "text": "Somebody out there is trying to monetize knitting right now.",
+    "ru": "Кто-то прямо сейчас пытается монетизировать вязание.",
+    "words": {
+     "somebody": "кто-то",
+     "out": "(частица)",
+     "there": "там",
+     "is": "(вспом. глагол)",
+     "trying": "пытается",
+     "to": "(частица)",
+     "monetize": "монетизировать",
+     "knitting": "вязание",
+     "right": "прямо",
+     "now": "сейчас"
+    },
+    "phrases": [
+     {
+      "text": "right now",
+      "ru": "прямо сейчас"
+     },
+     {
+      "text": "out there",
+      "ru": "где-то там"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "But do you know where that word comes from?",
+    "ru": "А знаете, откуда взялось это слово?",
+    "words": {
+     "but": "а",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "know": "знаете",
+     "where": "откуда",
+     "that": "это",
+     "word": "слово",
+     "comes": "происходит",
+     "from": "откуда"
+    },
+    "phrases": [
+     {
+      "text": "comes from",
+      "ru": "происходит от"
+     }
+    ]
+   },
+   {
+    "text": "\"Amateur\" comes from the Latin word for love.",
+    "ru": "«Аматёр» происходит от латинского слова «любить».",
+    "words": {
+     "amateur": "любитель",
+     "comes": "происходит",
+     "from": "от",
+     "latin": "латинский",
+     "word": "слова",
+     "for": "для",
+     "love": "любовь"
+    },
+    "phrases": [
+     {
+      "text": "comes from",
+      "ru": "происходит от"
+     }
+    ]
+   },
+   {
+    "text": "It doesn't mean \"not good enough.\"",
+    "ru": "Оно не значит «недостаточно хорош».",
+    "words": {
+     "it": "оно",
+     "doesn't": "не",
+     "mean": "значит",
+     "not": "не",
+     "good": "хорош",
+     "enough": "достаточно"
+    },
+    "phrases": [
+     {
+      "text": "good enough",
+      "ru": "достаточно хорош"
+     }
+    ]
+   },
+   {
+    "text": "It means you do it because you love it, and I find that kind of beautiful.",
+    "ru": "Оно значит, что ты это делаешь, потому что любишь, и мне это кажется красивым.",
+    "words": {
+     "it": "это",
+     "means": "значит",
+     "you": "ты",
+     "do": "делать",
+     "because": "потому что",
+     "love": "любишь",
+     "and": "и",
+     "i": "мне",
+     "find": "нахожу",
+     "that": "это",
+     "kind": "вроде",
+     "of": "(частица)",
+     "beautiful": "красивым"
+    },
+    "phrases": [
+     {
+      "text": "kind of",
+      "ru": "вроде как"
+     }
+    ]
+   },
+   {
+    "text": "All day long I do things I'm good at, for money.",
+    "ru": "Весь день я делаю за деньги то, что умею хорошо.",
+    "words": {
+     "all": "все",
+     "day": "день",
+     "long": "напролёт",
+     "i": "я",
+     "do": "делать",
+     "things": "то",
+     "i'm": "я",
+     "good": "хорошо",
+     "at": "за",
+     "for": "за",
+     "money": "деньги"
+    },
+    "phrases": [
+     {
+      "text": "all day long",
+      "ru": "весь день"
+     },
+     {
+      "text": "good at",
+      "ru": "хорош в"
+     }
+    ]
+   },
+   {
+    "text": "I need one worthwhile thing where nobody gives me a grade.",
+    "ru": "Мне нужно одно стоящее дело, где мне никто не ставит оценок.",
+    "words": {
+     "i": "мне",
+     "need": "нужно",
+     "one": "одно",
+     "worthwhile": "стоящий",
+     "thing": "дело",
+     "where": "где",
+     "nobody": "никто",
+     "gives": "ставит",
+     "me": "мне",
+     "grade": "оценок"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The walls in my building are thin, so of course I had an audience.",
+    "ru": "Стены в моём доме тонкие, так что публика у меня, конечно, была.",
+    "words": {
+     "walls": "стены",
+     "in": "в",
+     "my": "мой",
+     "building": "доме",
+     "are": "(вспом. глагол)",
+     "thin": "тонкие",
+     "so": "так",
+     "of": "(частица)",
+     "course": "конечно",
+     "i": "у меня",
+     "had": "была",
+     "audience": "публика"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "конечно"
+     }
+    ]
+   },
+   {
+    "text": "One Thursday somebody knocked, and I opened the door ready to apologize.",
+    "ru": "Как-то в четверг в дверь постучали, и я открыл, готовый извиняться.",
+    "words": {
+     "one": "один",
+     "thursday": "четверг",
+     "somebody": "кто-то",
+     "knocked": "постучали",
+     "and": "и",
+     "i": "я",
+     "opened": "открыл",
+     "door": "дверь",
+     "ready": "готовый",
+     "to": "в",
+     "apologize": "извиниться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was Sam, the kid from next door, with a little drum.",
+    "ru": "Это был Сэм, соседский мальчик, с маленьким барабаном.",
+    "words": {
+     "it": "это",
+     "was": "был",
+     "sam": "Сэм",
+     "kid": "мальчик",
+     "from": "с",
+     "next": "соседский",
+     "door": "соседский",
+     "with": "с",
+     "little": "маленьким",
+     "drum": "барабаном"
+    },
+    "phrases": [
+     {
+      "text": "next door",
+      "ru": "соседний"
+     }
+    ]
+   },
+   {
+    "text": "He was nine.",
+    "ru": "Ему было девять.",
+    "words": {
+     "he": "ему",
+     "was": "было",
+     "nine": "девять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He said, \"You always stop in the same place.",
+    "ru": "Он сказал: «Вы всегда останавливаетесь в одном и том же месте.",
+    "words": {
+     "he": "он",
+     "said": "сказал",
+     "you": "вы",
+     "always": "всегда",
+     "stop": "останавливаетесь",
+     "in": "в",
+     "same": "же",
+     "place": "месте"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Maybe you need a drum.\"",
+    "ru": "Может, вам нужен барабан».",
+    "words": {
+     "maybe": "может",
+     "you": "вам",
+     "need": "нужен",
+     "drum": "барабан"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So now there are two of us, every Thursday.",
+    "ru": "Так что теперь нас двое, каждый четверг.",
+    "words": {
+     "so": "так",
+     "now": "теперь",
+     "there": "там",
+     "are": "(вспом. глагол)",
+     "two": "двое",
+     "of": "(частица)",
+     "us": "нас",
+     "every": "каждый",
+     "thursday": "четверг"
+    },
+    "phrases": [
+     {
+      "text": "two of us",
+      "ru": "нас двое"
+     }
+    ]
+   },
+   {
+    "text": "Sam is a true enthusiast, which means he's loud.",
+    "ru": "Сэм — настоящий энтузиаст, то есть играет громко.",
+    "words": {
+     "sam": "Сэм",
+     "is": "есть",
+     "true": "есть",
+     "enthusiast": "энтузиаст",
+     "which": "что",
+     "means": "значит",
+     "he's": "он",
+     "loud": "громко"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The texture of our sound is, let's say, vibrant.",
+    "ru": "Фактура нашего звука, скажем так, живая.",
+    "words": {
+     "texture": "фактура",
+     "of": "(частица)",
+     "our": "наш",
+     "sound": "звука",
+     "is": "(вспом. глагол)",
+     "let's": "давайте",
+     "say": "скажем",
+     "vibrant": "полный жизни"
+    },
+    "phrases": [
+     {
+      "text": "let's say",
+      "ru": "скажем так"
+     }
+    ]
+   },
+   {
+    "text": "His mother once told me that it's the only hour of the week when he forgets about school, and I told her it was the same for me with work.",
+    "ru": "Его мама однажды сказала, что это единственный час в неделе, когда он забывает о школе, и я ответил, что у меня то же самое с работой.",
+    "words": {
+     "his": "его",
+     "mother": "мама",
+     "once": "однажды",
+     "told": "сказала",
+     "me": "меня",
+     "that": "это",
+     "it's": "это",
+     "only": "единственный",
+     "hour": "час",
+     "of": "(частица)",
+     "week": "неделе",
+     "when": "когда",
+     "he": "он",
+     "forgets": "забывает",
+     "about": "о",
+     "school": "школе",
+     "and": "и",
+     "i": "я",
+     "her": "её",
+     "it": "это",
+     "was": "был",
+     "same": "то же",
+     "for": "в",
+     "with": "с",
+     "work": "работой"
+    },
+    "phrases": [
+     {
+      "text": "the same for me",
+      "ru": "у меня то же самое"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Last summer we played three songs at the neighbors' barbecue.",
+    "ru": "Прошлым летом мы сыграли три песни на барбекю у соседей.",
+    "words": {
+     "last": "прошлым",
+     "summer": "летом",
+     "we": "мы",
+     "played": "сыграли",
+     "three": "три",
+     "songs": "песни",
+     "at": "на",
+     "neighbors": "соседей",
+     "barbecue": "барбекю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I saw people wince.",
+    "ru": "Я видел, как люди морщились.",
+    "words": {
+     "i": "я",
+     "saw": "видел",
+     "people": "люди",
+     "wince": "поморщиться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "An old lady covered one ear, politely, with a napkin.",
+    "ru": "Пожилая дама вежливо прикрыла одно ухо салфеткой.",
+    "words": {
+     "old": "пожилая",
+     "lady": "дама",
+     "covered": "прикрыла",
+     "one": "одно",
+     "ear": "ухо",
+     "politely": "вежливо",
+     "with": "с",
+     "napkin": "салфеткой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But then everybody started singing, mostly to cover us up, and it was one of the best nights of that year.",
+    "ru": "А потом все запели, в основном чтобы нас заглушить, и это был один из лучших вечеров того года.",
+    "words": {
+     "but": "а",
+     "then": "потом",
+     "everybody": "все",
+     "started": "начал",
+     "singing": "петь",
+     "mostly": "в основном",
+     "to": "в",
+     "cover": "заглушить",
+     "us": "нас",
+     "up": "(частица)",
+     "and": "и",
+     "it": "это",
+     "was": "был",
+     "one": "один",
+     "of": "из",
+     "best": "лучших",
+     "nights": "вечеров",
+     "that": "это",
+     "year": "года"
+    },
+    "phrases": [
+     {
+      "text": "cover us up",
+      "ru": "заглушить нас"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Afterward Sam asked me if we were good now.",
+    "ru": "Потом Сэм спросил меня, хорошо ли мы теперь играем.",
+    "words": {
+     "afterward": "потом",
+     "sam": "Сэм",
+     "asked": "спросил",
+     "me": "меня",
+     "if": "ли",
+     "we": "мы",
+     "were": "были",
+     "good": "хорошо",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I said, \"No.\" He said, \"Good, me neither,\" and hit the drum.",
+    "ru": "Я сказал: «Нет». Он сказал: «Отлично, я тоже нет», — и ударил в барабан.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "no": "нет",
+     "he": "он",
+     "good": "отлично",
+     "me": "мне",
+     "neither": "тоже не",
+     "and": "и",
+     "hit": "ударил",
+     "drum": "барабан"
+    },
+    "phrases": [
+     {
+      "text": "me neither",
+      "ru": "я тоже нет"
+     }
+    ]
+   }
+  ]
+ ]
+}

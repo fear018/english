@@ -1,0 +1,109 @@
+{
+  "id": "the-free-trial",
+  "order": 201,
+  "title": "The Free Trial",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Money and shopping. I signed up for one free week of something, and two years later I found out what I'd been paying for.",
+  "paragraphs": [
+    "Let me tell you about the most expensive free thing I ever got.",
+    "Two years ago I couldn't sleep, and at one in the morning I found a meditation app. It had a free trial, seven days, with exclusive access to the voice of a man who talked about rivers. I put in my card, listened for six minutes, and fell asleep. So it works, I guess. I never opened it again.",
+    "Then this fall my bank showed me a transaction I didn't recognize. Fourteen dollars, \"Calm River.\" I scrolled down, and there it was every month, for two years. I'd paid over three hundred dollars for six minutes of rivers.",
+    "So I made coffee and went through everything. These things accumulate so quietly! I had eleven subscriptions, and I was using three. One was for a magazine about fishing. I don't fish.",
+    "Starting every one of them had been incredibly straightforward, just one big green button. Leaving was another story. Calm River asked if I was sure. Then it offered me a discount, and then it showed me a picture of a sad cloud. Finally it told me I could only terminate my plan by phone, Monday to Thursday. I have never been so angry at a meditation app.",
+    "I work in software, so I know none of this is an accident. Somebody sat in a meeting and decided to hide that button. Supposedly there was a line about an upcoming payment in some email, but nobody bothered to notify me in a way I'd actually see. I think that's just misleading, even if it's legal. If your product is good, you don't need to cling to my leg when I'm walking out.",
+    "At the same time, I can't blame it all on them. I didn't look at my own bank account for two years, because I was a little scared of it. Now I have a rule. When I start a free trial, I put the end date on my calendar before I even try the thing. And on the first of every month I spend ten minutes with my bank, like two old friends who don't quite trust each other.",
+    "I did call, by the way, on a Tuesday. I was on hold for twenty-five minutes, and guess what they were playing. Rivers. And the relief when it was over was the best meditation I've ever had."
+  ],
+  "glossary": [
+    {
+      "text": "subscription",
+      "lemma": "subscription",
+      "meaning": "regular payment for a service",
+      "ru": "подписка"
+    },
+    {
+      "text": "misleading",
+      "lemma": "misleading",
+      "meaning": "making you believe something wrong",
+      "ru": "вводящий в заблуждение"
+    },
+    {
+      "text": "exclusive",
+      "lemma": "exclusive",
+      "meaning": "only for special people",
+      "ru": "эксклюзивный"
+    },
+    {
+      "text": "Supposedly",
+      "lemma": "supposedly",
+      "meaning": "people say so, but maybe it's not true",
+      "ru": "якобы"
+    },
+    {
+      "text": "notify",
+      "lemma": "notify",
+      "meaning": "officially tell somebody",
+      "ru": "уведомить"
+    },
+    {
+      "text": "cling",
+      "lemma": "cling",
+      "meaning": "hold on very hard",
+      "ru": "цепляться"
+    },
+    {
+      "text": "upcoming",
+      "lemma": "upcoming",
+      "meaning": "happening soon",
+      "ru": "предстоящий"
+    },
+    {
+      "text": "straightforward",
+      "lemma": "straightforward",
+      "meaning": "simple and clear",
+      "ru": "простой и понятный"
+    },
+    {
+      "text": "transaction",
+      "lemma": "transaction",
+      "meaning": "a payment",
+      "ru": "транзакция"
+    },
+    {
+      "text": "terminate",
+      "lemma": "terminate",
+      "meaning": "officially end something",
+      "ru": "прекратить"
+    },
+    {
+      "text": "accumulate",
+      "lemma": "accumulate",
+      "meaning": "slowly grow in number",
+      "ru": "накапливаться"
+    },
+    {
+      "text": "meditation",
+      "lemma": "meditation",
+      "meaning": "sitting quietly to relax your mind",
+      "ru": "медитация"
+    },
+    {
+      "text": "relief",
+      "lemma": "relief",
+      "meaning": "the good feeling when a problem ends",
+      "ru": "облегчение"
+    }
+  ],
+  "retell_points": [
+    "I found a strange payment on my card",
+    "I had eleven subscriptions and used three",
+    "Canceling the meditation app made me furious",
+    "Now I put every free trial on my calendar"
+  ],
+  "questions": [
+    "What do you pay for every month and almost never use?",
+    "Tell about a time a company made something hard on purpose.",
+    "How do you keep track of your money?"
+  ]
+}

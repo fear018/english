@@ -1,0 +1,847 @@
+{
+ "id": "the-man-in-the-photo",
+ "paragraphs": [
+  [
+   {
+    "text": "Last winter I decided to scan all of my grandmother's photos.",
+    "ru": "Прошлой зимой я решил отсканировать все бабушкины фотографии.",
+    "words": {
+     "last": "прошлой",
+     "winter": "зимой",
+     "i": "я",
+     "decided": "решил",
+     "to": "(частица)",
+     "scan": "отсканировать",
+     "all": "все",
+     "of": "(частица)",
+     "my": "мой",
+     "grandmother's": "бабушкины",
+     "photos": "фотографии"
+    },
+    "phrases": [
+     {
+      "text": "all of",
+      "ru": "все"
+     }
+    ]
+   },
+   {
+    "text": "I like projects like that, because you feel like a good grandson, and you mostly just press a button.",
+    "ru": "Люблю такие проекты: чувствуешь себя хорошим внуком, а сам в основном просто жмёшь на кнопку.",
+    "words": {
+     "i": "я",
+     "like": "на",
+     "projects": "проекты",
+     "that": "это",
+     "because": "потому что",
+     "you": "ты",
+     "feel": "чувствуешь",
+     "good": "хорошим",
+     "grandson": "внуком",
+     "and": "а",
+     "mostly": "в основном",
+     "just": "просто",
+     "press": "нажимаешь",
+     "button": "кнопку"
+    },
+    "phrases": [
+     {
+      "text": "feel like",
+      "ru": "чувствуешь себя"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I was going to catalogue everything by name and year.",
+    "ru": "Я собирался составить каталог по именам и годам.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "going": "собирался",
+     "to": "по",
+     "catalogue": "составить каталог",
+     "everything": "всё",
+     "by": "по",
+     "name": "именам",
+     "and": "и",
+     "year": "году"
+    },
+    "phrases": [
+     {
+      "text": "going to",
+      "ru": "собирался"
+     }
+    ]
+   },
+   {
+    "text": "Aunts, weddings, babies, a goat.",
+    "ru": "Тёти, свадьбы, младенцы, коза.",
+    "words": {
+     "aunts": "тёти",
+     "weddings": "свадьбы",
+     "babies": "младенцы",
+     "goat": "коза"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And on page eleven, between two cousins, there was a man I'd never seen.",
+    "ru": "А на одиннадцатой странице, между двумя кузенами, оказался мужчина, которого я никогда не видел.",
+    "words": {
+     "and": "а",
+     "on": "на",
+     "page": "странице",
+     "eleven": "одиннадцатой",
+     "between": "между",
+     "two": "двумя",
+     "cousins": "двоюродные братья и сёстры",
+     "there": "там",
+     "was": "был",
+     "man": "мужчина",
+     "i'd": "я",
+     "never": "никогда",
+     "seen": "видел"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He was thin, he had flour on his sleeves, and he was laughing at somebody outside the picture.",
+    "ru": "Худой, с мукой на рукавах, он смеялся кому-то за кадром.",
+    "words": {
+     "he": "он",
+     "was": "(вспом. глагол)",
+     "thin": "худой",
+     "had": "(вспом. глагол)",
+     "flour": "мука",
+     "on": "на",
+     "his": "его",
+     "sleeves": "рукава",
+     "and": "и",
+     "laughing": "смеялся",
+     "at": "на",
+     "somebody": "кому-то",
+     "outside": "за пределами",
+     "picture": "снимка"
+    },
+    "phrases": [
+     {
+      "text": "laughing at",
+      "ru": "смеялся над"
+     }
+    ]
+   },
+   {
+    "text": "The photo had faded, but you could see it had been touched a lot.",
+    "ru": "Фото выцвело, но было видно, что его часто брали в руки.",
+    "words": {
+     "photo": "фото",
+     "had": "было",
+     "faded": "выцвел",
+     "but": "но",
+     "you": "ты",
+     "could": "могла",
+     "see": "увидеть",
+     "it": "его",
+     "been": "было",
+     "touched": "трогали",
+     "lot": "часто"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "часто"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I asked my mother, and she said he was a distant uncle.",
+    "ru": "Я спросил маму, и она сказала, что это дальний дядя.",
+    "words": {
+     "i": "я",
+     "asked": "спросил",
+     "my": "мой",
+     "mother": "мама",
+     "and": "и",
+     "she": "она",
+     "said": "сказала",
+     "he": "он",
+     "was": "был",
+     "distant": "дальний",
+     "uncle": "дядя"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My aunt said he was a neighbor who'd gone to Canada, whereabouts unknown.",
+    "ru": "Тётя сказала, что это сосед, уехавший в Канаду, местонахождение неизвестно.",
+    "words": {
+     "my": "мой",
+     "aunt": "тётя",
+     "said": "сказала",
+     "he": "он",
+     "was": "был",
+     "neighbor": "сосед",
+     "who'd": "который",
+     "gone": "уехал",
+     "to": "в",
+     "canada": "Канада",
+     "whereabouts": "местонахождение",
+     "unknown": "неизвестно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My dad looked at it and said, with great confidence, \"That's a baker,\" because of the flour.",
+    "ru": "Папа посмотрел и очень уверенно сказал: «Это пекарь», потому что мука.",
+    "words": {
+     "my": "мой",
+     "dad": "папа",
+     "looked": "посмотрел",
+     "at": "на",
+     "it": "это",
+     "and": "и",
+     "said": "сказал",
+     "with": "с",
+     "great": "очень",
+     "confidence": "уверенно",
+     "that's": "это",
+     "baker": "пекарь",
+     "because": "потому что",
+     "of": "(частица)",
+     "flour": "мука"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     },
+     {
+      "text": "because of",
+      "ru": "из-за"
+     }
+    ]
+   },
+   {
+    "text": "We're a family where nobody ever says, \"I don't know.\"",
+    "ru": "Мы семья, где никто никогда не говорит: «Не знаю».",
+    "words": {
+     "we're": "мы",
+     "family": "семья",
+     "where": "где",
+     "nobody": "никто",
+     "ever": "никогда",
+     "says": "говорит",
+     "i": "я",
+     "don't": "не",
+     "know": "знаю"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "So I took the album to my grandmother.",
+    "ru": "Тогда я отнёс альбом бабушке.",
+    "words": {
+     "so": "тогда",
+     "i": "я",
+     "took": "отнёс",
+     "album": "альбом",
+     "to": "(частица)",
+     "my": "мой",
+     "grandmother": "бабушке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She's eighty-four, and she's usually quick with her answers, but she held that page for a long time.",
+    "ru": "Ей восемьдесят четыре, и обычно она отвечает быстро, но эту страницу держала долго.",
+    "words": {
+     "she's": "она",
+     "eighty-four": "восемьдесят четыре",
+     "and": "и",
+     "usually": "обычно",
+     "quick": "быстро",
+     "with": "с",
+     "her": "ей",
+     "answers": "отвечает",
+     "but": "но",
+     "she": "она",
+     "held": "держала",
+     "that": "эту",
+     "page": "страницу",
+     "for": "долго",
+     "long": "долго",
+     "time": "долго"
+    },
+    "phrases": [
+     {
+      "text": "for a long time",
+      "ru": "долго"
+     },
+     {
+      "text": "quick with",
+      "ru": "быстра в"
+     }
+    ]
+   },
+   {
+    "text": "Then she said, \"Put the kettle on.\"",
+    "ru": "Потом она сказала: «Поставь чайник».",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "said": "сказала",
+     "put": "поставь",
+     "kettle": "чайник",
+     "on": "на"
+    },
+    "phrases": [
+     {
+      "text": "put the kettle on",
+      "ru": "поставь чайник"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It turned out that Dad was right for once.",
+    "ru": "Оказалось, что папа в кои-то веки был прав.",
+    "words": {
+     "it": "это",
+     "turned": "оказалось",
+     "out": "(частица)",
+     "that": "что",
+     "dad": "папа",
+     "was": "был",
+     "right": "прав",
+     "for": "в",
+     "once": "раз"
+    },
+    "phrases": [
+     {
+      "text": "turned out",
+      "ru": "оказалось"
+     },
+     {
+      "text": "for once",
+      "ru": "в кои-то веки"
+     }
+    ]
+   },
+   {
+    "text": "His name was Josef, and he was a baker.",
+    "ru": "Его звали Йозеф, и он был пекарем.",
+    "words": {
+     "his": "его",
+     "name": "имя",
+     "was": "был",
+     "josef": "Йозеф",
+     "and": "и",
+     "he": "он",
+     "baker": "пекарь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When she was seven there was a winter with almost no food, and every morning, before it got light, he left half a loaf on their window.",
+    "ru": "Когда ей было семь, выдалась зима, когда почти нечего было есть, и каждое утро, до рассвета, он оставлял у них на окне половину буханки.",
+    "words": {
+     "when": "когда",
+     "she": "ей",
+     "was": "было",
+     "seven": "семь",
+     "there": "было",
+     "winter": "зима",
+     "with": "с",
+     "almost": "почти",
+     "no": "нет",
+     "food": "еды",
+     "and": "и",
+     "every": "каждое",
+     "morning": "утро",
+     "before": "до",
+     "it": "он",
+     "got": "есть",
+     "light": "светло",
+     "he": "он",
+     "left": "оставлял",
+     "half": "половину",
+     "loaf": "буханки",
+     "on": "на",
+     "their": "их",
+     "window": "окне"
+    },
+    "phrases": [
+     {
+      "text": "got light",
+      "ru": "рассвело"
+     },
+     {
+      "text": "half a loaf",
+      "ru": "половину буханки"
+     }
+    ]
+   },
+   {
+    "text": "He never knocked.",
+    "ru": "Он никогда не стучал.",
+    "words": {
+     "he": "он",
+     "never": "никогда",
+     "knocked": "стучал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Her mother knew who it was, and he knew that she knew, and they never said one word about it.",
+    "ru": "Её мама знала, кто это, и он знал, что она знает, и они ни слова об этом не сказали.",
+    "words": {
+     "her": "её",
+     "mother": "мама",
+     "knew": "знал",
+     "who": "кто",
+     "it": "это",
+     "was": "был",
+     "and": "и",
+     "he": "он",
+     "that": "это",
+     "she": "она",
+     "they": "они",
+     "never": "не",
+     "said": "сказали",
+     "one": "один",
+     "word": "слова",
+     "about": "об"
+    },
+    "phrases": [
+     {
+      "text": "one word",
+      "ru": "ни слова"
+     }
+    ]
+   },
+   {
+    "text": "\"There were five of us,\" she said.",
+    "ru": "«Нас было пятеро, — сказала она.",
+    "words": {
+     "there": "было",
+     "were": "было",
+     "five": "пятеро",
+     "of": "(частица)",
+     "us": "нас",
+     "she": "она",
+     "said": "сказала"
+    },
+    "phrases": [
+     {
+      "text": "five of us",
+      "ru": "нас пятеро"
+     }
+    ]
+   },
+   {
+    "text": "\"So you can count who wouldn't be here.\"",
+    "ru": "— Так что сам посчитай, кого бы тут не было».",
+    "words": {
+     "so": "так",
+     "you": "ты",
+     "can": "не",
+     "count": "посчитай",
+     "who": "кто",
+     "wouldn't": "не",
+     "be": "было",
+     "here": "тут"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I did count.",
+    "ru": "Я посчитал.",
+    "words": {
+     "i": "я",
+     "did": "(вспом. глагол)",
+     "count": "посчитал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's nineteen people, notably including me.",
+    "ru": "Девятнадцать человек, включая, что особенно важно, меня.",
+    "words": {
+     "it's": "что",
+     "nineteen": "Девятнадцать",
+     "people": "человек",
+     "notably": "особенно",
+     "including": "включая",
+     "me": "меня"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I'd thought heritage was something big, like castles or a famous ancestor.",
+    "ru": "Раньше я думал, что наследие — это что-то большое, вроде замков или знаменитого предка.",
+    "words": {
+     "i'd": "я",
+     "thought": "думал",
+     "heritage": "наследие",
+     "was": "был",
+     "something": "что-то",
+     "big": "большое",
+     "like": "вроде",
+     "castles": "замки",
+     "or": "или",
+     "famous": "знаменитого",
+     "ancestor": "предок"
+    },
+    "phrases": []
+   },
+   {
+    "text": "For us it's half a loaf of bread.",
+    "ru": "А у нас это полбуханки хлеба.",
+    "words": {
+     "for": "у",
+     "us": "нас",
+     "it's": "это",
+     "half": "половина",
+     "loaf": "буханка",
+     "of": "(частица)",
+     "bread": "хлеба"
+    },
+    "phrases": [
+     {
+      "text": "a loaf of bread",
+      "ru": "буханка хлеба"
+     }
+    ]
+   },
+   {
+    "text": "It was such a profound and intimate thing to hear that I forgot I was there to scan.",
+    "ru": "Услышать это было так глубоко и лично, что я забыл, зачем пришёл.",
+    "words": {
+     "it": "это",
+     "was": "было",
+     "such": "такая",
+     "profound": "глубокий",
+     "and": "и",
+     "intimate": "личный",
+     "thing": "что",
+     "to": "(частица)",
+     "hear": "услышать",
+     "that": "это",
+     "i": "я",
+     "forgot": "забыл",
+     "there": "было",
+     "scan": "сканировать"
+    },
+    "phrases": [
+     {
+      "text": "such a",
+      "ru": "такая"
+     }
+    ]
+   },
+   {
+    "text": "And what scares me is how close it came to disappearing.",
+    "ru": "И меня пугает, как близко это было к исчезновению.",
+    "words": {
+     "and": "и",
+     "what": "как",
+     "scares": "пугает",
+     "me": "меня",
+     "is": "это",
+     "how": "как",
+     "close": "близко",
+     "it": "это",
+     "came": "подошло",
+     "to": "к",
+     "disappearing": "исчезновение"
+    },
+    "phrases": [
+     {
+      "text": "close it came to",
+      "ru": "близко подошло к"
+     }
+    ]
+   },
+   {
+    "text": "The photo would've survived.",
+    "ru": "Фотография бы уцелела.",
+    "words": {
+     "photo": "фотография",
+     "would've": "бы",
+     "survived": "уцелела"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It would be file number 214, \"unknown man.\"",
+    "ru": "Это был бы файл номер 214, «неизвестный мужчина».",
+    "words": {
+     "it": "это",
+     "would": "бы",
+     "be": "был",
+     "file": "файл",
+     "number": "номер",
+     "unknown": "неизвестный",
+     "man": "мужчина"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That's my problem with the way we do preservation now.",
+    "ru": "Вот что мне не нравится в том, как мы теперь всё сохраняем.",
+    "words": {
+     "that's": "вот",
+     "my": "мой",
+     "problem": "претензия",
+     "with": "с",
+     "way": "как",
+     "we": "мы",
+     "do": "(вспом. глагол)",
+     "preservation": "сохранение",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I have nineteen thousand pictures on my phone, and not one of my descendants will have any idea why I photographed that sandwich.",
+    "ru": "У меня в телефоне девятнадцать тысяч фотографий, и ни один мой потомок не поймёт, зачем я сфотографировал тот бутерброд.",
+    "words": {
+     "i": "я",
+     "have": "у",
+     "nineteen": "Девятнадцать",
+     "thousand": "тысяч",
+     "pictures": "фотографий",
+     "on": "в",
+     "my": "мой",
+     "phone": "телефоне",
+     "and": "и",
+     "not": "не",
+     "one": "один",
+     "of": "(частица)",
+     "descendants": "потомки",
+     "will": "(вспом. глагол)",
+     "any": "любой",
+     "idea": "представление",
+     "why": "зачем",
+     "photographed": "сфотографировал",
+     "that": "тот",
+     "sandwich": "бутерброд"
+    },
+    "phrases": [
+     {
+      "text": "on my phone",
+      "ru": "в телефоне"
+     },
+     {
+      "text": "have any idea",
+      "ru": "поймёт"
+     }
+    ]
+   },
+   {
+    "text": "A picture without a story is just somebody's face.",
+    "ru": "Фотография без истории — просто чьё-то лицо.",
+    "words": {
+     "picture": "фотография",
+     "without": "без",
+     "story": "истории",
+     "is": "(вспом. глагол)",
+     "just": "просто",
+     "somebody's": "чьё-то",
+     "face": "лицо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So if your grandmother's alive, don't scan anything yet.",
+    "ru": "Так что, если ваша бабушка жива, пока ничего не сканируйте.",
+    "words": {
+     "so": "так",
+     "if": "если",
+     "your": "твой",
+     "grandmother's": "бабушка",
+     "alive": "жива",
+     "don't": "не",
+     "scan": "сканируйте",
+     "anything": "ничего",
+     "yet": "пока"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Go sit with her, and put the kettle on.",
+    "ru": "Идите посидите с ней и поставьте чайник.",
+    "words": {
+     "go": "идите",
+     "sit": "посидите",
+     "with": "с",
+     "her": "ней",
+     "and": "и",
+     "put": "поставьте",
+     "kettle": "чайник",
+     "on": "на"
+    },
+    "phrases": [
+     {
+      "text": "put the kettle on",
+      "ru": "поставьте чайник"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I asked why she'd never told anybody.",
+    "ru": "Я спросил, почему она никогда никому не рассказывала.",
+    "words": {
+     "i": "я",
+     "asked": "спросил",
+     "why": "почему",
+     "she'd": "она",
+     "never": "никогда",
+     "told": "рассказывала",
+     "anybody": "никому"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was expecting some big revelation.",
+    "ru": "Я ждал какого-то большого откровения.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "expecting": "ожидал",
+     "some": "большого",
+     "big": "большого",
+     "revelation": "открытие"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She said, in her usual vein, \"Nobody asked.",
+    "ru": "Она сказала в своей обычной манере: «Никто не спрашивал.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "in": "в",
+     "her": "её",
+     "usual": "обычной",
+     "vein": "жила, манера",
+     "nobody": "никто",
+     "asked": "спрашивал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You all said he was an uncle.\"",
+    "ru": "Вы все говорили, что это дядя».",
+    "words": {
+     "you": "вы",
+     "all": "все",
+     "said": "говорили",
+     "he": "он",
+     "was": "был",
+     "uncle": "дядя"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "There's a bakery downstairs from me, and on my way home that night I bought a loaf.",
+    "ru": "Внизу в моём доме есть пекарня, и по дороге домой в тот вечер я купил буханку.",
+    "words": {
+     "there's": "есть",
+     "bakery": "пекарня",
+     "downstairs": "внизу",
+     "from": "из",
+     "me": "мне",
+     "and": "и",
+     "on": "в",
+     "my": "мой",
+     "way": "дороге",
+     "home": "домой",
+     "that": "тот",
+     "night": "вечер",
+     "i": "я",
+     "bought": "купил",
+     "loaf": "буханку"
+    },
+    "phrases": [
+     {
+      "text": "on my way home",
+      "ru": "по дороге домой"
+     }
+    ]
+   },
+   {
+    "text": "There's an old man on the second floor who doesn't go out much in winter.",
+    "ru": "На втором этаже живёт старик, который зимой почти не выходит.",
+    "words": {
+     "there's": "есть",
+     "old": "старик",
+     "man": "старик",
+     "on": "на",
+     "second": "втором",
+     "floor": "этаже",
+     "who": "который",
+     "doesn't": "не",
+     "go": "не",
+     "out": "(частица)",
+     "much": "почти",
+     "in": "на",
+     "winter": "зимой"
+    },
+    "phrases": [
+     {
+      "text": "go out",
+      "ru": "выходит"
+     }
+    ]
+   },
+   {
+    "text": "I left half of it at his door.",
+    "ru": "Половину я оставил у его двери.",
+    "words": {
+     "i": "я",
+     "left": "оставил",
+     "half": "половину",
+     "of": "(частица)",
+     "it": "его",
+     "at": "у",
+     "his": "его",
+     "door": "двери"
+    },
+    "phrases": [
+     {
+      "text": "half of it",
+      "ru": "половину"
+     }
+    ]
+   },
+   {
+    "text": "I didn't knock.",
+    "ru": "Стучать я не стал.",
+    "words": {
+     "i": "я",
+     "didn't": "не",
+     "knock": "стучал"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

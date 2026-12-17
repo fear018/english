@@ -1,0 +1,740 @@
+{
+ "id": "sheet-not-that",
+ "paragraphs": [
+  [
+   {
+    "text": "There are two words in English that I will be careful with until the day I die.",
+    "ru": "Есть два английских слова, с которыми я буду осторожен до конца жизни.",
+    "words": {
+     "there": "есть",
+     "are": "(вспом. глагол)",
+     "two": "два",
+     "words": "слова",
+     "in": "в",
+     "english": "английских",
+     "that": "это",
+     "i": "я",
+     "will": "(вспом. глагол)",
+     "be": "буду",
+     "careful": "осторожен",
+     "with": "с",
+     "until": "до",
+     "day": "дня",
+     "die": "умру"
+    },
+    "phrases": [
+     {
+      "text": "careful with",
+      "ru": "осторожен с"
+     }
+    ]
+   },
+   {
+    "text": "One of them is \"sheet.\"",
+    "ru": "Одно из них — «простыня».",
+    "words": {
+     "one": "одно",
+     "of": "из",
+     "them": "них",
+     "is": "(вспом. глагол)",
+     "sheet": "простыня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can guess the other one.",
+    "ru": "О втором вы догадаетесь.",
+    "words": {
+     "you": "вы",
+     "can": "можете",
+     "guess": "догадаться",
+     "other": "втором",
+     "one": "слово"
+    },
+    "phrases": [
+     {
+      "text": "the other one",
+      "ru": "другое"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It was my first business trip to Boston.",
+    "ru": "Это была моя первая командировка в Бостон.",
+    "words": {
+     "it": "это",
+     "was": "была",
+     "my": "моя",
+     "first": "первая",
+     "business": "деловая",
+     "trip": "поездка",
+     "to": "в",
+     "boston": "Бостон"
+    },
+    "phrases": [
+     {
+      "text": "business trip",
+      "ru": "командировка"
+     }
+    ]
+   },
+   {
+    "text": "I'd been studying English for years, I knew all the tenses, and I had a certificate.",
+    "ru": "Я годами учил английский, знал все времена, и у меня был сертификат.",
+    "words": {
+     "i'd": "я",
+     "been": "был",
+     "studying": "учил",
+     "english": "английский",
+     "for": "у",
+     "years": "годами",
+     "i": "я",
+     "knew": "знал",
+     "all": "все",
+     "tenses": "времена (грам.)",
+     "and": "и",
+     "had": "был",
+     "certificate": "сертификат"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I walked up to the front desk of this nice hotel and said, loud and proud, that there was something on my bed, and I needed a clean one.",
+    "ru": "Я подошёл к стойке приличного отеля и громко и гордо сказал, что у меня на кровати кое-что есть и мне нужна чистая.",
+    "words": {
+     "i": "я",
+     "walked": "подошёл",
+     "up": "(частица)",
+     "to": "к",
+     "front": "на",
+     "desk": "стойке",
+     "of": "(частица)",
+     "this": "это",
+     "nice": "приличного",
+     "hotel": "отеля",
+     "and": "и",
+     "said": "сказал",
+     "loud": "громко",
+     "proud": "гордо",
+     "that": "что",
+     "there": "есть",
+     "was": "был",
+     "something": "кое-что",
+     "on": "на",
+     "my": "мой",
+     "bed": "кровати",
+     "needed": "нужна",
+     "clean": "чистая",
+     "one": "один"
+    },
+    "phrases": [
+     {
+      "text": "walked up to",
+      "ru": "подошёл к"
+     },
+     {
+      "text": "front desk",
+      "ru": "стойка администратора"
+     },
+     {
+      "text": "loud and proud",
+      "ru": "громко и гордо"
+     }
+    ]
+   },
+   {
+    "text": "Only the vowel was too short.",
+    "ru": "Только гласный получился слишком короткий.",
+    "words": {
+     "only": "только",
+     "vowel": "гласный",
+     "was": "был",
+     "too": "слишком",
+     "short": "короткий"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The whole lobby went silent.",
+    "ru": "Весь вестибюль замолчал.",
+    "words": {
+     "whole": "весь",
+     "lobby": "вестибюль",
+     "went": "замолчал",
+     "silent": "безмолвным"
+    },
+    "phrases": [
+     {
+      "text": "went silent",
+      "ru": "замолчал"
+     }
+    ]
+   },
+   {
+    "text": "A child laughed.",
+    "ru": "Засмеялся ребёнок.",
+    "words": {
+     "child": "ребёнок",
+     "laughed": "засмеялся"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The receptionist, thankfully, was a professional.",
+    "ru": "Администратор, к счастью, знала своё дело.",
+    "words": {
+     "receptionist": "администратор",
+     "thankfully": "к счастью",
+     "was": "(вспом. глагол)",
+     "professional": "профессионал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She didn't even blink.",
+    "ru": "Она и глазом не моргнула.",
+    "words": {
+     "she": "она",
+     "didn't": "не",
+     "even": "даже",
+     "blink": "моргнула"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She said, \"A clean sheet, of course, sir,\" and made that vowel about a mile long, just for me.",
+    "ru": "Она сказала: «Чистую простыню, разумеется, сэр», — и растянула этот гласный примерно на милю, специально для меня.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "clean": "чистую",
+     "sheet": "простыню",
+     "of": "(частица)",
+     "course": "разумеется",
+     "sir": "сэр",
+     "and": "и",
+     "made": "сделала",
+     "that": "это",
+     "vowel": "гласный",
+     "about": "примерно",
+     "mile": "милю",
+     "long": "длиной",
+     "just": "просто",
+     "for": "для",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "of course",
+      "ru": "разумеется"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The embarrassment was so strong that I basically stopped talking for two days.",
+    "ru": "Стыд был такой сильный, что я, по сути, два дня молчал.",
+    "words": {
+     "embarrassment": "смущение",
+     "was": "был",
+     "so": "такой",
+     "strong": "сильный",
+     "that": "что",
+     "i": "я",
+     "basically": "по сути",
+     "stopped": "перестал",
+     "talking": "разговаривать",
+     "for": "по",
+     "two": "два",
+     "days": "дня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I ordered food by pointing.",
+    "ru": "Еду я заказывал пальцем.",
+    "words": {
+     "i": "я",
+     "ordered": "заказывал",
+     "food": "еду",
+     "by": "к",
+     "pointing": "показывая пальцем"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I smiled at everything.",
+    "ru": "Я всему улыбался.",
+    "words": {
+     "i": "я",
+     "smiled": "улыбался",
+     "at": "на",
+     "everything": "всему"
+    },
+    "phrases": [
+     {
+      "text": "smiled at",
+      "ru": "улыбался"
+     }
+    ]
+   },
+   {
+    "text": "I probably lived up to every stereotype about cold, quiet people from my part of the world.",
+    "ru": "Наверное, я подтвердил все стереотипы о холодных молчаливых людях из моих краёв.",
+    "words": {
+     "i": "я",
+     "probably": "наверное",
+     "lived": "соответствовал",
+     "up": "(частица)",
+     "to": "(частица)",
+     "every": "все",
+     "stereotype": "стереотип",
+     "about": "о",
+     "cold": "холодных",
+     "quiet": "молчаливых",
+     "people": "людях",
+     "from": "из",
+     "my": "мой",
+     "part": "части",
+     "of": "из",
+     "world": "мира"
+    },
+    "phrases": [
+     {
+      "text": "lived up to",
+      "ru": "соответствовал"
+     },
+     {
+      "text": "part of the world",
+      "ru": "края"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Then I got into a taxi to the airport.",
+    "ru": "А потом я сел в такси до аэропорта.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "got": "сел",
+     "into": "в",
+     "taxi": "такси",
+     "to": "в",
+     "airport": "аэропорта"
+    },
+    "phrases": [
+     {
+      "text": "got into",
+      "ru": "сел в"
+     }
+    ]
+   },
+   {
+    "text": "The driver was from Ethiopia, and he talked the entire way, about his daughters, about soccer, about the mayor.",
+    "ru": "Водитель был из Эфиопии и говорил всю дорогу: о дочках, о футболе, о мэре.",
+    "words": {
+     "driver": "водитель",
+     "was": "был",
+     "from": "из",
+     "ethiopia": "Эфиопия",
+     "and": "и",
+     "he": "он",
+     "talked": "говорил",
+     "entire": "всю",
+     "way": "дорогу",
+     "about": "о",
+     "his": "его",
+     "daughters": "дочки",
+     "soccer": "футболе",
+     "mayor": "мэре"
+    },
+    "phrases": [
+     {
+      "text": "the entire way",
+      "ru": "всю дорогу"
+     }
+    ]
+   },
+   {
+    "text": "His accent was much stronger than mine, and his grammar did whatever it wanted.",
+    "ru": "Акцент у него был гораздо сильнее моего, а грамматика делала что хотела.",
+    "words": {
+     "his": "его",
+     "accent": "акцент",
+     "was": "был",
+     "much": "гораздо",
+     "stronger": "сильнее",
+     "than": "чем",
+     "mine": "моего",
+     "and": "а",
+     "grammar": "грамматика",
+     "did": "делала",
+     "whatever": "что угодно",
+     "it": "него",
+     "wanted": "хотела"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But he was funny, and I understood everything.",
+    "ru": "Но он был смешной, и я всё понимал.",
+    "words": {
+     "but": "но",
+     "he": "он",
+     "was": "был",
+     "funny": "смешной",
+     "and": "и",
+     "i": "я",
+     "understood": "понимал",
+     "everything": "всё"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At some point I said, \"Your English is so fluid.",
+    "ru": "В какой-то момент я сказал: «Вы так свободно говорите.",
+    "words": {
+     "at": "в",
+     "some": "какой-то",
+     "point": "момент",
+     "i": "я",
+     "said": "сказал",
+     "your": "твой",
+     "english": "английский",
+     "is": "(вспом. глагол)",
+     "so": "так",
+     "fluid": "плавный"
+    },
+    "phrases": [
+     {
+      "text": "at some point",
+      "ru": "в какой-то момент"
+     }
+    ]
+   },
+   {
+    "text": "How did you learn?\"",
+    "ru": "Как вы научились?»",
+    "words": {
+     "how": "как",
+     "did": "(вспом. глагол)",
+     "you": "вы",
+     "learn": "научились"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked at me in the mirror and said, \"My friend, I didn't learn it.",
+    "ru": "Он посмотрел на меня в зеркало и сказал: «Друг мой, я его не учил.",
+    "words": {
+     "he": "он",
+     "looked": "посмотрел",
+     "at": "на",
+     "me": "меня",
+     "in": "в",
+     "mirror": "зеркало",
+     "and": "и",
+     "said": "сказал",
+     "my": "мой",
+     "friend": "друг",
+     "i": "я",
+     "didn't": "не",
+     "learn": "учил",
+     "it": "его"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     }
+    ]
+   },
+   {
+    "text": "I needed it.\"",
+    "ru": "Он мне был нужен».",
+    "words": {
+     "i": "мне",
+     "needed": "нужен был",
+     "it": "он"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That sentence got stuck in my consciousness like a song.",
+    "ru": "Эта фраза застряла у меня в сознании, как песня.",
+    "words": {
+     "that": "эта",
+     "sentence": "фраза",
+     "got": "застряла",
+     "stuck": "застряла",
+     "in": "в",
+     "my": "мой",
+     "consciousness": "сознание",
+     "like": "как",
+     "song": "песня"
+    },
+    "phrases": [
+     {
+      "text": "got stuck in",
+      "ru": "застряла в"
+     }
+    ]
+   },
+   {
+    "text": "I'd treated English like an exam, where every mistake costs you a point.",
+    "ru": "Я относился к английскому как к экзамену, где за каждую ошибку снимают балл.",
+    "words": {
+     "i'd": "я",
+     "treated": "относился",
+     "english": "английскому",
+     "like": "как",
+     "exam": "экзамен",
+     "where": "где",
+     "every": "каждую",
+     "mistake": "ошибку",
+     "costs": "стоит",
+     "you": "ты",
+     "point": "балл"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He treated it like a car.",
+    "ru": "А он относился к нему как к машине.",
+    "words": {
+     "he": "он",
+     "treated": "относился",
+     "it": "он",
+     "like": "как",
+     "car": "машине"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It may resemble an old taxi with a broken window, but it gets you to the airport.",
+    "ru": "Пусть она похожа на старое такси с разбитым окном, но до аэропорта довезёт.",
+    "words": {
+     "it": "она",
+     "may": "может",
+     "resemble": "походить на",
+     "old": "старое",
+     "taxi": "такси",
+     "with": "с",
+     "broken": "разбитым",
+     "window": "окном",
+     "but": "но",
+     "gets": "на",
+     "you": "ты",
+     "to": "на",
+     "airport": "аэропорта"
+    },
+    "phrases": [
+     {
+      "text": "gets you to",
+      "ru": "довезёт тебя до"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I don't want to say that precision doesn't matter.",
+    "ru": "Не хочу сказать, что точность не важна.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "want": "хочу",
+     "to": "(частица)",
+     "say": "сказать",
+     "that": "что",
+     "precision": "точность",
+     "doesn't": "не",
+     "matter": "важна"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That vowel mattered a lot!",
+    "ru": "Тот гласный ещё как был важен!",
+    "words": {
+     "that": "тот",
+     "vowel": "гласный",
+     "mattered": "был важен",
+     "lot": "очень"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "очень"
+     }
+    ]
+   },
+   {
+    "text": "But clarity comes first, and clarity isn't the same as being perfect.",
+    "ru": "Но на первом месте ясность, а ясность и безупречность — не одно и то же.",
+    "words": {
+     "but": "но",
+     "clarity": "ясность",
+     "comes": "идёт",
+     "first": "первом",
+     "and": "и",
+     "isn't": "не",
+     "same": "одно и то же",
+     "as": "и",
+     "being": "быть",
+     "perfect": "безупречность"
+    },
+    "phrases": [
+     {
+      "text": "comes first",
+      "ru": "на первом месте"
+     },
+     {
+      "text": "the same as",
+      "ru": "то же, что"
+     }
+    ]
+   },
+   {
+    "text": "Nobody has ever stopped a verbal fight or a first date to check your articles.",
+    "ru": "Никто ещё не прерывал словесную перепалку или первое свидание, чтобы проверить твои артикли.",
+    "words": {
+     "nobody": "никто",
+     "has": "(вспом. глагол)",
+     "ever": "никогда",
+     "stopped": "останавливал",
+     "verbal": "устный",
+     "fight": "перепалку",
+     "or": "или",
+     "first": "первое",
+     "date": "свидание",
+     "to": "чтобы",
+     "check": "проверить",
+     "your": "твой",
+     "articles": "артикли"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And I've stopped trying to hide that I'm a foreigner.",
+    "ru": "И я перестал скрывать, что я иностранец.",
+    "words": {
+     "and": "и",
+     "i've": "я",
+     "stopped": "перестал",
+     "trying": "пытаться",
+     "to": "(частица)",
+     "hide": "скрывать",
+     "that": "что",
+     "i'm": "я",
+     "foreigner": "иностранец"
+    },
+    "phrases": []
+   },
+   {
+    "text": "An accent just means you speak one more language than they do.",
+    "ru": "Акцент значит только, что ты говоришь на один язык больше, чем они.",
+    "words": {
+     "accent": "акцент",
+     "just": "только что",
+     "means": "значит",
+     "you": "ты",
+     "speak": "говоришь",
+     "one": "один",
+     "more": "больше",
+     "language": "язык",
+     "than": "чем",
+     "they": "они",
+     "do": "(вспом. глагол)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I still go to Boston once a year, and I stay at the same hotel.",
+    "ru": "Я до сих пор раз в год езжу в Бостон и живу в том же отеле.",
+    "words": {
+     "i": "я",
+     "still": "до сих пор",
+     "go": "езжу",
+     "to": "в",
+     "boston": "Бостон",
+     "once": "раз",
+     "year": "год",
+     "and": "и",
+     "stay": "останавливаюсь",
+     "at": "в",
+     "same": "же",
+     "hotel": "отеле"
+    },
+    "phrases": [
+     {
+      "text": "once a year",
+      "ru": "раз в год"
+     },
+     {
+      "text": "stay at",
+      "ru": "останавливаюсь в"
+     }
+    ]
+   },
+   {
+    "text": "The receptionist remembers me.",
+    "ru": "Администратор меня помнит.",
+    "words": {
+     "receptionist": "администратор",
+     "remembers": "помнит",
+     "me": "меня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's always an extra sheet on my bed, with a little note on it.",
+    "ru": "На кровати у меня всегда лежит запасная простыня, а на ней записочка.",
+    "words": {
+     "there's": "есть",
+     "always": "всегда",
+     "extra": "запасная",
+     "sheet": "простыня",
+     "on": "на",
+     "my": "мой",
+     "bed": "кровати",
+     "with": "с",
+     "little": "маленькой",
+     "note": "записочка",
+     "it": "ней"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"Just in case you need to ask.\"",
+    "ru": "«На случай, если захотите попросить».",
+    "words": {
+     "just": "просто",
+     "in": "на",
+     "case": "случай",
+     "you": "ты",
+     "need": "понадобится",
+     "to": "на",
+     "ask": "попросить"
+    },
+    "phrases": [
+     {
+      "text": "just in case",
+      "ru": "на случай, если"
+     }
+    ]
+   }
+  ]
+ ]
+}

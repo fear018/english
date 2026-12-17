@@ -1,0 +1,729 @@
+{
+ "id": "a-dog-named-friday",
+ "paragraphs": [
+  [
+   {
+    "text": "I never wanted a dog.",
+    "ru": "Я никогда не хотел собаку.",
+    "words": {
+     "i": "я",
+     "never": "никогда",
+     "wanted": "хотел",
+     "dog": "собаку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I want to be very clear about that, because he's sleeping on my feet right now.",
+    "ru": "Хочу это подчеркнуть, потому что прямо сейчас он спит у меня на ногах.",
+    "words": {
+     "i": "у меня",
+     "want": "хочу",
+     "to": "на",
+     "be": "быть",
+     "very": "очень",
+     "clear": "понятным",
+     "about": "о",
+     "that": "это",
+     "because": "потому что",
+     "he's": "он",
+     "sleeping": "спит",
+     "on": "на",
+     "my": "мой",
+     "feet": "ногах",
+     "right": "прямо",
+     "now": "сейчас"
+    },
+    "phrases": [
+     {
+      "text": "right now",
+      "ru": "прямо сейчас"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Four years ago my friend Leo called and said, \"It's only for the weekend.\"",
+    "ru": "Четыре года назад позвонил мой друг Лео и сказал: «Это только на выходные».",
+    "words": {
+     "four": "четыре",
+     "years": "года",
+     "ago": "назад",
+     "my": "мой",
+     "friend": "друг",
+     "leo": "Лео",
+     "called": "позвонил",
+     "and": "и",
+     "said": "сказал",
+     "it's": "это",
+     "only": "только",
+     "for": "на",
+     "weekend": "выходные"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He helps out at a shelter, and they were full, and there was this dog nobody wanted.",
+    "ru": "Он помогает в приюте, мест там не было, и была одна собака, которую никто не брал.",
+    "words": {
+     "he": "он",
+     "helps": "помогает",
+     "out": "(частица)",
+     "at": "в",
+     "shelter": "приют",
+     "and": "и",
+     "they": "они",
+     "were": "было",
+     "full": "заполнены",
+     "there": "там",
+     "was": "была",
+     "this": "это",
+     "dog": "собака",
+     "nobody": "никто",
+     "wanted": "хотел"
+    },
+    "phrases": [
+     {
+      "text": "helps out",
+      "ru": "помогает"
+     }
+    ]
+   },
+   {
+    "text": "Somebody had written \"vicious\" on his card.",
+    "ru": "На его карточке кто-то написал «злобный».",
+    "words": {
+     "somebody": "кто-то",
+     "had": "было",
+     "written": "написал",
+     "vicious": "злобный",
+     "on": "на",
+     "his": "его",
+     "card": "карточке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He arrived on a Friday, so I called him Friday, because I wasn't going to waste a real name on something temporary.",
+    "ru": "Он приехал в пятницу, и я назвал его Пятница: не тратить же настоящее имя на что-то временное.",
+    "words": {
+     "he": "он",
+     "arrived": "приехал",
+     "on": "на",
+     "friday": "пятницу",
+     "so": "так",
+     "i": "я",
+     "called": "назвал",
+     "him": "его",
+     "because": "потому что",
+     "wasn't": "не",
+     "going": "(вспом. глагол)",
+     "to": "в",
+     "waste": "тратить",
+     "real": "настоящее",
+     "name": "имя",
+     "something": "что-то",
+     "temporary": "временный"
+    },
+    "phrases": [
+     {
+      "text": "waste a real name on",
+      "ru": "тратить настоящее имя на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "In the first hour he ate my sandwich, one shoe, and half of a book called How to Organize Your Day.",
+    "ru": "За первый час он съел мой бутерброд, один ботинок и половину книги «Как организовать свой день».",
+    "words": {
+     "in": "за",
+     "first": "первый",
+     "hour": "час",
+     "he": "он",
+     "ate": "съел",
+     "my": "мой",
+     "sandwich": "бутерброд",
+     "one": "один",
+     "shoe": "ботинок",
+     "and": "и",
+     "half": "половину",
+     "of": "(частица)",
+     "book": "книги",
+     "called": "под названием",
+     "how": "как",
+     "to": "(частица)",
+     "organize": "организовать",
+     "your": "свой",
+     "day": "день"
+    },
+    "phrases": [
+     {
+      "text": "half of",
+      "ru": "половина"
+     }
+    ]
+   },
+   {
+    "text": "Then he put his head on my knee and left a lot of drool there.",
+    "ru": "Потом положил голову мне на колено и оставил там кучу слюней.",
+    "words": {
+     "then": "потом",
+     "he": "он",
+     "put": "положил",
+     "his": "его",
+     "head": "голову",
+     "on": "на",
+     "my": "мой",
+     "knee": "колено",
+     "and": "и",
+     "left": "оставил",
+     "lot": "много",
+     "of": "(частица)",
+     "drool": "слюни",
+     "there": "там"
+    },
+    "phrases": [
+     {
+      "text": "a lot of",
+      "ru": "куча"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"This is not happening.\"",
+    "ru": "Я сказал: «Ничего не выйдет».",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "this": "это",
+     "is": "(вспом. глагол)",
+     "not": "не",
+     "happening": "происходит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked at me with this long, serious gaze, like a bank manager.",
+    "ru": "Он посмотрел на меня долгим серьёзным взглядом, как управляющий банком.",
+    "words": {
+     "he": "он",
+     "looked": "посмотрел",
+     "at": "на",
+     "me": "меня",
+     "with": "с",
+     "this": "это",
+     "long": "долгим",
+     "serious": "серьёзным",
+     "gaze": "взгляд",
+     "like": "как",
+     "bank": "банком",
+     "manager": "управляющий"
+    },
+    "phrases": [
+     {
+      "text": "looked at",
+      "ru": "посмотрел на"
+     },
+     {
+      "text": "bank manager",
+      "ru": "управляющий банком"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "He wasn't vicious at all, by the way.",
+    "ru": "Кстати, никакой он был не злобный.",
+    "words": {
+     "he": "он",
+     "wasn't": "не",
+     "vicious": "злобный",
+     "at": "на",
+     "all": "все",
+     "by": "к",
+     "way": "кстати"
+    },
+    "phrases": [
+     {
+      "text": "at all",
+      "ru": "совсем"
+     },
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "He was just terrified when people slammed doors.",
+    "ru": "Он просто приходил в ужас, когда хлопали дверьми.",
+    "words": {
+     "he": "он",
+     "was": "был",
+     "just": "просто",
+     "terrified": "в ужасе",
+     "when": "когда",
+     "people": "люди",
+     "slammed": "хлопали",
+     "doors": "дверьми"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Somebody had taught him that a loud door means something bad comes next.",
+    "ru": "Кто-то научил его, что после громкой двери бывает что-то плохое.",
+    "words": {
+     "somebody": "кто-то",
+     "had": "(вспом. глагол)",
+     "taught": "научил",
+     "him": "его",
+     "that": "что",
+     "loud": "громкой",
+     "door": "двери",
+     "means": "означает",
+     "something": "что-то",
+     "bad": "плохое",
+     "comes": "приходит",
+     "next": "следом"
+    },
+    "phrases": []
+   },
+   {
+    "text": "So I started closing doors quietly, and I noticed that I'd been slamming them my whole life, like an adolescent.",
+    "ru": "И я стал закрывать двери тихо и заметил, что всю жизнь ими хлопал, как подросток.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "started": "стал",
+     "closing": "закрывать",
+     "doors": "двери",
+     "quietly": "тихо",
+     "and": "и",
+     "noticed": "заметил",
+     "that": "что",
+     "i'd": "я",
+     "been": "(вспом. глагол)",
+     "slamming": "хлопал",
+     "them": "их",
+     "my": "мой",
+     "whole": "всю",
+     "life": "жизнь",
+     "like": "как",
+     "adolescent": "подросток"
+    },
+    "phrases": [
+     {
+      "text": "my whole life",
+      "ru": "всю жизнь"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On Monday I went to work, and my neighbor told me he sat behind the door for nine hours.",
+    "ru": "В понедельник я ушёл на работу, и соседка сказала, что он просидел под дверью девять часов.",
+    "words": {
+     "on": "на",
+     "monday": "понедельник",
+     "i": "я",
+     "went": "ушёл",
+     "to": "в",
+     "work": "работу",
+     "and": "и",
+     "my": "мой",
+     "neighbor": "соседка",
+     "told": "сказала",
+     "me": "мне",
+     "he": "он",
+     "sat": "просидел",
+     "behind": "под",
+     "door": "дверью",
+     "for": "на",
+     "nine": "девять",
+     "hours": "часов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He didn't bark.",
+    "ru": "Он не лаял.",
+    "words": {
+     "he": "он",
+     "didn't": "не",
+     "bark": "лаял"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He just waited.",
+    "ru": "Просто ждал.",
+    "words": {
+     "he": "он",
+     "just": "просто",
+     "waited": "ждал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd known him for three days!",
+    "ru": "Мы были знакомы три дня!",
+    "words": {
+     "i'd": "я бы",
+     "known": "знал",
+     "him": "его",
+     "for": "для",
+     "three": "три",
+     "days": "дня"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't think I've ever deserved that kind of loyalty from anyone, and I definitely hadn't earned it with one sandwich.",
+    "ru": "Не думаю, что я когда-нибудь заслуживал от кого-то такой преданности, и уж точно не заработал её одним бутербродом.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "think": "думаю",
+     "i've": "я",
+     "ever": "когда-нибудь",
+     "deserved": "заслуживал",
+     "that": "что",
+     "kind": "такой",
+     "of": "(частица)",
+     "loyalty": "преданность",
+     "from": "от",
+     "anyone": "кого-то",
+     "and": "и",
+     "definitely": "точно",
+     "hadn't": "не",
+     "earned": "заслуживал",
+     "it": "её",
+     "with": "с",
+     "one": "одним",
+     "sandwich": "бутербродом"
+    },
+    "phrases": [
+     {
+      "text": "that kind of",
+      "ru": "такого рода"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "People say dogs are selfless, and I'm not so sure.",
+    "ru": "Говорят, собаки бескорыстны, а я не так уверен.",
+    "words": {
+     "people": "люди",
+     "say": "говорят",
+     "dogs": "собаки",
+     "are": "(вспом. глагол)",
+     "selfless": "бескорыстный",
+     "and": "а",
+     "i'm": "я",
+     "not": "не",
+     "so": "так",
+     "sure": "уверен"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Friday is stubborn, he steals socks, and he wants his breakfast at six, on Sundays too.",
+    "ru": "Пятница упрямый, ворует носки и требует завтрак в шесть, по воскресеньям тоже.",
+    "words": {
+     "friday": "пятница",
+     "is": "(вспом. глагол)",
+     "stubborn": "упрямый",
+     "he": "он",
+     "steals": "крадёт",
+     "socks": "носки",
+     "and": "и",
+     "wants": "требует",
+     "his": "его",
+     "breakfast": "завтрак",
+     "at": "в",
+     "six": "шесть",
+     "on": "в",
+     "sundays": "воскресеньям",
+     "too": "тоже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But he did something for me that no app ever managed.",
+    "ru": "Но он сделал для меня то, чего не смогло ни одно приложение.",
+    "words": {
+     "but": "но",
+     "he": "он",
+     "did": "сделал",
+     "something": "то",
+     "for": "для",
+     "me": "меня",
+     "that": "то",
+     "no": "не",
+     "app": "приложение",
+     "ever": "никогда",
+     "managed": "смогло"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He made me leave the house.",
+    "ru": "Он заставил меня выходить из дома.",
+    "words": {
+     "he": "он",
+     "made": "заставил",
+     "me": "меня",
+     "leave": "выходить",
+     "house": "дома"
+    },
+    "phrases": [
+     {
+      "text": "leave the house",
+      "ru": "выходить из дома"
+     }
+    ]
+   },
+   {
+    "text": "I've lived on this street for years, and I'd never known anybody's name.",
+    "ru": "Я годами жил на этой улице и не знал ни одного имени.",
+    "words": {
+     "i've": "я",
+     "lived": "жил",
+     "on": "на",
+     "this": "этой",
+     "street": "улице",
+     "for": "на",
+     "years": "годами",
+     "and": "и",
+     "i'd": "я",
+     "never": "не",
+     "known": "знал",
+     "anybody's": "ничьего",
+     "name": "имени"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Now I know thirty people, although I mostly know them as \"Luna's dad\" and \"the lady with the two poodles.\"",
+    "ru": "Теперь я знаю тридцать человек, хотя в основном как «папу Луны» и «даму с двумя пуделями».",
+    "words": {
+     "now": "теперь",
+     "i": "я",
+     "know": "знаю",
+     "thirty": "тридцать",
+     "people": "человек",
+     "although": "хотя",
+     "mostly": "в основном",
+     "them": "их",
+     "as": "как",
+     "luna's": "Луны",
+     "dad": "папу",
+     "and": "и",
+     "lady": "даму",
+     "with": "с",
+     "two": "двумя",
+     "poodles": "пудели"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I do have an opinion about this, and it makes some friends mad.",
+    "ru": "У меня есть мнение на этот счёт, и некоторых друзей оно злит.",
+    "words": {
+     "i": "у меня",
+     "do": "(вспом. глагол)",
+     "have": "есть",
+     "opinion": "мнение",
+     "about": "о",
+     "this": "этот",
+     "and": "и",
+     "it": "оно",
+     "makes": "есть",
+     "some": "некоторых",
+     "friends": "друзей",
+     "mad": "злит"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I don't think a dog is a cute thing you buy for a child's birthday.",
+    "ru": "Я не считаю, что собака — это милая вещица на день рождения ребёнку.",
+    "words": {
+     "i": "я",
+     "don't": "не",
+     "think": "считаю",
+     "dog": "собака",
+     "is": "это",
+     "cute": "милая",
+     "thing": "что",
+     "you": "ты",
+     "buy": "покупаешь",
+     "for": "на",
+     "child's": "ребёнка",
+     "birthday": "день рождения"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's twelve years of walks in the rain.",
+    "ru": "Это двенадцать лет прогулок под дождём.",
+    "words": {
+     "it's": "это",
+     "twelve": "двенадцать",
+     "years": "лет",
+     "of": "(частица)",
+     "walks": "прогулок",
+     "in": "в",
+     "rain": "дождём"
+    },
+    "phrases": [
+     {
+      "text": "in the rain",
+      "ru": "под дождём"
+     }
+    ]
+   },
+   {
+    "text": "Somebody's total dependence on you is a serious thing, even when it has funny ears.",
+    "ru": "Чья-то полная зависимость от тебя — дело серьёзное, даже если у неё смешные уши.",
+    "words": {
+     "somebody's": "чья-то",
+     "total": "полная",
+     "dependence": "зависимость",
+     "on": "на",
+     "you": "тебя",
+     "is": "(вспом. глагол)",
+     "serious": "серьёзное",
+     "thing": "дело",
+     "even": "даже",
+     "when": "если",
+     "it": "неё",
+     "has": "у",
+     "funny": "смешные",
+     "ears": "уши"
+    },
+    "phrases": [
+     {
+      "text": "dependence on",
+      "ru": "зависимость от"
+     }
+    ]
+   },
+   {
+    "text": "If you want a companion only when you're in the mood, get a plant.",
+    "ru": "Если тебе нужен спутник только под настроение, заведи цветок.",
+    "words": {
+     "if": "если",
+     "you": "тебе",
+     "want": "нужен",
+     "companion": "спутник",
+     "only": "только",
+     "when": "если",
+     "you're": "тебе",
+     "in": "в",
+     "mood": "настроение",
+     "get": "заведи",
+     "plant": "растение"
+    },
+    "phrases": [
+     {
+      "text": "in the mood",
+      "ru": "в настроении"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On that Monday evening Leo came to take him back to the shelter.",
+    "ru": "В тот понедельник вечером Лео приехал забрать его обратно в приют.",
+    "words": {
+     "on": "в",
+     "that": "тот",
+     "monday": "понедельник",
+     "evening": "вечером",
+     "leo": "Лео",
+     "came": "приехал",
+     "to": "в",
+     "take": "забрать",
+     "him": "его",
+     "back": "обратно",
+     "shelter": "приют"
+    },
+    "phrases": [
+     {
+      "text": "take him back",
+      "ru": "забрать его обратно"
+     }
+    ]
+   },
+   {
+    "text": "I had the leash in my hand.",
+    "ru": "Поводок был у меня в руке.",
+    "words": {
+     "i": "у меня",
+     "had": "был",
+     "leash": "поводок",
+     "in": "в",
+     "my": "мой",
+     "hand": "руке"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I said, \"You know, it's raining.",
+    "ru": "Я сказал: «Знаешь, там дождь.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "you": "ты",
+     "know": "знаешь",
+     "it's": "там",
+     "raining": "идёт дождь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Let's do it tomorrow.\" Leo just smiled and said, \"Sure, tomorrow.\"",
+    "ru": "Давай завтра». Лео только улыбнулся и сказал: «Конечно, завтра».",
+    "words": {
+     "let's": "давай",
+     "do": "делать",
+     "it": "это",
+     "tomorrow": "завтра",
+     "leo": "Лео",
+     "just": "только",
+     "smiled": "улыбнулся",
+     "and": "и",
+     "said": "сказал",
+     "sure": "конечно"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It's been raining for four years.",
+    "ru": "Дождь идёт уже четыре года.",
+    "words": {
+     "it's": "уже",
+     "been": "(вспом. глагол)",
+     "raining": "идёт дождь",
+     "for": "для",
+     "four": "четыре",
+     "years": "года"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

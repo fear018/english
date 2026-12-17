@@ -1,0 +1,765 @@
+{
+ "id": "ninety-seconds",
+ "paragraphs": [
+  [
+   {
+    "text": "When my sister got engaged, I was happy for about a minute.",
+    "ru": "Когда сестра обручилась, я радовался примерно минуту.",
+    "words": {
+     "when": "когда",
+     "my": "мой",
+     "sister": "сестра",
+     "got": "получил",
+     "engaged": "обручена",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "happy": "рад",
+     "for": "для",
+     "about": "примерно",
+     "minute": "минуту"
+    },
+    "phrases": [
+     {
+      "text": "got engaged",
+      "ru": "обручилась"
+     }
+    ]
+   },
+   {
+    "text": "Then she said, \"And you're giving the toast.\"",
+    "ru": "Потом она сказала: «А ты говоришь тост».",
+    "words": {
+     "then": "потом",
+     "she": "она",
+     "said": "сказала",
+     "and": "а",
+     "you're": "ты",
+     "giving": "произносишь",
+     "toast": "тост"
+    },
+    "phrases": [
+     {
+      "text": "giving the toast",
+      "ru": "говоришь тост"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "You have to understand, I was scared of speaking in public the way other people are scared of sharks.",
+    "ru": "Поймите, публичных выступлений я боялся так, как другие боятся акул.",
+    "words": {
+     "you": "ты",
+     "have": "есть",
+     "to": "(частица)",
+     "understand": "понять",
+     "i": "я",
+     "was": "был",
+     "scared": "боятся",
+     "of": "(частица)",
+     "speaking": "выступлений",
+     "in": "в",
+     "public": "публичных",
+     "way": "так",
+     "other": "другие",
+     "people": "люди",
+     "are": "(вспом. глагол)",
+     "sharks": "акулы"
+    },
+    "phrases": [
+     {
+      "text": "scared of",
+      "ru": "боялся"
+     },
+     {
+      "text": "in public",
+      "ru": "на публике"
+     },
+     {
+      "text": "have to",
+      "ru": "должны"
+     }
+    ]
+   },
+   {
+    "text": "Sharks are at least rare.",
+    "ru": "Акулы хотя бы встречаются редко.",
+    "words": {
+     "sharks": "акулы",
+     "are": "(вспом. глагол)",
+     "at": "на",
+     "least": "хотя бы",
+     "rare": "редко"
+    },
+    "phrases": [
+     {
+      "text": "at least",
+      "ru": "хотя бы"
+     }
+    ]
+   },
+   {
+    "text": "So a week before the wedding, I started coughing.",
+    "ru": "Поэтому за неделю до свадьбы я начал кашлять.",
+    "words": {
+     "so": "поэтому",
+     "week": "неделю",
+     "before": "до",
+     "wedding": "свадьбы",
+     "i": "я",
+     "started": "начал",
+     "coughing": "кашлять"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I thought a small illness would be a nice, thoughtful way out.",
+    "ru": "Я решил, что небольшая болезнь — это мило и тактично.",
+    "words": {
+     "i": "я",
+     "thought": "решил",
+     "small": "небольшая",
+     "illness": "болезнь",
+     "would": "(вспом. глагол)",
+     "be": "быть",
+     "nice": "милым",
+     "thoughtful": "внимательный",
+     "way": "выход",
+     "out": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "way out",
+      "ru": "выход"
+     }
+    ]
+   },
+   {
+    "text": "My sister listened to my cough and said, \"You did that before every math test,\" and hung up.",
+    "ru": "Сестра послушала мой кашель и сказала: «Ты так делал перед каждой контрольной по математике», — и повесила трубку.",
+    "words": {
+     "my": "мой",
+     "sister": "сестра",
+     "listened": "послушала",
+     "to": "по",
+     "cough": "кашель",
+     "and": "и",
+     "said": "сказала",
+     "you": "ты",
+     "did": "делал",
+     "that": "так",
+     "before": "перед",
+     "every": "каждой",
+     "math": "математике",
+     "test": "контрольной",
+     "hung": "повесила",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "hung up",
+      "ru": "повесила трубку"
+     },
+     {
+      "text": "math test",
+      "ru": "контрольная по математике"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So I found a toast on the Internet.",
+    "ru": "Тогда я нашёл тост в интернете.",
+    "words": {
+     "so": "тогда",
+     "i": "я",
+     "found": "нашёл",
+     "toast": "тост",
+     "on": "в",
+     "internet": "интернете"
+    },
+    "phrases": [
+     {
+      "text": "on the internet",
+      "ru": "в интернете"
+     }
+    ]
+   },
+   {
+    "text": "It was really theatrical.",
+    "ru": "Он был очень театральным.",
+    "words": {
+     "it": "он",
+     "was": "был",
+     "really": "очень",
+     "theatrical": "театральный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It had Shakespeare in it, and a part about two rivers becoming one ocean, and it called her husband \"your chosen spouse.\"",
+    "ru": "Там был Шекспир и кусок про две реки, которые становятся одним океаном, а мужа там называли «твой избранный супруг».",
+    "words": {
+     "it": "там",
+     "had": "был",
+     "shakespeare": "Шекспир",
+     "in": "в",
+     "and": "и",
+     "part": "часть",
+     "about": "про",
+     "two": "две",
+     "rivers": "реки",
+     "becoming": "становление",
+     "one": "одним",
+     "ocean": "океаном",
+     "called": "называли",
+     "her": "её",
+     "husband": "мужа",
+     "your": "твой",
+     "chosen": "избранный",
+     "spouse": "супруг"
+    },
+    "phrases": []
+   },
+   {
+    "text": "His name is Dan.",
+    "ru": "Его зовут Дэн.",
+    "words": {
+     "his": "его",
+     "name": "зовут",
+     "is": "(вспом. глагол)",
+     "dan": "Дэн"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He sells tires.",
+    "ru": "Он продаёт шины.",
+    "words": {
+     "he": "он",
+     "sells": "продаёт",
+     "tires": "шины"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I practiced that script for six days.",
+    "ru": "Я репетировал этот текст шесть дней.",
+    "words": {
+     "i": "я",
+     "practiced": "репетировал",
+     "that": "это",
+     "script": "текст речи",
+     "for": "для",
+     "six": "шесть",
+     "days": "дней"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On the big night I stood up, took a glass in one hand and the paper in the other, and my grip was so tight that the glass tipped over.",
+    "ru": "В тот самый вечер я встал, взял в одну руку бокал, в другую листок и сжал их так крепко, что бокал опрокинулся.",
+    "words": {
+     "on": "в",
+     "big": "важный",
+     "night": "вечер",
+     "i": "я",
+     "stood": "встал",
+     "up": "(частица)",
+     "took": "взял",
+     "glass": "бокал",
+     "in": "в",
+     "one": "одну",
+     "hand": "руку",
+     "and": "и",
+     "paper": "листок",
+     "other": "другую",
+     "my": "мой",
+     "grip": "хватка",
+     "was": "(вспом. глагол)",
+     "so": "так",
+     "tight": "крепкой",
+     "that": "что",
+     "tipped": "опрокинулся",
+     "over": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "stood up",
+      "ru": "встал"
+     },
+     {
+      "text": "tipped over",
+      "ru": "опрокинулся"
+     },
+     {
+      "text": "the big night",
+      "ru": "тот самый вечер"
+     }
+    ]
+   },
+   {
+    "text": "Right onto Shakespeare.",
+    "ru": "Прямо на Шекспира.",
+    "words": {
+     "right": "прямо",
+     "onto": "на",
+     "shakespeare": "Шекспир"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I watched the ink run down the page, and eighty people watched me.",
+    "ru": "Я смотрел, как по странице текут чернила, а восемьдесят человек смотрели на меня.",
+    "words": {
+     "i": "я",
+     "watched": "смотрел",
+     "ink": "чернила",
+     "run": "течёт",
+     "down": "(частица)",
+     "page": "странице",
+     "and": "а",
+     "eighty": "восемьдесят",
+     "people": "человек",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "run down",
+      "ru": "текут по"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I had nothing left.",
+    "ru": "У меня ничего не осталось.",
+    "words": {
+     "i": "у меня",
+     "had": "у",
+     "nothing": "ничего",
+     "left": "осталось"
+    },
+    "phrases": [
+     {
+      "text": "nothing left",
+      "ru": "ничего не осталось"
+     }
+    ]
+   },
+   {
+    "text": "So I put the wet paper down and said the first true thing that came into my head.",
+    "ru": "Поэтому я положил мокрый листок и сказал первое честное, что пришло в голову.",
+    "words": {
+     "so": "поэтому",
+     "i": "я",
+     "put": "положил",
+     "wet": "мокрый",
+     "paper": "листок",
+     "down": "(частица)",
+     "and": "и",
+     "said": "сказал",
+     "first": "первое",
+     "true": "честную",
+     "thing": "что",
+     "that": "что",
+     "came": "пришло",
+     "into": "в",
+     "my": "мой",
+     "head": "голову"
+    },
+    "phrases": [
+     {
+      "text": "put the wet paper down",
+      "ru": "положил мокрый листок"
+     },
+     {
+      "text": "came into my head",
+      "ru": "пришло в голову"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"When I was eight, a big kid on the school bus took my hat.",
+    "ru": "Я сказал: «Когда мне было восемь, большой мальчик в школьном автобусе забрал у меня шапку.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "when": "когда",
+     "was": "было",
+     "eight": "восемь",
+     "big": "большой",
+     "kid": "мальчик",
+     "on": "в",
+     "school": "школьном",
+     "bus": "автобусе",
+     "took": "забрал",
+     "my": "мой",
+     "hat": "шапку"
+    },
+    "phrases": [
+     {
+      "text": "school bus",
+      "ru": "школьный автобус"
+     }
+    ]
+   },
+   {
+    "text": "My sister was six.",
+    "ru": "Моей сестре было шесть.",
+    "words": {
+     "my": "мой",
+     "sister": "сестре",
+     "was": "было",
+     "six": "шесть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She walked up to him and punched him in the knee, because that's as high as she could reach.\"",
+    "ru": "Она подошла к нему и ударила его кулаком в колено, потому что выше не доставала».",
+    "words": {
+     "she": "она",
+     "walked": "подошла",
+     "up": "(частица)",
+     "to": "к",
+     "him": "его",
+     "and": "и",
+     "punched": "ударила кулаком",
+     "in": "в",
+     "knee": "колено",
+     "because": "потому что",
+     "that's": "и",
+     "as": "что",
+     "high": "высоко",
+     "could": "могла",
+     "reach": "доставала"
+    },
+    "phrases": [
+     {
+      "text": "walked up to",
+      "ru": "подошла к"
+     }
+    ]
+   },
+   {
+    "text": "People started laughing.",
+    "ru": "Все засмеялись.",
+    "words": {
+     "people": "люди",
+     "started": "засмеялись",
+     "laughing": "смеяться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "\"So, Dan, here's what I can tell you.",
+    "ru": "«Так что, Дэн, вот что могу тебе сказать.",
+    "words": {
+     "so": "так",
+     "dan": "Дэн",
+     "here's": "вот",
+     "what": "что",
+     "i": "я",
+     "can": "могу",
+     "tell": "сказать",
+     "you": "тебе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody will ever take your hat.\"",
+    "ru": "Твою шапку никто никогда не заберёт».",
+    "words": {
+     "nobody": "никто",
+     "will": "(вспом. глагол)",
+     "ever": "никогда",
+     "take": "заберёт",
+     "your": "твою",
+     "hat": "шапку"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And I sat down.",
+    "ru": "И я сел.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "sat": "сел",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "sat down",
+      "ru": "сел"
+     }
+    ]
+   },
+   {
+    "text": "The whole thing took ninety seconds.",
+    "ru": "Всё заняло девяносто секунд.",
+    "words": {
+     "whole": "всё",
+     "thing": "всё",
+     "took": "заняло",
+     "ninety": "девяносто",
+     "seconds": "секунд"
+    },
+    "phrases": [
+     {
+      "text": "the whole thing",
+      "ru": "всё это"
+     }
+    ]
+   },
+   {
+    "text": "My sister was crying, Dan was crying, and an uncle I'd never met told me it was terrific.",
+    "ru": "Сестра плакала, Дэн плакал, а дядя, которого я видел впервые, сказал, что это было потрясающе.",
+    "words": {
+     "my": "мой",
+     "sister": "сестра",
+     "was": "было",
+     "crying": "плакал",
+     "dan": "Дэн",
+     "and": "а",
+     "uncle": "дядя",
+     "i'd": "я",
+     "never": "никогда",
+     "met": "встречал",
+     "told": "сказал",
+     "me": "мне",
+     "it": "это",
+     "terrific": "потрясающий"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "It's pretty ironic.",
+    "ru": "Довольно иронично.",
+    "words": {
+     "it's": "это",
+     "pretty": "довольно",
+     "ironic": "ироничный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd spent a week trying to sound meaningful, and what worked was a hat.",
+    "ru": "Я неделю старался говорить что-то значительное, а сработала шапка.",
+    "words": {
+     "i'd": "я",
+     "spent": "потратил",
+     "week": "неделю",
+     "trying": "старался",
+     "to": "(частица)",
+     "sound": "говорить",
+     "meaningful": "наполненный смыслом",
+     "and": "а",
+     "what": "что",
+     "worked": "сработала",
+     "was": "был",
+     "hat": "шапка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Since then I've heard a lot of speeches, at work and at parties, and I think the bad ones all make the same mistake.",
+    "ru": "С тех пор я слышал много речей, на работе и на праздниках, и, по-моему, все плохие делают одну и ту же ошибку.",
+    "words": {
+     "since": "с",
+     "then": "потом",
+     "i've": "я",
+     "heard": "слышал",
+     "lot": "много",
+     "of": "(частица)",
+     "speeches": "речей",
+     "at": "на",
+     "work": "работе",
+     "and": "и",
+     "parties": "праздниках",
+     "i": "я",
+     "think": "думаю",
+     "bad": "плохие",
+     "ones": "тех",
+     "all": "все",
+     "make": "делают",
+     "same": "ту же",
+     "mistake": "ошибку"
+    },
+    "phrases": [
+     {
+      "text": "since then",
+      "ru": "с тех пор"
+     },
+     {
+      "text": "make the same mistake",
+      "ru": "делают одну и ту же ошибку"
+     }
+    ]
+   },
+   {
+    "text": "They're about love, or success, or the future.",
+    "ru": "Они про любовь, или успех, или будущее.",
+    "words": {
+     "they're": "они",
+     "about": "про",
+     "love": "любовь",
+     "or": "или",
+     "success": "успех",
+     "future": "будущее"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can't see any of those.",
+    "ru": "Ничего из этого не увидишь.",
+    "words": {
+     "you": "ты",
+     "can't": "не",
+     "see": "увидишь",
+     "any": "ничего",
+     "of": "из",
+     "those": "из этого"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can see a small girl and a big knee.",
+    "ru": "А маленькую девочку и большое колено увидишь.",
+    "words": {
+     "you": "ты",
+     "can": "можешь",
+     "see": "увидишь",
+     "small": "маленькую",
+     "girl": "девочку",
+     "and": "и",
+     "big": "большое",
+     "knee": "колено"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I still get nervous, I won't lie.",
+    "ru": "Я до сих пор нервничаю, врать не буду.",
+    "words": {
+     "i": "я",
+     "still": "до сих пор",
+     "get": "не",
+     "nervous": "нервничаю",
+     "won't": "не",
+     "lie": "врать"
+    },
+    "phrases": [
+     {
+      "text": "get nervous",
+      "ru": "нервничаю"
+     }
+    ]
+   },
+   {
+    "text": "I have an upcoming talk at work, and I'm already sleeping badly.",
+    "ru": "Мне предстоит выступление на работе, и я уже плохо сплю.",
+    "words": {
+     "i": "я",
+     "have": "есть",
+     "upcoming": "предстоящий",
+     "talk": "выступление",
+     "at": "на",
+     "work": "работе",
+     "and": "и",
+     "i'm": "я",
+     "already": "уже",
+     "sleeping": "сплю",
+     "badly": "плохо"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I don't look for glory or for big words anymore.",
+    "ru": "Но я больше не ищу ни славы, ни громких слов.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "don't": "не",
+     "look": "ищу",
+     "for": "для",
+     "glory": "слава",
+     "or": "или",
+     "big": "больше",
+     "words": "слов",
+     "anymore": "больше"
+    },
+    "phrases": [
+     {
+      "text": "look for",
+      "ru": "ищу"
+     },
+     {
+      "text": "big words",
+      "ru": "громкие слова"
+     }
+    ]
+   },
+   {
+    "text": "I look for a hat.",
+    "ru": "Я ищу шапку.",
+    "words": {
+     "i": "я",
+     "look": "ищу",
+     "for": "для",
+     "hat": "шапку"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Dan, by the way, kept the wet paper.",
+    "ru": "А Дэн, кстати, сохранил мокрый листок.",
+    "words": {
+     "dan": "Дэн",
+     "by": "к",
+     "way": "кстати",
+     "kept": "сохранил",
+     "wet": "мокрый",
+     "paper": "листок"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     }
+    ]
+   },
+   {
+    "text": "He says it's the best thing Shakespeare ever did for him.",
+    "ru": "Говорит, это лучшее, что сделал для него Шекспир.",
+    "words": {
+     "he": "он",
+     "says": "говорит",
+     "it's": "это",
+     "best": "лучшее",
+     "thing": "что",
+     "shakespeare": "Шекспир",
+     "ever": "когда-либо",
+     "did": "сделал",
+     "for": "для",
+     "him": "него"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

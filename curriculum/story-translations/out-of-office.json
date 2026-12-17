@@ -1,0 +1,768 @@
+{
+ "id": "out-of-office",
+ "paragraphs": [
+  [
+   {
+    "text": "I once answered a work message during a wedding.",
+    "ru": "Однажды я ответил на рабочее сообщение во время свадьбы.",
+    "words": {
+     "i": "я",
+     "once": "однажды",
+     "answered": "ответил",
+     "work": "рабочее",
+     "message": "сообщение",
+     "during": "во время",
+     "wedding": "свадьбы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I don't mean the party.",
+    "ru": "И я не про застолье.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "don't": "не",
+     "mean": "имею в виду",
+     "party": "праздник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I mean the vows.",
+    "ru": "Я про клятвы.",
+    "words": {
+     "i": "я",
+     "mean": "имею в виду",
+     "vows": "клятвы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "My best friend Adam was promising to love Nina forever, and I was typing \"on it\" under a hymn book.",
+    "ru": "Мой лучший друг Адам обещал любить Нину вечно, а я под сборником гимнов печатал «уже делаю».",
+    "words": {
+     "my": "мой",
+     "best": "лучший",
+     "friend": "друг",
+     "adam": "Адам",
+     "was": "был",
+     "promising": "обещал",
+     "to": "(частица)",
+     "love": "любить",
+     "nina": "Нина",
+     "forever": "вечно",
+     "and": "а",
+     "i": "я",
+     "typing": "печатал",
+     "on": "на",
+     "it": "это",
+     "under": "под",
+     "hymn": "гимн",
+     "book": "сборником"
+    },
+    "phrases": [
+     {
+      "text": "on it",
+      "ru": "уже делаю"
+     }
+    ]
+   },
+   {
+    "text": "I looked up, and Nina, the bride, was looking straight at me.",
+    "ru": "Я поднял глаза, а невеста, Нина, смотрела прямо на меня.",
+    "words": {
+     "i": "я",
+     "looked": "поднял",
+     "up": "(частица)",
+     "and": "а",
+     "nina": "Нина",
+     "bride": "невеста",
+     "was": "был",
+     "looking": "смотрела",
+     "straight": "прямо",
+     "at": "на",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "looked up",
+      "ru": "поднял глаза"
+     }
+    ]
+   },
+   {
+    "text": "In the wedding video you can see it.",
+    "ru": "На свадебном видео это видно.",
+    "words": {
+     "in": "на",
+     "wedding": "свадебном",
+     "video": "видео",
+     "you": "ты",
+     "can": "можешь",
+     "see": "видео",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "They watch it every year.",
+    "ru": "Они пересматривают его каждый год.",
+    "words": {
+     "they": "они",
+     "watch": "смотрят",
+     "it": "его",
+     "every": "каждый",
+     "year": "год"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "And do you know what that message was about?",
+    "ru": "А знаете, о чём было то сообщение?",
+    "words": {
+     "and": "а",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "know": "знаете",
+     "what": "что",
+     "that": "то",
+     "message": "сообщение",
+     "was": "было",
+     "about": "о"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Somebody wanted my opinion on a font.",
+    "ru": "Кто-то хотел узнать моё мнение о шрифте.",
+    "words": {
+     "somebody": "кто-то",
+     "wanted": "хотел",
+     "my": "моё",
+     "opinion": "мнение",
+     "on": "о",
+     "font": "шрифт"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "For a long time I called this dedication.",
+    "ru": "Долгое время я называл это преданностью делу.",
+    "words": {
+     "for": "для",
+     "long": "долгое",
+     "time": "время",
+     "i": "я",
+     "called": "называл",
+     "this": "это",
+     "dedication": "преданность делу"
+    },
+    "phrases": [
+     {
+      "text": "for a long time",
+      "ru": "долгое время"
+     }
+    ]
+   },
+   {
+    "text": "I was always available, and I was proud of it.",
+    "ru": "Я был всегда на связи и гордился этим.",
+    "words": {
+     "i": "я",
+     "was": "был",
+     "always": "всегда",
+     "available": "на связи",
+     "and": "и",
+     "proud": "гордился",
+     "of": "(частица)",
+     "it": "этим"
+    },
+    "phrases": [
+     {
+      "text": "proud of",
+      "ru": "гордился"
+     }
+    ]
+   },
+   {
+    "text": "I slept with the phone next to my pillow, as if some imminent disaster was coming and only I could stop it.",
+    "ru": "Я спал с телефоном у подушки, будто вот-вот случится неминуемая катастрофа и только я могу её остановить.",
+    "words": {
+     "i": "я",
+     "slept": "спал",
+     "with": "с",
+     "phone": "телефоном",
+     "next": "у",
+     "to": "(частица)",
+     "my": "мой",
+     "pillow": "подушки",
+     "as": "будто",
+     "if": "если",
+     "some": "остановить",
+     "imminent": "неминуемый",
+     "disaster": "катастрофа",
+     "was": "был",
+     "coming": "приближалась",
+     "and": "и",
+     "only": "только",
+     "could": "могла",
+     "stop": "остановить",
+     "it": "её"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     },
+     {
+      "text": "as if",
+      "ru": "будто"
+     }
+    ]
+   },
+   {
+    "text": "The truth is that being needed is incredibly reassuring.",
+    "ru": "Правда в том, что быть нужным невероятно успокаивает.",
+    "words": {
+     "truth": "правда",
+     "is": "(вспом. глагол)",
+     "that": "что",
+     "being": "быть",
+     "needed": "нужным",
+     "incredibly": "невероятно",
+     "reassuring": "успокаивающий"
+    },
+    "phrases": [
+     {
+      "text": "the truth is",
+      "ru": "правда в том"
+     }
+    ]
+   },
+   {
+    "text": "If they're writing to me at ten at night, I must be important, right?",
+    "ru": "Если мне пишут в десять вечера, значит, я важный человек, так?",
+    "words": {
+     "if": "если",
+     "they're": "они",
+     "writing": "пишут",
+     "to": "в",
+     "me": "мне",
+     "at": "в",
+     "ten": "десять",
+     "night": "вечера",
+     "i": "я",
+     "must": "должно быть",
+     "be": "быть",
+     "important": "важный",
+     "right": "В"
+    },
+    "phrases": [
+     {
+      "text": "at night",
+      "ru": "вечера"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Well, after the wedding I was embarrassed enough to run an experiment.",
+    "ru": "В общем, после свадьбы мне было так стыдно, что я провёл эксперимент.",
+    "words": {
+     "well": "в общем",
+     "after": "после",
+     "wedding": "свадьбы",
+     "i": "я",
+     "was": "было",
+     "embarrassed": "пристыжен",
+     "enough": "достаточно",
+     "to": "в",
+     "run": "провёл",
+     "experiment": "эксперимент"
+    },
+    "phrases": [
+     {
+      "text": "run an experiment",
+      "ru": "провести эксперимент"
+     }
+    ]
+   },
+   {
+    "text": "Every Wednesday at seven, the phone went into the oven.",
+    "ru": "Каждую среду в семь телефон отправлялся в духовку.",
+    "words": {
+     "every": "каждую",
+     "wednesday": "среду",
+     "at": "в",
+     "seven": "семь",
+     "phone": "телефон",
+     "went": "отправлялся",
+     "into": "в",
+     "oven": "духовку"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It had to be the oven, because I have very little restraint and I know where all my drawers are.",
+    "ru": "Именно в духовку, потому что сдержанности у меня мало, а где мои ящики, я знаю.",
+    "words": {
+     "it": "это",
+     "had": "у",
+     "to": "в",
+     "be": "быть",
+     "oven": "духовку",
+     "because": "потому что",
+     "i": "я",
+     "have": "у",
+     "very": "очень",
+     "little": "мало",
+     "restraint": "сдержанность",
+     "and": "а",
+     "know": "знаю",
+     "where": "где",
+     "all": "все",
+     "my": "мои",
+     "drawers": "ящики",
+     "are": "(вспом. глагол)"
+    },
+    "phrases": [
+     {
+      "text": "had to be",
+      "ru": "должна была быть"
+     }
+    ]
+   },
+   {
+    "text": "The first Wednesday was awful.",
+    "ru": "Первая среда была ужасной.",
+    "words": {
+     "first": "первая",
+     "wednesday": "среда",
+     "was": "была",
+     "awful": "ужасной"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I checked my empty pocket maybe forty times, and it really was compulsive, like a tongue looking for a missing tooth.",
+    "ru": "Я проверил пустой карман раз сорок, и это было правда навязчиво, как язык, который ищет выпавший зуб.",
+    "words": {
+     "i": "я",
+     "checked": "проверил",
+     "my": "мой",
+     "empty": "пустой",
+     "pocket": "карман",
+     "maybe": "может быть",
+     "forty": "сорок",
+     "times": "раз",
+     "and": "и",
+     "it": "это",
+     "really": "правда",
+     "was": "было",
+     "compulsive": "навязчивый",
+     "like": "как",
+     "tongue": "язык",
+     "looking": "ищет",
+     "for": "для",
+     "missing": "выпавший",
+     "tooth": "зуб"
+    },
+    "phrases": [
+     {
+      "text": "looking for",
+      "ru": "ищет"
+     }
+    ]
+   },
+   {
+    "text": "By the fourth one I'd read half a novel.",
+    "ru": "К четвёртой я прочитал полромана.",
+    "words": {
+     "by": "к",
+     "fourth": "четвёртой",
+     "one": "среде",
+     "i'd": "я",
+     "read": "прочитал",
+     "half": "половину",
+     "novel": "романа"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Here's the insulting part.",
+    "ru": "А вот что обидно.",
+    "words": {
+     "here's": "вот",
+     "insulting": "обидный",
+     "part": "часть"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody noticed.",
+    "ru": "Никто не заметил.",
+    "words": {
+     "nobody": "никто",
+     "noticed": "заметил"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd come back on Thursday, ready for the disasters that had been awaiting me all night, and there'd be two messages and a picture of somebody's lunch.",
+    "ru": "Я возвращался в четверг, готовый к катастрофам, которые ждали меня всю ночь, а там два сообщения и фото чьего-то обеда.",
+    "words": {
+     "i'd": "я",
+     "come": "возвращался",
+     "back": "в",
+     "on": "в",
+     "thursday": "четверг",
+     "ready": "готовый",
+     "for": "к",
+     "disasters": "катастрофы",
+     "that": "которые",
+     "had": "было",
+     "been": "(вспом. глагол)",
+     "awaiting": "ждали",
+     "me": "меня",
+     "all": "все",
+     "night": "ночь",
+     "and": "и",
+     "there'd": "там было",
+     "be": "быть",
+     "two": "два",
+     "messages": "сообщения",
+     "picture": "фото",
+     "of": "(частица)",
+     "somebody's": "чьего-то",
+     "lunch": "обеда"
+    },
+    "phrases": [
+     {
+      "text": "come back",
+      "ru": "возвращался"
+     }
+    ]
+   },
+   {
+    "text": "Things are seldom as urgent as they look at ten at night.",
+    "ru": "Дела редко бывают такими срочными, какими кажутся в десять вечера.",
+    "words": {
+     "things": "дела",
+     "are": "(вспом. глагол)",
+     "seldom": "редко",
+     "as": "в",
+     "urgent": "срочный",
+     "they": "они",
+     "look": "дела",
+     "at": "в",
+     "ten": "десять",
+     "night": "вечера"
+    },
+    "phrases": [
+     {
+      "text": "at night",
+      "ru": "вечера"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Now, I know I'm lucky.",
+    "ru": "Я понимаю, что мне повезло.",
+    "words": {
+     "now": "что",
+     "i": "я",
+     "know": "понимаю",
+     "i'm": "я",
+     "lucky": "повезло"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There are companies where not answering at midnight gets you fired, and then it isn't a problem of willpower, it's plain exploitation.",
+    "ru": "Есть компании, где за молчание в полночь увольняют, и тогда дело не в силе воли, это просто эксплуатация.",
+    "words": {
+     "there": "есть",
+     "are": "(вспом. глагол)",
+     "companies": "компании",
+     "where": "где",
+     "not": "не",
+     "answering": "ответ",
+     "at": "в",
+     "midnight": "полночь",
+     "gets": "приводит",
+     "you": "ты",
+     "fired": "(часть фразы выше)",
+     "and": "и",
+     "then": "тогда",
+     "it": "это",
+     "isn't": "не",
+     "problem": "вопрос",
+     "of": "(частица)",
+     "willpower": "сила воли",
+     "it's": "это",
+     "plain": "просто",
+     "exploitation": "эксплуатация"
+    },
+    "phrases": [
+     {
+      "text": "gets you fired",
+      "ru": "ведёт к увольнению"
+     }
+    ]
+   },
+   {
+    "text": "I hate it when those places give you a poster about well-being instead of an evening off.",
+    "ru": "Терпеть не могу, когда в таких местах вместо свободного вечера вешают плакат о благополучии.",
+    "words": {
+     "i": "я",
+     "hate": "терпеть не могу",
+     "it": "это",
+     "when": "когда",
+     "those": "таких",
+     "places": "местах",
+     "give": "дают",
+     "you": "ты",
+     "poster": "плакат",
+     "about": "о",
+     "well-being": "благополучие",
+     "instead": "вместо",
+     "of": "о",
+     "evening": "вечера",
+     "off": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "evening off",
+      "ru": "свободный вечер"
+     },
+     {
+      "text": "instead of",
+      "ru": "вместо"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "But in my case, no one had put that burden on me.",
+    "ru": "Но в моём случае это бремя на меня никто не взваливал.",
+    "words": {
+     "but": "но",
+     "in": "в",
+     "my": "мой",
+     "case": "случае",
+     "no": "не",
+     "one": "это",
+     "had": "было",
+     "put": "взвалил",
+     "that": "это",
+     "burden": "бремя",
+     "on": "на",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "in my case",
+      "ru": "в моём случае"
+     },
+     {
+      "text": "no one",
+      "ru": "никто"
+     }
+    ]
+   },
+   {
+    "text": "I'd picked it up myself and then complained that it was heavy.",
+    "ru": "Я сам его поднял, а потом жаловался, что тяжело.",
+    "words": {
+     "i'd": "я",
+     "picked": "поднял",
+     "it": "его",
+     "up": "(частица)",
+     "myself": "сам",
+     "and": "а",
+     "then": "потом",
+     "complained": "жаловался",
+     "that": "что",
+     "was": "(вспом. глагол)",
+     "heavy": "тяжело"
+    },
+    "phrases": [
+     {
+      "text": "picked it up",
+      "ru": "поднял его"
+     }
+    ]
+   },
+   {
+    "text": "A boundary isn't something your boss gives you.",
+    "ru": "Граница — это не то, что тебе даёт начальник.",
+    "words": {
+     "boundary": "граница",
+     "isn't": "не",
+     "something": "то",
+     "your": "твой",
+     "boss": "начальник",
+     "gives": "дает",
+     "you": "тебе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Most bosses will happily take whatever you leave on the table, and I don't even blame them.",
+    "ru": "Большинство начальников с радостью возьмут всё, что ты оставишь на столе, и я их даже не виню.",
+    "words": {
+     "most": "большинство",
+     "bosses": "начальники",
+     "will": "(вспом. глагол)",
+     "happily": "с радостью",
+     "take": "возьмут",
+     "whatever": "всё, что",
+     "you": "ты",
+     "leave": "оставишь",
+     "on": "на",
+     "table": "столе",
+     "and": "и",
+     "i": "я",
+     "don't": "не",
+     "even": "даже",
+     "blame": "виню",
+     "them": "их"
+    },
+    "phrases": [
+     {
+      "text": "on the table",
+      "ru": "на столе"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "It took me about a year to regain my evenings, one by one.",
+    "ru": "Около года у меня ушло, чтобы вернуть себе вечера, один за другим.",
+    "words": {
+     "it": "это",
+     "took": "заняло",
+     "me": "меня",
+     "about": "около",
+     "year": "год",
+     "to": "чтобы",
+     "regain": "вернуть себе",
+     "my": "мой",
+     "evenings": "вечера",
+     "one": "один",
+     "by": "у"
+    },
+    "phrases": [
+     {
+      "text": "one by one",
+      "ru": "один за другим"
+     }
+    ]
+   },
+   {
+    "text": "And I think I'm better at my job now, because in the morning I actually want to be there.",
+    "ru": "И, по-моему, работать я стал лучше, потому что по утрам мне правда хочется там быть.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "think": "думаю",
+     "i'm": "я",
+     "better": "лучше",
+     "at": "в",
+     "my": "мой",
+     "job": "работать",
+     "now": "что",
+     "because": "потому что",
+     "in": "по",
+     "morning": "утрам",
+     "actually": "и правда",
+     "want": "хочется",
+     "to": "по",
+     "be": "быть",
+     "there": "там"
+    },
+    "phrases": [
+     {
+      "text": "better at",
+      "ru": "лучше в"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Last month Adam and Nina had their fifth anniversary, and they invited me to dinner.",
+    "ru": "В прошлом месяце у Адама и Нины была пятая годовщина, и они позвали меня на ужин.",
+    "words": {
+     "last": "в прошлом",
+     "month": "месяце",
+     "adam": "Адам",
+     "and": "и",
+     "nina": "Нина",
+     "had": "была",
+     "their": "их",
+     "fifth": "пятая",
+     "anniversary": "годовщина",
+     "they": "они",
+     "invited": "пригласили",
+     "me": "меня",
+     "to": "в",
+     "dinner": "ужин"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When I got there, Nina opened the door, smiled, and held out her hand.",
+    "ru": "Когда я пришёл, Нина открыла дверь, улыбнулась и протянула руку.",
+    "words": {
+     "when": "когда",
+     "i": "я",
+     "got": "пришёл",
+     "there": "там",
+     "nina": "Нина",
+     "opened": "открыла",
+     "door": "дверь",
+     "smiled": "улыбнулась",
+     "and": "и",
+     "held": "протянула",
+     "out": "(частица)",
+     "her": "её",
+     "hand": "руку"
+    },
+    "phrases": [
+     {
+      "text": "got there",
+      "ru": "пришёл"
+     },
+     {
+      "text": "held out",
+      "ru": "протянула"
+     }
+    ]
+   },
+   {
+    "text": "The oven was already open.",
+    "ru": "Духовка уже была открыта.",
+    "words": {
+     "oven": "духовка",
+     "was": "была",
+     "already": "уже",
+     "open": "открыта"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

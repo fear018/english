@@ -1,0 +1,110 @@
+{
+  "id": "a-dog-named-friday",
+  "order": 208,
+  "title": "A Dog Named Friday",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Pets and responsibility. I agreed to watch a dog for one weekend. That was four years ago.",
+  "paragraphs": [
+    "I never wanted a dog. I want to be very clear about that, because he's sleeping on my feet right now.",
+    "Four years ago my friend Leo called and said, \"It's only for the weekend.\" He helps out at a shelter, and they were full, and there was this dog nobody wanted. Somebody had written \"vicious\" on his card. He arrived on a Friday, so I called him Friday, because I wasn't going to waste a real name on something temporary.",
+    "In the first hour he ate my sandwich, one shoe, and half of a book called How to Organize Your Day. Then he put his head on my knee and left a lot of drool there. I said, \"This is not happening.\" He looked at me with this long, serious gaze, like a bank manager.",
+    "He wasn't vicious at all, by the way. He was just terrified when people slammed doors. Somebody had taught him that a loud door means something bad comes next. So I started closing doors quietly, and I noticed that I'd been slamming them my whole life, like an adolescent.",
+    "On Monday I went to work, and my neighbor told me he sat behind the door for nine hours. He didn't bark. He just waited. I'd known him for three days! I don't think I've ever deserved that kind of loyalty from anyone, and I definitely hadn't earned it with one sandwich.",
+    "People say dogs are selfless, and I'm not so sure. Friday is stubborn, he steals socks, and he wants his breakfast at six, on Sundays too. But he did something for me that no app ever managed. He made me leave the house. I've lived on this street for years, and I'd never known anybody's name. Now I know thirty people, although I mostly know them as \"Luna's dad\" and \"the lady with the two poodles.\"",
+    "I do have an opinion about this, and it makes some friends mad. I don't think a dog is a cute thing you buy for a child's birthday. It's twelve years of walks in the rain. Somebody's total dependence on you is a serious thing, even when it has funny ears. If you want a companion only when you're in the mood, get a plant.",
+    "On that Monday evening Leo came to take him back to the shelter. I had the leash in my hand. I said, \"You know, it's raining. Let's do it tomorrow.\" Leo just smiled and said, \"Sure, tomorrow.\"",
+    "It's been raining for four years."
+  ],
+  "glossary": [
+    {
+      "text": "loyalty",
+      "lemma": "loyalty",
+      "meaning": "always staying with somebody you love",
+      "ru": "преданность"
+    },
+    {
+      "text": "gaze",
+      "lemma": "gaze",
+      "meaning": "a long look",
+      "ru": "взгляд"
+    },
+    {
+      "text": "vicious",
+      "lemma": "vicious",
+      "meaning": "violent and dangerous",
+      "ru": "злобный"
+    },
+    {
+      "text": "temporary",
+      "lemma": "temporary",
+      "meaning": "only for a short time",
+      "ru": "временный"
+    },
+    {
+      "text": "shelter",
+      "lemma": "shelter",
+      "meaning": "a home for animals without owners",
+      "ru": "приют"
+    },
+    {
+      "text": "leash",
+      "lemma": "leash",
+      "meaning": "a rope for walking a dog",
+      "ru": "поводок"
+    },
+    {
+      "text": "slam",
+      "lemma": "slam",
+      "meaning": "close with a loud noise",
+      "ru": "хлопать"
+    },
+    {
+      "text": "adolescent",
+      "lemma": "adolescent",
+      "meaning": "a young person, a teenager",
+      "ru": "подросток"
+    },
+    {
+      "text": "companion",
+      "lemma": "companion",
+      "meaning": "somebody who spends time with you",
+      "ru": "спутник"
+    },
+    {
+      "text": "selfless",
+      "lemma": "selfless",
+      "meaning": "thinking about others first",
+      "ru": "бескорыстный"
+    },
+    {
+      "text": "dependence",
+      "lemma": "dependence",
+      "meaning": "needing somebody or something",
+      "ru": "зависимость"
+    },
+    {
+      "text": "stubborn",
+      "lemma": "stubborn",
+      "meaning": "never changing your mind",
+      "ru": "упрямый"
+    },
+    {
+      "text": "drool",
+      "lemma": "drool",
+      "meaning": "water coming out of an animal's mouth",
+      "ru": "слюни"
+    }
+  ],
+  "retell_points": [
+    "Leo asked me to watch a dog for a weekend",
+    "The dog ate my sandwich, my shoe and a book about productivity",
+    "He waited behind the door all day",
+    "I was supposed to give him back"
+  ],
+  "questions": [
+    "Do you have a pet, or did you want one as a kid? Tell the story.",
+    "What did you agree to \"just for a weekend\" that changed your life?",
+    "Is it fair to keep a dog in a city apartment?"
+  ]
+}

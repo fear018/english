@@ -1,0 +1,110 @@
+{
+  "id": "ninety-seconds",
+  "order": 206,
+  "title": "Ninety Seconds",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Speaking in public. My sister asked me to give a toast at her wedding, and I tried to get out of it with a fake illness.",
+  "paragraphs": [
+    "When my sister got engaged, I was happy for about a minute. Then she said, \"And you're giving the toast.\"",
+    "You have to understand, I was scared of speaking in public the way other people are scared of sharks. Sharks are at least rare. So a week before the wedding, I started coughing. I thought a small illness would be a nice, thoughtful way out. My sister listened to my cough and said, \"You did that before every math test,\" and hung up.",
+    "So I found a toast on the Internet. It was really theatrical. It had Shakespeare in it, and a part about two rivers becoming one ocean, and it called her husband \"your chosen spouse.\" His name is Dan. He sells tires.",
+    "I practiced that script for six days. On the big night I stood up, took a glass in one hand and the paper in the other, and my grip was so tight that the glass tipped over. Right onto Shakespeare. I watched the ink run down the page, and eighty people watched me.",
+    "I had nothing left. So I put the wet paper down and said the first true thing that came into my head. I said, \"When I was eight, a big kid on the school bus took my hat. My sister was six. She walked up to him and punched him in the knee, because that's as high as she could reach.\" People started laughing. \"So, Dan, here's what I can tell you. Nobody will ever take your hat.\"",
+    "And I sat down. The whole thing took ninety seconds. My sister was crying, Dan was crying, and an uncle I'd never met told me it was terrific.",
+    "It's pretty ironic. I'd spent a week trying to sound meaningful, and what worked was a hat. Since then I've heard a lot of speeches, at work and at parties, and I think the bad ones all make the same mistake. They're about love, or success, or the future. You can't see any of those. You can see a small girl and a big knee.",
+    "I still get nervous, I won't lie. I have an upcoming talk at work, and I'm already sleeping badly. But I don't look for glory or for big words anymore. I look for a hat.",
+    "Dan, by the way, kept the wet paper. He says it's the best thing Shakespeare ever did for him."
+  ],
+  "glossary": [
+    {
+      "text": "toast",
+      "lemma": "toast",
+      "meaning": "a short speech before people drink",
+      "ru": "тост"
+    },
+    {
+      "text": "spouse",
+      "lemma": "spouse",
+      "meaning": "a husband or wife",
+      "ru": "супруг"
+    },
+    {
+      "text": "theatrical",
+      "lemma": "theatrical",
+      "meaning": "too big and dramatic, like in a theater",
+      "ru": "театральный"
+    },
+    {
+      "text": "grip",
+      "lemma": "grip",
+      "meaning": "the way you hold something",
+      "ru": "хватка"
+    },
+    {
+      "text": "ironic",
+      "lemma": "ironic",
+      "meaning": "funny because it's the opposite of what you expect",
+      "ru": "ироничный"
+    },
+    {
+      "text": "meaningful",
+      "lemma": "meaningful",
+      "meaning": "with a real and important meaning",
+      "ru": "наполненный смыслом"
+    },
+    {
+      "text": "punch",
+      "lemma": "punch",
+      "meaning": "hit with your hand",
+      "ru": "ударить кулаком"
+    },
+    {
+      "text": "thoughtful",
+      "lemma": "thoughtful",
+      "meaning": "kind, thinking about other people",
+      "ru": "внимательный"
+    },
+    {
+      "text": "terrific",
+      "lemma": "terrific",
+      "meaning": "really great",
+      "ru": "потрясающий"
+    },
+    {
+      "text": "upcoming",
+      "lemma": "upcoming",
+      "meaning": "happening soon",
+      "ru": "предстоящий"
+    },
+    {
+      "text": "glory",
+      "lemma": "glory",
+      "meaning": "fame and honor",
+      "ru": "слава"
+    },
+    {
+      "text": "illness",
+      "lemma": "illness",
+      "meaning": "being sick",
+      "ru": "болезнь"
+    },
+    {
+      "text": "script",
+      "lemma": "script",
+      "meaning": "the written text of a speech",
+      "ru": "текст речи"
+    }
+  ],
+  "retell_points": [
+    "I tried to avoid the toast with a fake cough",
+    "I found a toast online with Shakespeare in it",
+    "The paper got wet, and I had to just talk",
+    "I told one small story about a bus"
+  ],
+  "questions": [
+    "How do you feel about speaking in front of people?",
+    "Tell one small story that shows what somebody in your family is like.",
+    "What makes a speech good? What makes it boring?"
+  ]
+}

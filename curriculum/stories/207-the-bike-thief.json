@@ -1,0 +1,104 @@
+{
+  "id": "the-bike-thief",
+  "order": 207,
+  "title": "The Bike Thief",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Being angry at somebody. Someone stole my bike, I had him on camera, and then I found him.",
+  "paragraphs": [
+    "I want to tell you about the best week I ever spent being angry.",
+    "Somebody stole my bike. It wasn't a fancy bike, but it was mine, it was green, and I'd fixed every part of it myself. Our building has a camera, so I had footage. Eleven seconds. A guy in a gray hoodie looks around, looks very suspicious, and rides away on my bike. I watched it forty times, and each time my rage got a little more comfortable, like a chair.",
+    "The police gave me a number on a piece of paper. So I became a private investigator. After work I walked around the neighborhood with a sandwich, looking at bikes. I planned my revenge in detail. I was going to sue him. I was going to make a speech. In the shower, I was incredible.",
+    "On day six I found it. It was standing outside the hospital on Pine Street, locked up very carefully. I sat down on a bench and waited for two hours. And then the gray hoodie came out, and the guy inside it was maybe nineteen. He was wearing a hospital uniform, the kind that cleaners wear.",
+    "I stood up and said, \"That's my bike.\" That was my entire speech. He went completely white. He didn't run. He said, \"I know. I'm sorry. The night bus got canceled, and they fire you if you're late twice.\" He took the key out of his pocket, and his hand was shaking.",
+    "Now, I'm a person with a healthy suspicion of sad stories. Maybe it was true, and maybe he'd practiced it in the shower, like me. But I looked down at the bike, and it had a new chain. He'd fixed it! Who steals a bike and fixes it?",
+    "I don't want to make myself sound like a saint. I took my bike back, and I think that's fair, because it's my bike. Feeling compassion for somebody doesn't mean you have to walk to work. But there was an old bike in our basement that nobody had used in years, and I brought it to him the next evening.",
+    "I used to think that right and wrong were pretty straightforward. Stealing is still wrong, and I'd say it to his face again. I'm just less inclined to write the whole story about a person from eleven seconds of video.",
+    "I went out to retrieve a bike, and I came home with a guy who sends me photos of weird bike parts. Last week he told me my brakes were terrible. I said, \"How would you know?\" He said, \"Trust me, I left in a hurry.\""
+  ],
+  "glossary": [
+    {
+      "text": "footage",
+      "lemma": "footage",
+      "meaning": "video from a camera",
+      "ru": "видеозапись"
+    },
+    {
+      "text": "rage",
+      "lemma": "rage",
+      "meaning": "very strong anger",
+      "ru": "ярость"
+    },
+    {
+      "text": "suspicious",
+      "lemma": "suspicious",
+      "meaning": "looking like something is wrong",
+      "ru": "подозрительный"
+    },
+    {
+      "text": "suspicion",
+      "lemma": "suspicion",
+      "meaning": "a feeling that something is wrong",
+      "ru": "подозрение"
+    },
+    {
+      "text": "retrieve",
+      "lemma": "retrieve",
+      "meaning": "get something back",
+      "ru": "вернуть"
+    },
+    {
+      "text": "investigator",
+      "lemma": "investigator",
+      "meaning": "a person who finds out the truth about a crime",
+      "ru": "следователь"
+    },
+    {
+      "text": "compassion",
+      "lemma": "compassion",
+      "meaning": "feeling sorry for somebody and wanting to help",
+      "ru": "сострадание"
+    },
+    {
+      "text": "revenge",
+      "lemma": "revenge",
+      "meaning": "hurting somebody because they hurt you",
+      "ru": "месть"
+    },
+    {
+      "text": "straightforward",
+      "lemma": "straightforward",
+      "meaning": "simple and clear",
+      "ru": "простой"
+    },
+    {
+      "text": "sue",
+      "lemma": "sue",
+      "meaning": "take somebody to court",
+      "ru": "подать в суд на"
+    },
+    {
+      "text": "inclined",
+      "lemma": "inclined",
+      "meaning": "likely to do or think something",
+      "ru": "склонный"
+    },
+    {
+      "text": "chain",
+      "lemma": "chain",
+      "meaning": "the metal part that moves a bike's wheels",
+      "ru": "цепь"
+    }
+  ],
+  "retell_points": [
+    "Somebody took my bike, and I watched the video forty times",
+    "I became a private investigator with a sandwich",
+    "I found the bike outside a hospital",
+    "I got it back, with a new chain"
+  ],
+  "questions": [
+    "Has anybody ever stolen something from you? What did you do?",
+    "When should you call the police, and when should you talk first?",
+    "Is it better to forgive people or to teach them a lesson?"
+  ]
+}

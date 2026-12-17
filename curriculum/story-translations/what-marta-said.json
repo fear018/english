@@ -1,0 +1,835 @@
+{
+ "id": "what-marta-said",
+ "paragraphs": [
+  [
+   {
+    "text": "This one's a little embarrassing, because I'm not the good guy in it.",
+    "ru": "Эта история немного неловкая, потому что в ней я не хороший парень.",
+    "words": {
+     "this": "эта",
+     "one's": "(колесо)",
+     "little": "немного",
+     "embarrassing": "неловкая",
+     "because": "потому что",
+     "i'm": "я",
+     "not": "не",
+     "good": "хороший",
+     "guy": "парень",
+     "in": "в",
+     "it": "ней"
+    },
+    "phrases": [
+     {
+      "text": "a little",
+      "ru": "немного"
+     },
+     {
+      "text": "the good guy",
+      "ru": "хороший парень"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I saw Marta from accounting walking to her car with a cardboard box.",
+    "ru": "Я увидел, как Марта из бухгалтерии идёт к машине с картонной коробкой.",
+    "words": {
+     "i": "я",
+     "saw": "увидел",
+     "marta": "Марта",
+     "from": "из",
+     "accounting": "бухгалтерии",
+     "walking": "идёт",
+     "to": "к",
+     "her": "её",
+     "car": "машине",
+     "with": "с",
+     "cardboard": "картон",
+     "box": "коробкой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's all I saw.",
+    "ru": "Это всё, что я видел.",
+    "words": {
+     "that's": "это",
+     "all": "все",
+     "i": "я",
+     "saw": "видел"
+    },
+    "phrases": [
+     {
+      "text": "that's all",
+      "ru": "это всё"
+     }
+    ]
+   },
+   {
+    "text": "At lunch I sat down, and there was one of those silences, so I said, \"Hey, is Marta leaving?",
+    "ru": "За обедом я сел, повисла такая пауза, и я сказал: «Слушайте, Марта увольняется?",
+    "words": {
+     "at": "за",
+     "lunch": "обедом",
+     "i": "я",
+     "sat": "сел",
+     "down": "(частица)",
+     "and": "и",
+     "there": "там",
+     "was": "был",
+     "one": "один",
+     "of": "(частица)",
+     "those": "тех",
+     "silences": "паузы",
+     "so": "так",
+     "said": "сказал",
+     "hey": "слушайте",
+     "is": "(вспом. глагол)",
+     "marta": "Марта",
+     "leaving": "увольняется"
+    },
+    "phrases": [
+     {
+      "text": "sat down",
+      "ru": "сел"
+     },
+     {
+      "text": "one of those",
+      "ru": "одна из тех"
+     }
+    ]
+   },
+   {
+    "text": "I saw her with a box.\"",
+    "ru": "Я видел её с коробкой».",
+    "words": {
+     "i": "я",
+     "saw": "видел",
+     "her": "её",
+     "with": "с",
+     "box": "коробкой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And everybody leaned in.",
+    "ru": "И все наклонились ко мне.",
+    "words": {
+     "and": "и",
+     "everybody": "все",
+     "leaned": "наклонились",
+     "in": "в"
+    },
+    "phrases": [
+     {
+      "text": "leaned in",
+      "ru": "наклонились"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I have to tell you, that feeling is delicious.",
+    "ru": "Должен признаться, чувство восхитительное.",
+    "words": {
+     "i": "я",
+     "have": "иметь",
+     "to": "(частица)",
+     "tell": "сказать",
+     "you": "ты",
+     "that": "это",
+     "feeling": "чувство",
+     "is": "(вспом. глагол)",
+     "delicious": "восхитительное"
+    },
+    "phrases": [
+     {
+      "text": "have to",
+      "ru": "должен"
+     }
+    ]
+   },
+   {
+    "text": "I'm not a person people usually lean in for.",
+    "ru": "Обычно ради меня никто не наклоняется.",
+    "words": {
+     "i'm": "меня",
+     "not": "не",
+     "person": "человек",
+     "people": "люди",
+     "usually": "обычно",
+     "lean": "наклоняться",
+     "in": "в",
+     "for": "для"
+    },
+    "phrases": []
+   },
+   {
+    "text": "For about ten seconds I was the most interesting man in the building.",
+    "ru": "Секунд десять я был самым интересным человеком в здании.",
+    "words": {
+     "for": "в",
+     "about": "о",
+     "ten": "десять",
+     "seconds": "секунд",
+     "i": "я",
+     "was": "был",
+     "most": "самым",
+     "interesting": "интересным",
+     "man": "человеком",
+     "in": "в",
+     "building": "здании"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "That was Tuesday.",
+    "ru": "Это был вторник.",
+    "words": {
+     "that": "это",
+     "was": "был",
+     "tuesday": "вторник"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On Wednesday I heard that Marta was quitting.",
+    "ru": "В среду я услышал, что Марта увольняется.",
+    "words": {
+     "on": "в",
+     "wednesday": "среду",
+     "i": "я",
+     "heard": "услышал",
+     "that": "что",
+     "marta": "Марта",
+     "was": "(вспом. глагол)",
+     "quitting": "увольняется"
+    },
+    "phrases": []
+   },
+   {
+    "text": "On Thursday she was being fired.",
+    "ru": "В четверг её увольняли.",
+    "words": {
+     "on": "в",
+     "thursday": "четверг",
+     "she": "она",
+     "was": "(вспом. глагол)",
+     "being": "(вспом. глагол)",
+     "fired": "(часть фразы выше)"
+    },
+    "phrases": []
+   },
+   {
+    "text": "By Friday a guy I barely know leaned over in the elevator and told me, in a confidential voice, that she'd been stealing office supplies for years and that somebody had seen her with a box.",
+    "ru": "К пятнице малознакомый парень наклонился ко мне в лифте и конфиденциально сообщил, что она годами воровала канцелярию и что кто-то видел её с коробкой.",
+    "words": {
+     "by": "к",
+     "friday": "пятнице",
+     "guy": "парень",
+     "i": "мне",
+     "barely": "едва",
+     "know": "знаю",
+     "leaned": "наклонился",
+     "over": "к",
+     "in": "в",
+     "elevator": "лифте",
+     "and": "и",
+     "told": "сообщил",
+     "me": "мне",
+     "confidential": "конфиденциальный",
+     "voice": "тоном",
+     "that": "что",
+     "she'd": "она",
+     "been": "(вспом. глагол)",
+     "stealing": "красть",
+     "office": "офисные",
+     "supplies": "принадлежности",
+     "for": "к",
+     "years": "годами",
+     "somebody": "кто-то",
+     "had": "(вспом. глагол)",
+     "seen": "видел",
+     "her": "её",
+     "with": "с",
+     "box": "коробкой"
+    },
+    "phrases": [
+     {
+      "text": "leaned over",
+      "ru": "наклонился"
+     },
+     {
+      "text": "office supplies",
+      "ru": "канцелярия"
+     },
+     {
+      "text": "for years",
+      "ru": "годами"
+     }
+    ]
+   },
+   {
+    "text": "I said, \"Who saw her?\" He said, \"I don't know, but presumably somebody reliable.\"",
+    "ru": "Я спросил: «Кто видел?» Он ответил: «Не знаю, но, видимо, кто-то надёжный».",
+    "words": {
+     "i": "я",
+     "said": "спросил",
+     "who": "кто",
+     "saw": "видел",
+     "her": "её",
+     "he": "он",
+     "don't": "не",
+     "know": "знаю",
+     "but": "но",
+     "presumably": "предположительно",
+     "somebody": "кто-то",
+     "reliable": "надёжный"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Do you see what happened there?",
+    "ru": "Видите, что произошло?",
+    "words": {
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "see": "видите",
+     "what": "что",
+     "happened": "произошло",
+     "there": "там"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nobody lied.",
+    "ru": "Никто не соврал.",
+    "words": {
+     "nobody": "никто",
+     "lied": "соврал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Everyone just added one small, plausible thing, the way you add salt.",
+    "ru": "Каждый просто добавил одну маленькую правдоподобную деталь, как добавляют соль.",
+    "words": {
+     "everyone": "каждый",
+     "just": "просто",
+     "added": "добавил",
+     "one": "одну",
+     "small": "маленькую",
+     "plausible": "правдоподобный",
+     "thing": "деталь",
+     "way": "как",
+     "you": "ты",
+     "add": "добавил",
+     "salt": "соль"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Gossip doesn't need a liar to distort the truth, it just needs six bored people and a lunch break.",
+    "ru": "Чтобы исказить правду, сплетне не нужен лжец, ей хватит шести скучающих людей и обеденного перерыва.",
+    "words": {
+     "gossip": "сплетни",
+     "doesn't": "не",
+     "need": "нужен",
+     "liar": "лжец",
+     "to": "чтобы",
+     "distort": "исказить",
+     "truth": "правду",
+     "it": "это",
+     "just": "просто",
+     "needs": "нужен",
+     "six": "шести",
+     "bored": "скучающих",
+     "people": "людей",
+     "and": "и",
+     "lunch": "обеденного",
+     "break": "перерыва"
+    },
+    "phrases": [
+     {
+      "text": "lunch break",
+      "ru": "обеденный перерыв"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The box, by the way, was full of kittens.",
+    "ru": "В коробке, кстати, были котята.",
+    "words": {
+     "box": "коробке",
+     "by": "к",
+     "way": "кстати",
+     "was": "были",
+     "full": "полный",
+     "of": "(частица)",
+     "kittens": "котята"
+    },
+    "phrases": [
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     },
+     {
+      "text": "full of",
+      "ru": "полна"
+     }
+    ]
+   },
+   {
+    "text": "I'm serious.",
+    "ru": "Я серьёзно.",
+    "words": {
+     "i'm": "я",
+     "serious": "серьёзно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A cat had given birth under the stairs by the parking lot, and Marta was taking them home.",
+    "ru": "Под лестницей у парковки окотилась кошка, и Марта везла их домой.",
+    "words": {
+     "cat": "кошка",
+     "had": "у",
+     "given": "раздали",
+     "birth": "рождение",
+     "under": "под",
+     "stairs": "лестницей",
+     "by": "у",
+     "parking": "парковки",
+     "lot": "парковки",
+     "and": "и",
+     "marta": "Марта",
+     "was": "(вспом. глагол)",
+     "taking": "везла",
+     "them": "их",
+     "home": "домой"
+    },
+    "phrases": [
+     {
+      "text": "given birth",
+      "ru": "родила"
+     },
+     {
+      "text": "parking lot",
+      "ru": "парковка"
+     },
+     {
+      "text": "taking them home",
+      "ru": "везла их домой"
+     }
+    ]
+   },
+   {
+    "text": "All that week she was getting up at three in the morning to feed them with a tiny bottle, and then she came to work and wondered why people stopped talking when she walked in.",
+    "ru": "Всю ту неделю она вставала в три часа ночи, чтобы кормить их из крошечной бутылочки, а потом приходила на работу и гадала, почему все замолкают, когда она входит.",
+    "words": {
+     "all": "все",
+     "that": "ту",
+     "week": "неделю",
+     "she": "она",
+     "was": "был",
+     "getting": "всё",
+     "up": "(частица)",
+     "at": "на",
+     "three": "три",
+     "in": "в",
+     "morning": "ночи",
+     "to": "в",
+     "feed": "кормить",
+     "them": "их",
+     "with": "с",
+     "tiny": "крошечной",
+     "bottle": "бутылочки",
+     "and": "и",
+     "then": "потом",
+     "came": "приходила",
+     "work": "работу",
+     "wondered": "гадала",
+     "why": "почему",
+     "people": "люди",
+     "stopped": "переставали",
+     "talking": "разговаривать",
+     "when": "когда",
+     "walked": "входила"
+    },
+    "phrases": [
+     {
+      "text": "getting up",
+      "ru": "вставала"
+     },
+     {
+      "text": "three in the morning",
+      "ru": "три часа ночи"
+     },
+     {
+      "text": "walked in",
+      "ru": "входила"
+     }
+    ]
+   },
+   {
+    "text": "I saw her crying in the kitchen on Friday.",
+    "ru": "В пятницу я увидел, как она плачет на кухне.",
+    "words": {
+     "i": "я",
+     "saw": "увидел",
+     "her": "её",
+     "crying": "плачет",
+     "in": "в",
+     "kitchen": "кухне",
+     "on": "на",
+     "friday": "пятницу"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'd caused that distress, with eleven words.",
+    "ru": "Эти слёзы вызвал я, одиннадцатью словами.",
+    "words": {
+     "i'd": "я",
+     "caused": "вызвал",
+     "that": "это",
+     "distress": "страдание",
+     "with": "с",
+     "eleven": "одиннадцатью",
+     "words": "словами"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I thought about staying quiet.",
+    "ru": "Я подумывал промолчать.",
+    "words": {
+     "i": "я",
+     "thought": "подумывал",
+     "about": "о",
+     "staying": "остаться",
+     "quiet": "тихий"
+    },
+    "phrases": [
+     {
+      "text": "staying quiet",
+      "ru": "промолчать"
+     }
+    ]
+   },
+   {
+    "text": "The likelihood that she'd ever find out was pretty small.",
+    "ru": "Вероятность, что она когда-нибудь узнает, была невелика.",
+    "words": {
+     "likelihood": "вероятность",
+     "that": "что",
+     "she'd": "она",
+     "ever": "когда-нибудь",
+     "find": "узнает",
+     "out": "(частица)",
+     "was": "была",
+     "pretty": "довольно",
+     "small": "мала"
+    },
+    "phrases": [
+     {
+      "text": "find out",
+      "ru": "узнает"
+     },
+     {
+      "text": "pretty small",
+      "ru": "невелика"
+     }
+    ]
+   },
+   {
+    "text": "But I vowed on that elevator ride that I'd tell her, so I went over and said, \"It started with me.\"",
+    "ru": "Но в том лифте я поклялся, что скажу ей, так что я подошёл и сказал: «Это началось с меня».",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "vowed": "поклялся",
+     "on": "в",
+     "that": "это",
+     "elevator": "лифте",
+     "ride": "поездке",
+     "i'd": "я",
+     "tell": "скажу",
+     "her": "ей",
+     "so": "так",
+     "went": "подошёл",
+     "over": "(частица)",
+     "and": "и",
+     "said": "сказал",
+     "it": "это",
+     "started": "началось",
+     "with": "с",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "went over",
+      "ru": "подошёл"
+     },
+     {
+      "text": "started with",
+      "ru": "началось с"
+     }
+    ]
+   },
+   {
+    "text": "It was the worst two minutes of my year.",
+    "ru": "Это были худшие две минуты за год.",
+    "words": {
+     "it": "это",
+     "was": "были",
+     "worst": "худшие",
+     "two": "две",
+     "minutes": "минуты",
+     "of": "(частица)",
+     "my": "мой",
+     "year": "год"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I expected something harsh, and I'd earned it.",
+    "ru": "Я ждал чего-то сурового, и я это заслужил.",
+    "words": {
+     "i": "я",
+     "expected": "ждал",
+     "something": "чего-то",
+     "harsh": "суровый",
+     "and": "и",
+     "i'd": "я",
+     "earned": "заслужил",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She blew her nose and said, \"Why didn't you just ask me what was in the box?\"",
+    "ru": "Она высморкалась и сказала: «А почему ты просто не спросил, что в коробке?»",
+    "words": {
+     "she": "она",
+     "blew": "высморкала",
+     "her": "её",
+     "nose": "нос",
+     "and": "и",
+     "said": "сказала",
+     "why": "почему",
+     "didn't": "не",
+     "you": "ты",
+     "just": "просто",
+     "ask": "спросил",
+     "me": "мне",
+     "what": "что",
+     "was": "был",
+     "in": "в",
+     "box": "коробке"
+    },
+    "phrases": [
+     {
+      "text": "blew her nose",
+      "ru": "высморкалась"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "That question is better than any lecture on integrity.",
+    "ru": "Этот вопрос лучше любой лекции о порядочности.",
+    "words": {
+     "that": "это",
+     "question": "вопрос",
+     "is": "(вспом. глагол)",
+     "better": "лучше",
+     "than": "чем",
+     "any": "любой",
+     "lecture": "лекция",
+     "on": "о",
+     "integrity": "порядочность"
+    },
+    "phrases": [
+     {
+      "text": "better than",
+      "ru": "лучше, чем"
+     }
+    ]
+   },
+   {
+    "text": "I won't pretend I've stopped talking about people, because I don't believe anybody who says that.",
+    "ru": "Не буду делать вид, что больше не говорю о людях: тем, кто так утверждает, я не верю.",
+    "words": {
+     "i": "я",
+     "won't": "не",
+     "pretend": "притворяться",
+     "i've": "я",
+     "stopped": "перестал",
+     "talking": "говорю",
+     "about": "о",
+     "people": "людях",
+     "because": "так",
+     "don't": "не",
+     "believe": "верю",
+     "anybody": "никому",
+     "who": "кто",
+     "says": "говорю",
+     "that": "что"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Other people are interesting!",
+    "ru": "Другие люди интересны!",
+    "words": {
+     "other": "другие",
+     "people": "люди",
+     "are": "(вспом. глагол)",
+     "interesting": "интересны"
+    },
+    "phrases": [
+     {
+      "text": "other people",
+      "ru": "другие люди"
+     }
+    ]
+   },
+   {
+    "text": "But now I have a test.",
+    "ru": "Но теперь у меня есть проверка.",
+    "words": {
+     "but": "но",
+     "now": "теперь",
+     "i": "у меня",
+     "have": "есть",
+     "test": "проверка"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If I know something about you, and I'd be embarrassed to ask you about it, then I don't actually know it, and I should shut up.",
+    "ru": "Если я что-то о тебе знаю и мне неловко спросить об этом тебя, значит, я этого на самом деле не знаю и должен помолчать.",
+    "words": {
+     "if": "если",
+     "i": "я",
+     "know": "знаю",
+     "something": "что-то",
+     "about": "о",
+     "you": "тебе",
+     "and": "и",
+     "i'd": "я",
+     "be": "быть",
+     "embarrassed": "неловко",
+     "to": "на",
+     "ask": "спросить",
+     "it": "этом",
+     "then": "потом",
+     "don't": "не",
+     "actually": "на самом деле",
+     "should": "должен",
+     "shut": "замолчать",
+     "up": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "shut up",
+      "ru": "замолчать"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Marta forgave me, more or less.",
+    "ru": "Марта меня простила, более или менее.",
+    "words": {
+     "marta": "Марта",
+     "forgave": "простила",
+     "me": "меня",
+     "more": "более",
+     "or": "или",
+     "less": "менее"
+    },
+    "phrases": [
+     {
+      "text": "more or less",
+      "ru": "более или менее"
+     }
+    ]
+   },
+   {
+    "text": "She said I could make it up to her, and she brought the box to my desk.",
+    "ru": "Она сказала, что я могу загладить вину, и поставила коробку мне на стол.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "i": "я",
+     "could": "могла",
+     "make": "загладить",
+     "it": "она",
+     "up": "(частица)",
+     "to": "на",
+     "her": "её",
+     "and": "и",
+     "brought": "принесла",
+     "box": "коробку",
+     "my": "мой",
+     "desk": "стол"
+    },
+    "phrases": [
+     {
+      "text": "make it up to her",
+      "ru": "загладить вину перед ней"
+     }
+    ]
+   },
+   {
+    "text": "I already have a dog, so it was complicated.",
+    "ru": "У меня уже есть собака, так что было непросто.",
+    "words": {
+     "i": "у меня",
+     "already": "уже",
+     "have": "есть",
+     "dog": "собака",
+     "so": "так",
+     "it": "это",
+     "was": "было",
+     "complicated": "сложно"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The kitten is called Rumor, and she's grown a lot.",
+    "ru": "Котёнка зовут Сплетня, и она сильно выросла.",
+    "words": {
+     "kitten": "котёнок",
+     "is": "(вспом. глагол)",
+     "called": "зовут",
+     "rumor": "Сплетня",
+     "and": "и",
+     "she's": "она",
+     "grown": "выросла",
+     "lot": "сильно"
+    },
+    "phrases": [
+     {
+      "text": "a lot",
+      "ru": "сильно"
+     }
+    ]
+   }
+  ]
+ ]
+}

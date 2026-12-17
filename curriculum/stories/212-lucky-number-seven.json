@@ -1,0 +1,110 @@
+{
+  "id": "lucky-number-seven",
+  "order": 212,
+  "title": "Lucky Number Seven",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Luck and money. On my first night in a casino I won four hundred dollars, and it was the worst thing that could've happened.",
+  "paragraphs": [
+    "The worst thing that can happen to you in a casino is to win.",
+    "I was twenty-five, in Las Vegas with four friends, and I'd never been into gambling. I put twenty dollars on number seven, because seven is a nice number. And seven came up. I won more than four hundred dollars after paying for everybody's drinks.",
+    "Now, a normal person says, \"Wow, what a coincidence,\" and goes to bed. I went back to the hotel and drew a chart. I'm a programmer, you see. I know what probability is, I passed an exam in it! But at two in the morning I was utterly sure that I'd noticed something about that table that nobody had noticed in seventy years.",
+    "The next day my system and I went downstairs. By noon the four hundred was gone. By three, so was my surplus for the trip, the money I'd saved to indulge myself with one really good dinner. And the crazy part is that every time I lost, I felt closer. Somehow the losses never made me doubt the system, they only made me doubt the chair. I actually changed chairs.",
+    "There was an old man next to me with a paper envelope. He'd take out one bill, lose it, smile, and take out the next one. When the envelope was empty, he stood up and put on his hat. I said, \"You're not tempted to go get more?\" He said, \"Son, I paid sixty dollars to sit with people for three hours. What did you pay for?\"",
+    "I had no idea what to say. I'd paid to feel like a genius, I guess.",
+    "I'm not against an occasional game. If it's your envelope and you can laugh when it's empty, great. But I do think these places are built on one irrational little voice that never ceases to whisper, \"You're different.\"",
+    "And that voice doesn't live only in Vegas. I've heard it at work, when a project went well and I decided it was all because of me. I've heard it from friends who bought some stock in a good year and started giving everybody advice. When you fail, you look for reasons. When you win, you should look twice as hard.",
+    "I still have the chart, with all my arrows and circles. It's framed, and it hangs over my desk. It cost me about six hundred dollars, so it's the most expensive picture I own."
+  ],
+  "glossary": [
+    {
+      "text": "gambling",
+      "lemma": "gambling",
+      "meaning": "playing games for money",
+      "ru": "азартные игры"
+    },
+    {
+      "text": "casino",
+      "lemma": "casino",
+      "meaning": "a place where people play for money",
+      "ru": "казино"
+    },
+    {
+      "text": "cease",
+      "lemma": "cease",
+      "meaning": "stop",
+      "ru": "прекращаться"
+    },
+    {
+      "text": "surplus",
+      "lemma": "surplus",
+      "meaning": "more than you need",
+      "ru": "излишек"
+    },
+    {
+      "text": "indulge",
+      "lemma": "indulge",
+      "meaning": "let yourself have something nice",
+      "ru": "побаловать себя"
+    },
+    {
+      "text": "probability",
+      "lemma": "probability",
+      "meaning": "how likely something is",
+      "ru": "вероятность"
+    },
+    {
+      "text": "occasional",
+      "lemma": "occasional",
+      "meaning": "happening sometimes",
+      "ru": "случайный, редкий"
+    },
+    {
+      "text": "irrational",
+      "lemma": "irrational",
+      "meaning": "not based on clear thinking",
+      "ru": "иррациональный"
+    },
+    {
+      "text": "genius",
+      "lemma": "genius",
+      "meaning": "a very, very smart person",
+      "ru": "гений"
+    },
+    {
+      "text": "envelope",
+      "lemma": "envelope",
+      "meaning": "a paper cover for a letter",
+      "ru": "конверт"
+    },
+    {
+      "text": "tempted",
+      "lemma": "tempt",
+      "meaning": "make somebody want to do something",
+      "ru": "искушать"
+    },
+    {
+      "text": "coincidence",
+      "lemma": "coincidence",
+      "meaning": "two things happening together by chance",
+      "ru": "совпадение"
+    },
+    {
+      "text": "utterly",
+      "lemma": "utterly",
+      "meaning": "completely",
+      "ru": "совершенно"
+    }
+  ],
+  "retell_points": [
+    "I won four hundred dollars on number seven",
+    "I decided it was talent, and I made a system",
+    "The system ate the money and a bit more",
+    "An old man with an envelope explained it to me"
+  ],
+  "questions": [
+    "Have you ever won anything? How did it feel?",
+    "Do you believe in luck? Tell a story about it.",
+    "When did you confuse luck with talent?"
+  ]
+}

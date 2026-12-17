@@ -1,0 +1,104 @@
+{
+  "id": "what-marta-said",
+  "order": 219,
+  "title": "What Marta Said",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Gossip and trust. I repeated one small thing at lunch, and by Friday it had grown legs.",
+  "paragraphs": [
+    "This one's a little embarrassing, because I'm not the good guy in it.",
+    "I saw Marta from accounting walking to her car with a cardboard box. That's all I saw. At lunch I sat down, and there was one of those silences, so I said, \"Hey, is Marta leaving? I saw her with a box.\" And everybody leaned in.",
+    "I have to tell you, that feeling is delicious. I'm not a person people usually lean in for. For about ten seconds I was the most interesting man in the building.",
+    "That was Tuesday. On Wednesday I heard that Marta was quitting. On Thursday she was being fired. By Friday a guy I barely know leaned over in the elevator and told me, in a confidential voice, that she'd been stealing office supplies for years and that somebody had seen her with a box. I said, \"Who saw her?\" He said, \"I don't know, but presumably somebody reliable.\"",
+    "Do you see what happened there? Nobody lied. Everyone just added one small, plausible thing, the way you add salt. Gossip doesn't need a liar to distort the truth, it just needs six bored people and a lunch break.",
+    "The box, by the way, was full of kittens. I'm serious. A cat had given birth under the stairs by the parking lot, and Marta was taking them home. All that week she was getting up at three in the morning to feed them with a tiny bottle, and then she came to work and wondered why people stopped talking when she walked in. I saw her crying in the kitchen on Friday. I'd caused that distress, with eleven words.",
+    "I thought about staying quiet. The likelihood that she'd ever find out was pretty small. But I vowed on that elevator ride that I'd tell her, so I went over and said, \"It started with me.\" It was the worst two minutes of my year. I expected something harsh, and I'd earned it. She blew her nose and said, \"Why didn't you just ask me what was in the box?\"",
+    "That question is better than any lecture on integrity. I won't pretend I've stopped talking about people, because I don't believe anybody who says that. Other people are interesting! But now I have a test. If I know something about you, and I'd be embarrassed to ask you about it, then I don't actually know it, and I should shut up.",
+    "Marta forgave me, more or less. She said I could make it up to her, and she brought the box to my desk. I already have a dog, so it was complicated. The kitten is called Rumor, and she's grown a lot."
+  ],
+  "glossary": [
+    {
+      "text": "Gossip",
+      "lemma": "gossip",
+      "meaning": "talk about other people's private lives",
+      "ru": "сплетни"
+    },
+    {
+      "text": "distort",
+      "lemma": "distort",
+      "meaning": "change something so it's no longer true",
+      "ru": "исказить"
+    },
+    {
+      "text": "integrity",
+      "lemma": "integrity",
+      "meaning": "being honest and keeping your principles",
+      "ru": "порядочность"
+    },
+    {
+      "text": "confidential",
+      "lemma": "confidential",
+      "meaning": "secret, only for some people",
+      "ru": "конфиденциальный"
+    },
+    {
+      "text": "vow",
+      "lemma": "vow",
+      "meaning": "make a serious promise",
+      "ru": "поклясться"
+    },
+    {
+      "text": "plausible",
+      "lemma": "plausible",
+      "meaning": "sounding like it could be true",
+      "ru": "правдоподобный"
+    },
+    {
+      "text": "likelihood",
+      "lemma": "likelihood",
+      "meaning": "how probable something is",
+      "ru": "вероятность"
+    },
+    {
+      "text": "harsh",
+      "lemma": "harsh",
+      "meaning": "unkind and hard",
+      "ru": "суровый"
+    },
+    {
+      "text": "lean",
+      "lemma": "lean",
+      "meaning": "move your body toward something",
+      "ru": "наклоняться"
+    },
+    {
+      "text": "presumably",
+      "lemma": "presumably",
+      "meaning": "probably",
+      "ru": "предположительно"
+    },
+    {
+      "text": "distress",
+      "lemma": "distress",
+      "meaning": "being very upset",
+      "ru": "страдание"
+    },
+    {
+      "text": "cardboard",
+      "lemma": "cardboard",
+      "meaning": "thick paper for boxes",
+      "ru": "картон"
+    }
+  ],
+  "retell_points": [
+    "I saw Marta carrying a box and said so at lunch",
+    "By Friday she was \"fired for stealing\"",
+    "The box was full of something else",
+    "I apologized, and she gave me a rule"
+  ],
+  "questions": [
+    "Have you ever been the subject of gossip?",
+    "Why do we enjoy talking about other people?",
+    "What do you do when somebody tells you a secret?"
+  ]
+}

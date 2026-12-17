@@ -1,0 +1,115 @@
+{
+  "id": "the-empty-battery",
+  "order": 213,
+  "title": "The Empty Battery",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Stress and burnout. I stood in front of a shelf of yogurt for twenty minutes and couldn't choose, and that's how I found out.",
+  "paragraphs": [
+    "I found out I was burned out because of yogurt. I was standing in front of the shelf after work, and there were maybe forty kinds, and I couldn't pick one. Twenty minutes went by. Then I started to cry, quietly, next to the cottage cheese. A little boy pointed at me, and his mother moved the cart.",
+    "I'd love to say it came out of nowhere. But for a year I'd been telling everybody, \"It's just until Friday.\" I was working late, I'd stopped seeing friends, and my sense of humor had been replaced by cynicism, which sounds similar but feels very different. The scariest part was that I didn't feel stressed. I felt numb. Good news, bad news, pizza, it was all the same gray sensation.",
+    "So I went to a doctor, and I was hoping she'd diagnose something respectable, like a virus. She asked how I slept, and then she asked, \"What do you do for fun?\" I thought about it for so long that she wrote something down.",
+    "She told me that chronic stress isn't a badge, it's an injury. There's even a name for it, a syndrome with a list of symptoms, and I had a full collection. She said, \"Your phone shows you when the battery is at five percent. People cry in supermarkets.\"",
+    "I was ashamed, to be honest. My grandfather worked with his hands his whole life, and here I was, defeated by a chair and a screen. But I think that's the wrong comparison. When he came home, the work stayed there. Mine got into bed with me.",
+    "I took three weeks off, and the first one was awful, because my worries only intensified. I'd just drift from the couch to the fridge and back. Around day ten I made pancakes, badly, and I noticed I was humming. That's how you recover, I think. It isn't a beach, it's one stupid pancake.",
+    "I've got strong feelings about this now. A vacation is completely insufficient if you go back to the same life that broke you. I had to change the life, at least a little. I dropped one project, and I told my boss the truth, and my importance did not diminish, as far as I can tell. Nobody can sustain a hundred and ten percent, because, and I say this as a man of math, it doesn't exist. And things can deteriorate very quietly while you're busy being strong.",
+    "These days, when I'm tired, I go to the yogurt shelf. If I can choose in under a minute, I'm fine. Strawberry. Nine seconds."
+  ],
+  "glossary": [
+    {
+      "text": "chronic",
+      "lemma": "chronic",
+      "meaning": "lasting for a long time",
+      "ru": "хронический"
+    },
+    {
+      "text": "diagnose",
+      "lemma": "diagnose",
+      "meaning": "find out what illness somebody has",
+      "ru": "поставить диагноз"
+    },
+    {
+      "text": "syndrome",
+      "lemma": "syndrome",
+      "meaning": "a group of signs of one illness",
+      "ru": "синдром"
+    },
+    {
+      "text": "sustain",
+      "lemma": "sustain",
+      "meaning": "keep something going",
+      "ru": "поддерживать"
+    },
+    {
+      "text": "drift",
+      "lemma": "drift",
+      "meaning": "move slowly with no direction",
+      "ru": "плыть по течению"
+    },
+    {
+      "text": "deteriorate",
+      "lemma": "deteriorate",
+      "meaning": "get worse",
+      "ru": "ухудшаться"
+    },
+    {
+      "text": "diminish",
+      "lemma": "diminish",
+      "meaning": "become smaller",
+      "ru": "уменьшаться"
+    },
+    {
+      "text": "intensified",
+      "lemma": "intensify",
+      "meaning": "become stronger",
+      "ru": "усилились"
+    },
+    {
+      "text": "numb",
+      "lemma": "numb",
+      "meaning": "not feeling anything",
+      "ru": "онемевший"
+    },
+    {
+      "text": "insufficient",
+      "lemma": "insufficient",
+      "meaning": "not enough",
+      "ru": "недостаточный"
+    },
+    {
+      "text": "cynicism",
+      "lemma": "cynicism",
+      "meaning": "believing that nothing is good",
+      "ru": "цинизм"
+    },
+    {
+      "text": "sensation",
+      "lemma": "sensation",
+      "meaning": "a feeling in your body",
+      "ru": "ощущение"
+    },
+    {
+      "text": "ashamed",
+      "lemma": "ashamed",
+      "meaning": "feeling bad about yourself",
+      "ru": "пристыжённый"
+    },
+    {
+      "text": "recover",
+      "lemma": "recover",
+      "meaning": "get better after an illness",
+      "ru": "восстановиться"
+    }
+  ],
+  "retell_points": [
+    "I cried in front of the yogurt",
+    "I'd been saying \"just until Friday\" for a year",
+    "The doctor asked what I did for fun",
+    "I came back slowly, with pancakes"
+  ],
+  "questions": [
+    "How do you know when you're too tired? What are your signs?",
+    "What gives you energy, and what eats it?",
+    "Is burnout the person's problem or the company's?"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "three-chords",
+  "order": 214,
+  "title": "Three Chords",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Music and hobbies. I've played the guitar for six years, and I'm terrible at it, and I'm not going to get better.",
+  "paragraphs": [
+    "I've been playing the guitar for six years, and I'd like you to know that I'm terrible. I'm not being modest. I know three chords, and one of them hurts.",
+    "The guitar came with me in a box when I moved to this city, and for a long time it just stood in the corner and judged me. Then one rainy Sunday I picked it up. It was completely out of tune, and so was I. I played the same four seconds of a song in a loop for two hours, and when I looked up, it was dark outside, and I hadn't checked my phone once.",
+    "I told a friend about it, and the first thing he said was, \"Cool, are you going to start a channel?\" Another one sent me an app that gives you points. My boss said music is great for your brain, very productive. And I thought, \"Can I just be bad at something in my own kitchen?\"",
+    "I feel like we've lost the right to be an amateur. Everything has to turn into excellence, or a brand, or at least a nice picture. If you bake, people ask when you're opening a bakery. If you run, they ask for your time. Somebody out there is trying to monetize knitting right now.",
+    "But do you know where that word comes from? \"Amateur\" comes from the Latin word for love. It doesn't mean \"not good enough.\" It means you do it because you love it, and I find that kind of beautiful. All day long I do things I'm good at, for money. I need one worthwhile thing where nobody gives me a grade.",
+    "The walls in my building are thin, so of course I had an audience. One Thursday somebody knocked, and I opened the door ready to apologize. It was Sam, the kid from next door, with a little drum. He was nine. He said, \"You always stop in the same place. Maybe you need a drum.\"",
+    "So now there are two of us, every Thursday. Sam is a true enthusiast, which means he's loud. The texture of our sound is, let's say, vibrant. His mother once told me that it's the only hour of the week when he forgets about school, and I told her it was the same for me with work.",
+    "Last summer we played three songs at the neighbors' barbecue. I saw people wince. An old lady covered one ear, politely, with a napkin. But then everybody started singing, mostly to cover us up, and it was one of the best nights of that year.",
+    "Afterward Sam asked me if we were good now. I said, \"No.\" He said, \"Good, me neither,\" and hit the drum."
+  ],
+  "glossary": [
+    {
+      "text": "amateur",
+      "lemma": "amateur",
+      "meaning": "a person who does something for fun, not for money",
+      "ru": "любитель"
+    },
+    {
+      "text": "enthusiast",
+      "lemma": "enthusiast",
+      "meaning": "a person who loves a hobby",
+      "ru": "энтузиаст"
+    },
+    {
+      "text": "worthwhile",
+      "lemma": "worthwhile",
+      "meaning": "worth the time you spend",
+      "ru": "стоящий"
+    },
+    {
+      "text": "chord",
+      "lemma": "chord",
+      "meaning": "several notes played together",
+      "ru": "аккорд"
+    },
+    {
+      "text": "loop",
+      "lemma": "loop",
+      "meaning": "something that repeats again and again",
+      "ru": "повтор, цикл"
+    },
+    {
+      "text": "productive",
+      "lemma": "productive",
+      "meaning": "getting a lot done",
+      "ru": "продуктивный"
+    },
+    {
+      "text": "excellence",
+      "lemma": "excellence",
+      "meaning": "being extremely good",
+      "ru": "совершенство"
+    },
+    {
+      "text": "vibrant",
+      "lemma": "vibrant",
+      "meaning": "full of life and energy",
+      "ru": "полный жизни"
+    },
+    {
+      "text": "texture",
+      "lemma": "texture",
+      "meaning": "how something feels or sounds",
+      "ru": "фактура"
+    },
+    {
+      "text": "audience",
+      "lemma": "audience",
+      "meaning": "people who watch or listen",
+      "ru": "публика"
+    },
+    {
+      "text": "wince",
+      "lemma": "wince",
+      "meaning": "make a face because of pain",
+      "ru": "поморщиться"
+    },
+    {
+      "text": "monetize",
+      "lemma": "monetize",
+      "meaning": "make money from something",
+      "ru": "монетизировать"
+    },
+    {
+      "text": "out of tune",
+      "lemma": "out of tune",
+      "meaning": "with the wrong notes",
+      "ru": "расстроенный"
+    }
+  ],
+  "retell_points": [
+    "I finally opened the guitar box from my move",
+    "A friend asked when I'd start a channel",
+    "The kid next door plays with me on Thursdays",
+    "We played three songs at a barbecue"
+  ],
+  "questions": [
+    "What do you enjoy doing even though you're not good at it?",
+    "Should a hobby be useful?",
+    "What did you love as a kid and stop doing? Why?"
+  ]
+}

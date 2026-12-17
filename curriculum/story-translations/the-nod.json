@@ -1,0 +1,619 @@
+{
+ "id": "the-nod",
+ "paragraphs": [
+  [
+   {
+    "text": "I used to have a great system for meetings.",
+    "ru": "Раньше у меня была отличная система для совещаний.",
+    "words": {
+     "i": "у меня",
+     "used": "раньше",
+     "to": "(частица)",
+     "have": "у",
+     "great": "отличная",
+     "system": "система",
+     "for": "для",
+     "meetings": "совещаний"
+    },
+    "phrases": [
+     {
+      "text": "used to",
+      "ru": "раньше"
+     }
+    ]
+   },
+   {
+    "text": "Somebody would say something I didn't agree with, and I'd nod.",
+    "ru": "Кто-нибудь говорил то, с чем я не согласен, а я кивал.",
+    "words": {
+     "somebody": "кто-нибудь",
+     "would": "(вспом. глагол)",
+     "say": "говорил",
+     "something": "то",
+     "i": "я",
+     "didn't": "не",
+     "agree": "согласен",
+     "with": "с",
+     "and": "а",
+     "i'd": "я",
+     "nod": "кивок"
+    },
+    "phrases": [
+     {
+      "text": "agree with",
+      "ru": "соглашаться с"
+     }
+    ]
+   },
+   {
+    "text": "Then I'd go out to the stairs with my friend Leo and explain, with a lot of passion, why it was a terrible idea.",
+    "ru": "Потом я выходил на лестницу с другом Лео и страстно объяснял, почему это ужасная идея.",
+    "words": {
+     "then": "потом",
+     "i'd": "я",
+     "go": "выходил",
+     "out": "(частица)",
+     "to": "на",
+     "stairs": "лестницу",
+     "with": "с",
+     "my": "мой",
+     "friend": "другом",
+     "leo": "Лео",
+     "and": "и",
+     "explain": "объяснить",
+     "lot": "большой",
+     "of": "(частица)",
+     "passion": "страстно",
+     "why": "почему",
+     "it": "это",
+     "was": "был",
+     "terrible": "ужасная",
+     "idea": "идея"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I told myself I was protecting the harmony of the team.",
+    "ru": "Я говорил себе, что берегу гармонию в команде.",
+    "words": {
+     "i": "я",
+     "told": "говорил",
+     "myself": "себе",
+     "was": "был",
+     "protecting": "защищаю",
+     "harmony": "гармония",
+     "of": "(частица)",
+     "team": "команде"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Really, I was just scared of confrontation.",
+    "ru": "На самом деле я просто боялся открытого конфликта.",
+    "words": {
+     "really": "на самом деле",
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "just": "просто",
+     "scared": "боялся",
+     "of": "(частица)",
+     "confrontation": "открытый конфликт"
+    },
+    "phrases": [
+     {
+      "text": "scared of",
+      "ru": "боялся"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Last spring we were planning a big release, and our lead showed us the schedule.",
+    "ru": "Прошлой весной мы планировали большой релиз, и наш руководитель показал нам график.",
+    "words": {
+     "last": "прошлой",
+     "spring": "весной",
+     "we": "мы",
+     "were": "были",
+     "planning": "планировали",
+     "big": "большой",
+     "release": "релиз",
+     "and": "и",
+     "our": "наш",
+     "lead": "руководитель",
+     "showed": "показал",
+     "us": "нам",
+     "schedule": "график"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Right away I saw that we were going to move the data before testing the backup.",
+    "ru": "Я сразу увидел, что мы переносим данные раньше, чем проверим резервную копию.",
+    "words": {
+     "right": "сразу",
+     "away": "сразу",
+     "i": "я",
+     "saw": "увидел",
+     "that": "что",
+     "we": "мы",
+     "were": "были",
+     "going": "(вспом. глагол)",
+     "to": "(частица)",
+     "move": "переносим",
+     "data": "данные",
+     "before": "раньше",
+     "testing": "проверим",
+     "backup": "резервную копию"
+    },
+    "phrases": [
+     {
+      "text": "right away",
+      "ru": "сразу"
+     },
+     {
+      "text": "going to",
+      "ru": "собирались"
+     }
+    ]
+   },
+   {
+    "text": "It's an easy thing to overlook, and I didn't overlook it.",
+    "ru": "Такое легко упустить, но я не упустил.",
+    "words": {
+     "it's": "я",
+     "easy": "легко",
+     "thing": "такое",
+     "to": "(частица)",
+     "overlook": "упустить",
+     "and": "но",
+     "i": "я",
+     "didn't": "не",
+     "it": "это"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He looked around the table and said, \"Everybody good?\"",
+    "ru": "Он обвёл взглядом стол и спросил: «Всем нравится?»",
+    "words": {
+     "he": "он",
+     "looked": "обвёл взглядом",
+     "around": "вокруг",
+     "table": "стол",
+     "and": "и",
+     "said": "спросил",
+     "everybody": "всем",
+     "good": "хорошо"
+    },
+    "phrases": [
+     {
+      "text": "looked around",
+      "ru": "обвёл взглядом"
+     }
+    ]
+   },
+   {
+    "text": "And I nodded.",
+    "ru": "И я кивнул.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "nodded": "кивнул"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "You can guess the rest.",
+    "ru": "Об остальном вы догадываетесь.",
+    "words": {
+     "you": "вы",
+     "can": "можете",
+     "guess": "догадаться",
+     "rest": "остальном"
+    },
+    "phrases": [
+     {
+      "text": "the rest",
+      "ru": "остальное"
+     }
+    ]
+   },
+   {
+    "text": "The backup was broken, and we spent three weeks putting the data back together, piece by piece.",
+    "ru": "Резервная копия оказалась битой, и мы три недели собирали данные обратно, по кусочкам.",
+    "words": {
+     "backup": "резервная копия",
+     "was": "был",
+     "broken": "битой",
+     "and": "и",
+     "we": "мы",
+     "spent": "провели",
+     "three": "три",
+     "weeks": "недели",
+     "putting": "собирая",
+     "data": "данные",
+     "back": "обратно",
+     "together": "воедино",
+     "piece": "кусочкам",
+     "by": "по"
+    },
+    "phrases": [
+     {
+      "text": "piece by piece",
+      "ru": "по кусочкам"
+     },
+     {
+      "text": "putting the data back together",
+      "ru": "собирая данные обратно"
+     }
+    ]
+   },
+   {
+    "text": "On the last night, over cold pizza, I finally said, \"I kind of saw this coming.\"",
+    "ru": "В последний вечер, за холодной пиццей, я наконец сказал: «Я вроде как это предвидел».",
+    "words": {
+     "on": "в",
+     "last": "последний",
+     "night": "вечер",
+     "over": "за",
+     "cold": "холодной",
+     "pizza": "пиццей",
+     "i": "я",
+     "finally": "наконец",
+     "said": "сказал",
+     "kind": "вроде",
+     "of": "(частица)",
+     "saw": "предвидел",
+     "this": "это",
+     "coming": "надвигающимся"
+    },
+    "phrases": [
+     {
+      "text": "saw this coming",
+      "ru": "предвидел это"
+     },
+     {
+      "text": "kind of",
+      "ru": "вроде как"
+     }
+    ]
+   },
+   {
+    "text": "The whole room went quiet.",
+    "ru": "Вся комната затихла.",
+    "words": {
+     "whole": "вся",
+     "room": "комната",
+     "went": "стала",
+     "quiet": "тихой"
+    },
+    "phrases": [
+     {
+      "text": "went quiet",
+      "ru": "затихла"
+     }
+    ]
+   },
+   {
+    "text": "My lead wasn't even angry.",
+    "ru": "Руководитель даже не разозлился.",
+    "words": {
+     "my": "мой",
+     "lead": "руководитель",
+     "wasn't": "не",
+     "even": "даже",
+     "angry": "злой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "He just asked, \"Then why did you nod?\"",
+    "ru": "Он просто спросил: «Тогда почему ты кивнул?»",
+    "words": {
+     "he": "он",
+     "just": "просто",
+     "asked": "спросил",
+     "then": "тогда",
+     "why": "почему",
+     "did": "(вспом. глагол)",
+     "you": "ты",
+     "nod": "кивок"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I had nothing.",
+    "ru": "Ответить мне было нечего.",
+    "words": {
+     "i": "мне",
+     "had": "было",
+     "nothing": "нечего"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I could've said something about hierarchy, that he's the boss and I'm not.",
+    "ru": "Я мог бы сказать что-нибудь про иерархию: мол, он начальник, а я нет.",
+    "words": {
+     "i": "я",
+     "could've": "мог бы",
+     "said": "сказать",
+     "something": "что-нибудь",
+     "about": "про",
+     "hierarchy": "иерархия",
+     "that": "это",
+     "he's": "он",
+     "boss": "начальник",
+     "and": "а",
+     "i'm": "я",
+     "not": "нет"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But he'd asked us, regardless of who's the boss.",
+    "ru": "Но он же спросил нас, независимо от того, кто начальник.",
+    "words": {
+     "but": "но",
+     "he'd": "он",
+     "asked": "спросил",
+     "us": "нас",
+     "regardless": "независимо",
+     "of": "(частица)",
+     "who's": "кто",
+     "boss": "начальник"
+    },
+    "phrases": [
+     {
+      "text": "regardless of",
+      "ru": "независимо от"
+     }
+    ]
+   },
+   {
+    "text": "Being passive felt polite, and it was actually the rudest thing I could've done.",
+    "ru": "Молчать казалось вежливым, а на деле это было самое грубое, что я мог сделать.",
+    "words": {
+     "being": "что",
+     "passive": "пассивный",
+     "felt": "было",
+     "polite": "вежливым",
+     "and": "а",
+     "it": "это",
+     "was": "было",
+     "actually": "на деле",
+     "rudest": "самое грубое",
+     "thing": "что",
+     "i": "я",
+     "could've": "мог бы",
+     "done": "сделать"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Now, I'm still not an assertive person.",
+    "ru": "Я и сейчас не самый напористый человек.",
+    "words": {
+     "now": "сейчас",
+     "i'm": "я",
+     "still": "всё ещё",
+     "not": "не",
+     "assertive": "уверенный в себе",
+     "person": "человек"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I'm not going to bang on the table with conviction.",
+    "ru": "Я не стану убеждённо стучать кулаком по столу.",
+    "words": {
+     "i'm": "я",
+     "not": "не",
+     "going": "стану",
+     "to": "по",
+     "bang": "стучать",
+     "on": "по",
+     "table": "столу",
+     "with": "с",
+     "conviction": "убеждённость"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But I found one sentence that works for me: \"Can I tell you what worries me?\" Nobody's ever said no to that.",
+    "ru": "Но я нашёл одну фразу, которая мне подходит: «Можно я скажу, что меня беспокоит?» На это ещё никто не ответил «нет».",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "found": "нашёл",
+     "one": "одну",
+     "sentence": "фразу",
+     "that": "это",
+     "works": "подходит",
+     "for": "на",
+     "me": "мне",
+     "can": "можно",
+     "tell": "скажу",
+     "you": "ты",
+     "what": "что",
+     "worries": "беспокоит",
+     "nobody's": "никто",
+     "ever": "никогда",
+     "said": "ответил",
+     "no": "нет",
+     "to": "на"
+    },
+    "phrases": [
+     {
+      "text": "works for me",
+      "ru": "мне подходит"
+     },
+     {
+      "text": "said no",
+      "ru": "ответил «нет»"
+     }
+    ]
+   },
+   {
+    "text": "It doesn't start a clash, because I'm not saying the plan is bad, I'm just saying I'm worried.",
+    "ru": "Столкновения не выходит: я ведь не говорю, что план плохой, я говорю, что волнуюсь.",
+    "words": {
+     "it": "это",
+     "doesn't": "не",
+     "start": "начинает",
+     "clash": "столкновение",
+     "because": "ведь",
+     "i'm": "я",
+     "not": "не",
+     "saying": "говорю",
+     "plan": "план",
+     "is": "(вспом. глагол)",
+     "bad": "плохой",
+     "just": "просто",
+     "worried": "обеспокоен"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Here's what I believe now.",
+    "ru": "Вот во что я верю теперь.",
+    "words": {
+     "here's": "вот",
+     "what": "что",
+     "i": "я",
+     "believe": "верю",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A team where everybody nods isn't a happy team.",
+    "ru": "Команда, где все кивают, не счастливая команда.",
+    "words": {
+     "team": "команда",
+     "where": "где",
+     "everybody": "все",
+     "nods": "кивает",
+     "isn't": "не",
+     "happy": "счастливая"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's a team that talks on the stairs.",
+    "ru": "Это команда, которая разговаривает на лестнице.",
+    "words": {
+     "it's": "это",
+     "team": "команда",
+     "that": "это",
+     "talks": "разговаривает",
+     "on": "на",
+     "stairs": "лестнице"
+    },
+    "phrases": []
+   },
+   {
+    "text": "What you want is a willingness to have an awkward two minutes, so you don't get an awful three weeks.",
+    "ru": "Нужна готовность потерпеть две неловкие минуты, чтобы не получить три ужасные недели.",
+    "words": {
+     "what": "что",
+     "you": "ты",
+     "want": "нужна",
+     "is": "(вспом. глагол)",
+     "willingness": "готовность",
+     "to": "чтобы",
+     "have": "иметь",
+     "awkward": "неловкий",
+     "two": "две",
+     "minutes": "минуты",
+     "so": "чтобы",
+     "don't": "не",
+     "get": "получить",
+     "awful": "ужасные",
+     "three": "три",
+     "weeks": "недели"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "The first time I spoke up, by the way, I was completely wrong.",
+    "ru": "Кстати, когда я высказался впервые, я был совершенно неправ.",
+    "words": {
+     "first": "впервые",
+     "time": "раз",
+     "i": "я",
+     "spoke": "высказался",
+     "up": "(частица)",
+     "by": "к",
+     "way": "кстати",
+     "was": "был",
+     "completely": "совершенно",
+     "wrong": "неправ"
+    },
+    "phrases": [
+     {
+      "text": "spoke up",
+      "ru": "высказался"
+     },
+     {
+      "text": "by the way",
+      "ru": "кстати"
+     },
+     {
+      "text": "the first time",
+      "ru": "в первый раз"
+     }
+    ]
+   },
+   {
+    "text": "My lead explained it in ten seconds, and everybody moved on.",
+    "ru": "Руководитель объяснил всё за десять секунд, и все пошли дальше.",
+    "words": {
+     "my": "мой",
+     "lead": "руководитель",
+     "explained": "объяснил",
+     "it": "это",
+     "in": "за",
+     "ten": "десять",
+     "seconds": "секунд",
+     "and": "и",
+     "everybody": "все",
+     "moved": "пошли",
+     "on": "на"
+    },
+    "phrases": [
+     {
+      "text": "moved on",
+      "ru": "пошли дальше"
+     }
+    ]
+   },
+   {
+    "text": "Leo says he misses the stairs.",
+    "ru": "Лео говорит, что скучает по лестнице.",
+    "words": {
+     "leo": "Лео",
+     "says": "говорит",
+     "he": "он",
+     "misses": "скучает по",
+     "stairs": "лестнице"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

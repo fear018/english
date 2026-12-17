@@ -1,0 +1,104 @@
+{
+  "id": "the-blue-stain",
+  "order": 202,
+  "title": "The Blue Stain",
+  "level": "B2",
+  "unit_id": "storytelling",
+  "summary": "Renting a home. There was a blue stain on my ceiling, and it was growing. My landlord had a different opinion.",
+  "paragraphs": [
+    "The first time I noticed it, it was the size of a coin. A little blue stain, right above my bed. I thought, \"Okay, that's kind of pretty,\" and went to sleep.",
+    "Two weeks later it was the size of a plate. I called my landlord, Mr. Petrov, who's a nice man and a very creative one. He came over, looked up for a long time, and said, \"It's just the light.\" I turned off the light. He said, \"Now it's the dark.\"",
+    "Normally I'm the kind of tenant every owner dreams about. I pay on time, I'm quiet, and I tolerate a lot. I'd lived with a fridge that sings. But I'm also an engineer, and you shouldn't lie to an engineer about something he can measure.",
+    "So every Sunday I climbed on a chair and wrote down the width of the stain. Ten inches, twelve inches, fifteen. I took pictures with a ruler next to it and that day's newspaper, like in a kidnapping movie. I documented everything. My sister asked if I was dating anyone, and I said I was busy with the ceiling.",
+    "After six weeks I sent Mr. Petrov a chart. I wasn't rude. I just wrote, \"The situation continues to deteriorate, and water next to electricity is a hazard. I'm sure we both want a timely solution.\" He called me in four minutes.",
+    "It turned out the family upstairs had a cracked bathtub. And their little girl loved blue bath bombs, which presumably explains the color. Every time she played mermaid, my ceiling got a little bluer. The removal of that bathtub took one morning, and Mr. Petrov even paid my utility bill for the month.",
+    "I learned something from this that I now use everywhere. When somebody ignores you, getting louder doesn't really help. \"There's a big stain\" is an opinion, and people can argue with an opinion forever. \"It grew five inches in five weeks\" is a fact, and it's very hard to say a fact is just the light.",
+    "I also think renting gets an unfair reputation. People call it throwing money away, but that month I didn't have to buy anybody a new bathtub.",
+    "They painted the ceiling white again. I still look up every night before I fall asleep. To be honest, I kind of miss it."
+  ],
+  "glossary": [
+    {
+      "text": "stain",
+      "lemma": "stain",
+      "meaning": "a dirty mark that is hard to remove",
+      "ru": "пятно"
+    },
+    {
+      "text": "landlord",
+      "lemma": "landlord",
+      "meaning": "the person who owns the home you rent",
+      "ru": "хозяин квартиры"
+    },
+    {
+      "text": "tenant",
+      "lemma": "tenant",
+      "meaning": "a person who rents a home",
+      "ru": "жилец"
+    },
+    {
+      "text": "deteriorate",
+      "lemma": "deteriorate",
+      "meaning": "get worse",
+      "ru": "ухудшаться"
+    },
+    {
+      "text": "hazard",
+      "lemma": "hazard",
+      "meaning": "something dangerous",
+      "ru": "опасность"
+    },
+    {
+      "text": "width",
+      "lemma": "width",
+      "meaning": "how wide something is",
+      "ru": "ширина"
+    },
+    {
+      "text": "tolerate",
+      "lemma": "tolerate",
+      "meaning": "accept something you don't like",
+      "ru": "терпеть"
+    },
+    {
+      "text": "utility",
+      "lemma": "utility",
+      "meaning": "electricity, water or gas",
+      "ru": "коммунальный"
+    },
+    {
+      "text": "presumably",
+      "lemma": "presumably",
+      "meaning": "probably",
+      "ru": "предположительно"
+    },
+    {
+      "text": "timely",
+      "lemma": "timely",
+      "meaning": "at the right time",
+      "ru": "своевременный"
+    },
+    {
+      "text": "removal",
+      "lemma": "removal",
+      "meaning": "taking something away",
+      "ru": "удаление"
+    },
+    {
+      "text": "documented",
+      "lemma": "document",
+      "meaning": "keep a record of something",
+      "ru": "задокументировал"
+    }
+  ],
+  "retell_points": [
+    "A small blue stain appeared on the ceiling",
+    "My landlord said it was \"just the light\"",
+    "I measured it every Sunday and wrote it down",
+    "The upstairs bathtub explained everything"
+  ],
+  "questions": [
+    "Tell about a problem you had with a place where you lived.",
+    "Is it better to rent or to buy? Why?",
+    "How do you get people to fix something when they ignore you?"
+  ]
+}

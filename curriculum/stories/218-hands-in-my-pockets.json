@@ -1,0 +1,117 @@
+{
+  "id": "hands-in-my-pockets",
+  "order": 218,
+  "title": "Hands in My Pockets",
+  "level": "C1",
+  "unit_id": "storytelling",
+  "summary": "Being a boss for the first time. I was a good engineer, so they made me a manager, and I nearly ruined four people.",
+  "paragraphs": [
+    "They promoted me because I was good at my job, and then they gave me a different job. That's how it usually works, and I still find it hilarious. It's like telling a great cook, \"Congratulations, you're now a plumber.\"",
+    "I had a team of four, and I loved them, and I checked everything they touched. I told myself I was there to supervise. At eleven at night I'd open their code and fix it a little. Just small things. Just to help. In the morning they'd come in, and the thing they'd built would look slightly more like me.",
+    "I honestly thought I was an exceptional boss. I brought donuts!",
+    "Then Priya, the best of the four, asked me for ten minutes. She's very straightforward. She said, \"I'm going to resign, and I'd like to tell you why, because I don't think you know. I've stopped trying. Whatever I make, you'll make it again at night, so I give you something average and go home.\"",
+    "You know how in cartoons a guy walks off a cliff, and he doesn't fall until he looks down? That was me, looking down.",
+    "I'd thought my scrutiny was a form of care. But every little correction was also a message, and the message was, \"I don't trust your capability.\" You can undermine a person completely without ever raising your voice. You can do it with donuts.",
+    "I asked her for a month. And I started doing something ridiculous, which was putting my hands in my pockets. I mean physically. When somebody showed me their screen, I stood there like a penguin and asked, \"What do you think we should do?\" It was agony for a perfectionist. The silence was awful, and the solutions were often not mine, and sometimes they were worse. Sometimes, though, they were so much better that I had to leave the room to be jealous.",
+    "I think that's what nobody tells you about learning to delegate. You're not giving away the boring work, you're giving away the fun part, where you get to be smart. And if you don't give people some real autonomy, with real chances to mess up, you don't have a team, you have eight extra hands. My job is to coordinate, to ask annoying questions, and to foster people who won't need me one day. It's a strange goal. If I do it perfectly, I disappear.",
+    "Priya stayed. That spring she built something in a way I would never have chosen. I said nothing, and I almost tore my pockets. It's been running for two years without one failure.",
+    "Last month she got her own team. She called me after the first week and said, \"How do you not interfere? It's killing me!\" I said, \"Do you have pockets?\""
+  ],
+  "glossary": [
+    {
+      "text": "delegate",
+      "lemma": "delegate",
+      "meaning": "give part of your work to others",
+      "ru": "делегировать"
+    },
+    {
+      "text": "supervise",
+      "lemma": "supervise",
+      "meaning": "watch and check somebody's work",
+      "ru": "контролировать"
+    },
+    {
+      "text": "autonomy",
+      "lemma": "autonomy",
+      "meaning": "the freedom to decide for yourself",
+      "ru": "самостоятельность"
+    },
+    {
+      "text": "undermine",
+      "lemma": "undermine",
+      "meaning": "make something weaker, step by step",
+      "ru": "подрывать"
+    },
+    {
+      "text": "foster",
+      "lemma": "foster",
+      "meaning": "help something grow",
+      "ru": "взращивать"
+    },
+    {
+      "text": "coordinate",
+      "lemma": "coordinate",
+      "meaning": "organize people to work together",
+      "ru": "координировать"
+    },
+    {
+      "text": "scrutiny",
+      "lemma": "scrutiny",
+      "meaning": "looking at something very carefully",
+      "ru": "пристальное внимание"
+    },
+    {
+      "text": "promoted",
+      "lemma": "promote",
+      "meaning": "give somebody a higher job",
+      "ru": "повысили"
+    },
+    {
+      "text": "interfere",
+      "lemma": "interfere",
+      "meaning": "get involved when nobody wants you to",
+      "ru": "вмешиваться"
+    },
+    {
+      "text": "capability",
+      "lemma": "capability",
+      "meaning": "what somebody is able to do",
+      "ru": "способность"
+    },
+    {
+      "text": "perfectionist",
+      "lemma": "perfectionist",
+      "meaning": "a person who wants everything perfect",
+      "ru": "перфекционист"
+    },
+    {
+      "text": "resign",
+      "lemma": "resign",
+      "meaning": "officially leave a job",
+      "ru": "уволиться"
+    },
+    {
+      "text": "exceptional",
+      "lemma": "exceptional",
+      "meaning": "unusually good",
+      "ru": "исключительный"
+    },
+    {
+      "text": "straightforward",
+      "lemma": "straightforward",
+      "meaning": "honest and direct",
+      "ru": "прямой"
+    }
+  ],
+  "retell_points": [
+    "I rewrote my team's work at night",
+    "Priya told me she wanted to resign",
+    "I learned to put my hands in my pockets",
+    "They solved it in their own way, and it worked"
+  ],
+  "questions": [
+    "Tell about the best or the worst boss you've ever had.",
+    "What's hard for you to let other people do?",
+    "How do you feel when somebody checks your work?"
+  ]
+}

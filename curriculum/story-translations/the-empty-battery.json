@@ -1,0 +1,818 @@
+{
+ "id": "the-empty-battery",
+ "paragraphs": [
+  [
+   {
+    "text": "I found out I was burned out because of yogurt.",
+    "ru": "О том, что я выгорел, я узнал благодаря йогурту.",
+    "words": {
+     "i": "я",
+     "found": "узнал",
+     "out": "(частица)",
+     "was": "(вспом. глагол)",
+     "burned": "выгорел",
+     "because": "потому что",
+     "of": "о",
+     "yogurt": "йогурт"
+    },
+    "phrases": [
+     {
+      "text": "found out",
+      "ru": "узнал"
+     },
+     {
+      "text": "because of",
+      "ru": "благодаря"
+     },
+     {
+      "text": "burned out",
+      "ru": "выгорел"
+     }
+    ]
+   },
+   {
+    "text": "I was standing in front of the shelf after work, and there were maybe forty kinds, and I couldn't pick one.",
+    "ru": "Я стоял после работы перед полкой, там было видов сорок, и я не мог выбрать.",
+    "words": {
+     "i": "я",
+     "was": "было",
+     "standing": "стоял",
+     "in": "перед",
+     "front": "перед",
+     "of": "(частица)",
+     "shelf": "полкой",
+     "after": "после",
+     "work": "работы",
+     "and": "и",
+     "there": "там",
+     "were": "было",
+     "maybe": "может быть",
+     "forty": "сорок",
+     "kinds": "видов",
+     "couldn't": "не мог",
+     "pick": "выбрать",
+     "one": "один"
+    },
+    "phrases": [
+     {
+      "text": "in front of",
+      "ru": "перед"
+     }
+    ]
+   },
+   {
+    "text": "Twenty minutes went by.",
+    "ru": "Прошло двадцать минут.",
+    "words": {
+     "twenty": "двадцать",
+     "minutes": "минут",
+     "went": "прошло",
+     "by": "к"
+    },
+    "phrases": [
+     {
+      "text": "went by",
+      "ru": "прошло"
+     }
+    ]
+   },
+   {
+    "text": "Then I started to cry, quietly, next to the cottage cheese.",
+    "ru": "А потом я тихо заплакал, рядом с творогом.",
+    "words": {
+     "then": "потом",
+     "i": "я",
+     "started": "начал",
+     "to": "(частица)",
+     "cry": "заплакал",
+     "quietly": "тихо",
+     "next": "рядом",
+     "cottage": "творожный",
+     "cheese": "сыр"
+    },
+    "phrases": [
+     {
+      "text": "next to",
+      "ru": "рядом с"
+     },
+     {
+      "text": "cottage cheese",
+      "ru": "творог"
+     }
+    ]
+   },
+   {
+    "text": "A little boy pointed at me, and his mother moved the cart.",
+    "ru": "Маленький мальчик показал на меня пальцем, и мама откатила тележку.",
+    "words": {
+     "little": "маленький",
+     "boy": "мальчик",
+     "pointed": "показал",
+     "at": "на",
+     "me": "меня",
+     "and": "и",
+     "his": "его",
+     "mother": "мама",
+     "moved": "откатила",
+     "cart": "тележку"
+    },
+    "phrases": [
+     {
+      "text": "pointed at",
+      "ru": "показал на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'd love to say it came out of nowhere.",
+    "ru": "Хотелось бы сказать, что это случилось на пустом месте.",
+    "words": {
+     "i'd": "бы",
+     "love": "хотелось",
+     "to": "на",
+     "say": "сказать",
+     "it": "это",
+     "came": "случилось",
+     "out": "(частица)",
+     "of": "(частица)",
+     "nowhere": "ниоткуда"
+    },
+    "phrases": [
+     {
+      "text": "out of nowhere",
+      "ru": "на пустом месте"
+     }
+    ]
+   },
+   {
+    "text": "But for a year I'd been telling everybody, \"It's just until Friday.\"",
+    "ru": "Но я целый год говорил всем: «Это только до пятницы».",
+    "words": {
+     "but": "но",
+     "for": "для",
+     "year": "год",
+     "i'd": "я",
+     "been": "(вспом. глагол)",
+     "telling": "говорил",
+     "everybody": "всем",
+     "it's": "это",
+     "just": "только",
+     "until": "до",
+     "friday": "пятницы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I was working late, I'd stopped seeing friends, and my sense of humor had been replaced by cynicism, which sounds similar but feels very different.",
+    "ru": "Я работал допоздна, перестал видеться с друзьями, а чувство юмора у меня сменилось цинизмом: звучит похоже, а ощущается совсем иначе.",
+    "words": {
+     "i": "я",
+     "was": "(вспом. глагол)",
+     "working": "работал",
+     "late": "допоздна",
+     "i'd": "я",
+     "stopped": "перестал",
+     "seeing": "видеться",
+     "friends": "друзьями",
+     "and": "а",
+     "my": "мой",
+     "sense": "чувство",
+     "of": "(частица)",
+     "humor": "юмора",
+     "had": "у",
+     "been": "(вспом. глагол)",
+     "replaced": "заменено",
+     "by": "у",
+     "cynicism": "цинизм",
+     "which": "который",
+     "sounds": "звучит",
+     "similar": "похоже",
+     "but": "а",
+     "feels": "ощущается",
+     "very": "очень",
+     "different": "иначе"
+    },
+    "phrases": [
+     {
+      "text": "sense of humor",
+      "ru": "чувство юмора"
+     },
+     {
+      "text": "working late",
+      "ru": "работал допоздна"
+     }
+    ]
+   },
+   {
+    "text": "The scariest part was that I didn't feel stressed.",
+    "ru": "Страшнее всего было то, что стресса я не чувствовал.",
+    "words": {
+     "scariest": "самое страшное",
+     "part": "часть",
+     "was": "было",
+     "that": "что",
+     "i": "я",
+     "didn't": "не",
+     "feel": "чувствовал",
+     "stressed": "в стрессе"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I felt numb.",
+    "ru": "Я чувствовал онемение.",
+    "words": {
+     "i": "я",
+     "felt": "чувствовал",
+     "numb": "онемевший"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Good news, bad news, pizza, it was all the same gray sensation.",
+    "ru": "Хорошие новости, плохие новости, пицца: всё вызывало одно и то же серое ощущение.",
+    "words": {
+     "good": "хорошие",
+     "news": "новости",
+     "bad": "плохие",
+     "pizza": "пицца",
+     "it": "это",
+     "was": "(вспом. глагол)",
+     "all": "все",
+     "same": "одно и то же",
+     "gray": "серое",
+     "sensation": "ощущение"
+    },
+    "phrases": [
+     {
+      "text": "all the same",
+      "ru": "одно и то же"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "So I went to a doctor, and I was hoping she'd diagnose something respectable, like a virus.",
+    "ru": "И я пошёл к врачу в надежде, что мне поставят какой-нибудь приличный диагноз, вроде вируса.",
+    "words": {
+     "so": "так",
+     "i": "я",
+     "went": "пошёл",
+     "to": "к",
+     "doctor": "врачу",
+     "and": "и",
+     "was": "(вспом. глагол)",
+     "hoping": "надеялся",
+     "she'd": "она",
+     "diagnose": "поставить диагноз",
+     "something": "что",
+     "respectable": "приличный",
+     "like": "вроде",
+     "virus": "вируса"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She asked how I slept, and then she asked, \"What do you do for fun?\"",
+    "ru": "Она спросила, как я сплю, а потом: «А что вы делаете для удовольствия?»",
+    "words": {
+     "she": "она",
+     "asked": "спросила",
+     "how": "как",
+     "i": "я",
+     "slept": "сплю",
+     "and": "а",
+     "then": "потом",
+     "what": "что",
+     "do": "делать",
+     "you": "вы",
+     "for": "для",
+     "fun": "удовольствия"
+    },
+    "phrases": [
+     {
+      "text": "for fun",
+      "ru": "для удовольствия"
+     }
+    ]
+   },
+   {
+    "text": "I thought about it for so long that she wrote something down.",
+    "ru": "Я думал так долго, что она что-то записала.",
+    "words": {
+     "i": "я",
+     "thought": "думал",
+     "about": "о",
+     "it": "она",
+     "for": "долго",
+     "so": "так",
+     "long": "долго",
+     "that": "что",
+     "she": "она",
+     "wrote": "записала",
+     "something": "что-то",
+     "down": "(частица)"
+    },
+    "phrases": [
+     {
+      "text": "for so long",
+      "ru": "так долго"
+     },
+     {
+      "text": "wrote something down",
+      "ru": "что-то записала"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "She told me that chronic stress isn't a badge, it's an injury.",
+    "ru": "Она сказала, что хронический стресс — это не медаль, а травма.",
+    "words": {
+     "she": "она",
+     "told": "сказала",
+     "me": "мне",
+     "that": "это",
+     "chronic": "хронический",
+     "stress": "стресс",
+     "isn't": "не",
+     "badge": "медаль",
+     "it's": "это",
+     "injury": "травма"
+    },
+    "phrases": []
+   },
+   {
+    "text": "There's even a name for it, a syndrome with a list of symptoms, and I had a full collection.",
+    "ru": "У этого даже есть название, синдром со списком симптомов, и у меня была полная коллекция.",
+    "words": {
+     "there's": "есть",
+     "even": "даже",
+     "name": "название",
+     "for": "у",
+     "it": "этого",
+     "syndrome": "синдром",
+     "with": "со",
+     "list": "списком",
+     "of": "(частица)",
+     "symptoms": "симптомов",
+     "and": "и",
+     "i": "у меня",
+     "had": "была",
+     "full": "полная",
+     "collection": "коллекция"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She said, \"Your phone shows you when the battery is at five percent.",
+    "ru": "Она сказала: «Ваш телефон показывает, когда заряда остаётся пять процентов.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "your": "твой",
+     "phone": "телефон",
+     "shows": "показывает",
+     "you": "ты",
+     "when": "когда",
+     "battery": "заряд",
+     "is": "(вспом. глагол)",
+     "at": "на",
+     "five": "пять",
+     "percent": "процентов"
+    },
+    "phrases": []
+   },
+   {
+    "text": "People cry in supermarkets.\"",
+    "ru": "А люди плачут в супермаркетах».",
+    "words": {
+     "people": "люди",
+     "cry": "плачут",
+     "in": "в",
+     "supermarkets": "супермаркеты"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I was ashamed, to be honest.",
+    "ru": "Честно говоря, мне было стыдно.",
+    "words": {
+     "i": "мне",
+     "was": "было",
+     "ashamed": "пристыжённый",
+     "to": "(частица)",
+     "be": "было",
+     "honest": "честно"
+    },
+    "phrases": [
+     {
+      "text": "to be honest",
+      "ru": "честно говоря"
+     }
+    ]
+   },
+   {
+    "text": "My grandfather worked with his hands his whole life, and here I was, defeated by a chair and a screen.",
+    "ru": "Мой дед всю жизнь работал руками, а меня победили стул и экран.",
+    "words": {
+     "my": "мой",
+     "grandfather": "дедушка",
+     "worked": "работал",
+     "with": "с",
+     "his": "его",
+     "hands": "руками",
+     "whole": "всю",
+     "life": "жизнь",
+     "and": "и",
+     "here": "вот",
+     "i": "меня",
+     "was": "(вспом. глагол)",
+     "defeated": "побеждённый",
+     "by": "к",
+     "chair": "стул",
+     "screen": "экран"
+    },
+    "phrases": [
+     {
+      "text": "his whole life",
+      "ru": "всю жизнь"
+     },
+     {
+      "text": "here i was",
+      "ru": "вот он я"
+     }
+    ]
+   },
+   {
+    "text": "But I think that's the wrong comparison.",
+    "ru": "Но, по-моему, это неправильное сравнение.",
+    "words": {
+     "but": "но",
+     "i": "я",
+     "think": "думаю",
+     "that's": "это",
+     "wrong": "неправильное",
+     "comparison": "сравнение"
+    },
+    "phrases": []
+   },
+   {
+    "text": "When he came home, the work stayed there.",
+    "ru": "Когда он приходил домой, работа оставалась там.",
+    "words": {
+     "when": "когда",
+     "he": "он",
+     "came": "приходил",
+     "home": "домой",
+     "work": "работа",
+     "stayed": "оставалась",
+     "there": "там"
+    },
+    "phrases": [
+     {
+      "text": "came home",
+      "ru": "приходил домой"
+     }
+    ]
+   },
+   {
+    "text": "Mine got into bed with me.",
+    "ru": "А моя ложилась со мной в кровать.",
+    "words": {
+     "mine": "моя",
+     "got": "ложилась",
+     "into": "в",
+     "bed": "кровать",
+     "with": "со",
+     "me": "мне"
+    },
+    "phrases": [
+     {
+      "text": "got into bed",
+      "ru": "ложилась в кровать"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I took three weeks off, and the first one was awful, because my worries only intensified.",
+    "ru": "Я взял три недели отпуска, и первая была ужасной, потому что тревоги только усилились.",
+    "words": {
+     "i": "я",
+     "took": "взял",
+     "three": "три",
+     "weeks": "недели",
+     "off": "(частица)",
+     "and": "и",
+     "first": "первая",
+     "one": "один",
+     "was": "была",
+     "awful": "ужасной",
+     "because": "потому что",
+     "my": "мой",
+     "worries": "тревоги",
+     "only": "только",
+     "intensified": "усилились"
+    },
+    "phrases": [
+     {
+      "text": "took three weeks off",
+      "ru": "взял три недели отпуска"
+     }
+    ]
+   },
+   {
+    "text": "I'd just drift from the couch to the fridge and back.",
+    "ru": "Я просто дрейфовал от дивана к холодильнику и обратно.",
+    "words": {
+     "i'd": "я",
+     "just": "просто",
+     "drift": "плыть по течению",
+     "from": "от",
+     "couch": "дивана",
+     "to": "к",
+     "fridge": "холодильнику",
+     "and": "и",
+     "back": "обратно"
+    },
+    "phrases": [
+     {
+      "text": "and back",
+      "ru": "и обратно"
+     }
+    ]
+   },
+   {
+    "text": "Around day ten I made pancakes, badly, and I noticed I was humming.",
+    "ru": "На десятый день я испёк блины, плохие, и заметил, что напеваю.",
+    "words": {
+     "around": "на",
+     "day": "день",
+     "ten": "десятый",
+     "i": "я",
+     "made": "испёк",
+     "pancakes": "блины",
+     "badly": "плохие",
+     "and": "и",
+     "noticed": "заметил",
+     "was": "(вспом. глагол)",
+     "humming": "напеваю"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That's how you recover, I think.",
+    "ru": "Думаю, так и восстанавливаются.",
+    "words": {
+     "that's": "так",
+     "how": "как",
+     "you": "ты",
+     "recover": "восстановиться",
+     "i": "я",
+     "think": "думаю"
+    },
+    "phrases": [
+     {
+      "text": "that's how",
+      "ru": "вот так"
+     }
+    ]
+   },
+   {
+    "text": "It isn't a beach, it's one stupid pancake.",
+    "ru": "Не пляж, а один дурацкий блин.",
+    "words": {
+     "it": "это",
+     "isn't": "не",
+     "beach": "пляж",
+     "it's": "а",
+     "one": "один",
+     "stupid": "дурацкий",
+     "pancake": "блин"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I've got strong feelings about this now.",
+    "ru": "Теперь у меня на этот счёт твёрдое мнение.",
+    "words": {
+     "i've": "у меня",
+     "got": "есть",
+     "strong": "твёрдые",
+     "feelings": "убеждения",
+     "about": "о",
+     "this": "этот",
+     "now": "теперь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "A vacation is completely insufficient if you go back to the same life that broke you.",
+    "ru": "Отпуска совершенно недостаточно, если возвращаешься в ту же жизнь, которая тебя сломала.",
+    "words": {
+     "vacation": "отпуска",
+     "is": "(вспом. глагол)",
+     "completely": "совершенно",
+     "insufficient": "недостаточный",
+     "if": "если",
+     "you": "тебя",
+     "go": "отпуска",
+     "back": "в",
+     "to": "в",
+     "same": "ту же",
+     "life": "жизнь",
+     "that": "это",
+     "broke": "сломала"
+    },
+    "phrases": [
+     {
+      "text": "go back to",
+      "ru": "возвращаешься в"
+     }
+    ]
+   },
+   {
+    "text": "I had to change the life, at least a little.",
+    "ru": "Пришлось менять жизнь, хотя бы немного.",
+    "words": {
+     "i": "я",
+     "had": "пришлось",
+     "to": "(частица)",
+     "change": "менять",
+     "life": "жизнь",
+     "at": "на",
+     "least": "хотя бы",
+     "little": "немного"
+    },
+    "phrases": [
+     {
+      "text": "at least",
+      "ru": "хотя бы"
+     },
+     {
+      "text": "a little",
+      "ru": "немного"
+     },
+     {
+      "text": "had to",
+      "ru": "пришлось"
+     }
+    ]
+   },
+   {
+    "text": "I dropped one project, and I told my boss the truth, and my importance did not diminish, as far as I can tell.",
+    "ru": "Я отказался от одного проекта и сказал начальнику правду, и моя значимость, насколько могу судить, не уменьшилась.",
+    "words": {
+     "i": "я",
+     "dropped": "отказался от",
+     "one": "одного",
+     "project": "проекта",
+     "and": "и",
+     "told": "сказал",
+     "my": "моя",
+     "boss": "начальнику",
+     "truth": "правду",
+     "importance": "значимость",
+     "did": "(вспом. глагол)",
+     "not": "не",
+     "diminish": "уменьшаться",
+     "as": "насколько",
+     "far": "насколько",
+     "can": "могу",
+     "tell": "сказал"
+    },
+    "phrases": [
+     {
+      "text": "as far as i can tell",
+      "ru": "насколько могу судить"
+     }
+    ]
+   },
+   {
+    "text": "Nobody can sustain a hundred and ten percent, because, and I say this as a man of math, it doesn't exist.",
+    "ru": "Никто не может выдавать сто десять процентов постоянно, потому что, говорю вам как человек математики, их не бывает.",
+    "words": {
+     "nobody": "никто",
+     "can": "может",
+     "sustain": "поддерживать",
+     "hundred": "сто",
+     "and": "и",
+     "ten": "десять",
+     "percent": "процентов",
+     "because": "потому что",
+     "i": "я",
+     "say": "говорю",
+     "this": "это",
+     "as": "как",
+     "man": "человек",
+     "of": "(частица)",
+     "math": "математики",
+     "it": "это",
+     "doesn't": "не",
+     "exist": "существует"
+    },
+    "phrases": [
+     {
+      "text": "a hundred and ten percent",
+      "ru": "сто десять процентов"
+     }
+    ]
+   },
+   {
+    "text": "And things can deteriorate very quietly while you're busy being strong.",
+    "ru": "И всё может очень тихо ухудшаться, пока ты занят тем, что сильный.",
+    "words": {
+     "and": "и",
+     "things": "всё",
+     "can": "может",
+     "deteriorate": "ухудшаться",
+     "very": "очень",
+     "quietly": "тихо",
+     "while": "пока",
+     "you're": "ты",
+     "busy": "занят",
+     "being": "ты",
+     "strong": "сильный"
+    },
+    "phrases": [
+     {
+      "text": "busy being",
+      "ru": "занят тем, что ты"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "These days, when I'm tired, I go to the yogurt shelf.",
+    "ru": "Теперь, когда я устаю, я иду к полке с йогуртами.",
+    "words": {
+     "these": "эти",
+     "days": "дни",
+     "when": "когда",
+     "i'm": "я",
+     "tired": "устаю",
+     "i": "я",
+     "go": "иду",
+     "to": "к",
+     "yogurt": "йогурт",
+     "shelf": "полке"
+    },
+    "phrases": [
+     {
+      "text": "these days",
+      "ru": "теперь"
+     }
+    ]
+   },
+   {
+    "text": "If I can choose in under a minute, I'm fine.",
+    "ru": "Если выбираю меньше чем за минуту, со мной всё в порядке.",
+    "words": {
+     "if": "если",
+     "i": "я",
+     "can": "могу",
+     "choose": "выбрать",
+     "in": "в",
+     "under": "в",
+     "minute": "минуту",
+     "i'm": "выбираю",
+     "fine": "в порядке"
+    },
+    "phrases": [
+     {
+      "text": "under a minute",
+      "ru": "меньше чем за минуту"
+     }
+    ]
+   },
+   {
+    "text": "Strawberry.",
+    "ru": "Клубничный.",
+    "words": {
+     "strawberry": "клубничный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Nine seconds.",
+    "ru": "Девять секунд.",
+    "words": {
+     "nine": "девять",
+     "seconds": "секунд"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

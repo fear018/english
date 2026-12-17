@@ -1,0 +1,832 @@
+{
+ "id": "hands-in-my-pockets",
+ "paragraphs": [
+  [
+   {
+    "text": "They promoted me because I was good at my job, and then they gave me a different job.",
+    "ru": "Меня повысили, потому что я хорошо делал свою работу, а потом дали мне другую.",
+    "words": {
+     "they": "они",
+     "promoted": "повысили",
+     "me": "мне",
+     "because": "потому что",
+     "i": "я",
+     "was": "был",
+     "good": "хорошо",
+     "at": "на",
+     "my": "мой",
+     "job": "работу",
+     "and": "а",
+     "then": "потом",
+     "gave": "дали",
+     "different": "другую"
+    },
+    "phrases": [
+     {
+      "text": "good at",
+      "ru": "хорош в"
+     }
+    ]
+   },
+   {
+    "text": "That's how it usually works, and I still find it hilarious.",
+    "ru": "Обычно так и бывает, и меня это до сих пор смешит.",
+    "words": {
+     "that's": "это",
+     "how": "как",
+     "it": "это",
+     "usually": "обычно",
+     "works": "бывает",
+     "and": "и",
+     "i": "меня",
+     "still": "до сих пор",
+     "find": "нахожу",
+     "hilarious": "смешит"
+    },
+    "phrases": [
+     {
+      "text": "that's how",
+      "ru": "вот так"
+     }
+    ]
+   },
+   {
+    "text": "It's like telling a great cook, \"Congratulations, you're now a plumber.\"",
+    "ru": "Это как сказать отличному повару: «Поздравляем, теперь вы сантехник».",
+    "words": {
+     "it's": "это",
+     "like": "как",
+     "telling": "сказать",
+     "great": "отличному",
+     "cook": "повару",
+     "congratulations": "поздравляем",
+     "you're": "вы",
+     "now": "теперь",
+     "plumber": "сантехник"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I had a team of four, and I loved them, and I checked everything they touched.",
+    "ru": "У меня была команда из четырёх человек, я их обожал и проверял всё, к чему они прикасались.",
+    "words": {
+     "i": "я",
+     "had": "была",
+     "team": "команда",
+     "of": "из",
+     "four": "четырёх",
+     "and": "и",
+     "loved": "обожал",
+     "them": "их",
+     "checked": "проверял",
+     "everything": "всё",
+     "they": "они",
+     "touched": "прикасались"
+    },
+    "phrases": [
+     {
+      "text": "team of four",
+      "ru": "команда из четырёх"
+     }
+    ]
+   },
+   {
+    "text": "I told myself I was there to supervise.",
+    "ru": "Я говорил себе, что моё дело контролировать.",
+    "words": {
+     "i": "я",
+     "told": "говорил",
+     "myself": "себе",
+     "was": "был",
+     "there": "там",
+     "to": "(частица)",
+     "supervise": "контролировать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "At eleven at night I'd open their code and fix it a little.",
+    "ru": "В одиннадцать вечера я открывал их код и немножко поправлял.",
+    "words": {
+     "at": "в",
+     "eleven": "одиннадцать",
+     "night": "вечера",
+     "i'd": "я",
+     "open": "открывал",
+     "their": "их",
+     "code": "код",
+     "and": "и",
+     "fix": "поправлял",
+     "it": "их",
+     "little": "немножко"
+    },
+    "phrases": [
+     {
+      "text": "at night",
+      "ru": "вечера"
+     },
+     {
+      "text": "a little",
+      "ru": "немножко"
+     }
+    ]
+   },
+   {
+    "text": "Just small things.",
+    "ru": "Просто мелочи.",
+    "words": {
+     "just": "просто",
+     "small": "мелочи",
+     "things": "мелочи"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Just to help.",
+    "ru": "Просто чтобы помочь.",
+    "words": {
+     "just": "просто",
+     "to": "чтобы",
+     "help": "помочь"
+    },
+    "phrases": []
+   },
+   {
+    "text": "In the morning they'd come in, and the thing they'd built would look slightly more like me.",
+    "ru": "Утром они приходили, а то, что они построили, было чуть больше похоже на меня.",
+    "words": {
+     "in": "на",
+     "morning": "утром",
+     "they'd": "они",
+     "come": "приходили",
+     "and": "а",
+     "thing": "что",
+     "built": "построили",
+     "would": "(вспом. глагол)",
+     "look": "похоже",
+     "slightly": "чуть",
+     "more": "больше",
+     "like": "на",
+     "me": "меня"
+    },
+    "phrases": [
+     {
+      "text": "come in",
+      "ru": "приходили"
+     },
+     {
+      "text": "more like",
+      "ru": "больше похоже на"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I honestly thought I was an exceptional boss.",
+    "ru": "Я искренне считал себя исключительным начальником.",
+    "words": {
+     "i": "я",
+     "honestly": "искренне",
+     "thought": "считал",
+     "was": "(вспом. глагол)",
+     "exceptional": "исключительный",
+     "boss": "начальником"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I brought donuts!",
+    "ru": "Я приносил пончики!",
+    "words": {
+     "i": "я",
+     "brought": "приносил",
+     "donuts": "пончики"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Then Priya, the best of the four, asked me for ten minutes.",
+    "ru": "А потом Прия, лучшая из четверых, попросила у меня десять минут.",
+    "words": {
+     "then": "потом",
+     "priya": "Прия",
+     "best": "лучшая",
+     "of": "из",
+     "four": "четверых",
+     "asked": "попросила",
+     "me": "меня",
+     "for": "у",
+     "ten": "десять",
+     "minutes": "минут"
+    },
+    "phrases": [
+     {
+      "text": "asked me for",
+      "ru": "попросила у меня"
+     }
+    ]
+   },
+   {
+    "text": "She's very straightforward.",
+    "ru": "Она человек прямой.",
+    "words": {
+     "she's": "она",
+     "very": "очень",
+     "straightforward": "прямой"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She said, \"I'm going to resign, and I'd like to tell you why, because I don't think you know.",
+    "ru": "Она сказала: «Я собираюсь уволиться и хочу объяснить почему, потому что ты, по-моему, не знаешь.",
+    "words": {
+     "she": "она",
+     "said": "сказала",
+     "i'm": "я",
+     "going": "собираюсь",
+     "to": "(частица)",
+     "resign": "уволиться",
+     "and": "и",
+     "i'd": "хочу",
+     "like": "что",
+     "tell": "сказала",
+     "you": "ты",
+     "why": "почему",
+     "because": "потому что",
+     "i": "я",
+     "don't": "не",
+     "think": "думаю",
+     "know": "знаешь"
+    },
+    "phrases": [
+     {
+      "text": "going to",
+      "ru": "собираюсь"
+     }
+    ]
+   },
+   {
+    "text": "I've stopped trying.",
+    "ru": "Я перестала стараться.",
+    "words": {
+     "i've": "я",
+     "stopped": "перестала",
+     "trying": "стараться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Whatever I make, you'll make it again at night, so I give you something average and go home.\"",
+    "ru": "Что бы я ни сделала, ночью ты это переделаешь, так что я сдаю что-нибудь среднее и иду домой».",
+    "words": {
+     "whatever": "что бы",
+     "i": "я",
+     "make": "сделала",
+     "you'll": "ты",
+     "it": "это",
+     "again": "заново",
+     "at": "в",
+     "night": "ночью",
+     "so": "так",
+     "give": "дать",
+     "you": "ты",
+     "something": "что-нибудь",
+     "average": "среднее",
+     "and": "и",
+     "go": "иду",
+     "home": "домой"
+    },
+    "phrases": [
+     {
+      "text": "at night",
+      "ru": "ночью"
+     },
+     {
+      "text": "go home",
+      "ru": "иду домой"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "You know how in cartoons a guy walks off a cliff, and he doesn't fall until he looks down?",
+    "ru": "Знаете, как в мультиках герой шагает с обрыва и не падает, пока не посмотрит вниз?",
+    "words": {
+     "you": "ты",
+     "know": "знаете",
+     "how": "как",
+     "in": "в",
+     "cartoons": "мультики",
+     "guy": "герой",
+     "walks": "шагает",
+     "off": "с",
+     "cliff": "обрыва",
+     "and": "и",
+     "he": "он",
+     "doesn't": "не",
+     "fall": "падает",
+     "until": "пока",
+     "looks": "посмотрит",
+     "down": "вниз"
+    },
+    "phrases": [
+     {
+      "text": "walks off",
+      "ru": "шагает с"
+     },
+     {
+      "text": "looks down",
+      "ru": "посмотрит вниз"
+     },
+     {
+      "text": "you know how",
+      "ru": "знаете, как"
+     }
+    ]
+   },
+   {
+    "text": "That was me, looking down.",
+    "ru": "Это был я, посмотревший вниз.",
+    "words": {
+     "that": "это",
+     "was": "был",
+     "me": "мне",
+     "looking": "смотревший",
+     "down": "вниз"
+    },
+    "phrases": [
+     {
+      "text": "looking down",
+      "ru": "смотрящий вниз"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I'd thought my scrutiny was a form of care.",
+    "ru": "Я считал своё пристальное внимание формой заботы.",
+    "words": {
+     "i'd": "я",
+     "thought": "считал",
+     "my": "мой",
+     "scrutiny": "пристальное внимание",
+     "was": "(вспом. глагол)",
+     "form": "формой",
+     "of": "(частица)",
+     "care": "заботы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "But every little correction was also a message, and the message was, \"I don't trust your capability.\"",
+    "ru": "Но каждая маленькая правка была ещё и посланием, и послание гласило: «Я не верю в твои способности».",
+    "words": {
+     "but": "но",
+     "every": "каждая",
+     "little": "маленькая",
+     "correction": "правка",
+     "was": "была",
+     "also": "ещё",
+     "message": "послание",
+     "and": "и",
+     "i": "я",
+     "don't": "не",
+     "trust": "верю",
+     "your": "твой",
+     "capability": "способность"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You can undermine a person completely without ever raising your voice.",
+    "ru": "Можно полностью подорвать веру человека в себя, ни разу не повысив голоса.",
+    "words": {
+     "you": "ты",
+     "can": "можно",
+     "undermine": "подрывать",
+     "person": "человека",
+     "completely": "полностью",
+     "without": "не",
+     "ever": "ни разу",
+     "raising": "повышая",
+     "your": "твой",
+     "voice": "голоса"
+    },
+    "phrases": [
+     {
+      "text": "raising your voice",
+      "ru": "повышая голос"
+     }
+    ]
+   },
+   {
+    "text": "You can do it with donuts.",
+    "ru": "Можно сделать это с пончиками.",
+    "words": {
+     "you": "ты",
+     "can": "можно",
+     "do": "сделать",
+     "it": "это",
+     "with": "с",
+     "donuts": "пончики"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "I asked her for a month.",
+    "ru": "Я попросил у неё месяц.",
+    "words": {
+     "i": "я",
+     "asked": "попросил",
+     "her": "неё",
+     "for": "у",
+     "month": "месяц"
+    },
+    "phrases": []
+   },
+   {
+    "text": "And I started doing something ridiculous, which was putting my hands in my pockets.",
+    "ru": "И начал делать нелепую вещь: засовывать руки в карманы.",
+    "words": {
+     "and": "и",
+     "i": "я",
+     "started": "начал",
+     "doing": "делать",
+     "something": "кое-что",
+     "ridiculous": "нелепую",
+     "which": "что",
+     "was": "был",
+     "putting": "засовывание",
+     "my": "мой",
+     "hands": "руки",
+     "in": "в",
+     "pockets": "карманы"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I mean physically.",
+    "ru": "В прямом смысле.",
+    "words": {
+     "i": "я",
+     "mean": "имею в виду",
+     "physically": "физически"
+    },
+    "phrases": [
+     {
+      "text": "i mean",
+      "ru": "я имею в виду"
+     }
+    ]
+   },
+   {
+    "text": "When somebody showed me their screen, I stood there like a penguin and asked, \"What do you think we should do?\"",
+    "ru": "Когда мне показывали экран, я стоял как пингвин и спрашивал: «А ты как думаешь, что нам делать?»",
+    "words": {
+     "when": "когда",
+     "somebody": "кто-то",
+     "showed": "показывали",
+     "me": "мне",
+     "their": "их",
+     "screen": "экран",
+     "i": "я",
+     "stood": "стоял",
+     "there": "там",
+     "like": "как",
+     "penguin": "пингвин",
+     "and": "и",
+     "asked": "спрашивал",
+     "what": "что",
+     "do": "делать",
+     "you": "ты",
+     "think": "думаешь",
+     "we": "нам",
+     "should": "следует"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was agony for a perfectionist.",
+    "ru": "Для перфекциониста это была пытка.",
+    "words": {
+     "it": "это",
+     "was": "была",
+     "agony": "пытка",
+     "for": "для",
+     "perfectionist": "перфекционист"
+    },
+    "phrases": []
+   },
+   {
+    "text": "The silence was awful, and the solutions were often not mine, and sometimes they were worse.",
+    "ru": "Тишина была ужасной, решения часто были не мои, а иногда и хуже.",
+    "words": {
+     "silence": "тишина",
+     "was": "была",
+     "awful": "ужасной",
+     "and": "и",
+     "solutions": "решения",
+     "were": "были",
+     "often": "часто",
+     "not": "не",
+     "mine": "мои",
+     "sometimes": "иногда",
+     "they": "они",
+     "worse": "хуже"
+    },
+    "phrases": []
+   },
+   {
+    "text": "Sometimes, though, they were so much better that I had to leave the room to be jealous.",
+    "ru": "А иногда настолько лучше, что мне приходилось выходить из комнаты, чтобы позавидовать.",
+    "words": {
+     "sometimes": "иногда",
+     "though": "однако",
+     "they": "они",
+     "were": "были",
+     "so": "чтобы",
+     "much": "намного",
+     "better": "лучше",
+     "that": "что",
+     "i": "мне",
+     "had": "было",
+     "to": "чтобы",
+     "leave": "выходить",
+     "room": "комнаты",
+     "be": "быть",
+     "jealous": "завидовать"
+    },
+    "phrases": [
+     {
+      "text": "had to",
+      "ru": "приходилось"
+     },
+     {
+      "text": "leave the room",
+      "ru": "выходить из комнаты"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "I think that's what nobody tells you about learning to delegate.",
+    "ru": "По-моему, об этом никто не предупреждает, когда учишься делегировать.",
+    "words": {
+     "i": "я",
+     "think": "думаю",
+     "that's": "это",
+     "what": "что",
+     "nobody": "никто",
+     "tells": "говорит",
+     "you": "ты",
+     "about": "об",
+     "learning": "учёбе",
+     "to": "(частица)",
+     "delegate": "делегировать"
+    },
+    "phrases": []
+   },
+   {
+    "text": "You're not giving away the boring work, you're giving away the fun part, where you get to be smart.",
+    "ru": "Ты отдаёшь не скучную работу, ты отдаёшь самое интересное, то, где можно быть умным.",
+    "words": {
+     "you're": "ты",
+     "not": "не",
+     "giving": "отдаёшь",
+     "away": "(частица)",
+     "boring": "скучную",
+     "work": "работу",
+     "fun": "интересную",
+     "part": "часть",
+     "where": "где",
+     "you": "ты",
+     "get": "можно",
+     "to": "(частица)",
+     "be": "быть",
+     "smart": "умным"
+    },
+    "phrases": [
+     {
+      "text": "giving away",
+      "ru": "отдаёшь"
+     },
+     {
+      "text": "get to",
+      "ru": "есть возможность"
+     }
+    ]
+   },
+   {
+    "text": "And if you don't give people some real autonomy, with real chances to mess up, you don't have a team, you have eight extra hands.",
+    "ru": "И если не дать людям настоящей самостоятельности, с настоящим правом напортачить, у тебя не команда, а восемь лишних рук.",
+    "words": {
+     "and": "и",
+     "if": "если",
+     "you": "тебя",
+     "don't": "не",
+     "give": "дать",
+     "people": "людям",
+     "some": "некоторую",
+     "real": "настоящей",
+     "autonomy": "самостоятельность",
+     "with": "с",
+     "chances": "шансами",
+     "to": "(частица)",
+     "mess": "напортачить",
+     "up": "(частица)",
+     "have": "у",
+     "team": "команда",
+     "eight": "восемь",
+     "extra": "лишних",
+     "hands": "рук"
+    },
+    "phrases": [
+     {
+      "text": "mess up",
+      "ru": "напортачить"
+     }
+    ]
+   },
+   {
+    "text": "My job is to coordinate, to ask annoying questions, and to foster people who won't need me one day.",
+    "ru": "Моя работа — координировать, задавать надоедливые вопросы и растить людей, которым я однажды буду не нужен.",
+    "words": {
+     "my": "моя",
+     "job": "работа",
+     "is": "(вспом. глагол)",
+     "to": "(частица)",
+     "coordinate": "координировать",
+     "ask": "задавать",
+     "annoying": "надоедливые",
+     "questions": "вопросы",
+     "and": "и",
+     "foster": "взращивать",
+     "people": "людей",
+     "who": "кто",
+     "won't": "не",
+     "need": "нужен",
+     "me": "мне",
+     "one": "однажды",
+     "day": "однажды"
+    },
+    "phrases": [
+     {
+      "text": "one day",
+      "ru": "однажды"
+     }
+    ]
+   },
+   {
+    "text": "It's a strange goal.",
+    "ru": "Странная цель.",
+    "words": {
+     "it's": "это",
+     "strange": "странная",
+     "goal": "цель"
+    },
+    "phrases": []
+   },
+   {
+    "text": "If I do it perfectly, I disappear.",
+    "ru": "Если справлюсь идеально, я исчезну.",
+    "words": {
+     "if": "если",
+     "i": "я",
+     "do": "(вспом. глагол)",
+     "it": "это",
+     "perfectly": "идеально",
+     "disappear": "исчезну"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Priya stayed.",
+    "ru": "Прия осталась.",
+    "words": {
+     "priya": "Прия",
+     "stayed": "осталась"
+    },
+    "phrases": []
+   },
+   {
+    "text": "That spring she built something in a way I would never have chosen.",
+    "ru": "Той весной она сделала одну штуку так, как я бы никогда не выбрал.",
+    "words": {
+     "that": "так",
+     "spring": "весной",
+     "she": "она",
+     "built": "сделала",
+     "something": "кое-что",
+     "in": "в",
+     "way": "так",
+     "i": "я",
+     "would": "бы",
+     "never": "никогда",
+     "have": "есть",
+     "chosen": "избранный"
+    },
+    "phrases": []
+   },
+   {
+    "text": "I said nothing, and I almost tore my pockets.",
+    "ru": "Я промолчал и чуть не порвал карманы.",
+    "words": {
+     "i": "я",
+     "said": "сказал",
+     "nothing": "ничего",
+     "and": "и",
+     "almost": "чуть не",
+     "tore": "порвал",
+     "my": "мой",
+     "pockets": "карманы"
+    },
+    "phrases": [
+     {
+      "text": "said nothing",
+      "ru": "промолчал"
+     }
+    ]
+   },
+   {
+    "text": "It's been running for two years without one failure.",
+    "ru": "Работает уже два года без единого сбоя.",
+    "words": {
+     "it's": "уже",
+     "been": "(вспом. глагол)",
+     "running": "работает",
+     "for": "для",
+     "two": "два",
+     "years": "года",
+     "without": "без",
+     "one": "единого",
+     "failure": "сбоя"
+    },
+    "phrases": []
+   }
+  ],
+  [
+   {
+    "text": "Last month she got her own team.",
+    "ru": "В прошлом месяце ей дали собственную команду.",
+    "words": {
+     "last": "в прошлом",
+     "month": "месяце",
+     "she": "ей",
+     "got": "получила",
+     "her": "ей",
+     "own": "собственную",
+     "team": "команду"
+    },
+    "phrases": []
+   },
+   {
+    "text": "She called me after the first week and said, \"How do you not interfere?",
+    "ru": "Через неделю она позвонила и спросила: «Как ты умудряешься не вмешиваться?",
+    "words": {
+     "she": "она",
+     "called": "позвонила",
+     "me": "мне",
+     "after": "через",
+     "first": "первой",
+     "week": "неделю",
+     "and": "и",
+     "said": "спросила",
+     "how": "как",
+     "do": "(вспом. глагол)",
+     "you": "ты",
+     "not": "не",
+     "interfere": "вмешиваться"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It's killing me!\" I said, \"Do you have pockets?\"",
+    "ru": "Меня это убивает!» Я сказал: «Карманы у тебя есть?»",
+    "words": {
+     "it's": "это",
+     "killing": "убивает",
+     "me": "меня",
+     "i": "я",
+     "said": "сказал",
+     "do": "делать",
+     "you": "тебя",
+     "have": "есть",
+     "pockets": "карманы"
+    },
+    "phrases": []
+   }
+  ]
+ ]
+}

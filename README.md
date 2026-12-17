@@ -1,8 +1,8 @@
 # English Stories
 
-A small local web app for reading English: **199 short texts** (B1 → C1, casual
+A small local web app for reading English: **219 short texts** (B1 → C1, casual
 American English): 161 everyday ones stories written to cover the Oxford 5000 words, an 18-part serial
-about life at a tech startup and 20 first-person talks to retell, with an instant Russian translation of
+about life at a tech startup and 40 first-person talks to retell, with an instant Russian translation of
 any word or sentence, plus two reference tabs:
 
 - **Stories** — tap any word to see it in Russian as it's meant in that sentence (with the phrase
