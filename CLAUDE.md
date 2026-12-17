@@ -105,7 +105,9 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
 - **Story topic** (`curriculum/story-topics.json`, one of shared `STORY_TOPICS`, by hand): the topic
   badge of a story. A new story needs an entry there; without one the export warns, no badge.
 - **Pages** (`.github/workflows/pages.yml`, `BASE_PATH=/english/`): `404.html` is a copy of
-  `index.html` so deep links work; the router uses `import.meta.env.BASE_URL` as basename.
+  `index.html` so deep links work, and each tab has its own copy (`words.html`, …) so it is served with status 200; the router uses `import.meta.env.BASE_URL` as basename.
+- **Data versions**: `dataUrl` adds `?v=<build>` (set in `vite.config.ts`), so a new build never reads
+  data files of an older one from the browser cache.
 - **Web**: five tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,
   then 4 topic blocks sorted by `priorityRank`). Storytelling = first-person monologues with an opinion, models
   for speaking (unit 22), and IT Stories = the tech company serial (unit 21): both in story
