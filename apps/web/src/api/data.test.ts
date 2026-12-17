@@ -12,6 +12,10 @@ describe('dataUrl', () => {
     expect(dataUrl('words/a.json', '/english/')).toBe('/english/data/words/a.json');
     expect(dataUrl('words.json', '/english')).toBe('/english/data/words.json');
   });
+
+  it('adds the build version, so a new build never reads cached files of an old one', () => {
+    expect(dataUrl('stories.json', '/english/', 'b2')).toBe('/english/data/stories.json?v=b2');
+  });
 });
 
 describe('loadData', () => {

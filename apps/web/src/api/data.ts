@@ -13,9 +13,17 @@ export class DataError extends Error {
 
 export type FetchLike = (input: string, init?: RequestInit) => Promise<Response>;
 
-/** URL of a file written by `pnpm static:export` (served next to the page, under data/). */
-export function dataUrl(path: string, base: string = import.meta.env.BASE_URL): string {
-  return `${base.endsWith('/') ? base : `${base}/`}data/${path}`;
+/**
+ * URL of a file written by `pnpm static:export` (served next to the page, under data/). The build
+ * version keeps a new build from reading files of an older one out of the browser cache.
+ */
+export function dataUrl(
+  path: string,
+  base: string = import.meta.env.BASE_URL,
+  version: string | undefined = import.meta.env.VITE_DATA_VERSION,
+): string {
+  const url = `${base.endsWith('/') ? base : `${base}/`}data/${path}`;
+  return version ? `${url}?v=${encodeURIComponent(version)}` : url;
 }
 
 /** Loads a static JSON data file and validates it with a schema from @engt/shared. */
