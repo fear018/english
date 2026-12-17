@@ -4,18 +4,18 @@
   "title": "Yes Means I Hear You",
   "level": "C1",
   "unit_id": "storytelling",
-  "summary": "Working with people from other countries. We had a video call with our new team in Osaka, everybody said yes, and nothing happened.",
+  "summary": "Working with people from other countries. I manage developers, and our new team in Osaka said yes to my release date. Then nothing happened.",
   "paragraphs": [
-    "The meeting went so well that I was suspicious. We had a new team in Osaka, and it was our first big call. I showed them the plan, I said, \"Can we do it by the fifteenth?\" and five people nodded and said yes. I told my boss we had total alignment.",
-    "On the fifteenth there was nothing. I don't mean it was late, I mean nobody had started. I was furious, and I wrote an email, and then, thank God, I went to lunch before I sent it.",
+    "The meeting went so well that I was suspicious. I manage a team of developers, and we'd just gotten a second team, in Osaka. On our first big call I showed them the plan for the release, I said, \"Can we ship it by the fifteenth?\" and five engineers nodded and said yes. I told my boss we had total alignment.",
+    "On the fifteenth there was nothing to ship. I don't mean there were bugs, I mean nobody had written a line of code. I was furious, and I wrote an email, and then, thank God, I went to lunch before I sent it.",
     "After lunch I called Kenji instead. He'd lived in Chicago for six years, and he was the only one I felt I could ask a stupid question. I said, \"You all said yes.\" There was a pause. He said, \"We did. But it was 'yes, I hear you.' It wasn't 'yes, we agree.'\" Then he added, very gently, \"Also, the fifteenth is in the middle of a national holiday.\"",
     "I said, \"Why didn't anybody tell me?\" And he said, \"We did. Mr. Tanaka said it would be 'a little difficult.'\" I remembered that. I'd written it down as \"a little difficult,\" with a smiley face. It turns out that was a refusal. By their standards he'd practically thrown a chair.",
-    "I used to think that to collaborate with people you just need good English and a shared calendar. But the words were the easy part. There's a whole second conversation under them, made of pauses and discretion, and I'd been deaf to it.",
+    "I used to think that to collaborate with people you just need good English and access to the same code. But the words were the easy part. There's a whole second conversation under them, made of pauses and discretion, and I'd been deaf to it.",
     "So I asked Kenji to teach me. He told me there were about four kinds of yes, and only one of them means yes. We drew a distinction between \"We'll consider it\" and \"We'll look into it,\" and I learned to be very afraid of the latter.",
     "I was enjoying this, honestly. I felt like an explorer. Then I asked if they'd noticed anything strange about us. Kenji got very polite. He said, \"We have a small list.\"",
-    "It was two pages. \"He says 'How are you?' but doesn't wait.\" \"He says 'Let's have lunch' and there is no lunch.\" \"When he says 'interesting,' he hates it.\" I laughed so hard I had to turn off my camera. I'd always thought that I was the blunt, literal one, and that other people spoke in code.",
+    "It was two pages. \"He says 'How are you?' but doesn't wait.\" \"He says 'Let's have lunch' and there is no lunch.\" \"He reviews our code and writes 'just one small thing,' and there are thirty things.\" \"When he says 'interesting,' he hates it.\" I laughed so hard I had to turn off my camera. I'd always thought that I was the blunt, literal one, and that other people spoke in code.",
     "That's my main point, I guess. Everybody thinks their own way of talking is just normal talking. Culture is what other people have. And when a collaboration goes wrong, we say they're rude, or lazy, or dishonest, when really it's just two polite people being polite in opposite directions. Sensitivity helps, but asking helps more.",
-    "Now we end every call the same way, with complete consistency. I ask, \"What could go wrong?\" and then I count to ten and don't speak. Around eight, somebody always tells me the truth.",
+    "Now we end every planning call the same way, with complete consistency. I ask, \"What could go wrong?\" and then I count to ten and don't speak. Around eight, somebody always tells me the truth. Our release dates got later, and we actually started to hit them.",
     "Last spring I finally flew to Osaka. Mr. Tanaka met me at the airport, bowed, and said, \"How are you?\" And then he waited."
   ],
   "glossary": [
@@ -93,7 +93,7 @@
     }
   ],
   "retell_points": [
-    "Everybody in Osaka said yes to my deadline",
+    "Everybody in Osaka said yes to my release date",
     "Two weeks later nothing was ready, and I was angry",
     "Kenji explained the four kinds of yes",
     "They had a list about me, too"

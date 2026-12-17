@@ -3,17 +3,20 @@
  "paragraphs": [
   [
    {
-    "text": "I found out by accident that the new guy made more than me.",
-    "ru": "Я случайно узнал, что новенький зарабатывает больше меня.",
+    "text": "I found out by accident that the new developer on my team made more than me.",
+    "ru": "Я случайно узнал, что новый разработчик в моей команде зарабатывает больше меня.",
     "words": {
      "i": "я",
      "found": "узнал",
      "out": "(частица)",
-     "by": "к",
+     "by": "(частица)",
      "accident": "случайно",
      "that": "что",
-     "new": "новенький",
-     "guy": "парень",
+     "new": "новый",
+     "developer": "разработчик",
+     "on": "в",
+     "my": "моей",
+     "team": "команде",
      "made": "зарабатывал",
      "more": "больше",
      "than": "чем",
@@ -97,12 +100,15 @@
     ]
    },
    {
-    "text": "I'd been there five years.",
-    "ru": "Я проработал там пять лет.",
+    "text": "I'd been writing code there for five years.",
+    "ru": "Я писал там код уже пять лет.",
     "words": {
      "i'd": "я",
      "been": "(вспом. глагол)",
+     "writing": "писал",
+     "code": "код",
      "there": "там",
+     "for": "уже",
      "five": "пять",
      "years": "лет"
     },
@@ -182,23 +188,29 @@
     "phrases": []
    },
    {
-    "text": "I thought good work speaks, and merit just gets paid, like rain.",
-    "ru": "Я думал, что хорошая работа говорит сама, а за заслуги платят сами собой, как дождь идёт.",
+    "text": "I thought good code speaks for itself, and merit just gets paid, like rain.",
+    "ru": "Я думал, что хороший код говорит сам за себя, а за заслуги платят сами собой, как дождь идёт.",
     "words": {
      "i": "я",
      "thought": "думал",
-     "good": "хорошая",
-     "work": "работа",
+     "good": "хороший",
+     "code": "код",
      "speaks": "говорит",
+     "for": "за",
+     "itself": "себя",
      "and": "а",
-     "merit": "заслуга",
+     "merit": "заслуги",
      "just": "просто",
-     "gets": "заслуги",
+     "gets": "(вспом. глагол)",
      "paid": "платят",
      "like": "как",
      "rain": "дождь"
     },
     "phrases": [
+     {
+      "text": "speaks for itself",
+      "ru": "говорит сам за себя"
+     },
      {
       "text": "gets paid",
       "ru": "оплачивается"
@@ -337,8 +349,8 @@
     ]
    },
    {
-    "text": "It took me two evenings of reading old emails.",
-    "ru": "Понадобилось два вечера чтения старых писем.",
+    "text": "It took me two evenings of reading my old commits.",
+    "ru": "Понадобилось два вечера чтения моих старых коммитов.",
     "words": {
      "it": "это",
      "took": "заняло",
@@ -347,39 +359,51 @@
      "evenings": "вечера",
      "of": "(частица)",
      "reading": "чтения",
+     "my": "моих",
      "old": "старых",
-     "emails": "писем"
+     "commits": "коммитов"
     },
     "phrases": []
    },
    {
-    "text": "I'd cut our loading time, I'd trained four people, and in three years the system I look after had failed twice.",
-    "ru": "Я сократил время загрузки, обучил четырёх человек, а система, за которой я слежу, за три года упала дважды.",
+    "text": "I'd made our app load twice as fast, I'd trained four developers, and in three years the service I look after had gone down twice.",
+    "ru": "Я сделал так, что наше приложение загружается вдвое быстрее, обучил четырёх разработчиков, а сервис, за которым я слежу, за три года упал дважды.",
     "words": {
      "i'd": "я",
-     "cut": "сократил",
+     "made": "сделал",
      "our": "наш",
-     "loading": "загрузки",
-     "time": "время",
+     "app": "приложение",
+     "load": "загружаться",
+     "twice": "дважды, вдвое",
+     "as": "(частица)",
+     "fast": "быстрее",
      "trained": "обучил",
      "four": "четырёх",
-     "people": "человек",
+     "developers": "разработчиков",
      "and": "а",
      "in": "за",
      "three": "три",
      "years": "года",
-     "system": "система",
+     "service": "сервис",
      "i": "я",
      "look": "слежу",
      "after": "за",
      "had": "(вспом. глагол)",
-     "failed": "падала",
-     "twice": "дважды"
+     "gone": "упал",
+     "down": "вниз"
     },
     "phrases": [
      {
+      "text": "twice as fast",
+      "ru": "вдвое быстрее"
+     },
+     {
       "text": "look after",
       "ru": "слежу за"
+     },
+     {
+      "text": "gone down",
+      "ru": "упал"
      }
     ]
    },
@@ -727,12 +751,12 @@
     ]
    },
    {
-    "text": "Some weeks it's a really productive one, and some weeks it just says, \"Was nice to Greg.\"",
-    "ru": "Бывают продуктивные недели, а бывает, там просто написано: «Был вежлив с Грегом».",
+    "text": "Some weeks it's a really productive one, and some weeks it just says, \"Was nice to Greg in a code review.\"",
+    "ru": "Бывают продуктивные недели, а бывает, там просто написано: «Был вежлив с Грегом на код-ревью».",
     "words": {
      "some": "некоторые",
      "weeks": "недели",
-     "it's": "там",
+     "it's": "это",
      "really": "очень",
      "productive": "продуктивный",
      "one": "неделя",
@@ -743,12 +767,19 @@
      "was": "был",
      "nice": "вежлив",
      "to": "(частица)",
-     "greg": "Грег"
+     "greg": "Грег",
+     "in": "на",
+     "code": "код",
+     "review": "ревью"
     },
     "phrases": [
      {
       "text": "nice to",
       "ru": "вежлив с"
+     },
+     {
+      "text": "code review",
+      "ru": "код-ревью"
      }
     ]
    },

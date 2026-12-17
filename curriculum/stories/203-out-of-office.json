@@ -4,16 +4,16 @@
   "title": "Out of Office",
   "level": "C1",
   "unit_id": "storytelling",
-  "summary": "Work and free time. I answered a work message at my best friend's wedding, and the bride saw it.",
+  "summary": "Work and free time. I'm a developer, and I answered a message about a failed test at my best friend's wedding. The bride saw it.",
   "paragraphs": [
     "I once answered a work message during a wedding. And I don't mean the party. I mean the vows. My best friend Adam was promising to love Nina forever, and I was typing \"on it\" under a hymn book. I looked up, and Nina, the bride, was looking straight at me. In the wedding video you can see it. They watch it every year.",
-    "And do you know what that message was about? Somebody wanted my opinion on a font.",
-    "For a long time I called this dedication. I was always available, and I was proud of it. I slept with the phone next to my pillow, as if some imminent disaster was coming and only I could stop it. The truth is that being needed is incredibly reassuring. If they're writing to me at ten at night, I must be important, right?",
-    "Well, after the wedding I was embarrassed enough to run an experiment. Every Wednesday at seven, the phone went into the oven. It had to be the oven, because I have very little restraint and I know where all my drawers are. The first Wednesday was awful. I checked my empty pocket maybe forty times, and it really was compulsive, like a tongue looking for a missing tooth. By the fourth one I'd read half a novel.",
-    "Here's the insulting part. Nobody noticed. I'd come back on Thursday, ready for the disasters that had been awaiting me all night, and there'd be two messages and a picture of somebody's lunch. Things are seldom as urgent as they look at ten at night.",
+    "And do you know what that message was about? A test had failed. It was checking a page that nobody had opened since 2016.",
+    "I'm a developer, and for a long time I called this dedication. I was always available, and I was proud of it. I slept with the phone next to my pillow, as if our servers were facing some imminent disaster and only I could stop it. The truth is that being needed is incredibly reassuring. If they're writing to me at ten at night, I must be important, right?",
+    "Well, after the wedding I was embarrassed enough to run an experiment. Every Wednesday at seven, unless I was on call, the phone went into the oven. It had to be the oven, because I have very little restraint and I know where all my drawers are. The first Wednesday was awful. I checked my empty pocket maybe forty times, and it really was compulsive, like a tongue looking for a missing tooth. By the fourth one I'd read half a novel.",
+    "Here's the insulting part. Nobody noticed. I'd come back on Thursday, ready for the disasters that had been awaiting me all night, and there'd be two code reviews and a picture of somebody's lunch. A bug is seldom as urgent as it looks at ten at night.",
     "Now, I know I'm lucky. There are companies where not answering at midnight gets you fired, and then it isn't a problem of willpower, it's plain exploitation. I hate it when those places give you a poster about well-being instead of an evening off.",
     "But in my case, no one had put that burden on me. I'd picked it up myself and then complained that it was heavy. A boundary isn't something your boss gives you. Most bosses will happily take whatever you leave on the table, and I don't even blame them.",
-    "It took me about a year to regain my evenings, one by one. And I think I'm better at my job now, because in the morning I actually want to be there.",
+    "It took me about a year to regain my evenings, one by one. And I think I write better code now, because in the morning I actually want to sit down and write it.",
     "Last month Adam and Nina had their fifth anniversary, and they invited me to dinner. When I got there, Nina opened the door, smiled, and held out her hand. The oven was already open."
   ],
   "glossary": [
@@ -104,7 +104,7 @@
   ],
   "retell_points": [
     "I answered a message during the wedding vows",
-    "The message turned out to be about a font",
+    "The message turned out to be about a failed test",
     "I tried one evening a week with no phone",
     "Nobody at work noticed"
   ],

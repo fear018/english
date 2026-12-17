@@ -32,13 +32,18 @@
     ]
    },
    {
-    "text": "It was a prestigious company, the salary was almost double, and they had a chef.",
-    "ru": "Компания престижная, зарплата почти вдвое больше, и у них был шеф-повар.",
+    "text": "It was a senior developer job at a prestigious tech company, the salary was almost double, and they had a chef.",
+    "ru": "Должность старшего разработчика в престижной технологической компании, зарплата почти вдвое больше, и у них был шеф-повар.",
     "words": {
      "it": "это",
-     "was": "был",
-     "prestigious": "престижный",
-     "company": "компания",
+     "was": "была",
+     "senior": "старший",
+     "developer": "разработчик",
+     "job": "работа",
+     "at": "в",
+     "prestigious": "престижной",
+     "tech": "технологической",
+     "company": "компании",
      "salary": "зарплата",
      "almost": "почти",
      "double": "вдвое больше",
@@ -47,7 +52,16 @@
      "had": "был",
      "chef": "шеф-повар"
     },
-    "phrases": []
+    "phrases": [
+     {
+      "text": "senior developer",
+      "ru": "старший разработчик"
+     },
+     {
+      "text": "tech company",
+      "ru": "технологическая компания"
+     }
+    ]
    },
    {
     "text": "An actual chef!",
@@ -226,28 +240,32 @@
     ]
    },
    {
-    "text": "I'd spent a full day there, I'd met nine people, and every one of them was brilliant and polite, and not one of them had made a joke.",
-    "ru": "Я провёл там целый день, познакомился с девятью людьми, все до одного были блестящие и вежливые, и ни один не пошутил.",
+    "text": "I'd spent a full day there, I'd solved problems on a whiteboard with nine engineers, and every one of them was brilliant and polite, and not one of them had made a joke.",
+    "ru": "Я провёл там целый день, решал задачи на доске с девятью инженерами, все до одного были блестящие и вежливые, и ни один не пошутил.",
     "words": {
      "i'd": "я",
      "spent": "провёл",
      "full": "целый",
      "day": "день",
      "there": "там",
-     "met": "познакомился с",
+     "solved": "решал",
+     "problems": "задачи",
+     "on": "на",
+     "whiteboard": "доске",
+     "with": "с",
      "nine": "девятью",
-     "people": "людьми",
+     "engineers": "инженерами",
      "and": "и",
-     "every": "все",
+     "every": "каждый",
      "one": "один",
      "of": "(частица)",
-     "them": "их",
-     "was": "были",
+     "them": "них",
+     "was": "был",
      "brilliant": "блестящие",
      "polite": "вежливые",
      "not": "не",
-     "had": "были",
-     "made": "пошутил",
+     "had": "(вспом. глагол)",
+     "made": "(пошутил)",
      "joke": "шутку"
     },
     "phrases": [
@@ -273,8 +291,8 @@
     "phrases": []
    },
    {
-    "text": "One guy told me, with obvious pride, that he'd answered emails from the delivery room while his wife was having a baby.",
-    "ru": "Один с явной гордостью рассказал мне, что отвечал на письма из родильной палаты, пока его жена рожала.",
+    "text": "One guy told me, with obvious pride, that he'd fixed a bug from the delivery room while his wife was having a baby.",
+    "ru": "Один с явной гордостью рассказал мне, что чинил баг из родильной палаты, пока его жена рожала.",
     "words": {
      "one": "один",
      "guy": "парень",
@@ -285,8 +303,8 @@
      "pride": "гордость",
      "that": "что",
      "he'd": "он",
-     "answered": "отвечал",
-     "emails": "письма",
+     "fixed": "чинил",
+     "bug": "баг",
      "from": "из",
      "delivery": "родильной",
      "room": "палаты",
@@ -311,8 +329,8 @@
   ],
   [
    {
-    "text": "Meanwhile, I had this small team at my old job, where the coffee was terrible and the projects were modest, but somebody made me laugh every single morning.",
-    "ru": "А на старой работе у меня была маленькая команда, ужасный кофе и скромные проекты, но каждое утро меня кто-нибудь смешил.",
+    "text": "Meanwhile, I had this small team at my old job, where the coffee was terrible, the code was older than our intern, and the projects were modest, but somebody made me laugh every single morning.",
+    "ru": "А на старой работе у меня была маленькая команда, ужасный кофе, код старше нашего стажёра и скромные проекты, но каждое утро меня кто-нибудь смешил.",
     "words": {
      "meanwhile": "а между тем",
      "i": "у меня",
@@ -321,20 +339,25 @@
      "small": "маленькая",
      "team": "команда",
      "at": "на",
-     "my": "мой",
+     "my": "моей",
      "old": "старой",
      "job": "работе",
      "where": "где",
      "coffee": "кофе",
      "was": "была",
      "terrible": "ужасный",
+     "code": "код",
+     "older": "старше",
+     "than": "чем",
+     "our": "нашего",
+     "intern": "стажёра",
      "and": "и",
      "projects": "проекты",
      "were": "были",
      "modest": "скромный",
      "but": "но",
      "somebody": "кто-нибудь",
-     "made": "была",
+     "made": "(заставлял)",
      "me": "меня",
      "laugh": "смеяться",
      "every": "каждое",

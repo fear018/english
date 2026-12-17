@@ -53,20 +53,23 @@
     "phrases": []
    },
    {
-    "text": "I'd been there seven years, I could do my job in my sleep, and lately I'd noticed that I was.",
-    "ru": "Я проработал там семь лет, мог делать свою работу во сне и в последнее время заметил, что так и делаю.",
+    "text": "I'd been a developer there for seven years, I could write our code in my sleep, and lately I'd noticed that I was.",
+    "ru": "Я проработал там разработчиком семь лет, мог писать наш код во сне и в последнее время заметил, что так и делаю.",
     "words": {
      "i'd": "я",
      "been": "(вспом. глагол)",
+     "developer": "разработчиком",
      "there": "там",
+     "for": "(частица)",
      "seven": "семь",
      "years": "лет",
      "i": "я",
      "could": "мог",
-     "do": "делать",
-     "my": "мой",
-     "job": "работу",
+     "write": "писать",
+     "our": "наш",
+     "code": "код",
      "in": "в",
+     "my": "мой",
      "sleep": "сне",
      "and": "и",
      "lately": "в последнее время",
@@ -177,12 +180,12 @@
     ]
    },
    {
-    "text": "I was the only one who knew why the third server was called Debbie.",
-    "ru": "Только я знал, почему третий сервер зовут Дебби.",
+    "text": "I was the only one who knew why the third server was called Debbie, and why you never restarted her on a Friday.",
+    "ru": "Только я знал, почему третий сервер зовут Дебби и почему её никогда нельзя перезапускать в пятницу.",
     "words": {
      "i": "я",
      "was": "(вспом. глагол)",
-     "only": "только",
+     "only": "единственный",
      "one": "кто",
      "who": "кто",
      "knew": "знал",
@@ -190,7 +193,14 @@
      "third": "третий",
      "server": "сервер",
      "called": "зовут",
-     "debbie": "Дебби"
+     "debbie": "Дебби",
+     "and": "и",
+     "you": "ты",
+     "never": "никогда",
+     "restarted": "перезапускал",
+     "her": "её",
+     "on": "в",
+     "friday": "пятницу"
     },
     "phrases": [
      {
@@ -200,15 +210,15 @@
     ]
    },
    {
-    "text": "I wrote forty pages of instructions for my replacement, and I pictured people crying over them.",
-    "ru": "Я написал для своей замены сорок страниц инструкций и представлял, как над ними плачут.",
+    "text": "I wrote forty pages of documentation for my replacement, and I pictured people crying over them.",
+    "ru": "Я написал для своей замены сорок страниц документации и представлял, как над ними плачут.",
     "words": {
      "i": "я",
      "wrote": "написал",
      "forty": "сорок",
      "pages": "страниц",
      "of": "(частица)",
-     "instructions": "инструкций",
+     "documentation": "документация",
      "for": "для",
      "my": "мой",
      "replacement": "замена",
@@ -259,18 +269,36 @@
     "phrases": []
    },
    {
-    "text": "She said, very kindly, \"I think this was the problem since 2017.\"",
-    "ru": "Она очень по-доброму сказала: «По-моему, проблема была в этом с 2017 года».",
+    "text": "She said, very kindly, \"It was one line of code.",
+    "ru": "Она очень по-доброму сказала: «Дело было в одной строчке кода.",
     "words": {
      "she": "она",
      "said": "сказала",
      "very": "очень",
      "kindly": "по-доброму",
+     "it": "это",
+     "was": "было",
+     "one": "одной",
+     "line": "строчке",
+     "of": "(частица)",
+     "code": "код"
+    },
+    "phrases": [
+     {
+      "text": "line of code",
+      "ru": "строчка кода"
+     }
+    ]
+   },
+   {
+    "text": "I think it's been broken since 2017.\"",
+    "ru": "По-моему, она сломана с 2017 года».",
+    "words": {
      "i": "я",
      "think": "думаю",
-     "this": "этом",
-     "was": "была",
-     "problem": "проблема",
+     "it's": "она",
+     "been": "(вспом. глагол)",
+     "broken": "сломана",
      "since": "с"
     },
     "phrases": []
@@ -358,8 +386,8 @@
     ]
    },
    {
-    "text": "You're standing there with a paper plate, having this huge moment, and somebody's already asking about the printer.",
-    "ru": "Ты стоишь с бумажной тарелкой, у тебя великий момент, а кто-то уже спрашивает про принтер.",
+    "text": "You're standing there with a paper plate, having this huge moment, and somebody's already asking who's going to review their code.",
+    "ru": "Ты стоишь с бумажной тарелкой, у тебя великий момент, а кто-то уже спрашивает, кто проверит его код.",
     "words": {
      "you're": "ты",
      "standing": "стоишь",
@@ -375,17 +403,17 @@
      "somebody's": "кто-то",
      "already": "уже",
      "asking": "спрашивает",
-     "about": "про",
-     "printer": "принтер"
+     "who's": "кто",
+     "going": "собирается",
+     "to": "(частица)",
+     "review": "проверять",
+     "their": "их",
+     "code": "код"
     },
     "phrases": [
      {
       "text": "paper plate",
       "ru": "бумажная тарелка"
-     },
-     {
-      "text": "asking about",
-      "ru": "спрашивает про"
      }
     ]
    }
@@ -540,6 +568,27 @@
      {
       "text": "having a good time",
       "ru": "вам хорошо"
+     }
+    ]
+   },
+   {
+    "text": "The payroll code works, and I never found out why.",
+    "ru": "Код для расчёта зарплат работает, и я так и не узнал почему.",
+    "words": {
+     "payroll": "расчёт зарплат",
+     "code": "код",
+     "works": "работает",
+     "and": "и",
+     "i": "я",
+     "never": "так и не",
+     "found": "узнал",
+     "out": "(частица)",
+     "why": "почему"
+    },
+    "phrases": [
+     {
+      "text": "found out",
+      "ru": "узнал"
      }
     ]
    },
@@ -712,22 +761,28 @@
     "phrases": []
    },
    {
-    "text": "You can go to your kid's play, and the building will stand.",
-    "ru": "Можешь пойти на спектакль к своему ребёнку, и здание не рухнет.",
+    "text": "You can go to your kid's play, and the servers will stay up.",
+    "ru": "Можешь пойти на спектакль к своему ребёнку, и серверы не упадут.",
     "words": {
      "you": "ты",
      "can": "можешь",
-     "go": "не",
-     "to": "к",
+     "go": "пойти",
+     "to": "на",
      "your": "твой",
      "kid's": "ребёнку",
      "play": "спектакль",
      "and": "и",
-     "building": "здание",
+     "servers": "серверы",
      "will": "(вспом. глагол)",
-     "stand": "устоит"
+     "stay": "остаться",
+     "up": "в рабочем состоянии"
     },
-    "phrases": []
+    "phrases": [
+     {
+      "text": "stay up",
+      "ru": "не упадут"
+     }
+    ]
    },
    {
     "text": "I think a lot of us stay late for years because we're afraid to find out that the place is fine without us.",

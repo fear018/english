@@ -23,43 +23,49 @@
     ]
    },
    {
-    "text": "We had a new team in Osaka, and it was our first big call.",
-    "ru": "У нас появилась новая команда в Осаке, и это был наш первый большой созвон.",
+    "text": "I manage a team of developers, and we'd just gotten a second team, in Osaka.",
+    "ru": "Я руковожу командой разработчиков, и у нас только что появилась вторая команда, в Осаке.",
     "words": {
-     "we": "у нас",
-     "had": "был",
-     "new": "новая",
-     "team": "команда",
-     "in": "в",
-     "osaka": "Осака",
+     "i": "я",
+     "manage": "руковожу",
+     "team": "командой",
+     "of": "(частица)",
+     "developers": "разработчиков",
      "and": "и",
-     "it": "это",
-     "was": "был",
-     "our": "наш",
-     "first": "первый",
-     "big": "большой",
-     "call": "созвон"
+     "we'd": "у нас",
+     "just": "только что",
+     "gotten": "появилась",
+     "second": "вторая",
+     "in": "в",
+     "osaka": "Осаке"
     },
     "phrases": []
    },
    {
-    "text": "I showed them the plan, I said, \"Can we do it by the fifteenth?\" and five people nodded and said yes.",
-    "ru": "Я показал план, спросил: «Успеем к пятнадцатому?» — и пять человек кивнули и сказали «да».",
+    "text": "On our first big call I showed them the plan for the release, I said, \"Can we ship it by the fifteenth?\" and five engineers nodded and said yes.",
+    "ru": "На первом большом созвоне я показал план релиза, спросил: «Успеем выпустить к пятнадцатому?» — и пять инженеров кивнули и сказали «да».",
     "words": {
+     "on": "на",
+     "our": "наш",
+     "first": "первом",
+     "big": "большом",
+     "call": "созвоне",
      "i": "я",
      "showed": "показал",
      "them": "их",
      "plan": "план",
+     "for": "(частица)",
+     "release": "релиза",
      "said": "спросил",
      "can": "можем",
      "we": "мы",
-     "do": "делать",
+     "ship": "выпустить",
      "it": "это",
      "by": "к",
-     "fifteenth": "пятнадцатое",
+     "fifteenth": "пятнадцатому",
      "and": "и",
      "five": "пять",
-     "people": "человек",
+     "engineers": "инженеров",
      "nodded": "кивнули",
      "yes": "да"
     },
@@ -83,32 +89,47 @@
   ],
   [
    {
-    "text": "On the fifteenth there was nothing.",
-    "ru": "Пятнадцатого не было ничего.",
+    "text": "On the fifteenth there was nothing to ship.",
+    "ru": "Пятнадцатого выпускать было нечего.",
     "words": {
      "on": "на",
      "fifteenth": "пятнадцатое",
      "there": "было",
      "was": "было",
-     "nothing": "ничего"
+     "nothing": "нечего",
+     "to": "(частица)",
+     "ship": "выпускать"
     },
-    "phrases": []
+    "phrases": [
+     {
+      "text": "nothing to ship",
+      "ru": "нечего выпускать"
+     }
+    ]
    },
    {
-    "text": "I don't mean it was late, I mean nobody had started.",
-    "ru": "Не то что опоздали: никто и не начинал.",
+    "text": "I don't mean there were bugs, I mean nobody had written a line of code.",
+    "ru": "Не то что были баги: никто не написал ни строчки кода.",
     "words": {
      "i": "я",
      "don't": "не",
      "mean": "имею в виду",
-     "it": "это",
-     "was": "был",
-     "late": "опоздали",
+     "there": "(частица)",
+     "were": "были",
+     "bugs": "баги",
      "nobody": "никто",
      "had": "(вспом. глагол)",
-     "started": "начинал"
+     "written": "написал",
+     "line": "строчку",
+     "of": "(частица)",
+     "code": "код"
     },
-    "phrases": []
+    "phrases": [
+     {
+      "text": "line of code",
+      "ru": "строчка кода"
+     }
+    ]
    },
    {
     "text": "I was furious, and I wrote an email, and then, thank God, I went to lunch before I sent it.",
@@ -365,30 +386,35 @@
   ],
   [
    {
-    "text": "I used to think that to collaborate with people you just need good English and a shared calendar.",
-    "ru": "Раньше я думал, что для сотрудничества нужны только хороший английский и общий календарь.",
+    "text": "I used to think that to collaborate with people you just need good English and access to the same code.",
+    "ru": "Раньше я думал, что для сотрудничества нужны только хороший английский и доступ к одному и тому же коду.",
     "words": {
      "i": "я",
      "used": "раньше",
-     "to": "(частица)",
+     "to": "к",
      "think": "думал",
      "that": "что",
      "collaborate": "сотрудничать",
      "with": "с",
      "people": "люди",
      "you": "ты",
-     "just": "только что",
+     "just": "только",
      "need": "нужны",
      "good": "хороший",
      "english": "английский",
      "and": "и",
-     "shared": "общий",
-     "calendar": "календарь"
+     "access": "доступ",
+     "same": "тому же",
+     "code": "код"
     },
     "phrases": [
      {
       "text": "used to",
       "ru": "раньше"
+     },
+     {
+      "text": "access to",
+      "ru": "доступ к"
      }
     ]
    },
@@ -638,6 +664,27 @@
     ]
    },
    {
+    "text": "\"He reviews our code and writes 'just one small thing,' and there are thirty things.\"",
+    "ru": "«Проверяет наш код, пишет \"только одна мелочь\", а там тридцать мелочей».",
+    "words": {
+     "he": "он",
+     "reviews": "проверяет",
+     "our": "наш",
+     "code": "код",
+     "and": "а",
+     "writes": "пишет",
+     "just": "только",
+     "one": "одна",
+     "small": "мелочь",
+     "thing": "мелочь",
+     "there": "там",
+     "are": "(есть)",
+     "thirty": "тридцать",
+     "things": "мелочей"
+    },
+    "phrases": []
+   },
+   {
     "text": "\"When he says 'interesting,' he hates it.\" I laughed so hard I had to turn off my camera.",
     "ru": "«Когда говорит \"интересно\", ему ужасно не нравится». Я так смеялся, что пришлось выключить камеру.",
     "words": {
@@ -813,13 +860,14 @@
   ],
   [
    {
-    "text": "Now we end every call the same way, with complete consistency.",
-    "ru": "Теперь мы каждый созвон заканчиваем одинаково, с железной последовательностью.",
+    "text": "Now we end every planning call the same way, with complete consistency.",
+    "ru": "Теперь мы каждый созвон по планированию заканчиваем одинаково, с железной последовательностью.",
     "words": {
      "now": "теперь",
      "we": "мы",
      "end": "заканчиваем",
      "every": "каждый",
+     "planning": "по планированию",
      "call": "созвон",
      "same": "одинаково",
      "way": "образом",
@@ -876,6 +924,34 @@
      "truth": "правду"
     },
     "phrases": []
+   },
+   {
+    "text": "Our release dates got later, and we actually started to hit them.",
+    "ru": "Даты релизов сдвинулись, зато мы и правда начали в них укладываться.",
+    "words": {
+     "our": "наш",
+     "release": "релизов",
+     "dates": "даты",
+     "got": "стали",
+     "later": "позже",
+     "and": "и",
+     "we": "мы",
+     "actually": "и правда",
+     "started": "начали",
+     "to": "(частица)",
+     "hit": "укладываться",
+     "them": "них"
+    },
+    "phrases": [
+     {
+      "text": "release dates",
+      "ru": "даты релизов"
+     },
+     {
+      "text": "hit them",
+      "ru": "укладываться в них"
+     }
+    ]
    }
   ],
   [

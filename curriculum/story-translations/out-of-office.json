@@ -136,25 +136,41 @@
     "phrases": []
    },
    {
-    "text": "Somebody wanted my opinion on a font.",
-    "ru": "Кто-то хотел узнать моё мнение о шрифте.",
+    "text": "A test had failed.",
+    "ru": "Упал один тест.",
     "words": {
-     "somebody": "кто-то",
-     "wanted": "хотел",
-     "my": "моё",
-     "opinion": "мнение",
-     "on": "о",
-     "font": "шрифт"
+     "test": "тест",
+     "had": "(вспом. глагол)",
+     "failed": "упал"
+    },
+    "phrases": []
+   },
+   {
+    "text": "It was checking a page that nobody had opened since 2016.",
+    "ru": "Он проверял страницу, которую никто не открывал с 2016 года.",
+    "words": {
+     "it": "он",
+     "was": "(вспом. глагол)",
+     "checking": "проверял",
+     "page": "страницу",
+     "that": "которую",
+     "nobody": "никто",
+     "had": "(вспом. глагол)",
+     "opened": "открывал",
+     "since": "с"
     },
     "phrases": []
    }
   ],
   [
    {
-    "text": "For a long time I called this dedication.",
-    "ru": "Долгое время я называл это преданностью делу.",
+    "text": "I'm a developer, and for a long time I called this dedication.",
+    "ru": "Я разработчик и долгое время называл это преданностью делу.",
     "words": {
-     "for": "для",
+     "i'm": "я",
+     "developer": "разработчик",
+     "and": "и",
+     "for": "(частица)",
      "long": "долгое",
      "time": "время",
      "i": "я",
@@ -190,8 +206,8 @@
     ]
    },
    {
-    "text": "I slept with the phone next to my pillow, as if some imminent disaster was coming and only I could stop it.",
-    "ru": "Я спал с телефоном у подушки, будто вот-вот случится неминуемая катастрофа и только я могу её остановить.",
+    "text": "I slept with the phone next to my pillow, as if our servers were facing some imminent disaster and only I could stop it.",
+    "ru": "Я спал с телефоном у подушки, будто нашим серверам грозила неминуемая катастрофа и только я мог её остановить.",
     "words": {
      "i": "я",
      "slept": "спал",
@@ -202,15 +218,17 @@
      "my": "мой",
      "pillow": "подушки",
      "as": "будто",
-     "if": "если",
-     "some": "остановить",
-     "imminent": "неминуемый",
+     "if": "будто",
+     "our": "нашим",
+     "servers": "серверам",
+     "were": "(вспом. глагол)",
+     "facing": "сталкивались с",
+     "some": "какая-то",
+     "imminent": "неминуемая",
      "disaster": "катастрофа",
-     "was": "был",
-     "coming": "приближалась",
      "and": "и",
      "only": "только",
-     "could": "могла",
+     "could": "мог",
      "stop": "остановить",
      "it": "её"
     },
@@ -294,19 +312,29 @@
     ]
    },
    {
-    "text": "Every Wednesday at seven, the phone went into the oven.",
-    "ru": "Каждую среду в семь телефон отправлялся в духовку.",
+    "text": "Every Wednesday at seven, unless I was on call, the phone went into the oven.",
+    "ru": "Каждую среду в семь, если я не дежурил, телефон отправлялся в духовку.",
     "words": {
      "every": "каждую",
      "wednesday": "среду",
      "at": "в",
      "seven": "семь",
+     "unless": "если не",
+     "i": "я",
+     "was": "был",
+     "on": "на",
+     "call": "дежурстве",
      "phone": "телефон",
      "went": "отправлялся",
      "into": "в",
      "oven": "духовку"
     },
-    "phrases": []
+    "phrases": [
+     {
+      "text": "on call",
+      "ru": "на дежурстве"
+     }
+    ]
    },
    {
     "text": "It had to be the oven, because I have very little restraint and I know where all my drawers are.",
@@ -416,12 +444,12 @@
     "phrases": []
    },
    {
-    "text": "I'd come back on Thursday, ready for the disasters that had been awaiting me all night, and there'd be two messages and a picture of somebody's lunch.",
-    "ru": "Я возвращался в четверг, готовый к катастрофам, которые ждали меня всю ночь, а там два сообщения и фото чьего-то обеда.",
+    "text": "I'd come back on Thursday, ready for the disasters that had been awaiting me all night, and there'd be two code reviews and a picture of somebody's lunch.",
+    "ru": "Я возвращался в четверг, готовый к катастрофам, которые ждали меня всю ночь, а там два код-ревью и фото чьего-то обеда.",
     "words": {
      "i'd": "я",
      "come": "возвращался",
-     "back": "в",
+     "back": "обратно",
      "on": "в",
      "thursday": "четверг",
      "ready": "готовый",
@@ -438,7 +466,8 @@
      "there'd": "там было",
      "be": "быть",
      "two": "два",
-     "messages": "сообщения",
+     "code": "код",
+     "reviews": "ревью (проверки)",
      "picture": "фото",
      "of": "(частица)",
      "somebody's": "чьего-то",
@@ -448,20 +477,24 @@
      {
       "text": "come back",
       "ru": "возвращался"
+     },
+     {
+      "text": "code reviews",
+      "ru": "код-ревью"
      }
     ]
    },
    {
-    "text": "Things are seldom as urgent as they look at ten at night.",
-    "ru": "Дела редко бывают такими срочными, какими кажутся в десять вечера.",
+    "text": "A bug is seldom as urgent as it looks at ten at night.",
+    "ru": "Баг редко бывает таким срочным, каким кажется в десять вечера.",
     "words": {
-     "things": "дела",
-     "are": "(вспом. глагол)",
+     "bug": "баг",
+     "is": "бывает",
      "seldom": "редко",
-     "as": "в",
+     "as": "таким",
      "urgent": "срочный",
-     "they": "они",
-     "look": "дела",
+     "it": "он",
+     "looks": "кажется",
      "at": "в",
      "ten": "десять",
      "night": "вечера"
@@ -672,31 +705,30 @@
     ]
    },
    {
-    "text": "And I think I'm better at my job now, because in the morning I actually want to be there.",
-    "ru": "И, по-моему, работать я стал лучше, потому что по утрам мне правда хочется там быть.",
+    "text": "And I think I write better code now, because in the morning I actually want to sit down and write it.",
+    "ru": "И, по-моему, код я теперь пишу лучше, потому что по утрам мне правда хочется сесть и писать его.",
     "words": {
      "and": "и",
      "i": "я",
      "think": "думаю",
-     "i'm": "я",
+     "write": "пишу",
      "better": "лучше",
-     "at": "в",
-     "my": "мой",
-     "job": "работать",
-     "now": "что",
+     "code": "код",
+     "now": "теперь",
      "because": "потому что",
      "in": "по",
      "morning": "утрам",
      "actually": "и правда",
      "want": "хочется",
-     "to": "по",
-     "be": "быть",
-     "there": "там"
+     "to": "(частица)",
+     "sit": "сесть",
+     "down": "вниз",
+     "it": "его"
     },
     "phrases": [
      {
-      "text": "better at",
-      "ru": "лучше в"
+      "text": "sit down",
+      "ru": "сесть"
      }
     ]
    }

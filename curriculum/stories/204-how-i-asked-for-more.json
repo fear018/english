@@ -4,16 +4,16 @@
   "title": "How I Asked for More",
   "level": "B2",
   "unit_id": "storytelling",
-  "summary": "Asking for a raise. I practiced on my bathroom mirror for two weeks, and then I forgot everything in four seconds.",
+  "summary": "Asking for a raise. A new developer on my team made more than me, so I practiced on my bathroom mirror, and then I forgot everything in four seconds.",
   "paragraphs": [
-    "I found out by accident that the new guy made more than me. He wasn't bragging. He just thought we all made that much, and he asked me if it was normal. I said, \"Yeah, pretty normal,\" and went to the bathroom to look at my face. I'd been there five years. I'd trained him.",
-    "My first feeling was that I'd been robbed. But then I had to admit that in five years I'd never actually asked for a raise. I was waiting for somebody to notice. I thought good work speaks, and merit just gets paid, like rain.",
+    "I found out by accident that the new developer on my team made more than me. He wasn't bragging. He just thought we all made that much, and he asked me if it was normal. I said, \"Yeah, pretty normal,\" and went to the bathroom to look at my face. I'd been writing code there for five years. I'd trained him.",
+    "My first feeling was that I'd been robbed. But then I had to admit that in five years I'd never actually asked for a raise. I was waiting for somebody to notice. I thought good code speaks for itself, and merit just gets paid, like rain.",
     "So I booked a meeting and started practicing on the mirror. The first version was a plea. It was about my rent and the price of eggs. My sister listened to it over the phone and said, \"That's sad, but he doesn't pay for your eggs. Tell him what you did.\"",
-    "And I couldn't remember! I sat there with a blank page, feeling totally inadequate, as if I'd been asleep since 2019. It took me two evenings of reading old emails. I'd cut our loading time, I'd trained four people, and in three years the system I look after had failed twice. That's reliability. Every accomplishment was there, I'd just never put them on one page.",
+    "And I couldn't remember! I sat there with a blank page, feeling totally inadequate, as if I'd been asleep since 2019. It took me two evenings of reading my old commits. I'd made our app load twice as fast, I'd trained four developers, and in three years the service I look after had gone down twice. That's reliability. Every accomplishment was there, I'd just never put them on one page.",
     "The day came, and I forgot everything in four seconds. So I just put the page on the table and said, \"Here's what I did. I'd like to earn twenty percent more.\" And then I used the only tactic I know, which is to shut up. It's the hardest one in the world. He was looking at the page, the silence was getting longer, and everything in me wanted to say, \"Or ten! Or a new chair!\" I counted to nine.",
     "He said, \"Honestly, I thought you were happy.\" I said, \"Honestly, I thought you knew.\" I guess the surprise was mutual. We ended up with a compromise, fifteen now and another talk in six months.",
     "I don't believe it's greedy to ask. Nobody needs a justification for wanting to be paid fairly, but you do need to make it easy for the other person to say yes. Modesty is lovely at dinner. At work, it's a discount you give without telling anyone.",
-    "Now I keep that page open all year, and every Friday I add a line. Some weeks it's a really productive one, and some weeks it just says, \"Was nice to Greg.\" That one was hard."
+    "Now I keep that page open all year, and every Friday I add a line. Some weeks it's a really productive one, and some weeks it just says, \"Was nice to Greg in a code review.\" That one was hard."
   ],
   "glossary": [
     {
@@ -96,7 +96,7 @@
     }
   ],
   "retell_points": [
-    "A new hire was earning more than me",
+    "A new developer was earning more than me",
     "I practiced in front of the mirror",
     "I made a list of what I'd really done",
     "I asked, and then I said nothing for nine seconds"
