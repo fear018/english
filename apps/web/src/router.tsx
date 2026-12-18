@@ -12,7 +12,7 @@ export const router = createBrowserRouter(
       path: '/',
       element: <Layout />,
       children: [
-        { index: true, element: <Navigate to="/stories" replace /> },
+        { index: true, element: <Navigate to="/storytelling" replace /> },
         { path: 'stories', element: <StoriesPage key="everyday" collection="everyday" /> },
         { path: 'stories/:storyId', element: <StoryReaderPage /> },
         {

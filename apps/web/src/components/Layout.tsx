@@ -1,10 +1,10 @@
 import { NavLink, Outlet } from 'react-router';
 
 const NAV_ITEMS = [
-  { to: '/stories', label: 'Stories', end: false },
   { to: '/storytelling', label: 'Storytelling', end: false },
-  { to: '/verbs', label: 'Verbs', end: false },
   { to: '/grammar', label: 'Grammar', end: false },
+  { to: '/verbs', label: 'Verbs', end: false },
+  { to: '/stories', label: 'Stories', end: false },
 ] as const;
 
 export function Layout() {
