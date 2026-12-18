@@ -63,6 +63,7 @@ function build() {
     ],
     profile: [{ word: 'cat', pos: 'noun', level: 'A1' }],
     grammarItems: [grammarItem],
+    verbs: { it: [{ verb: 'fix', ru: 'исправлять', example: 'I fixed it.' }], everyday: [] },
   });
 }
 
@@ -120,6 +121,13 @@ describe('buildStaticData', () => {
           ru: null,
         },
       ],
+    });
+  });
+
+  it('writes the verb list as it is', () => {
+    expect(build().get('verbs.json')).toEqual({
+      it: [{ verb: 'fix', ru: 'исправлять', example: 'I fixed it.' }],
+      everyday: [],
     });
   });
 

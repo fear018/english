@@ -10,6 +10,7 @@ import {
   loadStoryTranslations,
   loadStoryUsefulness,
 } from '../stories/loader.js';
+import { loadVerbs } from '../verbs/loader.js';
 import { buildStaticData } from './build.js';
 
 const DEFAULT_OUT_DIR = fileURLToPath(new URL('../../../../web/public/data', import.meta.url));
@@ -36,6 +37,7 @@ async function main(): Promise<void> {
     usefulness,
     topics,
     ...(await loadProfiles()),
+    verbs: await loadVerbs(),
   });
   await rm(outDir, { recursive: true, force: true });
   for (const [path, content] of files) {

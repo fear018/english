@@ -1,0 +1,1506 @@
+{
+  "it": [
+    {
+      "verb": "fix",
+      "ru": "исправлять, чинить",
+      "example": "I fixed the bug before lunch."
+    },
+    {
+      "verb": "build",
+      "ru": "создавать, собирать",
+      "example": "We're building a new app for drivers."
+    },
+    {
+      "verb": "run",
+      "ru": "запускать, работать",
+      "example": "Run the tests before you push your code."
+    },
+    {
+      "verb": "write",
+      "ru": "писать",
+      "example": "She wrote the whole feature in two days."
+    },
+    {
+      "verb": "test",
+      "ru": "тестировать",
+      "example": "Did anybody test this on a phone?"
+    },
+    {
+      "verb": "deploy",
+      "ru": "разворачивать, выкатывать",
+      "example": "We never deploy on Fridays."
+    },
+    {
+      "verb": "release",
+      "ru": "выпускать",
+      "example": "They released a new version last night."
+    },
+    {
+      "verb": "ship",
+      "ru": "выпускать, отдавать пользователям",
+      "example": "Let's ship it and see what users say."
+    },
+    {
+      "verb": "debug",
+      "ru": "отлаживать, искать ошибку",
+      "example": "I spent all morning debugging one line."
+    },
+    {
+      "verb": "review",
+      "ru": "проверять",
+      "example": "Can you review my code today?"
+    },
+    {
+      "verb": "merge",
+      "ru": "сливать, объединять",
+      "example": "I'll merge it as soon as the tests pass."
+    },
+    {
+      "verb": "commit",
+      "ru": "сохранять изменения, коммитить",
+      "example": "Commit your changes before you go home."
+    },
+    {
+      "verb": "push",
+      "ru": "отправлять (код)",
+      "example": "I pushed the fix ten minutes ago."
+    },
+    {
+      "verb": "pull",
+      "ru": "забирать (код)",
+      "example": "Pull the latest changes first."
+    },
+    {
+      "verb": "update",
+      "ru": "обновлять",
+      "example": "You need to update the app."
+    },
+    {
+      "verb": "upgrade",
+      "ru": "переходить на новую версию",
+      "example": "We upgraded the database last weekend."
+    },
+    {
+      "verb": "install",
+      "ru": "устанавливать",
+      "example": "It takes five minutes to install."
+    },
+    {
+      "verb": "set up",
+      "ru": "настраивать, устанавливать",
+      "example": "It took me a day to set up my new laptop."
+    },
+    {
+      "verb": "configure",
+      "ru": "настраивать, конфигурировать",
+      "example": "Who configured this server?"
+    },
+    {
+      "verb": "implement",
+      "ru": "реализовывать",
+      "example": "We implemented dark mode in a week."
+    },
+    {
+      "verb": "develop",
+      "ru": "разрабатывать",
+      "example": "They develop software for hospitals."
+    },
+    {
+      "verb": "design",
+      "ru": "проектировать, разрабатывать дизайн",
+      "example": "She designed the new home page."
+    },
+    {
+      "verb": "add",
+      "ru": "добавлять",
+      "example": "Can we add a search box here?"
+    },
+    {
+      "verb": "remove",
+      "ru": "убирать, удалять",
+      "example": "I removed the old button."
+    },
+    {
+      "verb": "delete",
+      "ru": "удалять",
+      "example": "Oh no, I deleted the wrong file."
+    },
+    {
+      "verb": "change",
+      "ru": "менять, изменять",
+      "example": "Somebody changed the settings."
+    },
+    {
+      "verb": "replace",
+      "ru": "заменять",
+      "example": "We replaced the old system with a simpler one."
+    },
+    {
+      "verb": "create",
+      "ru": "создавать",
+      "example": "First, create a new account."
+    },
+    {
+      "verb": "save",
+      "ru": "сохранять",
+      "example": "Don't forget to save your work."
+    },
+    {
+      "verb": "load",
+      "ru": "загружать, загружаться",
+      "example": "The page loads in under a second."
+    },
+    {
+      "verb": "download",
+      "ru": "скачивать",
+      "example": "You can download the report as a PDF."
+    },
+    {
+      "verb": "upload",
+      "ru": "загружать (на сайт)",
+      "example": "Upload a photo to your profile."
+    },
+    {
+      "verb": "crash",
+      "ru": "падать, аварийно завершаться",
+      "example": "The app crashes when I open the menu."
+    },
+    {
+      "verb": "break",
+      "ru": "ломать, ломаться",
+      "example": "My change broke the login page."
+    },
+    {
+      "verb": "fail",
+      "ru": "падать, не удаваться",
+      "example": "Two tests are failing."
+    },
+    {
+      "verb": "work",
+      "ru": "работать",
+      "example": "It works on my machine."
+    },
+    {
+      "verb": "check",
+      "ru": "проверять",
+      "example": "Let me check the logs."
+    },
+    {
+      "verb": "solve",
+      "ru": "решать",
+      "example": "We solved the problem with one line of code."
+    },
+    {
+      "verb": "find",
+      "ru": "находить",
+      "example": "I found the bug in the old code."
+    },
+    {
+      "verb": "search",
+      "ru": "искать",
+      "example": "Search the docs before you ask."
+    },
+    {
+      "verb": "reproduce",
+      "ru": "воспроизводить",
+      "example": "I can't reproduce this bug."
+    },
+    {
+      "verb": "report",
+      "ru": "сообщать",
+      "example": "A customer reported the problem this morning."
+    },
+    {
+      "verb": "investigate",
+      "ru": "расследовать, разбираться",
+      "example": "We're still investigating what happened."
+    },
+    {
+      "verb": "figure out",
+      "ru": "разобраться, понять",
+      "example": "I can't figure out why it's so slow."
+    },
+    {
+      "verb": "look into",
+      "ru": "разобраться, изучить",
+      "example": "I'll look into it after the meeting."
+    },
+    {
+      "verb": "roll back",
+      "ru": "откатывать",
+      "example": "We had to roll back the release."
+    },
+    {
+      "verb": "roll out",
+      "ru": "постепенно выкатывать",
+      "example": "We're rolling it out to ten percent of users."
+    },
+    {
+      "verb": "restart",
+      "ru": "перезапускать",
+      "example": "Have you tried restarting it?"
+    },
+    {
+      "verb": "launch",
+      "ru": "запускать (продукт)",
+      "example": "We're launching in three countries next month."
+    },
+    {
+      "verb": "click",
+      "ru": "нажимать, кликать",
+      "example": "Click the blue button at the top."
+    },
+    {
+      "verb": "log in",
+      "ru": "входить (в систему)",
+      "example": "I can't log in with my new password."
+    },
+    {
+      "verb": "log out",
+      "ru": "выходить (из системы)",
+      "example": "The site logs me out every hour."
+    },
+    {
+      "verb": "sign up",
+      "ru": "регистрироваться",
+      "example": "Thousands of people signed up on the first day."
+    },
+    {
+      "verb": "type",
+      "ru": "печатать, набирать",
+      "example": "Type your email here."
+    },
+    {
+      "verb": "enter",
+      "ru": "вводить",
+      "example": "Enter the code from the text message."
+    },
+    {
+      "verb": "select",
+      "ru": "выбирать",
+      "example": "Select the files you want to send."
+    },
+    {
+      "verb": "copy",
+      "ru": "копировать",
+      "example": "I copied the code from an old project."
+    },
+    {
+      "verb": "paste",
+      "ru": "вставлять",
+      "example": "Just paste the link into the chat."
+    },
+    {
+      "verb": "share",
+      "ru": "делиться, показывать",
+      "example": "Let me share my screen."
+    },
+    {
+      "verb": "send",
+      "ru": "отправлять",
+      "example": "The app sends an email after every order."
+    },
+    {
+      "verb": "receive",
+      "ru": "получать",
+      "example": "You'll receive a code in a few seconds."
+    },
+    {
+      "verb": "request",
+      "ru": "запрашивать",
+      "example": "I requested access yesterday."
+    },
+    {
+      "verb": "connect",
+      "ru": "подключать, подключаться",
+      "example": "My laptop won't connect to the Wi-Fi."
+    },
+    {
+      "verb": "integrate",
+      "ru": "интегрировать, встраивать",
+      "example": "We integrated payments into the app."
+    },
+    {
+      "verb": "support",
+      "ru": "поддерживать",
+      "example": "We don't support that browser anymore."
+    },
+    {
+      "verb": "maintain",
+      "ru": "поддерживать, сопровождать",
+      "example": "Old code is hard to maintain."
+    },
+    {
+      "verb": "improve",
+      "ru": "улучшать",
+      "example": "We improved the search last month."
+    },
+    {
+      "verb": "optimize",
+      "ru": "оптимизировать",
+      "example": "There's no need to optimize it yet."
+    },
+    {
+      "verb": "speed up",
+      "ru": "ускорять",
+      "example": "Caching sped up the whole site."
+    },
+    {
+      "verb": "slow down",
+      "ru": "замедлять, тормозить",
+      "example": "Too many images slow down the page."
+    },
+    {
+      "verb": "scale",
+      "ru": "масштабировать, расти",
+      "example": "This design won't scale to a million users."
+    },
+    {
+      "verb": "refactor",
+      "ru": "переписывать код без изменения поведения",
+      "example": "I want to refactor this before we add more."
+    },
+    {
+      "verb": "rewrite",
+      "ru": "переписывать",
+      "example": "They rewrote the app from scratch."
+    },
+    {
+      "verb": "simplify",
+      "ru": "упрощать",
+      "example": "Can we simplify this form?"
+    },
+    {
+      "verb": "clean up",
+      "ru": "приводить в порядок",
+      "example": "I cleaned up the old code on Friday."
+    },
+    {
+      "verb": "reuse",
+      "ru": "использовать повторно",
+      "example": "You can reuse the same button everywhere."
+    },
+    {
+      "verb": "automate",
+      "ru": "автоматизировать",
+      "example": "We automated the boring part."
+    },
+    {
+      "verb": "monitor",
+      "ru": "следить, отслеживать",
+      "example": "We monitor the servers day and night."
+    },
+    {
+      "verb": "track",
+      "ru": "отслеживать",
+      "example": "We track every order in real time."
+    },
+    {
+      "verb": "measure",
+      "ru": "измерять",
+      "example": "How do you measure success here?"
+    },
+    {
+      "verb": "analyze",
+      "ru": "анализировать",
+      "example": "She analyzes data for a bank."
+    },
+    {
+      "verb": "compare",
+      "ru": "сравнивать",
+      "example": "Compare the two versions side by side."
+    },
+    {
+      "verb": "handle",
+      "ru": "обрабатывать, справляться",
+      "example": "The server handles a thousand requests a second."
+    },
+    {
+      "verb": "process",
+      "ru": "обрабатывать",
+      "example": "It takes a minute to process the payment."
+    },
+    {
+      "verb": "store",
+      "ru": "хранить",
+      "example": "We don't store passwords as plain text."
+    },
+    {
+      "verb": "back up",
+      "ru": "делать резервную копию",
+      "example": "Back up your data before you update."
+    },
+    {
+      "verb": "restore",
+      "ru": "восстанавливать",
+      "example": "We restored everything from the backup."
+    },
+    {
+      "verb": "recover",
+      "ru": "восстанавливать, приходить в норму",
+      "example": "The system recovered in five minutes."
+    },
+    {
+      "verb": "migrate",
+      "ru": "переносить, мигрировать",
+      "example": "We migrated all our users over the weekend."
+    },
+    {
+      "verb": "move",
+      "ru": "переносить, перемещать",
+      "example": "Let's move this logic to the server."
+    },
+    {
+      "verb": "host",
+      "ru": "размещать, хостить",
+      "example": "We host the site in the cloud."
+    },
+    {
+      "verb": "access",
+      "ru": "получать доступ",
+      "example": "You can access your files from any device."
+    },
+    {
+      "verb": "protect",
+      "ru": "защищать",
+      "example": "This setting protects your account."
+    },
+    {
+      "verb": "encrypt",
+      "ru": "шифровать",
+      "example": "All messages are encrypted."
+    },
+    {
+      "verb": "hack",
+      "ru": "взламывать",
+      "example": "Somebody hacked my old email account."
+    },
+    {
+      "verb": "block",
+      "ru": "блокировать",
+      "example": "This bug is blocking the whole team."
+    },
+    {
+      "verb": "allow",
+      "ru": "разрешать, позволять",
+      "example": "The app allows you to work offline."
+    },
+    {
+      "verb": "enable",
+      "ru": "включать (функцию)",
+      "example": "Enable notifications in the settings."
+    },
+    {
+      "verb": "disable",
+      "ru": "отключать (функцию)",
+      "example": "I disabled the feature until we fix it."
+    },
+    {
+      "verb": "turn on",
+      "ru": "включать",
+      "example": "Turn on your camera, please."
+    },
+    {
+      "verb": "turn off",
+      "ru": "выключать",
+      "example": "Try turning it off and on again."
+    },
+    {
+      "verb": "switch",
+      "ru": "переключать, переходить",
+      "example": "We switched to a new tool last year."
+    },
+    {
+      "verb": "define",
+      "ru": "определять",
+      "example": "Let's define what \"done\" means."
+    },
+    {
+      "verb": "call",
+      "ru": "вызывать, звонить",
+      "example": "This function calls the payment service."
+    },
+    {
+      "verb": "return",
+      "ru": "возвращать",
+      "example": "The function returns an empty list."
+    },
+    {
+      "verb": "pass",
+      "ru": "передавать; проходить (о тестах)",
+      "example": "All the tests passed on the first try."
+    },
+    {
+      "verb": "throw",
+      "ru": "выбрасывать (ошибку)",
+      "example": "It throws an error when the name is empty."
+    },
+    {
+      "verb": "catch",
+      "ru": "ловить, замечать",
+      "example": "We caught the bug before the release."
+    },
+    {
+      "verb": "render",
+      "ru": "отрисовывать",
+      "example": "The page renders twice, and I don't know why."
+    },
+    {
+      "verb": "display",
+      "ru": "показывать, отображать",
+      "example": "The screen displays the wrong price."
+    },
+    {
+      "verb": "filter",
+      "ru": "фильтровать",
+      "example": "You can filter the list by date."
+    },
+    {
+      "verb": "sort",
+      "ru": "сортировать",
+      "example": "Sort the results by price."
+    },
+    {
+      "verb": "assign",
+      "ru": "назначать",
+      "example": "I assigned the task to you."
+    },
+    {
+      "verb": "estimate",
+      "ru": "оценивать (сроки)",
+      "example": "It's hard to estimate this without more details."
+    },
+    {
+      "verb": "prioritize",
+      "ru": "расставлять приоритеты",
+      "example": "We can't do everything, so let's prioritize."
+    },
+    {
+      "verb": "plan",
+      "ru": "планировать",
+      "example": "We plan our work every two weeks."
+    },
+    {
+      "verb": "schedule",
+      "ru": "назначать (на время)",
+      "example": "I'll schedule a call for Monday."
+    },
+    {
+      "verb": "postpone",
+      "ru": "откладывать, переносить",
+      "example": "We postponed the release by a week."
+    },
+    {
+      "verb": "deliver",
+      "ru": "сдавать, поставлять",
+      "example": "We delivered the project on time."
+    },
+    {
+      "verb": "demo",
+      "ru": "показывать (демо)",
+      "example": "I'm demoing the new feature tomorrow."
+    },
+    {
+      "verb": "present",
+      "ru": "представлять, презентовать",
+      "example": "She presented our results to the whole company."
+    },
+    {
+      "verb": "discuss",
+      "ru": "обсуждать",
+      "example": "Let's discuss it at the stand-up."
+    },
+    {
+      "verb": "suggest",
+      "ru": "предлагать",
+      "example": "He suggested a much easier way."
+    },
+    {
+      "verb": "approve",
+      "ru": "одобрять",
+      "example": "My manager approved the plan."
+    },
+    {
+      "verb": "reject",
+      "ru": "отклонять",
+      "example": "The store rejected our app twice."
+    },
+    {
+      "verb": "assume",
+      "ru": "предполагать",
+      "example": "I assumed somebody had tested it."
+    },
+    {
+      "verb": "confirm",
+      "ru": "подтверждать",
+      "example": "Can you confirm that it works now?"
+    },
+    {
+      "verb": "clarify",
+      "ru": "уточнять, прояснять",
+      "example": "Could you clarify the second point?"
+    },
+    {
+      "verb": "document",
+      "ru": "документировать",
+      "example": "Nobody documented this part."
+    },
+    {
+      "verb": "collaborate",
+      "ru": "сотрудничать, работать вместе",
+      "example": "We collaborate with a team in Berlin."
+    },
+    {
+      "verb": "follow up",
+      "ru": "вернуться к вопросу, напомнить",
+      "example": "I'll follow up with them on Thursday."
+    },
+    {
+      "verb": "hire",
+      "ru": "нанимать",
+      "example": "We're hiring two more developers."
+    },
+    {
+      "verb": "interview",
+      "ru": "проводить собеседование",
+      "example": "I interviewed three people this week."
+    },
+    {
+      "verb": "onboard",
+      "ru": "вводить в курс дела (новичка)",
+      "example": "It takes a month to onboard a new developer."
+    },
+    {
+      "verb": "lead",
+      "ru": "руководить, вести",
+      "example": "She leads a team of six."
+    },
+    {
+      "verb": "manage",
+      "ru": "управлять, руководить",
+      "example": "He manages three projects at once."
+    },
+    {
+      "verb": "delegate",
+      "ru": "делегировать, поручать",
+      "example": "Good managers know how to delegate."
+    },
+    {
+      "verb": "resolve",
+      "ru": "решать, закрывать (задачу)",
+      "example": "The issue was resolved in an hour."
+    },
+    {
+      "verb": "reduce",
+      "ru": "сокращать, уменьшать",
+      "example": "We reduced our costs by a third."
+    },
+    {
+      "verb": "generate",
+      "ru": "создавать, генерировать",
+      "example": "The tool generates a report every morning."
+    }
+  ],
+  "everyday": [
+    {
+      "verb": "be",
+      "ru": "быть",
+      "example": "I'm a little tired today."
+    },
+    {
+      "verb": "have",
+      "ru": "иметь",
+      "example": "I have two brothers and a dog."
+    },
+    {
+      "verb": "do",
+      "ru": "делать",
+      "example": "What are you doing tonight?"
+    },
+    {
+      "verb": "go",
+      "ru": "идти, ехать",
+      "example": "Let's go home."
+    },
+    {
+      "verb": "get",
+      "ru": "получать, становиться",
+      "example": "I got a message from my mom."
+    },
+    {
+      "verb": "make",
+      "ru": "делать, создавать",
+      "example": "I'll make some coffee."
+    },
+    {
+      "verb": "say",
+      "ru": "говорить, сказать",
+      "example": "What did you say?"
+    },
+    {
+      "verb": "tell",
+      "ru": "рассказывать, сказать (кому-то)",
+      "example": "Tell me about your weekend."
+    },
+    {
+      "verb": "know",
+      "ru": "знать",
+      "example": "I don't know her name."
+    },
+    {
+      "verb": "think",
+      "ru": "думать",
+      "example": "I think you're right."
+    },
+    {
+      "verb": "want",
+      "ru": "хотеть",
+      "example": "Do you want some tea?"
+    },
+    {
+      "verb": "need",
+      "ru": "нуждаться",
+      "example": "I need a vacation."
+    },
+    {
+      "verb": "like",
+      "ru": "нравиться",
+      "example": "I like your jacket."
+    },
+    {
+      "verb": "love",
+      "ru": "любить",
+      "example": "I love this song."
+    },
+    {
+      "verb": "come",
+      "ru": "приходить, приезжать",
+      "example": "Are you coming to the party?"
+    },
+    {
+      "verb": "take",
+      "ru": "брать, занимать (время)",
+      "example": "Take an umbrella, it's raining."
+    },
+    {
+      "verb": "give",
+      "ru": "давать",
+      "example": "Can you give me a minute?"
+    },
+    {
+      "verb": "see",
+      "ru": "видеть",
+      "example": "I saw him at the store yesterday."
+    },
+    {
+      "verb": "look",
+      "ru": "смотреть, выглядеть",
+      "example": "You look great today."
+    },
+    {
+      "verb": "watch",
+      "ru": "смотреть (фильм), наблюдать",
+      "example": "We watched a movie last night."
+    },
+    {
+      "verb": "hear",
+      "ru": "слышать",
+      "example": "Sorry, I can't hear you."
+    },
+    {
+      "verb": "listen",
+      "ru": "слушать",
+      "example": "I listen to music on the bus."
+    },
+    {
+      "verb": "talk",
+      "ru": "разговаривать",
+      "example": "We talked for two hours."
+    },
+    {
+      "verb": "speak",
+      "ru": "говорить",
+      "example": "Do you speak Spanish?"
+    },
+    {
+      "verb": "ask",
+      "ru": "спрашивать, просить",
+      "example": "Can I ask you something?"
+    },
+    {
+      "verb": "answer",
+      "ru": "отвечать",
+      "example": "She never answers her phone."
+    },
+    {
+      "verb": "use",
+      "ru": "использовать",
+      "example": "Can I use your charger?"
+    },
+    {
+      "verb": "try",
+      "ru": "пробовать, пытаться",
+      "example": "Try this soup, it's amazing."
+    },
+    {
+      "verb": "help",
+      "ru": "помогать",
+      "example": "Can you help me with these bags?"
+    },
+    {
+      "verb": "put",
+      "ru": "класть, ставить",
+      "example": "Put your keys on the table."
+    },
+    {
+      "verb": "keep",
+      "ru": "хранить, оставлять",
+      "example": "You can keep the change."
+    },
+    {
+      "verb": "let",
+      "ru": "позволять",
+      "example": "Let me think about it."
+    },
+    {
+      "verb": "leave",
+      "ru": "уходить, оставлять",
+      "example": "I left my phone at home."
+    },
+    {
+      "verb": "stay",
+      "ru": "оставаться",
+      "example": "We stayed at a small hotel."
+    },
+    {
+      "verb": "start",
+      "ru": "начинать",
+      "example": "The movie starts at eight."
+    },
+    {
+      "verb": "stop",
+      "ru": "останавливаться, прекращать",
+      "example": "It finally stopped raining."
+    },
+    {
+      "verb": "finish",
+      "ru": "заканчивать",
+      "example": "I finished the book last night."
+    },
+    {
+      "verb": "feel",
+      "ru": "чувствовать",
+      "example": "I feel much better now."
+    },
+    {
+      "verb": "become",
+      "ru": "становиться",
+      "example": "We became friends in college."
+    },
+    {
+      "verb": "seem",
+      "ru": "казаться",
+      "example": "He seems like a nice guy."
+    },
+    {
+      "verb": "mean",
+      "ru": "значить, иметь в виду",
+      "example": "What does this word mean?"
+    },
+    {
+      "verb": "understand",
+      "ru": "понимать",
+      "example": "I understand how you feel."
+    },
+    {
+      "verb": "remember",
+      "ru": "помнить",
+      "example": "Do you remember our first day?"
+    },
+    {
+      "verb": "forget",
+      "ru": "забывать",
+      "example": "I forgot her birthday again."
+    },
+    {
+      "verb": "believe",
+      "ru": "верить, полагать",
+      "example": "I can't believe it's already December."
+    },
+    {
+      "verb": "hope",
+      "ru": "надеяться",
+      "example": "I hope you feel better soon."
+    },
+    {
+      "verb": "guess",
+      "ru": "предполагать, угадывать",
+      "example": "I guess we should go."
+    },
+    {
+      "verb": "wonder",
+      "ru": "задаваться вопросом",
+      "example": "I wonder where he is now."
+    },
+    {
+      "verb": "decide",
+      "ru": "решать, принимать решение",
+      "example": "We decided to stay home."
+    },
+    {
+      "verb": "choose",
+      "ru": "выбирать",
+      "example": "It's hard to choose just one."
+    },
+    {
+      "verb": "wait",
+      "ru": "ждать",
+      "example": "Wait for me by the door."
+    },
+    {
+      "verb": "meet",
+      "ru": "встречать, знакомиться",
+      "example": "We met at work five years ago."
+    },
+    {
+      "verb": "bring",
+      "ru": "приносить",
+      "example": "Bring something warm to wear."
+    },
+    {
+      "verb": "buy",
+      "ru": "покупать",
+      "example": "I bought new shoes yesterday."
+    },
+    {
+      "verb": "pay",
+      "ru": "платить",
+      "example": "Let me pay for dinner."
+    },
+    {
+      "verb": "spend",
+      "ru": "тратить, проводить (время)",
+      "example": "I spent the whole day in bed."
+    },
+    {
+      "verb": "cost",
+      "ru": "стоить",
+      "example": "How much does it cost?"
+    },
+    {
+      "verb": "sell",
+      "ru": "продавать",
+      "example": "They sold their house last year."
+    },
+    {
+      "verb": "eat",
+      "ru": "есть",
+      "example": "We usually eat at seven."
+    },
+    {
+      "verb": "drink",
+      "ru": "пить",
+      "example": "I drink too much coffee."
+    },
+    {
+      "verb": "cook",
+      "ru": "готовить (еду)",
+      "example": "My dad cooks on Sundays."
+    },
+    {
+      "verb": "order",
+      "ru": "заказывать",
+      "example": "Let's order a pizza."
+    },
+    {
+      "verb": "sleep",
+      "ru": "спать",
+      "example": "I didn't sleep well."
+    },
+    {
+      "verb": "wake up",
+      "ru": "просыпаться",
+      "example": "I woke up at six."
+    },
+    {
+      "verb": "get up",
+      "ru": "вставать",
+      "example": "I don't want to get up."
+    },
+    {
+      "verb": "sit",
+      "ru": "сидеть",
+      "example": "Can I sit here?"
+    },
+    {
+      "verb": "stand",
+      "ru": "стоять",
+      "example": "We stood in line for an hour."
+    },
+    {
+      "verb": "walk",
+      "ru": "ходить пешком",
+      "example": "I walk to work every day."
+    },
+    {
+      "verb": "drive",
+      "ru": "водить, ехать на машине",
+      "example": "She drives to work."
+    },
+    {
+      "verb": "live",
+      "ru": "жить",
+      "example": "I live near the park."
+    },
+    {
+      "verb": "work out",
+      "ru": "тренироваться",
+      "example": "I work out three times a week."
+    },
+    {
+      "verb": "play",
+      "ru": "играть",
+      "example": "The kids are playing outside."
+    },
+    {
+      "verb": "read",
+      "ru": "читать",
+      "example": "I read before bed."
+    },
+    {
+      "verb": "learn",
+      "ru": "учиться, узнавать",
+      "example": "I'm learning to play the guitar."
+    },
+    {
+      "verb": "study",
+      "ru": "учиться, изучать",
+      "example": "He's studying for a big test."
+    },
+    {
+      "verb": "teach",
+      "ru": "учить, преподавать",
+      "example": "My sister teaches math."
+    },
+    {
+      "verb": "show",
+      "ru": "показывать",
+      "example": "Show me your new place."
+    },
+    {
+      "verb": "open",
+      "ru": "открывать",
+      "example": "Can you open the window?"
+    },
+    {
+      "verb": "close",
+      "ru": "закрывать",
+      "example": "The store closes at nine."
+    },
+    {
+      "verb": "wear",
+      "ru": "носить (одежду)",
+      "example": "What are you wearing to the wedding?"
+    },
+    {
+      "verb": "wash",
+      "ru": "мыть, стирать",
+      "example": "I need to wash my car."
+    },
+    {
+      "verb": "clean",
+      "ru": "убирать, чистить",
+      "example": "We clean the apartment on Saturdays."
+    },
+    {
+      "verb": "lose",
+      "ru": "терять, проигрывать",
+      "example": "I lost my keys again."
+    },
+    {
+      "verb": "win",
+      "ru": "выигрывать",
+      "example": "Our team won last night."
+    },
+    {
+      "verb": "happen",
+      "ru": "происходить",
+      "example": "What happened to your hand?"
+    },
+    {
+      "verb": "grow up",
+      "ru": "вырастать",
+      "example": "I grew up in a small town."
+    },
+    {
+      "verb": "call back",
+      "ru": "перезвонить",
+      "example": "I'll call you back in ten minutes."
+    },
+    {
+      "verb": "pick up",
+      "ru": "забирать, поднимать",
+      "example": "I'll pick you up at seven."
+    },
+    {
+      "verb": "come back",
+      "ru": "возвращаться",
+      "example": "When are you coming back?"
+    },
+    {
+      "verb": "go out",
+      "ru": "выходить, идти развлекаться",
+      "example": "Do you want to go out tonight?"
+    },
+    {
+      "verb": "hang out",
+      "ru": "проводить время вместе",
+      "example": "We just hung out at my place."
+    },
+    {
+      "verb": "get along",
+      "ru": "ладить",
+      "example": "I get along with my neighbors."
+    },
+    {
+      "verb": "give up",
+      "ru": "сдаваться, бросать",
+      "example": "Don't give up now."
+    },
+    {
+      "verb": "look for",
+      "ru": "искать",
+      "example": "I'm looking for my glasses."
+    },
+    {
+      "verb": "look forward to",
+      "ru": "ждать с нетерпением",
+      "example": "I'm looking forward to the weekend."
+    },
+    {
+      "verb": "find out",
+      "ru": "узнавать, выяснять",
+      "example": "I just found out about it."
+    },
+    {
+      "verb": "turn out",
+      "ru": "оказываться",
+      "example": "It turned out to be a great day."
+    },
+    {
+      "verb": "end up",
+      "ru": "в итоге оказаться",
+      "example": "We ended up staying till midnight."
+    },
+    {
+      "verb": "run into",
+      "ru": "случайно встретить",
+      "example": "I ran into my old teacher."
+    },
+    {
+      "verb": "run out of",
+      "ru": "заканчиваться (о запасах)",
+      "example": "We ran out of milk."
+    },
+    {
+      "verb": "deal with",
+      "ru": "разбираться, иметь дело с",
+      "example": "I'll deal with it tomorrow."
+    },
+    {
+      "verb": "put off",
+      "ru": "откладывать",
+      "example": "Stop putting off your visit to the dentist."
+    },
+    {
+      "verb": "calm down",
+      "ru": "успокаиваться",
+      "example": "Calm down and tell me everything."
+    },
+    {
+      "verb": "show up",
+      "ru": "появляться, приходить",
+      "example": "He showed up an hour late."
+    },
+    {
+      "verb": "throw away",
+      "ru": "выбрасывать",
+      "example": "Don't throw away the box."
+    },
+    {
+      "verb": "agree",
+      "ru": "соглашаться",
+      "example": "I agree with you."
+    },
+    {
+      "verb": "disagree",
+      "ru": "не соглашаться",
+      "example": "We disagree about almost everything."
+    },
+    {
+      "verb": "argue",
+      "ru": "спорить, ругаться",
+      "example": "They argue about money all the time."
+    },
+    {
+      "verb": "explain",
+      "ru": "объяснять",
+      "example": "Can you explain it one more time?"
+    },
+    {
+      "verb": "promise",
+      "ru": "обещать",
+      "example": "You promised to call me."
+    },
+    {
+      "verb": "invite",
+      "ru": "приглашать",
+      "example": "She invited us to dinner."
+    },
+    {
+      "verb": "visit",
+      "ru": "навещать, посещать",
+      "example": "We're visiting my parents this weekend."
+    },
+    {
+      "verb": "travel",
+      "ru": "путешествовать",
+      "example": "I want to travel more."
+    },
+    {
+      "verb": "miss",
+      "ru": "скучать; пропускать, опаздывать",
+      "example": "I miss my old friends."
+    },
+    {
+      "verb": "enjoy",
+      "ru": "получать удовольствие",
+      "example": "Did you enjoy the concert?"
+    },
+    {
+      "verb": "laugh",
+      "ru": "смеяться",
+      "example": "He always makes me laugh."
+    },
+    {
+      "verb": "smile",
+      "ru": "улыбаться",
+      "example": "She smiled and waved at me."
+    },
+    {
+      "verb": "cry",
+      "ru": "плакать",
+      "example": "I cry at every wedding."
+    },
+    {
+      "verb": "worry",
+      "ru": "волноваться",
+      "example": "Don't worry, it's fine."
+    },
+    {
+      "verb": "care",
+      "ru": "заботиться, быть небезразличным",
+      "example": "I don't care what they think."
+    },
+    {
+      "verb": "hate",
+      "ru": "ненавидеть",
+      "example": "I hate getting up early."
+    },
+    {
+      "verb": "prefer",
+      "ru": "предпочитать",
+      "example": "I prefer tea to coffee."
+    },
+    {
+      "verb": "expect",
+      "ru": "ожидать",
+      "example": "I didn't expect to see you here."
+    },
+    {
+      "verb": "notice",
+      "ru": "замечать",
+      "example": "Did you notice her new haircut?"
+    },
+    {
+      "verb": "realize",
+      "ru": "осознавать, понимать",
+      "example": "I realized I was on the wrong bus."
+    },
+    {
+      "verb": "recognize",
+      "ru": "узнавать (в лицо)",
+      "example": "I didn't recognize you with a beard."
+    },
+    {
+      "verb": "complain",
+      "ru": "жаловаться",
+      "example": "He complains about everything."
+    },
+    {
+      "verb": "apologize",
+      "ru": "извиняться",
+      "example": "I called her to apologize."
+    },
+    {
+      "verb": "forgive",
+      "ru": "прощать",
+      "example": "I forgave him a long time ago."
+    },
+    {
+      "verb": "thank",
+      "ru": "благодарить",
+      "example": "I want to thank you for your help."
+    },
+    {
+      "verb": "borrow",
+      "ru": "брать взаймы",
+      "example": "Can I borrow your pen?"
+    },
+    {
+      "verb": "lend",
+      "ru": "давать взаймы",
+      "example": "She lent me fifty dollars."
+    },
+    {
+      "verb": "save up",
+      "ru": "копить",
+      "example": "We're saving up for a car."
+    },
+    {
+      "verb": "earn",
+      "ru": "зарабатывать",
+      "example": "He earns more than I do."
+    },
+    {
+      "verb": "afford",
+      "ru": "позволить себе",
+      "example": "I can't afford a new phone."
+    },
+    {
+      "verb": "waste",
+      "ru": "тратить впустую",
+      "example": "We wasted the whole morning."
+    },
+    {
+      "verb": "hurry",
+      "ru": "спешить",
+      "example": "Hurry up, we're late."
+    },
+    {
+      "verb": "relax",
+      "ru": "отдыхать, расслабляться",
+      "example": "I just want to relax this weekend."
+    },
+    {
+      "verb": "rest",
+      "ru": "отдыхать",
+      "example": "You should rest for a few days."
+    },
+    {
+      "verb": "hurt",
+      "ru": "болеть, причинять боль",
+      "example": "My back hurts."
+    },
+    {
+      "verb": "fall",
+      "ru": "падать",
+      "example": "I fell on the ice this morning."
+    },
+    {
+      "verb": "carry",
+      "ru": "нести",
+      "example": "Can you carry this box for me?"
+    },
+    {
+      "verb": "hold",
+      "ru": "держать",
+      "example": "Hold my bag for a second."
+    },
+    {
+      "verb": "cut",
+      "ru": "резать",
+      "example": "Cut the bread into small pieces."
+    },
+    {
+      "verb": "rent",
+      "ru": "снимать, арендовать",
+      "example": "We rent a small apartment downtown."
+    },
+    {
+      "verb": "marry",
+      "ru": "жениться, выходить замуж",
+      "example": "She married her best friend."
+    },
+    {
+      "verb": "join",
+      "ru": "присоединяться",
+      "example": "Do you want to join us for lunch?"
+    },
+    {
+      "verb": "follow",
+      "ru": "следовать, идти за",
+      "example": "Follow me, I know the way."
+    },
+    {
+      "verb": "avoid",
+      "ru": "избегать",
+      "example": "I try to avoid sugar."
+    },
+    {
+      "verb": "quit",
+      "ru": "бросать, увольняться",
+      "example": "He quit smoking last year."
+    },
+    {
+      "verb": "manage to",
+      "ru": "суметь",
+      "example": "I managed to get the last two tickets."
+    },
+    {
+      "verb": "depend on",
+      "ru": "зависеть от",
+      "example": "It depends on the weather."
+    },
+    {
+      "verb": "get used to",
+      "ru": "привыкать",
+      "example": "You'll get used to the cold."
+    },
+    {
+      "verb": "imagine",
+      "ru": "представлять",
+      "example": "Imagine living by the ocean."
+    },
+    {
+      "verb": "dream",
+      "ru": "мечтать, видеть сны",
+      "example": "I dreamed about my grandmother last night."
+    },
+    {
+      "verb": "matter",
+      "ru": "иметь значение",
+      "example": "It doesn't matter who started it."
+    },
+    {
+      "verb": "arrive",
+      "ru": "прибывать, приезжать",
+      "example": "We arrived at the airport too early."
+    },
+    {
+      "verb": "trust",
+      "ru": "доверять",
+      "example": "You can trust her, she's my best friend."
+    },
+    {
+      "verb": "move in",
+      "ru": "въезжать, переезжать в",
+      "example": "Our new neighbors moved in yesterday."
+    },
+    {
+      "verb": "reply",
+      "ru": "отвечать (на сообщение)",
+      "example": "He still hasn't replied to my text."
+    }
+  ]
+}

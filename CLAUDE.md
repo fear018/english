@@ -2,7 +2,7 @@
 
 Static web site for reading English (B1 to C1), published on GitHub Pages
 (https://fear018.github.io/english/): graded stories with a precomputed Russian translation of
-every word and sentence, a Words tab (Oxford 5000 → stories) and a Grammar tab (CEFR-J grammar
+every word and sentence, a Words tab (Oxford 5000 → stories), a Verbs tab and a Grammar tab (CEFR-J grammar
 profile → stories). No server and no database: the site reads JSON files built from
 `curriculum/` and `data/profiles`. Only the content scripts call an AI model. It started as a
 speaking trainer ([docs/PLAN.md](docs/PLAN.md) is that original spec, kept for history).
@@ -108,7 +108,9 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
   `index.html` so deep links work, and each tab has its own copy (`words.html`, …) so it is served with status 200; the router uses `import.meta.env.BASE_URL` as basename.
 - **Data versions**: `dataUrl` adds `?v=<build>` (set in `vite.config.ts`), so a new build never reads
   data files of an older one from the browser cache.
-- **Web**: five tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,
+- **Verbs** (`curriculum/verbs.json`, shared `verbListSchema`, by hand): IT verbs, then everyday ones,
+  each with a translation and one example, in the order shown on the Verbs tab.
+- **Web**: six tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,
   then 4 topic blocks sorted by `priorityRank`). Storytelling = first-person monologues with an opinion, models
   for speaking (unit 22), and IT Stories = the tech company serial (unit 21): both in story
   `order`, same page and reader. "Next up" = first story not marked read; marks in

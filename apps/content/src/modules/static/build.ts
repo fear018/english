@@ -13,6 +13,7 @@ import {
   type StoryTranslation,
   type StoryUsefulnessFile,
   type UnitFile,
+  type VerbList,
   type WordListResponse,
   type WordShard,
 } from '@engt/shared';
@@ -38,6 +39,7 @@ export interface StaticInput {
   /** CEFR-J / Octanove rows (levels of the other words). */
   profile: WordlistRow[];
   grammarItems: GrammarProfileItem[];
+  verbs: VerbList;
 }
 
 /** Lowest level per single word. */
@@ -170,6 +172,9 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
     shards.set(path, shard);
   }
   for (const [path, shard] of shards) files.set(path, shard);
+
+  /* ---------- Verbs ---------- */
+  files.set(STATIC_PATHS.verbs, input.verbs);
 
   /* ---------- Grammar ---------- */
   const uses = new Map<string, LibraryStoryRef[]>();

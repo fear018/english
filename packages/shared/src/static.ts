@@ -22,6 +22,7 @@ export const STATIC_PATHS = {
   story: (id: string) => `stories/${id}.json`,
   words: 'words.json',
   wordShard: (word: string) => `words/${wordShardKey(word)}.json`,
+  verbs: 'verbs.json',
   grammar: 'grammar.json',
   grammarItem: (code: string) => `grammar/${grammarFileKey(code)}.json`,
 } as const;

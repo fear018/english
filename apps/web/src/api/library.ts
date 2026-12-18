@@ -2,6 +2,7 @@ import {
   grammarDetailSchema,
   grammarListResponseSchema,
   STATIC_PATHS,
+  verbListSchema,
   wordListResponseSchema,
   wordShardSchema,
   type WordDetail,
@@ -23,6 +24,13 @@ export function useWordDetail(word: string, enabled: boolean) {
     enabled,
     queryFn: ({ signal }) => loadData(STATIC_PATHS.wordShard(key), wordShardSchema, signal),
     select: (shard): WordDetail => ({ word: key, stories: shard[key] ?? [] }),
+  });
+}
+
+export function useVerbs() {
+  return useQuery({
+    queryKey: ['verbs'],
+    queryFn: ({ signal }) => loadData(STATIC_PATHS.verbs, verbListSchema, signal),
   });
 }
 

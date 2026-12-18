@@ -5,3 +5,4 @@ export * from './stories.js';
 export * from './sentences.js';
 export * from './library.js';
 export * from './static.js';
+export * from './verbs.js';

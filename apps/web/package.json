@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "pnpm --filter @engt/content static:export && vite",
-    "build": "pnpm --filter @engt/content static:export && vite build && node -e \"for (const p of ['404','stories','storytelling','it-stories','words','grammar']) require('node:fs').copyFileSync('dist/index.html','dist/'+p+'.html')\"",
+    "build": "pnpm --filter @engt/content static:export && vite build && node -e \"for (const p of ['404','stories','storytelling','it-stories','words','verbs','grammar']) require('node:fs').copyFileSync('dist/index.html','dist/'+p+'.html')\"",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
