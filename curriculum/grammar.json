@@ -401,7 +401,7 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "**Past Simple (I did)** используется для действий, которые **произошли и закончились в прошлом** (вчера, на прошлой неделе, год назад и т.д.). Здесь важен факт, а не процесс: действие завершено. В вопросах и отрицаниях используем **did / didn’t + глагол без изменений**."
+          "text": "**Past Simple (I did)** используется для действий, которые **произошли и закончились в прошлом** (вчера, на прошлой неделе, год назад и т.д.). Здесь важен факт, а не процесс: действие завершено. В вопросах и отрицаниях используем **did / didn’t + глагол без изменений**. Исключение — **was / were**: с ними did не нужен (Were you at home? I wasn’t ready)."
         },
         {
           "kind": "list",
@@ -1091,6 +1091,18 @@
       "section": "Questions and reported speech",
       "priority": "high",
       "blocks": [
+        {
+          "kind": "text",
+          "text": "📌 структура: **(вопросительное слово) + вспомогательный глагол + кто + глагол**"
+        },
+        {
+          "kind": "text",
+          "text": "👉 Если **who / what / which** — подлежащее (кто? что? сделало действие), **do / does / did не нужен**: Who called you? — Кто тебе звонил?"
+        },
+        {
+          "kind": "text",
+          "text": "👉 Если спрашиваем о дополнении (кому? кого?), **do / does / did нужен**: Who did you call? — Кому ты звонил?"
+        },
         {
           "kind": "list",
           "items": [
@@ -2365,7 +2377,7 @@
         },
         {
           "kind": "text",
-          "text": "👉 **must** = мнение / рекомендация"
+          "text": "👉 **must** = сильная необходимость, часто по мнению самого говорящего"
         },
         {
           "kind": "list",
@@ -3501,7 +3513,7 @@
         },
         {
           "kind": "text",
-          "text": "⚠️ На практике с **When + Present Perfect** нужно быть осторожным. Носители чаще говорят:"
+          "text": "⚠️ В обычном вопросе «когда это произошло?» **When + Present Perfect** — ошибка. Нужен **Past Simple**:"
         },
         {
           "kind": "list",
@@ -4775,6 +4787,10 @@
           "kind": "heading",
           "level": 3,
           "text": "Much + неисчисляемое"
+        },
+        {
+          "kind": "text",
+          "text": "⚠️ **Much** — в основном в вопросах и отрицаниях. В утверждениях обычно говорят **a lot of**: I have a lot of work."
         },
         {
           "kind": "list",
@@ -8099,11 +8115,11 @@
             },
             {
               "text": "We could see the mountains",
-              "ru": "Мы могли видеть горы"
+              "ru": "Нам были видны горы"
             },
             {
               "text": "I couldn’t hear you",
-              "ru": "Я не мог тебя услышать"
+              "ru": "Я тебя не слышал"
             },
             {
               "text": "Could you help me?",
@@ -8127,6 +8143,10 @@
         {
           "kind": "text",
           "text": "👉 **was able to / managed to** = получилось в конкретной ситуации"
+        },
+        {
+          "kind": "text",
+          "text": "👉 Исключения: с **see, hear, feel** и в отрицании (**couldn’t**) could подходит и для конкретной ситуации: I could hear a noise, I couldn’t open the door"
         },
         {
           "kind": "list",
@@ -8184,7 +8204,7 @@
           "items": [
             {
               "text": "I could hear a noise",
-              "ru": "Я мог слышать шум"
+              "ru": "Я слышал шум"
             },
             {
               "text": "We could go to the cinema",
@@ -9061,7 +9081,7 @@
         },
         {
           "kind": "text",
-          "text": "Для коротких слов (обычно 1 слог)."
+          "text": "Для коротких слов (1 слог) и слов на **-y**."
         },
         {
           "kind": "list",
@@ -9087,7 +9107,7 @@
         },
         {
           "kind": "text",
-          "text": "Для длинных слов (2+ слога)."
+          "text": "Для слов из 3+ слогов и большинства слов из 2 слогов. Но некоторые слова из 2 слогов берут **-er**: quiet → quieter, simple → simpler, narrow → narrower."
         },
         {
           "kind": "list",
@@ -9875,6 +9895,23 @@
         {
           "kind": "text",
           "text": "**enjoy, mind, suggest, stop, finish, avoid, consider, admit, deny, imagine, recommend -** то почти автоматически ставь после него **-ing**, а не **to + verb**. Это одна из самых частых конструкций в разговорном английском."
+        },
+        {
+          "kind": "text",
+          "text": "⚠️ **stop doing** = перестать делать, **stop to do** = остановиться, чтобы сделать."
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "text": "He stopped smoking.",
+              "ru": "Он бросил курить."
+            },
+            {
+              "text": "He stopped to smoke.",
+              "ru": "Он остановился, чтобы покурить."
+            }
+          ]
         }
       ]
     },
@@ -11087,7 +11124,7 @@
         },
         {
           "kind": "text",
-          "text": "Используется с существительными во множественном числе."
+          "text": "Используется с существительными во множественном числе и с неисчисляемыми (some water, some money)."
         },
         {
           "kind": "list",
@@ -12514,7 +12551,7 @@
           "items": [
             {
               "text": "I care about my family.",
-              "ru": "Я забочусь о своей семье."
+              "ru": "Моя семья для меня важна."
             },
             {
               "text": "She cares about her work.",
@@ -12966,7 +13003,7 @@
             },
             {
               "text": "She might be working",
-              "ru": "Она может работать"
+              "ru": "Возможно, она сейчас работает"
             },
             {
               "text": "They may come later",
@@ -13153,7 +13190,7 @@
             },
             {
               "text": "She might be working",
-              "ru": "Она может сейчас работать"
+              "ru": "Возможно, она сейчас работает"
             },
             {
               "text": "They may be watching TV",
@@ -14239,7 +14276,7 @@
         },
         {
           "kind": "text",
-          "text": "Эта конструкция используется, чтобы спросить **как долго длится действие, которое началось в прошлом и продолжается сейчас**. Обычно используется **Present Perfect Continuous (have been doing)** для процессов и **Present Perfect (have done)** для состояний (know, have, live). Часто с **for / since**."
+          "text": "Эта конструкция используется, чтобы спросить **как долго длится действие, которое началось в прошлом и продолжается сейчас**. Обычно используется **Present Perfect Continuous (have been doing)** для процессов и **Present Perfect (have done)** для состояний (know, have, be). С **live** и **work** можно оба варианта: I have lived here / I have been living here for years. Часто с **for / since**."
         },
         {
           "kind": "list",
@@ -14502,6 +14539,31 @@
         {
           "kind": "text",
           "text": "**Структура** 👉 **He said (that) + предложение that можно не говорить**"
+        },
+        {
+          "kind": "text",
+          "text": "👉 Если **said / told** в прошлом, время обычно сдвигается на шаг назад:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "text": "am / is → **was**, are → **were**"
+            },
+            {
+              "text": "do / does → **did** (want → wanted)"
+            },
+            {
+              "text": "have / has done → **had done**"
+            },
+            {
+              "text": "will → **would**, can → **could**"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "👉 Если это верно и сейчас, время можно не менять: He said his job is interesting."
         },
         {
           "kind": "list",
@@ -15123,11 +15185,28 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "-ing = какой предмет/ситуация - Описывает причину чувства."
+          "text": "-ing = какой предмет/ситуация/человек - Описывает причину чувства."
         },
         {
           "kind": "text",
           "text": "-ed = как чувствует себя человек - Описывает эмоцию человека."
+        },
+        {
+          "kind": "text",
+          "text": "⚠️ **-ing** бывает и о человеке, если он вызывает эмоцию у других:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "text": "He is **boring**.",
+              "ru": "Он скучный (с ним скучно)."
+            },
+            {
+              "text": "He is **bored**.",
+              "ru": "Ему скучно."
+            }
+          ]
         },
         {
           "kind": "heading",
@@ -15621,7 +15700,7 @@
         {
           "kind": "heading",
           "level": 3,
-          "text": "Too = слишком много"
+          "text": "Too = слишком"
         },
         {
           "kind": "list",
@@ -16462,7 +16541,7 @@
             },
             {
               "text": "I wish I had more time",
-              "ru": "Жаль, что у меня нет времени"
+              "ru": "Жаль, что у меня мало времени"
             },
             {
               "text": "I wish I were rich",
@@ -16754,7 +16833,7 @@
         },
         {
           "kind": "text",
-          "text": "Что произошло? - Здесь главный герой — результат действия."
+          "text": "Что произошло? - Здесь главный герой — объект действия (то, с чем что-то сделали)."
         },
         {
           "kind": "list",
@@ -16789,8 +16868,8 @@
           "kind": "list",
           "items": [
             {
-              "text": "**Active** - Somebody stole my phone.",
-              "ru": "Кто-то украл мой телефон. - **Здесь важен вор.**"
+              "text": "**Active** - Tom stole my phone.",
+              "ru": "Том украл мой телефон. - **Здесь важен Том: кто это сделал.**"
             }
           ]
         },
@@ -16809,7 +16888,7 @@
         },
         {
           "kind": "text",
-          "text": "Времена вообще не важны - Меняется только время глагола **be**."
+          "text": "Время показывает глагол **be** - Меняется только он, **V3** остаётся без изменений."
         },
         {
           "kind": "heading",
@@ -17187,7 +17266,7 @@
         },
         {
           "kind": "text",
-          "text": "👉 значение: **было возможно в прошлом, но не произошло**"
+          "text": "👉 значение: **было возможно в прошлом, но не произошло**. Второе значение: **возможно, произошло** (= might have): He could have left — Возможно, он ушёл"
         },
         {
           "kind": "list",
@@ -17225,7 +17304,7 @@
         },
         {
           "kind": "text",
-          "text": "👉 couldn’t = не мог (сейчас или в прошлом)"
+          "text": "👉 couldn’t = не мог (в прошлом). Про «сейчас» обычно говорим **can’t**"
         },
         {
           "kind": "list",
@@ -19129,14 +19208,14 @@
         {
           "kind": "heading",
           "level": 3,
-          "text": "look out = выглянуть наружу"
+          "text": "look out = выглянуть, посмотреть наружу"
         },
         {
           "kind": "list",
           "items": [
             {
               "text": "He looked out of the window.",
-              "ru": "Он выглянул из окна."
+              "ru": "Он посмотрел в окно."
             },
             {
               "text": "She looked out and waved.",
@@ -19442,7 +19521,7 @@
             },
             {
               "text": "He looked out of the window.",
-              "ru": "Он выглянул из окна."
+              "ru": "Он посмотрел в окно."
             },
             {
               "text": "We checked out this morning.",
@@ -21186,7 +21265,7 @@
         },
         {
           "kind": "text",
-          "text": "После **would mind** всегда используется **-ing**. Формула - **would mind doing.** Примеры"
+          "text": "После **would mind** глагол ставим с **-ing**, а не с **to**. Формула - **would mind doing.** Если действие делаю я: **Would you mind if I opened the window?** — Вы не против, если я открою окно? Примеры"
         },
         {
           "kind": "list",
@@ -21383,7 +21462,7 @@
         },
         {
           "kind": "text",
-          "text": "**Лайфхак -** remember doing ➡️ действие уже произошло, remember to do ➡️ действие ещё нужно выполнить"
+          "text": "**Лайфхак -** remember doing ➡️ действие уже произошло, remember to do ➡️ сначала вспомнил, потом сделал"
         },
         {
           "kind": "heading",
@@ -25321,7 +25400,7 @@
         },
         {
           "kind": "text",
-          "text": "**none** = ни одного / ничего - Используется без существительного."
+          "text": "**none** = ни одного / нисколько - Используется без существительного. «Ничего» = **nothing**."
         },
         {
           "kind": "list",
@@ -25897,7 +25976,7 @@
         {
           "kind": "heading",
           "level": 3,
-          "text": "После местоимений обязательно OF"
+          "text": "Перед местоимениями (us / you / them) обязательно OF"
         },
         {
           "kind": "list",
@@ -25999,7 +26078,7 @@
         },
         {
           "kind": "text",
-          "text": "👉 **another + единственное число**"
+          "text": "👉 **another + единственное число**. С количеством можно и множественное: another two weeks, another ten minutes"
         },
         {
           "kind": "list",
@@ -26029,7 +26108,7 @@
         },
         {
           "kind": "text",
-          "text": "👉 **other + множественное число**"
+          "text": "👉 **other + множественное число** или неисчисляемое: other information"
         },
         {
           "kind": "list",
@@ -26830,7 +26909,7 @@
         },
         {
           "kind": "text",
-          "text": "⚠️ После us / you / them всегда нужен **of**:"
+          "text": "⚠️ Перед us / you / them всегда нужен **of**:"
         },
         {
           "kind": "list",
@@ -27094,7 +27173,7 @@
         },
         {
           "kind": "text",
-          "text": "Для частоты используем только **every**:"
+          "text": "Для частоты обычно используем **every** (each day тоже говорят, но реже):"
         },
         {
           "kind": "list",
@@ -28365,7 +28444,7 @@
         },
         {
           "kind": "text",
-          "text": "🇺🇸 В Америке обычно говорят **pretty** или **kind of**: It’s pretty good. **Rather** и **fairly** звучат формальнее."
+          "text": "🇺🇸 В Америке **quite good** чаще значит «очень хороший», а не «довольно». Для «довольно» обычно говорят **pretty** или **kind of**: It’s pretty good. **Rather** и **fairly** звучат формальнее."
         }
       ]
     },
@@ -28682,6 +28761,10 @@
         {
           "kind": "text",
           "text": "Используем **as**, когда есть **subject + verb**."
+        },
+        {
+          "kind": "text",
+          "text": "⚠️ В разговорной речи перед предложением часто ставят и **like**: Like I said… = As I said… Вариант с **as** формальнее."
         },
         {
           "kind": "list",
@@ -29838,7 +29921,7 @@
           "items": [
             {
               "text": "Wait till I come back.",
-              "ru": "Подожди, пока я вернусь."
+              "ru": "Подожди, пока я не вернусь."
             },
             {
               "text": "Stay here till tomorrow.",
@@ -29938,7 +30021,7 @@
         },
         {
           "kind": "text",
-          "text": "Можно заменить **by the time** на:"
+          "text": "**By the time** + предложение (by the time I arrived). **By then / by that time** = «к тому времени», стоят сами по себе, без предложения после них:"
         },
         {
           "kind": "list",
@@ -31091,15 +31174,15 @@
           "items": [
             {
               "text": "**Just as I sat down**, the phone rang.",
-              "ru": "Как только я сел, телефон зазвонил."
+              "ru": "В тот самый момент, когда я сел, зазвонил телефон."
             },
             {
               "text": "**Just as we arrived**, it started raining.",
-              "ru": "Как только мы приехали, начался дождь."
+              "ru": "Как раз когда мы приехали, начался дождь."
             },
             {
               "text": "**Just as she opened the window**, a bird flew in.",
-              "ru": "Как только она открыла окно, влетела птица."
+              "ru": "В тот самый момент, когда она открыла окно, влетела птица."
             },
             {
               "text": "**Just as I was leaving**, my boss called me.",
@@ -31107,7 +31190,7 @@
             },
             {
               "text": "**Just as the film ended**, the power went out.",
-              "ru": "Как только фильм закончился, отключилось электричество."
+              "ru": "Как раз когда фильм закончился, отключилось электричество."
             }
           ]
         },
@@ -31965,7 +32048,11 @@
         {
           "kind": "heading",
           "level": 3,
-          "text": "IN THE END = в итоге, в конечном счёте, наконец"
+          "text": "IN THE END = в итоге, в конечном счёте"
+        },
+        {
+          "kind": "text",
+          "text": "⚠️ «Наконец-то» = **finally / at last**, а не in the end."
         },
         {
           "kind": "text",
@@ -34734,7 +34821,7 @@
         },
         {
           "kind": "text",
-          "text": "❌ remind me of the meeting ✅ remind me about the meeting"
+          "text": "⚠️ Напомнить о деле — обычно **about**: remind me about the meeting"
         },
         {
           "kind": "text",
@@ -35974,7 +36061,7 @@
         },
         {
           "kind": "text",
-          "text": "❌ believe in him ≠ believe him"
+          "text": "⚠️ believe in him (верить в него) ≠ believe him (верить его словам)"
         },
         {
           "kind": "text",
@@ -36713,6 +36800,18 @@
       "priority": "medium",
       "blocks": [
         {
+          "kind": "text",
+          "text": "👉 **Без запятых** — информация нужна, чтобы понять, о ком или о чём речь. Можно **who / which / that**."
+        },
+        {
+          "kind": "text",
+          "text": "👉 **С запятыми** — дополнительная информация: и без неё понятно, о ком речь. Только **who / which / whose / where**, **that** нельзя, и убрать who / which тоже нельзя."
+        },
+        {
+          "kind": "text",
+          "text": "❌ My brother Ben, that lives in Hong Kong, is an architect. ✅ My brother Ben, **who** lives in Hong Kong, is an architect."
+        },
+        {
           "kind": "list",
           "items": [
             {
@@ -36806,7 +36905,7 @@
         },
         {
           "kind": "text",
-          "text": "Заменяет: **who was / was + V3**"
+          "text": "Заменяет: **who / which + is / was + V3**. Форма не всегда на -ed: a phone **made** in China — телефон, сделанный в Китае"
         },
         {
           "kind": "list",
@@ -37915,18 +38014,18 @@
         {
           "kind": "heading",
           "level": 2,
-          "text": "IT’S ABOUT TIME — наконец-то"
+          "text": "IT’S ABOUT TIME — давно пора"
         },
         {
           "kind": "text",
-          "text": "👉 подчеркивает, что **слишком долго ждали**"
+          "text": "👉 подчеркивает, что **слишком долго ждали**. Если человек уже пришёл или сделал, это «наконец-то!»"
         },
         {
           "kind": "list",
           "items": [
             {
               "text": "It’s about time you came",
-              "ru": "Наконец-то ты пришёл"
+              "ru": "Давно пора было тебе прийти"
             },
             {
               "text": "It’s about time we started",
@@ -37938,7 +38037,7 @@
             },
             {
               "text": "It’s about time they arrived",
-              "ru": "Наконец-то они пришли"
+              "ru": "Давно пора им приехать"
             },
             {
               "text": "It’s about time you helped",
@@ -38831,7 +38930,7 @@
       "blocks": [
         {
           "kind": "text",
-          "text": "Dare (Дээ) - После **dare** можно использовать инфинитив как с **to**, так и без него."
+          "text": "Dare (🇺🇸 «дэр», 🇬🇧 «дээ») - После **dare** можно использовать инфинитив как с **to**, так и без него."
         },
         {
           "kind": "list",
