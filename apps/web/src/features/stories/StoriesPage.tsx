@@ -2,7 +2,7 @@ import type { StoryLevel, StoryPriority, StorySummary, StoryTopic } from '@engt/
 import { Link } from 'react-router';
 import { useStories } from '../../api/stories';
 import { Button, Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
-import { buildReadingPath, storyPath, type StoryCollection } from './path';
+import { buildReadingPath, isItStory, storyPath, type StoryCollection } from './path';
 
 const LEVEL_STYLE: Record<StoryLevel, string> = {
   A2: 'bg-emerald-100 text-emerald-700',
@@ -85,6 +85,16 @@ export function TopicBadge({ topic }: { topic: StoryTopic | null }) {
   );
 }
 
+/** Marks the stories about working in IT. */
+export function ItBadge({ story }: { story: Pick<StorySummary, 'unitId'> }) {
+  if (!isItStory(story)) return null;
+  return (
+    <span className="shrink-0 rounded-full bg-slate-900 px-2 py-0.5 text-xs font-semibold text-white">
+      IT
+    </span>
+  );
+}
+
 function StoryCard({ story }: { story: StorySummary }) {
   return (
     <Link to={storyPath(story)} className="block">
@@ -92,6 +102,7 @@ function StoryCard({ story }: { story: StorySummary }) {
         <div className="flex items-center gap-2 text-xs text-slate-500">
           <LevelBadge level={story.level} />
           <PriorityBadge priority={story.priority} />
+          <ItBadge story={story} />
           <TopicBadge topic={story.topic} />
           {story.readAt ? <span className="ml-auto shrink-0 text-emerald-700">read ✓</span> : null}
         </div>
@@ -119,16 +130,9 @@ const COLLECTION_TEXT: Record<
   everyday: {
     title: 'Stories',
     subtitle:
-      'Short everyday stories with the Oxford 5000 words. Tap any word to see it in Russian.',
+      'Short stories about everyday life and work in IT, with the Oxford 5000 words. Tap any word to see it in Russian.',
     howToRead:
-      'Go step by step: B1 first, then B2, then C1. Inside each step the most useful stories come first: likely real-life situations and words you have not met yet. Mark a story as read at the end of it.',
-  },
-  it: {
-    title: 'IT Stories',
-    subtitle:
-      'One year at a small tech startup: engineers, managers, meetings and things that break. Tap any word to see it in Russian.',
-    howToRead:
-      'This is one continuing story with the same people, so read it in order: B1 first, then B2. Mark a story as read at the end of it.',
+      'Go step by step: B1 first, then B2, then C1. Inside each step the most useful stories come first: likely real-life situations and words you have not met yet. The IT stories are one continuing story, so read them in order. Mark a story as read at the end of it.',
   },
 };
 
@@ -160,6 +164,7 @@ export function StoriesPage({ collection }: { collection: StoryCollection }) {
           <div className="mt-2 flex items-center gap-2">
             <LevelBadge level={path.next.level} />
             <PriorityBadge priority={path.next.priority} />
+            <ItBadge story={path.next} />
             <TopicBadge topic={path.next.topic} />
             <h2 className="text-lg font-semibold">{path.next.title}</h2>
           </div>

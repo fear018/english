@@ -2,7 +2,7 @@ import { Link, Navigate, useLocation, useParams } from 'react-router';
 import { useMarkRead, useStory } from '../../api/stories';
 import { Button, Card, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
 import { COLLECTION_PATH, storyCollection, storyPath } from './path';
-import { LevelBadge, PriorityBadge, TopicBadge } from './StoriesPage';
+import { ItBadge, LevelBadge, PriorityBadge, TopicBadge } from './StoriesPage';
 import { StoryText } from './StoryText';
 
 function MarkRead({
@@ -89,6 +89,7 @@ export function StoryReaderPage() {
       <div className="mb-4 flex items-center gap-3 text-sm text-slate-500">
         <LevelBadge level={data.level} />
         <PriorityBadge priority={data.priority} />
+        <ItBadge story={data} />
         <TopicBadge topic={data.topic} />
         {data.translation ? (
           <span>Tap a word to see it in Russian. Select a sentence to translate it.</span>

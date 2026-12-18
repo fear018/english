@@ -17,7 +17,7 @@ else does.
 
 - **Units** set the topic order of the reading path (B1 units 1–16, B2 units 17–22) and the
   topics the story generator writes about. Unit 21 (`tech-company`) is a hand-written serial:
-  its stories are read in `order`, and it has no `story-grammar/` files yet. Unit 22
+  its stories are in the Stories tab with an IT badge, read in `order`, and it has no `story-grammar/` files yet. Unit 22
   (`storytelling`) holds hand-written first-person monologues with their own tab, also in `order`
   and without grammar files. Name files `NN-<id>.json`; never change an `id`.
 - **Stories** are generated in batches (`--count`, `--levels B1,B2,C1`) with a writer pass and an

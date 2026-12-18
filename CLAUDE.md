@@ -112,10 +112,10 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
   notes. Keep the Russian definitions as they are; new rules follow the same style (👉 rule, 📌
   structure, "English — Russian" examples). Topics go from the most used in real life to the rarest,
   with a high / medium / low badge; search is the pure `features/grammar/search.ts`.
-- **Web**: five tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,
-  then 4 topic blocks sorted by `priorityRank`). Storytelling = first-person monologues with an opinion, models
-  for speaking (unit 22), and IT Stories = the tech company serial (unit 21): both in story
-  `order`, same page and reader. "Next up" = first story not marked read; marks in
+- **Web**: four tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,
+  then 4 topic blocks sorted by `priorityRank`, then the tech company serial (unit 21, IT badge) in
+  story `order`). Storytelling = first-person monologues with an opinion, models
+  for speaking (unit 22), in story `order`, same page and reader. "Next up" = first story not marked read; marks in
   localStorage via `features/stories/read-marks.ts`.
 - **Profiles** (`modules/profiles/profiles.ts`, `loadProfiles`): `data/profiles` holds the
   Oxford 5000 (`oxford-5000.csv`, A1–C1; its levels win), the CEFR-J vocabulary (A1–B2),

@@ -45,21 +45,24 @@ describe('buildReadingPath', () => {
     );
   });
 
-  it('keeps the IT serial apart from everyday stories, in story order', () => {
+  it('ends a level with the IT serial, in story order', () => {
     const it = (id: string, order: number, priorityRank: number) => ({
       ...story(id, 'B1', 21, order),
       unitId: 'tech-company',
       priorityRank,
     });
     const stories = [
+      story('b2-routine', 'B2', 1, 2),
       it('episode-2', 163, 2),
       story('b1-routine', 'B1', 1, 1),
       it('episode-1', 162, 9),
     ];
-    const ids = (collection: 'everyday' | 'it') =>
-      buildReadingPath(stories, collection).steps.map((s) => s.stories.map((x) => x.id));
-    expect(ids('it')).toEqual([['episode-1', 'episode-2']]);
-    expect(ids('everyday')).toEqual([['b1-routine']]);
+    const steps = buildReadingPath(stories, 'everyday').steps;
+    expect(steps.map((s) => s.stories.map((x) => x.id))).toEqual([
+      ['b1-routine'],
+      ['episode-1', 'episode-2'],
+      ['b2-routine'],
+    ]);
   });
 
   it('keeps the storytelling monologues in their own tab, level by level in story order', () => {
@@ -83,7 +86,7 @@ describe('buildReadingPath', () => {
   });
 
   it('links a story to the tab it belongs to', () => {
-    expect(storyPath({ id: 'a', unitId: 'tech-company' })).toBe('/it-stories/a');
+    expect(storyPath({ id: 'a', unitId: 'tech-company' })).toBe('/stories/a');
     expect(storyPath({ id: 'c', unitId: 'storytelling' })).toBe('/storytelling/c');
     expect(storyPath({ id: 'b', unitId: 'work' })).toBe('/stories/b');
   });

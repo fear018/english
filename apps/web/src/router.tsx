@@ -20,7 +20,8 @@ export const router = createBrowserRouter(
           element: <StoriesPage key="storytelling" collection="storytelling" />,
         },
         { path: 'storytelling/:storyId', element: <StoryReaderPage /> },
-        { path: 'it-stories', element: <StoriesPage key="it" collection="it" /> },
+        // Old links: the IT stories are part of Stories now.
+        { path: 'it-stories', element: <Navigate to="/stories" replace /> },
         { path: 'it-stories/:storyId', element: <StoryReaderPage /> },
         { path: 'verbs', element: <VerbsPage /> },
         { path: 'grammar', element: <GrammarPage /> },
