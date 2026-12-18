@@ -1,7 +1,7 @@
 import type { StoryLevel, StoryPriority, StorySummary, StoryTopic } from '@engt/shared';
 import { Link } from 'react-router';
 import { useStories } from '../../api/stories';
-import { Button, Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
+import { Card, EmptyState, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
 import { buildReadingPath, isItStory, storyPath, type StoryCollection } from './path';
 
 const LEVEL_STYLE: Record<StoryLevel, string> = {
@@ -138,7 +138,7 @@ const COLLECTION_TEXT: Record<
 
 /**
  * Graded reading stories of one collection as a path, level by level (see `buildReadingPath`).
- * "Next up" is the first story not marked as read.
+ * The first step with an unread story is open.
  */
 export function StoriesPage({ collection }: { collection: StoryCollection }) {
   const stories = useStories();
@@ -156,24 +156,7 @@ export function StoriesPage({ collection }: { collection: StoryCollection }) {
         </EmptyState>
       ) : null}
 
-      {path.next ? (
-        <Card className="mb-6 border-indigo-200 bg-indigo-50/50">
-          <div className="text-xs font-semibold uppercase tracking-wide text-indigo-700">
-            Next up · Step {path.nextStep}
-          </div>
-          <div className="mt-2 flex items-center gap-2">
-            <LevelBadge level={path.next.level} />
-            <PriorityBadge priority={path.next.priority} />
-            <ItBadge story={path.next} />
-            <TopicBadge topic={path.next.topic} />
-            <h2 className="text-lg font-semibold">{path.next.title}</h2>
-          </div>
-          <p className="mt-1 text-sm text-slate-600">{path.next.summary}</p>
-          <Link to={storyPath(path.next)} className="mt-3 inline-block">
-            <Button>Read it</Button>
-          </Link>
-        </Card>
-      ) : path.steps.length > 0 ? (
+      {path.steps.length > 0 && path.nextStep === null ? (
         <Card className="mb-6 text-sm text-emerald-700">
           You read every story. Nice work! Pick any one to read again.
         </Card>

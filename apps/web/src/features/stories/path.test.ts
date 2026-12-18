@@ -101,14 +101,12 @@ describe('buildReadingPath', () => {
       ],
       'everyday',
     );
-    expect(path.next?.id).toBe('c');
     expect(path.nextStep).toBe(2);
     expect(path.steps[0]?.read).toBe(2);
   });
 
   it('has no next story when everything was read', () => {
     const path = buildReadingPath([story('a', 'B1', 1, 1, true)], 'everyday');
-    expect(path.next).toBeNull();
     expect(path.nextStep).toBeNull();
   });
 });

@@ -42,9 +42,7 @@ export interface PathStep {
 
 export interface ReadingPath {
   steps: PathStep[];
-  /** First story along the path that has not been read yet. */
-  next: StorySummary | null;
-  /** Step number of `next`. */
+  /** Number of the first step with an unread story; null when every story is read. */
   nextStep: number | null;
 }
 
@@ -100,9 +98,6 @@ export function buildReadingPath(
       });
     }
   }
-  for (const step of steps) {
-    const next = step.stories.find((s) => s.readAt === null);
-    if (next) return { steps, next, nextStep: step.number };
-  }
-  return { steps, next: null, nextStep: null };
+  const nextStep = steps.find((step) => step.read < step.stories.length)?.number ?? null;
+  return { steps, nextStep };
 }

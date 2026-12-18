@@ -9,7 +9,7 @@ any word or sentence, plus two reference tabs:
   it belongs to, like "figure out"); select a sentence to translate it. The stories are laid out
   as a path (B1, then B2, then C1; four topic blocks per level, then the IT serial about a tech startup, marked
   with an IT badge and read in order). Mark a story as read and
-  "Next up" moves on. Under every text there is a plan for retelling it out loud and questions to
+  the path shows your progress. Under every text there is a plan for retelling it out loud and questions to
   answer.
 - **Storytelling** — first-person talks about work, moving, money, people and habits, with an
   opinion in each: models for telling your own story out loud. Same reader.
