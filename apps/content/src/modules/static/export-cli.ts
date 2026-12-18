@@ -16,7 +16,7 @@ import { buildStaticData } from './build.js';
 const DEFAULT_OUT_DIR = fileURLToPath(new URL('../../../../web/public/data', import.meta.url));
 
 /**
- * Writes the data of the static site (stories, translations, Words, Grammar) as JSON into
+ * Writes the data of the static site (stories, translations, Verbs, Grammar) as JSON into
  * apps/web/public/data (or the folder given). No database and no API keys needed.
  * Usage: pnpm static:export [-- <out dir>]
  */

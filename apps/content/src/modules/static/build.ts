@@ -1,8 +1,6 @@
 import {
   STATIC_PATHS,
-  STORY_LEVELS,
   type GrammarGuide,
-  type LibraryStoryRef,
   type StoryDetail,
   type StoryFile,
   type StoryListResponse,
@@ -12,12 +10,10 @@ import {
   type StoryUsefulnessFile,
   type UnitFile,
   type VerbList,
-  type WordListResponse,
-  type WordShard,
 } from '@engt/shared';
 import { storyWordCount } from '../stories/coverage.js';
 import { rankStories } from '../stories/priority.js';
-import { oxfordIndex, storyWordOccurrences } from '../stories/words.js';
+import { oxfordIndex, storyOxfordWords } from '../stories/words.js';
 import { cefrIndex, type CefrLevel, type WordlistRow } from '../wordlist/wordlist.js';
 
 export interface StaticInput {
@@ -49,8 +45,7 @@ function levelMap(rows: WordlistRow[]): Map<string, CefrLevel> {
 
 /**
  * Every JSON file the web app reads (path under `data/` → content): the story list, each story
- * with its translation, the Words list with a file per first letter, the Verbs list and the Grammar
- * guide. Pure.
+ * with its translation, the Verbs list and the Grammar guide. Pure.
  */
 export function buildStaticData(input: StaticInput): Map<string, unknown> {
   const files = new Map<string, unknown>();
@@ -61,19 +56,13 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
   const oxfordLevels = levelMap(input.oxford);
   const profileLevels = levelMap(input.profile);
   const index = oxfordIndex([...oxfordLevels.keys()]);
-  const occurrences = new Map(
-    input.stories.map((story) => [
-      story.id,
-      storyWordOccurrences(story.paragraphs, input.translations.get(story.id) ?? null, index),
-    ]),
-  );
   const ranks = rankStories(
     input.stories.map((story) => ({
       id: story.id,
       order: story.order,
       level: story.level,
       usefulness: input.usefulness[story.id] ?? 2,
-      words: (occurrences.get(story.id) ?? []).map((o) => o.word),
+      words: storyOxfordWords(story.paragraphs, index),
     })),
     oxfordLevels,
   );
@@ -113,60 +102,6 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
     files.set(STATIC_PATHS.story(story.id), detail);
   }
   files.set(STATIC_PATHS.stories, { stories: summaries } satisfies StoryListResponse);
-
-  // Library references follow the reading path: level first, then story order.
-  const pathOrder = [...input.stories].sort(
-    (a, b) => STORY_LEVELS.indexOf(a.level) - STORY_LEVELS.indexOf(b.level) || a.order - b.order,
-  );
-
-  /* ---------- Words ---------- */
-  const byWord = new Map<string, { level: CefrLevel; pos: Set<string> }>();
-  for (const row of input.oxford) {
-    const current = byWord.get(row.word);
-    if (!current)
-      byWord.set(row.word, { level: row.level, pos: new Set(row.pos ? [row.pos] : []) });
-    else {
-      if (cefrIndex(row.level) < cefrIndex(current.level)) current.level = row.level;
-      if (row.pos) current.pos.add(row.pos);
-    }
-  }
-  const refs = new Map<string, LibraryStoryRef[]>();
-  for (const story of pathOrder) {
-    for (const o of occurrences.get(story.id) ?? []) {
-      const ref: LibraryStoryRef = {
-        id: story.id,
-        title: story.title,
-        level: story.level,
-        sentence: o.sentence,
-        highlight: o.token || null,
-        ru: o.ru,
-      };
-      const list = refs.get(o.word);
-      if (list) list.push(ref);
-      else refs.set(o.word, [ref]);
-    }
-  }
-  const words: WordListResponse['words'] = [...byWord]
-    .map(([word, info]) => {
-      const list = refs.get(word) ?? [];
-      return {
-        word,
-        level: info.level,
-        pos: [...info.pos],
-        storyCount: list.length,
-        ru: list.find((r) => r.ru !== null)?.ru ?? null,
-      };
-    })
-    .sort((a, b) => cefrIndex(a.level) - cefrIndex(b.level) || a.word.localeCompare(b.word));
-  files.set(STATIC_PATHS.words, { words } satisfies WordListResponse);
-  const shards = new Map<string, WordShard>();
-  for (const [word, list] of refs) {
-    const path = STATIC_PATHS.wordShard(word);
-    const shard = shards.get(path) ?? {};
-    shard[word] = list;
-    shards.set(path, shard);
-  }
-  for (const [path, shard] of shards) files.set(path, shard);
 
   /* ---------- Verbs ---------- */
   files.set(STATIC_PATHS.verbs, input.verbs);

@@ -9,8 +9,8 @@ function respond(status: number, body: unknown): FetchLike {
 describe('dataUrl', () => {
   it('puts the file under data/ of the site base', () => {
     expect(dataUrl('stories.json', '/')).toBe('/data/stories.json');
-    expect(dataUrl('words/a.json', '/english/')).toBe('/english/data/words/a.json');
-    expect(dataUrl('words.json', '/english')).toBe('/english/data/words.json');
+    expect(dataUrl('stories/a.json', '/english/')).toBe('/english/data/stories/a.json');
+    expect(dataUrl('verbs.json', '/english')).toBe('/english/data/verbs.json');
   });
 
   it('adds the build version, so a new build never reads cached files of an old one', () => {

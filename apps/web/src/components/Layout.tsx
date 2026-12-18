@@ -4,7 +4,6 @@ const NAV_ITEMS = [
   { to: '/stories', label: 'Stories', end: false },
   { to: '/storytelling', label: 'Storytelling', end: false },
   { to: '/it-stories', label: 'IT Stories', end: false },
-  { to: '/words', label: 'Words', end: false },
   { to: '/verbs', label: 'Verbs', end: false },
   { to: '/grammar', label: 'Grammar', end: false },
 ] as const;

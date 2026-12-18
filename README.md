@@ -13,9 +13,6 @@ any word or sentence, plus three reference tabs:
 - **Storytelling** — first-person talks about work, moving, money, people and habits, with an
   opinion in each: models for telling your own story out loud. Same reader.
 - **IT Stories** — the serial about a tech startup, read in order, in the same reader.
-- **Words** — every Oxford 5000 word with its level, its Russian meaning and the stories it
-  appears in (the sentence with the word highlighted). Search, filter by level, or show the words
-  that are not in any story yet.
 - **Verbs** — 300 common verbs, first for work in IT, then for everyday life, each with its Russian
   translation and one example.
 - **Grammar** — a grammar guide: rules explained in Russian, with about 5,500 translated examples.
@@ -38,7 +35,7 @@ pnpm dev        # http://localhost:5173
 ```
 
 `pnpm dev` and `pnpm build` first write the site data (`pnpm static:export`: stories,
-translations, Words and Grammar as JSON from `curriculum/` and `data/profiles`) into
+translations, Verbs and Grammar as JSON from `curriculum/` and `data/profiles`) into
 `apps/web/public/data`, then start or build the web app.
 
 | Command              | What it does                                                          |
