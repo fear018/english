@@ -70,7 +70,7 @@ export function StoryReaderPage() {
   if (story.error) return <ErrorMessage error={story.error} />;
   const data = story.data;
   if (!data) return null;
-  // Links from Words and Grammar only know the story id: open the story under its own tab.
+  // Links from Words only know the story id: open the story under its own tab.
   const ownPath = storyPath(data);
   if (pathname !== ownPath) return <Navigate to={ownPath} replace />;
   const listPath = COLLECTION_PATH[storyCollection(data)];

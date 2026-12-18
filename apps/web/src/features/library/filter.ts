@@ -8,7 +8,7 @@ export interface FilterOptions {
 }
 
 /**
- * Filters library entries (words or grammar items) by search text, CEFR level and whether they
+ * Filters library entries (words) by search text, CEFR level and whether they
  * occur in any story. `text` returns the searchable strings of an entry.
  */
 export function filterEntries<T extends { level: string; storyCount: number }>(

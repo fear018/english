@@ -2,10 +2,10 @@ import { mkdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CurriculumError, loadCurriculum } from '../curriculum/loader.js';
+import { loadGrammarGuide } from '../grammar/loader.js';
 import { loadProfiles } from '../profiles/profiles.js';
 import {
   loadStories,
-  loadStoryGrammar,
   loadStoryTopics,
   loadStoryTranslations,
   loadStoryUsefulness,
@@ -26,18 +26,19 @@ async function main(): Promise<void> {
   const units = await loadCurriculum();
   const stories = await loadStories(undefined, new Set(units.map((u) => u.id)));
   const translations = await loadStoryTranslations(stories);
-  const grammar = await loadStoryGrammar(stories);
   const usefulness = await loadStoryUsefulness(stories);
   const topics = await loadStoryTopics(stories);
+  const { oxford, profile } = await loadProfiles();
   const files = buildStaticData({
     units,
     stories,
     translations: translations.byId,
-    grammar: grammar.byId,
     usefulness,
     topics,
-    ...(await loadProfiles()),
+    oxford,
+    profile,
     verbs: await loadVerbs(),
+    grammarGuide: await loadGrammarGuide(),
   });
   await rm(outDir, { recursive: true, force: true });
   for (const [path, content] of files) {
@@ -47,7 +48,7 @@ async function main(): Promise<void> {
   }
   console.log(
     `[static] ${files.size} files in ${outDir} (${stories.length} stories, ` +
-      `${translations.byId.size} translated, ${grammar.byId.size} with grammar)`,
+      `${translations.byId.size} translated)`,
   );
   const unrated = stories.filter((s) => !(s.id in usefulness)).map((s) => s.id);
   if (unrated.length > 0) {
@@ -57,11 +58,8 @@ async function main(): Promise<void> {
   if (withoutTopic.length > 0) {
     console.log(`[static] no topic in story-topics.json (no badge): ${withoutTopic.join(', ')}`);
   }
-  for (const [what, ids] of [
-    ['translations', translations.stale],
-    ['grammar', grammar.stale],
-  ] as const) {
-    if (ids.length > 0) console.log(`[static] outdated ${what} left out: ${ids.join(', ')}`);
+  if (translations.stale.length > 0) {
+    console.log(`[static] outdated translations left out: ${translations.stale.join(', ')}`);
   }
 }
 

@@ -1,6 +1,5 @@
 import {
-  grammarDetailSchema,
-  grammarListResponseSchema,
+  grammarGuideSchema,
   STATIC_PATHS,
   verbListSchema,
   wordListResponseSchema,
@@ -37,14 +36,6 @@ export function useVerbs() {
 export function useGrammar() {
   return useQuery({
     queryKey: ['grammar'],
-    queryFn: ({ signal }) => loadData(STATIC_PATHS.grammar, grammarListResponseSchema, signal),
-  });
-}
-
-export function useGrammarDetail(code: string, enabled: boolean) {
-  return useQuery({
-    queryKey: ['grammar', code],
-    enabled,
-    queryFn: ({ signal }) => loadData(STATIC_PATHS.grammarItem(code), grammarDetailSchema, signal),
+    queryFn: ({ signal }) => loadData(STATIC_PATHS.grammar, grammarGuideSchema, signal),
   });
 }

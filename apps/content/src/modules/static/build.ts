@@ -1,12 +1,10 @@
 import {
   STATIC_PATHS,
   STORY_LEVELS,
-  type GrammarDetail,
-  type GrammarListResponse,
+  type GrammarGuide,
   type LibraryStoryRef,
   type StoryDetail,
   type StoryFile,
-  type StoryGrammarFile,
   type StoryListResponse,
   type StorySummary,
   type StoryTopicsFile,
@@ -17,7 +15,6 @@ import {
   type WordListResponse,
   type WordShard,
 } from '@engt/shared';
-import type { GrammarProfileItem } from '../profiles/grammar.js';
 import { storyWordCount } from '../stories/coverage.js';
 import { rankStories } from '../stories/priority.js';
 import { oxfordIndex, storyWordOccurrences } from '../stories/words.js';
@@ -28,8 +25,6 @@ export interface StaticInput {
   stories: StoryFile[];
   /** Story id → current reader translation. */
   translations: Map<string, StoryTranslation>;
-  /** Story id → current grammar items. */
-  grammar: Map<string, StoryGrammarFile['items']>;
   /** Story id → situation rating 1–3 (stories without one count as 2). */
   usefulness: StoryUsefulnessFile;
   /** Story id → main topic (stories without one get no topic badge). */
@@ -38,8 +33,8 @@ export interface StaticInput {
   oxford: WordlistRow[];
   /** CEFR-J / Octanove rows (levels of the other words). */
   profile: WordlistRow[];
-  grammarItems: GrammarProfileItem[];
   verbs: VerbList;
+  grammarGuide: GrammarGuide;
 }
 
 /** Lowest level per single word. */
@@ -54,8 +49,8 @@ function levelMap(rows: WordlistRow[]): Map<string, CefrLevel> {
 
 /**
  * Every JSON file the web app reads (path under `data/` → content): the story list, each story
- * with its translation, the Words list with a file per first letter, the Grammar list with a file
- * per item. Pure.
+ * with its translation, the Words list with a file per first letter, the Verbs list and the Grammar
+ * guide. Pure.
  */
 export function buildStaticData(input: StaticInput): Map<string, unknown> {
   const files = new Map<string, unknown>();
@@ -177,42 +172,7 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
   files.set(STATIC_PATHS.verbs, input.verbs);
 
   /* ---------- Grammar ---------- */
-  const uses = new Map<string, LibraryStoryRef[]>();
-  for (const story of pathOrder) {
-    for (const item of input.grammar.get(story.id) ?? []) {
-      const ref: LibraryStoryRef = {
-        id: story.id,
-        title: story.title,
-        level: story.level,
-        sentence: item.sentence,
-        highlight: item.match || null,
-        ru: null,
-      };
-      const list = uses.get(item.code);
-      if (list) list.push(ref);
-      else uses.set(item.code, [ref]);
-    }
-  }
-  const items = [...input.grammarItems].sort((a, b) => a.sort - b.sort);
-  files.set(STATIC_PATHS.grammar, {
-    items: items.map((item) => ({
-      code: item.code,
-      name: item.name,
-      category: item.category,
-      level: item.level,
-      register: item.register,
-      spokenAlternative: item.spokenAlternative,
-      storyCount: uses.get(item.code)?.length ?? 0,
-    })),
-  } satisfies GrammarListResponse);
-  for (const item of items) {
-    const path = STATIC_PATHS.grammarItem(item.code);
-    if (files.has(path)) throw new Error(`Grammar codes collide in file ${path}`);
-    files.set(path, {
-      code: item.code,
-      stories: uses.get(item.code) ?? [],
-    } satisfies GrammarDetail);
-  }
+  files.set(STATIC_PATHS.grammar, input.grammarGuide);
 
   return files;
 }

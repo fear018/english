@@ -18,8 +18,8 @@ any word or sentence, plus three reference tabs:
   that are not in any story yet.
 - **Verbs** — 300 common verbs, first for work in IT, then for everyday life, each with its Russian
   translation and one example.
-- **Grammar** — the 262 items of the CEFR-J grammar profile (A1–C2). Open one to see the stories
-  that use it, with the example sentence and the structure highlighted.
+- **Grammar** — a grammar guide: rules explained in Russian, with about 5,500 translated examples.
+  Topics go from the most used in real life to the rarest, with a priority badge and search.
 
 Everything is precomputed and stored in this repository, so **running the app needs no API keys
 and makes no paid calls**. The app is a static site: **open it at

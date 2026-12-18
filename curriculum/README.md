@@ -5,10 +5,11 @@
 | `units/`                | 22 topic units: `id`, `order`, `title`, `level`, `conversation_topics`     | by hand                  |
 | `stories/`              | Reading stories (`storyFileSchema` in `packages/shared/src/stories.ts`)    | `pnpm stories:generate`  |
 | `story-translations/`   | Russian for every sentence and word of each story, in context              | `pnpm stories:translate` |
-| `story-grammar/`        | Grammar profile items each story uses, with the example sentence           | `pnpm stories:grammar`   |
+| `story-grammar/`        | Grammar profile items each story uses (not shown on the site)              | `pnpm stories:grammar`   |
 | `story-usefulness.json` | Story id → 1–3: how likely you are to be in that situation                 | by hand                  |
 | `story-topics.json`     | Story id → main topic (`STORY_TOPICS` in `packages/shared/src/stories.ts`) | by hand                  |
 | `verbs.json`            | The Verbs tab: `it` and `everyday` verbs with translation and example      | by hand                  |
+| `grammar.json`          | The Grammar tab: rules in Russian with examples, most used topics first    | by hand                  |
 
 `pnpm static:export` (run by `pnpm dev` and `pnpm build`) turns everything into the JSON the site
 reads. The three content scripts call Claude and need `ANTHROPIC_API_KEY` in `.env`; nothing

@@ -2,8 +2,8 @@
 
 Static web site for reading English (B1 to C1), published on GitHub Pages
 (https://fear018.github.io/english/): graded stories with a precomputed Russian translation of
-every word and sentence, a Words tab (Oxford 5000 → stories), a Verbs tab and a Grammar tab (CEFR-J grammar
-profile → stories). No server and no database: the site reads JSON files built from
+every word and sentence, a Words tab (Oxford 5000 → stories), a Verbs tab and a Grammar tab (a grammar guide in
+Russian). No server and no database: the site reads JSON files built from
 `curriculum/` and `data/profiles`. Only the content scripts call an AI model. It started as a
 speaking trainer ([docs/PLAN.md](docs/PLAN.md) is that original spec, kept for history).
 
@@ -34,14 +34,14 @@ speaking trainer ([docs/PLAN.md](docs/PLAN.md) is that original spec, kept for h
 │  ├─ content/         Node scripts (tsx): site data export and content generation
 │  │  └─ src/
 │  │     ├─ config/    env schema (zod) and loadConfig (content scripts only)
-│  │     ├─ modules/   static (site data), stories, curriculum (units), profiles, wordlist
+│  │     ├─ modules/   static (site data), stories, verbs, grammar, curriculum (units), profiles, wordlist
 │  │     ├─ providers/ llm/
 │  │     ├─ prompts/   story, story-translate, story-grammar, style
 │  │     └─ lib/       text (tokenize, lemma candidates, phrases), csv
 │  └─ web/             React app: features/stories, words, grammar, library (shared UI)
 ├─ packages/
 │  └─ shared/          zod schemas, sentence splitting, static data paths, shared types
-├─ curriculum/         units/, stories/, story-translations/, story-grammar/ (see its README)
+├─ curriculum/         units/, stories/, story-translations/, story-grammar/, grammar.json (see its README)
 ├─ data/profiles/      Oxford 5000, CEFR-J/Octanove vocabulary, CEFR-J grammar profile
 ├─ .github/workflows/  pages.yml: build and publish the site on every push to main
 ├─ CLAUDE.md
@@ -93,11 +93,11 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
 - **Grammar per story** (precomputed): `pnpm stories:grammar` (main tier, cached system prompt
   with the whole profile, `prompts/story-grammar.ts`) writes `curriculum/story-grammar/<id>.json`
   with the item code, sentence and the evidence words (checked against the sentence) and a
-  `text_hash`. Translations and grammar of edited stories are stale and left out of the site.
+  `text_hash`. Not on the site. Translations of edited stories are stale and left out of the site.
 - **Site data** (`pnpm static:export`, pure `modules/static/build.ts`): `stories.json`,
   `stories/<id>.json` (with translation and glossary levels), `words.json` + `words/<letter>.json`
   (Oxford words found in each story via `stories/words.ts`: every inflection through
-  `lemmaCandidates`, first sentence, token, Russian), `grammar.json` + `grammar/<code>.json`.
+  `lemmaCandidates`, first sentence, token, Russian), `verbs.json`, `grammar.json`.
   Paths in shared `STATIC_PATHS`; the web app loads them with `api/data.ts` (zod-validated).
 - **Story priority** (pure `stories/priority.ts`, computed by the export): ranks the stories of a
   level by situation (`curriculum/story-usefulness.json`, 1–3, by hand) and by useful Oxford words
@@ -110,11 +110,15 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
   data files of an older one from the browser cache.
 - **Verbs** (`curriculum/verbs.json`, shared `verbListSchema`, by hand): IT verbs, then everyday ones,
   each with a translation and one example, in the order shown on the Verbs tab.
+- **Grammar guide** (`curriculum/grammar.json`, shared `grammarGuideSchema`, by hand): the owner's own
+  notes. Keep the Russian definitions as they are; new rules follow the same style (👉 rule, 📌
+  structure, "English — Russian" examples). Topics go from the most used in real life to the rarest,
+  with a high / medium / low badge; search is the pure `features/grammar/search.ts`.
 - **Web**: six tabs. Stories = reading path (pure `features/stories/path.ts`: level by level,
   then 4 topic blocks sorted by `priorityRank`). Storytelling = first-person monologues with an opinion, models
   for speaking (unit 22), and IT Stories = the tech company serial (unit 21): both in story
   `order`, same page and reader. "Next up" = first story not marked read; marks in
-  localStorage via `features/stories/read-marks.ts`. Words and Grammar share
+  localStorage via `features/stories/read-marks.ts`. Words uses
   `features/library` (filters, story references with the highlighted part).
 - **Profiles** (`modules/profiles/profiles.ts`, `loadProfiles`): `data/profiles` holds the
   Oxford 5000 (`oxford-5000.csv`, A1–C1; its levels win), the CEFR-J vocabulary (A1–B2),

@@ -12,11 +12,6 @@ export function wordShardKey(word: string): string {
   return /^[a-z]$/.test(first) ? first : '_';
 }
 
-/** File name of a grammar item (codes contain dots and underscores, nothing unsafe in URLs). */
-export function grammarFileKey(code: string): string {
-  return code.replace(/[^A-Za-z0-9._-]/g, '_');
-}
-
 export const STATIC_PATHS = {
   stories: 'stories.json',
   story: (id: string) => `stories/${id}.json`,
@@ -24,7 +19,6 @@ export const STATIC_PATHS = {
   wordShard: (word: string) => `words/${wordShardKey(word)}.json`,
   verbs: 'verbs.json',
   grammar: 'grammar.json',
-  grammarItem: (code: string) => `grammar/${grammarFileKey(code)}.json`,
 } as const;
 
 /** `words/<letter>.json`: word → stories it occurs in. */

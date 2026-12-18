@@ -20,15 +20,15 @@ export type WordListItem = z.infer<typeof wordListItemSchema>;
 export const wordListResponseSchema = z.object({ words: z.array(wordListItemSchema) });
 export type WordListResponse = z.infer<typeof wordListResponseSchema>;
 
-/** A story where a word or grammar item occurs, with the example sentence. */
+/** A story where a word occurs, with the example sentence. */
 export const libraryStoryRefSchema = z.object({
   id: z.string(),
   title: z.string(),
   level: storyLevelSchema,
   sentence: z.string(),
-  /** Part of the sentence to highlight (the word form or the grammar structure). */
+  /** Part of the sentence to highlight (the word form). */
   highlight: z.string().nullable(),
-  /** Russian for the word in that sentence (words only). */
+  /** Russian for the word in that sentence. */
   ru: z.string().nullable(),
 });
 export type LibraryStoryRef = z.infer<typeof libraryStoryRefSchema>;
@@ -39,7 +39,7 @@ export const wordDetailSchema = z.object({
 });
 export type WordDetail = z.infer<typeof wordDetailSchema>;
 
-/* ---------- Grammar: the CEFR-J grammar profile and the stories that use each item ---------- */
+/* ---------- Grammar items of the CEFR-J profile found in each story ---------- */
 
 /** File in `curriculum/story-grammar/<story id>.json` (precomputed once by the main model). */
 export const storyGrammarFileSchema = z
@@ -58,24 +58,3 @@ export const storyGrammarFileSchema = z
   })
   .strict();
 export type StoryGrammarFile = z.infer<typeof storyGrammarFileSchema>;
-
-export const grammarListItemSchema = z.object({
-  code: z.string(),
-  name: z.string(),
-  category: z.string(),
-  level: cefrLevelSchema,
-  /** formal = formal, written or British; rarely needed in speech. */
-  register: z.enum(['spoken', 'formal']),
-  spokenAlternative: z.string().nullable(),
-  storyCount: z.number().int(),
-});
-export type GrammarListItem = z.infer<typeof grammarListItemSchema>;
-
-export const grammarListResponseSchema = z.object({ items: z.array(grammarListItemSchema) });
-export type GrammarListResponse = z.infer<typeof grammarListResponseSchema>;
-
-export const grammarDetailSchema = z.object({
-  code: z.string(),
-  stories: z.array(libraryStoryRefSchema),
-});
-export type GrammarDetail = z.infer<typeof grammarDetailSchema>;

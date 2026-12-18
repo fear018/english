@@ -1,6 +1,5 @@
-import type { StoryFile, StoryLevel } from '@engt/shared';
+import type { GrammarGuide, StoryFile, StoryLevel } from '@engt/shared';
 import { describe, expect, it } from 'vitest';
-import type { GrammarProfileItem } from '../profiles/grammar.js';
 import { buildStaticData } from './build.js';
 
 function story(id: string, order: number, level: StoryLevel, paragraphs: string[]): StoryFile {
@@ -18,15 +17,16 @@ function story(id: string, order: number, level: StoryLevel, paragraphs: string[
   };
 }
 
-const grammarItem: GrammarProfileItem = {
-  code: 'PAST.simple',
-  name: 'Past simple',
-  category: 'Tenses',
-  level: 'A2',
-  levelSource: 'egp',
-  register: 'spoken',
-  spokenAlternative: null,
-  sort: 0,
+const grammarGuide: GrammarGuide = {
+  topics: [
+    {
+      id: 'past-simple',
+      title: 'Past Simple',
+      section: 'Tenses',
+      priority: 'high',
+      blocks: [{ kind: 'text', text: 'Действие закончилось в прошлом.' }],
+    },
+  ],
 };
 
 function build() {
@@ -51,9 +51,6 @@ function build() {
         ],
       ],
     ]),
-    grammar: new Map([
-      ['late', [{ code: 'PAST.simple', sentence: 'She spotted a dog.', match: 'spotted' }]],
-    ]),
     usefulness: { late: 3 },
     topics: { late: 'nature' },
     oxford: [
@@ -62,8 +59,8 @@ function build() {
       { word: 'dog', pos: 'noun', level: 'A1' },
     ],
     profile: [{ word: 'cat', pos: 'noun', level: 'A1' }],
-    grammarItems: [grammarItem],
     verbs: { it: [{ verb: 'fix', ru: 'исправлять', example: 'I fixed it.' }], everyday: [] },
+    grammarGuide,
   });
 }
 
@@ -131,14 +128,7 @@ describe('buildStaticData', () => {
     });
   });
 
-  it('lists grammar items with the stories that use them', () => {
-    const files = build();
-    expect(files.get('grammar.json')).toMatchObject({
-      items: [{ code: 'PAST.simple', storyCount: 1 }],
-    });
-    expect(files.get('grammar/PAST.simple.json')).toMatchObject({
-      code: 'PAST.simple',
-      stories: [{ id: 'late', highlight: 'spotted', ru: null }],
-    });
+  it('writes the grammar guide as it is', () => {
+    expect(build().get('grammar.json')).toEqual(grammarGuide);
   });
 });

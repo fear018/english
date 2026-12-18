@@ -48,7 +48,7 @@ function Chip({
   );
 }
 
-/** Search box, level chips and the "in stories" filter shared by Words and Grammar. */
+/** Search box, level chips and the "in stories" filter of the Words tab. */
 export function LibraryFilters<L extends string>({
   query,
   onQuery,
@@ -110,7 +110,7 @@ export function StoryCount({ count }: { count: number }) {
   );
 }
 
-/** Stories with the example sentence (highlighted part in bold) and, for words, its Russian. */
+/** Stories with the example sentence (the word in bold) and the Russian for it. */
 export function StoryRefs({
   isLoading,
   error,
