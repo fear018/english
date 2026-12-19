@@ -1,4 +1,4 @@
-import type { GrammarGuide, StoryFile, StoryLevel } from '@engt/shared';
+import type { GrammarGuide, StoryBreakdown, StoryFile, StoryLevel } from '@engt/shared';
 import { describe, expect, it } from 'vitest';
 import { buildStaticData } from './build.js';
 
@@ -29,6 +29,16 @@ const grammarGuide: GrammarGuide = {
   ],
 };
 
+const breakdown: StoryBreakdown = {
+  parts: [
+    {
+      role: 'hook',
+      what: 'Начало.',
+      phrases: [{ text: 'She spotted', ru: 'Она заметила', template: 'She …' }],
+    },
+  ],
+};
+
 function build() {
   return buildStaticData({
     units: [{ id: 'routine', order: 1, title: 'My day', level: 'B1', conversation_topics: [] }],
@@ -53,6 +63,7 @@ function build() {
     ]),
     usefulness: { late: 3 },
     topics: { late: 'nature' },
+    breakdowns: { late: breakdown },
     oxford: [
       { word: 'spot', pos: 'verb', level: 'B1' },
       { word: 'spot', pos: 'noun', level: 'B2' },
@@ -85,10 +96,11 @@ describe('buildStaticData', () => {
       paragraphs: ['She spotted a dog.'],
       glossary: [{ lemma: 'spot', level: 'B1' }],
       translation: [[{ ru: 'Она заметила собаку.' }]],
+      breakdown,
       retellPoints: ['a', 'b', 'c'],
       questions: ['q1', 'q2'],
     });
-    expect(files.get('stories/hard.json')).toMatchObject({ translation: null });
+    expect(files.get('stories/hard.json')).toMatchObject({ translation: null, breakdown: null });
   });
 
   it('writes the verb list as it is', () => {

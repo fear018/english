@@ -1,0 +1,4447 @@
+{
+  "the-three-word-guy": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Начинает с признания: на любой вопрос он отвечает тремя словами и много лет считал это нормальным.",
+        "phrases": [
+          {
+            "text": "You know what my problem is?",
+            "ru": "Знаешь, в чём моя проблема?",
+            "template": "You know what my problem is? I …"
+          },
+          {
+            "text": "For years, I honestly thought that was normal.",
+            "ru": "Много лет я честно думал, что это нормально.",
+            "template": "For years, I honestly thought …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Один конкретный случай: директор в лифте спрашивает о работе, а он отвечает «Just some bugs».",
+        "phrases": [
+          {
+            "text": "So this was a couple of years ago.",
+            "ru": "Так вот, это было пару лет назад.",
+            "template": "So this was … ago. I’d just …"
+          },
+          {
+            "text": "And you know what I said?",
+            "ru": "И знаешь, что я сказал?",
+            "template": "And you know what I said? “…”"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Коллега рассказывает про обычную кнопку так, что всем интересно. Герой понимает: тот не хвастался, а объяснил, почему это важно.",
+        "phrases": [
+          {
+            "text": "But here's the part that really got me.",
+            "ru": "Но вот что меня по-настоящему зацепило.",
+            "template": "But here’s the part that really got me: …"
+          },
+          {
+            "text": "the more I thought about it, the more I realized",
+            "ru": "чем больше я об этом думал, тем больше понимал",
+            "template": "The more I thought about it, the more I realized …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Переходит от себя ко всем: мы молчим не только из скромности, иногда так просто легче.",
+        "phrases": [
+          {
+            "text": "And I think a lot of us do this.",
+            "ru": "И я думаю, многие из нас так делают.",
+            "template": "I think a lot of us …"
+          },
+          {
+            "text": "But if you ask me,",
+            "ru": "Но если спросить меня, …",
+            "template": "If you ask me, it’s not …. It’s …"
+          },
+          {
+            "text": "So now I have one little rule:",
+            "ru": "Так что теперь у меня есть одно маленькое правило:",
+            "template": "So now I have one little rule: …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Возвращается в тот же лифт с тем же вопросом, но теперь всё по-другому. Сразу видно, что он изменился.",
+        "phrases": [
+          {
+            "text": "I still get it wrong sometimes.",
+            "ru": "У меня до сих пор не всегда получается.",
+            "template": "I still … sometimes. But a few months ago …"
+          },
+          {
+            "text": "And this time,",
+            "ru": "И на этот раз …",
+            "template": "And this time, I …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-wrong-tool": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Обещает неожиданный ответ: больше всего на него повлиял не кто-то знаменитый, а дедушка и сломанное радио.",
+        "phrases": [
+          {
+            "text": "If you ask me who had the biggest influence on my life,",
+            "ru": "Если спросить, кто больше всего повлиял на мою жизнь, …",
+            "template": "If you ask me who …, I won’t say …. I’ll say …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "В девять лет он ломает любимое радио дедушки и ждёт, что на него накричат.",
+        "phrases": [
+          {
+            "text": "When I was nine, I broke his favorite radio.",
+            "ru": "Когда мне было девять, я сломал его любимое радио.",
+            "template": "When I was …, I …"
+          },
+          {
+            "text": "I swear my heart stopped",
+            "ru": "клянусь, у меня сердце остановилось",
+            "template": "Then I heard …, and I swear my heart stopped."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Дедушка не ругается, а даёт отвёртку. Они чинят радио все выходные, и мальчик сам находит ответ.",
+        "phrases": [
+          {
+            "text": "It drove me crazy!",
+            "ru": "Это сводило меня с ума!",
+            "template": "Every time I …, he’d say, “…” It drove me crazy!"
+          },
+          {
+            "text": "I've never been so proud in my life.",
+            "ru": "Я никогда в жизни так не гордился.",
+            "template": "I’ve never been so … in my life."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Через много лет понимает, зачем дедушка так сделал, и сам теперь так же учит молодых инженеров.",
+        "phrases": [
+          {
+            "text": "It took me about twenty years to understand",
+            "ru": "Мне понадобилось лет двадцать, чтобы понять",
+            "template": "It took me … to understand …"
+          },
+          {
+            "text": "my curiosity was worth more than his radio",
+            "ru": "моё любопытство стоит больше, чем его радио",
+            "template": "… was worth more than …"
+          },
+          {
+            "text": "It's so tempting to just say,",
+            "ru": "Так и хочется просто сказать: …",
+            "template": "It’s so tempting to just …. But I try to …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Заканчивает не моралью, а предметом: радио стоит у него на столе, и чинить его он не хочет.",
+        "phrases": [
+          {
+            "text": "I have the radio now.",
+            "ru": "Теперь это радио у меня.",
+            "template": "I have … now. It’s on …"
+          },
+          {
+            "text": "I kind of don't want to.",
+            "ru": "Мне как-то не хочется.",
+            "template": "I could probably …. I kind of don’t want to."
+          }
+        ]
+      }
+    ]
+  },
+  "one-push-up": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Смеётся над собой: каждый январь он становился новым человеком, но всего на девять дней.",
+        "phrases": [
+          {
+            "text": "Every January I used to become a new person.",
+            "ru": "Каждый январь я становился новым человеком.",
+            "template": "Every … I used to …. For about …"
+          },
+          {
+            "text": "You know how it goes.",
+            "ru": "Ну, ты знаешь, как это бывает.",
+            "template": "You know how it goes. I’d …, …, and …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Его большие планы проваливаются, а коллега с одним отжиманием в день держится уже два года.",
+        "phrases": [
+          {
+            "text": "Then a coworker of mine, Lena, told me about her plan.",
+            "ru": "Потом моя коллега Лена рассказала мне о своём плане.",
+            "template": "Then a … of mine, …, told me about …"
+          },
+          {
+            "text": "What's the point of one?",
+            "ru": "Какой смысл в одном?",
+            "template": "I laughed. “What’s the point of …?”"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Пробует, чтобы доказать ей, что она не права, и неожиданно это работает.",
+        "phrases": [
+          {
+            "text": "So I tried it, mostly to prove her wrong.",
+            "ru": "И я попробовал, в основном чтобы доказать, что она не права.",
+            "template": "So I tried it, mostly to …"
+          },
+          {
+            "text": "And here's the funny thing.",
+            "ru": "И вот что забавно.",
+            "template": "And here’s the funny thing. Once you …, you …"
+          },
+          {
+            "text": "That was the trick for me.",
+            "ru": "Для меня в этом и был секрет.",
+            "template": "That was the trick for me: …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Объясняет свою теорию: сначала действие, потом мотивация. А большие цели — ловушка.",
+        "phrases": [
+          {
+            "text": "I have a theory about this.",
+            "ru": "У меня на этот счёт есть теория.",
+            "template": "I have a theory about this. We think …"
+          },
+          {
+            "text": "For me it's the other way around.",
+            "ru": "У меня всё наоборот.",
+            "template": "People say …. For me it’s the other way around: …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Честно говорит о результате, без хвастовства, и оставляет последнее слово Лене.",
+        "phrases": [
+          {
+            "text": "It's been three years now.",
+            "ru": "Прошло уже три года.",
+            "template": "It’s been … now."
+          },
+          {
+            "text": "I'm not going to tell you I look like a movie star.",
+            "ru": "Не буду говорить, что выгляжу как кинозвезда.",
+            "template": "I’m not going to tell you …. But I can …"
+          }
+        ]
+      }
+    ]
+  },
+  "who-died": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Показывает, какой близкой была дружба: одна улица, одна парта, один велосипед на двоих.",
+        "phrases": [
+          {
+            "text": "I had a best friend named Adam.",
+            "ru": "У меня был лучший друг по имени Адам.",
+            "template": "I had a … named …. We …"
+          },
+          {
+            "text": "I thought we'd talk every day until we died.",
+            "ru": "Я думал, мы будем общаться каждый день до самой смерти.",
+            "template": "I thought we’d … until …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Дружба тихо угасает без всякой ссоры, а позвонить теперь страшно.",
+        "phrases": [
+          {
+            "text": "And then nothing happened.",
+            "ru": "А потом ничего не случилось.",
+            "template": "And then nothing happened. There was no …"
+          },
+          {
+            "text": "One day I realized I didn't know",
+            "ru": "Однажды я понял, что не знаю",
+            "template": "One day I realized I didn’t …"
+          },
+          {
+            "text": "Isn't that stupid?",
+            "ru": "Глупо, правда?",
+            "template": "I couldn’t …. Isn’t that stupid?"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "С четвёртой попытки он всё-таки звонит и узнаёт, что друг два года хотел сделать то же самое.",
+        "phrases": [
+          {
+            "text": "On the fourth try I just pressed the button before I could think.",
+            "ru": "На четвёртый раз я просто нажал кнопку, не успев подумать.",
+            "template": "On the … try I just … before I could think."
+          },
+          {
+            "text": "So there we were, two grown men,",
+            "ru": "И вот мы, два взрослых мужика, …",
+            "template": "So there we were, …, and we’d both …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Соглашается с известной мыслью и добавляет свою: старых друзей потерять ещё легче, чем найти новых.",
+        "phrases": [
+          {
+            "text": "People say it's hard to make friends after thirty, and that's true. But I think",
+            "ru": "Говорят, после тридцати трудно найти друзей, и это правда. Но я думаю, …",
+            "template": "People say …, and that’s true. But I think …"
+          },
+          {
+            "text": "I'd rather be the guy who calls first",
+            "ru": "лучше я буду тем, кто звонит первым",
+            "template": "I’d rather be the person who … than …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Возвращается к детали из начала: теперь он знает, как зовут второго ребёнка.",
+        "phrases": [
+          {
+            "text": "The second kid's name is Oscar, by the way.",
+            "ru": "Второго ребёнка, кстати, зовут Оскар.",
+            "template": "…, by the way."
+          }
+        ]
+      }
+    ]
+  },
+  "youll-know": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Одна простая и смешная деталь: он умеет готовить ровно одно блюдо, и на это ушло три года.",
+        "phrases": [
+          {
+            "text": "I can cook exactly one thing.",
+            "ru": "Я умею готовить ровно одно блюдо.",
+            "template": "I can … exactly one thing. It’s …"
+          },
+          {
+            "text": "it took me three years to get it right",
+            "ru": "мне понадобилось три года, чтобы он получился",
+            "template": "It took me … to get it right."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Мама вместо рецепта говорит «You’ll know», и три супа подряд не получаются. Каждая неудача смешнее прошлой.",
+        "phrases": [
+          {
+            "text": "The first one tasted like hot water.",
+            "ru": "Первый был на вкус как горячая вода.",
+            "template": "The first one …. The second one was so … that …"
+          },
+          {
+            "text": "I was ready to give up.",
+            "ru": "Я был готов сдаться.",
+            "template": "I was ready to give up. Then …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Смотрит, как готовит мама, и замечает главное: она ничего не отмеряет, но всё время пробует.",
+        "phrases": [
+          {
+            "text": "And I noticed that",
+            "ru": "И я заметил, что",
+            "template": "I watched …. And I noticed that …"
+          },
+          {
+            "text": "That was the secret ingredient.",
+            "ru": "Это и был секретный ингредиент.",
+            "template": "That was the secret: …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Сначала признаёт, что доставка удобна, а потом говорит, зачем на самом деле нужна еда.",
+        "phrases": [
+          {
+            "text": "I know you can get any food delivered in half an hour, and I do it all the time.",
+            "ru": "Я знаю, что любую еду можно заказать за полчаса, и сам постоянно так делаю.",
+            "template": "I know you can …, and I do it all the time. But …"
+          },
+          {
+            "text": "I think that's what food is really for.",
+            "ru": "Думаю, еда на самом деле нужна именно для этого.",
+            "template": "I think that’s what … is really for."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Круг замкнулся: теперь рецепт просят у него, и он отвечает мамиными словами.",
+        "phrases": [
+          {
+            "text": "And then I heard myself say,",
+            "ru": "И тут я услышал, как говорю: …",
+            "template": "I opened my mouth to …. And then I heard myself say, “…”"
+          }
+        ]
+      }
+    ]
+  },
+  "a-very-warm-potato": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Начинает с неожиданного выбора: из пожара он вынес бы документы, ноутбук и самый уродливый свитер в мире.",
+        "phrases": [
+          {
+            "text": "If my apartment caught fire, I'd save",
+            "ru": "Если бы моя квартира загорелась, я бы спас",
+            "template": "If my apartment caught fire, I’d save …, …, and …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Свитер от тёти ужасен. Он вежливо благодарит и прячет подарок на семь лет.",
+        "phrases": [
+          {
+            "text": "because I was raised to be polite",
+            "ru": "потому что меня воспитали вежливым",
+            "template": "I said …, because I was raised to be polite."
+          },
+          {
+            "text": "But come on, you haven't seen this sweater.",
+            "ru": "Но послушай, ты просто не видел этот свитер.",
+            "template": "But come on, you haven’t seen …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Ломается отопление, и свитер его спасает. Внутри он находит вышитые слова и узнаёт, как тётя его вязала.",
+        "phrases": [
+          {
+            "text": "Then came that winter when",
+            "ru": "А потом наступила та зима, когда",
+            "template": "Then came that … when …"
+          },
+          {
+            "text": "I saw something I'd never noticed",
+            "ru": "я увидел то, чего раньше не замечал",
+            "template": "When I finally looked at it closely, I saw something I’d never noticed: …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Вещи хранят не за то, что они идеальны, а за то, что кто-то потратил на них время.",
+        "phrases": [
+          {
+            "text": "I think we've got it backwards",
+            "ru": "я думаю, мы всё понимаем наоборот",
+            "template": "We spend so much time …, and I think we’ve got it backwards."
+          },
+          {
+            "text": "but that's not the reason. Okay, it's a small part of the reason.",
+            "ru": "но причина не в этом. Ладно, отчасти и в этом.",
+            "template": "It’s …, sure, but that’s not the reason. Okay, it’s a small part of the reason."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Старая шутка про картошку возвращается, но теперь её с теплом говорит сама тётя.",
+        "phrases": [
+          {
+            "text": "I wear the sweater to my aunt's house every New Year's Eve.",
+            "ru": "Я надеваю этот свитер к тёте каждый Новый год.",
+            "template": "I still … every …"
+          }
+        ]
+      }
+    ]
+  },
+  "a-plumber-but-for-money": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Один и тот же вопрос бабушки при каждой встрече: чем ты вообще занимаешься?",
+        "phrases": [
+          {
+            "text": "every single time I visit, she asks me the same thing",
+            "ru": "каждый раз, когда я приезжаю, она спрашивает одно и то же",
+            "template": "Every single time I …, … asks me the same thing: “…”"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он дважды объясняет сложными словами, и оба раза смешно проваливается.",
+        "phrases": [
+          {
+            "text": "Next time I tried harder.",
+            "ru": "В следующий раз я постарался сильнее.",
+            "template": "The first time, I …. Next time I tried harder. I …"
+          },
+          {
+            "text": "I'm not exaggerating",
+            "ru": "я не преувеличиваю",
+            "template": "I’m not exaggerating, …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Вместо терминов он берёт ситуацию из её жизни, и бабушка сама находит точное сравнение.",
+        "phrases": [
+          {
+            "text": "So one Sunday I gave up on the big words.",
+            "ru": "И вот однажды в воскресенье я отказался от умных слов.",
+            "template": "So one day I gave up on …"
+          },
+          {
+            "text": "So you're like a plumber.",
+            "ru": "Так ты вроде сантехника.",
+            "template": "So you’re like a …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Хорошую работу не замечают, пока всё работает. Раньше его это злило, теперь он этим гордится.",
+        "phrases": [
+          {
+            "text": "I've thought about it a lot since then, because she nailed it",
+            "ru": "с тех пор я много об этом думал, потому что она попала в точку",
+            "template": "I laughed, but I’ve thought about it a lot since then, because …"
+          },
+          {
+            "text": "That used to bother me.",
+            "ru": "Раньше меня это задевало.",
+            "template": "That used to bother me. I see it differently now."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Бабушка рассказывает о нём по-своему, а он больше не спорит.",
+        "phrases": [
+          {
+            "text": "I've stopped correcting her",
+            "ru": "я перестал её поправлять",
+            "template": "And you know, I’ve stopped …"
+          }
+        ]
+      }
+    ]
+  },
+  "eleven-boxes": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Две короткие фразы, и ожидание сразу ломается: думал, что вещей почти нет, пока не начал переезжать.",
+        "phrases": [
+          {
+            "text": "I thought I owned almost nothing. Then I had to move.",
+            "ru": "Я думал, что у меня почти ничего нет. А потом пришлось переезжать.",
+            "template": "I thought …. Then I had to …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "С вещами он справился, а вот одиночество в новом городе оказалось тяжелее.",
+        "phrases": [
+          {
+            "text": "The first month was rough, though.",
+            "ru": "Но первый месяц был тяжёлым.",
+            "template": "The first … was rough, though."
+          },
+          {
+            "text": "People love to talk about a fresh start, but they don't mention",
+            "ru": "Все любят говорить о новой жизни, но не упоминают",
+            "template": "People love to talk about …, but they don’t mention …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он случайно остаётся за дверью в одних носках, стучит к соседке и впервые чувствует себя своим.",
+        "phrases": [
+          {
+            "text": "Then one evening I locked myself out.",
+            "ru": "А потом однажды вечером я захлопнул дверь, а ключи остались внутри.",
+            "template": "Then one evening I …"
+          },
+          {
+            "text": "and there I was in my socks",
+            "ru": "и вот я стою в одних носках",
+            "template": "… and there I was, in …, with …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Ждать, что город сам тебя примет, бесполезно: нужно постучать первым.",
+        "phrases": [
+          {
+            "text": "It turns out I just had to knock on a door",
+            "ru": "Оказалось, нужно было просто постучать в дверь",
+            "template": "I’d spent … waiting for …. It turns out I just had to …"
+          },
+          {
+            "text": "So if you ask me whether moving is worth it, I'd say yes, but",
+            "ru": "Так что если спросите, стоит ли переезжать, я скажу «да», но",
+            "template": "So if you ask me whether … is worth it, I’d say yes, but …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Теперь он сам стучится к новым соседям и первым делом смотрит на их носки.",
+        "phrases": [
+          {
+            "text": "I've been here for six years now.",
+            "ru": "Я живу здесь уже шесть лет.",
+            "template": "I’ve been … for … now. I still have …"
+          }
+        ]
+      }
+    ]
+  },
+  "three-pairs-of-boots": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Рассказывает о семье одной точной деталью: папа знал цену молока в трёх магазинах.",
+        "phrases": [
+          {
+            "text": "I come from a family where spending money was almost a crime.",
+            "ru": "Я из семьи, где тратить деньги было почти преступлением.",
+            "template": "I come from a family where …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Три пары дешёвых ботинок за зиму, и всё равно мокрая нога.",
+        "phrases": [
+          {
+            "text": "and I was so proud of that bargain",
+            "ru": "и я так гордился этой выгодной покупкой",
+            "template": "I got …, and I was so proud of …"
+          },
+          {
+            "text": "For the same money, I could've had",
+            "ru": "За те же деньги я мог бы купить",
+            "template": "For the same money, I could’ve …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он ждал, что папа его поддержит, а папа сказал: у нас не было выбора, а у тебя есть.",
+        "phrases": [
+          {
+            "text": "Instead he said something I didn't see coming.",
+            "ru": "А он сказал то, чего я совсем не ожидал.",
+            "template": "I expected … to …. Instead … said something I didn’t see coming."
+          },
+          {
+            "text": "That hit me pretty hard.",
+            "ru": "Меня это сильно задело.",
+            "template": "That hit me pretty hard. I was acting like …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Придумывает свои правила: считать, сколько раз пригодится вещь, и не жалеть денег на время с близкими.",
+        "phrases": [
+          {
+            "text": "So I came up with a system.",
+            "ru": "И я придумал систему.",
+            "template": "So I came up with a system. Before I …, I ask myself …"
+          },
+          {
+            "text": "I don't believe people who say money doesn't matter.",
+            "ru": "Я не верю тем, кто говорит, что деньги не важны.",
+            "template": "I don’t believe people who say …. But I don’t think …, either."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Хорошие ботинки куплены, но старая привычка осталась. Лёгкая самоирония вместо морали.",
+        "phrases": [
+          {
+            "text": "I still check the price of milk, though.",
+            "ru": "Но цену молока я всё равно проверяю.",
+            "template": "Oh, and I finally …. I still …, though."
+          }
+        ]
+      }
+    ]
+  },
+  "the-best-bad-grade": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Признаётся, что хорошо учился благодаря хитрости: говорил учителям то, что они хотят услышать.",
+        "phrases": [
+          {
+            "text": "I'm not saying that to boast",
+            "ru": "я говорю это не для того, чтобы похвастаться",
+            "template": "I was a good …, and I’m not saying that to boast."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Новый учитель ставит двойку: в сочинении нет ошибок, но нет и его мнения.",
+        "phrases": [
+          {
+            "text": "I'd never seen one up close before",
+            "ru": "раньше я никогда не видел её так близко",
+            "template": "I got …. I’d never seen one up close before."
+          },
+          {
+            "text": "I was furious.",
+            "ru": "Я был в ярости.",
+            "template": "I was furious. I went up to … and told …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Со злости он пишет правду и получает пятёрку от человека, который с ним совсем не согласен.",
+        "phrases": [
+          {
+            "text": "So for the next essay, out of pure anger, I told the truth.",
+            "ru": "И в следующем сочинении я просто со злости написал правду.",
+            "template": "So the next time, out of pure …, I …"
+          },
+          {
+            "text": "it was the first time an adult had ever treated my opinion like",
+            "ru": "впервые взрослый отнёсся к моему мнению так, будто",
+            "template": "It was the first time … had ever …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Факты легко найти, а умению иметь своё мнение и защищать его надо учиться.",
+        "phrases": [
+          {
+            "text": "That's my problem with the way a lot of schools work, by the way.",
+            "ru": "Вот это мне, кстати, и не нравится в том, как устроены многие школы.",
+            "template": "That’s my problem with the way …, by the way. We …, and then we’re surprised when …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Учитель не помнит двойку, изменившую его жизнь, зато помнит про одиннадцать страниц.",
+        "phrases": [
+          {
+            "text": "I ran into him a few years ago at a bookstore.",
+            "ru": "Несколько лет назад я встретил его в книжном.",
+            "template": "I ran into … a few years ago at …. I told him that …"
+          },
+          {
+            "text": "I'm still planning to.",
+            "ru": "Всё ещё собираюсь.",
+            "template": "Did I ever …? I’m still planning to."
+          }
+        ]
+      }
+    ]
+  },
+  "where-are-the-ducks": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Противопоставляет ожидание и факт: думал, что это проблема шестидесятилетних, а не смог разогнуться в тридцать один.",
+        "phrases": [
+          {
+            "text": "I always thought health was something you worry about at sixty.",
+            "ru": "Я всегда думал, что о здоровье начинают беспокоиться в шестьдесят.",
+            "template": "I always thought … was something you worry about at …. I was … when …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Лежит на полу и подключается к созвону. Врач спокойными вопросами вытягивает из него правду.",
+        "phrases": [
+          {
+            "text": "I'm not kidding.",
+            "ru": "Я не шучу.",
+            "template": "I’m not kidding. I … for about …"
+          },
+          {
+            "text": "I was hoping for",
+            "ru": "Я надеялся на",
+            "template": "I was hoping for …. Instead …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Вместо таблетки ему прописывают ходьбу. Он гуляет и замечает, что изменилась не только спина.",
+        "phrases": [
+          {
+            "text": "But I was scared enough to listen.",
+            "ru": "Но я достаточно испугался, чтобы послушаться.",
+            "template": "But I was … enough to …. I started with …"
+          },
+          {
+            "text": "What surprised me most had nothing to do with my back.",
+            "ru": "Больше всего меня удивило то, что никак не связано со спиной.",
+            "template": "What surprised me most had nothing to do with …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Ноутбук мы чиним сразу, а себя запускаем и ещё этим гордимся.",
+        "phrases": [
+          {
+            "text": "It makes me a little angry, to be honest, how we",
+            "ru": "Меня немного злит, честно говоря, как мы",
+            "template": "It makes me a little angry, to be honest, how we …"
+          },
+          {
+            "text": "But I've got one rule:",
+            "ru": "Но у меня есть одно правило:",
+            "template": "I’m not a … now. But I’ve got one rule: …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Коллеги так привыкли к уткам на фоне, что волнуются, когда их не слышно.",
+        "phrases": [
+          {
+            "text": "My team got used to hearing ducks in the background.",
+            "ru": "Моя команда привыкла слышать уток на фоне.",
+            "template": "… got used to …. Last month …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-wrong-train": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Смешное преувеличение: отпуск он планировал как военную операцию, с цветом для каждого дела.",
+        "phrases": [
+          {
+            "text": "I used to plan vacations the way other people plan a military operation.",
+            "ru": "Раньше я планировал отпуск так, как другие планируют военную операцию.",
+            "template": "I used to … the way other people …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он садится не на тот поезд и застревает на пять часов в незнакомой деревне.",
+        "phrases": [
+          {
+            "text": "So a few years ago I'm in Italy",
+            "ru": "И вот несколько лет назад я в Италии",
+            "template": "So a few years ago I’m in …, and …"
+          },
+          {
+            "text": "Except it's not the train to Florence.",
+            "ru": "Только это не поезд во Флоренцию.",
+            "template": "I’m getting on …. Except it’s not …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Незнакомый старик жестами зовёт его на обед, и этот обед становится лучшим воспоминанием о поездке.",
+        "phrases": [
+          {
+            "text": "We discussed it anyway",
+            "ru": "Мы всё равно это обсудили",
+            "template": "I don’t speak …. He didn’t speak …. We … anyway."
+          },
+          {
+            "text": "But when people ask me about Italy, I never start with",
+            "ru": "Но когда меня спрашивают об Италии, я никогда не начинаю с",
+            "template": "When people ask me about …, I never start with …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "План нужен, но он должен довести до двери и уйти с дороги.",
+        "phrases": [
+          {
+            "text": "I'm not saying you shouldn't plan.",
+            "ru": "Я не говорю, что планировать не надо.",
+            "template": "I’m not saying you shouldn’t …. I just think …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Он всё ещё делает таблицу, но пустой день в ней теперь тоже есть, и у него свой цвет.",
+        "phrases": [
+          {
+            "text": "because I can't help it",
+            "ru": "потому что ничего не могу с собой поделать",
+            "template": "I still …, because I can’t help it. But …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-metal-fish": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Обещает странную деталь: в его городке один светофор и гигантская металлическая рыба.",
+        "phrases": [
+          {
+            "text": "When people ask where I'm from, I usually",
+            "ru": "Когда спрашивают, откуда я, я обычно",
+            "template": "When people ask where I’m from, I usually …. The real answer is …"
+          },
+          {
+            "text": "I should explain the fish.",
+            "ru": "Про рыбу надо объяснить.",
+            "template": "I should explain the …."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Подростком он стыдился этого места, а взрослым заранее извиняется за него перед подругой.",
+        "phrases": [
+          {
+            "text": "I couldn't wait to get out.",
+            "ru": "Мне не терпелось оттуда уехать.",
+            "template": "As a teenager, I …. I couldn’t wait to …"
+          },
+          {
+            "text": "and I apologized the whole drive there",
+            "ru": "и я извинялся всю дорогу",
+            "template": "I brought …, and I apologized the whole …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Подруга из большого города видит то, чего он не замечал: здесь тебя знают.",
+        "phrases": [
+          {
+            "text": "I'd been looking at that town for thirty years, and I'd never seen it like that.",
+            "ru": "Я тридцать лет смотрел на этот город и ни разу не видел его таким.",
+            "template": "I’d been … for … years, and I’d never …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Не превращает рассказ в открытку: городку нужны интернет и больница, а не комплименты.",
+        "phrases": [
+          {
+            "text": "Now, I don't want to get too nostalgic.",
+            "ru": "Не хочу слишком впадать в ностальгию.",
+            "template": "Now, I don’t want to get too …. There aren’t enough …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Теперь он рассказывает о рыбе сам, и её никто не забывает.",
+        "phrases": [
+          {
+            "text": "But I've stopped naming the big city.",
+            "ru": "Но я перестал называть большой город.",
+            "template": "But I’ve stopped …. When somebody asks …, I …"
+          },
+          {
+            "text": "So maybe that guy in the seventies knew exactly what he was doing.",
+            "ru": "Так что, может, тот парень из семидесятых отлично знал, что делает.",
+            "template": "So maybe … knew exactly what … was doing."
+          }
+        ]
+      }
+    ]
+  },
+  "eleven-downloads": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Большое ожидание и крошечный результат: полтора года работы и одиннадцать скачиваний, три из них мамины.",
+        "phrases": [
+          {
+            "text": "that was going to make me rich",
+            "ru": "которое должно было сделать меня богатым",
+            "template": "I once spent … on … that was going to …. It got …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он влюблён в идею, работает по ночам и никому её не показывает, чтобы не украли.",
+        "phrases": [
+          {
+            "text": "The idea was brilliant, at least in my head.",
+            "ru": "Идея была гениальной, по крайней мере у меня в голове.",
+            "template": "The idea was brilliant, at least in my head. It was …"
+          },
+          {
+            "text": "Looking back, that's the funniest part",
+            "ru": "Сейчас, оглядываясь назад, понимаю, что это самое смешное",
+            "template": "Looking back, that’s the funniest part, because …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Одна фраза из отзыва объясняет то, чего он не понял за полтора года.",
+        "phrases": [
+          {
+            "text": "I read that sentence maybe fifty times.",
+            "ru": "Я прочитал эту фразу раз пятьдесят.",
+            "template": "I read … maybe … times."
+          },
+          {
+            "text": "I could've learned that in one afternoon, if I'd just",
+            "ru": "Я мог бы узнать это за полдня, если бы просто",
+            "template": "I could’ve … in …, if I’d just …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Спорит с модной мыслью о пользе провалов: ошибайся рано и дёшево.",
+        "phrases": [
+          {
+            "text": "I don't buy that.",
+            "ru": "Я в это не верю.",
+            "template": "I know it’s popular these days to say …. I don’t buy that."
+          },
+          {
+            "text": "What I'd say is, if you're going to fail, do it early and do it cheap.",
+            "ru": "Я бы сказал так: если уж проваливаться, то рано и дёшево.",
+            "template": "What I’d say is, if you’re going to …, …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Возвращает две детали: шампанское и кактус у раковины.",
+        "phrases": [
+          {
+            "text": "I still have a cactus, by the way.",
+            "ru": "Кактус у меня, кстати, есть до сих пор.",
+            "template": "I still have …, by the way. It’s …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-man-upstairs": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Громкое слово «война» и загадка: как можно воевать с человеком, которого ни разу не видел?",
+        "phrases": [
+          {
+            "text": "For eight months I was at war with a man I'd never met.",
+            "ru": "Восемь месяцев я воевал с человеком, которого ни разу не видел.",
+            "template": "For … I was at war with …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он пробует всё подряд и заодно придумывает соседу характер.",
+        "phrases": [
+          {
+            "text": "I tried everything.",
+            "ru": "Я перепробовал всё.",
+            "template": "I tried everything. First I …. Then I …"
+          },
+          {
+            "text": "By then I had him all figured out.",
+            "ru": "К тому времени мне с ним всё было ясно.",
+            "template": "By then I had … all figured out. He was …, he was …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "За дверью оказывается измученный отец с младенцем, и злость сразу исчезает.",
+        "phrases": [
+          {
+            "text": "One night I'd had enough.",
+            "ru": "Однажды ночью я не выдержал.",
+            "template": "One night I’d had enough. I …"
+          },
+          {
+            "text": "What came out was,",
+            "ru": "А вырвалось у меня вот что:",
+            "template": "I forgot my entire …. What came out was, “…”"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Мы сами дописываем недостающую часть истории и делаем другого злодеем.",
+        "phrases": [
+          {
+            "text": "What gets me is that",
+            "ru": "Больше всего меня задевает то, что",
+            "template": "What gets me is that I wasn’t …. I just …"
+          },
+          {
+            "text": "I suspect most of our anger at strangers works like that.",
+            "ru": "Подозреваю, наша злость на незнакомцев почти всегда так и устроена.",
+            "template": "I suspect most of our … works like that. We …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Девочка выросла, живёт там же и учится бить чечётку. Шум вернулся, но уже как шутка.",
+        "phrases": [
+          {
+            "text": "She's five now, she still lives upstairs",
+            "ru": "Ей уже пять, она всё так же живёт наверху",
+            "template": "She’s … now, she still …, and …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-ai-isnt-in-this-room": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Описывает нового коллегу как человека и только потом говорит, что это ИИ.",
+        "phrases": [
+          {
+            "text": "It works around the clock, it never complains",
+            "ru": "Он работает круглосуточно и никогда не жалуется",
+            "template": "It …, it never …, and it doesn’t …. I’m talking about …, of course."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Сначала отрицание, потом вопрос, который пугает: тогда зачем нужен я?",
+        "phrases": [
+          {
+            "text": "My first reaction was pure denial.",
+            "ru": "Моей первой реакцией было чистое отрицание.",
+            "template": "My first reaction was pure …. I’d spent … learning to …, and I wasn’t about to …"
+          },
+          {
+            "text": "then what exactly am I for?",
+            "ru": "тогда для чего, собственно, нужен я?",
+            "template": "If … can …, then what exactly am I for?"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Красивый код ИИ стоит одиннадцать тысяч, и начальница одной фразой объясняет, кто отвечает.",
+        "phrases": [
+          {
+            "text": "And then came the incident with the refunds.",
+            "ru": "А потом случилась история с возвратами.",
+            "template": "And then came the incident with …"
+          },
+          {
+            "text": "That sentence cleared things up for me.",
+            "ru": "Эта фраза мне всё прояснила.",
+            "template": "That sentence cleared things up for me. …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Машина может дать ответ, но отвечать за него должен человек. И не делает вид, что всё просто.",
+        "phrases": [
+          {
+            "text": "I suspect that was always the real job",
+            "ru": "подозреваю, в этом всегда и была настоящая работа",
+            "template": "Somebody still has to …, and I suspect that was always the real job."
+          },
+          {
+            "text": "I don't want to sound naive.",
+            "ru": "Не хочу показаться наивным.",
+            "template": "I don’t want to sound naive. Some … will …, and it’s too easy to say …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Последняя фраза повторяется почти дословно, и в этом шутка: ошибка у него действительно была.",
+        "phrases": [
+          {
+            "text": "I spent an hour trying to prove it wrong.",
+            "ru": "Я целый час пытался доказать, что он неправ.",
+            "template": "… told me that …. I spent … trying to prove … wrong."
+          }
+        ]
+      }
+    ]
+  },
+  "the-coin-in-the-air": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Работа мечты, двойная зарплата, даже свой повар. И неделя без сна.",
+        "phrases": [
+          {
+            "text": "I got the job offer I'd been dreaming about since college",
+            "ru": "я получил предложение, о котором мечтал с колледжа",
+            "template": "… ago I got the … I’d been dreaming about since …. And for a week I couldn’t sleep."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Все советуют соглашаться, а он один против и не может объяснить почему.",
+        "phrases": [
+          {
+            "text": "Everybody I asked had an immediate answer.",
+            "ru": "У всех, кого я спрашивал, ответ был готов сразу.",
+            "template": "Everybody I asked had an immediate answer. … said …"
+          },
+          {
+            "text": "and I couldn't even articulate why",
+            "ru": "и я даже не мог внятно объяснить почему",
+            "template": "I was the only one …, and I couldn’t even articulate why."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Сестра предлагает бросить монету не ради ответа, а чтобы заметить, на что он надеется.",
+        "phrases": [
+          {
+            "text": "My sister was the one who got through to me.",
+            "ru": "Достучаться до меня смогла сестра.",
+            "template": "… was the one who got through to me. … said, “…”"
+          },
+          {
+            "text": "Just notice what you're hoping for while it's in the air.",
+            "ru": "Просто заметь, на что надеешься, пока она в воздухе.",
+            "template": "Just notice what you’re … while …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Признаёт, что отказ от денег — привилегия, и всё же: одна строка бывает важнее целой страницы.",
+        "phrases": [
+          {
+            "text": "I won't pretend I've never had doubts.",
+            "ru": "Не буду делать вид, что никогда не сомневался.",
+            "template": "I turned … down. I won’t pretend I’ve never had doubts."
+          },
+          {
+            "text": "But I do think we trust lists a little too much.",
+            "ru": "Но я правда думаю, что мы слишком доверяем спискам.",
+            "template": "But I do think we … a little too much."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Письмо с предложением лежит в ящике под меню доставки.",
+        "phrases": [
+          {
+            "text": "every now and then I come across it",
+            "ru": "время от времени я на него натыкаюсь",
+            "template": "I kept …. It’s in …, and every now and then I come across it while …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-lemon-box": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Был доволен собой и своей тканевой сумкой, а потом проиграл пари.",
+        "phrases": [
+          {
+            "text": "I used to think I was pretty good for the planet.",
+            "ru": "Раньше я думал, что неплохо забочусь о планете.",
+            "template": "I used to think I was pretty good …. Then I lost a bet with …, and I had to …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Неделя со своим мусором: день за днём становится хуже, а в центре — коробочка для дольки лимона.",
+        "phrases": [
+          {
+            "text": "The rules were simple.",
+            "ru": "Правила были простые.",
+            "template": "The rules were simple. I could …, and everything else …"
+          },
+          {
+            "text": "On day one, I was curious. By day three",
+            "ru": "В первый день мне было интересно. К третьему дню",
+            "template": "On day one, I was …. By day three, …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он меняет несколько привычек без всякого героизма, но понимает, что дело не только в нём.",
+        "phrases": [
+          {
+            "text": "there was nothing heroic about it",
+            "ru": "в этом не было ничего героического",
+            "template": "So I changed a few things, and there was nothing … about it. I …"
+          },
+          {
+            "text": "But this is where I get a little cynical.",
+            "ru": "Но тут я становлюсь немного циничным.",
+            "template": "But this is where I get a little cynical. It’s convenient for … when we …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Держит в голове две мысли сразу: делать своё и требовать от компаний.",
+        "phrases": [
+          {
+            "text": "So now I try to hold on to both ideas.",
+            "ru": "Поэтому теперь я стараюсь держаться за обе мысли.",
+            "template": "At the same time, …. So now I try to hold on to both ideas. I …, and I …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Маленькая победа: ресторан убрал ту самую коробочку.",
+        "phrases": [
+          {
+            "text": "But I have to admit, I was prouder of that than of",
+            "ru": "Но должен признать, этим я гордился больше, чем",
+            "template": "It’s one …. But I have to admit, I was prouder of that than of …"
+          }
+        ]
+      }
+    ]
+  },
+  "a-month-without-the-news": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Яркая сцена: ещё до завтрака он успевает разозлиться на шестерых незнакомых людей.",
+        "phrases": [
+          {
+            "text": "I used to check the news before my eyes were fully open.",
+            "ru": "Раньше я проверял новости, ещё толком не открыв глаза.",
+            "template": "I used to … before my eyes were fully open."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Девушка просит вспомнить вчерашний скандал, а он не помнит ничего.",
+        "phrases": [
+          {
+            "text": "I told myself I was being an informed citizen.",
+            "ru": "Я говорил себе, что я информированный гражданин.",
+            "template": "I told myself I was being …. … saw it differently."
+          },
+          {
+            "text": "I couldn't recall a single thing about it",
+            "ru": "я не мог вспомнить об этом ничего",
+            "template": "I’d been … for …, and I couldn’t recall a single thing about it."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Месяц без новостей: сначала ломка, потом он замечает то, что происходит рядом.",
+        "phrases": [
+          {
+            "text": "That bothered me so much that I decided to",
+            "ru": "Меня это так задело, что я решил",
+            "template": "That bothered me so much that I decided to … for …"
+          },
+          {
+            "text": "That's when it occurred to me that",
+            "ru": "Тут до меня дошло, что",
+            "template": "That’s when it occurred to me that anything truly important …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Незнание не хвалит и хорошим журналистам платит. Против он только того, что продаёт злость.",
+        "phrases": [
+          {
+            "text": "I don't want to glorify ignorance.",
+            "ru": "Не хочу восхвалять незнание.",
+            "template": "I don’t want to glorify …. … is a luxury, and …"
+          },
+          {
+            "text": "What I can't stand is",
+            "ru": "Чего я терпеть не могу, так это",
+            "template": "What I can’t stand is …, because …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Библиотека работает, но в новости это не попало. Смысл рассказа в одной детали.",
+        "phrases": [
+          {
+            "text": "It never made the news.",
+            "ru": "В новости это так и не попало.",
+            "template": "The …’s still …, by the way. It never made the news."
+          }
+        ]
+      }
+    ]
+  },
+  "the-red-car": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Нашёл список целей, который написал в двадцать, и смеялся так, что пришлось сесть.",
+        "phrases": [
+          {
+            "text": "I laughed so hard I had to sit down",
+            "ru": "я так смеялся, что пришлось сесть",
+            "template": "When I was …, I wrote down …. I found … last month, and I laughed so hard I had to …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он сравнивает список с реальностью и по меркам того парня выходит неудачником.",
+        "phrases": [
+          {
+            "text": "By that kid's standards, I'm a failure.",
+            "ru": "По меркам того парня, я неудачник.",
+            "template": "I’ve got …, …, and no …. By …’s standards, I’m …"
+          },
+          {
+            "text": "For a second it actually stung.",
+            "ru": "На секунду это правда кольнуло.",
+            "template": "For a second it actually stung. Then I tried to imagine …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он представляет встречу с собой двадцатилетним и рассказывает, чего в списке не было.",
+        "phrases": [
+          {
+            "text": "Then I'd tell that kid about the things he never thought to",
+            "ru": "Потом я рассказал бы ему о том, что ему и в голову не пришло",
+            "template": "I’d tell … about the things … never thought to …. He’d have …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Амбиции нужны, но успехом мы обычно называем только то, что видно другим.",
+        "phrases": [
+          {
+            "text": "Don't get me wrong, I'm not against ambition.",
+            "ru": "Не поймите меня неправильно, я не против амбиций.",
+            "template": "Don’t get me wrong, I’m not against …. Without …, I probably never would’ve …"
+          },
+          {
+            "text": "I don't know if that's wisdom or if I've just lowered the bar.",
+            "ru": "Не знаю, мудрость это или я просто опустил планку.",
+            "template": "I don’t know if that’s … or if I’ve just …. Probably a bit of both."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "В новом списке только важное, но красная машина всё равно осталась.",
+        "phrases": [
+          {
+            "text": "I mean, come on.",
+            "ru": "Ну а как же.",
+            "template": "But I left … on it. I mean, come on."
+          }
+        ]
+      }
+    ]
+  },
+  "the-nod": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Сначала хвалит свою «отличную систему», а потом оказывается, что это просто страх спорить.",
+        "phrases": [
+          {
+            "text": "I used to have a great system for meetings.",
+            "ru": "Раньше у меня была отличная система для совещаний.",
+            "template": "I used to have a great system for …. I’d …"
+          },
+          {
+            "text": "Really, I was just scared of",
+            "ru": "На самом деле я просто боялся",
+            "template": "I told myself I was …. Really, I was just scared of …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он видит ошибку в плане, но на вопрос «Все согласны?» кивает.",
+        "phrases": [
+          {
+            "text": "Right away I saw that",
+            "ru": "Я сразу увидел, что",
+            "template": "Right away I saw that …. And I …"
+          },
+          {
+            "text": "You can guess the rest.",
+            "ru": "Остальное нетрудно угадать.",
+            "template": "You can guess the rest. …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Начальник не злится, а задаёт вопрос, на который нечего ответить.",
+        "phrases": [
+          {
+            "text": "I had nothing.",
+            "ru": "Мне нечего было сказать.",
+            "template": "… just asked, “…?” I had nothing."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Находит фразу, с которой спорить не страшно, и объясняет, зачем нужны две неловкие минуты.",
+        "phrases": [
+          {
+            "text": "But I found one sentence that works for me:",
+            "ru": "Но я нашёл одну фразу, которая мне подходит:",
+            "template": "I’m still not …. But I found one sentence that works for me: “…”"
+          },
+          {
+            "text": "Here's what I believe now.",
+            "ru": "Вот что я думаю теперь.",
+            "template": "Here’s what I believe now. A … isn’t …. It’s …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Смеётся над собой: когда он впервые высказался, он был неправ.",
+        "phrases": [
+          {
+            "text": "The first time I spoke up, by the way, I was completely wrong.",
+            "ru": "Когда я впервые высказался, я, кстати, был совершенно неправ.",
+            "template": "The first time I …, by the way, I was completely wrong."
+          }
+        ]
+      }
+    ]
+  },
+  "the-free-trial": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Обещает парадокс: самая дорогая бесплатная вещь в его жизни.",
+        "phrases": [
+          {
+            "text": "Let me tell you about the most expensive free thing I ever got.",
+            "ru": "Расскажу вам о самой дорогой бесплатной вещи в моей жизни.",
+            "template": "Let me tell you about the most … I ever …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Из-за забытой подписки он два года платил за шесть минут пользы.",
+        "phrases": [
+          {
+            "text": "I scrolled down, and there it was every month",
+            "ru": "Я прокрутил вниз, и там это было каждый месяц",
+            "template": "I …, and there it was, …"
+          },
+          {
+            "text": "So it works, I guess.",
+            "ru": "Так что, наверное, работает.",
+            "template": "So it works, I guess. I never … again."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Подписаться можно одной кнопкой, а отписаться почти нельзя: вопросы, скидки, грустное облако.",
+        "phrases": [
+          {
+            "text": "Leaving was another story.",
+            "ru": "А вот уйти оказалось совсем другим делом.",
+            "template": "Starting … had been easy. Leaving was another story."
+          },
+          {
+            "text": "I have never been so angry at",
+            "ru": "Я никогда так не злился на",
+            "template": "I have never been so angry at …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Критикует компании, признаёт и свою вину, потом даёт простое правило.",
+        "phrases": [
+          {
+            "text": "so I know none of this is an accident",
+            "ru": "поэтому я знаю, что всё это не случайно",
+            "template": "I work in …, so I know none of this is an accident."
+          },
+          {
+            "text": "At the same time, I can't blame it all on them.",
+            "ru": "В то же время я не могу винить во всём только их.",
+            "template": "At the same time, I can’t blame it all on …. I …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Звонит, чтобы отписаться, и слышит в трубке те самые реки.",
+        "phrases": [
+          {
+            "text": "I was on hold for twenty-five minutes, and guess what they were playing.",
+            "ru": "Я висел на линии двадцать пять минут, и угадайте, что там играло.",
+            "template": "I was … for …, and guess what …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-blue-stain": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Начинает с крошечной детали, которая явно вырастет: пятно размером с монету.",
+        "phrases": [
+          {
+            "text": "The first time I noticed it, it was the size of a coin.",
+            "ru": "Когда я впервые его заметил, оно было размером с монету.",
+            "template": "The first time I noticed it, it was …. Two weeks later it was …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Пятно растёт, а хозяин квартиры придумывает нелепые отговорки.",
+        "phrases": [
+          {
+            "text": "Normally I'm the kind of tenant every owner dreams about.",
+            "ru": "Вообще-то я такой жилец, о каком мечтает каждый хозяин.",
+            "template": "Normally I’m the kind of … every … dreams about. But …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Вместо крика он измеряет пятно и отправляет график. Ответ приходит через четыре минуты.",
+        "phrases": [
+          {
+            "text": "I documented everything.",
+            "ru": "Я всё зафиксировал.",
+            "template": "So every … I …. I documented everything."
+          },
+          {
+            "text": "It turned out the family upstairs had a cracked bathtub.",
+            "ru": "Оказалось, у соседей сверху треснула ванна.",
+            "template": "It turned out …, which presumably explains …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "С мнением можно спорить бесконечно, с цифрами почти невозможно.",
+        "phrases": [
+          {
+            "text": "I learned something from this that I now use everywhere.",
+            "ru": "Я вынес из этого урок, который теперь использую везде.",
+            "template": "I learned something from this that I now use everywhere. When somebody …, … doesn’t really help."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Пятна больше нет, а он по нему немного скучает.",
+        "phrases": [
+          {
+            "text": "To be honest, I kind of miss it.",
+            "ru": "Честно говоря, я по нему немного скучаю.",
+            "template": "I still …. To be honest, I kind of miss it."
+          }
+        ]
+      }
+    ]
+  },
+  "out-of-office": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Признаётся в ужасном: ответил на рабочее сообщение во время свадебной клятвы друга.",
+        "phrases": [
+          {
+            "text": "And I don't mean the party. I mean the vows.",
+            "ru": "И я не про банкет. Я про клятвы.",
+            "template": "I once … during …. And I don’t mean …. I mean …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Сообщение было пустяковым, а он годами называл это преданностью работе.",
+        "phrases": [
+          {
+            "text": "And do you know what that message was about?",
+            "ru": "А знаете, о чём было то сообщение?",
+            "template": "And do you know what … was about? …"
+          },
+          {
+            "text": "for a long time I called this dedication",
+            "ru": "долгое время я называл это преданностью делу",
+            "template": "For a long time I called this …. The truth is that …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "По средам телефон отправляется в духовку, и оказывается, что никто этого не заметил.",
+        "phrases": [
+          {
+            "text": "I was embarrassed enough to run an experiment",
+            "ru": "мне было так стыдно, что я решился на эксперимент",
+            "template": "After …, I was embarrassed enough to …. Every …, …"
+          },
+          {
+            "text": "Here's the insulting part. Nobody noticed.",
+            "ru": "А вот что обидно. Никто не заметил.",
+            "template": "Here’s the insulting part. Nobody …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Границы не выдаёт начальник: это он сам взвалил на себя груз. Но признаёт, что так везёт не всем.",
+        "phrases": [
+          {
+            "text": "Now, I know I'm lucky.",
+            "ru": "Я понимаю, что мне повезло.",
+            "template": "Now, I know I’m lucky. There are … where …"
+          },
+          {
+            "text": "A boundary isn't something your boss gives you.",
+            "ru": "Граница — это не то, что тебе даёт начальник.",
+            "template": "A … isn’t something your … gives you. …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Годовщина друзей: Нина молча протягивает руку за телефоном, а духовка уже открыта.",
+        "phrases": [
+          {
+            "text": "The oven was already open.",
+            "ru": "Духовка уже была открыта.",
+            "template": "When I got there, … opened the door, smiled, and …"
+          }
+        ]
+      }
+    ]
+  },
+  "how-i-asked-for-more": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Сразу неприятная новость: новичок, которого он сам обучил, получает больше.",
+        "phrases": [
+          {
+            "text": "I found out by accident that",
+            "ru": "Я случайно узнал, что",
+            "template": "I found out by accident that …. I said …, and went to …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Злость сменяется честным признанием: за пять лет он ни разу не попросил. И первая речь выходит жалобной.",
+        "phrases": [
+          {
+            "text": "But then I had to admit that",
+            "ru": "Но потом мне пришлось признать, что",
+            "template": "My first feeling was that …. But then I had to admit that …"
+          },
+          {
+            "text": "I was waiting for somebody to notice.",
+            "ru": "Я ждал, что кто-нибудь заметит.",
+            "template": "I’d never actually …. I was waiting for somebody to …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Сестра советует говорить о результатах. Он кладёт на стол страницу, называет цифру и молчит.",
+        "phrases": [
+          {
+            "text": "The day came, and I forgot everything in four seconds.",
+            "ru": "День настал, и я забыл всё за четыре секунды.",
+            "template": "The day came, and I …."
+          },
+          {
+            "text": "Here's what I did. I'd like to earn twenty percent more.",
+            "ru": "Вот что я сделал. Я хотел бы зарабатывать на двадцать процентов больше.",
+            "template": "Here’s what I did. I’d like to …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Просить не жадность, но нужно помочь человеку сказать «да».",
+        "phrases": [
+          {
+            "text": "I don't believe it's greedy to ask.",
+            "ru": "Я не считаю, что просить — это жадность.",
+            "template": "I don’t believe it’s … to …. Nobody needs …, but you do need to …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Теперь он каждую пятницу добавляет строчку, иногда совсем не рабочую.",
+        "phrases": [
+          {
+            "text": "Now I keep that page open all year",
+            "ru": "Теперь эта страница открыта у меня весь год",
+            "template": "Now I …, and every Friday I …. Some weeks …, and some weeks …"
+          }
+        ]
+      }
+    ]
+  },
+  "sheet-not-that": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Интрига: одно слово он называет, а второе слушатель угадывает сам.",
+        "phrases": [
+          {
+            "text": "There are two words in English that I will be careful with until the day I die.",
+            "ru": "В английском есть два слова, с которыми я буду осторожен до конца жизни.",
+            "template": "There are two … that I will … until the day I die."
+          },
+          {
+            "text": "You can guess the other one.",
+            "ru": "Второе угадайте сами.",
+            "template": "One of them is …. You can guess the other one."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он ошибается в одном звуке на весь холл, и от стыда два дня почти не говорит.",
+        "phrases": [
+          {
+            "text": "I'd been studying English for years",
+            "ru": "Я много лет учил английский",
+            "template": "I’d been … for years, I knew …, and I had …"
+          },
+          {
+            "text": "The embarrassment was so strong that",
+            "ru": "Стыд был таким сильным, что",
+            "template": "The … was so strong that I basically stopped …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Таксист говорит с ошибками, но свободно, и одной фразой меняет его отношение к языку.",
+        "phrases": [
+          {
+            "text": "Then I got into a taxi to the airport.",
+            "ru": "Потом я сел в такси до аэропорта.",
+            "template": "Then I got into …. The driver was …, and he …"
+          },
+          {
+            "text": "That sentence got stuck in my consciousness like a song.",
+            "ru": "Эта фраза застряла у меня в голове, как песня.",
+            "template": "That sentence got stuck in my … like a song."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Язык не экзамен, а машина: главное, чтобы довезла.",
+        "phrases": [
+          {
+            "text": "I'd treated English like an exam",
+            "ru": "Я относился к английскому как к экзамену",
+            "template": "I’d treated … like …. He treated it like …"
+          },
+          {
+            "text": "I don't want to say that precision doesn't matter.",
+            "ru": "Я не хочу сказать, что точность не важна.",
+            "template": "I don’t want to say that … doesn’t matter. But … comes first."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "В том же отеле его ждут запасная простыня и записка.",
+        "phrases": [
+          {
+            "text": "I still go to Boston once a year",
+            "ru": "Я до сих пор езжу в Бостон раз в год",
+            "template": "I still … once a year, and I …. … remembers me."
+          }
+        ]
+      }
+    ]
+  },
+  "ninety-seconds": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Радость длится минуту: сестра выходит замуж, и тост говорить ему.",
+        "phrases": [
+          {
+            "text": "I was happy for about a minute",
+            "ru": "я радовался примерно минуту",
+            "template": "When …, I was happy for about a minute. Then …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он боится выступать, притворяется больным, а потом учит чужую напыщенную речь.",
+        "phrases": [
+          {
+            "text": "You have to understand,",
+            "ru": "Вы должны понять:",
+            "template": "You have to understand, I was scared of … the way other people are scared of …"
+          },
+          {
+            "text": "I thought a small illness would be a nice, thoughtful way out.",
+            "ru": "Я решил, что небольшая болезнь — приятный и деликатный выход.",
+            "template": "I thought … would be a nice way out."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Текст залит, подглядывать некуда, и он рассказывает первую правду, которая приходит в голову.",
+        "phrases": [
+          {
+            "text": "I had nothing left.",
+            "ru": "У меня ничего не осталось.",
+            "template": "I had nothing left. So I … and said …"
+          },
+          {
+            "text": "the first true thing that came into my head",
+            "ru": "первую правду, которая пришла мне в голову",
+            "template": "I said the first true thing that came into my head: “When I was …, …”"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Любовь и успех увидеть нельзя, а маленькую девочку и большое колено можно. Нужна конкретная картинка.",
+        "phrases": [
+          {
+            "text": "It's pretty ironic.",
+            "ru": "Довольно иронично.",
+            "template": "It’s pretty ironic. I’d spent … trying to …, and what worked was …"
+          },
+          {
+            "text": "I still get nervous, I won't lie.",
+            "ru": "Я до сих пор нервничаю, врать не буду.",
+            "template": "I still …, I won’t lie. But I don’t … anymore."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Мокрый листок с Шекспиром сохранился и стал семейной шуткой.",
+        "phrases": [
+          {
+            "text": "He says it's the best thing Shakespeare ever did for him.",
+            "ru": "Он говорит, что это лучшее, что Шекспир для него сделал.",
+            "template": "…, by the way, kept …. He says it’s the best thing …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-bike-thief": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Странное сочетание слов: лучшая неделя, проведённая в злости.",
+        "phrases": [
+          {
+            "text": "I want to tell you about the best week I ever spent being angry.",
+            "ru": "Хочу рассказать о лучшей неделе, которую я провёл в злости.",
+            "template": "I want to tell you about the best … I ever …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Украли велосипед, есть видео, и он с удовольствием планирует месть.",
+        "phrases": [
+          {
+            "text": "It wasn't a fancy bike, but it was mine",
+            "ru": "Велосипед был не крутой, но он был мой",
+            "template": "It wasn’t a fancy …, but it was mine, and I’d …"
+          },
+          {
+            "text": "In the shower, I was incredible.",
+            "ru": "В душе я был великолепен.",
+            "template": "I was going to …. I was going to …. In the shower, I was incredible."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Вор оказывается испуганным уборщиком из больницы, который ещё и починил велосипед.",
+        "phrases": [
+          {
+            "text": "That was my entire speech.",
+            "ru": "Это и была вся моя речь.",
+            "template": "I stood up and said, “…” That was my entire speech."
+          },
+          {
+            "text": "Who steals a bike and fixes it?",
+            "ru": "Кто вообще крадёт велосипед и чинит его?",
+            "template": "Who … and …?"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Воровать плохо, но по одиннадцати секундам видео человека не узнаешь.",
+        "phrases": [
+          {
+            "text": "I don't want to make myself sound like a saint.",
+            "ru": "Не хочу выставлять себя святым.",
+            "template": "I don’t want to make myself sound like …. I …, and I think that’s fair."
+          },
+          {
+            "text": "I'm just less inclined to",
+            "ru": "Просто я теперь реже готов",
+            "template": "… is still wrong. I’m just less inclined to …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Бывший вор стал приятелем и шутит о том, почему знает про плохие тормоза.",
+        "phrases": [
+          {
+            "text": "I went out to retrieve a bike, and I came home with",
+            "ru": "Я пошёл возвращать велосипед, а вернулся с",
+            "template": "I went out to …, and I came home with …"
+          }
+        ]
+      }
+    ]
+  },
+  "a-dog-named-friday": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Говорит, что никогда не хотел собаку, пока она спит у него на ногах.",
+        "phrases": [
+          {
+            "text": "I want to be very clear about that",
+            "ru": "хочу, чтобы это было совершенно ясно",
+            "template": "I never wanted …. I want to be very clear about that, because …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "«Только на выходные»: собака съедает полквартиры и смотрит, как директор банка.",
+        "phrases": [
+          {
+            "text": "It's only for the weekend.",
+            "ru": "Это только на выходные.",
+            "template": "… called and said, “It’s only for …”"
+          },
+          {
+            "text": "because I wasn't going to waste a real name on something temporary",
+            "ru": "потому что не собирался тратить настоящее имя на что-то временное",
+            "template": "I called … …, because I wasn’t going to …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он узнаёт, что пёс не злой, а напуганный, и что тот девять часов ждал его у двери.",
+        "phrases": [
+          {
+            "text": "He wasn't vicious at all, by the way. He was just terrified",
+            "ru": "Он, кстати, был совсем не злой. Он просто до ужаса боялся",
+            "template": "… wasn’t … at all, by the way. … was just …"
+          },
+          {
+            "text": "I don't think I've ever deserved that kind of",
+            "ru": "Не думаю, что я когда-нибудь заслуживал такую",
+            "template": "I don’t think I’ve ever deserved that kind of …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Пёс познакомил его с улицей. Но собака — это двенадцать лет ответственности, а не подарок.",
+        "phrases": [
+          {
+            "text": "But he did something for me that no app ever managed.",
+            "ru": "Но он сделал для меня то, что не удалось ни одному приложению.",
+            "template": "But … did something for me that no … ever managed. … made me …"
+          },
+          {
+            "text": "I do have an opinion about this, and it makes some friends mad.",
+            "ru": "У меня есть мнение на этот счёт, и некоторых друзей оно злит.",
+            "template": "I do have an opinion about this, and it makes some … mad. I don’t think …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "«Дождь, давай завтра». Одна фраза объясняет, почему пёс остался.",
+        "phrases": [
+          {
+            "text": "It's been raining for four years.",
+            "ru": "Дождь идёт уже четыре года.",
+            "template": "It’s been … for … years."
+          }
+        ]
+      }
+    ]
+  },
+  "the-password-is-sunflower": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Сначала показывает, какой папа мастер, чтобы над ним потом не смеялись.",
+        "phrases": [
+          {
+            "text": "I'm telling you this first, because",
+            "ru": "Я говорю об этом сразу, потому что",
+            "template": "My … can …. I’m telling you this first, because the rest of the story doesn’t make … look …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он торопится и вздыхает в трубку. Папа слышит и больше не хочет мешать.",
+        "phrases": [
+          {
+            "text": "It wasn't a big sigh, but he heard it.",
+            "ru": "Это был негромкий вздох, но он его услышал.",
+            "template": "And I …. It wasn’t a big …, but he heard it."
+          },
+          {
+            "text": "I don't remember him sighing once.",
+            "ru": "Не помню, чтобы он хоть раз вздохнул.",
+            "template": "This is a man who …. I don’t remember him … once."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Папу чуть не обманули мошенники, а звонить сыну он постеснялся. Причиной был тот самый вздох.",
+        "phrases": [
+          {
+            "text": "Dad, why didn't you call me?",
+            "ru": "Пап, почему ты мне не позвонил?",
+            "template": "I asked …, “Why didn’t you …?” … looked at the floor and said, “…”"
+          },
+          {
+            "text": "that realization is near the top",
+            "ru": "это осознание — одно из самых неприятных",
+            "template": "I’ve had some unpleasant moments in my life, and … is near the top."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Роли с родителями меняются, и надо отвечать им так же терпеливо, как они отвечали нам.",
+        "phrases": [
+          {
+            "text": "and nobody warns you",
+            "ru": "и никто тебя не предупреждает",
+            "template": "There’s this strange … that comes for all of us, and nobody warns you. One day …, and then one day …"
+          },
+          {
+            "text": "I think the only decent way to do it is",
+            "ru": "Думаю, единственный достойный способ — это",
+            "template": "I think the only decent way to do it is …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Теперь вздыхает папа: сын сам не поменял пароли.",
+        "phrases": [
+          {
+            "text": "I hadn't. He sighed.",
+            "ru": "Не поменял. Он вздохнул.",
+            "template": "… asks whether I’ve …. I hadn’t. … sighed."
+          }
+        ]
+      }
+    ]
+  },
+  "the-wall-and-the-grandma": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Смеётся над собой: сначала он покупает снаряжение, а потом идёт на тренировку.",
+        "phrases": [
+          {
+            "text": "I'm the kind of person who buys the equipment first.",
+            "ru": "Я из тех, кто сначала покупает снаряжение.",
+            "template": "I’m the kind of person who …. Before my first …, I had …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Через шесть минут он лежит на полу, а семидесятиоднолетняя Роза спокойно болтает.",
+        "phrases": [
+          {
+            "text": "and in my head I was still nineteen",
+            "ru": "а в голове мне всё ещё было девятнадцать",
+            "template": "I was …, and in my head I was still …"
+          },
+          {
+            "text": "It was humbling.",
+            "ru": "Это сбило с меня спесь.",
+            "template": "… was …, and I was …. It was humbling."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он ждёт секрета, а секрет такой: вторник и пятница, одиннадцать лет подряд.",
+        "phrases": [
+          {
+            "text": "After class I asked her what the secret was",
+            "ru": "После занятия я спросил, в чём секрет",
+            "template": "I asked … what the secret was, and I was hoping for …"
+          },
+          {
+            "text": "And that's it, for eleven years.",
+            "ru": "И всё, одиннадцать лет.",
+            "template": "I …. And that’s it, for … years."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Нам продают интенсивность, а работает регулярность.",
+        "phrases": [
+          {
+            "text": "I think about that whenever I see",
+            "ru": "Я вспоминаю об этом каждый раз, когда вижу",
+            "template": "I think about that whenever I see …. They sell you …"
+          },
+          {
+            "text": "because nobody can live like that",
+            "ru": "потому что так жить никто не может",
+            "template": "And on day …, you’re …, because nobody can live like that."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Теперь на полу лежит новичок, и слова Розы говорит уже он.",
+        "phrases": [
+          {
+            "text": "Last week a new guy came in",
+            "ru": "На прошлой неделе пришёл новенький",
+            "template": "It’s been … now. Last week … came in, and …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-other-side-of-the-table": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Десять лет его оценивали, теперь оценивает он и уверен в своей справедливости.",
+        "phrases": [
+          {
+            "text": "For ten years I was the nervous guy on one side of the table.",
+            "ru": "Десять лет я был тем нервным парнем по одну сторону стола.",
+            "template": "For … I was the … on one side of …. Then … asked me to …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Один кандидат ему нравится из-за концерта, другую он отвергает раньше, чем она допила воду.",
+        "phrases": [
+          {
+            "text": "I hadn't asked him a single question about work.",
+            "ru": "Я не задал ему ни одного вопроса о работе.",
+            "template": "I wrote, “…” I hadn’t … a single …"
+          },
+          {
+            "text": "In my head I'd written the rejection before",
+            "ru": "В голове я написал отказ ещё до того, как",
+            "template": "In my head I’d … before she …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Тест без имён показывает, что лучшая работа у той, кого он уже отверг.",
+        "phrases": [
+          {
+            "text": "Well, this one, obviously.",
+            "ru": "Ну, вот эта, очевидно.",
+            "template": "I … and said, “Well, this one, obviously.” … turned the page over."
+          },
+          {
+            "text": "I didn't sleep well that night.",
+            "ru": "В ту ночь я плохо спал.",
+            "template": "I didn’t sleep well that night. If you’d asked me the day before about …, I would’ve …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Предвзятость бывает дружелюбной. Справедливость — это не чувство, а правила.",
+        "phrases": [
+          {
+            "text": "I'd always pictured prejudice as",
+            "ru": "Я всегда представлял предубеждение как",
+            "template": "I’d always pictured … as something …. Mine was …"
+          },
+          {
+            "text": "Fairness isn't a feeling you have, it's a thing you build",
+            "ru": "Справедливость — это не чувство, а то, что ты строишь",
+            "template": "… isn’t a feeling you have, it’s a thing you build, with …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Он признаётся ей через год, а она тихо отвечает: вы мне тоже не понравились.",
+        "phrases": [
+          {
+            "text": "A year later I told her the truth about my notes.",
+            "ru": "Через год я рассказал ей правду о своих заметках.",
+            "template": "A year later I told … the truth about …. … thought about it and said, “…”"
+          }
+        ]
+      }
+    ]
+  },
+  "lucky-number-seven": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Парадокс: худшее, что может случиться в казино, — это выигрыш.",
+        "phrases": [
+          {
+            "text": "The worst thing that can happen to you in a casino is to win.",
+            "ru": "Худшее, что может случиться с вами в казино, — это выиграть.",
+            "template": "The worst thing that can happen to you in … is to …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Случайная удача убеждает его, что он нашёл систему, и он проигрывает всё.",
+        "phrases": [
+          {
+            "text": "Now, a normal person says",
+            "ru": "Нормальный человек говорит",
+            "template": "Now, a normal person …. I …"
+          },
+          {
+            "text": "And the crazy part is that",
+            "ru": "И самое безумное, что",
+            "template": "And the crazy part is that every time I …, I felt …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Старик с конвертом честно знал, за что платит, а наш герой не знал.",
+        "phrases": [
+          {
+            "text": "What did you pay for?",
+            "ru": "А ты за что заплатил?",
+            "template": "I paid … to …. What did you pay for?"
+          },
+          {
+            "text": "I had no idea what to say.",
+            "ru": "Я не знал, что ответить.",
+            "template": "I had no idea what to say. I’d …, I guess."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Голос «ты особенный» звучит не только в казино, поэтому после победы надо думать вдвое внимательнее.",
+        "phrases": [
+          {
+            "text": "I'm not against an occasional game.",
+            "ru": "Я не против сыграть иногда.",
+            "template": "I’m not against …. But I do think …"
+          },
+          {
+            "text": "When you fail, you look for reasons. When you win, you should look twice as hard.",
+            "ru": "Когда проигрываешь, ищешь причины. Когда выигрываешь, искать надо вдвое усерднее.",
+            "template": "When you …, you …. When you …, you should … twice as hard."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "График той ночи висит в рамке: самая дорогая картина в доме.",
+        "phrases": [
+          {
+            "text": "so it's the most expensive picture I own",
+            "ru": "так что это самая дорогая картина в моей коллекции",
+            "template": "I still have …. It cost me …, so it’s the most … I own."
+          }
+        ]
+      }
+    ]
+  },
+  "the-empty-battery": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Серьёзное открытие через смешную мелочь: о выгорании он узнал из-за йогурта.",
+        "phrases": [
+          {
+            "text": "I found out I was burned out because of yogurt.",
+            "ru": "О своём выгорании я узнал из-за йогурта.",
+            "template": "I found out I was … because of …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Год «только до пятницы», и внутри уже ничего не чувствуется.",
+        "phrases": [
+          {
+            "text": "I'd love to say it came out of nowhere. But",
+            "ru": "Хотелось бы сказать, что это случилось внезапно. Но",
+            "template": "I’d love to say it came out of nowhere. But for … I’d been …"
+          },
+          {
+            "text": "The scariest part was that",
+            "ru": "Страшнее всего было то, что",
+            "template": "The scariest part was that I didn’t feel …. I felt …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Врач называет это травмой. На десятый день отдыха он печёт блины и замечает, что напевает.",
+        "phrases": [
+          {
+            "text": "I was ashamed, to be honest.",
+            "ru": "Мне было стыдно, если честно.",
+            "template": "I was ashamed, to be honest. … his whole life, and here I was, …"
+          },
+          {
+            "text": "I noticed I was humming",
+            "ru": "я заметил, что напеваю",
+            "template": "Around day …, I …, and I noticed I was …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Отпуск не поможет, если вернуться в ту же жизнь: менять надо её.",
+        "phrases": [
+          {
+            "text": "I've got strong feelings about this now.",
+            "ru": "Теперь у меня на этот счёт твёрдое мнение.",
+            "template": "I’ve got strong feelings about this now. A … is completely … if …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Теперь полка с йогуртами — его личный тест: клубничный, девять секунд.",
+        "phrases": [
+          {
+            "text": "If I can choose in under a minute, I'm fine.",
+            "ru": "Если выбираю меньше чем за минуту, я в порядке.",
+            "template": "These days, when I’m …, I …. If I can …, I’m fine."
+          }
+        ]
+      }
+    ]
+  },
+  "three-chords": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Гордо признаётся, что играет ужасно, и не собирается это исправлять.",
+        "phrases": [
+          {
+            "text": "and I'd like you to know that I'm terrible",
+            "ru": "и хочу, чтобы вы знали: я играю ужасно",
+            "template": "I’ve been … for …, and I’d like you to know that I’m …"
+          },
+          {
+            "text": "I'm not being modest.",
+            "ru": "Это не скромность.",
+            "template": "I’m not being modest. I know …, and one of them …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Ему просто хорошо с гитарой, а все вокруг сразу ищут в этом пользу.",
+        "phrases": [
+          {
+            "text": "and the first thing he said was",
+            "ru": "и первое, что он сказал, было",
+            "template": "I told … about it, and the first thing … said was, “…”"
+          },
+          {
+            "text": "Can I just be bad at something in my own kitchen?",
+            "ru": "Можно мне просто что-то делать плохо на собственной кухне?",
+            "template": "Can I just … in my own …?"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "«Любитель» — от слова «любовь». Нужно хотя бы одно дело, где никто не ставит оценок.",
+        "phrases": [
+          {
+            "text": "I feel like we've lost the right to",
+            "ru": "Мне кажется, мы потеряли право",
+            "template": "I feel like we’ve lost the right to …. Everything has to …"
+          },
+          {
+            "text": "But do you know where that word comes from?",
+            "ru": "А знаете, откуда взялось это слово?",
+            "template": "But do you know where … comes from?"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Сосед-мальчик слышит его через стену и приходит не с жалобой, а с барабаном.",
+        "phrases": [
+          {
+            "text": "I opened the door ready to apologize",
+            "ru": "я открыл дверь, готовый извиняться",
+            "template": "One … somebody knocked, and I opened the door ready to …. It was …"
+          },
+          {
+            "text": "So now there are two of us, every Thursday.",
+            "ru": "И теперь нас двое, каждый четверг.",
+            "template": "So now there are … of us, every …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Мальчик рад, что они так и не научились. Последнее слово за барабаном.",
+        "phrases": [
+          {
+            "text": "Good, me neither",
+            "ru": "Хорошо, я тоже нет",
+            "template": "“Are we … now?” I said, “No.” … said, “Good, me neither.”"
+          }
+        ]
+      }
+    ]
+  },
+  "the-man-in-the-photo": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Спокойное начало: он просто решил отсканировать бабушкины фотографии.",
+        "phrases": [
+          {
+            "text": "Last winter I decided to",
+            "ru": "Прошлой зимой я решил",
+            "template": "Last … I decided to …. I like projects like that, because …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "На фото незнакомец, и у каждого в семье своя уверенная версия.",
+        "phrases": [
+          {
+            "text": "there was a man I'd never seen",
+            "ru": "там был человек, которого я никогда не видел",
+            "template": "And on page …, there was … I’d never seen."
+          },
+          {
+            "text": "We're a family where nobody ever says, \"I don't know.\"",
+            "ru": "Мы семья, где никто никогда не говорит «не знаю».",
+            "template": "We’re a family where nobody ever …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Бабушка просит поставить чайник и рассказывает о пекаре, который спас их в голодную зиму.",
+        "phrases": [
+          {
+            "text": "she held that page for a long time",
+            "ru": "она долго держала эту страницу",
+            "template": "… is usually …, but she … for a long time. Then she said, “…”"
+          },
+          {
+            "text": "It turned out that Dad was right for once.",
+            "ru": "Оказалось, что папа в кои-то веки был прав.",
+            "template": "It turned out that … was right for once. …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Фотография без истории — просто чьё-то лицо. Сначала спросите, потом сканируйте.",
+        "phrases": [
+          {
+            "text": "And what scares me is how close it came to disappearing.",
+            "ru": "И меня пугает, как близко всё это было к исчезновению.",
+            "template": "And what scares me is how close … came to …"
+          },
+          {
+            "text": "That's my problem with the way we do preservation now.",
+            "ru": "Вот что мне не нравится в том, как мы сейчас храним память.",
+            "template": "That’s my problem with the way we … now. I have …, and not one of …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Он повторяет поступок пекаря: оставляет полбуханки у двери соседа и не стучит.",
+        "phrases": [
+          {
+            "text": "I didn't knock.",
+            "ru": "Я не постучал.",
+            "template": "On my way home that night I …. I left …. I didn’t …"
+          }
+        ]
+      }
+    ]
+  },
+  "my-uncles-opinion": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Спор длиной в годы, в котором перебрали всё: от бензина до молотка.",
+        "phrases": [
+          {
+            "text": "It started with gas prices, and since then we've covered",
+            "ru": "Началось с цен на бензин, и с тех пор мы обсудили",
+            "template": "… and I have been arguing since …. It started with …, and since then we’ve covered …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Они мастера ссориться, и от них отсаживаются родственники.",
+        "phrases": [
+          {
+            "text": "He knew exactly how to provoke me.",
+            "ru": "Он точно знал, как меня завести.",
+            "template": "… knew exactly how to …. He’d wait until … and then say, “…”"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Тётя забирает курицу: сначала перескажи мысль другого так, чтобы он согласился. И он впервые задаёт вопрос.",
+        "phrases": [
+          {
+            "text": "On the fourth try I actually had to ask him a question.",
+            "ru": "На четвёртый раз мне и правда пришлось задать ему вопрос.",
+            "template": "On the … try I actually had to …. And he told me that …"
+          },
+          {
+            "text": "For twelve years I'd been fighting his arguments, and I'd never understood",
+            "ru": "Двенадцать лет я боролся с его аргументами и так и не понял",
+            "template": "For … I’d been …, and I’d never understood …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Различает злость и презрение: презрением никого ни разу не убедили.",
+        "phrases": [
+          {
+            "text": "I don't want to make this too sweet.",
+            "ru": "Не хочу, чтобы это звучало слишком слащаво.",
+            "template": "I don’t want to make this too sweet. I still think …"
+          },
+          {
+            "text": "But there's a difference between anger and contempt.",
+            "ru": "Но между злостью и презрением есть разница.",
+            "template": "But there’s a difference between … and …. … says, “…” … says, “…”"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Дядя сам звонит спросить его мнение, а у него снова полный рот.",
+        "phrases": [
+          {
+            "text": "I had my mouth full.",
+            "ru": "У меня был полный рот.",
+            "template": "Last month … called me and said, “What would you say?” I …"
+          }
+        ]
+      }
+    ]
+  },
+  "table-nine": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Честно называет некрасивый мотив: он хотел почувствовать себя хорошим человеком.",
+        "phrases": [
+          {
+            "text": "Let me be honest about my motive.",
+            "ru": "Буду честен насчёт своего мотива.",
+            "template": "Let me be honest about my motive. It was …, and I wanted to …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Вместо красивой картинки подвал и тридцать шесть килограммов лука.",
+        "phrases": [
+          {
+            "text": "I pictured myself handing somebody a bowl of soup",
+            "ru": "Я представлял, как протягиваю кому-то тарелку супа",
+            "template": "I pictured myself …. They gave me …"
+          },
+          {
+            "text": "and not because of humanity",
+            "ru": "и вовсе не от любви к людям",
+            "template": "I cried the entire time, and not because of …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Вера приходит не за супом, а чтобы кто-то попросил её передать соль.",
+        "phrases": [
+          {
+            "text": "I'm here because at home nobody asks me to pass the salt.",
+            "ru": "Я здесь потому, что дома никто не просит меня передать соль.",
+            "template": "I’m not here for …. I’m here because …"
+          },
+          {
+            "text": "I'd come with pity, like a tourist.",
+            "ru": "Я пришёл с жалостью, как турист.",
+            "template": "I’d come with …, like …. I’d sorted people into …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Делать добро ради приятного чувства нормально, если вернёшься, когда это чувство пройдёт.",
+        "phrases": [
+          {
+            "text": "I've got a humble theory about it.",
+            "ru": "У меня есть на этот счёт скромная теория.",
+            "template": "I’ve got a humble theory about it. I think … is fine, as long as …"
+          },
+          {
+            "text": "You show up because it's Saturday.",
+            "ru": "Ты приходишь, потому что суббота.",
+            "template": "You don’t show up because …. You show up because …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Вера приносит суп ему, больному, и теперь он просит передать соль.",
+        "phrases": [
+          {
+            "text": "I asked her to pass the salt.",
+            "ru": "Я попросил её передать соль.",
+            "template": "An hour later … was at my door with …. I asked …"
+          }
+        ]
+      }
+    ]
+  },
+  "hands-in-my-pockets": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Шутка про повышение: ты хорошо делал одну работу, и тебе дали другую.",
+        "phrases": [
+          {
+            "text": "and then they gave me a different job",
+            "ru": "а потом дали мне другую работу",
+            "template": "They … because I was good at …, and then they …. It’s like telling …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "По ночам он «чуть-чуть» правит чужой код и считает себя отличным начальником.",
+        "phrases": [
+          {
+            "text": "Just small things. Just to help.",
+            "ru": "Так, мелочи. Просто чтобы помочь.",
+            "template": "I’d … and … it a little. Just small things. Just to help."
+          },
+          {
+            "text": "I honestly thought I was an exceptional boss.",
+            "ru": "Я искренне считал себя выдающимся начальником.",
+            "template": "I honestly thought I was …. I brought …!"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Прия объясняет, почему уходит: стараться нет смысла. Он просит месяц и прячет руки в карманы.",
+        "phrases": [
+          {
+            "text": "You know how in cartoons",
+            "ru": "Знаете, как в мультиках",
+            "template": "You know how in …? That was me, …"
+          },
+          {
+            "text": "I asked her for a month.",
+            "ru": "Я попросил у неё месяц.",
+            "template": "I asked … for a month. And I started doing something ridiculous, which was …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Делегировать — значит отдать не скучную работу, а самую интересную.",
+        "phrases": [
+          {
+            "text": "I think that's what nobody tells you about",
+            "ru": "Думаю, вот чего никто не говорит о",
+            "template": "I think that’s what nobody tells you about …. You’re not …, you’re …"
+          },
+          {
+            "text": "If I do it perfectly, I disappear.",
+            "ru": "Если я сделаю это идеально, я исчезну.",
+            "template": "My job is to …. If I do it perfectly, I …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Теперь Прия сама начальница и спрашивает, как не вмешиваться. У неё есть карманы?",
+        "phrases": [
+          {
+            "text": "It's killing me!",
+            "ru": "Я больше не могу!",
+            "template": "… called me and said, “How do you not …? It’s killing me!”"
+          }
+        ]
+      }
+    ]
+  },
+  "what-marta-said": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Предупреждает, что в этой истории он плохой герой. Такая честность сразу вызывает доверие.",
+        "phrases": [
+          {
+            "text": "This one's a little embarrassing, because I'm not the good guy in it.",
+            "ru": "За эту историю мне немного стыдно, потому что я в ней не положительный герой.",
+            "template": "This one’s a little …, because I’m not the … in it."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Одна фраза за обедом за три дня превращается в обвинение в краже, хотя никто не врал: каждый просто чуть-чуть добавил.",
+        "phrases": [
+          {
+            "text": "That's all I saw.",
+            "ru": "Больше я ничего не видел.",
+            "template": "I saw …. That’s all I saw."
+          },
+          {
+            "text": "That was Tuesday. On Wednesday I heard that",
+            "ru": "Это был вторник. В среду я услышал, что",
+            "template": "That was …. On … I heard that …. By Friday …"
+          },
+          {
+            "text": "Do you see what happened there?",
+            "ru": "Видите, что произошло?",
+            "template": "Do you see what happened there? Nobody …. Everyone just …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "В коробке были котята. Он видит, как Марта плачет, и признаётся ей.",
+        "phrases": [
+          {
+            "text": "The box, by the way, was full of",
+            "ru": "Коробка, кстати, была полна",
+            "template": "The …, by the way, was …. I’m serious."
+          },
+          {
+            "text": "I thought about staying quiet.",
+            "ru": "Я думал промолчать.",
+            "template": "I thought about staying quiet. But … so I … and said, “It started with me.”"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Не обещает, что больше не будет сплетничать, а даёт себе тест: если стыдно спросить самого человека, значит, ты этого не знаешь.",
+        "phrases": [
+          {
+            "text": "I won't pretend I've stopped",
+            "ru": "Не буду делать вид, что перестал",
+            "template": "I won’t pretend I’ve stopped …. But now I have a test. If …, then …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Марта прощает его и вручает котёнка по имени Слух, который сильно вырос.",
+        "phrases": [
+          {
+            "text": "more or less",
+            "ru": "более-менее",
+            "template": "… forgave me, more or less. She said I could make it up to her, and …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-house-with-the-yellow-door": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Пять лет на холодильнике висит фотография мечты: чужой дом с жёлтой дверью.",
+        "phrases": [
+          {
+            "text": "For five years there was a picture of a house on my fridge.",
+            "ru": "Пять лет у меня на холодильнике висела фотография дома.",
+            "template": "For … there was … on my …. Every time I …, I looked at … and thought, “One day.”"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "В его семье без своего дома ты не взрослый, поэтому он копит и ждёт.",
+        "phrases": [
+          {
+            "text": "In my family a house is what proves that",
+            "ru": "В моей семье дом — это доказательство того, что",
+            "template": "In my family … is what proves that you’ve …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Дом продаётся, он внутри, всё прекрасно, но он ничего не чувствует. И считает дорогу: месяц в году.",
+        "phrases": [
+          {
+            "text": "And I felt utterly nothing.",
+            "ru": "И я не почувствовал совершенно ничего.",
+            "template": "It was lovely. There was …. And I felt utterly nothing."
+          },
+          {
+            "text": "On the bus home I did some math.",
+            "ru": "В автобусе по дороге домой я кое-что посчитал.",
+            "template": "On the … home I did some math. … a day is about … a year."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Некоторые мечты достаются по наследству, как мебель. Можно сказать спасибо и не брать.",
+        "phrases": [
+          {
+            "text": "I know how that sounds.",
+            "ru": "Я понимаю, как это звучит.",
+            "template": "I know how that sounds. Plenty of people would love to …, and if you’ve got …, you need …"
+          },
+          {
+            "text": "we inherit some dreams the way we inherit furniture",
+            "ru": "некоторые мечты мы наследуем, как мебель",
+            "template": "I think we … the way we …. It’s …, and it just doesn’t fit in your life."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Он остался в своей квартире и просто покрасил дверь в жёлтый.",
+        "phrases": [
+          {
+            "text": "You can't miss it.",
+            "ru": "Мимо не пройдёте.",
+            "template": "So if you ever come to visit, I’m …. You can’t miss it. It’s the only …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-deer": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Загадочная цифра: он точно знает, сколько стоят восемь минут.",
+        "phrases": [
+          {
+            "text": "I can tell you exactly what eight minutes cost.",
+            "ru": "Я могу точно сказать, сколько стоят восемь минут.",
+            "template": "I can tell you exactly what … cost."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он опаздывает и играет с навигатором: выигрывает минуту за минутой.",
+        "phrases": [
+          {
+            "text": "It had turned into a kind of game",
+            "ru": "Это превратилось в своего рода игру",
+            "template": "I was late. So I decided to …. It had turned into a kind of game, and …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Короткая фраза, и всё останавливается: на дороге олень. Потом водитель грузовика спрашивает, куда он спешил.",
+        "phrases": [
+          {
+            "text": "And there was a deer.",
+            "ru": "А там стоял олень.",
+            "template": "I remember …, feeling pretty …. And there was …"
+          },
+          {
+            "text": "as if I were the one in the wrong place",
+            "ru": "как будто это я оказался не в том месте",
+            "template": "It was just …, looking at me, as if I were …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Спешка делает мелочь огромной, а огромное невидимым.",
+        "phrases": [
+          {
+            "text": "Here's what bothers me. I'm a cautious person in every other way.",
+            "ru": "Вот что меня беспокоит. Во всём остальном я человек осторожный.",
+            "template": "Here’s what bothers me. I’m … in every other way. But …"
+          },
+          {
+            "text": "I'm not going to preach caution to anybody",
+            "ru": "Я не собираюсь никому читать лекции об осторожности",
+            "template": "I’m not going to preach …. I’ll just tell you what I do. When …, I …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Мама не знает правды, но каждый год в семь ставит картошку обратно в духовку.",
+        "phrases": [
+          {
+            "text": "My mother still doesn't know about the ditch.",
+            "ru": "Мама до сих пор не знает про канаву.",
+            "template": "… still doesn’t know about …. She thinks …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-worst-movie-in-the-world": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Рассказывает про умный любимый фильм, а потом признаётся, что проспал его.",
+        "phrases": [
+          {
+            "text": "If you'd met me ten years ago and asked about",
+            "ru": "Если бы вы встретили меня десять лет назад и спросили про",
+            "template": "If you’d met me … ago and asked about …, I would’ve said …"
+          },
+          {
+            "text": "I slept through most of it.",
+            "ru": "Большую часть я проспал.",
+            "template": "I’d say that …. I slept through most of it."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Настоящий любимый фильм — про резиновую акулу, и он скрывает это годами.",
+        "phrases": [
+          {
+            "text": "I hid this for years, like a criminal record.",
+            "ru": "Я годами это скрывал, как судимость.",
+            "template": "I hid … for years, like …. When people came over, I’d …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "На вечеринке он устаёт врать, и серьёзный критик спрашивает «Почему?». За фильмом оказывается папа.",
+        "phrases": [
+          {
+            "text": "I was suddenly so tired of it",
+            "ru": "мне вдруг всё это так надоело",
+            "template": "I opened my mouth to say …, and I was suddenly so tired of it. I said, “…”"
+          },
+          {
+            "text": "And nobody had ever asked me that, so I had to think.",
+            "ru": "А меня никто никогда об этом не спрашивал, так что пришлось подумать.",
+            "template": "… said, “Why?” And nobody had ever asked me that, so I had to think."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Вкус не экзамен: можно восхищаться одним, а любить другое.",
+        "phrases": [
+          {
+            "text": "I think we talk about taste as if it were an exam.",
+            "ru": "Мне кажется, мы говорим о вкусе так, будто это экзамен.",
+            "template": "I think we talk about … as if it were …. We …, and we’re terrified of …"
+          },
+          {
+            "text": "But you can admire one thing and love another",
+            "ru": "Но можно восхищаться одним, а любить другое",
+            "template": "I’m not saying everything’s equally good. But you can … one thing and … another."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "У строгого критика тоже есть тайна: говорящий пёс, который играет в хоккей.",
+        "phrases": [
+          {
+            "text": "We shook hands like spies.",
+            "ru": "Мы пожали друг другу руки, как шпионы.",
+            "template": "Then … leaned over and said, very quietly, “Mine is …” We …"
+          }
+        ]
+      }
+    ]
+  },
+  "four-kilos": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Смешной контраст: четырёхкилограммовый человек, страшнее которого он никого не встречал.",
+        "phrases": [
+          {
+            "text": "I have never been so scared of anybody",
+            "ru": "я никогда никого так не боялся",
+            "template": "… weighed … when we met, and I have never been so … of anybody."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Его оставляют с младенцем на два часа, и весь план заканчивается за одиннадцать минут.",
+        "phrases": [
+          {
+            "text": "I'm an engineer, so I'd prepared.",
+            "ru": "Я инженер, поэтому подготовился.",
+            "template": "I’m …, so I’d prepared. I had …"
+          },
+          {
+            "text": "In eleven minutes I'd gone through the whole spreadsheet",
+            "ru": "За одиннадцать минут я прошёл всю таблицу",
+            "template": "In … I’d gone through …, and I was sitting on …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Идей больше нет, он ложится рядом и читает вслух рабочие письма. Ребёнок замолкает.",
+        "phrases": [
+          {
+            "text": "I was completely out of ideas.",
+            "ru": "Идеи у меня полностью закончились.",
+            "template": "I was completely out of ideas. So I …"
+          },
+          {
+            "text": "which is also how it works in the office",
+            "ru": "в офисе, кстати, это действует так же",
+            "template": "By …, he was asleep, which is also how it works …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Готовым не бывает никто: сестра тоже всё время гадает.",
+        "phrases": [
+          {
+            "text": "I've always thought you need to be ready before you do something important",
+            "ru": "Я всегда думал, что перед важным делом надо быть готовым",
+            "template": "I’ve always thought you need to …, and I’m starting to suspect that nobody …"
+          },
+          {
+            "text": "But I know now that",
+            "ru": "Но теперь я знаю, что",
+            "template": "I don’t know if I’ll …. But I know now that …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Племяннику три года, и сказке он предпочитает письмо «Hi team».",
+        "phrases": [
+          {
+            "text": "That youngster is three now",
+            "ru": "Этому малышу уже три",
+            "template": "… is … now, and … never stops …. Last weekend …"
+          }
+        ]
+      }
+    ]
+  },
+  "yes-means-i-hear-you": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Интрига: встреча прошла настолько хорошо, что это подозрительно.",
+        "phrases": [
+          {
+            "text": "The meeting went so well that I was suspicious.",
+            "ru": "Встреча прошла так хорошо, что мне это показалось подозрительным.",
+            "template": "The … went so well that I was suspicious."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Пятеро сказали «да», а к сроку не написано ни строчки.",
+        "phrases": [
+          {
+            "text": "I don't mean there were bugs, I mean",
+            "ru": "Я не про то, что были ошибки, я про то, что",
+            "template": "On … there was nothing to …. I don’t mean …, I mean …"
+          },
+          {
+            "text": "I was furious, and I wrote an email, and then, thank God, I went to lunch before I sent it.",
+            "ru": "Я был в ярости, написал письмо и, слава богу, пошёл на обед, не успев его отправить.",
+            "template": "I was furious, and I wrote …, and then, thank God, I … before I sent it."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Кендзи объясняет: это было «да, я вас слышу». А потом показывает список странностей самого героя.",
+        "phrases": [
+          {
+            "text": "It turns out that was a refusal.",
+            "ru": "Оказывается, это был отказ.",
+            "template": "I’d written it down as “…” It turns out that was …"
+          },
+          {
+            "text": "Then I asked if they'd noticed anything strange about us.",
+            "ru": "Потом я спросил, не заметили ли они чего-нибудь странного в нас.",
+            "template": "Then I asked if … had noticed anything strange about …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Каждый считает свою манеру говорить обычной. Чуткость помогает, но вопросы помогают больше.",
+        "phrases": [
+          {
+            "text": "That's my main point, I guess.",
+            "ru": "Это, наверное, и есть моя главная мысль.",
+            "template": "That’s my main point, I guess. Everybody thinks …"
+          },
+          {
+            "text": "Sensitivity helps, but asking helps more.",
+            "ru": "Чуткость помогает, но спрашивать полезнее.",
+            "template": "… helps, but … helps more."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Танака спрашивает «How are you?» и ждёт ответа: пункт из списка сработал.",
+        "phrases": [
+          {
+            "text": "And then he waited.",
+            "ru": "А потом он стал ждать.",
+            "template": "Last … I finally …. … said, “…” And then he …"
+          }
+        ]
+      }
+    ]
+  },
+  "my-first-tomato": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Точная и нелепая цифра: помидор за двести шесть долларов.",
+        "phrases": [
+          {
+            "text": "I've calculated the price of my first tomato",
+            "ru": "Я посчитал, сколько стоил мой первый помидор",
+            "template": "I’ve calculated the price of my first …, and it was …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он хочет быстрого спокойствия и каждый день выкапывает семечко, чтобы проверить.",
+        "phrases": [
+          {
+            "text": "I wanted to be calmer as fast as possible",
+            "ru": "я хотел стать спокойнее как можно быстрее",
+            "template": "I’d read that …, and I wanted to be … as fast as possible. So I bought …"
+          },
+          {
+            "text": "That's who I am, unfortunately.",
+            "ru": "Такой уж я, к сожалению.",
+            "template": "That’s who I am, unfortunately. In my job, you …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Тётя Ольга даёт самый трудный совет: оставь его в покое.",
+        "phrases": [
+          {
+            "text": "Have you tried leaving it alone?",
+            "ru": "А ты не пробовал оставить его в покое?",
+            "template": "Have you tried …ing …?"
+          },
+          {
+            "text": "It was the hardest advice I've ever followed.",
+            "ru": "Это был самый трудный совет, которому я когда-либо следовал.",
+            "template": "It was the hardest … I’ve ever …. I was allowed to …. That was it."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Одно растёт от усилий, другое можно только выращивать: дети, дружба, английский.",
+        "phrases": [
+          {
+            "text": "I think about that a lot now, and not only on the balcony.",
+            "ru": "Я теперь много об этом думаю, и не только на балконе.",
+            "template": "I think about that a lot now, and not only …. There are things that …. And then there are things …"
+          },
+          {
+            "text": "I'm not against being impatient, by the way.",
+            "ru": "Я, кстати, не против нетерпения.",
+            "template": "I’m not against …, by the way. But you have to …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Один помидор на девятерых и приговор тёти Ольги её же шуткой.",
+        "phrases": [
+          {
+            "text": "We chewed very slowly.",
+            "ru": "Мы жевали очень медленно.",
+            "template": "The … arrived on …. One. I …, and … closed her eyes and said, “…”"
+          }
+        ]
+      }
+    ]
+  },
+  "seat-14c": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Знает о самолётах всё и всё равно каждый раз прощается с близкими.",
+        "phrases": [
+          {
+            "text": "And every time the doors close, I say goodbye to everyone I love.",
+            "ru": "И каждый раз, когда закрываются двери, я прощаюсь со всеми, кого люблю.",
+            "template": "I know exactly how …. I know …. And every time …, I …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Стыдный страх он скрывает, пока в турбулентность не хватает за руку незнакомку.",
+        "phrases": [
+          {
+            "text": "For years I kept it a secret, because",
+            "ru": "Я годами держал это в секрете, потому что",
+            "template": "For years I kept it a secret, because it’s such a … for a …"
+          },
+          {
+            "text": "When it was over, I noticed that",
+            "ru": "Когда всё закончилось, я заметил, что",
+            "template": "When it was over, I noticed that I was …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он впервые говорит о страхе вслух. Соседка оказывается пилотом, который боится лифтов.",
+        "phrases": [
+          {
+            "text": "I said it out loud for the first time in my life",
+            "ru": "я впервые в жизни сказал это вслух",
+            "template": "And I don’t know why, but I told … everything. I said it out loud for the first time in my life: “…”"
+          },
+          {
+            "text": "Ironically, she was a pilot.",
+            "ru": "По иронии судьбы, она была пилотом.",
+            "template": "I asked … what she did for a living. Ironically, she was …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Смелые — это испуганные люди, которые всё-таки купили билет. А скрытый страх растёт.",
+        "phrases": [
+          {
+            "text": "I think we've got the wrong idea about courage.",
+            "ru": "Думаю, мы неправильно понимаем смелость.",
+            "template": "I think we’ve got the wrong idea about …. We think there are … and …. But …"
+          },
+          {
+            "text": "The moment you tell somebody, it becomes",
+            "ru": "Стоит кому-то рассказать, и это превращается в",
+            "template": "A … you hide gets …. The moment you tell somebody, it becomes …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Страх остался, но теперь он предупреждает соседей, и смешной список это доказывает.",
+        "phrases": [
+          {
+            "text": "You'd be amazed how many people say",
+            "ru": "Вы удивитесь, сколько людей говорит",
+            "template": "Now, when I …, I say, “…” You’d be amazed how many people say, “…”"
+          }
+        ]
+      }
+    ]
+  },
+  "the-library-card": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Сразу главное: самый умный человек в его жизни — не коллега из IT, а одноклассник.",
+        "phrases": [
+          {
+            "text": "he was the smartest person I've ever met",
+            "ru": "он был самым умным человеком, которого я встречал",
+            "template": "There was … named …, and … was the … person I’ve ever met. I’m saying that after …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Два мальчика, но у одного репетитор и лампа, а у другого работа грузчиком. Потом герой называет себя «self-made».",
+        "phrases": [
+          {
+            "text": "When we were fifteen, my parents",
+            "ru": "Когда нам было пятнадцать, мои родители",
+            "template": "When we were …, my parents …. When … was …, his …"
+          },
+          {
+            "text": "And I heard myself say",
+            "ru": "И я услышал, как говорю",
+            "template": "Somebody asked …, and I heard myself say, “…”"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он находит Томаса, хочет извиниться, а тот показывает читательский билет.",
+        "phrases": [
+          {
+            "text": "I'd prepared an apology, and he didn't want it.",
+            "ru": "Я приготовил извинения, но они ему были не нужны.",
+            "template": "I found … last …. I’d prepared …, and he didn’t want it. He wanted to …"
+          },
+          {
+            "text": "Have you ever carried a piano?",
+            "ru": "Ты когда-нибудь таскал пианино?",
+            "template": "I don’t like it when people say that …. Have you ever …?"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Он много работал, но бежал с ветром в спину. Нужна не вина, а честный счёт и открытая дверь для других.",
+        "phrases": [
+          {
+            "text": "I was running with the wind behind me",
+            "ru": "я бежал с ветром в спину",
+            "template": "I did work hard. But I was …, and I’d mistaken … for …"
+          },
+          {
+            "text": "I don't think the answer is to feel guilty.",
+            "ru": "Не думаю, что выход в том, чтобы чувствовать вину.",
+            "template": "I don’t think the answer is to …. I think you just have to …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "На вопрос о математике он больше не говорит о себе: «Я знаю одного парня».",
+        "phrases": [
+          {
+            "text": "I know a guy.",
+            "ru": "Я знаю одного парня.",
+            "template": "… asked me if I was good at …. I looked at …. I said, “I know …”"
+          }
+        ]
+      }
+    ]
+  },
+  "one-star": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Сто девяносто девять хороших читателей и один, который всё испортил.",
+        "phrases": [
+          {
+            "text": "a hundred and ninety-nine of them were fine",
+            "ru": "сто девяносто девять из них были в порядке",
+            "template": "… people …, and … of them were fine."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Анонимный комментарий не даёт ему спать до трёх ночи.",
+        "phrases": [
+          {
+            "text": "I'd love to tell you that I laughed.",
+            "ru": "Хотелось бы сказать, что я посмеялся.",
+            "template": "I’d love to tell you that I …. I lay there until …, writing …"
+          },
+          {
+            "text": "Isn't it strange?",
+            "ru": "Странно, правда?",
+            "template": "Isn’t it strange? …, and the only one I … was …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он замечает одну добрую фразу и зовёт обидчика на кофе. Приходит одинокий вдовец.",
+        "phrases": [
+          {
+            "text": "there was something that didn't fit",
+            "ru": "было что-то, что не вписывалось",
+            "template": "And under one of …, there was something that didn’t fit: “…”"
+          },
+          {
+            "text": "I don't know what got into me.",
+            "ru": "Не знаю, что на меня нашло.",
+            "template": "I don’t know what got into me. I wrote, “…”"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Не оправдывает грубость, но объясняет: жестокость быстрая, полезное требует времени.",
+        "phrases": [
+          {
+            "text": "I'm not telling you this to excuse him.",
+            "ru": "Я рассказываю это не для того, чтобы его оправдать.",
+            "template": "I’m not telling you this to excuse …. Plenty of people … and don’t …"
+          },
+          {
+            "text": "Cruel is fast, and useful is slow.",
+            "ru": "Жестокое быстро, а полезное медленно.",
+            "template": "… is fast, and … is slow."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Теперь они друзья, но Уолтер всё равно ставит четыре звезды из пяти.",
+        "phrases": [
+          {
+            "text": "Four stars. Still some problems.",
+            "ru": "Четыре звезды. Проблемы ещё есть.",
+            "template": "We … together, and it’s the best thing I’ve ever …. The new version got …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-box-of-pens": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Месяц подготовки и одиннадцать секунд разговора. И вопрос начальника: «Дело в стуле?»",
+        "phrases": [
+          {
+            "text": "I practiced my resignation for a month, and it took eleven seconds.",
+            "ru": "Я месяц репетировал увольнение, а заняло оно одиннадцать секунд.",
+            "template": "I practiced … for …, and it took …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он уходит, потому что всё нормально, и втайне верит, что без него всё рухнет.",
+        "phrases": [
+          {
+            "text": "Nothing was wrong, and that was the problem.",
+            "ru": "Всё было в порядке, и в этом была проблема.",
+            "template": "Nothing was …, and that was the problem."
+          },
+          {
+            "text": "But I'll confess something.",
+            "ru": "Но признаюсь кое в чём.",
+            "template": "But I’ll confess something. Secretly, I believed …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Новенькая всё чинит за три дня, а под ящиком находится письмо от того, кто сидел тут до него.",
+        "phrases": [
+          {
+            "text": "That's the part nobody warns you about.",
+            "ru": "Об этом никто не предупреждает.",
+            "template": "Then everybody …. That’s the part nobody warns you about. You’re …, and somebody’s already …"
+          },
+          {
+            "text": "I thought I was irreplaceable. If you're reading this, I wasn't",
+            "ru": "Я думал, что я незаменим. Если вы это читаете, значит, нет",
+            "template": "I thought I was …. If you’re reading this, I wasn’t."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Если тебя можно заменить, ты свободен. Незаменим ты дома, а не на работе.",
+        "phrases": [
+          {
+            "text": "Then I read it again, and it started to feel like a relief.",
+            "ru": "Потом я перечитал его, и мне стало легче.",
+            "template": "My first … was that it was …. Then I …, and it started to feel like …"
+          },
+          {
+            "text": "I'd been getting those two confused",
+            "ru": "я всё время путал эти две вещи",
+            "template": "At …, you’re …. At …, you’re not. I’d been getting those two confused."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Он дописывает свою строчку, видит ошибку Лили и впервые уходит в пять.",
+        "phrases": [
+          {
+            "text": "I almost said something. It was five o'clock, so I went home.",
+            "ru": "Я чуть было не сказал ей. Было пять часов, и я пошёл домой.",
+            "template": "I almost …. It was …, so I …"
+          }
+        ]
+      }
+    ]
+  },
+  "good-morning-dave": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Одной фразой смеётся и над техникой, и над собой: квартира была умнее него.",
+        "phrases": [
+          {
+            "text": "For about a year my apartment was smarter than me.",
+            "ru": "Около года моя квартира была умнее меня.",
+            "template": "For about … my … was smarter than me."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Всё начинается с одной лампочки и доходит до чайника с паролем.",
+        "phrases": [
+          {
+            "text": "It began with one light bulb.",
+            "ru": "Всё началось с одной лампочки.",
+            "template": "It began with one …. After that I got …, …, and …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "После обновления дом принимает его за чужого, и ночью он басом притворяется Дейвом.",
+        "phrases": [
+          {
+            "text": "So there I was, in my underwear, under two blankets",
+            "ru": "И вот я сижу в одном белье под двумя одеялами",
+            "template": "So there I was, in …, under …, …"
+          },
+          {
+            "text": "I want you to imagine a grown man",
+            "ru": "Представьте себе взрослого мужчину",
+            "template": "I want you to imagine …, at three in the morning, …. It worked, and that’s what hurts the most."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Выключатель бабушки работает с 1961 года. Вещи делают «умными», не спросив, кому это нужно.",
+        "phrases": [
+          {
+            "text": "so you might think that I'd be on the lamp's side",
+            "ru": "поэтому можно подумать, что я на стороне лампы",
+            "template": "I … for a living, so you might think that I’d …. But I know …"
+          },
+          {
+            "text": "I'm not throwing my phone in the river. I just have a new default now.",
+            "ru": "Я не выбрасываю телефон в реку. Просто теперь у меня новое правило по умолчанию.",
+            "template": "I’m not …. I just have a new default now. If …, it gets to …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Осталась одна лампочка, которая зовёт его Дейвом, и он больше не спорит.",
+        "phrases": [
+          {
+            "text": "I've stopped arguing.",
+            "ru": "Я перестал спорить.",
+            "template": "Every evening I …, and it says, “…” I’ve stopped …"
+          }
+        ]
+      }
+    ]
+  },
+  "nobody-was-looking": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Ставит под сомнение собственную честность: её просто никто не проверял.",
+        "phrases": [
+          {
+            "text": "but to be fair, nobody had ever offered me",
+            "ru": "но, справедливости ради, мне никто никогда не предлагал",
+            "template": "I’d always considered myself …, but to be fair, nobody had ever …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он на мели и находит чужие деньги, а в голове появляется очень хороший адвокат.",
+        "phrases": [
+          {
+            "text": "And that's the moment I keep coming back to",
+            "ru": "И к этому моменту я всё время возвращаюсь",
+            "template": "I looked around. And that’s the moment I keep coming back to, because …"
+          },
+          {
+            "text": "he won't even notice",
+            "ru": "он даже не заметит",
+            "template": "He said, “Think of it as …. … won’t even notice.”"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Деньги он возвращает и не слышит даже «спасибо». А сестра спрашивает, ради кого он это сделал.",
+        "phrases": [
+          {
+            "text": "Can I ask you something? Did you give it back for him, or so you could tell us?",
+            "ru": "Можно спросить? Ты вернул это ради него или чтобы рассказать нам?",
+            "template": "Can I ask you something? Did you … for …, or so you could …?"
+          },
+          {
+            "text": "I'd wanted to be paid, just not in money.",
+            "ru": "Я хотел, чтобы мне заплатили, просто не деньгами.",
+            "template": "Because she was right. I’d wanted …, just not …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Искушение не про деньги, а про историю, с которой потом жить. Честность победила с маленьким перевесом.",
+        "phrases": [
+          {
+            "text": "I've thought about it for years, and here's where I've ended up.",
+            "ru": "Я думал об этом годами, и вот к чему пришёл.",
+            "template": "I’ve thought about it for years, and here’s where I’ve ended up. I don’t believe that …"
+          },
+          {
+            "text": "My conscience didn't win by much.",
+            "ru": "Моя совесть победила с небольшим перевесом.",
+            "template": "That’s why I’m careful about …. My … didn’t win by much."
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Он возвращает и ручку, но уже без зрителей. Сам рассказ и есть доказательство.",
+        "phrases": [
+          {
+            "text": "I didn't tell anyone about that part until today.",
+            "ru": "Об этой части я до сегодняшнего дня никому не рассказывал.",
+            "template": "The …, by the way, was …. I didn’t tell anyone about that part until today."
+          }
+        ]
+      }
+    ]
+  },
+  "the-last-two-hundred-meters": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Семейная шутка на тридцать лет: всё откладывается «после горы».",
+        "phrases": [
+          {
+            "text": "There was a long-standing joke about it in our family.",
+            "ru": "В нашей семье была об этом давняя шутка.",
+            "template": "My … had wanted to … for …. There was a long-standing joke about it in our family. Whenever …, he’d say, “…”"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "До вершины двести метров, но у папы болит колено, а небо темнеет.",
+        "phrases": [
+          {
+            "text": "And then we came around a rock, and there it was",
+            "ru": "А потом мы обошли скалу, и вот она",
+            "template": "And then we …, and there it was, the …"
+          },
+          {
+            "text": "We're so close, we can't stop here!",
+            "ru": "Мы так близко, нельзя здесь останавливаться!",
+            "template": "I said, “We’re so close, we can’t …!”"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Папа спокойно садится, ест бутерброды и решает спускаться. Гроза показывает, что он прав.",
+        "phrases": [
+          {
+            "text": "It's a good mountain. It'll be here.",
+            "ru": "Хорошая гора. Никуда она не денется.",
+            "template": "It’s a good …. It’ll be here."
+          },
+          {
+            "text": "I saw where we would have been",
+            "ru": "я увидел, где бы мы сейчас были",
+            "template": "We got back … just before …. I saw where we would have been."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Упорство не всегда смелость: иногда это страх, что увидят, как ты повернул назад.",
+        "phrases": [
+          {
+            "text": "For a long time I told this as a story about almost.",
+            "ru": "Долгое время я рассказывал это как историю про «почти».",
+            "template": "For a long time I told this as a story about …. But …"
+          },
+          {
+            "text": "That isn't courage. That's being afraid to",
+            "ru": "Это не смелость. Это страх",
+            "template": "That isn’t …. That’s being afraid to …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Старая шутка получает новый финал: забор теперь можно не красить никогда.",
+        "phrases": [
+          {
+            "text": "I asked him if he was disappointed",
+            "ru": "я спросил, расстроен ли он",
+            "template": "When …, I asked … if he was disappointed. He … and smiled. “Are you kidding?”"
+          }
+        ]
+      }
+    ]
+  },
+  "blurry": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Вопрос, на который он не смог ответить, и это был вопрос не о глазах.",
+        "phrases": [
+          {
+            "text": "the doctor asked me one question I couldn't answer",
+            "ru": "врач задала мне вопрос, на который я не смог ответить",
+            "template": "… asked me one question I couldn’t answer. It wasn’t about …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он всем говорит «я в порядке» и через сорок минут наливает сок в кофе.",
+        "phrases": [
+          {
+            "text": "I told him what I always tell people",
+            "ru": "я сказал ему то, что говорю всем",
+            "template": "A friend offered to …, and I told him what I always tell people: “…”"
+          },
+          {
+            "text": "I was fine for about forty minutes.",
+            "ru": "В порядке я был минут сорок.",
+            "template": "I was fine for about …. Then I …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Уолтер спрашивает: ты помогал мне с удовольствием, почему не даёшь помочь тебе?",
+        "phrases": [
+          {
+            "text": "I have to tell you, I was terrible at being helped.",
+            "ru": "Должен сказать, принимать помощь я совсем не умел.",
+            "template": "I have to tell you, I was terrible at …. I apologized for …"
+          },
+          {
+            "text": "I'd never looked at it like that.",
+            "ru": "Я никогда не смотрел на это с такой стороны.",
+            "template": "I’d never looked at it like that. I’d always thought that …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Сильный человек не тот, кто всё несёт сам, а тот, кто может попросить взяться за другой конец.",
+        "phrases": [
+          {
+            "text": "Now, I don't want to make it sound like a spa.",
+            "ru": "Не хочу, чтобы это звучало как отдых в спа.",
+            "template": "Now, I don’t want to make it sound like …. It was …, it …, and …"
+          },
+          {
+            "text": "A strong person isn't somebody who can carry everything. It's somebody who can say",
+            "ru": "Сильный человек не тот, кто может унести всё. Это тот, кто может сказать",
+            "template": "A … person isn’t somebody who …. It’s somebody who can say, “…”"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Тот же вопрос врача, но теперь в коридоре ждут четверо.",
+        "phrases": [
+          {
+            "text": "And who's taking you home today?",
+            "ru": "И кто сегодня отвезёт вас домой?",
+            "template": "… asked, “…?” I looked into …. There were … of them, and they were …"
+          }
+        ]
+      }
+    ]
+  },
+  "a-red-square": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "С порога признаёт вину: пошёл в музей, чтобы произвести впечатление.",
+        "phrases": [
+          {
+            "text": "so I deserved everything that happened",
+            "ru": "так что я заслужил всё, что случилось",
+            "template": "I went to … to impress …, so I deserved everything that happened."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Он притворяется знатоком, видит красный квадрат и громко говорит глупость.",
+        "phrases": [
+          {
+            "text": "and that was the end of it",
+            "ru": "и на этом всё",
+            "template": "It was …. I don’t mean …, I mean it was …, and that was the end of it."
+          },
+          {
+            "text": "a little too loudly",
+            "ru": "чуть громче, чем надо",
+            "template": "I looked at …, and I said, a little too loudly, “…”"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Охранник советует сесть и замолчать. Через несколько минут картина начинает «двигаться».",
+        "phrases": [
+          {
+            "text": "And then he gave me the best lesson in art I've ever had",
+            "ru": "А потом он дал мне лучший урок искусства в моей жизни",
+            "template": "And then … gave me the best lesson in … I’ve ever had, and it was … words long: “…”"
+          },
+          {
+            "text": "and then, I swear, the thing started to move",
+            "ru": "а потом, клянусь, эта штука начала двигаться",
+            "template": "At first I was …, then I was …, and then, I swear, …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Мы даём вещам и людям девять секунд и говорим «скучно», хотя они просто не стали ради нас спешить.",
+        "phrases": [
+          {
+            "text": "I'm not going to tell you it's a masterpiece.",
+            "ru": "Не буду говорить вам, что это шедевр.",
+            "template": "I’m not going to tell you it’s …. But I noticed what I’d been doing. I’d been …"
+          },
+          {
+            "text": "The best analogy I've got is a person.",
+            "ru": "Лучшее сравнение, какое у меня есть, — человек.",
+            "template": "The best analogy I’ve got is …. If you …, you’ll …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Он впервые говорит Кларе правду, а последнее слово остаётся за охранником.",
+        "phrases": [
+          {
+            "text": "I don't know anything about art. I lied.",
+            "ru": "Я ничего не знаю об искусстве. Я соврал.",
+            "template": "I don’t know anything about …. I lied. But …"
+          }
+        ]
+      }
+    ]
+  },
+  "the-most-productive-man-in-the-world": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Звучит как хвастовство, но сразу превращается в извинение.",
+        "phrases": [
+          {
+            "text": "I'd like to apologize to everyone who knew me then",
+            "ru": "я хотел бы извиниться перед всеми, кто знал меня тогда",
+            "template": "There was a period when I was possibly the most … in the world. I’d like to apologize to …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Каждые пятнадцать минут расписаны по цветам, даже «спонтанное веселье» и звонок маме.",
+        "phrases": [
+          {
+            "text": "It started with a book about efficiency",
+            "ru": "Началось с книги об эффективности",
+            "template": "It started with …. After that, every … had …"
+          },
+          {
+            "text": "And I felt great.",
+            "ru": "И я чувствовал себя прекрасно.",
+            "template": "And I felt great. At the end of every day I … and thought, “What a life.”"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Клара находит себя в календаре между спортзалом и стоматологом и уходит.",
+        "phrases": [
+          {
+            "text": "I really thought it was a good answer.",
+            "ru": "Я правда думал, что это хороший ответ.",
+            "template": "I said, “That’s because …!” I really thought it was a good answer."
+          },
+          {
+            "text": "I couldn't find one thing in it that I'd remember when I was old",
+            "ru": "я не нашёл там ничего, что вспомню в старости",
+            "template": "I looked at …, and I couldn’t find one thing in it that …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Быстро лезть по лестнице не то же самое, что приставить её к нужному дому.",
+        "phrases": [
+          {
+            "text": "What I'd missed was the difference between",
+            "ru": "Чего я не понимал, так это разницы между",
+            "template": "What I’d missed was the difference between … and …. … is how …. … is whether …"
+          },
+          {
+            "text": "The good stuff happens in the second hour",
+            "ru": "Самое хорошее начинается на втором часу",
+            "template": "You can’t … efficiently. The good stuff happens …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Целый день без плана, и о папе Клара рассказала сама, на четвёртом часу.",
+        "phrases": [
+          {
+            "text": "I said, \"I'm not doing anything on Saturday.\"",
+            "ru": "Я сказал: «В субботу я ничего не делаю».",
+            "template": "It took me … to get up the courage to …. I said, “…”"
+          }
+        ]
+      }
+    ]
+  },
+  "grandma-rosas-fire": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Шуточное предупреждение, из которого ясно, чем всё кончилось.",
+        "phrases": [
+          {
+            "text": "Never tell a friend with a dream that",
+            "ru": "Никогда не говорите другу, у которого есть мечта, что",
+            "template": "Never tell … that you’re …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "«Только сайт» превращается в доставку, наклейки и триста банок под кроватью.",
+        "phrases": [
+          {
+            "text": "Within a month I was the tech guy, the delivery guy, and",
+            "ru": "Через месяц я был айтишником, курьером и",
+            "template": "Within a month I was …, …, and …"
+          },
+          {
+            "text": "It was the execution that was problematic",
+            "ru": "Проблема была в исполнении",
+            "template": "The idea was great. It was … that was problematic, because …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Роза распродаёт всё ложкой на рынке. Потом инвестор предлагает рост, но без Розы.",
+        "phrases": [
+          {
+            "text": "I felt like a man who'd brought a piano to a picnic",
+            "ru": "я чувствовал себя человеком, который принёс пианино на пикник",
+            "template": "I looked at …, and I felt like a man who’d …"
+          },
+          {
+            "text": "Then why do you need us?",
+            "ru": "Тогда зачем вам мы?",
+            "template": "So it will be a different …, with a different …. Then why do you need us?"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Понимает друга, но спорит с идеей, что без роста умираешь: соус может быть просто хорошим.",
+        "phrases": [
+          {
+            "text": "I understand why he wanted it.",
+            "ru": "Я понимаю, почему он этого хотел.",
+            "template": "I understand why … wanted it. When …, saying no feels like …. But …"
+          },
+          {
+            "text": "There's this idea that if you're not growing, you're dying",
+            "ru": "Есть такая идея: если не растёшь, то умираешь",
+            "template": "There’s this idea that if you’re not …, you’re …, and I think that’s true for …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Инвестор возвращается покупателем и плачет от соуса, к радости Розы.",
+        "phrases": [
+          {
+            "text": "when they're gone, they're gone",
+            "ru": "закончились так закончились",
+            "template": "So we … only …, and when they’re gone, they’re gone. Last … showed up, and …"
+          }
+        ]
+      }
+    ]
+  },
+  "when-the-lights-went-out": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Честная мелочь вместо драмы: первая мысль была о мороженом.",
+        "phrases": [
+          {
+            "text": "my first thought was about my ice cream. I'm not proud of that.",
+            "ru": "моя первая мысль была о мороженом. Гордиться тут нечем.",
+            "template": "When …, my first thought was about …. I’m not proud of that."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Буря, темнота, и в первый вечер каждый сидит за своей дверью.",
+        "phrases": [
+          {
+            "text": "I'd ignored it, because they always talk about a storm",
+            "ru": "я не обращал внимания, потому что о буре говорят постоянно",
+            "template": "They’d been talking about … all week, and I’d ignored it, because …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Двор собирается вокруг гриля, а «вредная» соседка оказывается союзницей.",
+        "phrases": [
+          {
+            "text": "It turned out she parked like that because",
+            "ru": "Оказалось, она так парковалась потому, что",
+            "template": "I’d been annoyed with … for years because of …. It turned out …"
+          },
+          {
+            "text": "You know what surprised me the most?",
+            "ru": "Знаете, что меня больше всего удивило?",
+            "template": "You know what surprised me the most? Amid all that …, I was …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "В беде люди помогают легко, потому что нужда видна. Плохо у нас получается в обычный вторник.",
+        "phrases": [
+          {
+            "text": "I don't want to be romantic about it.",
+            "ru": "Не хочу это романтизировать.",
+            "template": "I don’t want to be romantic about it. … lost …, and …"
+          },
+          {
+            "text": "What we're bad at is Tuesday.",
+            "ru": "Что нам не даётся, так это вторник.",
+            "template": "People will …, they’re amazing at it. What we’re bad at is …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Он сам отключает свет раз в месяц, и теперь приходит шестьдесят один человек.",
+        "phrases": [
+          {
+            "text": "So I did something small.",
+            "ru": "И я сделал кое-что маленькое.",
+            "template": "So I did something small. I …. I thought maybe … people would come."
+          }
+        ]
+      }
+    ]
+  },
+  "room-twelve": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Простая мысль, после которой ждёшь провала: преподавать кажется легко.",
+        "phrases": [
+          {
+            "text": "Teaching looks easy because you've watched people do it for twelve years.",
+            "ru": "Преподавать кажется легко, потому что ты двенадцать лет смотрел, как это делают.",
+            "template": "… looks easy because you’ve watched people do it for …"
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Шестьдесят слайдов умирают за четыре минуты, а детей не обмануть пустой похвалой.",
+        "phrases": [
+          {
+            "text": "because I'd seen a lot of movies in which",
+            "ru": "потому что я видел много фильмов, в которых",
+            "template": "I said yes, because I’d seen a lot of movies in which …"
+          },
+          {
+            "text": "My lecture died in four minutes.",
+            "ru": "Моя лекция умерла за четыре минуты.",
+            "template": "My … died in …. I actually saw it go."
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он показывает детям свою настоящую сломанную программу, и ошибку находит Джун.",
+        "phrases": [
+          {
+            "text": "I've tried everything, and I have no idea what's wrong.",
+            "ru": "Я всё перепробовал и понятия не имею, в чём дело.",
+            "template": "I said, “I’ve tried everything, and I have no idea …” It got very quiet."
+          },
+          {
+            "text": "I don't think an adult had ever told them that before.",
+            "ru": "Не думаю, что взрослые им раньше такое говорили.",
+            "template": "I don’t think … had ever told … that before."
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Ответы есть в телефоне. А вот взрослого, который застрял и не стыдится, дети почти не видят.",
+        "phrases": [
+          {
+            "text": "I think I had it completely backwards.",
+            "ru": "Думаю, я всё понимал ровно наоборот.",
+            "template": "I think I had it completely backwards. I thought …. But …"
+          },
+          {
+            "text": "So that's how we do it now.",
+            "ru": "Вот так мы теперь и делаем.",
+            "template": "So that’s how we do it now. Everybody …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Вопрос про замену возвращается, но теперь учитель Джун, а замена он.",
+        "phrases": [
+          {
+            "text": "She thought about it. \"No,\" she said. \"He is.\"",
+            "ru": "Она подумала. «Нет, — сказала она. — Это он».",
+            "template": "… asked, “Are you …?” She thought about it. “No,” she said. “…”"
+          }
+        ]
+      }
+    ]
+  },
+  "i-used-to-be-sure": {
+    "parts": [
+      {
+        "role": "hook",
+        "what": "Спорил с невыносимым двадцатидвухлетним, и это был он сам.",
+        "phrases": [
+          {
+            "text": "he was unbearable. It was me.",
+            "ru": "он был невыносим. Это был я.",
+            "template": "I’ve recently had a long … with …, and he was …. It was me."
+          }
+        ]
+      },
+      {
+        "role": "problem",
+        "what": "Старый блог знает ответы на всё. Он садится писать поправки по пунктам.",
+        "phrases": [
+          {
+            "text": "That should tell you enough.",
+            "ru": "Этим всё сказано.",
+            "template": "It was called …. That should tell you enough."
+          },
+          {
+            "text": "At first I enjoyed it, the way you enjoy",
+            "ru": "Сначала мне нравилось, как нравятся",
+            "template": "At first I enjoyed it, the way you enjoy …. Then I got …, and I decided to …"
+          }
+        ]
+      },
+      {
+        "role": "turn",
+        "what": "Он замечает, что поучает с той же уверенностью. А у того парня было то, что сам он потерял.",
+        "phrases": [
+          {
+            "text": "But somewhere on the second page I noticed a contradiction.",
+            "ru": "Но где-то на второй странице я заметил противоречие.",
+            "template": "But somewhere …, I noticed a contradiction. I was …"
+          },
+          {
+            "text": "I couldn't remember the last time I'd been that excited about",
+            "ru": "Я не мог вспомнить, когда в последний раз так чему-то радовался",
+            "template": "I couldn’t remember the last time I’d been that … about …"
+          }
+        ]
+      },
+      {
+        "role": "takeaway",
+        "what": "Своё мнение надо держать как удочку, а не как меч. «Всё сложно» иногда просто отговорка.",
+        "phrases": [
+          {
+            "text": "So what do I actually believe, in all transparency?",
+            "ru": "Так во что же я на самом деле верю, если начистоту?",
+            "template": "So what do I actually believe? I believe in …"
+          },
+          {
+            "text": "I told myself I was being wise. I was being safe.",
+            "ru": "Я говорил себе, что это мудрость. А это была осторожность.",
+            "template": "I told myself I was being …. I was being …"
+          }
+        ]
+      },
+      {
+        "role": "ending",
+        "what": "Вместо письма — новый пост через четырнадцать лет, и снова что-то начинается с понедельника.",
+        "phrases": [
+          {
+            "text": "I was wrong about the office. I'm not sure about the rest. More on Monday.",
+            "ru": "Насчёт офиса я ошибался. Насчёт остального не уверен. Продолжение в понедельник.",
+            "template": "I was wrong about …. I’m not sure about the rest. More on …"
+          }
+        ]
+      }
+    ]
+  }
+}

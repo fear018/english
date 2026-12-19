@@ -102,6 +102,10 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
   not met in higher-ranked stories; thirds of the level = high / medium / low badge.
 - **Story topic** (`curriculum/story-topics.json`, one of shared `STORY_TOPICS`, by hand): the topic
   badge of a story. A new story needs an entry there; without one the export warns, no badge.
+- **Story breakdown** (`curriculum/story-breakdowns.json`, shared `storyBreakdownsFileSchema`, by hand):
+  how a Storytelling monologue is built (hook, problem, turn, takeaway, ending), with phrases quoted
+  from the text and templates for the reader's own story. The export fails if a quote is not in the
+  story. Optional: without an entry the reader shows no breakdown card.
 - **Pages** (`.github/workflows/pages.yml`, `BASE_PATH=/english/`): `404.html` is a copy of
   `index.html` so deep links work, and each tab has its own copy (`verbs.html`, …) so it is served with status 200; the router uses `import.meta.env.BASE_URL` as basename.
 - **Data versions**: `dataUrl` adds `?v=<build>` (set in `vite.config.ts`), so a new build never reads

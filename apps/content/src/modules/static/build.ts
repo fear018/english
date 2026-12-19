@@ -1,6 +1,7 @@
 import {
   STATIC_PATHS,
   type GrammarGuide,
+  type StoryBreakdownsFile,
   type StoryDetail,
   type StoryFile,
   type StoryListResponse,
@@ -25,6 +26,8 @@ export interface StaticInput {
   usefulness: StoryUsefulnessFile;
   /** Story id → main topic (stories without one get no topic badge). */
   topics: StoryTopicsFile;
+  /** Story id → how the story is built (only some stories have one). */
+  breakdowns: StoryBreakdownsFile;
   /** Oxford 5000 rows (their levels win). */
   oxford: WordlistRow[];
   /** CEFR-J / Octanove rows (levels of the other words). */
@@ -96,6 +99,7 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
         return { ...g, level: oxfordLevels.get(lemma) ?? profileLevels.get(lemma) ?? null };
       }),
       translation: input.translations.get(story.id) ?? null,
+      breakdown: input.breakdowns[story.id] ?? null,
       retellPoints: story.retell_points,
       questions: story.questions,
     };

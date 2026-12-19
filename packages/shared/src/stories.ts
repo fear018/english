@@ -115,6 +115,49 @@ export type StoryTopic = z.infer<typeof storyTopicSchema>;
 export const storyTopicsFileSchema = z.record(slug, storyTopicSchema);
 export type StoryTopicsFile = z.infer<typeof storyTopicsFileSchema>;
 
+/* ---------- Breakdown of a monologue (how the story is built) ---------- */
+
+/** What a part does in a story, in the order the parts usually come. */
+export const STORY_PART_ROLES = ['hook', 'problem', 'turn', 'takeaway', 'ending'] as const;
+export const storyPartRoleSchema = z.enum(STORY_PART_ROLES);
+export type StoryPartRole = z.infer<typeof storyPartRoleSchema>;
+
+export const storyBreakdownSchema = z
+  .object({
+    parts: z
+      .array(
+        z
+          .object({
+            role: storyPartRoleSchema,
+            /** What happens in this part and why it works, in Russian. */
+            what: nonEmpty,
+            phrases: z
+              .array(
+                z
+                  .object({
+                    /** Words exactly as they are in the story. */
+                    text: nonEmpty,
+                    ru: nonEmpty,
+                    /** The same phrase with gaps, for the reader's own story. */
+                    template: nonEmpty,
+                  })
+                  .strict(),
+              )
+              .min(1)
+              .max(4),
+          })
+          .strict(),
+      )
+      .min(3)
+      .max(6),
+  })
+  .strict();
+export type StoryBreakdown = z.infer<typeof storyBreakdownSchema>;
+
+/** File `curriculum/story-breakdowns.json`: story id → its breakdown, made by hand. */
+export const storyBreakdownsFileSchema = z.record(slug, storyBreakdownSchema);
+export type StoryBreakdownsFile = z.infer<typeof storyBreakdownsFileSchema>;
+
 /* ---------- API ---------- */
 
 export const storySummarySchema = z.object({
@@ -148,6 +191,8 @@ export const storyDetailSchema = storySummarySchema.extend({
   glossary: z.array(storyGlossEntrySchema.extend({ level: cefrLevelSchema.nullable() })),
   /** Precomputed reader translation; null until `pnpm stories:translate` ran for this story. */
   translation: storyTranslationSchema.nullable(),
+  /** How the story is built, with phrases to reuse; null when there is none for it. */
+  breakdown: storyBreakdownSchema.nullable(),
   /** Main points for retelling the story out loud. */
   retellPoints: z.array(z.string()),
   /** Questions to answer out loud after the retelling. */

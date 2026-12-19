@@ -6,6 +6,7 @@ import { loadGrammarGuide } from '../grammar/loader.js';
 import { loadProfiles } from '../profiles/profiles.js';
 import {
   loadStories,
+  loadStoryBreakdowns,
   loadStoryTopics,
   loadStoryTranslations,
   loadStoryUsefulness,
@@ -28,6 +29,7 @@ async function main(): Promise<void> {
   const translations = await loadStoryTranslations(stories);
   const usefulness = await loadStoryUsefulness(stories);
   const topics = await loadStoryTopics(stories);
+  const breakdowns = await loadStoryBreakdowns(stories);
   const { oxford, profile } = await loadProfiles();
   const files = buildStaticData({
     units,
@@ -35,6 +37,7 @@ async function main(): Promise<void> {
     translations: translations.byId,
     usefulness,
     topics,
+    breakdowns,
     oxford,
     profile,
     verbs: await loadVerbs(),

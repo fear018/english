@@ -2,11 +2,13 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  storyBreakdownsFileSchema,
   storyFileSchema,
   storyGrammarFileSchema,
   storyTopicsFileSchema,
   storyTranslationFileSchema,
   storyUsefulnessFileSchema,
+  type StoryBreakdownsFile,
   type StoryFile,
   type StoryGrammarFile,
   type StoryTopicsFile,
@@ -15,6 +17,7 @@ import {
 } from '@engt/shared';
 import type { z } from 'zod';
 import { CurriculumError } from '../curriculum/loader.js';
+import { breakdownProblems } from './breakdown.js';
 import { storyTextHash } from './grammar.js';
 import { isTranslationCurrent } from './translation.js';
 
@@ -199,4 +202,13 @@ export function loadStoryUsefulness(stories: StoryFile[]): Promise<StoryUsefulne
 /** The hand-made main topic of each story. */
 export function loadStoryTopics(stories: StoryFile[]): Promise<StoryTopicsFile> {
   return loadByStoryId('story-topics.json', storyTopicsFileSchema, stories);
+}
+
+/** The hand-made breakdowns. A phrase that is not in its story is an error. */
+export async function loadStoryBreakdowns(stories: StoryFile[]): Promise<StoryBreakdownsFile> {
+  const name = 'story-breakdowns.json';
+  const breakdowns = await loadByStoryId(name, storyBreakdownsFileSchema, stories);
+  const problems = breakdownProblems(breakdowns, stories);
+  if (problems.length > 0) throw new CurriculumError(problems.map((p) => `${name}: ${p}`));
+  return breakdowns;
 }

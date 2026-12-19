@@ -1,6 +1,7 @@
 import { Link, Navigate, useLocation, useParams } from 'react-router';
 import { useMarkRead, useStory } from '../../api/stories';
 import { Button, Card, ErrorMessage, PageHeader, Spinner } from '../../components/ui';
+import { BreakdownCard } from './BreakdownCard';
 import { COLLECTION_PATH, storyCollection, storyPath } from './path';
 import { ItBadge, LevelBadge, PriorityBadge, TopicBadge } from './StoriesPage';
 import { StoryText } from './StoryText';
@@ -98,6 +99,8 @@ export function StoryReaderPage() {
       <Card>
         <StoryText paragraphs={data.paragraphs} translation={data.translation} />
       </Card>
+
+      {data.breakdown ? <BreakdownCard breakdown={data.breakdown} /> : null}
 
       <SpeakingCard points={data.retellPoints} questions={data.questions} />
 

@@ -8,6 +8,7 @@
 | `story-grammar/`        | Grammar profile items each story uses (not shown on the site)              | `pnpm stories:grammar`   |
 | `story-usefulness.json` | Story id → 1–3: how likely you are to be in that situation                 | by hand                  |
 | `story-topics.json`     | Story id → main topic (`STORY_TOPICS` in `packages/shared/src/stories.ts`) | by hand                  |
+| `story-breakdowns.json` | Story id → its parts with phrases to reuse (every Storytelling text)       | by hand                  |
 | `verbs.json`            | The Verbs tab: `it` and `everyday` verbs with translation and example      | by hand                  |
 | `grammar.json`          | The Grammar tab: rules in Russian with examples, most used topics first    | by hand                  |
 
