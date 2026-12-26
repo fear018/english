@@ -15,6 +15,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test:unit": "vitest run",
+    "check:clean-build": "node scripts/check-clean-build.mjs",
     "stories:generate": "pnpm --filter @engt/content stories:generate",
     "stories:translate": "pnpm --filter @engt/content stories:translate",
     "stories:grammar": "pnpm --filter @engt/content stories:grammar",

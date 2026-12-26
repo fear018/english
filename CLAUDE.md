@@ -58,6 +58,7 @@ speaking trainer ([docs/PLAN.md](docs/PLAN.md) is that original spec, kept for h
 | `pnpm lint`              | ESLint (flat config, type-aware)                                                     |
 | `pnpm typecheck`         | `tsc --noEmit` in every package                                                      |
 | `pnpm test`              | All Vitest projects: content, web, shared                                            |
+| `pnpm check:clean-build` | Build the last commit like the Pages workflow on a clean checkout (`[<commit>]`)     |
 | `pnpm format`            | Prettier write                                                                       |
 | `pnpm stories:generate`  | Generate stories (`--count`, `--levels`, `--reedit`); also translates new ones (key) |
 | `pnpm stories:translate` | Precompute reader translations for stories without a current one (`--force`) (key)   |
@@ -110,6 +111,9 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
   `vite.config.ts` copies `index.html` to every page of the pure `src/static-pages.ts`: `404.html`
   (any other path), one per tab (`verbs.html`, …) and one per story (`storytelling/<id>.html`), so
   deep links are served with status 200; the router uses `import.meta.env.BASE_URL` as basename.
+  `vite.config.ts` must not reach `@engt/shared` at run time (type imports only): Vite loads it
+  without the `source` condition and CI has no `packages/shared/dist`. `vite-config-imports.test.ts`
+  checks this; run `pnpm check:clean-build` before pushing changes to the build.
 - **Data versions**: `dataUrl` adds `?v=<build>` (set in `vite.config.ts`), so a new build never reads
   data files of an older one from the browser cache.
 - **Verbs** (`curriculum/verbs.json`, shared `verbListSchema`, by hand): IT verbs, then everyday ones,
