@@ -418,12 +418,6 @@
           "example": "We had an argument about money."
         },
         {
-          "text": "give it a shot",
-          "ru": "попробовать",
-          "level": "B2",
-          "example": "Never tried surfing? Give it a shot."
-        },
-        {
           "text": "have trouble doing",
           "ru": "с трудом что-то делать",
           "level": "B2",
@@ -1009,8 +1003,7 @@
           "text": "get a raise",
           "ru": "получить прибавку",
           "level": "B1",
-          "example": "I finally got a raise.",
-          "wrong": "get a rise"
+          "example": "I finally got a raise."
         },
         {
           "text": "lose your job",
@@ -1171,6 +1164,12 @@
           "example": "Can you review my code?"
         },
         {
+          "text": "open a ticket",
+          "ru": "завести заявку",
+          "level": "B2",
+          "example": "Open a ticket and we'll look at it."
+        },
+        {
           "text": "ship a feature",
           "ru": "выкатить фичу",
           "level": "C1",
@@ -1181,13 +1180,6 @@
           "ru": "откатить",
           "level": "C1",
           "example": "We had to roll back the update."
-        },
-        {
-          "text": "open a ticket",
-          "ru": "завести заявку",
-          "level": "C1",
-          "example": "Open a ticket and we'll look at it.",
-          "wrong": "make a ticket"
         }
       ]
     },
@@ -1457,8 +1449,7 @@
           "text": "break up with",
           "ru": "расстаться с",
           "level": "B2",
-          "example": "She broke up with her boyfriend.",
-          "wrong": "part with"
+          "example": "She broke up with her boyfriend."
         },
         {
           "text": "be thrilled",
@@ -1566,6 +1557,12 @@
           "ru": "категорически не согласен",
           "level": "B2",
           "example": "I strongly disagree."
+        },
+        {
+          "text": "give it a shot",
+          "ru": "попробовать",
+          "level": "B2",
+          "example": "Never tried surfing? Give it a shot."
         },
         {
           "text": "beat around the bush",

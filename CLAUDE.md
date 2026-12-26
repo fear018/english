@@ -106,8 +106,10 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
   how a Storytelling monologue is built (hook, problem, turn, takeaway, ending), with phrases quoted
   from the text and templates for the reader's own story. The export fails if a quote is not in the
   story. Optional: without an entry the reader shows no breakdown card.
-- **Pages** (`.github/workflows/pages.yml`, `BASE_PATH=/english/`): `404.html` is a copy of
-  `index.html` so deep links work, and each tab has its own copy (`verbs.html`, …) so it is served with status 200; the router uses `import.meta.env.BASE_URL` as basename.
+- **Pages** (`.github/workflows/pages.yml`, `BASE_PATH=/english/`): after `vite build` a plugin in
+  `vite.config.ts` copies `index.html` to every page of the pure `src/static-pages.ts`: `404.html`
+  (any other path), one per tab (`verbs.html`, …) and one per story (`storytelling/<id>.html`), so
+  deep links are served with status 200; the router uses `import.meta.env.BASE_URL` as basename.
 - **Data versions**: `dataUrl` adds `?v=<build>` (set in `vite.config.ts`), so a new build never reads
   data files of an older one from the browser cache.
 - **Verbs** (`curriculum/verbs.json`, shared `verbListSchema`, by hand): IT verbs, then everyday ones,
