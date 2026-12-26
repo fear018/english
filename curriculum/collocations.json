@@ -23,8 +23,7 @@
           "text": "make money",
           "ru": "зарабатывать деньги",
           "level": "B1",
-          "example": "He makes good money as a nurse.",
-          "wrong": "earn a money"
+          "example": "He makes good money as a nurse."
         },
         {
           "text": "make a plan",
@@ -37,15 +36,13 @@
           "text": "make friends",
           "ru": "заводить друзей",
           "level": "B1",
-          "example": "It's hard to make friends in a new city.",
-          "wrong": "find friends"
+          "example": "It's hard to make friends in a new city."
         },
         {
           "text": "make a phone call",
           "ru": "позвонить, сделать звонок",
           "level": "B1",
-          "example": "I need to make a quick phone call.",
-          "wrong": "do a call"
+          "example": "I need to make a quick phone call."
         },
         {
           "text": "make dinner",
@@ -237,17 +234,17 @@
           "example": "I can't do without coffee in the morning."
         },
         {
+          "text": "do your hair",
+          "ru": "уложить волосы, причесаться",
+          "level": "B2",
+          "example": "Give me five minutes to do my hair.",
+          "wrong": "make hair"
+        },
+        {
           "text": "do the trick",
           "ru": "сработать, помочь",
           "level": "C1",
           "example": "A little salt should do the trick."
-        },
-        {
-          "text": "do your hair",
-          "ru": "уложить волосы, причесаться",
-          "level": "C1",
-          "example": "Give me five minutes to do my hair.",
-          "wrong": "make hair"
         }
       ]
     },
@@ -293,8 +290,7 @@
           "text": "take the bus",
           "ru": "ехать на автобусе",
           "level": "B1",
-          "example": "I usually take the bus to work.",
-          "wrong": "go by the bus"
+          "example": "I usually take the bus to work."
         },
         {
           "text": "take medicine",
@@ -320,8 +316,7 @@
           "text": "take notes",
           "ru": "записывать, конспектировать",
           "level": "B2",
-          "example": "Can someone take notes during the call?",
-          "wrong": "write notes"
+          "example": "Can someone take notes during the call?"
         },
         {
           "text": "take responsibility",
@@ -382,8 +377,7 @@
           "text": "have breakfast",
           "ru": "завтракать",
           "level": "B1",
-          "example": "We had breakfast on the balcony.",
-          "wrong": "eat a breakfast"
+          "example": "We had breakfast on the balcony."
         },
         {
           "text": "have a good time",
@@ -421,14 +415,13 @@
           "text": "have an argument",
           "ru": "поругаться, поспорить",
           "level": "B2",
-          "example": "We had an argument about money.",
-          "wrong": "make an argument"
+          "example": "We had an argument about money."
         },
         {
-          "text": "have a go",
+          "text": "give it a shot",
           "ru": "попробовать",
           "level": "B2",
-          "example": "Can I have a go?"
+          "example": "Never tried surfing? Give it a shot."
         },
         {
           "text": "have trouble doing",
@@ -492,8 +485,7 @@
           "text": "get a job",
           "ru": "найти работу",
           "level": "B1",
-          "example": "She got a job at a bank.",
-          "wrong": "find a work"
+          "example": "She got a job at a bank."
         },
         {
           "text": "get better",
@@ -633,12 +625,6 @@
           "example": "Can you keep an eye on my bag?"
         },
         {
-          "text": "stay calm",
-          "ru": "сохранять спокойствие",
-          "level": "B2",
-          "example": "Just stay calm and call the landlord."
-        },
-        {
           "text": "keep a promise",
           "ru": "сдержать обещание",
           "level": "B2",
@@ -765,8 +751,7 @@
           "text": "tell the difference",
           "ru": "отличить",
           "level": "B2",
-          "example": "I can't tell the difference between them.",
-          "wrong": "see the difference"
+          "example": "I can't tell the difference between them."
         },
         {
           "text": "talk it over",
@@ -821,8 +806,7 @@
           "text": "waste time",
           "ru": "тратить время зря",
           "level": "B1",
-          "example": "Stop wasting time on your phone.",
-          "wrong": "lose time"
+          "example": "Stop wasting time on your phone."
         },
         {
           "text": "save time",
@@ -944,15 +928,13 @@
           "text": "tight budget",
           "ru": "ограниченный бюджет",
           "level": "B2",
-          "example": "We're on a tight budget this month.",
-          "wrong": "small budget"
+          "example": "We're on a tight budget this month."
         },
         {
           "text": "pay back",
           "ru": "вернуть долг",
           "level": "B2",
-          "example": "I'll pay you back on Friday.",
-          "wrong": "give back money"
+          "example": "I'll pay you back on Friday."
         },
         {
           "text": "lend money",
@@ -1002,8 +984,7 @@
           "text": "apply for a job",
           "ru": "откликаться на вакансию",
           "level": "B1",
-          "example": "I applied for three jobs this week.",
-          "wrong": "apply to a job"
+          "example": "I applied for three jobs this week."
         },
         {
           "text": "work from home",
@@ -1123,8 +1104,7 @@
           "text": "install an app",
           "ru": "установить приложение",
           "level": "B1",
-          "example": "Did you install the app?",
-          "wrong": "put an app"
+          "example": "Did you install the app?"
         },
         {
           "text": "charge your phone",
@@ -1156,8 +1136,7 @@
           "text": "run a test",
           "ru": "запустить тест",
           "level": "B2",
-          "example": "Run the tests before you push.",
-          "wrong": "start a test"
+          "example": "Run the tests before you push."
         },
         {
           "text": "update the software",
@@ -1234,8 +1213,7 @@
           "text": "take out the trash",
           "ru": "вынести мусор",
           "level": "B1",
-          "example": "Can you take out the trash?",
-          "wrong": "carry out the trash"
+          "example": "Can you take out the trash?"
         },
         {
           "text": "turn on the light",
@@ -1273,7 +1251,7 @@
           "text": "pay the rent",
           "ru": "платить за аренду",
           "level": "B2",
-          "example": "Rent is due on the first."
+          "example": "We pay the rent on the first of the month."
         },
         {
           "text": "move in",
@@ -1285,8 +1263,7 @@
           "text": "run errands",
           "ru": "бегать по делам",
           "level": "B2",
-          "example": "I spent Saturday running errands.",
-          "wrong": "do errands"
+          "example": "I spent Saturday running errands."
         },
         {
           "text": "clean up",
@@ -1303,13 +1280,13 @@
         {
           "text": "tidy up",
           "ru": "навести порядок",
-          "level": "C1",
+          "level": "B2",
           "example": "I'll tidy up a bit before you come."
         },
         {
           "text": "sleep in",
           "ru": "поспать подольше",
-          "level": "C1",
+          "level": "B2",
           "example": "On Sundays I sleep in."
         },
         {
@@ -1363,17 +1340,17 @@
           "example": "Let's go out and get some fresh air."
         },
         {
+          "text": "hurt your back",
+          "ru": "повредить спину",
+          "level": "B1",
+          "example": "I hurt my back moving the couch."
+        },
+        {
           "text": "take a deep breath",
           "ru": "сделать глубокий вдох",
           "level": "B2",
           "example": "Take a deep breath and relax.",
           "wrong": "do a deep breath"
-        },
-        {
-          "text": "hurt your back",
-          "ru": "повредить спину",
-          "level": "B1",
-          "example": "I hurt my back moving the couch."
         },
         {
           "text": "stay in shape",
@@ -1467,7 +1444,7 @@
           "text": "feel at home",
           "ru": "чувствовать себя как дома",
           "level": "B2",
-          "example": "Make yourself at home."
+          "example": "Their place always makes me feel at home."
         },
         {
           "text": "take someone's side",
@@ -1484,10 +1461,22 @@
           "wrong": "part with"
         },
         {
-          "text": "bear a grudge",
+          "text": "be thrilled",
+          "ru": "быть в восторге",
+          "level": "B2",
+          "example": "She was thrilled about the news."
+        },
+        {
+          "text": "stay calm",
+          "ru": "сохранять спокойствие",
+          "level": "B2",
+          "example": "Just stay calm and call the landlord."
+        },
+        {
+          "text": "hold a grudge",
           "ru": "держать обиду",
           "level": "C1",
-          "example": "He doesn't bear grudges.",
+          "example": "He doesn't hold grudges.",
           "wrong": "keep an offense"
         },
         {
@@ -1495,12 +1484,6 @@
           "ru": "испытывать смешанные чувства",
           "level": "C1",
           "example": "I have mixed feelings about the move."
-        },
-        {
-          "text": "be over the moon",
-          "ru": "быть на седьмом небе",
-          "level": "C1",
-          "example": "She was over the moon about the news."
         },
         {
           "text": "go through a rough patch",
@@ -1701,8 +1684,7 @@
           "text": "light meal",
           "ru": "лёгкая еда",
           "level": "B2",
-          "example": "I'll just have a light meal.",
-          "wrong": "easy meal"
+          "example": "I'll just have a light meal."
         },
         {
           "text": "serious problem",
@@ -1711,29 +1693,28 @@
           "example": "We have a serious problem."
         },
         {
-          "text": "bitter disappointment",
-          "ru": "горькое разочарование",
+          "text": "a huge letdown",
+          "ru": "большое разочарование",
           "level": "C1",
-          "example": "It was a bitter disappointment."
+          "example": "The ending was a huge letdown."
         },
         {
           "text": "vast majority",
           "ru": "подавляющее большинство",
           "level": "C1",
-          "example": "The vast majority agree.",
-          "wrong": "big majority"
+          "example": "The vast majority agree."
         },
         {
-          "text": "narrow escape",
-          "ru": "чудом спастись",
+          "text": "a close call",
+          "ru": "чуть не случилось, чудом пронесло",
           "level": "C1",
-          "example": "We had a narrow escape."
+          "example": "That truck almost hit us. That was a close call."
         },
         {
-          "text": "sound advice",
+          "text": "solid advice",
           "ru": "дельный совет",
           "level": "C1",
-          "example": "That's sound advice."
+          "example": "That's solid advice."
         }
       ]
     },
@@ -1755,6 +1736,12 @@
           "example": "My brother is totally different."
         },
         {
+          "text": "really sorry",
+          "ru": "очень жаль, искренне извиняюсь",
+          "level": "B1",
+          "example": "I'm really sorry about last night."
+        },
+        {
           "text": "completely wrong",
           "ru": "совершенно неправильно",
           "level": "B2",
@@ -1764,8 +1751,7 @@
           "text": "highly likely",
           "ru": "весьма вероятно",
           "level": "B2",
-          "example": "It's highly likely to rain.",
-          "wrong": "very possible"
+          "example": "It's highly likely to rain."
         },
         {
           "text": "absolutely sure",
@@ -1778,12 +1764,6 @@
           "ru": "совершенно нормально",
           "level": "B2",
           "example": "It's perfectly fine to ask."
-        },
-        {
-          "text": "deeply sorry",
-          "ru": "искренне жаль",
-          "level": "B2",
-          "example": "I'm deeply sorry."
         },
         {
           "text": "wide awake",

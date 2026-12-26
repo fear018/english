@@ -38,7 +38,7 @@ speaking trainer ([docs/PLAN.md](docs/PLAN.md) is that original spec, kept for h
 │  │     ├─ providers/ llm/
 │  │     ├─ prompts/   story, story-translate, story-grammar, style
 │  │     └─ lib/       text (tokenize, lemma candidates, phrases), csv
-│  └─ web/             React app: features/stories, verbs, grammar
+│  └─ web/             React app: features/stories, verbs, grammar, collocations
 ├─ packages/
 │  └─ shared/          zod schemas, sentence splitting, static data paths, shared types
 ├─ curriculum/         units/, stories/, story-translations/, story-grammar/, grammar.json, collocations.json (see its README)
