@@ -1,5 +1,6 @@
 import { createBrowserRouter, Navigate } from 'react-router';
 import { Layout } from './components/Layout';
+import { CollocationsPage } from './features/collocations/CollocationsPage';
 import { GrammarPage } from './features/grammar/GrammarPage';
 import { StoriesPage } from './features/stories/StoriesPage';
 import { StoryReaderPage } from './features/stories/StoryReaderPage';
@@ -25,6 +26,7 @@ export const router = createBrowserRouter(
         { path: 'it-stories/:storyId', element: <StoryReaderPage /> },
         { path: 'verbs', element: <VerbsPage /> },
         { path: 'grammar', element: <GrammarPage /> },
+        { path: 'collocations', element: <CollocationsPage /> },
         { path: '*', element: <NotFoundPage /> },
       ],
     },

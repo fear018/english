@@ -1,5 +1,6 @@
 import {
   STATIC_PATHS,
+  type CollocationGuide,
   type GrammarGuide,
   type StoryBreakdownsFile,
   type StoryDetail,
@@ -34,6 +35,7 @@ export interface StaticInput {
   profile: WordlistRow[];
   verbs: VerbList;
   grammarGuide: GrammarGuide;
+  collocations: CollocationGuide;
 }
 
 /** Lowest level per single word. */
@@ -48,7 +50,8 @@ function levelMap(rows: WordlistRow[]): Map<string, CefrLevel> {
 
 /**
  * Every JSON file the web app reads (path under `data/` → content): the story list, each story
- * with its translation, the Verbs list and the Grammar guide. Pure.
+ * with its translation, the Verbs list, the Grammar guide and the
+ * Collocations list. Pure.
  */
 export function buildStaticData(input: StaticInput): Map<string, unknown> {
   const files = new Map<string, unknown>();
@@ -112,6 +115,9 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
 
   /* ---------- Grammar ---------- */
   files.set(STATIC_PATHS.grammar, input.grammarGuide);
+
+  /* ---------- Collocations ---------- */
+  files.set(STATIC_PATHS.collocations, input.collocations);
 
   return files;
 }

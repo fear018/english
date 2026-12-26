@@ -7,3 +7,4 @@ export * from './story-grammar.js';
 export * from './static.js';
 export * from './verbs.js';
 export * from './grammar.js';
+export * from './collocations.js';

@@ -8,4 +8,5 @@ export const STATIC_PATHS = {
   story: (id: string) => `stories/${id}.json`,
   verbs: 'verbs.json',
   grammar: 'grammar.json',
+  collocations: 'collocations.json',
 } as const;

@@ -11,6 +11,7 @@
 | `story-breakdowns.json` | Story id → its parts with phrases to reuse (every Storytelling text)       | by hand                  |
 | `verbs.json`            | The Verbs tab: `it` and `everyday` verbs with translation and example      | by hand                  |
 | `grammar.json`          | The Grammar tab: rules in Russian with examples, most used topics first    | by hand                  |
+| `collocations.json`     | The Collocations tab: groups of collocations, level, example, mistake      | by hand                  |
 
 `pnpm static:export` (run by `pnpm dev` and `pnpm build`) turns everything into the JSON the site
 reads. The three content scripts call Claude and need `ANTHROPIC_API_KEY` in `.env`; nothing

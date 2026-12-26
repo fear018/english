@@ -72,8 +72,26 @@ function build() {
     profile: [{ word: 'cat', pos: 'noun', level: 'A1' }],
     verbs: { it: [{ verb: 'fix', ru: 'исправлять', example: 'I fixed it.' }], everyday: [] },
     grammarGuide,
+    collocations,
   });
 }
+
+const collocations = {
+  groups: [
+    {
+      id: 'make',
+      title: 'Make',
+      items: [
+        {
+          text: 'make a decision',
+          ru: 'принять решение',
+          level: 'B1' as const,
+          example: 'I made it.',
+        },
+      ],
+    },
+  ],
+};
 
 describe('buildStaticData', () => {
   it('writes the story list and each story with its unit, glossary levels and translation', () => {
@@ -112,5 +130,9 @@ describe('buildStaticData', () => {
 
   it('writes the grammar guide as it is', () => {
     expect(build().get('grammar.json')).toEqual(grammarGuide);
+  });
+
+  it('writes the collocations as they are', () => {
+    expect(build().get('collocations.json')).toEqual(collocations);
   });
 });

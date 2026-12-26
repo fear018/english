@@ -1,0 +1,1821 @@
+{
+  "groups": [
+    {
+      "id": "make",
+      "title": "Make",
+      "note": "Make — когда что-то создаёшь или получаешь результат: решение, ошибку, деньги, план. Именно тут русскоязычные чаще всего говорят do.",
+      "items": [
+        {
+          "text": "make a decision",
+          "ru": "принять решение",
+          "level": "B1",
+          "example": "I need to make a decision by Friday.",
+          "wrong": "do a decision"
+        },
+        {
+          "text": "make a mistake",
+          "ru": "ошибиться, сделать ошибку",
+          "level": "B1",
+          "example": "Everybody makes mistakes, don't worry about it.",
+          "wrong": "do a mistake"
+        },
+        {
+          "text": "make money",
+          "ru": "зарабатывать деньги",
+          "level": "B1",
+          "example": "He makes good money as a nurse.",
+          "wrong": "earn a money"
+        },
+        {
+          "text": "make a plan",
+          "ru": "составить план",
+          "level": "B1",
+          "example": "Let's make a plan for the weekend.",
+          "wrong": "do a plan"
+        },
+        {
+          "text": "make friends",
+          "ru": "заводить друзей",
+          "level": "B1",
+          "example": "It's hard to make friends in a new city.",
+          "wrong": "find friends"
+        },
+        {
+          "text": "make a phone call",
+          "ru": "позвонить, сделать звонок",
+          "level": "B1",
+          "example": "I need to make a quick phone call.",
+          "wrong": "do a call"
+        },
+        {
+          "text": "make dinner",
+          "ru": "приготовить ужин",
+          "level": "B1",
+          "example": "Whose turn is it to make dinner?"
+        },
+        {
+          "text": "make sense",
+          "ru": "иметь смысл, быть понятным",
+          "level": "B1",
+          "example": "That doesn't make any sense.",
+          "wrong": "have sense"
+        },
+        {
+          "text": "make sure",
+          "ru": "убедиться, проследить",
+          "level": "B1",
+          "example": "Make sure you lock the door."
+        },
+        {
+          "text": "make noise",
+          "ru": "шуметь",
+          "level": "B1",
+          "example": "Try not to make any noise, the baby's asleep.",
+          "wrong": "do noise"
+        },
+        {
+          "text": "make an effort",
+          "ru": "постараться, приложить усилия",
+          "level": "B2",
+          "example": "He's really making an effort to be on time.",
+          "wrong": "do an effort"
+        },
+        {
+          "text": "make progress",
+          "ru": "делать успехи, продвигаться",
+          "level": "B2",
+          "example": "We're making progress, slowly.",
+          "wrong": "do progress"
+        },
+        {
+          "text": "make a difference",
+          "ru": "иметь значение, менять ситуацию",
+          "level": "B2",
+          "example": "A little help makes a big difference."
+        },
+        {
+          "text": "make an appointment",
+          "ru": "записаться (к врачу и т. п.)",
+          "level": "B2",
+          "example": "I made an appointment with the dentist."
+        },
+        {
+          "text": "make a point",
+          "ru": "высказать мысль, донести идею",
+          "level": "B2",
+          "example": "You make a good point."
+        },
+        {
+          "text": "make up your mind",
+          "ru": "определиться, решиться",
+          "level": "B2",
+          "example": "Make up your mind, we're late!"
+        },
+        {
+          "text": "make fun of",
+          "ru": "смеяться над, высмеивать",
+          "level": "B2",
+          "example": "Stop making fun of my hat.",
+          "wrong": "laugh of"
+        },
+        {
+          "text": "make a living",
+          "ru": "зарабатывать на жизнь",
+          "level": "B2",
+          "example": "She makes a living teaching yoga."
+        },
+        {
+          "text": "make room for",
+          "ru": "освободить место для",
+          "level": "B2",
+          "example": "Can you make room for one more?"
+        },
+        {
+          "text": "make a scene",
+          "ru": "устроить сцену",
+          "level": "C1",
+          "example": "Please don't make a scene in the restaurant."
+        },
+        {
+          "text": "make the most of",
+          "ru": "использовать по максимуму",
+          "level": "C1",
+          "example": "We only have two days, so let's make the most of it."
+        },
+        {
+          "text": "make ends meet",
+          "ru": "сводить концы с концами",
+          "level": "C1",
+          "example": "After rent, we can barely make ends meet."
+        }
+      ]
+    },
+    {
+      "id": "do",
+      "title": "Do",
+      "note": "Do — про работу, обязанности и дела в целом, когда ничего нового не создаётся.",
+      "items": [
+        {
+          "text": "do the dishes",
+          "ru": "мыть посуду",
+          "level": "B1",
+          "example": "I cooked, so you do the dishes."
+        },
+        {
+          "text": "do homework",
+          "ru": "делать домашку",
+          "level": "B1",
+          "example": "Did you do your homework?",
+          "wrong": "make homework"
+        },
+        {
+          "text": "do the laundry",
+          "ru": "стирать",
+          "level": "B1",
+          "example": "I do the laundry on Sundays.",
+          "wrong": "make the laundry"
+        },
+        {
+          "text": "do your best",
+          "ru": "сделать всё возможное",
+          "level": "B1",
+          "example": "Just do your best, that's all.",
+          "wrong": "make your best"
+        },
+        {
+          "text": "do someone a favor",
+          "ru": "оказать услугу",
+          "level": "B1",
+          "example": "Can you do me a favor?",
+          "wrong": "make me a favor"
+        },
+        {
+          "text": "do the cooking",
+          "ru": "готовить (как домашняя обязанность)",
+          "level": "B1",
+          "example": "My husband does most of the cooking.",
+          "wrong": "make the cooking"
+        },
+        {
+          "text": "do the shopping",
+          "ru": "ходить за продуктами",
+          "level": "B1",
+          "example": "Who's doing the shopping this week?",
+          "wrong": "make shopping"
+        },
+        {
+          "text": "do business with",
+          "ru": "вести дела с",
+          "level": "B2",
+          "example": "We've done business with them for years.",
+          "wrong": "make business"
+        },
+        {
+          "text": "do research",
+          "ru": "проводить исследование, изучать вопрос",
+          "level": "B2",
+          "example": "I did some research before I bought it.",
+          "wrong": "make a research"
+        },
+        {
+          "text": "do damage",
+          "ru": "наносить ущерб",
+          "level": "B2",
+          "example": "The storm did a lot of damage.",
+          "wrong": "make damage"
+        },
+        {
+          "text": "do someone good",
+          "ru": "пойти кому-то на пользу",
+          "level": "B2",
+          "example": "A week off will do you good."
+        },
+        {
+          "text": "do without",
+          "ru": "обходиться без",
+          "level": "B2",
+          "example": "I can't do without coffee in the morning."
+        },
+        {
+          "text": "do the trick",
+          "ru": "сработать, помочь",
+          "level": "C1",
+          "example": "A little salt should do the trick."
+        },
+        {
+          "text": "do your hair",
+          "ru": "уложить волосы, причесаться",
+          "level": "C1",
+          "example": "Give me five minutes to do my hair.",
+          "wrong": "make hair"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "title": "Take",
+      "note": "Take — часто там, где по-русски «сделать» или «принять».",
+      "items": [
+        {
+          "text": "take a photo",
+          "ru": "сфотографировать",
+          "level": "B1",
+          "example": "Can you take a photo of us?",
+          "wrong": "make a photo"
+        },
+        {
+          "text": "take a shower",
+          "ru": "принять душ",
+          "level": "B1",
+          "example": "I'll take a quick shower first.",
+          "wrong": "make a shower"
+        },
+        {
+          "text": "take a break",
+          "ru": "сделать перерыв",
+          "level": "B1",
+          "example": "Let's take a ten-minute break.",
+          "wrong": "make a break"
+        },
+        {
+          "text": "take a seat",
+          "ru": "сесть, присаживаться",
+          "level": "B1",
+          "example": "Please take a seat."
+        },
+        {
+          "text": "take a look",
+          "ru": "взглянуть",
+          "level": "B1",
+          "example": "Can you take a look at my laptop?"
+        },
+        {
+          "text": "take the bus",
+          "ru": "ехать на автобусе",
+          "level": "B1",
+          "example": "I usually take the bus to work.",
+          "wrong": "go by the bus"
+        },
+        {
+          "text": "take medicine",
+          "ru": "принимать лекарство",
+          "level": "B1",
+          "example": "Did you take your medicine?",
+          "wrong": "drink medicine"
+        },
+        {
+          "text": "take a nap",
+          "ru": "вздремнуть",
+          "level": "B1",
+          "example": "I took a nap after lunch."
+        },
+        {
+          "text": "take a risk",
+          "ru": "рискнуть",
+          "level": "B2",
+          "example": "Sometimes you have to take a risk.",
+          "wrong": "make a risk"
+        },
+        {
+          "text": "take notes",
+          "ru": "записывать, конспектировать",
+          "level": "B2",
+          "example": "Can someone take notes during the call?",
+          "wrong": "write notes"
+        },
+        {
+          "text": "take responsibility",
+          "ru": "брать на себя ответственность",
+          "level": "B2",
+          "example": "He never takes responsibility for anything."
+        },
+        {
+          "text": "take advantage of",
+          "ru": "воспользоваться (иногда нечестно)",
+          "level": "B2",
+          "example": "Take advantage of the sale while it lasts."
+        },
+        {
+          "text": "take it easy",
+          "ru": "не напрягаться, расслабиться",
+          "level": "B2",
+          "example": "Take it easy, it's just a game."
+        },
+        {
+          "text": "take care of",
+          "ru": "заботиться, разобраться с",
+          "level": "B2",
+          "example": "I'll take care of the tickets."
+        },
+        {
+          "text": "take part in",
+          "ru": "участвовать в",
+          "level": "B2",
+          "example": "Twenty people took part in the race."
+        },
+        {
+          "text": "take something for granted",
+          "ru": "принимать как должное",
+          "level": "C1",
+          "example": "We take clean water for granted."
+        },
+        {
+          "text": "take something personally",
+          "ru": "принимать на свой счёт",
+          "level": "C1",
+          "example": "Don't take it personally, he's like that with everyone."
+        },
+        {
+          "text": "take a toll on",
+          "ru": "сказываться (плохо) на",
+          "level": "C1",
+          "example": "The night shifts took a toll on her health."
+        }
+      ]
+    },
+    {
+      "id": "have",
+      "title": "Have",
+      "note": "Have — для еды, отдыха и событий, где по-русски часто другие глаголы.",
+      "items": [
+        {
+          "text": "have breakfast",
+          "ru": "завтракать",
+          "level": "B1",
+          "example": "We had breakfast on the balcony.",
+          "wrong": "eat a breakfast"
+        },
+        {
+          "text": "have a good time",
+          "ru": "хорошо провести время",
+          "level": "B1",
+          "example": "Did you have a good time at the party?",
+          "wrong": "spend a good time"
+        },
+        {
+          "text": "have a look",
+          "ru": "посмотреть, глянуть",
+          "level": "B1",
+          "example": "Let me have a look."
+        },
+        {
+          "text": "have a party",
+          "ru": "устроить вечеринку",
+          "level": "B1",
+          "example": "We're having a party on Saturday.",
+          "wrong": "make a party"
+        },
+        {
+          "text": "have a problem with",
+          "ru": "иметь проблему с",
+          "level": "B1",
+          "example": "I have a problem with my phone."
+        },
+        {
+          "text": "have fun",
+          "ru": "веселиться, хорошо проводить время",
+          "level": "B1",
+          "example": "Have fun at the concert!"
+        },
+        {
+          "text": "have an argument",
+          "ru": "поругаться, поспорить",
+          "level": "B2",
+          "example": "We had an argument about money.",
+          "wrong": "make an argument"
+        },
+        {
+          "text": "have a go",
+          "ru": "попробовать",
+          "level": "B2",
+          "example": "Can I have a go?"
+        },
+        {
+          "text": "have trouble doing",
+          "ru": "с трудом что-то делать",
+          "level": "B2",
+          "example": "I'm having trouble sleeping.",
+          "wrong": "have trouble to sleep"
+        },
+        {
+          "text": "have a word with",
+          "ru": "поговорить с (коротко, по делу)",
+          "level": "B2",
+          "example": "Can I have a word with you?"
+        },
+        {
+          "text": "have second thoughts",
+          "ru": "засомневаться, передумывать",
+          "level": "C1",
+          "example": "I'm having second thoughts about the trip."
+        },
+        {
+          "text": "have a soft spot for",
+          "ru": "питать слабость к",
+          "level": "C1",
+          "example": "I have a soft spot for old dogs."
+        }
+      ]
+    },
+    {
+      "id": "get",
+      "title": "Get",
+      "note": "Get — самое разговорное: «становиться», «получать», «добираться».",
+      "items": [
+        {
+          "text": "get married",
+          "ru": "пожениться",
+          "level": "B1",
+          "example": "They got married last summer.",
+          "wrong": "marry with"
+        },
+        {
+          "text": "get lost",
+          "ru": "заблудиться",
+          "level": "B1",
+          "example": "We got lost on the way to the hotel."
+        },
+        {
+          "text": "get home",
+          "ru": "добраться домой",
+          "level": "B1",
+          "example": "Text me when you get home.",
+          "wrong": "get to home"
+        },
+        {
+          "text": "get ready",
+          "ru": "собираться, готовиться",
+          "level": "B1",
+          "example": "I need twenty minutes to get ready."
+        },
+        {
+          "text": "get a job",
+          "ru": "найти работу",
+          "level": "B1",
+          "example": "She got a job at a bank.",
+          "wrong": "find a work"
+        },
+        {
+          "text": "get better",
+          "ru": "становиться лучше, выздоравливать",
+          "level": "B1",
+          "example": "I hope you get better soon."
+        },
+        {
+          "text": "get tired",
+          "ru": "уставать",
+          "level": "B1",
+          "example": "I get tired after long meetings."
+        },
+        {
+          "text": "get some exercise",
+          "ru": "позаниматься спортом, подвигаться",
+          "level": "B1",
+          "example": "I try to get some exercise every day.",
+          "wrong": "make sport"
+        },
+        {
+          "text": "get the hang of",
+          "ru": "освоиться, наловчиться",
+          "level": "B2",
+          "example": "You'll get the hang of it in a week."
+        },
+        {
+          "text": "get in touch",
+          "ru": "связаться",
+          "level": "B2",
+          "example": "I'll get in touch next week."
+        },
+        {
+          "text": "get rid of",
+          "ru": "избавиться от",
+          "level": "B2",
+          "example": "We need to get rid of this old couch."
+        },
+        {
+          "text": "get along with",
+          "ru": "ладить с",
+          "level": "B2",
+          "example": "I get along with my coworkers."
+        },
+        {
+          "text": "get used to",
+          "ru": "привыкнуть к",
+          "level": "B2",
+          "example": "I can't get used to the cold.",
+          "wrong": "get used to wake up"
+        },
+        {
+          "text": "get the chance",
+          "ru": "получить возможность",
+          "level": "B2",
+          "example": "I never got the chance to thank her."
+        },
+        {
+          "text": "get on someone's nerves",
+          "ru": "действовать на нервы",
+          "level": "C1",
+          "example": "That song really gets on my nerves."
+        },
+        {
+          "text": "get a word in",
+          "ru": "вставить слово",
+          "level": "C1",
+          "example": "He talked so much I couldn't get a word in."
+        },
+        {
+          "text": "get cold feet",
+          "ru": "струсить в последний момент",
+          "level": "C1",
+          "example": "He got cold feet the night before the wedding."
+        }
+      ]
+    },
+    {
+      "id": "keep-pay-catch",
+      "title": "Keep, pay, catch, break",
+      "note": "Глаголы, которые по-русски переводятся совсем иначе.",
+      "items": [
+        {
+          "text": "keep a secret",
+          "ru": "хранить секрет",
+          "level": "B1",
+          "example": "Can you keep a secret?",
+          "wrong": "save a secret"
+        },
+        {
+          "text": "keep in touch",
+          "ru": "оставаться на связи",
+          "level": "B1",
+          "example": "Let's keep in touch!"
+        },
+        {
+          "text": "pay attention",
+          "ru": "обращать внимание",
+          "level": "B1",
+          "example": "You're not paying attention.",
+          "wrong": "give attention"
+        },
+        {
+          "text": "pay by card",
+          "ru": "платить картой",
+          "level": "B1",
+          "example": "Can I pay by card?"
+        },
+        {
+          "text": "catch a cold",
+          "ru": "простудиться",
+          "level": "B1",
+          "example": "I caught a cold on the plane."
+        },
+        {
+          "text": "catch the bus",
+          "ru": "успеть на автобус",
+          "level": "B1",
+          "example": "I ran to catch the bus."
+        },
+        {
+          "text": "break the rules",
+          "ru": "нарушать правила",
+          "level": "B1",
+          "example": "You can't just break the rules."
+        },
+        {
+          "text": "break a promise",
+          "ru": "нарушить обещание",
+          "level": "B1",
+          "example": "You broke your promise."
+        },
+        {
+          "text": "keep an eye on",
+          "ru": "присматривать за",
+          "level": "B2",
+          "example": "Can you keep an eye on my bag?"
+        },
+        {
+          "text": "stay calm",
+          "ru": "сохранять спокойствие",
+          "level": "B2",
+          "example": "Just stay calm and call the landlord."
+        },
+        {
+          "text": "keep a promise",
+          "ru": "сдержать обещание",
+          "level": "B2",
+          "example": "He always keeps his promises."
+        },
+        {
+          "text": "pay a compliment",
+          "ru": "сделать комплимент",
+          "level": "B2",
+          "example": "She paid me a nice compliment.",
+          "wrong": "make a compliment"
+        },
+        {
+          "text": "pay someone a visit",
+          "ru": "навестить",
+          "level": "B2",
+          "example": "Let's pay grandma a visit."
+        },
+        {
+          "text": "catch someone's eye",
+          "ru": "бросаться в глаза, привлечь внимание",
+          "level": "B2",
+          "example": "The red dress caught my eye."
+        },
+        {
+          "text": "break the news",
+          "ru": "сообщить (плохую) новость",
+          "level": "B2",
+          "example": "Who's going to break the news to him?"
+        },
+        {
+          "text": "break a habit",
+          "ru": "избавиться от привычки",
+          "level": "B2",
+          "example": "It's hard to break a habit."
+        },
+        {
+          "text": "keep a straight face",
+          "ru": "сохранять серьёзное лицо",
+          "level": "C1",
+          "example": "I couldn't keep a straight face."
+        },
+        {
+          "text": "pay the price",
+          "ru": "расплачиваться",
+          "level": "C1",
+          "example": "He worked nonstop and paid the price."
+        },
+        {
+          "text": "catch your breath",
+          "ru": "отдышаться",
+          "level": "C1",
+          "example": "Give me a second to catch my breath."
+        },
+        {
+          "text": "break the ice",
+          "ru": "растопить лёд, разрядить обстановку",
+          "level": "C1",
+          "example": "A joke is a good way to break the ice."
+        }
+      ]
+    },
+    {
+      "id": "say-tell-talk",
+      "title": "Say, tell, talk, speak",
+      "note": "Все четыре переводятся как «сказать / говорить», но сочетаются с разными словами.",
+      "items": [
+        {
+          "text": "tell the truth",
+          "ru": "говорить правду",
+          "level": "B1",
+          "example": "Just tell me the truth.",
+          "wrong": "say the truth"
+        },
+        {
+          "text": "tell a lie",
+          "ru": "солгать",
+          "level": "B1",
+          "example": "I've never told him a lie.",
+          "wrong": "say a lie"
+        },
+        {
+          "text": "tell a story",
+          "ru": "рассказать историю",
+          "level": "B1",
+          "example": "Grandpa loves to tell stories.",
+          "wrong": "say a story"
+        },
+        {
+          "text": "tell a joke",
+          "ru": "рассказать анекдот, пошутить",
+          "level": "B1",
+          "example": "He told a terrible joke.",
+          "wrong": "say a joke"
+        },
+        {
+          "text": "say hello",
+          "ru": "поздороваться",
+          "level": "B1",
+          "example": "Say hello to your mom for me.",
+          "wrong": "tell hello"
+        },
+        {
+          "text": "say thank you",
+          "ru": "поблагодарить",
+          "level": "B1",
+          "example": "Did you say thank you?"
+        },
+        {
+          "text": "say sorry",
+          "ru": "извиниться",
+          "level": "B1",
+          "example": "He didn't even say sorry.",
+          "wrong": "tell sorry"
+        },
+        {
+          "text": "speak English",
+          "ru": "говорить по-английски",
+          "level": "B1",
+          "example": "Do you speak English?",
+          "wrong": "talk English"
+        },
+        {
+          "text": "tell the difference",
+          "ru": "отличить",
+          "level": "B2",
+          "example": "I can't tell the difference between them.",
+          "wrong": "see the difference"
+        },
+        {
+          "text": "talk it over",
+          "ru": "обсудить",
+          "level": "B2",
+          "example": "Let's talk it over tonight."
+        },
+        {
+          "text": "talk someone into",
+          "ru": "уговорить",
+          "level": "B2",
+          "example": "She talked me into going."
+        },
+        {
+          "text": "speak your mind",
+          "ru": "говорить, что думаешь",
+          "level": "B2",
+          "example": "She always speaks her mind."
+        },
+        {
+          "text": "tell someone off",
+          "ru": "отчитать",
+          "level": "C1",
+          "example": "My boss told me off for being late."
+        },
+        {
+          "text": "talk shop",
+          "ru": "говорить о работе (не к месту)",
+          "level": "C1",
+          "example": "Can we not talk shop at dinner?"
+        },
+        {
+          "text": "speak volumes",
+          "ru": "говорить о многом",
+          "level": "C1",
+          "example": "His silence spoke volumes."
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Time",
+      "note": "Как говорят о времени.",
+      "items": [
+        {
+          "text": "spend time",
+          "ru": "проводить время",
+          "level": "B1",
+          "example": "I want to spend more time with my kids."
+        },
+        {
+          "text": "waste time",
+          "ru": "тратить время зря",
+          "level": "B1",
+          "example": "Stop wasting time on your phone.",
+          "wrong": "lose time"
+        },
+        {
+          "text": "save time",
+          "ru": "экономить время",
+          "level": "B1",
+          "example": "Ordering online saves a lot of time.",
+          "wrong": "economize time"
+        },
+        {
+          "text": "on time",
+          "ru": "вовремя (точно по графику)",
+          "level": "B1",
+          "example": "The train was on time for once."
+        },
+        {
+          "text": "in time",
+          "ru": "вовремя (успеть до)",
+          "level": "B1",
+          "example": "We got there just in time."
+        },
+        {
+          "text": "have time",
+          "ru": "иметь время, успевать",
+          "level": "B1",
+          "example": "I don't have time for this."
+        },
+        {
+          "text": "run out of time",
+          "ru": "не хватить времени",
+          "level": "B2",
+          "example": "We ran out of time before the last question."
+        },
+        {
+          "text": "kill time",
+          "ru": "убить время",
+          "level": "B2",
+          "example": "We played cards to kill time."
+        },
+        {
+          "text": "take your time",
+          "ru": "не торопиться",
+          "level": "B2",
+          "example": "Take your time, there's no rush."
+        },
+        {
+          "text": "a waste of time",
+          "ru": "пустая трата времени",
+          "level": "B2",
+          "example": "That meeting was a total waste of time."
+        },
+        {
+          "text": "full-time job",
+          "ru": "работа на полный день",
+          "level": "B2",
+          "example": "She has a full-time job and two kids."
+        },
+        {
+          "text": "buy time",
+          "ru": "тянуть время, выиграть время",
+          "level": "C1",
+          "example": "He's just trying to buy time."
+        },
+        {
+          "text": "pressed for time",
+          "ru": "в цейтноте, мало времени",
+          "level": "C1",
+          "example": "Sorry, I'm a little pressed for time."
+        },
+        {
+          "text": "in the nick of time",
+          "ru": "в последний момент",
+          "level": "C1",
+          "example": "We caught the flight in the nick of time."
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "note": "Деньги и покупки.",
+      "items": [
+        {
+          "text": "save money",
+          "ru": "копить деньги, экономить",
+          "level": "B1",
+          "example": "I'm trying to save money for a car."
+        },
+        {
+          "text": "spend money on",
+          "ru": "тратить деньги на",
+          "level": "B1",
+          "example": "I spend too much money on coffee."
+        },
+        {
+          "text": "pay the bill",
+          "ru": "оплатить счёт",
+          "level": "B1",
+          "example": "Let me pay the bill this time."
+        },
+        {
+          "text": "pay in cash",
+          "ru": "платить наличными",
+          "level": "B1",
+          "example": "Can I pay in cash?"
+        },
+        {
+          "text": "on sale",
+          "ru": "со скидкой",
+          "level": "B1",
+          "example": "These shoes were on sale."
+        },
+        {
+          "text": "cost a fortune",
+          "ru": "стоить целое состояние",
+          "level": "B2",
+          "example": "That car must have cost a fortune."
+        },
+        {
+          "text": "tight budget",
+          "ru": "ограниченный бюджет",
+          "level": "B2",
+          "example": "We're on a tight budget this month.",
+          "wrong": "small budget"
+        },
+        {
+          "text": "pay back",
+          "ru": "вернуть долг",
+          "level": "B2",
+          "example": "I'll pay you back on Friday.",
+          "wrong": "give back money"
+        },
+        {
+          "text": "lend money",
+          "ru": "давать в долг",
+          "level": "B2",
+          "example": "Can you lend me twenty bucks?",
+          "wrong": "borrow me"
+        },
+        {
+          "text": "borrow money",
+          "ru": "брать в долг",
+          "level": "B2",
+          "example": "I had to borrow money from my sister."
+        },
+        {
+          "text": "a good deal",
+          "ru": "выгодная покупка",
+          "level": "B2",
+          "example": "Fifty bucks for that? That's a good deal."
+        },
+        {
+          "text": "a rip-off",
+          "ru": "грабёж, развод на деньги",
+          "level": "C1",
+          "example": "Ten dollars for water? What a rip-off."
+        },
+        {
+          "text": "break the bank",
+          "ru": "разорить",
+          "level": "C1",
+          "example": "One dinner won't break the bank."
+        },
+        {
+          "text": "live paycheck to paycheck",
+          "ru": "жить от зарплаты до зарплаты",
+          "level": "C1",
+          "example": "Most of my friends live paycheck to paycheck."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Work",
+      "note": "Работа и офис.",
+      "items": [
+        {
+          "text": "apply for a job",
+          "ru": "откликаться на вакансию",
+          "level": "B1",
+          "example": "I applied for three jobs this week.",
+          "wrong": "apply to a job"
+        },
+        {
+          "text": "work from home",
+          "ru": "работать из дома",
+          "level": "B1",
+          "example": "I work from home on Fridays."
+        },
+        {
+          "text": "work overtime",
+          "ru": "работать сверхурочно",
+          "level": "B1",
+          "example": "We worked overtime all of last month."
+        },
+        {
+          "text": "have a meeting",
+          "ru": "проводить совещание",
+          "level": "B1",
+          "example": "We have a meeting at ten.",
+          "wrong": "make a meeting"
+        },
+        {
+          "text": "get a raise",
+          "ru": "получить прибавку",
+          "level": "B1",
+          "example": "I finally got a raise.",
+          "wrong": "get a rise"
+        },
+        {
+          "text": "lose your job",
+          "ru": "потерять работу",
+          "level": "B1",
+          "example": "He lost his job last year."
+        },
+        {
+          "text": "meet a deadline",
+          "ru": "уложиться в срок",
+          "level": "B2",
+          "example": "We barely met the deadline.",
+          "wrong": "keep a deadline"
+        },
+        {
+          "text": "miss a deadline",
+          "ru": "сорвать срок",
+          "level": "B2",
+          "example": "If we miss the deadline, we pay for it."
+        },
+        {
+          "text": "set up a meeting",
+          "ru": "назначить встречу",
+          "level": "B2",
+          "example": "Can you set up a meeting with the client?"
+        },
+        {
+          "text": "run a business",
+          "ru": "вести бизнес",
+          "level": "B2",
+          "example": "My parents run a small business.",
+          "wrong": "lead a business"
+        },
+        {
+          "text": "take a day off",
+          "ru": "взять выходной",
+          "level": "B2",
+          "example": "I'm taking Friday off.",
+          "wrong": "take a free day"
+        },
+        {
+          "text": "give notice",
+          "ru": "предупредить об увольнении",
+          "level": "B2",
+          "example": "I gave two weeks' notice."
+        },
+        {
+          "text": "job interview",
+          "ru": "собеседование",
+          "level": "B2",
+          "example": "I have a job interview tomorrow."
+        },
+        {
+          "text": "get fired",
+          "ru": "быть уволенным",
+          "level": "B2",
+          "example": "He got fired for being late."
+        },
+        {
+          "text": "call in sick",
+          "ru": "позвонить и сказать, что болеешь",
+          "level": "C1",
+          "example": "I called in sick on Monday."
+        },
+        {
+          "text": "climb the ladder",
+          "ru": "делать карьеру",
+          "level": "C1",
+          "example": "She climbed the ladder fast."
+        },
+        {
+          "text": "burn out",
+          "ru": "выгореть",
+          "level": "C1",
+          "example": "If you keep this up, you'll burn out."
+        },
+        {
+          "text": "on the same page",
+          "ru": "на одной волне, одинаково понимать",
+          "level": "C1",
+          "example": "Let's make sure we're on the same page."
+        }
+      ]
+    },
+    {
+      "id": "it",
+      "title": "IT and tech",
+      "note": "Работа с кодом и техникой.",
+      "items": [
+        {
+          "text": "install an app",
+          "ru": "установить приложение",
+          "level": "B1",
+          "example": "Did you install the app?",
+          "wrong": "put an app"
+        },
+        {
+          "text": "charge your phone",
+          "ru": "зарядить телефон",
+          "level": "B1",
+          "example": "I need to charge my phone.",
+          "wrong": "load the phone"
+        },
+        {
+          "text": "send a message",
+          "ru": "отправить сообщение",
+          "level": "B1",
+          "example": "I'll send you a message later."
+        },
+        {
+          "text": "reset your password",
+          "ru": "сбросить пароль",
+          "level": "B1",
+          "example": "Click here to reset your password."
+        },
+        {
+          "text": "fix a bug",
+          "ru": "исправить баг",
+          "level": "B2",
+          "example": "I spent all day fixing one bug.",
+          "wrong": "repair a bug"
+        },
+        {
+          "text": "run a test",
+          "ru": "запустить тест",
+          "level": "B2",
+          "example": "Run the tests before you push.",
+          "wrong": "start a test"
+        },
+        {
+          "text": "update the software",
+          "ru": "обновить программу",
+          "level": "B2",
+          "example": "You should update the software.",
+          "wrong": "renew the software"
+        },
+        {
+          "text": "back up your files",
+          "ru": "сделать резервную копию",
+          "level": "B2",
+          "example": "Always back up your files."
+        },
+        {
+          "text": "the server is down",
+          "ru": "сервер упал",
+          "level": "B2",
+          "example": "The server's down again.",
+          "wrong": "the server fell"
+        },
+        {
+          "text": "push your changes",
+          "ru": "запушить изменения",
+          "level": "B2",
+          "example": "Don't push your changes before the review."
+        },
+        {
+          "text": "review the code",
+          "ru": "проверить код (ревью)",
+          "level": "B2",
+          "example": "Can you review my code?"
+        },
+        {
+          "text": "ship a feature",
+          "ru": "выкатить фичу",
+          "level": "C1",
+          "example": "We shipped the feature on Friday."
+        },
+        {
+          "text": "roll back",
+          "ru": "откатить",
+          "level": "C1",
+          "example": "We had to roll back the update."
+        },
+        {
+          "text": "open a ticket",
+          "ru": "завести заявку",
+          "level": "C1",
+          "example": "Open a ticket and we'll look at it.",
+          "wrong": "make a ticket"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Home and daily life",
+      "note": "Дом и повседневность.",
+      "items": [
+        {
+          "text": "make the bed",
+          "ru": "заправить кровать",
+          "level": "B1",
+          "example": "I never make the bed."
+        },
+        {
+          "text": "set an alarm",
+          "ru": "поставить будильник",
+          "level": "B1",
+          "example": "I set an alarm for six.",
+          "wrong": "put an alarm"
+        },
+        {
+          "text": "take out the trash",
+          "ru": "вынести мусор",
+          "level": "B1",
+          "example": "Can you take out the trash?",
+          "wrong": "carry out the trash"
+        },
+        {
+          "text": "turn on the light",
+          "ru": "включить свет",
+          "level": "B1",
+          "example": "Turn on the light, I can't see.",
+          "wrong": "open the light"
+        },
+        {
+          "text": "turn off the TV",
+          "ru": "выключить телевизор",
+          "level": "B1",
+          "example": "Turn off the TV and come eat.",
+          "wrong": "close the TV"
+        },
+        {
+          "text": "go to bed",
+          "ru": "ложиться спать",
+          "level": "B1",
+          "example": "I went to bed at midnight."
+        },
+        {
+          "text": "fall asleep",
+          "ru": "заснуть",
+          "level": "B1",
+          "example": "I fell asleep on the couch."
+        },
+        {
+          "text": "wake up",
+          "ru": "просыпаться",
+          "level": "B1",
+          "example": "I woke up at five."
+        },
+        {
+          "text": "pay the rent",
+          "ru": "платить за аренду",
+          "level": "B2",
+          "example": "Rent is due on the first."
+        },
+        {
+          "text": "move in",
+          "ru": "въехать",
+          "level": "B2",
+          "example": "We moved in last week."
+        },
+        {
+          "text": "run errands",
+          "ru": "бегать по делам",
+          "level": "B2",
+          "example": "I spent Saturday running errands.",
+          "wrong": "do errands"
+        },
+        {
+          "text": "clean up",
+          "ru": "прибраться",
+          "level": "B2",
+          "example": "Let's clean up before they come."
+        },
+        {
+          "text": "get some sleep",
+          "ru": "поспать",
+          "level": "B2",
+          "example": "You should get some sleep."
+        },
+        {
+          "text": "tidy up",
+          "ru": "навести порядок",
+          "level": "C1",
+          "example": "I'll tidy up a bit before you come."
+        },
+        {
+          "text": "sleep in",
+          "ru": "поспать подольше",
+          "level": "C1",
+          "example": "On Sundays I sleep in."
+        },
+        {
+          "text": "fast asleep",
+          "ru": "крепко спит",
+          "level": "C1",
+          "example": "The kids were fast asleep."
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health and body",
+      "note": "Здоровье и тело.",
+      "items": [
+        {
+          "text": "feel sick",
+          "ru": "плохо себя чувствовать, тошнит",
+          "level": "B1",
+          "example": "I feel sick after that boat."
+        },
+        {
+          "text": "have a headache",
+          "ru": "болит голова",
+          "level": "B1",
+          "example": "I have a terrible headache."
+        },
+        {
+          "text": "see a doctor",
+          "ru": "сходить к врачу",
+          "level": "B1",
+          "example": "You should see a doctor."
+        },
+        {
+          "text": "lose weight",
+          "ru": "похудеть",
+          "level": "B1",
+          "example": "I want to lose some weight."
+        },
+        {
+          "text": "put on weight",
+          "ru": "поправиться",
+          "level": "B1",
+          "example": "I put on weight over the holidays.",
+          "wrong": "get weight"
+        },
+        {
+          "text": "get some fresh air",
+          "ru": "подышать свежим воздухом",
+          "level": "B1",
+          "example": "Let's go out and get some fresh air."
+        },
+        {
+          "text": "take a deep breath",
+          "ru": "сделать глубокий вдох",
+          "level": "B2",
+          "example": "Take a deep breath and relax.",
+          "wrong": "do a deep breath"
+        },
+        {
+          "text": "hurt your back",
+          "ru": "повредить спину",
+          "level": "B1",
+          "example": "I hurt my back moving the couch."
+        },
+        {
+          "text": "stay in shape",
+          "ru": "держать форму",
+          "level": "B2",
+          "example": "She runs to stay in shape.",
+          "wrong": "keep in form"
+        },
+        {
+          "text": "get over a cold",
+          "ru": "переболеть, оправиться",
+          "level": "B2",
+          "example": "It took me a week to get over the cold."
+        },
+        {
+          "text": "sore throat",
+          "ru": "больное горло",
+          "level": "B2",
+          "example": "I've got a sore throat.",
+          "wrong": "ill throat"
+        },
+        {
+          "text": "run a fever",
+          "ru": "температурить",
+          "level": "B2",
+          "example": "The baby's running a fever."
+        },
+        {
+          "text": "be under the weather",
+          "ru": "неважно себя чувствовать",
+          "level": "C1",
+          "example": "I'm a bit under the weather today."
+        },
+        {
+          "text": "pull a muscle",
+          "ru": "потянуть мышцу",
+          "level": "C1",
+          "example": "I pulled a muscle at the gym."
+        }
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": "Feelings",
+      "note": "Эмоции и отношения.",
+      "items": [
+        {
+          "text": "fall in love",
+          "ru": "влюбиться",
+          "level": "B1",
+          "example": "They fell in love in college."
+        },
+        {
+          "text": "feel lonely",
+          "ru": "чувствовать себя одиноко",
+          "level": "B1",
+          "example": "I felt lonely in the new city."
+        },
+        {
+          "text": "lose your temper",
+          "ru": "выйти из себя",
+          "level": "B1",
+          "example": "I lost my temper and yelled."
+        },
+        {
+          "text": "be in a good mood",
+          "ru": "быть в хорошем настроении",
+          "level": "B1",
+          "example": "You're in a good mood today!",
+          "wrong": "have a good mood"
+        },
+        {
+          "text": "hurt someone's feelings",
+          "ru": "задеть чувства",
+          "level": "B2",
+          "example": "I didn't mean to hurt your feelings."
+        },
+        {
+          "text": "calm down",
+          "ru": "успокоиться",
+          "level": "B2",
+          "example": "Calm down, it's not a big deal."
+        },
+        {
+          "text": "cheer up",
+          "ru": "подбодрить, взбодриться",
+          "level": "B2",
+          "example": "Cheer up, it's Friday."
+        },
+        {
+          "text": "feel at home",
+          "ru": "чувствовать себя как дома",
+          "level": "B2",
+          "example": "Make yourself at home."
+        },
+        {
+          "text": "take someone's side",
+          "ru": "встать на чью-то сторону",
+          "level": "B2",
+          "example": "Why do you always take her side?",
+          "wrong": "stand on her side"
+        },
+        {
+          "text": "break up with",
+          "ru": "расстаться с",
+          "level": "B2",
+          "example": "She broke up with her boyfriend.",
+          "wrong": "part with"
+        },
+        {
+          "text": "bear a grudge",
+          "ru": "держать обиду",
+          "level": "C1",
+          "example": "He doesn't bear grudges.",
+          "wrong": "keep an offense"
+        },
+        {
+          "text": "have mixed feelings",
+          "ru": "испытывать смешанные чувства",
+          "level": "C1",
+          "example": "I have mixed feelings about the move."
+        },
+        {
+          "text": "be over the moon",
+          "ru": "быть на седьмом небе",
+          "level": "C1",
+          "example": "She was over the moon about the news."
+        },
+        {
+          "text": "go through a rough patch",
+          "ru": "переживать трудный период",
+          "level": "C1",
+          "example": "We're going through a rough patch."
+        }
+      ]
+    },
+    {
+      "id": "conversation",
+      "title": "Conversation",
+      "note": "Разговор, мнение и спор.",
+      "items": [
+        {
+          "text": "ask a question",
+          "ru": "задать вопрос",
+          "level": "B1",
+          "example": "Can I ask a question?",
+          "wrong": "give a question"
+        },
+        {
+          "text": "answer the phone",
+          "ru": "ответить на звонок",
+          "level": "B1",
+          "example": "Can you answer the phone?"
+        },
+        {
+          "text": "change your mind",
+          "ru": "передумать",
+          "level": "B1",
+          "example": "I changed my mind."
+        },
+        {
+          "text": "have an opinion",
+          "ru": "иметь мнение",
+          "level": "B1",
+          "example": "Everyone has an opinion."
+        },
+        {
+          "text": "make a suggestion",
+          "ru": "предложить, внести предложение",
+          "level": "B2",
+          "example": "Can I make a suggestion?",
+          "wrong": "do a suggestion"
+        },
+        {
+          "text": "give advice",
+          "ru": "дать совет",
+          "level": "B2",
+          "example": "Can you give me some advice?",
+          "wrong": "give an advice"
+        },
+        {
+          "text": "raise a question",
+          "ru": "поднять вопрос",
+          "level": "B2",
+          "example": "This raises a good question."
+        },
+        {
+          "text": "keep it short",
+          "ru": "говорить коротко",
+          "level": "B2",
+          "example": "I'll keep it short."
+        },
+        {
+          "text": "get to the point",
+          "ru": "перейти к делу",
+          "level": "B2",
+          "example": "Get to the point, please."
+        },
+        {
+          "text": "totally agree",
+          "ru": "полностью согласен",
+          "level": "B2",
+          "example": "I totally agree with you."
+        },
+        {
+          "text": "strongly disagree",
+          "ru": "категорически не согласен",
+          "level": "B2",
+          "example": "I strongly disagree."
+        },
+        {
+          "text": "beat around the bush",
+          "ru": "ходить вокруг да около",
+          "level": "C1",
+          "example": "Stop beating around the bush."
+        },
+        {
+          "text": "play devil's advocate",
+          "ru": "играть роль адвоката дьявола",
+          "level": "C1",
+          "example": "Let me play devil's advocate here."
+        },
+        {
+          "text": "have the last word",
+          "ru": "оставить последнее слово за собой",
+          "level": "C1",
+          "example": "She always has to have the last word."
+        },
+        {
+          "text": "drop a hint",
+          "ru": "намекнуть",
+          "level": "C1",
+          "example": "He dropped a few hints about his birthday."
+        }
+      ]
+    },
+    {
+      "id": "adjectives",
+      "title": "Adjective + noun",
+      "note": "Прилагательное, которое ставят по-английски. Перевод слово в слово здесь обычно ошибка.",
+      "items": [
+        {
+          "text": "strong coffee",
+          "ru": "крепкий кофе",
+          "level": "B1",
+          "example": "I need a strong coffee.",
+          "wrong": "hard coffee"
+        },
+        {
+          "text": "heavy rain",
+          "ru": "сильный дождь",
+          "level": "B1",
+          "example": "Heavy rain is expected tonight.",
+          "wrong": "big rain"
+        },
+        {
+          "text": "heavy traffic",
+          "ru": "плотное движение",
+          "level": "B1",
+          "example": "Traffic was heavy this morning.",
+          "wrong": "big traffic"
+        },
+        {
+          "text": "fast food",
+          "ru": "фастфуд",
+          "level": "B1",
+          "example": "We had fast food for dinner.",
+          "wrong": "quick food"
+        },
+        {
+          "text": "high price",
+          "ru": "высокая цена",
+          "level": "B1",
+          "example": "The price is too high.",
+          "wrong": "expensive price"
+        },
+        {
+          "text": "best friend",
+          "ru": "лучший друг",
+          "level": "B1",
+          "example": "She's my best friend."
+        },
+        {
+          "text": "strong wind",
+          "ru": "сильный ветер",
+          "level": "B2",
+          "example": "There's a strong wind today.",
+          "wrong": "big wind"
+        },
+        {
+          "text": "heavy smoker",
+          "ru": "заядлый курильщик",
+          "level": "B2",
+          "example": "My dad was a heavy smoker.",
+          "wrong": "strong smoker"
+        },
+        {
+          "text": "bright idea",
+          "ru": "блестящая идея",
+          "level": "B2",
+          "example": "Whose bright idea was this?"
+        },
+        {
+          "text": "close friend",
+          "ru": "близкий друг",
+          "level": "B2",
+          "example": "He's a close friend.",
+          "wrong": "near friend"
+        },
+        {
+          "text": "common sense",
+          "ru": "здравый смысл",
+          "level": "B2",
+          "example": "It's just common sense.",
+          "wrong": "healthy sense"
+        },
+        {
+          "text": "deep sleep",
+          "ru": "глубокий сон",
+          "level": "B2",
+          "example": "I was in a deep sleep.",
+          "wrong": "strong sleep"
+        },
+        {
+          "text": "light meal",
+          "ru": "лёгкая еда",
+          "level": "B2",
+          "example": "I'll just have a light meal.",
+          "wrong": "easy meal"
+        },
+        {
+          "text": "serious problem",
+          "ru": "серьёзная проблема",
+          "level": "B2",
+          "example": "We have a serious problem."
+        },
+        {
+          "text": "bitter disappointment",
+          "ru": "горькое разочарование",
+          "level": "C1",
+          "example": "It was a bitter disappointment."
+        },
+        {
+          "text": "vast majority",
+          "ru": "подавляющее большинство",
+          "level": "C1",
+          "example": "The vast majority agree.",
+          "wrong": "big majority"
+        },
+        {
+          "text": "narrow escape",
+          "ru": "чудом спастись",
+          "level": "C1",
+          "example": "We had a narrow escape."
+        },
+        {
+          "text": "sound advice",
+          "ru": "дельный совет",
+          "level": "C1",
+          "example": "That's sound advice."
+        }
+      ]
+    },
+    {
+      "id": "adverbs",
+      "title": "Adverb + adjective",
+      "note": "Какие усилители с чем сочетаются.",
+      "items": [
+        {
+          "text": "really good",
+          "ru": "очень хороший",
+          "level": "B1",
+          "example": "This pizza is really good."
+        },
+        {
+          "text": "totally different",
+          "ru": "совсем другой",
+          "level": "B1",
+          "example": "My brother is totally different."
+        },
+        {
+          "text": "completely wrong",
+          "ru": "совершенно неправильно",
+          "level": "B2",
+          "example": "You're completely wrong about that."
+        },
+        {
+          "text": "highly likely",
+          "ru": "весьма вероятно",
+          "level": "B2",
+          "example": "It's highly likely to rain.",
+          "wrong": "very possible"
+        },
+        {
+          "text": "absolutely sure",
+          "ru": "абсолютно уверен",
+          "level": "B2",
+          "example": "Are you absolutely sure?"
+        },
+        {
+          "text": "perfectly fine",
+          "ru": "совершенно нормально",
+          "level": "B2",
+          "example": "It's perfectly fine to ask."
+        },
+        {
+          "text": "deeply sorry",
+          "ru": "искренне жаль",
+          "level": "B2",
+          "example": "I'm deeply sorry."
+        },
+        {
+          "text": "wide awake",
+          "ru": "совсем не спится, бодрый",
+          "level": "B2",
+          "example": "At 3 a.m. I was wide awake."
+        },
+        {
+          "text": "painfully obvious",
+          "ru": "до боли очевидно",
+          "level": "C1",
+          "example": "It was painfully obvious he was lying."
+        },
+        {
+          "text": "bitterly cold",
+          "ru": "ужасно холодно",
+          "level": "C1",
+          "example": "It's bitterly cold outside."
+        },
+        {
+          "text": "utterly ridiculous",
+          "ru": "совершенно нелепо",
+          "level": "C1",
+          "example": "That's utterly ridiculous."
+        },
+        {
+          "text": "blissfully unaware",
+          "ru": "в блаженном неведении",
+          "level": "C1",
+          "example": "He was blissfully unaware of the problem."
+        }
+      ]
+    }
+  ]
+}
