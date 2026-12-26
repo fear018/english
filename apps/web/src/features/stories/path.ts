@@ -1,7 +1,7 @@
 import { STORY_LEVELS, type StoryLevel, type StorySummary } from '@engt/shared';
+import { storyCollection, type StoryCollection } from './collection';
 
-/** The story tabs: first-person monologues to retell, and all the other stories. */
-export type StoryCollection = 'storytelling' | 'everyday';
+export { COLLECTION_PATH, storyCollection, storyPath, type StoryCollection } from './collection';
 
 /** The serial about a tech company: part of the everyday tab, with its own step and badge. */
 export function isItStory(story: Pick<StorySummary, 'unitId'>): boolean {
@@ -15,20 +15,6 @@ export const TOPIC_BLOCKS = [
   { title: 'Free time and interests', lastUnit: 16 },
   { title: 'Memories and the bigger picture', lastUnit: Number.POSITIVE_INFINITY },
 ] as const;
-
-export function storyCollection(story: Pick<StorySummary, 'unitId'>): StoryCollection {
-  return story.unitId === 'storytelling' ? 'storytelling' : 'everyday';
-}
-
-/** Page (menu tab) that lists the stories of a collection. */
-export const COLLECTION_PATH: Record<StoryCollection, string> = {
-  storytelling: '/storytelling',
-  everyday: '/stories',
-};
-
-export function storyPath(story: Pick<StorySummary, 'id' | 'unitId'>): string {
-  return `${COLLECTION_PATH[storyCollection(story)]}/${story.id}`;
-}
 
 export interface PathStep {
   /** 1-based step number along the whole path. */

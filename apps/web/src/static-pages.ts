@@ -1,5 +1,6 @@
 import type { StorySummary } from '@engt/shared';
-import { storyPath } from './features/stories/path';
+// Type imports only (here and in collection.ts): vite.config.ts imports this module.
+import { storyPath } from './features/stories/collection';
 
 /** The menu tabs: each needs its own copy of index.html so GitHub Pages serves it with status 200. */
 const TAB_PAGES = ['stories', 'storytelling', 'verbs', 'grammar', 'collocations'] as const;
