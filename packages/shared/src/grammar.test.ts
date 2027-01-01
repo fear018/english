@@ -19,4 +19,11 @@ describe('grammarGuideSchema', () => {
   it('rejects a topic listed twice', () => {
     expect(valid(topic('a', 'high'), topic('a', 'high'))).toBe(false);
   });
+
+  it('accepts a past, present or future time and rejects any other', () => {
+    expect(valid({ ...topic('a', 'high'), time: 'past' })).toBe(true);
+    expect(
+      grammarGuideSchema.safeParse({ topics: [{ ...topic('a', 'high'), time: 'now' }] }).success,
+    ).toBe(false);
+  });
 });

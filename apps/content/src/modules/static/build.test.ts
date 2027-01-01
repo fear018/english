@@ -24,6 +24,7 @@ const grammarGuide: GrammarGuide = {
       title: 'Past Simple',
       section: 'Tenses',
       priority: 'high',
+      time: 'past',
       blocks: [{ kind: 'text', text: 'Действие закончилось в прошлом.' }],
     },
   ],

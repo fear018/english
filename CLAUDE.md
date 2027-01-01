@@ -121,7 +121,9 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
 - **Grammar guide** (`curriculum/grammar.json`, shared `grammarGuideSchema`, by hand): the owner's own
   notes. Keep the Russian definitions as they are; new rules follow the same style (👉 rule, 📌
   structure, "English — Russian" examples). Topics go from the most used in real life to the rarest,
-  with a high / medium / low badge; search is the pure `features/grammar/search.ts`.
+  with a high / medium / low badge; search is the pure `features/grammar/search.ts`. Topics about a
+  time have `time` (past / present / future); the tab shows those three sections, then Other, by
+  the pure `features/grammar/sections.ts`.
 - **Collocations** (`curriculum/collocations.json`, shared `collocationGuideSchema`, by hand): everyday
   word partners (make / do / take…, time, money, work, adjective + noun…), each with a level
   (B1–C1), a translation, one example in casual American English and, when there is a typical one,

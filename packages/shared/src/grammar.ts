@@ -24,6 +24,11 @@ export const grammarBlockSchema = z.discriminatedUnion('kind', [
 ]);
 export type GrammarBlock = z.infer<typeof grammarBlockSchema>;
 
+/** Sections of the Grammar tab; topics without a time go to the last section. */
+export const GRAMMAR_TIMES = ['past', 'present', 'future'] as const;
+export const grammarTimeSchema = z.enum(GRAMMAR_TIMES);
+export type GrammarTime = z.infer<typeof grammarTimeSchema>;
+
 export const grammarTopicSchema = z
   .object({
     id: z.string().regex(/^[a-z0-9-]+$/),
@@ -32,6 +37,8 @@ export const grammarTopicSchema = z
     section: nonEmpty,
     /** How often the grammar is needed in everyday speech. */
     priority: storyPrioritySchema,
+    /** The time the topic is about, when it is about one (tenses, used to, should have…). */
+    time: grammarTimeSchema.optional(),
     blocks: z.array(grammarBlockSchema).min(1),
   })
   .strict();

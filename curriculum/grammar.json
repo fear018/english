@@ -5,6 +5,7 @@
       "title": "Present Simple (I do)",
       "section": "Tenses",
       "priority": "high",
+      "time": "present",
       "blocks": [
         {
           "kind": "text",
@@ -398,6 +399,7 @@
       "title": "Past Simple (I did)",
       "section": "Tenses",
       "priority": "high",
+      "time": "past",
       "blocks": [
         {
           "kind": "text",
@@ -701,6 +703,7 @@
       "title": "Present Continuous (I am doing)",
       "section": "Tenses",
       "priority": "high",
+      "time": "present",
       "blocks": [
         {
           "kind": "text",
@@ -1654,6 +1657,7 @@
       "title": "Will / shall",
       "section": "Tenses",
       "priority": "high",
+      "time": "future",
       "blocks": [
         {
           "kind": "heading",
@@ -2070,6 +2074,7 @@
       "title": "Be going to",
       "section": "Tenses",
       "priority": "high",
+      "time": "future",
       "blocks": [
         {
           "kind": "text",
@@ -3221,6 +3226,7 @@
       "title": "Present Perfect (I have done)",
       "section": "Tenses",
       "priority": "high",
+      "time": "present",
       "blocks": [
         {
           "kind": "heading",
@@ -3707,6 +3713,7 @@
       "title": "Present Continuous vs Present Simple",
       "section": "Tenses",
       "priority": "high",
+      "time": "present",
       "blocks": [
         {
           "kind": "text",
@@ -4243,6 +4250,7 @@
       "title": "If / when + present → will (реально)",
       "section": "If and wish",
       "priority": "high",
+      "time": "future",
       "blocks": [
         {
           "kind": "heading",
@@ -8430,6 +8438,7 @@
       "title": "Past Continuous (I was doing)",
       "section": "Tenses",
       "priority": "high",
+      "time": "past",
       "blocks": [
         {
           "kind": "text",
@@ -12744,6 +12753,7 @@
       "title": "Still, any more, yet, already",
       "section": "Adjectives and adverbs",
       "priority": "high",
+      "time": "present",
       "blocks": [
         {
           "kind": "heading",
@@ -13784,6 +13794,7 @@
       "title": "Present Perfect Continuous (I have been doing)",
       "section": "Tenses",
       "priority": "high",
+      "time": "present",
       "blocks": [
         {
           "kind": "text",
@@ -14173,6 +14184,7 @@
       "title": "For / Since / When / How long",
       "section": "Tenses",
       "priority": "high",
+      "time": "present",
       "blocks": [
         {
           "kind": "heading",
@@ -14350,6 +14362,7 @@
       "title": "Used to — раньше было так",
       "section": "Tenses",
       "priority": "high",
+      "time": "past",
       "blocks": [
         {
           "kind": "text",
@@ -14435,6 +14448,7 @@
       "title": "Present tenses for future",
       "section": "Tenses",
       "priority": "high",
+      "time": "future",
       "blocks": [
         {
           "kind": "text",
@@ -14531,6 +14545,7 @@
       "title": "Reported speech — косвенная речь",
       "section": "Questions and reported speech",
       "priority": "high",
+      "time": "past",
       "blocks": [
         {
           "kind": "text",
@@ -16235,6 +16250,7 @@
       "title": "If + past → would (нереально)",
       "section": "If and wish",
       "priority": "medium",
+      "time": "present",
       "blocks": [
         {
           "kind": "heading",
@@ -16518,6 +16534,7 @@
       "title": "I wish — жаль / хотел бы",
       "section": "If and wish",
       "priority": "medium",
+      "time": "present",
       "blocks": [
         {
           "kind": "heading",
@@ -17182,6 +17199,7 @@
       "title": "Should have / could have done — надо было, мог бы",
       "section": "Modals",
       "priority": "medium",
+      "time": "past",
       "blocks": [
         {
           "kind": "heading",
@@ -17801,6 +17819,7 @@
       "title": "Past Perfect (I had done)",
       "section": "Tenses",
       "priority": "medium",
+      "time": "past",
       "blocks": [
         {
           "kind": "text",
@@ -36991,6 +37010,7 @@
       "title": "If I had known — если бы я знал (прошлое)",
       "section": "If and wish",
       "priority": "medium",
+      "time": "past",
       "blocks": [
         {
           "kind": "heading",
@@ -37158,6 +37178,7 @@
       "title": "May / might have, can’t have done — о прошлом",
       "section": "Modals",
       "priority": "medium",
+      "time": "past",
       "blocks": [
         {
           "kind": "heading",
@@ -37464,6 +37485,7 @@
       "title": "Will be doing vs will have done",
       "section": "Tenses",
       "priority": "low",
+      "time": "future",
       "blocks": [
         {
           "kind": "text",

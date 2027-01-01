@@ -3,6 +3,14 @@ import { useMemo, useState } from 'react';
 import { useGrammar } from '../../api/library';
 import { ErrorMessage, PageHeader, Spinner } from '../../components/ui';
 import { grammarIndex, inlineParts, searchGrammar, type GrammarMatch } from './search';
+import { grammarSections, type GrammarSectionId } from './sections';
+
+const SECTION_TEXT: Record<GrammarSectionId, { label: string; hint: string }> = {
+  past: { label: 'Past', hint: 'прошедшее' },
+  present: { label: 'Present', hint: 'настоящее' },
+  future: { label: 'Future', hint: 'будущее' },
+  other: { label: 'Other', hint: 'всё, что не привязано ко времени' },
+};
 
 type Priority = GrammarTopic['priority'];
 
@@ -151,7 +159,10 @@ function TopicList({ matches }: { matches: GrammarMatch[] }) {
   );
 }
 
-/** The grammar guide (rules in Russian with examples), from the most used topics to the rarest. */
+/**
+ * The grammar guide (rules in Russian with examples) in sections by time (past, present, future,
+ * other), each from the most used topics to the rarest. A search shows one flat list.
+ */
 export function GrammarPage() {
   const grammar = useGrammar();
   const [query, setQuery] = useState('');
@@ -162,7 +173,7 @@ export function GrammarPage() {
     <>
       <PageHeader
         title="Grammar"
-        subtitle="Rules with examples. What people use most in real life comes first."
+        subtitle="Rules with examples, by time: past, present, future, then everything else. What people use most comes first."
       />
       <input
         type="search"
@@ -180,13 +191,28 @@ export function GrammarPage() {
       {matches.length === 0 ? null : query.trim() ? (
         <TopicList matches={matches} />
       ) : (
-        <div className="space-y-8">
-          {PRIORITIES.map(({ id, label, hint }) => (
-            <section key={id}>
-              <h2 className="mb-2 font-semibold">
-                {label} <span className="font-normal text-slate-400">— {hint}</span>
+        <div className="space-y-10">
+          {grammarSections(matches).map((section) => (
+            <section key={section.id}>
+              <h2 className="mb-3 border-b border-slate-200 pb-1 text-lg font-semibold">
+                {SECTION_TEXT[section.id].label}{' '}
+                <span className="font-normal text-slate-400">
+                  — {SECTION_TEXT[section.id].hint} ({section.matches.length})
+                </span>
               </h2>
-              <TopicList matches={matches.filter((m) => m.topic.priority === id)} />
+              <div className="space-y-6">
+                {PRIORITIES.map(({ id, label, hint }) => {
+                  const inPriority = section.matches.filter((m) => m.topic.priority === id);
+                  return inPriority.length === 0 ? null : (
+                    <div key={id}>
+                      <h3 className="mb-2 text-sm font-semibold">
+                        {label} <span className="font-normal text-slate-400">— {hint}</span>
+                      </h3>
+                      <TopicList matches={inPriority} />
+                    </div>
+                  );
+                })}
+              </div>
             </section>
           ))}
         </div>
