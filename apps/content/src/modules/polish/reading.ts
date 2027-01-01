@@ -18,10 +18,10 @@ type Sound =
 const EXCEPTIONS: Record<string, string> = {
   pięćset: 'пе́ньцэт',
   sześćset: 'шэ́йсэт',
+  dziewięćset: 'джье́веньцэт',
   pięćdziesiąt: 'пеньджье́щёнт',
   sześćdziesiąt: 'шэжьджье́щёнт',
   dziewięćdziesiąt: 'джьевеньджье́щёнт',
-  muzyka: 'му́зыка',
   weekend: 'ўи́кэнт',
   weekendu: 'ўикэ́нду',
   sms: 'эсэмэ́с',
@@ -30,6 +30,12 @@ const EXCEPTIONS: Record<string, string> = {
   pizzę: 'пи́цэ',
   mail: 'мэйль',
   maila: 'мэ́йля',
+  maile: 'мэ́йле',
+  menu: 'мэни́',
+  premia: 'прэ́мья',
+  kopia: 'ко́пья',
+  alergia: 'але́ргья',
+  alergię: 'але́ргье',
   it: 'ай-ти́',
   wifi: 'ви́фи',
   hiszpania: 'хишпа́нья',
@@ -41,14 +47,9 @@ const EXCEPTIONS: Record<string, string> = {
  * the conditional (mogłabym) and some foreign words and numbers.
  */
 const EARLY_STRESS_ENDING = /(?:li|ły)(?:śmy|ście)$|(?:ł|ła|ło|li|ły)by(?:m|ś)?$/;
-const EARLY_STRESS = new Set([
-  'czterysta',
-  'siedemset',
-  'osiemset',
-  'dziewięćset',
-  'gramatyka',
-  'uniwersytet',
-]);
+/** Nouns in -yka keep that stress in every form of the same length: muzyki, gramatykę. */
+const EARLY_STRESS_NOUN = /^(?:muzy|gramaty)(?:k[aiąęo]|ce)$/;
+const EARLY_STRESS = new Set(['czterysta', 'siedemset', 'osiemset', 'uniwersytet']);
 
 const VOWELS: Record<string, Vowel> = {
   a: 'a',
@@ -129,6 +130,14 @@ const SOFT_VOWEL: Record<Vowel, string> = { a: 'я', e: 'е', i: 'и', o: 'ё', 
 
 /** Prepositions are said together with the next word, so they take its voicing. */
 const PREPOSITIONS = new Set(['w', 'z', 'od', 'bez', 'pod', 'nad', 'przed', 'przez']);
+
+/** A preposition and a pronoun of one syllable share one stress, on the preposition: ode mnie. */
+const STRESSED_PREPOSITION =
+  /^(?:ode|beze|nade|pode|przede|przeze|do|dla|na|za|ze|we|po|o|u|od|bez|nad|pod|przed|przez|poza)$/;
+const SHORT_PRONOUN = /^(?:mnie|mną|nas|was|nim|nią|niej|nich)$/;
+
+/** No н in the standard "piętnaście", "dziewiętnasty". */
+const spelledAsHeard = (word: string) => word.replace(/^(p|dziew)iętna(?=st|śc)/, '$1ietna');
 
 const isVowelLetter = (c: string | undefined) => c !== undefined && (c in VOWELS || c in NASALS);
 
@@ -236,7 +245,9 @@ const countVowels = (sounds: Sound[]) => sounds.filter((s) => 'vowel' in s).leng
 /** Which vowel is stressed (from 0), -1 for a word of one syllable. */
 function stressedVowel(word: string, vowels: number): number {
   if (vowels < 2) return -1;
-  const early = vowels > 2 && (EARLY_STRESS_ENDING.test(word) || EARLY_STRESS.has(word));
+  const early =
+    vowels > 2 &&
+    (EARLY_STRESS_ENDING.test(word) || EARLY_STRESS_NOUN.test(word) || EARLY_STRESS.has(word));
   return vowels - (early ? 3 : 2);
 }
 
@@ -295,11 +306,15 @@ export function readPolish(text: string): string {
       const next = wordAfter(i);
       const nextSounds = next ? toSounds(next) : [];
       const sounds = applyVoicing(
-        dropSilentL(toSounds(part)),
-        PREPOSITIONS.has(part) ? nextSounds[0] : undefined,
+        dropSilentL(toSounds(spelledAsHeard(part))),
+        // Before an unknown word ("Jestem w…") a preposition keeps its own sound.
+        PREPOSITIONS.has(part) ? (nextSounds[0] ?? { vowel: 'a' }) : undefined,
       );
       // "nie" takes the stress of a one-syllable verb: NIE wiem, NIE mam.
       const onNie = part === 'nie' && countVowels(nextSounds) === 1;
+      if (next && STRESSED_PREPOSITION.test(part) && SHORT_PRONOUN.test(next)) {
+        return toRussian(sounds, countVowels(sounds) - 1);
+      }
       return toRussian(sounds, onNie ? 0 : stressedVowel(part, countVowels(sounds)));
     })
     .join('');

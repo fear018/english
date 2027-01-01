@@ -114,9 +114,58 @@ describe('readPolish', () => {
     ]);
   });
 
+  it('reads irregular and foreign words from the list of exceptions', () => {
+    cases([
+      ['pięćset', 'пе́ньцэт'],
+      ['sześćset', 'шэ́йсэт'],
+      ['dziewięćset', 'джье́веньцэт'],
+      ['pięćdziesiąt', 'пеньджье́щёнт'],
+      ['w weekend', 'в ўи́кэнт'],
+      ['mail', 'мэйль'],
+      ['maila', 'мэ́йля'],
+      ['maile', 'мэ́йле'],
+      ['menu', 'мэни́'],
+      ['premia', 'прэ́мья'],
+      ['alergię', 'але́ргье'],
+      ['IT', 'ай-ти́'],
+    ]);
+  });
+
+  it('keeps the stress of nouns in -yka in every form', () => {
+    cases([
+      ['muzyka', 'му́зыка'],
+      ['muzyki', 'му́зыки'],
+      ['gramatykę', 'грама́тыкэ'],
+    ]);
+  });
+
+  it('reads 15 and 19 without н', () => {
+    cases([
+      ['piętnaście', 'петна́щче'],
+      ['dziewiętnasty', 'джьеветна́сты'],
+      ['piętro', 'пе́нтро'],
+    ]);
+  });
+
+  it('puts the stress on a preposition before a one-syllable pronoun', () => {
+    cases([
+      ['ode mnie', 'одэ́ мне'],
+      ['ze mną', 'зэ́ мноⁿ'],
+      ['do niej', 'до́ ней'],
+      ['do domu', 'до до́му'],
+    ]);
+  });
+
+  it('keeps w and z voiced before an unknown word', () => {
+    cases([
+      ['Jestem w…', 'е́стэм в…'],
+      ['Jestem z…', 'е́стэм з…'],
+    ]);
+  });
+
   it('keeps punctuation, drops bold marks, uses exceptions, rejects unknown letters', () => {
     expect(readPolish('**Jestem** głodny!')).toBe('е́стэм гўо́дны!');
-    expect(readPolish('jabłko')).toBe('я́пко');
+    expect(readPolish('pizza')).toBe('пи́ца');
     expect(() => readPolish('кот')).toThrow('Cannot read');
   });
 });

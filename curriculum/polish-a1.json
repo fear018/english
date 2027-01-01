@@ -8461,7 +8461,7 @@
         {
           "who": "Klient",
           "line": {
-            "pl": "Jest czarny i ma zielone etui.",
+            "pl": "Jest czarny i ma zielony pokrowiec.",
             "ru": "Он чёрный, в зелёном чехле."
           }
         },
@@ -10590,11 +10590,11 @@
               "ru": "Я купил хлеб."
             },
             {
-              "pl": "Długo pisałam ten mail.",
+              "pl": "Długo pisałam maila.",
               "ru": "Я долго писала это письмо."
             },
             {
-              "pl": "Napisałam mail.",
+              "pl": "Napisałam maila.",
               "ru": "Я написала письмо."
             }
           ]
@@ -11302,6 +11302,10 @@
               "ru": "Не делай этого."
             }
           ]
+        },
+        {
+          "kind": "text",
+          "text": "Исключение: **nie zapomnij** (не забудь) — глагол результата, точно как в русском. Это предупреждение: смотри, чтобы так не вышло."
         },
         {
           "kind": "heading",
