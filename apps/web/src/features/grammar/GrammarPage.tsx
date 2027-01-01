@@ -1,8 +1,9 @@
 import type { GrammarBlock, GrammarTopic } from '@engt/shared';
 import { useMemo, useState } from 'react';
 import { useGrammar } from '../../api/library';
+import { Rich } from '../../components/Rich';
 import { ErrorMessage, PageHeader, Spinner } from '../../components/ui';
-import { grammarIndex, inlineParts, searchGrammar, type GrammarMatch } from './search';
+import { grammarIndex, searchGrammar, type GrammarMatch } from './search';
 import { grammarSections, type GrammarSectionId } from './sections';
 
 const SECTION_TEXT: Record<GrammarSectionId, { label: string; hint: string }> = {
@@ -34,18 +35,6 @@ const PRIORITIES: { id: Priority; label: string; hint: string; style: string }[]
     style: 'bg-slate-100 text-slate-600',
   },
 ];
-
-function Rich({ text }: { text: string }) {
-  return inlineParts(text).map((part, i) =>
-    part.bold ? (
-      <b key={i} className="font-semibold text-slate-900">
-        {part.text}
-      </b>
-    ) : (
-      part.text
-    ),
-  );
-}
 
 function Block({ block }: { block: GrammarBlock }) {
   switch (block.kind) {

@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { CurriculumError, loadCurriculum } from '../curriculum/loader.js';
 import { loadCollocations } from '../collocations/loader.js';
 import { loadGrammarGuide } from '../grammar/loader.js';
+import { loadPolishCourses } from '../polish/loader.js';
 import { loadProfiles } from '../profiles/profiles.js';
 import {
   loadStories,
@@ -18,8 +19,8 @@ import { buildStaticData } from './build.js';
 const DEFAULT_OUT_DIR = fileURLToPath(new URL('../../../../web/public/data', import.meta.url));
 
 /**
- * Writes the data of the static site (stories, translations, Verbs, Grammar, Collocations) as JSON into
- * apps/web/public/data (or the folder given). No database and no API keys needed.
+ * Writes the data of the static site (stories, translations, Verbs, Grammar, Collocations,
+ * Polish) as JSON into apps/web/public/data (or the folder given). No database and no API keys needed.
  * Usage: pnpm static:export [-- <out dir>]
  */
 async function main(): Promise<void> {
@@ -44,6 +45,7 @@ async function main(): Promise<void> {
     verbs: await loadVerbs(),
     grammarGuide: await loadGrammarGuide(),
     collocations: await loadCollocations(),
+    polish: await loadPolishCourses(),
   });
   await rm(outDir, { recursive: true, force: true });
   for (const [path, content] of files) {

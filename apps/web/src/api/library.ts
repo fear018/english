@@ -1,7 +1,9 @@
 import {
   collocationGuideSchema,
   grammarGuideSchema,
+  polishCourseSchema,
   STATIC_PATHS,
+  type PolishLevel,
   verbListSchema,
 } from '@engt/shared';
 import { useQuery } from '@tanstack/react-query';
@@ -25,5 +27,12 @@ export function useCollocations() {
   return useQuery({
     queryKey: ['collocations'],
     queryFn: ({ signal }) => loadData(STATIC_PATHS.collocations, collocationGuideSchema, signal),
+  });
+}
+
+export function usePolish(level: PolishLevel) {
+  return useQuery({
+    queryKey: ['polish', level],
+    queryFn: ({ signal }) => loadData(STATIC_PATHS.polish(level), polishCourseSchema, signal),
   });
 }

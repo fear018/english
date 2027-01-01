@@ -2,6 +2,8 @@ import {
   STATIC_PATHS,
   type CollocationGuide,
   type GrammarGuide,
+  type PolishCourseFile,
+  type PolishLevel,
   type StoryBreakdownsFile,
   type StoryDetail,
   type StoryFile,
@@ -13,6 +15,7 @@ import {
   type UnitFile,
   type VerbList,
 } from '@engt/shared';
+import { buildPolishCourse } from '../polish/course.js';
 import { storyWordCount } from '../stories/coverage.js';
 import { rankStories } from '../stories/priority.js';
 import { oxfordIndex, storyOxfordWords } from '../stories/words.js';
@@ -36,6 +39,7 @@ export interface StaticInput {
   verbs: VerbList;
   grammarGuide: GrammarGuide;
   collocations: CollocationGuide;
+  polish: ReadonlyMap<PolishLevel, PolishCourseFile>;
 }
 
 /** Lowest level per single word. */
@@ -50,8 +54,8 @@ function levelMap(rows: WordlistRow[]): Map<string, CefrLevel> {
 
 /**
  * Every JSON file the web app reads (path under `data/` → content): the story list, each story
- * with its translation, the Verbs list, the Grammar guide and the
- * Collocations list. Pure.
+ * with its translation, the Verbs list, the Grammar guide, the Collocations list and the Polish
+ * course. Pure.
  */
 export function buildStaticData(input: StaticInput): Map<string, unknown> {
   const files = new Map<string, unknown>();
@@ -118,6 +122,11 @@ export function buildStaticData(input: StaticInput): Map<string, unknown> {
 
   /* ---------- Collocations ---------- */
   files.set(STATIC_PATHS.collocations, input.collocations);
+
+  /* ---------- Polish ---------- */
+  for (const [level, course] of input.polish) {
+    files.set(STATIC_PATHS.polish(level), buildPolishCourse(course));
+  }
 
   return files;
 }

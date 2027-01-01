@@ -1,4 +1,10 @@
-import type { GrammarGuide, StoryBreakdown, StoryFile, StoryLevel } from '@engt/shared';
+import type {
+  GrammarGuide,
+  PolishCourseFile,
+  StoryBreakdown,
+  StoryFile,
+  StoryLevel,
+} from '@engt/shared';
 import { describe, expect, it } from 'vitest';
 import { buildStaticData } from './build.js';
 
@@ -74,8 +80,22 @@ function build() {
     verbs: { it: [{ verb: 'fix', ru: 'исправлять', example: 'I fixed it.' }], everyday: [] },
     grammarGuide,
     collocations,
+    polish: new Map([
+      ['a0', polish],
+      ['a1', { ...polish, grammar: polish.reading }],
+    ]),
   });
 }
+
+const line = { pl: 'Dzień dobry', ru: 'Добрый день' };
+const polish: PolishCourseFile = {
+  plan: [{ title: 'День 1', task: 'Читай.', links: [{ tab: 'phrases', id: 'hello' }] }],
+  reading: [{ id: 'start', title: 'Старт', blocks: [{ kind: 'examples', items: [line] }] }],
+  words: [],
+  phrases: [{ id: 'hello', title: 'Привет', items: [{ line, example: line }] }],
+  dialogues: [{ id: 'd', title: 'Д', situation: 'С', lines: [{ who: 'Anna', line }] }],
+  grammar: [],
+};
 
 const collocations = {
   groups: [
@@ -135,5 +155,18 @@ describe('buildStaticData', () => {
 
   it('writes the collocations as they are', () => {
     expect(build().get('collocations.json')).toEqual(collocations);
+  });
+
+  it('writes every level of the Polish course with a reading hint on every line', () => {
+    const read = { ...line, read: 'джьень до́бры' };
+    expect(build().get('polish-a0.json')).toMatchObject({
+      reading: [{ blocks: [{ items: [read] }] }],
+      phrases: [{ items: [{ line: read, example: read }] }],
+      dialogues: [{ lines: [{ who: 'Anna', line: read }] }],
+      grammar: [],
+    });
+    expect(build().get('polish-a1.json')).toMatchObject({
+      grammar: [{ blocks: [{ items: [read] }] }],
+    });
   });
 });

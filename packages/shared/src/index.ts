@@ -8,3 +8,4 @@ export * from './static.js';
 export * from './verbs.js';
 export * from './grammar.js';
 export * from './collocations.js';
+export * from './polish.js';

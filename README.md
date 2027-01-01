@@ -17,6 +17,9 @@ any word or sentence, plus two reference tabs:
   translation and one example.
 - **Grammar** — a grammar guide: rules explained in Russian, with about 5,500 translated examples.
   Topics go from the most used in real life to the rarest, with a priority badge and search.
+- **Польский A0, A1** — a Polish course from zero for Russian speakers: a plan by days (18 + 32), how to
+  read, short texts, words, phrases, dialogues and grammar, with a reading hint in Russian letters and the
+  browser's Polish voice on every line.
 
 Everything is precomputed and stored in this repository, so **running the app needs no API keys
 and makes no paid calls**. The app is a static site: **open it at

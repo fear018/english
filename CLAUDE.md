@@ -3,7 +3,7 @@
 Static web site for reading English (B1 to C1), published on GitHub Pages
 (https://fear018.github.io/english/): graded stories with a precomputed Russian translation of
 every word and sentence, a Verbs tab, a Grammar tab (a grammar guide in
-Russian) and a Collocations tab. No server and no database: the site reads JSON files built from
+Russian), a Collocations tab and a Polish A0–A1 course for Russian speakers. No server and no database: the site reads JSON files built from
 `curriculum/` and `data/profiles`. Only the content scripts call an AI model. It started as a
 speaking trainer ([docs/PLAN.md](docs/PLAN.md) is that original spec, kept for history).
 
@@ -34,14 +34,14 @@ speaking trainer ([docs/PLAN.md](docs/PLAN.md) is that original spec, kept for h
 │  ├─ content/         Node scripts (tsx): site data export and content generation
 │  │  └─ src/
 │  │     ├─ config/    env schema (zod) and loadConfig (content scripts only)
-│  │     ├─ modules/   static (site data), stories, verbs, grammar, collocations, curriculum (units), profiles, wordlist
+│  │     ├─ modules/   static (site data), stories, verbs, grammar, collocations, polish, curriculum (units), profiles, wordlist
 │  │     ├─ providers/ llm/
 │  │     ├─ prompts/   story, story-translate, story-grammar, style
 │  │     └─ lib/       text (tokenize, lemma candidates, phrases), csv
-│  └─ web/             React app: features/stories, verbs, grammar, collocations
+│  └─ web/             React app: features/stories, verbs, grammar, collocations, polish
 ├─ packages/
 │  └─ shared/          zod schemas, sentence splitting, static data paths, shared types
-├─ curriculum/         units/, stories/, story-translations/, story-grammar/, grammar.json, collocations.json (see its README)
+├─ curriculum/         units/, stories/, story-translations/, story-grammar/, grammar.json, collocations.json, polish-a0.json, polish-a1.json (see its README)
 ├─ data/profiles/      Oxford 5000, CEFR-J/Octanove vocabulary, CEFR-J grammar profile
 ├─ .github/workflows/  pages.yml: build and publish the site on every push to main
 ├─ CLAUDE.md
@@ -128,7 +128,14 @@ calls are appended to `logs/llm-calls.jsonl` (gitignored) for cost checks.
   word partners (make / do / take…, time, money, work, adjective + noun…), each with a level
   (B1–C1), a translation, one example in casual American English and, when there is a typical one,
   the usual mistake of Russian speakers. Shown on the Collocations tab in file order.
-- **Web**: five tabs (Collocations is a plain list, like Verbs). Stories = reading path (pure `features/stories/path.ts`: level by level,
+- **Polish** (`curriculum/polish-<level>.json` per shared `POLISH_LEVELS`, `polishCourseFileSchema`, by hand): a
+  course from zero in Russian: day plan, reading (A0: how to read; A1: short texts), words, phrases, dialogues, grammar, in learning order, in
+  the style of the grammar guide (👉 rule, 📌 structure). Every part must be in a day of the plan (the
+  schema checks it). The reading hints in Russian letters are not written by hand: the export adds
+  them with the pure `modules/polish/reading.ts` (rules + `EXCEPTIONS`, `EARLY_STRESS`; add foreign words there). Hints must be right: after adding
+  words, check them against an independent transcription (e.g. espeak-ng `pl`). The
+  web (`features/polish`, `/polish/<level>/…`) speaks with the browser's own Polish voice (`speechSynthesis`).
+- **Web**: five English tabs and six Polish ones per level (Collocations is a plain list, like Verbs). Stories = reading path (pure `features/stories/path.ts`: level by level,
   then 4 topic blocks sorted by `priorityRank`, then the tech company serial (unit 21, IT badge) in
   story `order`). Storytelling = first-person monologues with an opinion, models
   for speaking (unit 22), in story `order`, same page and reader. The first step with an unread story is open; marks in
